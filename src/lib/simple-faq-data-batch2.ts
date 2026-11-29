@@ -1034,6 +1034,7 @@ export const simpleFAQBatch2: SimpleFAQArticleData[] = [
           'If you want to switch to a different Medigap plan after moving, you may need to go through medical underwriting unless you qualify for a guaranteed issue right.',
         ],
       },
+      { type: 'paragraph', content: 'Keeping your primary home and spending part of the year elsewhere? See our [Medicare for snowbirds checklist](/faqs/medicare-for-snowbirds/) for seasonal stays, routine-care networks, and prescription planning.' },
       { type: 'heading', level: 2, text: 'Moving Out of the Country', id: 'moving-abroad' },
       {
         type: 'paragraph',

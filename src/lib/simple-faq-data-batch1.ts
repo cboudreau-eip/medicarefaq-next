@@ -415,11 +415,12 @@ export const simpleFAQBatch1: SimpleFAQArticleData[] = [
       { type: 'heading', level: 2, text: 'How Each Plan Type Works Across States', id: 'plan-type-comparison' },
       { type: 'table', title: 'Medicare Coverage Portability by Plan Type', headers: ['Plan Type', 'Works in All States?', 'Key Consideration'], rows: [
         ['Original Medicare (Parts A & B)', 'Yes', 'Accepted by any Medicare-enrolled provider nationwide'],
-        ['Medicare Advantage (Part C)', 'Emergency care only outside service area', 'Routine care requires in-network providers; moving out of the plan service area triggers a Special Enrollment Period'],
+        ['Medicare Advantage (Part C)', 'Depends on the plan and type of care', 'Emergency and out-of-area urgent care are covered; routine out-of-network care depends on PPO, HMO-POS, or other plan benefits'],
         ['Medicare Part D', 'Yes, but network pharmacies vary', 'Out-of-network pharmacy costs may be higher; confirm your pharmacy is in-network in your new state'],
         ['Medigap (Medicare Supplement)', 'Yes, for most plans', 'Medigap plans follow you anywhere Original Medicare is accepted; however, Plan E, H, I, and J are no longer sold'],
       ]},
       { type: 'callout', calloutType: 'info', calloutTitle: 'Snowbirds and Dual Residency', calloutText: 'If you split time between two states, Original Medicare and most Medigap plans work seamlessly in both locations. Medicare Advantage plans are more restrictive. If you spend significant time in a second state, consider whether Original Medicare with a Medigap plan better fits your lifestyle.' },
+      { type: 'paragraph', content: 'Planning a seasonal stay? Our [Medicare for snowbirds guide](/faqs/medicare-for-snowbirds/) explains how to check routine care in both locations, arrange prescriptions, and confirm your plan’s extended-absence rules before you leave.' },
       { type: 'heading', level: 2, text: 'State-Specific Medigap Rules', id: 'medigap-state-rules' },
       { type: 'paragraph', content: 'While Medigap plans are federally standardized, several states have their own additional rules:' },
       { type: 'list', ordered: false, items: [

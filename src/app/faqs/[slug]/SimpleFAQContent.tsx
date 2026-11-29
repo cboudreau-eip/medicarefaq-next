@@ -195,7 +195,7 @@ function renderRichSection(section: BlogSectionContent, idx: number) {
                 </p>
               )}
               <p className="text-[#374151] text-[15px] leading-relaxed">
-                {renderParagraph(section.calloutText || "", idx)}
+                {renderInline(section.calloutText || "", String(idx))}
               </p>
             </div>
           </div>

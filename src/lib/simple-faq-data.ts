@@ -6,6 +6,7 @@
 
 import type { SimpleFAQArticleData } from "@/lib/article-types";
 import { continuousGlucoseMonitorsFAQ } from "./faq-continuous-glucose-monitors";
+import { medicareForSnowbirdsFAQ } from "./faq-medicare-for-snowbirds";
 
 import { simpleFAQBatch1 } from "./simple-faq-data-batch1";
 import { simpleFAQBatch2 } from "./simple-faq-data-batch2";
@@ -21,6 +22,7 @@ import { simpleFAQBatch11 } from "./simple-faq-data-batch11";
 
 export const simpleFAQArticles: SimpleFAQArticleData[] = [
   continuousGlucoseMonitorsFAQ,
+  medicareForSnowbirdsFAQ,
   ...simpleFAQBatch1,
   ...simpleFAQBatch2,
   ...simpleFAQBatch3,
