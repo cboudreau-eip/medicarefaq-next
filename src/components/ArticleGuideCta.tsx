@@ -4,6 +4,7 @@ import GuideCta from "./GuideCta";
 
 // Existing rollout overrides plus pages registered atomically by CMS publishing.
 export const ARTICLE_GUIDE_CTAS:Record<string,{variant:"part-d"|"advantage"|"medigap"|"medicare";description:string}>={
+  "/faqs/does-medicare-cover-continuous-glucose-monitors/":{variant:"medicare",description:"Reviewing coverage for diabetes care? Enter your ZIP code to explore Medicare plan options in your area. This form compares plans; it does not order a CGM or determine device eligibility."},
   "/faqs/medicare-grocery-allowance/":{variant:"advantage",description:"Comparing Medicare Advantage options? Enter your ZIP code to explore plans in your area. Benefits and eligibility vary by plan."},
   "/faqs/switch-medicare-advantage-to-medicare-supplement/":{variant:"medigap",description:"Considering a switch to Medicare Supplement coverage? Enter your ZIP code to explore your options. Enrollment and eligibility requirements apply."},
   "/blog/90-essential-facts-about-the-90-medicare-part-b-rebate/":{variant:"medicare",description:"Reviewing your Medicare coverage options? Enter your ZIP code to explore plans in your area. This form is for plan comparisons, not rebate applications."},

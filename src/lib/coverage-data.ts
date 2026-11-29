@@ -33124,7 +33124,7 @@ export const coverageArticles: CoverageArticleData[] = [
           "Test strips: up to 100/month (non-insulin users) or 300/month (insulin users)",
           "Lancets and lancing devices",
           "Insulin pumps and pump supplies (when medically necessary)",
-          "Continuous glucose monitors (CGMs) - covered since 2023",
+          "Continuous glucose monitors (CGMs) - eligibility expanded in 2023",
           "Therapeutic shoes and inserts for diabetic foot disease"],
         whatItDoesntCover: [
           "Does not cover insulin administered by injection pen (covered by Part D)",
@@ -33216,7 +33216,7 @@ export const coverageArticles: CoverageArticleData[] = [
         { service: "Glucose monitor", part: "Part B (DME)", medicarePays: "80%", youPay: "20% after $257 deductible", notes: "1 every 5 years; must use enrolled supplier" },
         { service: "Test strips (insulin user)", part: "Part B (DME)", medicarePays: "80%", youPay: "20% after deductible", notes: "Up to 300/month" },
         { service: "Insulin pump", part: "Part B (DME)", medicarePays: "80%", youPay: "20% after deductible", notes: "Medically necessary; pump insulin also Part B" },
-        { service: "CGM (continuous glucose monitor)", part: "Part B (DME)", medicarePays: "80%", youPay: "20% after deductible", notes: "Covered since 2023" },
+        { service: "CGM (continuous glucose monitor)", part: "Part B (DME)", medicarePays: "80%", youPay: "20% after deductible", notes: "Eligibility expanded in 2023; coverage criteria apply" },
         { service: "Insulin (vials/pens)", part: "Part D", medicarePays: "Varies by plan", youPay: "$35/month cap per insulin", notes: "IRA cap; check formulary" },
         { service: "Oral diabetes meds", part: "Part D", medicarePays: "Varies by plan", youPay: "Copay/coinsurance per tier", notes: "$2,000 OOP cap (2025+)" },
         { service: "Diabetes screening", part: "Part B (Preventive)", medicarePays: "100%", youPay: "$0", notes: "Up to 2/year if at risk" },
@@ -33228,7 +33228,7 @@ export const coverageArticles: CoverageArticleData[] = [
       items: [
         {
           title: "CGM Coverage Expanded in 2023",
-          text: "CMS expanded coverage for continuous glucose monitors (CGMs) in 2023, removing the requirement that beneficiaries be insulin-dependent. All Medicare beneficiaries with diabetes who have a prescription for a CGM are now eligible.",
+          text: "Medicare expanded CGM coverage in 2023. Beneficiaries must have diabetes and be insulin-treated or have a documented history of problematic hypoglycemia, plus meet prescription, training, and visit requirements. See our [continuous glucose monitor coverage guide](/faqs/does-medicare-cover-continuous-glucose-monitors/) for eligibility, costs, and supplies.",
         },
         {
           title: "Insulin Pump Insulin is Covered under Part B",
@@ -33254,7 +33254,7 @@ export const coverageArticles: CoverageArticleData[] = [
         {
           title: "CGM Coverage Expanded (2023)",
           status: "Passed",
-          description: "CMS removed the insulin-dependency requirement for CGM coverage under Part B, making CGMs available to all Medicare beneficiaries with diabetes who have a prescription.",
+          description: "CMS expanded Part B CGM coverage to include people with diabetes who do not use insulin but have a qualifying history of problematic hypoglycemia. Other coverage requirements still apply; a prescription alone does not establish eligibility.",
         },
         {
           title: "Part D OOP Cap: $2,000 (IRA, 2025)",
@@ -33265,7 +33265,7 @@ export const coverageArticles: CoverageArticleData[] = [
     faqs: [
       {
         question: "Does Medicare Cover Continuous Glucose Monitors (CGMs)?",
-        answer: "Yes. Since 2023, Medicare Part B covers CGMs for all beneficiaries with diabetes who have a prescription - not just insulin users. You pay 20% coinsurance after the Part B deductible.",
+        answer: "Medicare Part B can cover a CGM if you have diabetes, use insulin or have a qualifying history of problematic hypoglycemia, and meet the remaining coverage requirements. With Original Medicare, you generally pay 20% of the approved amount after the Part B deductible when the supplier accepts assignment.",
       },
       {
         question: "What is the Insulin Cap under Medicare?",
@@ -35265,7 +35265,7 @@ export const coverageArticles: CoverageArticleData[] = [
       items: [
         {
           title: "CGM Coverage Expansion (2023)",
-          description: "CMS expanded coverage of continuous glucose monitors to all Medicare beneficiaries with diabetes who need insulin or are at risk of hypoglycemia.",
+          description: "Medicare CGM eligibility includes people with diabetes who use insulin or have a documented history of problematic hypoglycemia and meet the remaining requirements. See our [CGM eligibility and supplies guide](/faqs/does-medicare-cover-continuous-glucose-monitors/) for details.",
           status: "Passed",
         },
         {
