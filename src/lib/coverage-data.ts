@@ -23151,7 +23151,7 @@ export const coverageArticles: CoverageArticleData[] = [
           "Wheelchairs (manual and power) and scooters",
           "Walkers, canes, and crutches",
           "CPAP and BiPAP machines for sleep apnea",
-          "Hospital beds for home use",
+          "[Hospital beds for home use](/faqs/does-medicare-cover-hospital-beds/) when medical-necessity requirements are met",
           "Oxygen equipment and supplies",
           "Blood glucose monitors and test strips",
           "Nebulizers for respiratory conditions",
@@ -35170,7 +35170,7 @@ export const coverageArticles: CoverageArticleData[] = [
         whatItCovers: [
           "Wheelchairs and power scooters (mobility impairment required)",
           "Walkers, crutches, and canes",
-          "Hospital beds for home use",
+          "[Hospital beds for home use](/faqs/does-medicare-cover-hospital-beds/) when medical-necessity requirements are met",
           "CPAP and BiPAP machines for sleep apnea",
           "Oxygen equipment and supplies",
           "Blood glucose monitors and test strips (diabetes)",

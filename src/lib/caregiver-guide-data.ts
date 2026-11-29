@@ -50,7 +50,7 @@ export const CAREGIVER_PAGES: CaregiverPageData[] = [
 <li><strong>Home Health Care</strong> - Medicare Part A and Part B cover skilled nursing visits, physical therapy, and home health aide services for homebound beneficiaries. This can significantly reduce the caregiver's workload.</li>
 <li><strong>Hospice Care</strong> - For beneficiaries with a terminal illness, Medicare covers hospice services including respite care - short-term inpatient care that gives family caregivers a temporary break.</li>
 <li><strong>Skilled Nursing Facility (SNF) Care</strong> - After a qualifying hospital stay, Medicare Part A covers up to 100 days in a skilled nursing facility, providing professional care while the beneficiary recovers.</li>
-<li><strong>Durable Medical Equipment (DME)</strong> - Wheelchairs, walkers, hospital beds, and other equipment that make home caregiving more manageable are covered by Part B.</li>
+<li><strong>Durable Medical Equipment (DME)</strong> - Part B can cover medically necessary equipment for home use, including wheelchairs, walkers, and <a href="/faqs/does-medicare-cover-hospital-beds/">hospital beds</a>, when Medicare’s coverage requirements are met.</li>
 </ul>`,
       },
       {
