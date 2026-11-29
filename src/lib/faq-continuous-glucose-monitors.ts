@@ -19,6 +19,7 @@ export const continuousGlucoseMonitorsFAQ: SimpleFAQArticleData = {
   reviewer: "",
   readTime: "7 min",
   sections: [],
+  guideCtaAfterSectionId: "eligibility",
   richSections: [
     { type: "paragraph", content: "**Yes. Medicare Part B may cover a continuous glucose monitor (CGM) and its supplies if you have diabetes, use insulin or have a qualifying history of problematic low blood sugar, and meet the other coverage requirements.** With Original Medicare, you generally pay 20% of the Medicare-approved amount after the Part B deductible when your supplier accepts assignment. See [Medicare.gov’s CGM coverage guidance](https://www.medicare.gov/coverage/continuous-glucose-monitors)." },
     { type: "heading", level: 2, text: "Who Qualifies for a CGM Under Medicare?", id: "eligibility" },

@@ -260,6 +260,19 @@ export default function SimpleFAQContent({ article, blogSlugs }: { article: Simp
 
   // Determine if using rich sections
   const useRich = article.richSections && article.richSections.length > 0;
+  const richSections = article.richSections ?? [];
+  let guideCtaIndex = richSections.findIndex((section) => section.type === "paragraph");
+  if (article.guideCtaAfterSectionId) {
+    const sectionStart = richSections.findIndex((section) =>
+      section.type === "heading" && section.level === 2 && section.id === article.guideCtaAfterSectionId
+    );
+    if (sectionStart >= 0) {
+      const nextHeading = richSections.findIndex((section, index) =>
+        index > sectionStart && section.type === "heading" && section.level === 2
+      );
+      guideCtaIndex = (nextHeading < 0 ? richSections.length : nextHeading) - 1;
+    }
+  }
 
   // Build TOC from sections
   const toc = useRich
@@ -482,7 +495,7 @@ export default function SimpleFAQContent({ article, blogSlugs }: { article: Simp
                     return (
                       <React.Fragment key={i}>
                         {renderRichSection(section, i)}
-                        {i === article.richSections!.findIndex(s => s.type === "paragraph") && <ArticleGuideCta path={`/faqs/${article.slug}/`} />}
+                        {i === guideCtaIndex && <ArticleGuideCta path={`/faqs/${article.slug}/`} />}
                         {article.showInlineCta && i === midpoint && (
                           <InlineCardCTA pageSection={`faq_simple_${article.slug}`} />
                         )}

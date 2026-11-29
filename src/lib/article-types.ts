@@ -231,6 +231,8 @@ export interface SimpleFAQArticleData {
   sections: SimpleFAQSection[];
   /** Rich blog-style sections with tables, callouts, lists, FAQs. If present, rendered instead of sections. */
   richSections?: BlogSectionContent[];
+  /** Place the tracked guide CTA after this H2 section instead of the introduction. */
+  guideCtaAfterSectionId?: string;
   showInlineCta?: boolean;
   relatedSlugs?: string[];
 }
