@@ -35152,7 +35152,7 @@ export const coverageArticles: CoverageArticleData[] = [
           "Must be primarily medical in nature (not for comfort or convenience)",
           "Must be appropriate for home use",
           "Must be medically necessary and prescribed by a doctor",
-          "Examples: wheelchairs, walkers, hospital beds, CPAP machines, oxygen equipment, blood glucose monitors"],
+          "Examples: wheelchairs, [walkers and rollators](/faqs/does-medicare-cover-walkers/), hospital beds, CPAP machines, oxygen equipment, blood glucose monitors"],
         whatItDoesntCover: [
           "Items that are primarily for comfort (e.g., air conditioners, ordinary mattresses)",
           "Equipment used only in a medical facility",
