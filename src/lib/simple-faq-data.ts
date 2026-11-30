@@ -5,6 +5,7 @@
  */
 
 import type { SimpleFAQArticleData } from "@/lib/article-types";
+import { allergyTestingFAQ } from "./faq-allergy-testing";
 import { occupationalTherapyFAQ } from "./faq-occupational-therapy";
 import { pulmonaryRehabilitationFAQ } from "./faq-pulmonary-rehabilitation";
 import { palliativeCareFAQ } from "./faq-palliative-care";
@@ -34,6 +35,7 @@ import { simpleFAQBatch10 } from "./simple-faq-data-batch10";
 import { simpleFAQBatch11 } from "./simple-faq-data-batch11";
 
 export const simpleFAQArticles: SimpleFAQArticleData[] = [
+  allergyTestingFAQ,
   occupationalTherapyFAQ,
   pulmonaryRehabilitationFAQ,
   palliativeCareFAQ,

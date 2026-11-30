@@ -9888,6 +9888,7 @@ export const coverageArticles: CoverageArticleData[] = [
         coverageType: "partial",
         statusBadge: "Covers nebulizers and pulmonary rehab",
         paragraphs: [
+          "If your clinician recommends investigating allergic triggers, see our [allergy testing coverage guide](/faqs/does-medicare-cover-allergy-testing/). Testing and inhaler prescriptions follow separate coverage rules.",
           "While Medicare Part B does not cover prescription inhalers (that falls under Part D), it does cover related respiratory equipment and treatment. Part B covers nebulizer machines as [durable medical equipment (DME)](/faqs/will-medicare-pay-for-a-nebulizer-machine) when prescribed by your doctor. Nebulizers deliver medication as a mist that you breathe in, and they are an alternative to inhalers for some patients.",
           "Part B also covers outpatient pulmonary rehabilitation for chronic respiratory conditions, including asthma. Pulmonary rehab programs typically last 6 to 8 weeks and include exercise training, education, health management, [mental health counseling](/faqs/does-medicare-cover-mental-health), and group support. When recent tests show poor lung function, Part B covers therapy to restore lung function and improve quality of life."],
         whatItCovers: [
@@ -18362,6 +18363,7 @@ export const coverageArticles: CoverageArticleData[] = [
       paragraphs: [
       "[Medicare Part B](/original-medicare/medicare-parts/medicare-part-b/) covers medically necessary dermatology services when provided by a Medicare-participating dermatologist. This includes visits to a dermatologist for the diagnosis and treatment of skin conditions such as skin cancer, psoriasis, eczema, atopic dermatitis, rosacea, and other medical skin conditions.",
       "Medicare covers skin cancer screenings when there is a clinical reason - such as a suspicious mole, unusual growth, or lesion that may indicate cancer. Medicare Part B covers the cost of a referral to a dermatologist for further evaluation of a potentially cancerous skin growth. Skin biopsies ordered to investigate suspicious lesions are also covered under Part B.",
+      "If a clinician suspects a skin reaction is allergy-related, our [allergy testing FAQ](/faqs/does-medicare-cover-allergy-testing/) explains patch testing, medical-necessity rules, and costs.",
       "Mole removal is covered when the mole is cancerous or medically necessary to remove. Wart removal and seborrheic keratosis removal are covered if they are causing pain or continuously bleeding. Cosmetic mole removal - removing a mole for appearance reasons only - is not covered.",
     ],
       whatItCovers: [
