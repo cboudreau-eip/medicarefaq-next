@@ -33148,7 +33148,7 @@ export const coverageArticles: CoverageArticleData[] = [
           "Coverage varies by plan formulary - check your plan's drug list"],
         whatItDoesntCover: [
           "Does not cover GLP-1 drugs (e.g., Ozempic) prescribed solely for weight loss",
-          "Does not cover insulin pump supplies under Part D (those are Part B)",
+          "Part B-covered durable pump supplies are billed under Part B; disposable patch pumps may be covered under Part D, depending on the plan",
           "Does not cover brand-name drugs at the same cost as generics"],
       },
       {
@@ -33231,8 +33231,8 @@ export const coverageArticles: CoverageArticleData[] = [
           text: "Medicare expanded CGM coverage in 2023. Beneficiaries must have diabetes and be insulin-treated or have a documented history of problematic hypoglycemia, plus meet prescription, training, and visit requirements. See our [continuous glucose monitor coverage guide](/faqs/does-medicare-cover-continuous-glucose-monitors/) for eligibility, costs, and supplies.",
         },
         {
-          title: "Insulin Pump Insulin is Covered under Part B",
-          text: "If you use an insulin pump, the insulin used in the pump is covered under Part B (not Part D) as part of the DME benefit. This means the $35/month Part D cap does not apply - but Medicare pays 80% after the Part B deductible.",
+          title: "Insulin Pump Coverage Depends on the Device",
+          text: "Part B covers insulin used in a qualifying durable pump; Part D may cover insulin for disposable pumps. Each covered insulin product costs no more than $35 for a one-month supply, with no insulin deductible, under either benefit. Pump equipment and supplies have separate costs. See our [insulin pump coverage guide](/faqs/does-medicare-cover-insulin-pumps/) for eligibility, device types, and cost details.",
         },
         {
           title: "GLP-1 Agonists for Weight Loss are not Covered",
