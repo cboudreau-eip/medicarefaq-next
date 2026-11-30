@@ -1362,7 +1362,7 @@ export const coverageArticles: CoverageArticleData[] = [
         statusBadge: "Covers rehab, monitoring, and home health",
         paragraphs: [
           "Medicare Part B provides extensive outpatient coverage for heart failure management. This includes regular cardiologist visits, diagnostic tests such as [echocardiograms](/faqs/does-medicare-cover-an-echocardiogram) and EKGs, blood work (BNP levels, metabolic panels), and cardiac rehabilitation programs designed specifically for stable chronic heart failure patients.",
-          "Cardiac rehabilitation is a medically supervised program that includes exercise training, education on heart-healthy living, and counseling to reduce stress. Medicare covers 36 sessions per referral, with the option for up to 72 sessions if your doctor certifies additional sessions are medically necessary. There is no lifetime limit on cardiac rehab sessions. To qualify, you must have stable chronic heart failure (among other qualifying conditions).",
+          "[Cardiac rehabilitation](/faqs/does-medicare-cover-cardiac-rehabilitation/) combines supervised exercise, education, and counseling. Medicare covers up to 36 regular sessions over up to 36 weeks, with up to 36 additional sessions if approved by the Medicare Administrative Contractor. Stable chronic heart failure must meet specific clinical criteria; a diagnosis or new referral alone does not guarantee coverage. See our dedicated guide for eligibility, session limits, and costs.",
           "Medicare Part B also covers Remote Patient Monitoring (RPM) for heart failure patients. RPM allows your care team to track your weight, blood pressure, and symptoms from home using connected devices. Your provider bills Medicare using CPT codes 99453, 99454, and 99457. In 2026, new codes 99445 and 99470 expand RPM reimbursement options. Medicare pays 80% of the approved amount after your Part B deductible.",
           "[Home health care](/faqs/does-medicare-cover-home-health-care) is also covered under Part B for heart failure patients who are homebound and require skilled nursing or physical therapy. A doctor must certify that you are homebound and need intermittent skilled care. Home health services have no coinsurance or deductible when provided by a Medicare-certified home health agency.",
         ],
@@ -18008,7 +18008,7 @@ export const coverageArticles: CoverageArticleData[] = [
         },
         {
           title: "Cardiac Rehabilitation Coverage Rules",
-          text: "Medicare Part B covers outpatient cardiac rehabilitation programs for patients who have had a heart attack, coronary artery bypass surgery, stable angina, heart valve repair or replacement, coronary angioplasty, or a heart or heart-lung transplant. Medicare covers up to 36 sessions of cardiac rehabilitation, with the option to extend to 72 sessions if medically necessary. Each session is covered at 80% after your Part B deductible.",
+          text: "Medicare Part B covers outpatient cardiac rehabilitation for qualifying heart conditions and procedures, including eligible stable chronic heart failure. Regular programs generally allow up to 36 sessions, with additional sessions subject to approval. Your costs depend on the setting and insurance. Read our [cardiac rehabilitation coverage guide](/faqs/does-medicare-cover-cardiac-rehabilitation/) for eligibility, regular versus intensive program limits, and cost examples.",
         }],
     },
     faqs: [
