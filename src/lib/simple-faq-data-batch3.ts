@@ -183,7 +183,7 @@ export const simpleFAQBatch3: SimpleFAQArticleData[] = [  {
       },
       {
         type: 'paragraph' as const,
-        content: 'Medicare traditionally sends its handbooks and notices through the mail. If you are satisfied receiving your Medicare information and documentation to your mailbox, you can continue to do so.\n\nHowever, you can also track your claims and notices online by accessing Medicare online. You can sign up for free and create an account at [MyMedicare.gov](https://www.mymedicare.gov/). Once you have set up your account, there are three major resources you can take advantage of:',
+        content: 'Medicare traditionally sends its handbooks and notices through the mail. If you are satisfied receiving your Medicare information and documentation to your mailbox, you can continue to do so.\n\nHowever, you can also track your claims and notices online by accessing Medicare online. You can sign up for free and create an account at [Medicare.gov](https://www.medicare.gov/account/login). Once you have set up your account, there are three major resources you can take advantage of:',
       },
       {
         type: 'list' as const,
@@ -210,7 +210,7 @@ export const simpleFAQBatch3: SimpleFAQArticleData[] = [  {
       },
       {
         type: 'paragraph' as const,
-        content: 'Instead of receiving notices in the mail every three months, you can opt for a monthly email with a secure link to your Electronic Medicare Summary Notices (eMSN). The monthly eMSN makes it easier to track claims, deductibles, and costs.\n\nBecause it comes out more frequently than the paper statement, the eMSN helps you catch billing mistakes quickly and prevent fraud. To sign up, log in to your [MyMedicare.gov](https://www.mymedicare.gov/) account and update your notification preferences.',
+        content: 'Instead of receiving notices in the mail every three months, you can opt for a monthly email with a secure link to your Electronic Medicare Summary Notices (eMSN). The monthly eMSN makes it easier to track claims, deductibles, and costs.\n\nBecause it comes out more frequently than the paper statement, the eMSN helps you catch billing mistakes quickly and prevent fraud. To sign up, log in to your [Medicare.gov](https://www.medicare.gov/account/login) account and update your notification preferences.',
       },
       {
         type: 'heading' as const,

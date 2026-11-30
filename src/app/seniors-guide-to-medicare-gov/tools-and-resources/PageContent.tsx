@@ -37,11 +37,11 @@ const tools = [
   },
   {
     icon: Monitor,
-    name: "MyMedicare.gov Account",
-    url: "https://www.mymedicare.gov",
-    desc: "Create a free MyMedicare.gov account to view your Medicare claims, check your coverage, track your deductibles, and manage your Medicare information online.",
+    name: "Medicare.gov Account",
+    url: "https://www.medicare.gov/account/login",
+    desc: "Create a free Medicare.gov account to view your Medicare claims, check your coverage, track your deductibles, and manage your Medicare information online.",
     steps: [
-      "Visit mymedicare.gov and create an account",
+      "Visit Medicare.gov/account/login to log in or create an account",
       "Link your Medicare number",
       "View claims and explanation of benefits",
       "Check your Medicare Summary Notice (MSN)",
@@ -173,9 +173,9 @@ return (
               {[
                 "Always use medicare.gov (not .com or .org) to ensure you are on the official government site",
                 "The Plan Finder is updated each fall with new plan information — use it during open enrollment (Oct 15 – Dec 7)",
-                "Create a MyMedicare.gov account as soon as you enroll — it makes tracking claims much easier",
+                "Create a Medicare.gov account as soon as you enroll — it makes tracking claims much easier",
                 "SHIP counselors are free and unbiased — they are an excellent resource if you feel overwhelmed",
-                "If you find a discrepancy in your claims, report it through your MyMedicare account or by calling 1-800-MEDICARE",
+                "If you find a discrepancy in your claims, report it through your Medicare.gov account or by calling 1-800-MEDICARE",
               ].map((tip, i) => (
                 <li key={i} className="flex items-start gap-2 text-sm text-gray-700">
                   <CheckCircle2 className="text-amber-500 mt-0.5 shrink-0" size={14} />

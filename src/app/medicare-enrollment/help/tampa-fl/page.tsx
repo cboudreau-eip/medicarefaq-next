@@ -20,7 +20,7 @@ const sources = {
   timing: "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start",
   penalties: "https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties",
   shine: "https://www.floridashine.org/",
-  hillsborough: "https://www.floridashine.org/counseling-sites/hillsborough.aspx",
+  hillsborough: "https://elderaffairs.org/contact-us/",
   florida: "https://www.flsenate.gov/Laws/Statutes/2026/627.6741",
   extraHelp: "https://www.medicare.gov/basics/costs/help/drug-costs",
   applyHelp: "https://www.ssa.gov/medicare/part-d-extra-help",
@@ -29,7 +29,7 @@ const sources = {
 };
 const nav = [["help", "Who to call"], ["tampa", "Tampa coverage checks"], ["timeline", "When to start"], ["florida", "Florida rules"], ["cost-help", "Help with costs"], ["prepare", "Prepare for your call"], ["faq", "FAQs"]];
 const faqs = [
-  { q: "Where can I get help with Medicare enrollment near me in Tampa?", a: "MedicareFAQ offers phone assistance for Tampa residents comparing private Medicare coverage. Social Security handles enrollment in Original Medicare Parts A and B. Florida SHINE offers free, unbiased Medicare counseling; call its Hillsborough contact to request phone assistance." },
+  { q: "Where can I get help with Medicare enrollment near me in Tampa?", a: "MedicareFAQ offers phone assistance for Tampa residents comparing private Medicare coverage. Social Security handles enrollment in Original Medicare Parts A and B. Florida SHINE offers free, unbiased Medicare counseling; call the statewide Elder Helpline and ask for SHINE counseling in Hillsborough County." },
   { q: "Can an insurance agent enroll me in Medicare Parts A and B?", a: "Social Security handles most Part A and Part B applications; the Railroad Retirement Board handles eligible railroad beneficiaries. An agent can explain the steps and help compare private plans but does not replace the agency that determines your Medicare eligibility." },
   { q: "Does entering my ZIP code enroll me in a plan?", a: "No. The ZIP-code form starts a coverage comparison. It does not enroll you in Medicare, guarantee a particular plan, or apply for financial assistance. You must review the plan and complete the appropriate application." },
   { q: "Will a Tampa Medicare Advantage plan include my hospital?", a: "Do not assume so. Verify the exact plan, coverage year, hospital location, and each doctor with both the insurer and provider. A hospital’s participation does not establish that every physician who works there participates." },
@@ -71,7 +71,7 @@ export default function TampaEnrollmentHelpPage() {
       <div className="grid md:grid-cols-3 gap-4">
         <div className="rounded-xl border border-teal-200 bg-teal-50 p-5"><h3 className="font-bold text-lg text-[#1B2A4A] mb-2">Compare private plans</h3><p className="text-sm">MedicareFAQ’s licensed agents can help you compare available Medicare Advantage, Part D, and Medicare Supplement options and understand the application steps. Ask which insurers and plans the agent represents.</p><a href="tel:+18883358996" data-invoca-phone-number="18883358996" className="invoca-phone block mt-4 font-bold text-teal-800 underline">(888) 335-8996</a></div>
         <div className="rounded-xl border border-slate-200 p-5"><h3 className="font-bold text-lg text-[#1B2A4A] mb-2">Apply for Parts A &amp; B</h3><p className="text-sm">Social Security handles most Original Medicare applications. You may be enrolled automatically, so check your status first. Railroad beneficiaries should contact the Railroad Retirement Board.</p><p className="mt-4 text-sm"><A href={sources.signup}>Official Medicare signup instructions</A></p><a href="tel:+18007721213" className="block mt-2 font-semibold underline">SSA: 1-800-772-1213</a></div>
-        <div className="rounded-xl border border-slate-200 p-5"><h3 className="font-bold text-lg text-[#1B2A4A] mb-2">Independent counseling</h3><p className="text-sm">Florida SHINE is the state’s SHIP program. Its free, unbiased, confidential counseling is separate from MedicareFAQ. Call the Hillsborough contact and request phone assistance.</p><p className="mt-4 text-sm"><A href={sources.hillsborough}>Hillsborough SHINE contact</A></p><a href="tel:+18137403888" className="block mt-2 font-semibold underline">813-740-3888</a></div>
+        <div className="rounded-xl border border-slate-200 p-5"><h3 className="font-bold text-lg text-[#1B2A4A] mb-2">Independent counseling</h3><p className="text-sm">Florida SHINE is the state’s SHIP program. Its free, unbiased, confidential counseling is separate from MedicareFAQ. Call the statewide Elder Helpline and ask for SHINE counseling in Hillsborough County.</p><p className="mt-4 text-sm"><A href={sources.hillsborough}>Florida SHINE counseling contact</A></p><a href="tel:+18009635337" className="block mt-2 font-semibold underline">1-800-963-5337</a></div>
       </div>
       <p className="text-sm">Learn about <A href={sources.shine}>Florida SHINE</A> or the <A href="https://www.shiphelp.org/">national SHIP network</A>. For Medicare coverage questions, call <a className="underline" href="tel:+18006334227">1-800-MEDICARE (1-800-633-4227)</a>.</p>
     </Section>
