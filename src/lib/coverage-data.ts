@@ -11221,7 +11221,7 @@ export const coverageArticles: CoverageArticleData[] = [
         whatItCovers: [
           "Doctor visits to discuss menopause symptoms and HRT options",
           "Lab tests to evaluate hormone levels",
-          "Bone density screenings (osteoporosis is a risk factor with menopause)",
+          "[Bone density screenings](/faqs/does-medicare-cover-bone-density-tests/) (osteoporosis is a risk factor with menopause)",
           "Mental health services for depression related to menopause"],
         whatItDoesntCover: [
           "HRT medications - not covered under Part A or Part B",
@@ -14737,6 +14737,7 @@ export const coverageArticles: CoverageArticleData[] = [
           "[Medicare Part A](/original-medicare/medicare-parts/medicare-part-a/) covers cancer treatment during inpatient hospital stays - including surgery, inpatient chemotherapy, and radiation. Part A also covers up to 100 days in a [skilled nursing facility](/faqs/medicare-coverage-for-skilled-nursing-facilities) after a qualifying hospital stay, and hospice care at a certified facility.",
           "[Medicare Part B](/original-medicare/medicare-parts/medicare-part-b/) covers outpatient cancer services - including chemotherapy administered at a doctor's office or clinic (80% coverage after the deductible), radiation therapy, immunotherapy, and diagnostic tests. Part B also covers 100% of many preventive cancer screenings, including annual [mammograms](/faqs/medicare-coverage-for-mammograms), colonoscopies, lung cancer screenings, and prostate cancer screenings.",
           "Part B covers intravenous cancer drugs and anti-nausea medications. It also covers oral versions of IV drugs if the same drug could have been given intravenously and is taken within 48 hours of treatment.",
+          "If your oncology team suggests a research study, our [Medicare clinical trial coverage guide](/faqs/does-medicare-cover-clinical-trials/) explains what to ask about routine care costs, experimental treatment, and study billing.",
           "You can also ask your oncology team about [palliative care alongside cancer treatment](/faqs/does-medicare-cover-palliative-care/) for symptom relief and care coordination. This is different from electing hospice; each service follows its applicable Medicare coverage rules."],
         whatItCovers: [
           "Inpatient surgery, chemotherapy, and radiation (Part A)",
@@ -21386,7 +21387,7 @@ export const coverageArticles: CoverageArticleData[] = [
         coverageType: "covered",
         paragraphs: [
           "Medicare Part B covers wheelchairs and scooters as durable medical equipment (DME) when medically necessary. Your doctor must prescribe the device after a face-to-face examination, and your DME supplier must accept Medicare assignment.",
-          "To qualify, you must demonstrate that your health condition makes it notably challenging to move about your home, that daily activities cannot be performed even with a cane or walker, and that you can operate the device safely (independently or with a caregiver's help).",
+          "To qualify, you must demonstrate that your health condition makes it notably challenging to move about your home, that daily activities cannot be performed even with a cane or [walker](/faqs/does-medicare-cover-walkers/), and that you can operate the device safely (independently or with a caregiver's help).",
           "Power wheelchairs require prior authorization from Medicare before you can receive coverage. Your doctor must conduct a face-to-face exam and submit documentation proving the medical necessity and your ability to safely operate the device."],
         whatItCovers: [
           "Manual wheelchairs (2-wheel and 4-wheel)",
@@ -26104,6 +26105,7 @@ export const coverageArticles: CoverageArticleData[] = [
       coverageType: "covered",
       paragraphs: [
       "The standard [Medicare Part B](/original-medicare/medicare-parts/medicare-part-b/) premium for 2026 is $202.90 per month, an increase of $17.90 from the 2025 premium of $185.00. This premium is typically deducted directly from your Social Security check.",
+      "If a payment was missed or you received a past-due notice, see our guide to [missed Medicare Part B premium payments](/faqs/missed-medicare-part-b-premium-payment/) for steps to check your bill, contact Medicare, and address a possible coverage lapse.",
       "Part B covers outpatient services, doctor visits, preventive care, durable medical equipment, and some home health services. The 2026 annual deductible is $283 (up from $257 in 2025). If you are [new to Medicare](/medicare-enrollment/turning-65/), understanding your Part B cost is one of the first steps in planning your coverage.",
     ],
       whatItCovers: [
@@ -35467,7 +35469,7 @@ export const coverageArticles: CoverageArticleData[] = [
           "Specialist visit: typically $30–$50 in MA plans",
           "Emergency room: typically $90–$120 in MA plans",
           "Part D copays: vary by drug tier (generic, preferred brand, non-preferred, specialty)",
-          "Urgent care: typically $40–$65 in MA plans"],
+          "[Urgent care](/faqs/does-medicare-cover-urgent-care/): typically $40–$65 in MA plans"],
         whatItDoesntCover: [
           "Original Medicare does not use copays - it uses coinsurance (20%)",
           "Copays count toward the MA plan's annual out-of-pocket maximum",
