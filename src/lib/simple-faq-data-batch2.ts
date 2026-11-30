@@ -1091,296 +1091,419 @@ export const simpleFAQBatch2: SimpleFAQArticleData[] = [
     slug: 'medicare-advantage-vs-medicare-supplement',
     seo: {
       focusKeyword: "",
-      title: "Medicare Advantage vs. Medicare Supplement: Which Is Best?",
-      description: "Compare Medicare Supplement and Medicare Advantage plans for 2026, including pros, cons, and costs, to find which coverage option truly fits you.",
+      title: "Medicare Advantage vs. Medigap: Costs & Coverage",
+      description: "Compare Medicare Advantage and Medigap costs, coverage, doctors, prescriptions and switching rules. Use a practical checklist to choose your coverage.",
       canonical: 'https://www.medicarefaq.com/faqs/medicare-advantage-vs-medicare-supplement/',
       ogImage: "/images/medicarefaq-cover.jpg",
     },
-    title: "Medicare Advantage vs. Medicare Supplement: Which Is Right for You?",
-    summary: 'Medicare Supplement (Medigap) plans work alongside Original Medicare and cover most out-of-pocket costs in exchange for a higher monthly premium. Medicare Advantage (Part C) plans replace Original Medicare entirely and typically charge lower premiums but expose you to copayments, network restrictions, and an annual out-of-pocket maximum of up to $9,250 in 2026. The right choice depends on your budget, health needs, provider preferences, and how much cost predictability you want.',
+    title: "Medicare Advantage vs. Medigap: Costs, Coverage, and How to Choose",
+    summary: "Medicare Advantage delivers Medicare benefits through a private plan, usually with drug coverage. Medigap supplements Original Medicare and helps pay specified medical cost-sharing. Compare total annual costs, doctors, prescriptions and switching rights to decide which approach fits your needs.",
     category: 'Medicare Supplements',
-    dateUpdated: 'July 30, 2026',
+    dateUpdated: 'November 30, 2026',
     author: 'David Haass',
     reviewer: 'Ashlee Zareczny',
     readTime: '9 min',
     sections: [],
     richSections: [
       {
-        type: 'paragraph' as const,
-        content: '[Medicare Supplement (Medigap)](/medicare-supplement-plans/) plans and [Medicare Advantage (Part C)](/medicare-part-c/medicare-advantage-plans/) plans are the two primary ways to extend your Medicare coverage beyond what [Original Medicare](/original-medicare/) provides on its own. They are not interchangeable, and they cannot be used together. A Medigap plan works alongside Original Medicare and pays the deductibles, coinsurance, and copayments that Parts A and B leave behind. A Medicare Advantage plan replaces Original Medicare entirely, bundling your hospital and medical coverage into a single private plan that may also include prescription drugs, dental, vision, and hearing benefits.',
+        "type": "paragraph",
+        "content": "There are two different approaches to consider: [Original Medicare](/original-medicare/) with a [Medicare Supplement (Medigap) policy](/medicare-supplement-plans/), usually paired with separate drug coverage, or a [Medicare Advantage plan](/medicare-part-c/medicare-advantage-plans/), which usually includes drug coverage. With either approach, you still have Medicare and generally continue paying your Part B premium. Medigap cannot pay Medicare Advantage copayments."
       },
       {
-        type: 'heading' as const,
-        level: 2 as const,
-        text: 'The Core Difference: Supplement vs. Replacement',
-        id: 'core-difference',
+        "type": "heading",
+        "level": 2,
+        "text": "Medicare Advantage vs. Medigap at a Glance",
+        "id": "side-by-side"
       },
       {
-        type: 'paragraph' as const,
-        content: 'The fundamental distinction between these two plan types is structural. A Medicare Supplement plan is secondary insurance that pairs with Original Medicare. You keep your Parts A and B coverage, see any doctor or hospital in the country that accepts Medicare, and your Medigap policy picks up the remaining costs. A Medicare Advantage plan, by contrast, takes over from Original Medicare. The private insurer receives a fixed payment from Medicare to manage all your Part A and Part B benefits, and you receive care through the plan\'s provider network under its cost-sharing rules.',
-      },
-      {
-        type: 'paragraph' as const,
-        content: 'This structural difference drives every downstream distinction between the two plan types, including provider access, cost predictability, geographic flexibility, and the availability of extra benefits. Understanding this single concept makes the rest of the comparison straightforward.',
-      },
-      {
-        type: 'heading' as const,
-        level: 2 as const,
-        text: 'Medicare Advantage vs. Medicare Supplement: Pros and Cons',
-        id: 'pros-and-cons',
-      },
-      {
-        type: 'heading' as const,
-        level: 3 as const,
-        text: 'Medicare Advantage Pros',
-        id: 'ma-pros',
-      },
-      {
-        type: 'paragraph' as const,
-        content: 'Medicare Advantage plans frequently charge $0 monthly premiums beyond the standard Part B premium, making them attractive to beneficiaries on a fixed income. Most plans bundle prescription drug coverage (Part D) into the plan, eliminating the need for a separate drug plan. Many plans also include routine dental, vision, and hearing benefits, fitness memberships, over-the-counter allowances, and meal delivery after hospital stays. The [KFF analysis of CMS enrollment data](https://www.kff.org/medicare/medicare-advantage-in-2026-enrollment-update-and-key-trends/) reports that 55% of eligible Medicare beneficiaries are enrolled in Medicare Advantage in 2026.',
-      },
-      {
-        type: 'heading' as const,
-        level: 3 as const,
-        text: 'Medicare Advantage Cons',
-        id: 'ma-cons',
-      },
-      {
-        type: 'paragraph' as const,
-        content: 'The trade-off for lower premiums is higher and less predictable cost-sharing when you actually use care. In 2026, the in-network maximum out-of-pocket (MOOP) limit for Medicare Advantage plans can reach [$9,250, and the combined in-network and out-of-network limit can reach $13,900](https://www.cms.gov/medicare/payment/medicare-advantage-rates-statistics). You will pay copayments for doctor visits, coinsurance for procedures, and daily copays for hospital stays that can range from $200 to $400 or more per day. Most plans require you to use an in-network provider for non-emergency care, and HMO plans typically require a referral from your primary care physician before seeing a specialist. Coverage is also limited to the plan\'s service area, which can be a problem if you travel frequently or split time between states.',
-      },
-      {
-        type: 'heading' as const,
-        level: 3 as const,
-        text: 'Medicare Supplement (Medigap) Pros',
-        id: 'medigap-pros',
-      },
-      {
-        type: 'paragraph' as const,
-        content: '[Medicare Supplement plans](/medicare-supplement-plans/) offer the most predictable cost structure available in Medicare. With [Plan G](/medicare-supplement-plans/plan-g), the most popular Medigap plan in 2026, your only out-of-pocket cost for Medicare-covered services is the annual Part B deductible of $283. After that, Plan G covers 100% of Medicare-approved costs for the remainder of the year, including the Part A deductible ($1,736 per benefit period in 2026), hospital coinsurance, skilled nursing facility coinsurance, and the 20% Part B coinsurance. You can see any doctor or hospital anywhere in the United States that accepts Original Medicare with no network restrictions, no referrals, and no prior authorization requirements. Plans C, D, F, G, M, and N also include coverage for foreign travel emergencies.',
-      },
-      {
-        type: 'heading' as const,
-        level: 3 as const,
-        text: 'Medicare Supplement (Medigap) Cons',
-        id: 'medigap-cons',
-      },
-      {
-        type: 'paragraph' as const,
-        content: 'Medigap plans carry higher monthly premiums than Medicare Advantage, typically ranging from $80 to $300 or more depending on your age, location, gender, and the carrier\'s rating method. You must purchase a separate [Medicare Part D plan](/original-medicare/medicare-parts/medicare-part-d/) for prescription drug coverage, and Medigap does not include dental, vision, or hearing benefits, so those require additional standalone policies. There are 12 standardized plan letters to choose from, which can feel overwhelming without guidance. Most importantly, if you do not enroll during your one-time [Medigap Open Enrollment Period](/medicare-supplement-plans/medigap-eligibility/), carriers in most states can use medical underwriting to evaluate future applications, potentially charging more or denying coverage based on pre-existing conditions.',
-      },
-      {
-        type: 'heading' as const,
-        level: 3 as const,
-        text: 'Side-by-Side Comparison',
-        id: 'side-by-side',
-      },
-      {
-        type: 'table' as const,
-        headers: ['Feature', 'Medicare Advantage', 'Medicare Supplement (Medigap)'],
-        rows: [
-          ['Relationship to Original Medicare', 'Replaces Parts A and B', 'Works alongside Parts A and B'],
-          ['Monthly premium (beyond Part B)', '$0 to $100+ (varies by plan)', '$80 to $300+ (varies by age and carrier)'],
-          ['Annual out-of-pocket maximum', 'Up to $9,250 in-network (2026)', 'Effectively $283 with Plan G (Part B deductible only)'],
-          ['Provider choice', 'Network-based (HMO or PPO)', 'Any Medicare-accepting provider nationwide'],
-          ['Referrals required', 'Usually yes (HMO), no (PPO)', 'No'],
-          ['Prescription drug coverage', 'Usually included', 'Requires separate Part D plan'],
-          ['Dental, vision, hearing', 'Often included', 'Not included (separate coverage needed)'],
-          ['Geographic coverage', 'Limited to plan service area', 'Nationwide within the U.S.'],
-          ['Foreign travel emergency', 'Rarely covered', 'Covered on most plans (C, D, F, G, M, N)'],
-          ['Best for', 'Budget-conscious beneficiaries comfortable with networks', 'Beneficiaries who want cost predictability and provider freedom'],
+        "type": "table",
+        "headers": [
+          "What to compare",
+          "Medicare Advantage",
+          "Original Medicare with Medigap"
         ],
+        "rows": [
+          [
+            "How coverage works",
+            "A private plan provides your Part A and Part B benefits; you still have Medicare",
+            "Original Medicare pays first; Medigap pays specified remaining costs"
+          ],
+          [
+            "Monthly premiums",
+            "Part B plus any plan premium; some plans have a $0 plan premium",
+            "Part B plus Medigap and any separate Part D premium"
+          ],
+          [
+            "Medical spending protection",
+            "Annual limit for covered Part A and Part B cost-sharing; check the individual plan",
+            "Benefits depend on the Medigap plan letter; Plan G does not have an overall healthcare spending cap"
+          ],
+          [
+            "Doctors and hospitals",
+            "HMO/PPO network and out-of-network rules vary",
+            "Generally any provider accepting Original Medicare; Medicare SELECT policies have network restrictions"
+          ],
+          [
+            "Referrals and approvals",
+            "Referrals or prior authorization may be required",
+            "Original Medicare generally does not require referrals or prior authorization; exceptions apply"
+          ],
+          [
+            "Prescriptions",
+            "Most plans include Part D; check your drugs and pharmacy",
+            "Modern Medigap policies do not include Part D; consider separate drug coverage"
+          ],
+          [
+            "Dental, vision and hearing",
+            "May include extra benefits with limits and provider rules",
+            "Generally not covered by Medigap"
+          ],
+          [
+            "Travel",
+            "Emergency and urgently needed care are covered; routine out-of-area care depends on plan rules",
+            "Original Medicare provider access nationwide; some Medigap plans cover limited foreign travel emergencies"
+          ],
+          [
+            "Changing coverage later",
+            "Enrollment periods apply",
+            "Applying for Medigap may involve underwriting unless a protection applies"
+          ]
+        ]
       },
       {
-        type: 'heading' as const,
-        level: 2 as const,
-        text: 'Real-World Cost Comparison: A Year With Significant Medical Needs',
-        id: 'cost-scenario',
+        "type": "paragraph",
+        "content": "Use the [official Medicare coverage comparison](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage) to check the basic differences, then review the actual policy and Evidence of Coverage before choosing."
       },
       {
-        type: 'paragraph' as const,
-        content: 'Abstract comparisons only go so far. Consider a realistic scenario: a 70-year-old Medicare beneficiary who has a 5-day hospital stay, four specialist visits, one outpatient surgical procedure, and routine primary care visits during a single calendar year. Under Medicare Advantage (using a typical HMO plan in 2026), this beneficiary might pay a $350 per-day hospital copay for 5 days ($1,750), $40 per specialist visit ($160), 20% coinsurance on a $5,000 outpatient procedure ($1,000), plus various primary care copays totaling approximately $120. The total out-of-pocket cost for the year would be roughly $3,030, on top of the $0 plan premium.',
+        "type": "heading",
+        "level": 2,
+        "text": "The Core Difference: How You Receive Your Medicare Benefits",
+        "id": "core-difference"
       },
       {
-        type: 'paragraph' as const,
-        content: 'Under Medicare Supplement Plan G with a monthly premium of $150, the same beneficiary would pay the $283 Part B deductible and nothing else for all Medicare-covered services. The total annual cost would be $1,800 in premiums plus $283, totaling $2,083. In this scenario, the Medigap enrollee pays approximately $950 less than the Medicare Advantage enrollee despite the higher monthly premium. In a healthy year with minimal care, the Medicare Advantage enrollee would pay less because they avoid the $1,800 in annual Medigap premiums. The crossover point, where Medigap becomes cheaper, typically occurs once annual medical expenses generate more than about $1,500 to $2,000 in Medicare Advantage copays and coinsurance.',
+        "type": "paragraph",
+        "content": "Medicare Advantage is another way to receive Medicare benefits through a private insurer. It does not mean you stop having Medicare. Medigap is supplemental insurance for Original Medicare: it pays only the benefits specified by the policy. Neither option is automatically best for everyone. Your doctors, prescriptions, budget and enrollment rights matter more than a headline premium."
       },
       {
-        type: 'heading' as const,
-        level: 2 as const,
-        text: 'Cost Comparison Table: Medicare Advantage vs. Plan G in 2026',
-        id: 'cost-table',
+        "type": "heading",
+        "level": 2,
+        "text": "Medicare Advantage and Medigap: Pros and Trade-offs",
+        "id": "pros-and-cons"
       },
       {
-        type: 'table' as const,
-        headers: ['Cost Factor', 'Medicare Advantage (Typical HMO)', 'Medicare Supplement Plan G'],
-        rows: [
-          ['Monthly premium', '$0 to $100+ (varies by plan and location)', '$80 to $300+ (varies by age, location, and carrier)'],
-          ['Part B deductible ($283 in 2026)', 'Varies by plan', 'You pay this once per year'],
-          ['Part A hospital deductible ($1,736)', 'Replaced by plan copays', 'Covered by Plan G'],
-          ['Doctor visit copay', '$0 to $50 per visit (in-network)', '$0 after Part B deductible'],
-          ['Specialist visit copay', '$20 to $75 per visit (in-network)', '$0 after Part B deductible'],
-          ['Inpatient hospital stay', '$200 to $400+ per day (in-network)', '$0 (fully covered)'],
-          ['Outpatient surgery', '20% coinsurance typical', '$0 after Part B deductible'],
-          ['Annual out-of-pocket maximum', 'Up to $9,250 in-network', '$283 (Part B deductible only)'],
-          ['Prescription drugs', 'Usually included in plan', 'Requires separate Part D plan ($0 to $100+/month)'],
+        "type": "heading",
+        "level": 3,
+        "text": "Medicare Advantage Advantages",
+        "id": "ma-pros"
+      },
+      {
+        "type": "paragraph",
+        "content": "A lower additional premium and bundled drug coverage may simplify budgeting and administration. Extra benefits can be useful, but compare allowances, exclusions and participating providers. A $0 plan premium does not mean free healthcare: Part B premiums and plan cost-sharing may still apply."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Medicare Advantage Trade-offs",
+        "id": "ma-cons"
+      },
+      {
+        "type": "paragraph",
+        "content": "Check each doctor, hospital, prescription and pharmacy against the specific plan. HMOs generally restrict non-emergency care to a network, while PPOs may cover out-of-network care at a higher cost. Prior authorization and referrals can apply. The medical out-of-pocket limit does not include premiums, Part D drug spending or services the plan does not cover."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Medigap Advantages",
+        "id": "medigap-pros"
+      },
+      {
+        "type": "paragraph",
+        "content": "Medigap can make covered medical cost-sharing more predictable and supports access to providers accepting Original Medicare nationwide. Standard [Plan G](/medicare-supplement-plans/plan-g/) covers many cost-sharing categories, but not the Part B deductible. [Compare the benefits of each plan letter](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits); high-deductible Plan G has a separate deductible and should not be treated as standard Plan G."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Medigap Trade-offs",
+        "id": "medigap-cons"
+      },
+      {
+        "type": "paragraph",
+        "content": "You pay a separate premium that can rise over time. Medigap generally does not cover routine dental, vision, hearing aids or long-term custodial care. Policies sold after 2005 do not include prescription drug coverage. Consider a separate [Part D plan](/original-medicare/medicare-parts/medicare-part-d/) unless you have other creditable drug coverage."
+      },
+      {
+        "type": "paragraph",
+        "content": "There are 10 standardized lettered plans in most states; Massachusetts, Minnesota and Wisconsin standardize policies differently. Not every plan is available to every applicant. Outside protected enrollment opportunities, you may face underwriting or be unable to buy a policy. See [Medigap basics](https://www.medicare.gov/health-drug-plans/medigap/basics) and [what Medigap covers](https://www.medicare.gov/health-drug-plans/medigap/basics/coverage)."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Illustrative Cost Comparison: Low-Use and High-Use Years",
+        "id": "cost-scenario"
+      },
+      {
+        "type": "paragraph",
+        "content": "These hypothetical 2026 examples explain the calculation; they are not quotes, averages or predictions. Assume premium-free Part A, the standard Part B premium, a $0 Medicare Advantage plan premium with drug coverage, and standard Plan G at $150 per month plus a separate Part D plan at $20 per month. Assume $100 in annual prescription cost-sharing under either option and no uncovered services. Actual drug costs can differ substantially."
+      },
+      {
+        "type": "paragraph",
+        "content": "In the low-use example, assume $100 in Medicare Advantage medical copays or $150 toward the Original Medicare Part B deductible. In the high-use example, assume Advantage medical cost-sharing of $3,030: five hospital days at $350 ($1,750), four specialist visits at $40 ($160), surgery coinsurance of $1,000, and other copays of $120. Assume the same care is Medicare-covered and within standard Plan G benefits, with the full $283 Part B deductible payable. These copays are invented inputs, not a typical plan schedule."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Annual Cost Examples Including Premiums",
+        "id": "cost-table"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Annual expense (2026 assumptions)",
+          "Advantage: low use",
+          "Plan G + Part D: low use",
+          "Advantage: high use",
+          "Plan G + Part D: high use"
         ],
+        "rows": [
+          [
+            "Part B premium ($202.90 × 12)",
+            "$2,434.80",
+            "$2,434.80",
+            "$2,434.80",
+            "$2,434.80"
+          ],
+          [
+            "Advantage or Medigap premium",
+            "$0",
+            "$1,800",
+            "$0",
+            "$1,800"
+          ],
+          [
+            "Separate Part D premium",
+            "$0 (included)",
+            "$240",
+            "$0 (included)",
+            "$240"
+          ],
+          [
+            "Medical cost-sharing",
+            "$100",
+            "$150",
+            "$3,030",
+            "$283"
+          ],
+          [
+            "Prescription cost-sharing",
+            "$100",
+            "$100",
+            "$100",
+            "$100"
+          ],
+          [
+            "Illustrative annual total",
+            "$2,634.80",
+            "$4,724.80",
+            "$5,564.80",
+            "$4,857.80"
+          ]
+        ]
       },
       {
-        type: 'paragraph' as const,
-        content: 'Source: 2026 Medicare costs are set by the [Centers for Medicare & Medicaid Services (CMS)](https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles). The Part B premium is $202.90 per month, the Part B deductible is $283, and the Part A inpatient deductible is $1,736 per benefit period. Both Medicare Advantage and Medigap enrollees pay the Part B premium.',
+        "type": "paragraph",
+        "content": "Under these assumptions, Advantage costs $2,090 less in the low-use year and Plan G plus Part D costs $707 less in the high-use year. Changing premiums, prescriptions, medical services or provider access changes the result. There is no universal break-even point. Add any income-related surcharges, premium Part A, penalties and uncovered services to your own calculation; account for assistance or premium reductions if applicable."
       },
       {
-        type: 'heading' as const,
-        level: 2 as const,
-        text: 'How to Choose Between Medicare Advantage and Medicare Supplement',
-        id: 'how-to-choose',
+        "type": "paragraph",
+        "content": "The [CMS 2026 premium and deductible fact sheet](https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles) confirms the $202.90 standard monthly Part B premium and $283 Part B deductible used here. These are 2026 examples, not 2027 quotes. For the coverage year you are shopping for, verify current Medicare amounts and local plan documents."
       },
       {
-        type: 'heading' as const,
-        level: 3 as const,
-        text: 'Evaluate Your Cost Tolerance',
-        id: 'cost-tolerance',
+        "type": "callout",
+        "calloutType": "info",
+        "calloutTitle": "A deductible is not your total healthcare budget",
+        "calloutText": "Standard Plan G does not turn the Part B deductible into a cap on all healthcare spending. Premiums, drugs, uncovered care, foreign travel limits and services beyond benefit limits can still create expenses. Compare the complete annual budget for both options."
       },
       {
-        type: 'paragraph' as const,
-        content: 'If you want to know exactly what your healthcare will cost each month and each year, a Medicare Supplement plan provides that certainty. With Plan G, your maximum annual exposure is the $283 Part B deductible plus your monthly premium. If you are comfortable with variable costs and prefer to pay less in months when you do not use care, Medicare Advantage spreads costs across copayments and coinsurance that fluctuate with your utilization.',
+        "type": "heading",
+        "level": 2,
+        "text": "How to Choose: A Practical Checklist",
+        "id": "how-to-choose"
       },
       {
-        type: 'heading' as const,
-        level: 3 as const,
-        text: 'Consider Your Provider Preferences',
-        id: 'provider-preferences',
+        "type": "heading",
+        "level": 3,
+        "text": "Compare Your Budget",
+        "id": "cost-tolerance"
       },
       {
-        type: 'paragraph' as const,
-        content: 'Medicare Supplement plans allow you to see any doctor, specialist, or hospital in the United States that accepts Original Medicare, with no network restrictions and no referral requirements. Medicare Advantage plans typically require you to use in-network providers for non-emergency care. If you have established relationships with specific specialists, or if you live in a rural area with limited provider networks, Medigap offers significantly more flexibility.',
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "Write down monthly premiums you can afford throughout the year, including Part B and drug coverage.",
+          "Estimate a low-use year and a year with significant care using actual plan copays and premiums.",
+          "Check the Advantage medical out-of-pocket limit separately from prescription spending and uncovered services."
+        ]
       },
       {
-        type: 'heading' as const,
-        level: 3 as const,
-        text: 'Factor in Travel and Lifestyle',
-        id: 'travel-lifestyle',
+        "type": "heading",
+        "level": 3,
+        "text": "Check Doctors and Prescriptions",
+        "id": "provider-preferences"
       },
       {
-        type: 'paragraph' as const,
-        content: 'Medicare Supplement plans provide coverage anywhere in the U.S. and include foreign travel emergency coverage on most plan letters. Medicare Advantage plans generally limit routine coverage to the plan\'s service area and only cover emergencies outside that area. If you travel frequently, split time between states, or spend winters in a different region, a Medigap plan eliminates geographic coverage concerns entirely.',
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "Confirm your doctors and hospitals accept the exact coverage, not just the insurer name.",
+          "Review each medication, dosage, formulary restriction and preferred pharmacy.",
+          "Ask about referrals and prior authorization for care you already expect to need."
+        ]
       },
       {
-        type: 'heading' as const,
-        level: 3 as const,
-        text: 'Assess Your Need for Extra Benefits',
-        id: 'extra-benefits',
+        "type": "heading",
+        "level": 3,
+        "text": "Plan for Travel",
+        "id": "travel-lifestyle"
       },
       {
-        type: 'paragraph' as const,
-        content: 'Many Medicare Advantage plans include routine dental, vision, and hearing coverage, fitness memberships, and over-the-counter allowances at no additional premium. Medicare Supplement plans do not include these benefits, so you would need to purchase separate standalone dental, vision, and hearing policies. If bundled extra benefits are important to you and you are comfortable with the network and cost-sharing trade-offs, Medicare Advantage delivers more services under one plan.',
+        "type": "paragraph",
+        "content": "If you split time between states, verify routine care in both places. A PPO may provide out-of-network benefits, but costs and provider participation vary. Some Medigap policies cover foreign travel emergencies subject to deductibles, coinsurance and limits; neither approach guarantees comprehensive international coverage."
       },
       {
-        type: 'callout' as const,
-        calloutType: 'info' as const,
-        calloutTitle: 'Our Recommendation',
-        calloutText: 'For beneficiaries who prioritize cost predictability, provider freedom, and long-term coverage stability, our recommendation is Medicare Supplement Plan G. It provides the most comprehensive gap coverage available in 2026 with a maximum annual out-of-pocket exposure of just $283. However, budget constraints are real, and Medicare Advantage can be a reasonable choice for healthy beneficiaries who are comfortable with network-based care and variable cost-sharing. A licensed Medicare agent can help you compare specific plans available in your area at no cost to you.',
+        "type": "heading",
+        "level": 3,
+        "text": "Assess Extra Benefits and Future Eligibility",
+        "id": "extra-benefits"
       },
       {
-        type: 'heading' as const,
-        level: 2 as const,
-        text: 'Can You Switch Between Medicare Advantage and Medicare Supplement?',
-        id: 'switching',
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "Check dental, vision and hearing allowances, exclusions and provider lists rather than counting benefits alone.",
+          "Confirm whether you can buy Medigap now without underwriting and what rights would apply if you switch later.",
+          "For chronic conditions, compare actual specialists, drugs and expected services; neither plan type wins for every person."
+        ]
       },
       {
-        type: 'heading' as const,
-        level: 3 as const,
-        text: 'Switching from Medicare Advantage to Medigap',
-        id: 'switch-ma-to-medigap',
+        "type": "heading",
+        "level": 2,
+        "text": "Can You Switch Between Medicare Advantage and Medigap?",
+        "id": "switching"
       },
       {
-        type: 'paragraph' as const,
-        content: 'Switching from a Medicare Advantage plan to a Medicare Supplement plan is possible but comes with a significant caveat. Outside of your initial [Medigap Open Enrollment Period](/medicare-supplement-plans/medigap-eligibility/), insurance carriers in most states can use medical underwriting to evaluate your application. This means a pre-existing health condition could result in a higher premium, a waiting period for coverage of that condition, or a denial of coverage entirely. A few states, including California, Connecticut, Maine, Massachusetts, Missouri, New York, and Oregon, offer additional guaranteed-issue rights that make switching easier.',
+        "type": "heading",
+        "level": 3,
+        "text": "Switching from Medicare Advantage to Medigap",
+        "id": "switch-ma-to-medigap"
       },
       {
-        type: 'callout' as const,
-        calloutType: 'warning' as const,
-        calloutTitle: 'Your Medigap Open Enrollment Period Is a One-Time Window',
-        calloutText: 'Your Medigap Open Enrollment Period begins the month you turn 65 and are enrolled in Medicare Part B. It lasts exactly six months. During this window, you have a federally guaranteed right to purchase any Medigap plan sold in your state at the standard rate, regardless of your health history. No insurance company can deny you, charge you more, or impose a waiting period for pre-existing conditions. Once this window closes, it does not reopen, and future Medigap applications in most states are subject to medical underwriting.',
+        "type": "paragraph",
+        "content": "There are two separate steps: an opportunity to leave Medicare Advantage and eligibility to buy Medigap. You generally leave Advantage during an applicable enrollment period, not at any time. Check [Medicare enrollment periods](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan) and [your Medigap buying rights](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/when). Coordinate the end of Advantage, start of Original Medicare, Medigap effective date and any Part D coverage. Confirm Medigap acceptance before arranging a change that depends on it."
       },
       {
-        type: 'heading' as const,
-        level: 3 as const,
-        text: 'Switching from Medigap to Medicare Advantage',
-        id: 'switch-medigap-to-ma',
+        "type": "callout",
+        "calloutType": "warning",
+        "calloutTitle": "Medigap enrollment and protections are separate from annual Medicare enrollment",
+        "calloutText": "The federal six-month Medigap Open Enrollment Period starts the first month you are 65 or older and enrolled in Part B. If you delay Part B until after 65, this window begins with Part B. Insurers cannot reject you or charge more because of health during this window, but a pre-existing-condition waiting period can apply in some circumstances. Annual Medicare enrollment does not create a new Medigap open enrollment window."
       },
       {
-        type: 'paragraph' as const,
-        content: 'Switching from a Medicare Supplement plan to a Medicare Advantage plan is straightforward. You can enroll in a Medicare Advantage plan during the [Annual Enrollment Period](/medicare-enrollment/turning-65/) (October 15 through December 7 each year) or, if you are within your first 12 months of Medicare Advantage enrollment, during the Medicare Advantage Open Enrollment Period (January 1 through March 31). Medicare Advantage plans cannot deny you based on health status. However, be aware that if you later want to switch back to Medigap, you may face underwriting at that point.',
+        "type": "paragraph",
+        "content": "Outside that window, guaranteed-issue protections, trial rights or state rules may apply. For example, certain people trying Advantage for the first time have a limited right to return to Medigap; eligibility, policy choices and deadlines depend on the situation. State rights can differ for first-time buyers versus people switching existing Medigap policies. Check [Medicare's buying guidance](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy) and your state insurance department instead of assuming a birthday rule guarantees an Advantage-to-Medigap switch."
       },
       {
-        type: 'heading' as const,
-        level: 3 as const,
-        text: 'Enrollment Window Summary',
-        id: 'enrollment-windows',
+        "type": "heading",
+        "level": 3,
+        "text": "Switching from Medigap to Medicare Advantage",
+        "id": "switch-medigap-to-ma"
       },
       {
-        type: 'table' as const,
-        headers: ['Switching Direction', 'When You Can Switch', 'Health Questions?'],
-        rows: [
-          ['Medicare Advantage to Medigap', 'Anytime (but subject to underwriting outside OEP)', 'Yes, in most states after initial OEP'],
-          ['Medigap to Medicare Advantage', 'Annual Enrollment Period (Oct 15 - Dec 7)', 'No, guaranteed acceptance'],
-          ['First enrolling in Medigap', 'Medigap OEP (6 months starting at age 65 + Part B)', 'No, guaranteed issue'],
-          ['First enrolling in Medicare Advantage', 'Initial Enrollment Period (around 65th birthday)', 'No, guaranteed acceptance'],
+        "type": "paragraph",
+        "content": "You can move from Original Medicare to Medicare Advantage during an applicable initial, annual or special enrollment period if eligible. The October 15–December 7 annual period generally provides January 1 coverage. The January 1–March 31 Medicare Advantage Open Enrollment Period is for people already enrolled in Advantage; it does not let someone with Original Medicare join Advantage. Before dropping Medigap, understand whether you could obtain it again later."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Enrollment Window Summary",
+        "id": "enrollment-windows"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Situation",
+          "Enrollment opportunity",
+          "What to verify"
         ],
+        "rows": [
+          [
+            "Original Medicare to Advantage",
+            "Applicable initial period, October 15–December 7, or qualifying special period",
+            "Parts A and B, plan eligibility, service area and effective date"
+          ],
+          [
+            "Advantage to Original Medicare",
+            "October 15–December 7; January 1–March 31 for current Advantage members; or qualifying special period",
+            "Separate Medigap acceptance/protections and Part D coverage"
+          ],
+          [
+            "Buying Medigap at 65 or later",
+            "Six months beginning when you are both 65 or older and enrolled in Part B",
+            "Available policies and any applicable waiting-period rules"
+          ],
+          [
+            "Buying Medigap later",
+            "Application may be possible, but acceptance is not assured",
+            "Guaranteed-issue/trial rights, state protections, underwriting and deadlines"
+          ]
+        ]
       },
       {
-        type: 'heading' as const,
-        level: 2 as const,
-        text: 'Key Takeaways',
-        id: 'key-takeaways',
+        "type": "paragraph",
+        "content": "See [Medicare's enrollment dates and effective-date rules](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan). Buying a Medigap policy and disenrolling from an Advantage plan are not interchangeable actions."
       },
       {
-        type: 'list' as const,
-        ordered: false,
-        items: [
-          'Medicare Supplement (Medigap) plans work alongside Original Medicare and pay the deductibles, coinsurance, and copayments that Parts A and B leave behind, while Medicare Advantage (Part C) plans replace Original Medicare entirely with a private plan that manages all your benefits.',
-          'Medicare Supplement Plan G, the most popular Medigap plan in 2026, limits your annual out-of-pocket costs for Medicare-covered services to the $283 Part B deductible, while Medicare Advantage plans can expose you to up to $9,250 in in-network out-of-pocket costs per year.',
-          'Medicare Supplement plans allow you to see any doctor or hospital in the United States that accepts Original Medicare with no network restrictions, no referrals, and no prior authorization, while Medicare Advantage plans require you to use in-network providers for non-emergency care.',
-          'A beneficiary with a 5-day hospital stay and multiple specialist visits in 2026 would pay approximately $2,083 total with Plan G (premiums plus deductible) compared to approximately $3,030 or more with a typical Medicare Advantage HMO plan.',
-          'Your Medigap Open Enrollment Period is a one-time, six-month window starting when you turn 65 and enroll in Part B, and it is the only time you are guaranteed the right to purchase any Medigap plan regardless of health status.',
-          'Switching from Medicare Advantage to Medigap after your Open Enrollment Period requires medical underwriting in most states, meaning a pre-existing condition could result in denial or higher premiums.',
-        ],
+        "type": "heading",
+        "level": 2,
+        "text": "Key Takeaways",
+        "id": "key-takeaways"
       },
       {
-        type: 'faq' as const,
-        faqs: [
-          {
-            question: 'Is Medicare Supplement the same as Medicare Advantage?',
-            answer: 'No. Medicare Supplement (Medigap) and Medicare Advantage are two fundamentally different types of coverage. Medigap works alongside Original Medicare and pays the out-of-pocket costs that Parts A and B leave behind. Medicare Advantage replaces Original Medicare entirely with a private plan. They cannot be used together.',
-          },
-          {
-            question: 'Can I have both Medicare Advantage and a Medicare Supplement plan?',
-            answer: 'No. Federal law prohibits using a Medigap plan alongside a Medicare Advantage plan. Medigap is designed to work only with Original Medicare. If you enroll in Medicare Advantage, your Medigap policy cannot pay any claims related to your Medicare Advantage coverage.',
-          },
-          {
-            question: 'Which Medicare plan has the lowest out-of-pocket costs?',
-            answer: 'Medicare Supplement Plan G typically produces the lowest total out-of-pocket costs for beneficiaries who use healthcare services beyond routine visits. After paying the $283 Part B deductible in 2026, Plan G covers 100% of Medicare-approved costs for the rest of the year. Medicare Advantage plans have lower monthly premiums but can result in up to $9,250 in annual out-of-pocket costs when care is needed.',
-          },
-          {
-            question: 'What is the most popular Medicare Supplement plan in 2026?',
-            answer: 'Medicare Supplement Plan G is the most popular plan for new enrollees in 2026. It covers everything that Plan F covers except the annual Part B deductible ($283 in 2026). Plan F is no longer available to anyone who became newly eligible for Medicare on or after January 1, 2020.',
-          },
-          {
-            question: 'Does Medicare Advantage cover out-of-state care?',
-            answer: 'Medicare Advantage plans generally cover only emergency and urgently needed care outside the plan\'s service area. Routine and non-emergency care outside the network is typically not covered. Medicare Supplement plans, by contrast, cover you at any Medicare-accepting provider anywhere in the United States with no geographic restrictions.',
-          },
-          {
-            question: 'How much does Medicare Supplement Plan G cost per month in 2026?',
-            answer: 'Medicare Supplement Plan G premiums in 2026 typically range from $80 to $300 or more per month depending on your age, gender, zip code, tobacco use, and the insurance carrier\'s rating method. This premium is paid in addition to the standard Medicare Part B premium of $202.90 per month.',
-          },
-          {
-            question: 'When is the best time to enroll in a Medicare Supplement plan?',
-            answer: 'The best time to enroll in a Medicare Supplement plan is during your Medigap Open Enrollment Period, which is the six-month window that begins the month you turn 65 and are enrolled in Medicare Part B. During this period, you have a guaranteed right to buy any Medigap plan at the standard rate regardless of health history. After this window closes, insurers in most states can use medical underwriting.',
-          },
-        ],
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "Compare Original Medicare plus Medigap and drug coverage with the specific Advantage plan available to you.",
+          "Use a complete annual budget, not a premium or deductible alone.",
+          "Verify doctors, drugs, travel needs and benefit restrictions before choosing.",
+          "Check switching dates and Medigap protections separately before changing coverage."
+        ]
       },
+      {
+        "type": "faq",
+        "faqs": [
+          {
+            "question": "Is Medicare Supplement the same as Medicare Advantage?",
+            "answer": "No. Medigap supplements Original Medicare. Medicare Advantage is a private-plan way to receive Medicare benefits. You still have Medicare with Advantage, but Medigap cannot pay its copays or deductibles."
+          },
+          {
+            "question": "Which option costs less overall?",
+            "answer": "It depends on actual premiums, prescriptions, covered services and cost-sharing. Compare both a low-use and high-use year. A lower monthly premium does not guarantee a lower annual total, and Plan G is not a cap on all healthcare expenses."
+          },
+          {
+            "question": "Can I switch from Medicare Advantage to Medigap anytime?",
+            "answer": "No. Leaving Advantage requires an applicable enrollment opportunity. Buying Medigap is a separate step and may require underwriting unless an open enrollment, guaranteed-issue, trial or state protection applies. Confirm acceptance and align effective dates before switching."
+          },
+          {
+            "question": "Does Medicare Advantage cover out-of-state care?",
+            "answer": "Emergency and urgently needed care are covered, but routine out-of-area care depends on the plan. PPOs may offer out-of-network benefits at higher cost; check the Evidence of Coverage and provider participation."
+          },
+          {
+            "question": "Does Medigap include prescriptions?",
+            "answer": "Medigap policies sold after 2005 do not include prescription drug coverage. Consider a separate Part D plan unless you have other creditable drug coverage. Check coverage before dropping an Advantage plan that includes drugs."
+          },
+          {
+            "question": "When does my Medigap Open Enrollment Period begin if I work past 65?",
+            "answer": "The federal six-month period begins the first month you are both 65 or older and enrolled in Part B. If you delay Part B, it begins when Part B starts. It does not repeat every fall. Other protections may apply outside that period."
+          }
+        ]
+      }
     ],
     showInlineCta: true,
     relatedSlugs: ["the-essentials-medicare-supplement-vs-medicare-advantage-explained", "medicare-supplement-vs-medicare-advantage-coverage-transparency-explained", "key-questions-to-ask-when-comparing-medicare-advantage-plans", "10-questions-to-ask-before-buying-a-medicare-supplement-plan", "medicare-supplement-vs-medicare-advantage-crucial-questions-to-ask-before-enrolling"],

@@ -128,7 +128,7 @@ export default function PageContent() {
             The most important decision in Medicare: comprehensive Medigap coverage with freedom, or all-in-one Advantage plans with lower premiums. Here's how to choose.
           </p>
           <div className="flex flex-wrap gap-4">
-            <a href="#comparison" className="inline-flex items-center gap-2 bg-teal-600 hover:bg-teal-500 text-white font-semibold px-6 py-3 rounded-lg transition-colors">
+            <a href="/faqs/medicare-advantage-vs-medicare-supplement/" className="inline-flex items-center gap-2 bg-teal-600 hover:bg-teal-500 text-white font-semibold px-6 py-3 rounded-lg transition-colors">
               See Full Comparison <ArrowRight className="w-4 h-4" aria-hidden="true" />
             </a>
             <a href="tel:+18883358996"  data-invoca-phone-number="18883358996"
