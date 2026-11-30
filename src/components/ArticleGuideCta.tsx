@@ -4,6 +4,7 @@ import GuideCta from "./GuideCta";
 
 // Existing rollout overrides plus pages registered atomically by CMS publishing.
 export const ARTICLE_GUIDE_CTAS:Record<string,{variant:"part-d"|"advantage"|"medigap"|"medicare";description:string}>={
+  "/faqs/does-medicare-cover-feeding-tubes-enteral-nutrition/":{variant:"medicare",description:"Reviewing coverage for ongoing care and supplies? Enter your ZIP code to explore Medicare plan options and compare provider access and costs in your area."},
   "/faqs/does-medicare-cover-allergy-testing/":{variant:"medicare",description:"Reviewing coverage for specialist visits and testing? Enter your ZIP code to explore Medicare plan options and compare provider access and costs in your area."},
   "/faqs/does-medicare-cover-occupational-therapy/":{variant:"medicare",description:"Reviewing coverage for therapy services? Enter your ZIP code to explore Medicare plan options and compare provider access and costs in your area."},
   "/faqs/does-medicare-cover-pulmonary-rehabilitation/":{variant:"medicare",description:"Reviewing coverage for respiratory care? Enter your ZIP code to explore Medicare plan options and compare provider access and costs in your area."},

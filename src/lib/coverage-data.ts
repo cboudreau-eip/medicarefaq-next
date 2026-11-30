@@ -12407,6 +12407,7 @@ export const coverageArticles: CoverageArticleData[] = [
         statusBadge: "Fully covered - no cost-sharing for eligible beneficiaries",
         paragraphs: [
           "[Medicare Part B](/blog/medicare-parts-a-b-c-and-d-explained-simply) covers medical nutrition therapy (MNT) at 100% for beneficiaries with specific health conditions. Unlike most Part B services where you pay 20% coinsurance after the deductible, MNT is one of the few services Medicare covers with no cost-sharing at all - meaning you pay $0 for covered sessions.",
+          "Tube feeding is a separate benefit from nutrition counseling. Our [feeding tubes and enteral nutrition FAQ](/faqs/does-medicare-cover-feeding-tubes-enteral-nutrition/) explains eligibility for formula, pumps, and supplies.",
           "MNT is a therapeutic approach to managing chronic disease through individualized nutrition assessment and counseling. Sessions are conducted by a registered dietitian (RD) or nutrition professional who accepts Medicare assignment. Your doctor must provide a referral for MNT - you cannot self-refer.",
           "In the first year of coverage, Medicare covers up to **3 hours** of MNT. In subsequent years, Medicare covers up to **2 hours** per year. Additional hours may be covered if your doctor determines they are medically necessary. Sessions can be conducted in person or via [telehealth](/faqs/does-medicare-cover-telehealth)."],
         whatItCovers: [
@@ -17287,6 +17288,7 @@ export const coverageArticles: CoverageArticleData[] = [
         paragraphs: [
           "[Medicare Part B](/original-medicare/medicare-parts/medicare-part-b/) is particularly important for ALS patients because it covers home health care services, which are critical as the disease progresses. To qualify for home health care, you must be under the care of a physician who creates and regularly reviews a care plan, and you must be certified as homebound - meaning you cannot leave home without considerable effort.",
           "Part B also covers durable medical equipment (DME) that is medically necessary for ALS patients, including wheelchairs, communication devices, ventilators, and other equipment. Physical therapy, occupational therapy, and speech-language pathology services are also covered under Part B, which are essential for maintaining quality of life as ALS progresses.",
+          "If swallowing difficulties lead to prescribed tube feeding, our [enteral nutrition coverage guide](/faqs/does-medicare-cover-feeding-tubes-enteral-nutrition/) explains the separate requirements for formula and feeding equipment. An ALS diagnosis alone does not establish eligibility for those items.",
           "ALS patients often need a wide range of DME and therapy services. Medicare Part B covers these as long as they are medically necessary and ordered by a Medicare-participating physician."],
         whatItCovers: [
           "Home health care services (skilled nursing, physical therapy, occupational therapy, speech therapy)",
