@@ -4,6 +4,8 @@ import GuideCta from "./GuideCta";
 
 // Existing rollout overrides plus pages registered atomically by CMS publishing.
 export const ARTICLE_GUIDE_CTAS:Record<string,{variant:"part-d"|"advantage"|"medigap"|"medicare";description:string}>={
+  "/faqs/does-medicare-cover-concierge-medicine/":{variant:"medicare",description:"Review your Medicare coverage and provider access. Enter your ZIP code to explore plan options. This form compares coverage; it does not enroll you in a concierge practice."},
+  "/faqs/missed-medicare-part-b-premium-payment/":{variant:"medicare",description:"Once your Part B billing issue is addressed, you can review Medicare plan options in your area. This form does not accept premium payments or reinstate Part B coverage."},
   "/faqs/does-medicare-cover-walkers/":{variant:"medicare",description:"Reviewing coverage for your mobility needs? Enter your ZIP code to explore Medicare plan options. This form compares coverage; it does not order equipment or determine walker eligibility."},
   "/faqs/does-medicare-cover-clinical-trials/":{variant:"medicare",description:"Review your Medicare coverage and costs. Enter your ZIP code to explore plan options. This form compares coverage; it does not enroll you in a clinical trial or approve treatment."},
   "/faqs/does-medicare-cover-cochlear-implants/":{variant:"medicare",description:"Reviewing your Medicare coverage? Enter your ZIP code to explore plan options and compare provider access and costs. This form does not determine implant eligibility or schedule medical care."},

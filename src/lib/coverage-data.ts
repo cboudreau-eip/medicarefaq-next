@@ -29604,7 +29604,7 @@ export const coverageArticles: CoverageArticleData[] = [
       },
       {
         title: "What Happens if You Miss a Payment?",
-        text: "If you miss a Medicare Part B premium payment, you have a 2-month grace period to pay. After the grace period, Medicare may disenroll you from Part B. Reinstatement may require waiting until the next General Enrollment Period (January 1 – March 31).",
+        text: "Social Security describes an initial 90-day grace period for unpaid Part B premiums. Follow the deadline on your notice and contact Medicare promptly; do not count from the day you discover the bill. If coverage has ended, ask Social Security about reinstatement. See [what to do after a missed Part B payment](/faqs/missed-medicare-part-b-premium-payment/).",
       },
       {
         title: "Medigap Premiums",
@@ -30461,7 +30461,7 @@ export const coverageArticles: CoverageArticleData[] = [
       },
       {
         question: "What is an Opt-out Provider?",
-        answer: "An opt-out provider has formally opted out of Medicare entirely. Medicare will not pay for their services (except emergencies), and they can charge any amount they choose.",
+        answer: "An opt-out provider has formally opted out of Medicare. For care under a valid private contract, Medicare generally does not pay and Medicare’s charge limits do not apply; limited emergency and urgent-care exceptions exist. A membership practice does not necessarily opt out. See our [concierge medicine FAQ](/faqs/does-medicare-cover-concierge-medicine/) for the distinction.",
       }],
     quickReference: [
       { icon: "check", text: "Participating providers accept Medicare's approved amount as full payment - no excess charges" },

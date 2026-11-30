@@ -13,6 +13,8 @@ import { urgentCareFAQ } from "./faq-urgent-care";
 import { hospitalBedsFAQ } from "./faq-hospital-beds";
 import { walkersFAQ } from "./faq-walkers";
 import { clinicalTrialsFAQ } from "./faq-clinical-trials";
+import { conciergeMedicineFAQ } from "./faq-concierge-medicine";
+import { missedPartBPremiumFAQ } from "./faq-missed-part-b-premium";
 
 import { simpleFAQBatch1 } from "./simple-faq-data-batch1";
 import { simpleFAQBatch2 } from "./simple-faq-data-batch2";
@@ -35,6 +37,8 @@ export const simpleFAQArticles: SimpleFAQArticleData[] = [
   boneDensityTestsFAQ,
   walkersFAQ,
   clinicalTrialsFAQ,
+  conciergeMedicineFAQ,
+  missedPartBPremiumFAQ,
   ...simpleFAQBatch1,
   ...simpleFAQBatch2,
   ...simpleFAQBatch3,
