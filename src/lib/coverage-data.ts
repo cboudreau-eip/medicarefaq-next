@@ -20598,6 +20598,7 @@ export const coverageArticles: CoverageArticleData[] = [
 
         coverageType: "covered",        paragraphs: [
           "Covers outpatient physical therapy when prescribed by a doctor",
+          "For help with daily living skills such as dressing and bathing, see our [occupational therapy coverage FAQ](/faqs/does-medicare-cover-occupational-therapy/). OT and PT have separate treatment goals and documentation requirements.",
           "Covers at-home physical therapy services",
           "No annual cap on the number of PT sessions",
           "$2,480 threshold for PT + speech therapy combined triggers medical necessity review",
@@ -23012,6 +23013,7 @@ export const coverageArticles: CoverageArticleData[] = [
           "Medicare covers home health care under both [Part A](/original-medicare/medicare-parts/medicare-part-a) and [Part B](/original-medicare/medicare-parts/medicare-part-b). The same four eligibility criteria apply regardless of which part pays.",
           "**You must be homebound.** This means leaving home requires a considerable effort due to illness or injury. You may still leave home for medical appointments, religious services, or adult day care without losing homebound status.",
           "**You must need skilled care.** Medicare requires that you need skilled nursing care, physical therapy, speech-language pathology, or continued occupational therapy. Skilled care means services that can only be safely performed by or under the supervision of a licensed professional.",
+          "Our [occupational therapy guide](/faqs/does-medicare-cover-occupational-therapy/) explains why OT alone generally cannot establish initial home health eligibility, and when it can continue after other qualifying services end.",
           "**A physician must order the care.** Your doctor must certify that you are homebound and need skilled care, and must establish a plan of care.",
           "**The agency must be Medicare-certified.** The home health agency providing your care must be approved by Medicare.",
           "Qualifying home health services can include medically necessary comfort care without a terminal diagnosis. Our [palliative care coverage guide](/faqs/does-medicare-cover-palliative-care/) explains home-based symptom support and how it differs from hospice or round-the-clock caregiving."],
