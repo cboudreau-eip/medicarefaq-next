@@ -42,6 +42,8 @@ export const simpleFAQBatch3: SimpleFAQArticleData[] = [  {
         ['Diabetes self-management training', 'Up to 10 hours initially; 2 hours/year after', 'For those with diabetes diagnosis'],
         ['Medical nutrition therapy', 'Varies', 'For diabetes or kidney disease'],
       ]},
+      { type: 'heading', level: 2, text: 'Bone Density Testing', id: 'bone-density' },
+      { type: 'paragraph', content: 'Medicare covers qualifying [bone density tests (DEXA scans)](/faqs/does-medicare-cover-bone-density-tests/) generally every 24 months, or more often when medically necessary. You pay nothing for a covered measurement when your provider accepts assignment. Your clinician must document an eligible condition; age alone does not establish coverage.' },
       { type: 'heading', level: 2, text: 'Mental Health and Cognitive Screenings', id: 'mental-health' },
       { type: 'paragraph', content: 'Medicare covers annual depression screenings at no cost in a primary care setting. Cognitive impairment assessments are also covered as part of the Annual Wellness Visit. If your provider identifies a concern during a screening, follow-up treatment visits may have standard cost-sharing.' },
       { type: 'heading', level: 2, text: 'Vaccines Covered by Medicare', id: 'vaccines' },

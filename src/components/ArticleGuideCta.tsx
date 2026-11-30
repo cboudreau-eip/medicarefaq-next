@@ -4,6 +4,8 @@ import GuideCta from "./GuideCta";
 
 // Existing rollout overrides plus pages registered atomically by CMS publishing.
 export const ARTICLE_GUIDE_CTAS:Record<string,{variant:"part-d"|"advantage"|"medigap"|"medicare";description:string}>={
+  "/faqs/does-medicare-cover-cochlear-implants/":{variant:"medicare",description:"Reviewing your Medicare coverage? Enter your ZIP code to explore plan options and compare provider access and costs. This form does not determine implant eligibility or schedule medical care."},
+  "/faqs/does-medicare-cover-bone-density-tests/":{variant:"medicare",description:"Review your Medicare preventive-care benefits and other coverage needs. Enter your ZIP code to explore plan options. This form compares coverage; it does not schedule a bone density test."},
   "/faqs/does-medicare-cover-urgent-care/":{variant:"medicare",description:"Review your coverage for everyday and unexpected medical needs. Enter your ZIP code to explore Medicare plan options. This form compares plans; it does not arrange urgent care or provide medical advice."},
   "/faqs/does-medicare-cover-hospital-beds/":{variant:"medicare",description:"Reviewing Medicare coverage for care at home? Enter your ZIP code to explore plan options in your area. This form compares plans; it does not order a hospital bed or determine equipment eligibility."},
   "/faqs/medicare-for-snowbirds/":{variant:"medicare",description:"Splitting time between two states? Enter the ZIP code of your primary residence to explore Medicare coverage options. Ask about access to care at your seasonal home before choosing a plan."},

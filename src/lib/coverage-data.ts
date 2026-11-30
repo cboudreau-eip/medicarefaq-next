@@ -2275,7 +2275,7 @@ export const coverageArticles: CoverageArticleData[] = [
         "Hearing aids are explicitly excluded from Medicare coverage under Section 1862(a)(7) of the Social Security Act.",
         "Exams for fitting or prescribing hearing aids are also not covered.",
         "Medicare Part B does cover diagnostic hearing and balance exams when ordered by a physician to evaluate a medical condition (not for the purpose of fitting a hearing aid).",
-        "Cochlear implants are covered by Medicare Part B when medically necessary, as they are classified as prosthetic devices rather than hearing aids.",
+        "[Cochlear implants](/faqs/does-medicare-cover-cochlear-implants/) may be covered when Medicare’s hearing and medical criteria are met. They are prosthetic devices rather than ordinary hearing aids; the surgery setting affects which Medicare part pays.",
         "Auditory brainstem implants are also covered as prosthetic devices when medically necessary.",
       ],
     },
