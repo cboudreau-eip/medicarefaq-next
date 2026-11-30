@@ -12570,7 +12570,7 @@ export const blogArticles: BlogArticleData[] = [
     "title": "Medicare Blue Button: Download and Share Your Claims",
     "description": "Learn how Medicare Blue Button helps you download and share claims, what Medicare Advantage members can access, and how to protect your personal information.",
     "canonical": "https://www.medicarefaq.com/blog/medicare-blue-button/",
-    "ogImage": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&h=500&fit=crop",
+    "ogImage": "/images/generated/medicare-blue-button-records.webp",
     "focusKeyword": "Medicare Blue Button"
   },
   "title": "Medicare Blue Button: How to Download and Share Your Medicare Claims",
@@ -12582,8 +12582,8 @@ export const blogArticles: BlogArticleData[] = [
   "reviewer": "Ashlee Zareczny",
   "readTime": "8 min read",
   "featured": false,
-  "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&h=500&fit=crop",
-  "imageAlt": "Close-up of a computer circuit board with chips, capacitors, and soldered components",
+  "image": "/images/generated/medicare-blue-button-records.webp",
+  "imageAlt": "Older woman reviewing a health-records download dashboard on her laptop",
   "keyTakeaways": [
     "Use Medicare.gov to download claims or authorize a connected app.",
     "Claims history is not a complete medical record, and Part C medical claims are excluded.",
