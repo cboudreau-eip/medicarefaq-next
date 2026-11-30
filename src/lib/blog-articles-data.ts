@@ -12565,57 +12565,311 @@ export const blogArticles: BlogArticleData[] = [
     relatedSlugs: ["medicare-supplements-cost-vs-value-explained", "the-best-time-to-enroll-in-a-medicare-supplement-plan-and-why-it-matters", "when-to-switch-medigap-plans-what-you-need-to-know", "travel-insurance-for-seniors-with-medicare"],
   },
   {
-    slug: "medicare-blue-button",
-    seo: {
-      title: "What is the Medicare Blue Button 2.0?",
-      description: "The Medicare Blue Button lets you download your complete Medicare claims history. Learn how to use it to manage your health data and share it with providers.",
-      canonical: "https://www.medicarefaq.com/blog/medicare-blue-button/",
-      ogImage: "https://www.medicarefaq.com/images/medicarefaq-cover.jpg",
-    },
-    title: "What is the Medicare Blue Button 2.0?",
-    excerpt: "The Medicare Blue Button gives you access to your complete Medicare claims history. Learn how to use this powerful tool to take control of your health data.",
-    category: "Medicare News",
-    categoryColor: "#2563EB",
-    date: "September 15, 2024",
-    author: "David Haass",
-    reviewer: "Ashlee Zareczny",
-    readTime: "4 min read",
-    featured: false,
-    image: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&h=500&fit=crop",
-    imageAlt: "Close-up of a computer circuit board with chips, capacitors, and soldered components",
-    keyTakeaways: [
-      "Medicare Blue Button 2.0 lets beneficiaries download up to 3 years of Medicare claims data",
-      "The data can be shared with health apps, providers, and caregivers",
-      "Access it through your MyMedicare.gov account"
-    ],
-    tableOfContents: [
-      { id: "what-is", title: "What is the Medicare Blue Button?" },
-      { id: "how-to-use", title: "How to Use the Medicare Blue Button" },
-      { id: "stay-connected", title: "How to Stay Connected" },
-      { id: "faqs", title: "Frequently Asked Questions" }],
-    sections: [
-      { type: "heading", level: 2, text: "What is the Medicare Blue Button?", id: "what-is" },
-      { type: "paragraph", content: "The Medicare Blue Button 2.0 is a feature on MyMedicare.gov that allows Medicare beneficiaries to download their personal health and claims data. The data includes up to 3 years of [Medicare Part A](/blog/medicare-parts-a-b-c-and-d-explained-simply), [Part B](/original-medicare/medicare-parts/medicare-part-b), and [Part D](/original-medicare/medicare-parts/medicare-part-d/) claims, along with prescription drug information, provider details, and cost information." },
-      { type: "paragraph", content: "Blue Button 2.0 uses the FHIR (Fast Healthcare Interoperability Resources) standard, allowing third-party health apps and providers to securely access your Medicare data with your permission. This enables better care coordination and personalized health management." },
-      { type: "heading", level: 2, text: "How to Use the Medicare Blue Button?", id: "how-to-use" },
-      { type: "list", ordered: true, items: [
-        "Log in to your MyMedicare.gov account",
-        "Navigate to the 'My Health' section",
-        "Click 'Blue Button' or 'Download My Data'",
-        "Choose to download as a PDF or text file, or connect a third-party app",
-        "Review your claims history, drug history, and provider information"]},
-      { type: "heading", level: 2, text: "How To Stay Connected With Medicare Blue Button", id: "stay-connected" },
-      { type: "paragraph", content: "You can authorize third-party health apps to access your Blue Button data. This allows apps to help you [track medications](/blog/how-can-seniors-save-on-prescription-drug-costs), identify potential drug interactions, prepare for doctor visits, and monitor healthcare spending. Always verify an app's privacy policy before authorizing access to your Medicare data." },
-      { type: "callout", calloutType: "info", calloutTitle: "Privacy Note", calloutText: "You control who can access your Blue Button data. You can revoke app access at any time through your MyMedicare.gov account settings." },
-      { type: "faq", faqs: [
-        { question: "Is the Medicare Blue Button Free?", answer: "Yes. The Blue Button feature is available at no cost to all Medicare beneficiaries through MyMedicare.gov." },
-        { question: "What Data Can I Download with Blue Button?", answer: "You can download up to 3 years of Medicare claims data including Part A hospital claims, Part B medical claims, and Part D prescription drug claims." },
-        { question: "Can I Share My Blue Button Data with My Doctor?", answer: "Yes. You can download the data and share it directly, or authorize your provider's health system to access it electronically through a compatible app." }]}],
-    faqs: [
-      { question: "How do I Create a MyMedicare.gov Account?", answer: "Visit MyMedicare.gov and click 'Create Account.' You'll need your Medicare number, date of birth, and other identifying information." },
-      { question: "Is My Medicare Data Secure with Blue Button?", answer: "Yes. Blue Button 2.0 uses industry-standard security protocols. Only apps you explicitly authorize can access your data, and you can revoke access at any time." }],
-    relatedSlugs: ["report-medicare-fraud", "chronic-care-management", "medicare-eligibility"],
+  "slug": "medicare-blue-button",
+  "seo": {
+    "title": "Medicare Blue Button: Download and Share Your Claims",
+    "description": "Learn how Medicare Blue Button helps you download and share claims, what Medicare Advantage members can access, and how to protect your personal information.",
+    "canonical": "https://www.medicarefaq.com/blog/medicare-blue-button/",
+    "ogImage": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&h=500&fit=crop",
+    "focusKeyword": "Medicare Blue Button"
   },
+  "title": "Medicare Blue Button: How to Download and Share Your Medicare Claims",
+  "excerpt": "Access your Medicare claims, understand what is missing, and choose how to share information with doctors or caregivers.",
+  "category": "Medicare News",
+  "categoryColor": "#2563EB",
+  "date": "September 15, 2024",
+  "author": "David Haass",
+  "reviewer": "Ashlee Zareczny",
+  "readTime": "8 min read",
+  "featured": false,
+  "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&h=500&fit=crop",
+  "imageAlt": "Close-up of a computer circuit board with chips, capacitors, and soldered components",
+  "keyTakeaways": [
+    "Use Medicare.gov to download claims or authorize a connected app.",
+    "Claims history is not a complete medical record, and Part C medical claims are excluded.",
+    "Protect downloaded files and review app access regularly."
+  ],
+  "tableOfContents": [
+    {
+      "id": "what-is",
+      "title": "What Is Medicare Blue Button?"
+    },
+    {
+      "id": "available-information",
+      "title": "What Information Can You Access?"
+    },
+    {
+      "id": "how-to-use",
+      "title": "How to Download Your Medicare Claims"
+    },
+    {
+      "id": "connected-apps",
+      "title": "How to Share Claims Through Connected Apps"
+    },
+    {
+      "id": "medicare-advantage",
+      "title": "Does Blue Button Work With Medicare Advantage?"
+    },
+    {
+      "id": "caregiver-help",
+      "title": "How Caregivers Can Help"
+    },
+    {
+      "id": "privacy",
+      "title": "Protect Your Information and Stop Sharing"
+    },
+    {
+      "id": "faqs",
+      "title": "Frequently Asked Questions About Medicare Blue Button"
+    }
+  ],
+  "sections": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-is",
+      "text": "What Is Medicare Blue Button?"
+    },
+    {
+      "type": "paragraph",
+      "content": "Medicare Blue Button helps you access and share your Medicare claims information. You can download a file through your Medicare.gov account or authorize a connected app to use available data. It remains an optional service: you do not need to connect an app to keep your Medicare coverage."
+    },
+    {
+      "type": "paragraph",
+      "content": "Think of it as a way to organize your billing history before a conversation with a doctor or family member. Start with the official [Medicare claims-sharing page](https://www.medicare.gov/providers-services/claims-appeals-complaints/claims/share-your-medicare-claims), which offers separate links for downloading data and finding connected apps. This article focuses on using those tools, rather than the technical software versions sometimes called Blue Button 2.0."
+    },
+    {
+      "type": "callout",
+      "calloutType": "info",
+      "calloutTitle": "Claims access and plan comparisons are separate",
+      "calloutText": "Use Medicare.gov to access your claims. The MedicareFAQ ZIP-code form below helps you explore insurance options; it does not download records or connect to your Medicare account."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "available-information",
+      "text": "What Information Can You Access?"
+    },
+    {
+      "type": "paragraph",
+      "content": "The [CMS data overview](https://bluebutton.cms.gov/data/) identifies Part A, Part B, and Part D claims as the core information available. Which records you see depends on your coverage and the claims available for your account. A missing entry is a reason to investigate, not proof that a service was never provided."
+    },
+    {
+      "type": "table",
+      "title": "Claims Information and Its Limits",
+      "headers": [
+        "Information",
+        "What it can help you review",
+        "What to get elsewhere"
+      ],
+      "rows": [
+        [
+          "Part A claims",
+          "Billed hospital, skilled nursing, or hospice services",
+          "Detailed discharge instructions and clinical notes from the provider"
+        ],
+        [
+          "Part B claims",
+          "Billed doctor visits, outpatient services, and equipment",
+          "Full test results and treatment explanations from the provider"
+        ],
+        [
+          "Part D claims",
+          "Prescription drug claims",
+          "An up-to-date medication list confirmed with your clinician"
+        ],
+        [
+          "Medicare Advantage medical claims",
+          "Not supplied through this Blue Button feed",
+          "Ask your Medicare Advantage plan about its records tools"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "Claims describe services billed to an insurer. They are not a complete clinical medical record and should not replace the information in your provider portal. If you need an imaging report, a test interpretation, or instructions for taking medication, request those from the treating office."
+    },
+    {
+      "type": "paragraph",
+      "content": "Our guides to [Original Medicare](/original-medicare/) and [Medicare Part D](/original-medicare/medicare-parts/medicare-part-d/) explain the coverage categories behind these records."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "how-to-use",
+      "text": "How to Download Your Medicare Claims"
+    },
+    {
+      "type": "steps",
+      "steps": [
+        {
+          "title": "Start on Medicare.gov",
+          "description": "Open the official claims-sharing page linked above and select Download my data. You can also use the official download entry point linked below."
+        },
+        {
+          "title": "Sign in to your own account",
+          "description": "Follow Medicare.gov’s sign-in prompts. If you need an account, use the account-creation option there. Do not enter your Medicare password into a plan-comparison form."
+        },
+        {
+          "title": "Follow the download prompts",
+          "description": "Review the options shown in your account and select the information you need. Menu labels and available formats can change, so use the current on-screen instructions."
+        },
+        {
+          "title": "Save and review the file",
+          "description": "Choose a secure location on your device. Open the downloaded file and check that it belongs to you before printing or sharing it."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "The official [Download my data entry point](https://www.medicare.gov/my/download-my-data) requires account access. You do not need a developer account or technical knowledge to begin. If you cannot sign in or locate your information, use Medicare.gov’s account-help options rather than repeatedly creating new accounts."
+    },
+    {
+      "type": "callout",
+      "calloutType": "tip",
+      "calloutTitle": "Prepare before an appointment",
+      "calloutText": "Write down the dates or services you want to discuss. Ask the office which records it needs and how it accepts them, rather than sending your entire claims history automatically."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "connected-apps",
+      "text": "How to Share Claims Through Connected Apps"
+    },
+    {
+      "type": "paragraph",
+      "content": "Use the [Medicare connected apps directory](https://www.medicare.gov/providers-services/claims-appeals-complaints/claims/share-your-medicare-claims/connected-apps) to explore available tools. Choose a specific purpose, such as organizing information for an appointment, before selecting an app. Features differ, and a directory listing is not a government endorsement of a company."
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Review the app’s features, privacy policy, and any charges before signing up.",
+        "Follow the app’s connection process and use Medicare.gov to authorize the requested access.",
+        "Read the permission screen carefully before agreeing to share information.",
+        "Check the app’s display and ask its support team about missing information or unfamiliar labels."
+      ]
+    },
+    {
+      "type": "callout",
+      "calloutType": "warning",
+      "calloutTitle": "Check the destination before signing in",
+      "calloutText": "Do not send your Medicare password to an app’s support staff or a caller. Use the official Medicare.gov authorization process, and pause if a request or web address looks unfamiliar."
+    },
+    {
+      "type": "eddie-pro-tip",
+      "content": "I would start with the information needed for one appointment or billing question. Before connecting another app, I would check what it adds and whether I am comfortable with its privacy policy. Keeping the process focused makes it easier to track where records have been shared."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "medicare-advantage",
+      "text": "Does Blue Button Work With Medicare Advantage?"
+    },
+    {
+      "type": "paragraph",
+      "content": "If you have [Medicare Advantage](/medicare-part-c/medicare-advantage-plans/), do not expect Blue Button to show your plan’s medical claims. CMS excludes Part C claims from this feed, although Part D prescription claims may be available. This explains why an app might show prescriptions without the corresponding hospital or doctor visits."
+    },
+    {
+      "type": "paragraph",
+      "content": "Contact your plan and ask how to access medical claims, explanations of benefits, and any patient-access apps it supports. For clinical records, contact the hospital or doctor separately. Keep the plan’s claims information alongside provider records when you need to understand both the billing and the care you received."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "caregiver-help",
+      "text": "How Caregivers Can Help"
+    },
+    {
+      "type": "paragraph",
+      "content": "A trusted caregiver can help you organize questions, identify relevant dates, and discuss the best way to share records with a clinician. You should remain involved in deciding which information is shared whenever possible. Our [caregiver guide](/guide-to-being-a-caregiver/) offers broader help with coordinating care."
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Let the beneficiary sign in privately rather than exchanging passwords.",
+        "Agree on the purpose and recipient before downloading or sending information.",
+        "Ask providers about their secure upload or authorized caregiver-access options.",
+        "Use Medicare’s formal authorization process when someone needs permission to discuss your information with Medicare."
+      ]
+    },
+    {
+      "type": "callout",
+      "calloutType": "info",
+      "calloutTitle": "Helping is different from account ownership",
+      "calloutText": "If a person cannot manage their own account or consent, contact Medicare about the appropriate authorized-representative process. A family relationship alone should not be treated as permission to use someone’s credentials."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "privacy",
+      "text": "Protect Your Information and Stop Sharing"
+    },
+    {
+      "type": "paragraph",
+      "content": "Treat downloaded claims as confidential documents. Store them on a protected device, keep printed copies secure, and avoid leaving files on a shared computer. Before sending a file, confirm the recipient and ask whether a secure portal is available."
+    },
+    {
+      "type": "paragraph",
+      "content": "You can stop sharing with an app through your Medicare account. Revoking access stops the ongoing connection; also ask the app about deleting information it already received. Do not assume that disconnecting an app removes every previously downloaded copy."
+    },
+    {
+      "type": "paragraph",
+      "content": "If you suspect someone downloaded your information without permission or need help stopping access, Medicare directs you to call **1-800-MEDICARE (1-800-633-4227)**. Our [Medicare fraud reporting guide](/faqs/report-medicare-fraud/) explains additional reporting steps for suspicious activity."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "faqs",
+      "text": "Frequently Asked Questions About Medicare Blue Button"
+    },
+    {
+      "type": "faq",
+      "faqs": [
+        {
+          "question": "Is Medicare Blue Button still available?",
+          "answer": "Yes. Medicare.gov continues to offer a claims download entry point and a connected-app directory. Use those official pages to get started. Older articles may refer to MyMedicare.gov or Blue Button 2.0, but you do not need to choose a software version to access your account."
+        },
+        {
+          "question": "Does Medicare charge me to download my claims?",
+          "answer": "Medicare does not charge you to access your claims through your Medicare.gov account. A separate app may offer paid features, so review its pricing before signing up. You can start with the official download option without purchasing an insurance plan or paying a broker."
+        },
+        {
+          "question": "Do I have to connect an app?",
+          "answer": "No. Connecting an app is optional. You can use the Medicare.gov download option instead and decide whether to share the file with anyone. Choose an app only if its features meet a need and you are comfortable with its terms and privacy practices."
+        },
+        {
+          "question": "Is Blue Button my complete medical record?",
+          "answer": "No. Medicare claims are billing records, not a substitute for your complete clinical chart. Ask your provider for visit notes, detailed test results, or treatment instructions. An app may combine information from several sources, but that does not mean every record came from Medicare."
+        },
+        {
+          "question": "Can my doctor receive the information?",
+          "answer": "You can share downloaded information or use an appropriate connected app. Ask your doctor’s office which method it accepts before sending anything. A secure patient portal may be preferable to ordinary email, and the office may need specific clinical records rather than your full claims file."
+        },
+        {
+          "question": "Why are my Medicare Advantage medical claims missing?",
+          "answer": "Blue Button does not provide Part C medical claims. If you have Medicare Advantage, available information may be limited to Part D drug claims. Contact your plan for its medical-claims access options, and contact your providers when you need clinical records such as discharge summaries."
+        },
+        {
+          "question": "Does disconnecting an app delete my downloaded file?",
+          "answer": "Do not assume so. Stopping an app connection and deleting an existing file are separate actions. Review the app’s policy and ask its support team about retained data. You also need to manage copies you saved on your own computer, printed, or shared with someone else."
+        },
+        {
+          "question": "What should I do if a claim looks unfamiliar?",
+          "answer": "Compare the service date and provider with your own records, then contact the provider or Medicare for clarification. An unfamiliar billing name does not by itself establish fraud. Keep a note of your question and any responses so you can follow up without losing important details."
+        }
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "care-compare-tool",
+    "5-things-to-do-after-you-receive-your-medicare-card",
+    "medicare-starter-guide-what-to-do-in-your-first-90-days"
+  ],
+  "dateUpdated": "November 30, 2026",
+  "answerBlock": "Medicare Blue Button lets you download Medicare claims or share available data through connected apps. It is optional and does not replace your complete medical record. Medicare Advantage medical claims are not included in this feed."
+},
   {
     slug: "senior-dating-and-relationships",
     seo: {
