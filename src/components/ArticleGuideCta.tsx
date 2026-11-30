@@ -4,6 +4,7 @@ import GuideCta from "./GuideCta";
 
 // Existing rollout overrides plus pages registered atomically by CMS publishing.
 export const ARTICLE_GUIDE_CTAS:Record<string,{variant:"part-d"|"advantage"|"medigap"|"medicare";description:string}>={
+  "/faqs/does-medicare-cover-palliative-care/":{variant:"medicare",description:"Reviewing coverage for ongoing care? Enter your ZIP code to explore Medicare plan options and compare provider access, prescription benefits, and costs."},
   "/faqs/does-medicare-cover-insulin-pumps/":{variant:"medicare",description:"Reviewing your coverage for diabetes care? Enter your ZIP code to explore Medicare plan options and compare equipment, prescription, and provider benefits."},
   "/faqs/does-medicare-cover-cardiac-rehabilitation/":{variant:"medicare",description:"Reviewing your coverage for cardiac care? Enter your ZIP code to explore Medicare plan options and compare costs and provider access in your area."},
   "/faqs/does-medicare-cover-concierge-medicine/":{variant:"medicare",description:"Review your Medicare coverage and provider access. Enter your ZIP code to explore plan options. This form compares coverage; it does not enroll you in a concierge practice."},

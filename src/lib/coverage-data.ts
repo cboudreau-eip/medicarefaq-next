@@ -3407,7 +3407,7 @@ export const coverageArticles: CoverageArticleData[] = [
         coverageType: "partial",
         paragraphs: [
           "Hospice care and palliative care are related but distinct. Understanding the difference is important because they have different eligibility requirements, different coverage rules, and can be used at different stages of illness.",
-          "**Palliative care** focuses on relieving symptoms and improving quality of life for people with serious illnesses. It can be provided at any stage of illness, alongside curative treatments. You do not need a terminal diagnosis to receive palliative care. Medicare Part B covers palliative care services (doctor visits, pain management, counseling) with standard [Part B cost-sharing](/faqs/medicare-part-a-vs-part-b/) (20% coinsurance after the deductible).",
+          "**Palliative care** focuses on symptom relief and quality of life and can accompany treatment of a serious illness without a terminal diagnosis. Coverage depends on the service and setting: eligible clinician visits generally fall under Part B, while hospital, home health, and prescription benefits have their own rules. Our [palliative care coverage FAQ](/faqs/does-medicare-cover-palliative-care/) explains costs and care outside hospice.",
           "**Hospice care** is specifically for people with a terminal illness and a life expectancy of six months or less. When you elect hospice, you agree to forgo curative treatment for the terminal illness and focus on comfort. Medicare Part A covers hospice with almost no cost-sharing. Hospice provides a much broader range of services than palliative care alone.",
           "You can receive palliative care for months or years before transitioning to hospice. Many patients start with palliative care while still receiving curative treatment, then transition to hospice when curative options are exhausted or they choose to focus entirely on comfort. Your doctor can help determine the right time for this transition.",
           "Medicare Advantage plans must cover hospice through Original Medicare (Part A), but they may offer additional palliative care benefits as a supplemental benefit. Some MA plans now include [in-home palliative care programs](/faqs/medicare-coverage-for-in-home-caregivers) that go beyond what Original Medicare covers."
@@ -14734,7 +14734,8 @@ export const coverageArticles: CoverageArticleData[] = [
         paragraphs: [
           "[Medicare Part A](/original-medicare/medicare-parts/medicare-part-a/) covers cancer treatment during inpatient hospital stays - including surgery, inpatient chemotherapy, and radiation. Part A also covers up to 100 days in a [skilled nursing facility](/faqs/medicare-coverage-for-skilled-nursing-facilities) after a qualifying hospital stay, and hospice care at a certified facility.",
           "[Medicare Part B](/original-medicare/medicare-parts/medicare-part-b/) covers outpatient cancer services - including chemotherapy administered at a doctor's office or clinic (80% coverage after the deductible), radiation therapy, immunotherapy, and diagnostic tests. Part B also covers 100% of many preventive cancer screenings, including annual [mammograms](/faqs/medicare-coverage-for-mammograms), colonoscopies, lung cancer screenings, and prostate cancer screenings.",
-          "Part B covers intravenous cancer drugs and anti-nausea medications. It also covers oral versions of IV drugs if the same drug could have been given intravenously and is taken within 48 hours of treatment."],
+          "Part B covers intravenous cancer drugs and anti-nausea medications. It also covers oral versions of IV drugs if the same drug could have been given intravenously and is taken within 48 hours of treatment.",
+          "You can also ask your oncology team about [palliative care alongside cancer treatment](/faqs/does-medicare-cover-palliative-care/) for symptom relief and care coordination. This is different from electing hospice; each service follows its applicable Medicare coverage rules."],
         whatItCovers: [
           "Inpatient surgery, chemotherapy, and radiation (Part A)",
           "Outpatient chemotherapy and immunotherapy at 80% (Part B)",
@@ -23012,7 +23013,8 @@ export const coverageArticles: CoverageArticleData[] = [
           "**You must be homebound.** This means leaving home requires a considerable effort due to illness or injury. You may still leave home for medical appointments, religious services, or adult day care without losing homebound status.",
           "**You must need skilled care.** Medicare requires that you need skilled nursing care, physical therapy, speech-language pathology, or continued occupational therapy. Skilled care means services that can only be safely performed by or under the supervision of a licensed professional.",
           "**A physician must order the care.** Your doctor must certify that you are homebound and need skilled care, and must establish a plan of care.",
-          "**The agency must be Medicare-certified.** The home health agency providing your care must be approved by Medicare."],
+          "**The agency must be Medicare-certified.** The home health agency providing your care must be approved by Medicare.",
+          "Qualifying home health services can include medically necessary comfort care without a terminal diagnosis. Our [palliative care coverage guide](/faqs/does-medicare-cover-palliative-care/) explains home-based symptom support and how it differs from hospice or round-the-clock caregiving."],
         whatItCovers: [
           "Skilled nursing visits (wound care, injections, monitoring, education)",
           "Physical therapy",
