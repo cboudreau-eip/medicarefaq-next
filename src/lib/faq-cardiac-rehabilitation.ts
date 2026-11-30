@@ -77,6 +77,7 @@ export const cardiacRehabilitationFAQ: SimpleFAQArticleData = {
       { question: "Can I replace cardiac rehab with a gym membership or home exercise?", answer: "Not automatically. A general fitness program or self-directed exercise is not the same as a covered cardiac rehab program. If travel is difficult, ask your clinician and insurer about appropriate options and confirm how any proposed home or remote service would be covered before paying." },
       { question: "What should I do if Medicare denies a cardiac rehab claim?", answer: "Ask the program to check the qualifying diagnosis, session count, dates, and claim details. If you disagree with the coverage decision, follow the appeal instructions and deadline on your Medicare Summary Notice or plan denial. Your clinician may need to supply supporting records." },
     ] },
+    { type: "paragraph", content: "For lung conditions, our [pulmonary rehabilitation FAQ](/faqs/does-medicare-cover-pulmonary-rehabilitation/) explains its separate eligibility criteria, session limits, and costs." },
     { type: "heading", level: 2, text: "Sources and Coverage Details", id: "sources" },
     { type: "paragraph", content: "Coverage information checked November 30, 2026 against Medicare.gov’s cardiac rehabilitation guidance, CMS’s heart failure coverage policy, the Medicare Benefit Policy Manual, and 42 CFR 410.49, linked above. Confirm your treatment plan, covered sessions, and costs with your rehab program and insurer." },
   ],

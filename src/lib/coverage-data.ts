@@ -4103,7 +4103,7 @@ export const coverageArticles: CoverageArticleData[] = [
       "Medicare Part B provides extensive coverage for outpatient COPD treatment. This includes visits to your primary care physician and pulmonologist (lung specialist), diagnostic testing, pulmonary rehabilitation, oxygen therapy, and preventive screenings. You pay 20% coinsurance after meeting the annual [Part B deductible](/faqs/medicare-part-a-vs-part-b/) ($283 in 2026).",
       "**Pulmonologist visits:** Medicare Part B covers visits to a pulmonologist (lung specialist) when referred by your doctor or when medically necessary. If your pulmonologist accepts [Medicare assignment](/faqs/what-is-medicare-assignment), you pay 20% of the Medicare-approved amount. Finding a pulmonologist who accepts Medicare is straightforward: use the [Medicare.gov](https://www.medicare.gov/) Physician Compare tool or call 1-800-MEDICARE.",
       "**Diagnostic tests:** Medicare covers spirometry (breathing tests), chest X-rays, CT scans, arterial blood gas tests, pulse oximetry, and other tests used to diagnose and monitor COPD. These are covered under Part B with standard 20% coinsurance.",
-      "**Pulmonary rehabilitation:** Medicare Part B covers pulmonary rehabilitation programs for COPD patients. These programs include supervised exercise, breathing techniques, education about managing your condition, and psychological support. Medicare covers up to 36 sessions (with physician approval for up to 36 additional sessions). You pay 20% coinsurance per session.",
+      "**Pulmonary rehabilitation:** Medicare Part B covers pulmonary rehabilitation programs for COPD patients. These programs include supervised exercise, breathing techniques, education about managing your condition, and psychological support. Medicare generally covers up to 36 sessions, with up to 36 more if approved by the Medicare Administrative Contractor. Our [pulmonary rehabilitation FAQ](/faqs/does-medicare-cover-pulmonary-rehabilitation/) explains eligibility, session limits, and costs by setting.",
       "**Oxygen therapy:** When your doctor prescribes home oxygen, Medicare Part B covers the rental of oxygen equipment (concentrators, tanks, regulators, tubing, masks) for up to 36 months. After 36 months, the supplier must continue providing the equipment and maintenance for an additional 24 months at no cost to you. You pay 20% of the Medicare-approved rental amount during the initial 36 months.",
     ],
       whatItCovers: [
@@ -4126,7 +4126,7 @@ export const coverageArticles: CoverageArticleData[] = [
       callout: {
       type: "tip",
       title: "Pulmonary Rehab Can Significantly Improve Quality of Life",
-      text: "Studies show pulmonary rehabilitation reduces COPD hospitalizations by up to 40% and significantly improves exercise capacity and daily functioning. Medicare covers up to 72 sessions with physician approval. Ask your pulmonologist for a referral to a Medicare-certified pulmonary rehab program.",
+      text: "Studies show pulmonary rehabilitation reduces COPD hospitalizations by up to 40% and significantly improves exercise capacity and daily functioning. Additional sessions beyond the initial 36 require Medicare Administrative Contractor approval. Ask your pulmonologist for a referral to a Medicare-certified pulmonary rehab program.",
     },
     },
     {
@@ -4268,7 +4268,7 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     {
       question: "Does Medicare cover pulmonary rehabilitation?",
-      answer: "Yes. Medicare Part B covers pulmonary rehabilitation for COPD patients. The program includes supervised exercise, breathing techniques, disease management education, and psychological support. Medicare covers up to 36 sessions initially, with physician approval for up to 36 additional sessions (72 total). You pay 20% coinsurance per session.",
+      answer: "Yes. Medicare Part B covers pulmonary rehabilitation for COPD patients. The program includes supervised exercise, breathing techniques, disease management education, and psychological support. Medicare covers up to 36 sessions initially, with up to 36 more if approved by the Medicare Administrative Contractor. The Part B deductible applies, and costs vary by setting.",
     },
     {
       question: "How much do COPD inhalers cost with Medicare?",
