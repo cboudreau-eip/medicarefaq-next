@@ -48,8 +48,8 @@ export default function IllinoisMedicareAdvantagePage() {
         <aside className={styles.contents}><nav aria-label="On this page"><h2>On this page</h2>{article.tableOfContents.map(item => <a key={item.id} href={`#${item.id}`}>{item.title}</a>)}</nav></aside>
         <article className={styles.article}>
           <div className={styles.takeaways}><h2>At a glance</h2><ul>{article.keyTakeaways.map(item => <li key={item}>{item}</li>)}</ul></div>
-          {sections.slice(1).map((section, index) => <Section key={index} section={section} index={index} />)}
           <ArticleGuideCta path={path} />
+          {sections.slice(1).map((section, index) => <Section key={index} section={section} index={index} />)}
         </article>
       </div>
     </div>
