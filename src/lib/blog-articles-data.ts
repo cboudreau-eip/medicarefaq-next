@@ -8925,14 +8925,14 @@ export const blogArticles: BlogArticleData[] = [
       "content": "The birthday window is an Illinois Medigap protection, separate from federal Medicare Advantage and Part D enrollment periods. [Illinois Insurance Code, section 363(8)](https://www.ilga.gov/Documents/legislation/ilcs/documents/021500050K363.htm) specifies the age, timing, issuer and benefit conditions. The current law includes authorized affiliates, effective January 1, 2026."
     },
     {
-      "type": "paragraph",
-      "content": "Health protection does not guarantee the same premium or a lower price. Your new policy can have different benefits and pricing. It also does not create a right to buy Medigap for the first time after leaving Medicare Advantage."
-    },
-    {
       "type": "heading",
       "level": 2,
       "text": "How the Birthday Rule Works",
       "id": "how-the-birthday-rule-works"
+    },
+    {
+      "type": "paragraph",
+      "content": "Health protection does not guarantee the same premium or a lower price. Your new policy can have different benefits and pricing. It also does not create a right to buy Medigap for the first time after leaving Medicare Advantage."
     },
     {
       "type": "list",
