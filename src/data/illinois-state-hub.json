@@ -726,12 +726,22 @@
     {
       "type": "heading",
       "level": 3,
-      "text": "Can I use the Cook County examples if I live elsewhere?",
-      "id": "can-i-use-the-cook-county-examples-if-i-live-elsewhere"
+      "text": "How do I apply for Medicare in Illinois?",
+      "id": "how-do-i-apply-for-medicare-in-illinois"
     },
     {
       "type": "paragraph",
-      "content": "Only after verifying your address is in that exact plan's service area. The table is labeled Cook County because that is the shared geography used for the comparison. Check a fresh list for other locations."
+      "content": "Illinois residents enroll in Medicare Part A and Part B through Social Security, unless they qualify for automatic enrollment. Apply online through Social Security or call 1-800-772-1213; railroad beneficiaries should contact the Railroad Retirement Board. After confirming your Medicare start dates, compare Medicare Advantage or separate Part D coverage if needed. Illinois SHIP can help you understand your choices."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "What happens to my Medicare coverage if I move to Illinois?",
+      "id": "what-happens-to-my-medicare-coverage-if-i-move-to-illinois"
+    },
+    {
+      "type": "paragraph",
+      "content": "Tell your current plan about your move before you relocate. Moving outside a Medicare Advantage or Part D plan’s service area can give you a Special Enrollment Period to choose new coverage. If you notify the plan before moving, that window starts the month before your move and continues for two full months afterward. Confirm your new plan’s start date, provider network and prescription coverage so you can avoid gaps."
     },
     {
       "type": "heading",
@@ -771,7 +781,7 @@
     },
     {
       "type": "paragraph",
-      "content": "This guide combines national Medicare information, Illinois law and public resources, and selected carrier documents. Sources are linked beside the relevant statements. The research date is December 1, 2026; cited documents can change."
+      "content": "This guide combines national Medicare information, Illinois law and public resources, and selected carrier documents. Sources are linked beside the relevant statements. The research date is December 1, 2026; cited documents can change. See Medicare.gov’s [enrollment instructions](https://www.medicare.gov/basics/get-started-with-medicare/sign-up/how-do-i-sign-up-for-medicare) and [Special Enrollment Period rules for moving](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods) for the enrollment FAQs."
     },
     {
       "type": "paragraph",

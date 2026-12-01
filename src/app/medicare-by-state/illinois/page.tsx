@@ -106,6 +106,7 @@ export default function IllinoisStateHub() {
         <article className={styles.article}>
           {sections.map((section, index) => <Section key={index} section={section} index={index} />)}
           <section className={styles.related}><h2>Explore more Illinois guides</h2><div className={styles.cards}>{related.map(item => <a href={item.href} key={item.href}><h3>{item.title}</h3><p>{item.description}</p><span>Read the guide</span></a>)}</div></section>
+          <div className={styles.cta}><GuideCta variant="medicare" triggerId="illinois-guide-closing-cta" pageSection="illinois_guide_lower" description="Ready to compare Medicare options in Illinois? Enter your ZIP code to explore coverage in your area, then review your doctors, prescriptions and total costs." /></div>
         </article>
       </div>
     </div>
