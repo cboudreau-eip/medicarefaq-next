@@ -4,7 +4,7 @@
   "sections": [
     {
       "type": "paragraph",
-      "content": "Understand your coverage choices, the Illinois rules that may affect you, and where to find help. Start with the kind of coverage you need, then check the rules and plans that apply to your situation and location."
+      "content": "Illinois Medicare coverage includes Original Medicare (Parts A and B) and private Medicare Advantage plans for eligible Illinois residents. Depending on your coverage choice, you may also use a Medicare Supplement (Medigap) policy and prescription drug coverage to help manage costs. Federal Medicare rules apply statewide, while Illinois adds certain Medigap protections and assistance programs; private plan availability and provider networks depend on where you live."
     },
     {
       "type": "paragraph",
@@ -112,6 +112,57 @@
     {
       "type": "paragraph",
       "content": "“Medicare in Illinois” includes several different kinds of rules. Knowing which level applies prevents a local plan example from being mistaken for a statewide benefit."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Illinois Medicare enrollment snapshot",
+      "id": "illinois-medicare-enrollment-snapshot"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Measure",
+        "Illinois figure",
+        "Period and denominator"
+      ],
+      "rows": [
+        [
+          "Total Medicare enrollment reported by CMS",
+          "2,487,731",
+          "CMS Illinois fact sheet published September 28, 2026"
+        ],
+        [
+          "Medicare-eligible population in CMS monthly report",
+          "2,508,674",
+          "November 2026; CMS Eligible field"
+        ],
+        [
+          "Medicare Advantage enrollment",
+          "1,092,934 (43.6%)",
+          "November 2026; MA Enrolled divided by Eligible, rounded to one decimal; excludes Other Enrolled"
+        ],
+        [
+          "Medigap enrollment",
+          "755,576",
+          "2024; AHIP analysis of NAIC data"
+        ],
+        [
+          "Medigap share of traditional Medicare",
+          "54.8%",
+          "2024; traditional fee-for-service Medicare beneficiaries, not all Medicare beneficiaries"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "Sources: [CMS Illinois fact sheet, page 46](https://www.cms.gov/files/document/2027-medicare-advantage-part-d-landscape-state-state-fact-sheets.pdf#page=46), [CMS November 2026 enrollment report](https://www.cms.gov/data-research/statistics-trends-and-reports/medicare-advantagepart-d-contract-and-enrollment-data/monthly-enrollment-state/monthly-enrollment-state-2026-11) and [AHIP’s Illinois Medigap fact sheet](https://ahiporg-production.s3.amazonaws.com/MedSupp-in-Illinois-CY2024.pdf). These figures describe different periods and populations; do not add the percentages together or treat them as a 2027 enrollment forecast. Enrollment popularity does not establish which coverage is right for you."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "How national, state and local rules fit together",
+      "id": "how-national-state-and-local-rules-fit-together"
     },
     {
       "type": "table",
@@ -283,6 +334,21 @@
       "id": "compare-medicare-advantage-plans-and-carriers"
     },
     {
+      "type": "paragraph",
+      "content": "Compare Medicare Advantage plans using your Illinois address, doctors, prescriptions and expected care. Before weighing the Cook County examples below:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Find your doctors and hospitals under the **exact plan**, then confirm participation with both the plan and provider.",
+        "Check each medication, dosage, pharmacy and any prior authorization, step therapy or quantity limit.",
+        "Read costs for services you expect to use, rather than comparing only the premium.",
+        "Examine out-of-network terms, prior authorization and benefit exclusions in the Evidence of Coverage.",
+        "Use [Medicare Plan Finder](https://www.medicare.gov/plan-compare/) for current options at your address."
+      ]
+    },
+    {
       "type": "heading",
       "level": 3,
       "text": "Two 2027 PPO examples in Cook County",
@@ -365,29 +431,32 @@
       "content": "As a separate geography example, Blue Cross Medicare Advantage Select (HMO-POS), H3822-019, lists **DuPage and Kane** in its 2027 Summary of Benefits. Its presence in Illinois does not make it a Cook County alternative. [BCBSIL 2027 plan document, page 3](https://www.bcbsil.com/il/documents/medicare/mapd/2027/mapd-sum-hmopos-sel-il-2027.pdf)."
     },
     {
-      "type": "paragraph",
-      "content": "If you live in Sangamon, Effingham or another county, start a new availability check. Do not carry the Cook County table over to your address. In rural areas, include travel to your usual specialists and hospitals in your personal checklist; this page has not assessed any particular provider's network status."
-    },
-    {
       "type": "heading",
       "level": 3,
-      "text": "Check these details before narrowing your choices",
-      "id": "check-these-details-before-narrowing-your-choices"
+      "text": "Medicare Advantage access in rural Illinois",
+      "id": "medicare-advantage-access-in-rural-illinois"
+    },
+    {
+      "type": "paragraph",
+      "content": "CMS reports that **100% of Illinois Medicare beneficiaries have access to a Medicare Advantage plan for 2027**. That describes plan availability, not whether your nearest hospital or specialist participates. The statewide count of 136 plans is not the number available in every county. [CMS 2027 Illinois fact sheet, page 46](https://www.cms.gov/files/document/2027-medicare-advantage-part-d-landscape-state-state-fact-sheets.pdf#page=46)."
+    },
+    {
+      "type": "paragraph",
+      "content": "If you live in Effingham, Jo Daviess, Saline or another county outside the Chicago area, start with your own address in [Medicare Plan Finder](https://www.medicare.gov/plan-compare/). For rural households, a useful comparison includes the practical cost of reaching care, especially when a specialist or referral hospital is in another county or across a state line."
     },
     {
       "type": "list",
       "ordered": false,
       "items": [
-        "Find your doctors and hospitals under the **exact plan**, then confirm participation with both the plan and provider.",
-        "Check each medication, dosage, pharmacy and any prior authorization, step therapy or quantity limit.",
-        "Read costs for services you expect to use, rather than comparing only the premium.",
-        "Examine out-of-network terms, prior authorization and benefit exclusions in the Evidence of Coverage.",
-        "Use [Medicare Plan Finder](https://www.medicare.gov/plan-compare/) for current options at your address."
+        "**Map your actual care route.** Check your local hospital, primary care practice and any specialist you travel to under the exact plan name and ID. Confirm participation and whether the practice accepts new patients with both the provider and plan.",
+        "**Compare travel and network costs.** Estimate repeat trips for appointments or treatments. Ask about transportation benefits, trip limits and destinations rather than assuming the plan pays for travel.",
+        "**Check routine care away from home.** An HMO generally requires network providers, with exceptions for emergencies, out-of-area urgent care and temporary out-of-area dialysis. PPOs generally allow covered out-of-network care at a higher cost; confirm coverage and provider acceptance first.",
+        "**If a needed service is unavailable in-network, ask the plan how to arrange covered care before booking.** Get its instructions and any required authorization. Illinois SHIP can help you review the options."
       ]
     },
     {
       "type": "paragraph",
-      "content": "These checks follow the provider and drug-document guidance in the two carrier summaries; they are not a personalized plan recommendation."
+      "content": "These are individual access checks, not a finding that the named counties lack plans or providers. See Medicare.gov’s [HMO rules](https://www.medicare.gov/health-drug-plans/health-plans/your-health-plan-options/HMO), [PPO rules](https://www.medicare.gov/health-drug-plans/health-plans/your-health-plan-options/PPO), and [Illinois SHIP](https://ilaging.illinois.gov/ship)."
     },
     {
       "type": "heading",
@@ -526,6 +595,38 @@
     {
       "type": "paragraph",
       "content": "**Changing Medicare Advantage does not automatically create a right to buy Medigap without underwriting.** Check your Medigap eligibility before ending coverage. A move or loss of coverage may create other rights, but the event, timing and documents matter. If you are still working, review your employer coverage before deciding to delay Medicare. MedicareFAQ's [turning-65 guide](https://www.medicarefaq.com/medicare-enrollment/turning-65/) offers additional orientation."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Avoid the Medicare Part B late enrollment penalty",
+      "id": "avoid-the-medicare-part-b-late-enrollment-penalty"
+    },
+    {
+      "type": "paragraph",
+      "content": "Illinois residents follow the same federal Part B enrollment rules as residents of other states. If you delay Part B without qualifying for an exception, the penalty is generally **10% of the standard Part B premium for each full 12-month period** you could have had coverage but did not enroll. It usually continues for as long as you have Part B. For example, two full years of unprotected delay generally means a 20% penalty; it is not a one-time fee."
+    },
+    {
+      "type": "paragraph",
+      "content": "Before delaying Part B because you are still working, verify your Special Enrollment Period eligibility with Social Security. Medicare.gov says a qualifying Special Enrollment Period or enrollment in a Medicare Savings Program generally avoids the Part B penalty. Illinois SHIP can help you review your coverage dates, and Illinois ABE is the application route for state Medicare Savings Programs. [Official penalty rules](https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties); [our enrollment-penalty guide](/medicare-enrollment/late-penalties/)."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "IRMAA: income-related Medicare premiums in Illinois",
+      "id": "irmaa-income-related-medicare-premiums-in-illinois"
+    },
+    {
+      "type": "paragraph",
+      "content": "The income-related monthly adjustment amount, or **IRMAA**, is a federal surcharge on Part B and Part D premiums for people whose income exceeds the applicable thresholds. It is separate from a late enrollment penalty and is not an Illinois tax or an extra charge set by your Medicare Advantage carrier."
+    },
+    {
+      "type": "paragraph",
+      "content": "Social Security generally uses federal tax information from two years earlier. For this purpose, modified adjusted gross income is adjusted gross income plus tax-exempt interest; filing status also matters. Thus, 2027 premiums generally use 2025 tax information. Check the determination notice rather than using Illinois taxable income or assuming a lower-premium plan removes IRMAA. [Social Security’s premium guidance](https://www.ssa.gov/benefits/medicare/medicare-premiums.html)."
+    },
+    {
+      "type": "paragraph",
+      "content": "If retirement, reduced work or another qualifying life-changing event lowered your income, ask Social Security whether you can request a new determination using Form SSA-44 and supporting evidence. Illinois SHIP can help explain the notice, but Social Security decides the adjustment. [Request a lower IRMAA](https://www.ssa.gov/medicare/lower-irmaa); [our IRMAA guide](/faqs/irmaa/)."
     },
     {
       "type": "heading",
