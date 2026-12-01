@@ -5,6 +5,7 @@ import { FAQ_CATEGORIES } from "@/lib/faq-categories";
 const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://www.medicarefaq.com";
 
 const pages = [
+    { url: `${BASE_URL}/medicare-by-state/illinois/`, priority: "0.7", changefreq: "monthly" },
     { url: `${BASE_URL}/about-us/david-haass/`, priority: "0.7", changefreq: "monthly" },
     { url: `${BASE_URL}/medicare-101-course/coverage-gaps/`, priority: "0.7", changefreq: "monthly" },
     { url: `${BASE_URL}/medicare-101-course/choosing-a-medigap-plan/`, priority: "0.7", changefreq: "monthly" },
