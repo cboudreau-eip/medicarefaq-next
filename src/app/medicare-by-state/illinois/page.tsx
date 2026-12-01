@@ -43,15 +43,18 @@ export default function IllinoisStateHub() {
   return <SiteLayout>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
     <div className={styles.page}>
-      <nav aria-label="Breadcrumb" className={styles.breadcrumb}><a href="/">Home</a><span>/</span><span>Illinois Medicare</span></nav>
       <header className={styles.hero}>
+      <div className="container">
+      <nav aria-label="Breadcrumb" className={styles.breadcrumb}><a href="/">Home</a><span>/</span><span>Illinois Medicare</span></nav>
+
         <p className={styles.eyebrow}>MEDICARE IN ILLINOIS</p>
         <h1>{data.title}</h1>
         <p className={styles.dek}>Understand your coverage choices, the Illinois rules that may affect you, and where to find help.</p>
         <p className={styles.date}>Sources checked December 1, 2026 · 2027 plan examples</p>
         <nav className={styles.quickLinks} aria-label="Choose a coverage topic"><a href="#compare-medigap-plans-and-carriers">Medicare Supplement</a><a href="#compare-medicare-advantage-plans-and-carriers">Medicare Advantage</a><a href="#compare-part-d-using-your-prescriptions">Prescription coverage</a><a href="#help-paying-medicare-costs-in-illinois">Help paying costs</a></nav>
+      </div>
       </header>
-      <div className={styles.layout}>
+      <div className={`container ${styles.layout}`}>
         <aside className={styles.contents}><nav aria-label="On this page"><h2>In this Illinois guide</h2>{data.tableOfContents.map(item => <a key={item.id} href={`#${item.id}`}>{item.title}</a>)}</nav><div className={styles.localHelp}><strong>Free Illinois counseling</strong><p>Illinois SHIP<br/><a href="tel:18002528966">1-800-252-8966</a><br/>711 TRS</p></div></aside>
         <article className={styles.article}>
           {sections.map((section, index) => <Section key={index} section={section} index={index} />)}
