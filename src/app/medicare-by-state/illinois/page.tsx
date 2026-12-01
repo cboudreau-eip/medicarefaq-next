@@ -33,12 +33,59 @@ function Section({ section, index }: { section: BlogSectionContent; index: numbe
 }
 export default function IllinoisStateHub() {
   const sections = data.sections as BlogSectionContent[];
-  const schema = { "@context": "https://schema.org", "@type": "WebPage", name: data.title, description: data.description, url: canonical,
-    publisher: { "@type": "Organization", name: "MedicareFAQ", url: "https://www.medicarefaq.com" },
-    breadcrumb: { "@type": "BreadcrumbList", itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "https://www.medicarefaq.com/" },
-      { "@type": "ListItem", position: 2, name: "Illinois Medicare", item: canonical },
-    ] },
+  // Use the visible FAQ content as the single source of truth.
+  const faqStart = sections.findIndex(section => section.id === "frequently-asked-questions");
+  const faqEnd = sections.findIndex((section, index) => index > faqStart && section.type === "heading" && section.level === 2);
+  const faqSections = faqStart < 0 ? [] : sections.slice(faqStart + 1, faqEnd < 0 ? undefined : faqEnd);
+  const questions = faqSections.flatMap((section, index) => {
+    if (section.type !== "heading" || section.level !== 3) return [];
+    const answers: string[] = [];
+    for (let i = index + 1; i < faqSections.length && faqSections[i].type !== "heading"; i++) {
+      if (faqSections[i].type === "paragraph" && faqSections[i].content) answers.push(faqSections[i].content!);
+    }
+    if (!answers.length) return [];
+    return [{ "@type": "Question", "@id": canonical + "#" + section.id, name: section.text,
+      acceptedAnswer: { "@type": "Answer", text: answers.join("\n\n") } }];
+  });
+  const siteUrl = "https://www.medicarefaq.com";
+  const publisher = { "@id": siteUrl + "/#organization" };
+  const pageId = canonical + "#webpage";
+  const schema = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization", ...publisher, name: "MedicareFAQ", url: siteUrl,
+        logo: { "@type": "ImageObject", url: siteUrl + "/images/medicarefaq-logo.png" },
+        sameAs: ["https://www.facebook.com/MedicareFAQ", "https://www.youtube.com/channel/UCS23UfWJ0XqyCCCYIwFM41g", "https://www.linkedin.com/company/medicarefaq"],
+      },
+      { "@type": "WebSite", "@id": siteUrl + "/#website", name: "MedicareFAQ", url: siteUrl, publisher, inLanguage: "en-US" },
+      {
+        "@type": "WebPage", "@id": pageId, name: data.title, description: data.description, url: canonical,
+        isPartOf: { "@id": siteUrl + "/#website" }, publisher, inLanguage: "en-US",
+        // Matches the research date displayed on the page; do not advance for styling changes.
+        dateModified: "2026-12-01", lastReviewed: "2026-12-01",
+        about: [
+          { "@type": "Thing", name: "Medicare" },
+          { "@type": "State", name: "Illinois" },
+          { "@type": "Thing", name: "Medicare Supplement Insurance (Medigap)" },
+          { "@type": "Thing", name: "Medicare Advantage" },
+          { "@type": "Thing", name: "Medicare Part D" },
+        ],
+        breadcrumb: { "@id": canonical + "#breadcrumb" },
+        hasPart: { "@id": canonical + "#frequently-asked-questions" },
+      },
+      {
+        "@type": "BreadcrumbList", "@id": canonical + "#breadcrumb", itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: siteUrl + "/" },
+          { "@type": "ListItem", position: 2, name: "Illinois Medicare", item: canonical },
+        ],
+      },
+      {
+        "@type": "FAQPage", "@id": canonical + "#frequently-asked-questions",
+        url: canonical + "#frequently-asked-questions", name: "Frequently asked questions about Medicare in Illinois",
+        isPartOf: { "@id": pageId }, inLanguage: "en-US", mainEntity: questions,
+      },
+    ],
   };
   return <SiteLayout>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
