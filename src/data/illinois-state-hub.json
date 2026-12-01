@@ -38,25 +38,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Choose what you need help with",
-      "id": "choose-what-you-need-help-with"
-    },
-    {
-      "type": "list",
-      "ordered": false,
-      "items": [
-        "[Understand coverage choices](#compare-your-coverage-options)",
-        "[Find Illinois-specific rules](#what-changes-nationally-by-state-and-by-county)",
-        "[Compare Medigap options](#compare-medigap-plans-and-carriers)",
-        "[Compare local Medicare Advantage plans](#compare-medicare-advantage-plans-and-carriers)",
-        "[Find help paying costs](#help-paying-medicare-costs-in-illinois)",
-        "[Check enrollment timing](#enrollment-and-changing-coverage)",
-        "[Find local counseling](#illinois-resources-and-next-steps)"
-      ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Compare your coverage options",
       "id": "compare-your-coverage-options"
     },
@@ -301,7 +282,7 @@
     },
     {
       "type": "paragraph",
-      "content": "These two published Illinois offerings show why the product name and document date matter:"
+      "content": "These insurer examples show why you should check the exact policy and the date of its information:"
     },
     {
       "type": "table",
@@ -325,7 +306,7 @@
     },
     {
       "type": "paragraph",
-      "content": "Sources: [BCBSIL product page](https://www.bcbsil.com/medicare/shop-plans/medicare-supplement/guaranteed-issue-plans) and [WPS Illinois outline](https://secure.wpsic.com/sales-materials/files/31042_2026-mms-ooc-il.pdf). These are document examples, not a complete carrier directory or an endorsement. No matched current quotes were used, so this guide does not name a cheapest Medigap carrier."
+      "content": "Sources: [BCBSIL product page](https://www.bcbsil.com/medicare/shop-plans/medicare-supplement/guaranteed-issue-plans) and [WPS Illinois outline](https://secure.wpsic.com/sales-materials/files/31042_2026-mms-ooc-il.pdf). These examples explain policy choices; they are not a complete list of insurers or a price ranking. Request current quotes for the same coverage before comparing prices."
     },
     {
       "type": "heading",
@@ -356,7 +337,7 @@
     },
     {
       "type": "paragraph",
-      "content": "Both plans below list Cook County in their service areas. They were selected to demonstrate differences between two carriers' PPO plans in the same county and year. This is a small educational sample, not a ranking or the full set of available plans. Selection was based on accessible carrier documents, not sales relationships."
+      "content": "Both 2027 PPO plans below serve Cook County. Their published benefits illustrate how costs differ between plans; they are examples, not a ranking or the full list available to you."
     },
     {
       "type": "table",
@@ -504,7 +485,7 @@
     },
     {
       "type": "paragraph",
-      "content": "No statewide average premium or personal annual-cost estimate is presented here. The plan examples show selected contract terms; they do not predict your total spending."
+      "content": "Your total costs depend on the coverage you choose and the care you use. Use the plan examples to identify costs to compare, then request quotes for your situation."
     },
     {
       "type": "heading",
@@ -556,41 +537,94 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "How to enroll in Medicare in Illinois",
+      "id": "how-to-enroll-in-medicare-in-illinois"
+    },
+    {
+      "type": "paragraph",
+      "content": "Illinois residents sign up for federal Medicare through Social Security, or the Railroad Retirement Board if applicable. Illinois ABE handles state assistance applications, not your initial Medicare enrollment."
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**Step 1: Check whether enrollment is automatic.** If you started receiving Social Security or Railroad Retirement benefits at least four months before turning 65, you generally get Parts A and B automatically. Check your welcome package and start dates. Otherwise, use [Medicare’s sign-up guide](https://www.medicare.gov/basics/get-started-with-medicare/sign-up/how-do-i-sign-up-for-medicare) to identify your next step; disability, ALS and kidney-failure eligibility can follow different rules.",
+        "**Step 2: Apply for Parts A and B when needed.** Use [Social Security’s Medicare application](https://www.ssa.gov/medicare/sign-up), including its Part B-only route if you already have Part A, or call [1-800-772-1213](tel:18007721213). Have your identity details, current insurance information and coverage dates ready. If you are still working, check the timing rules below before delaying Part B.",
+        "**Step 3: Choose your additional coverage.** Compare Original Medicare with optional Medigap and Part D against Medicare Advantage. Advantage requires both Parts A and B; a stand-alone drug plan requires Part A or Part B. Use [Medicare Plan Finder](https://www.medicare.gov/plan-compare/) for health and drug plans, or contact an insurer or licensed agent for Medigap. Each has its own enrollment rules.",
+        "**Step 4: Confirm start dates before replacing coverage.** Review your Medicare card and plan confirmation, coordinate the end of existing insurance, and keep copies of applications and notices. If something is unclear, contact the enrolling agency or plan before assuming coverage has started."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "See [Medicare’s rules for joining a health or drug plan](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan). For free help understanding your choices, contact [Illinois SHIP](https://ilaging.illinois.gov/ship.html)."
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "Enrollment and changing coverage",
       "id": "enrollment-and-changing-coverage"
     },
     {
+      "type": "paragraph",
+      "content": "Signing up for Parts A and B is different from choosing or changing a private plan. Use the window that applies to the coverage you need."
+    },
+    {
       "type": "table",
       "headers": [
-        "Enrollment situation",
-        "Timing or action"
+        "Enrollment window",
+        "Coverage affected",
+        "Timing and next step"
       ],
       "rows": [
         [
-          "First signing up around age 65",
-          "The general initial enrollment window spans the three months before your birthday month, that month, and three months after. Your circumstances may change the steps."
+          "Initial enrollment around age 65",
+          "Parts A and B",
+          "Usually the seven months around your 65th birthday month: three before, the birthday month and three after. Check your start date; first-of-month birthdays have special timing."
         ],
         [
-          "Medicare Open Enrollment",
-          "October 15–December 7; qualifying changes generally begin January 1."
+          "General Enrollment Period",
+          "Part B and premium-Part A",
+          "January 1–March 31 if you missed initial enrollment and do not qualify for a Special Enrollment Period. Coverage starts the next month; penalties may apply."
+        ],
+        [
+          "Working or retiring: employer-coverage SEP",
+          "Part B",
+          "For qualifying coverage based on current employment, enroll while covered or within eight months after employment or coverage ends, whichever happens first. Check eligibility and arrange your start date before employer coverage ends."
+        ],
+        [
+          "Fall Open Enrollment",
+          "Medicare Advantage and Part D",
+          "October 15–December 7; changes generally take effect January 1. This is not a general Parts A/B signup window or a guaranteed-issue Medigap window."
         ],
         [
           "Medicare Advantage Open Enrollment",
-          "January 1–March 31 for people already enrolled in Medicare Advantage; review the permitted changes."
+          "People already in Medicare Advantage",
+          "January 1–March 31: make one change to another Advantage plan, or return to Original Medicare and join a separate drug plan. Coverage generally changes the next month."
+        ],
+        [
+          "Other Special Enrollment Periods",
+          "Medicare Advantage and Part D",
+          "Events such as a move or loss of coverage may allow changes. Deadlines depend on the event; do not apply the eight-month Part B deadline to private plans."
         ],
         [
           "Federal Medigap open enrollment",
-          "Six months starting with the first month you are 65 or older and enrolled in Part B."
+          "Medicare Supplement",
+          "Six months starting when you are both 65 or older and enrolled in Part B. Compare policies during this protected buying window."
         ],
         [
           "Illinois Medigap birthday window",
-          "The separate, restricted opportunity explained in the Illinois rules section."
+          "Eligible existing Medigap policyholders",
+          "A separate 45-day opportunity with age, insurer and benefit restrictions. See the Illinois birthday-rule section above."
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "Sources: [initial enrollment](https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-can-i-sign-up-for-medicare), [fall enrollment](https://www.medicare.gov/health-drug-plans/open-enrollment), [Advantage enrollment periods](https://www.medicare.gov/publications/12026-understanding-medicare-advantage-plans.pdf), and [Medigap enrollment](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)."
+      "content": "**Retiring or losing employer coverage?** COBRA and retiree coverage do not extend the Part B Special Enrollment Period tied to current employment. Ask Social Security about required proof of employer coverage and arrange the effective date before that coverage ends. [Check your enrollment timing](https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-can-i-sign-up-for-medicare)."
+    },
+    {
+      "type": "paragraph",
+      "content": "Sources: [initial enrollment](https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-can-i-sign-up-for-medicare), [fall enrollment](https://www.medicare.gov/health-drug-plans/open-enrollment), [Advantage enrollment periods](https://www.medicare.gov/publications/12026-understanding-medicare-advantage-plans.pdf), and [Medigap enrollment](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy). See also [General Enrollment Period and coverage start dates](https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start) and [health and drug plan enrollment windows](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan)."
     },
     {
       "type": "paragraph",
@@ -645,28 +679,29 @@
         [
           "Illinois Senior Health Insurance Program (SHIP)",
           "Free Medicare counseling for beneficiaries and caregivers.",
-          "Illinois SHIP, 1-800-252-8966, 711 TRS; Aging.SHIP@illinois.gov."
+          "[Illinois SHIP](https://ilaging.illinois.gov/ship.html)<br>[1-800-252-8966](tel:18002528966) · 711 TRS<br>[Aging.SHIP@illinois.gov](mailto:Aging.SHIP@illinois.gov)"
         ],
         [
           "Illinois Department of Insurance",
-          "State insurance information and a route for insurance questions or complaints.",
-          "Department website."
+          "Insurance questions and complaints.",
+          "[Illinois Department of Insurance](https://idoi.illinois.gov/)"
         ],
         [
           "Illinois HFS / ABE",
-          "Public-benefit application guidance, including Medicare Savings Programs.",
-          "Application guidance and ABE."
+          "Apply for state benefits, including Medicare Savings Programs.",
+          "[Application guidance](https://hfs.illinois.gov/medicalclients/medicaidguide/applying)<br>[Apply through ABE](https://abe.illinois.gov/)"
+        ],
+        [
+          "Social Security",
+          "Apply for Parts A/B and ask about enrollment or income-related premiums.",
+          "[Medicare enrollment](https://www.ssa.gov/medicare/sign-up)<br>[1-800-772-1213](tel:18007721213)"
         ],
         [
           "Medicare.gov",
-          "Federal Medicare guidance and current health/drug-plan comparison.",
-          "Medicare Plan Finder."
+          "Compare current health and drug plans.",
+          "[Medicare Plan Finder](https://www.medicare.gov/plan-compare/)"
         ]
       ]
-    },
-    {
-      "type": "paragraph",
-      "content": "Resource links: [Illinois SHIP](https://ilaging.illinois.gov/ship) · [Department website](https://idoi.illinois.gov/) · [Application guidance](https://hfs.illinois.gov/medicalclients/medicaidguide/applying) · [ABE](https://abe.illinois.gov/) · [Medicare Plan Finder](https://www.medicare.gov/plan-compare/)"
     },
     {
       "type": "paragraph",
@@ -740,61 +775,61 @@
     },
     {
       "type": "paragraph",
-      "content": "The Medicare Advantage comparison uses two 2027 PPO examples with a shared Cook County service area. The Medigap carrier section compares published product documentation rather than matched premium quotes. Named companies are examples, not a complete market list, a ranking or a personalized recommendation. Confirm current terms, availability and eligibility before making a coverage decision."
+      "content": "The Advantage examples compare two 2027 PPO plans in Cook County. The Medigap examples explain insurers’ policy information rather than comparing personalized quotes. We selected examples with publicly available documents, not based on sales relationships. Confirm current prices, availability and eligibility before choosing coverage."
     }
   ],
   "tableOfContents": [
     {
       "id": "illinois-at-a-glance",
-      "title": "Illinois at a glance"
-    },
-    {
-      "id": "choose-what-you-need-help-with",
-      "title": "Choose what you need help with"
+      "title": "At a glance"
     },
     {
       "id": "compare-your-coverage-options",
-      "title": "Compare your coverage options"
+      "title": "Coverage options"
     },
     {
       "id": "what-changes-nationally-by-state-and-by-county",
-      "title": "What changes nationally, by state and by county?"
+      "title": "Illinois rules and enrollment"
     },
     {
       "id": "compare-medigap-plans-and-carriers",
-      "title": "Compare Medigap plans and carriers"
+      "title": "Medigap plans"
     },
     {
       "id": "compare-medicare-advantage-plans-and-carriers",
-      "title": "Compare Medicare Advantage plans and carriers"
+      "title": "Medicare Advantage"
     },
     {
       "id": "compare-part-d-using-your-prescriptions",
-      "title": "Compare Part D using your prescriptions"
+      "title": "Prescription coverage"
     },
     {
       "id": "build-a-realistic-coverage-budget",
-      "title": "Build a realistic coverage budget"
+      "title": "Costs and budgeting"
     },
     {
       "id": "help-paying-medicare-costs-in-illinois",
-      "title": "Help paying Medicare costs in Illinois"
+      "title": "Help paying costs"
+    },
+    {
+      "id": "how-to-enroll-in-medicare-in-illinois",
+      "title": "How to enroll"
     },
     {
       "id": "enrollment-and-changing-coverage",
-      "title": "Enrollment and changing coverage"
+      "title": "Enrollment windows"
     },
     {
       "id": "illinois-resources-and-next-steps",
-      "title": "Illinois resources and next steps"
+      "title": "Illinois resources"
     },
     {
       "id": "frequently-asked-questions",
-      "title": "Frequently asked questions"
+      "title": "FAQs"
     },
     {
       "id": "about-this-guide-and-its-sources",
-      "title": "About this guide and its sources"
+      "title": "Sources and methodology"
     }
   ]
 }
