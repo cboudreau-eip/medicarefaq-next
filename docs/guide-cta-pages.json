@@ -269,7 +269,8 @@
     "https://www.medicarefaq.com/blog/50-impacts-of-lowering-medicare-eligibility-age-to-50/",
     "https://www.medicarefaq.com/blog/cms-prolongs-2026-moratorium-on-medicare-home-health-enrollm/",
     "https://www.medicarefaq.com/blog/documentation-needed-apply-medicare/",
-    "https://www.medicarefaq.com/blog/7-essential-steps-for-minnesotans-facing-medicare-advantage/"
+    "https://www.medicarefaq.com/blog/7-essential-steps-for-minnesotans-facing-medicare-advantage/",
+    "https://www.medicarefaq.com/medicare-part-c/medicare-advantage-plans/illinois/"
   ],
   "automatic": {
     "/blog/medicare-acos-to-waive-part-b-copays-key-changes-in-2027/": {
@@ -923,6 +924,10 @@
     "/blog/7-essential-steps-for-minnesotans-facing-medicare-advantage/": {
       "variant": "advantage",
       "description": "Comparing Medicare Advantage options? Enter your ZIP code to explore plans in your area. Benefits and availability vary by plan."
+    },
+    "/medicare-part-c/medicare-advantage-plans/illinois/": {
+      "variant": "advantage",
+      "description": "Comparing Medicare Advantage options in Illinois? Enter your ZIP code to explore plans in your area. Benefits, provider networks and availability vary by plan."
     }
   }
 }
