@@ -3,156 +3,23 @@
 /**
  * Illinois Medicare Supplement Comparison Page
  * Route: /medicare-supplement-plans/illinois/
- * Key differentiators: 750K enrollees (largest of our state pages so far),
- *                      BCBS Illinois dominates at 48.2% market share,
- *                      Plan G from $113/mo in Chicago, unusually high Plan F legacy adoption (44%),
- *                      State Farm headquartered in Bloomington IL
+ * Educational policy comparison aligned with the Illinois state hub.
  */
 
-import { useState } from "react";
+import { IllinoisCarrierComparison, IllinoisMedigapReferences } from "@/components/IllinoisMedigapReferences";
 import Link from "next/link";
-import {
-  ChevronDown,
-  ChevronUp,
-  Phone,
-  ArrowRight,
-  Shield,
-  Star,
-  Users,
-  TrendingDown,
-  Award,
-  Building2,
-  CheckCircle2,
-  XCircle,
-  Info,
-  MapPin,
-  BarChart3,
-  Clock,
-  AlertTriangle,
-  DollarSign,
-  PieChart,
-} from "lucide-react";
+import { ChevronDown, Phone, ArrowRight, Shield, Building2, CheckCircle2, XCircle, Info, MapPin, Clock, AlertTriangle } from "lucide-react";
 import ArticleGuideCta from "@/components/ArticleGuideCta";
 import ZipFormModal from "@/components/ZipFormModal";
-import EddieProTip from "@/components/EddieProTip";
 import {
   ILLINOIS_CARRIERS,
   ILLINOIS_STATS,
   ILLINOIS_FAQS,
-  SCORING_METHODOLOGY,
   type IllinoisCarrier,
 } from "@/lib/illinois-medigap-data";
 import { trackPhoneClick } from "@/lib/analytics";
 
-/* ─── Score Badge Color ─── */
-function getScoreColor(score: number) {
-  if (score >= 4.5) return "bg-emerald-100 text-emerald-800 border-emerald-200";
-  if (score >= 4.0) return "bg-blue-100 text-blue-800 border-blue-200";
-  if (score >= 3.5) return "bg-amber-100 text-amber-800 border-amber-200";
-  return "bg-slate-100 text-slate-800 border-slate-200";
-}
-
-/* ─── Star Rating Display ─── */
-function StarRating({ score }: { score: number }) {
-  const fullStars = Math.floor(score);
-  const hasHalf = score - fullStars >= 0.3;
-  return (
-    <div className="flex items-center gap-0.5">
-      {Array.from({ length: 5 }).map((_, i) => (
-        <Star
-          key={i}
-          className={`w-4 h-4 ${
-            i < fullStars
-              ? "fill-amber-400 text-amber-400"
-              : i === fullStars && hasHalf
-              ? "fill-amber-400/50 text-amber-400"
-              : "fill-slate-200 text-slate-200"
-          }`} aria-hidden="true" />
-      ))}
-    </div>
-  );
-}
-
-/* ─── Carrier Card ─── */
-function CarrierCard({
-  carrier,
-  rank,
-}: {
-  carrier: IllinoisCarrier;
-  rank: number;
-}) {
-  const [expanded, setExpanded] = useState(false);
-
-  return (
-    <div className="border border-slate-200 rounded-xl overflow-hidden hover:border-blue-300 hover:shadow-md transition-all">
-      {/* Badge header */}
-      <div className="bg-slate-50 px-5 py-2 border-b border-slate-200 flex items-center justify-between">
-        <span className="text-xs font-bold text-slate-500 uppercase tracking-wider">
-          {carrier.badge}
-        </span>
-        <span className="text-xs text-slate-400">#{rank}</span>
-      </div>
-
-      {/* Main content */}
-      <div className="p-5">
-        <div className="flex flex-col md:flex-row md:items-start gap-5">
-          {/* Left: Name + Score */}
-          <div className="flex-1 min-w-0">
-            <div className="flex items-start gap-3 mb-3">
-              <div className="w-12 h-12 bg-blue-900 rounded-lg flex items-center justify-center shrink-0">
-                <Building2 className="w-6 h-6 text-white" aria-hidden="true" />
-              </div>
-              <div>
-                <h3 className="text-lg font-bold text-slate-900">
-                  {carrier.displayName}
-                </h3>
-                <div className="flex items-center gap-2 mt-1">
-                  <StarRating score={carrier.medicareFaqScore} />
-                  <span
-                    className={`text-xs font-bold px-2 py-0.5 rounded-full border ${getScoreColor(
-                      carrier.medicareFaqScore
-                    )}`}
-                  >
-                    {carrier.medicareFaqScore.toFixed(1)}
-                  </span>
-                  <span className="text-xs text-slate-500">
-                    MedicareFAQ Score
-                  </span>
-                </div>
-              </div>
-            </div>
-
-            {/* Quick stats row */}
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-4">
-              <div className="text-center p-2 bg-slate-50 rounded-lg">
-                <p className="text-xs text-slate-500 mb-0.5">Plan G</p>
-                <p className="text-sm font-bold text-slate-900">
-                  {carrier.planGMonthly}/mo
-                </p>
-              </div>
-              <div className="text-center p-2 bg-slate-50 rounded-lg">
-                <p className="text-xs text-slate-500 mb-0.5">Plan N</p>
-                <p className="text-sm font-bold text-slate-900">
-                  {carrier.planNMonthly}/mo
-                </p>
-              </div>
-              <div className="text-center p-2 bg-slate-50 rounded-lg">
-                <p className="text-xs text-slate-500 mb-0.5">AM Best</p>
-                <p className="text-sm font-bold text-slate-900">
-                  {carrier.amBestRating}
-                </p>
-              </div>
-              <div className="text-center p-2 bg-slate-50 rounded-lg">
-                <p className="text-xs text-slate-500 mb-0.5">Plans</p>
-                <p className="text-sm font-bold text-slate-900">
-                  {carrier.plansOffered.length} types
-                </p>
-              </div>
-            </div>
-          </div>
-
-          {/* Right: CTA */}
-          <div className="flex flex-col gap-2 md:w-48 shrink-0">
+function CarrierCard({carrier}: {carrier: IllinoisCarrier; rank: number}) { return <div className="border border-slate-200 rounded-xl p-5"><div className="flex flex-col md:flex-row gap-5"><div className="flex-1"><h3 className="text-lg font-bold text-slate-900">{carrier.displayName}</h3><p className="text-sm text-slate-600 mt-2">Ask whether this insurer offers the policy you want for your address and effective date, and request its legal issuer name, written premium, discounts and renewal pricing. This quote request is not a confirmation of availability or a carrier ranking.</p></div><div className="flex flex-col gap-2 md:w-48 shrink-0">
             <ZipFormModal
               pageSection="illinois_carrier_card"
               triggerId={`illinois-carrier-${carrier.id}`}
@@ -181,71 +48,7 @@ function CarrierCard({
               <Phone className="w-3.5 h-3.5" aria-hidden="true" /> (888) 335-8996
             </a>
           </div>
-        </div>
-
-        {/* Expand/collapse for pros/cons */}
-        <button
-          onClick={() => setExpanded(!expanded)}
-          className="mt-4 flex items-center gap-1 text-sm text-blue-600 hover:text-blue-800 font-medium transition-colors"
-        >
-          {expanded ? "Hide details" : "Show pros & cons"}
-          {expanded ? (
-            <ChevronUp className="w-4 h-4" aria-hidden="true" />
-          ) : (
-            <ChevronDown className="w-4 h-4" aria-hidden="true" />
-          )}
-        </button>
-
-        {expanded && (
-          <div className="mt-4 pt-4 border-t border-slate-100 grid md:grid-cols-2 gap-4">
-            <div>
-              <p className="text-xs font-bold text-emerald-700 uppercase tracking-wider mb-2">
-                Pros
-              </p>
-              <ul className="space-y-1.5">
-                {carrier.pros.map((pro, i) => (
-                  <li
-                    key={i}
-                    className="flex items-start gap-2 text-sm text-slate-700"
-                  >
-                    <CheckCircle2 className="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" aria-hidden="true" />
-                    {pro}
-                  </li>
-                ))}
-              </ul>
-            </div>
-            <div>
-              <p className="text-xs font-bold text-red-700 uppercase tracking-wider mb-2">
-                Cons
-              </p>
-              <ul className="space-y-1.5">
-                {carrier.cons.map((con, i) => (
-                  <li
-                    key={i}
-                    className="flex items-start gap-2 text-sm text-slate-700"
-                  >
-                    <XCircle className="w-4 h-4 text-red-400 shrink-0 mt-0.5" aria-hidden="true" />
-                    {con}
-                  </li>
-                ))}
-              </ul>
-            </div>
-            <div className="md:col-span-2 mt-2">
-              <p className="text-xs text-slate-500">
-                <strong>Plans offered in Illinois:</strong>{" "}
-                {carrier.plansOffered.map((p) => `Plan ${p}`).join(", ")}
-                {" | "}
-                <strong>Discounts:</strong> {carrier.discounts}
-                {" | "}
-                <strong>Complaints:</strong> {carrier.complaintRecord}
-              </p>
-            </div>
-          </div>
-        )}
-      </div>
-    </div>
-  );
-}
+</div></div>; }
 
 /* ─── FAQ Accordion ─── */
 function FAQItem({ question, answer }: { question: string; answer: string }) {
@@ -294,10 +97,10 @@ export default function IllinoisPageContent() {
               <span className="text-2xl font-black text-white">IL</span>
             </div>
             <span className="text-xs font-bold px-3 py-1 rounded-full border bg-teal-100 text-teal-800 border-teal-200">
-              Updated February 2026
+              Sources checked December 1, 2026
             </span>
             <span className="text-xs font-bold px-3 py-1 rounded-full border bg-blue-100 text-blue-800 border-blue-200">
-              750K+ Medigap Enrollees
+              Illinois Medigap Guide
             </span>
           </div>
 
@@ -305,62 +108,18 @@ export default function IllinoisPageContent() {
             className="text-3xl md:text-5xl font-bold text-white mb-3 max-w-3xl"
             style={{ fontFamily: "'Merriweather', serif" }}
           >
-            Best Medicare Supplement Plans in Illinois 2026
+            Medicare Supplement Plans in Illinois: Coverage and Costs
           </h1>
-          <p className="text-lg text-slate-300 max-w-2xl mb-6">
-            Illinois has over {ILLINOIS_STATS.medigapEnrollees} Medigap enrollees
-            - one of the largest markets in the country. Plan G starts at{" "}
-            {ILLINOIS_STATS.lowestPlanGPremium} in Chicago. We compared{" "}
-            {ILLINOIS_STATS.numberOfCarriers} carriers to find the best coverage
-            for Illinois seniors.
-          </p>
+          <p className="text-lg text-slate-300 max-w-2xl mb-6">Compare Medigap benefits, policy costs and Illinois enrollment protections. Medigap supplements Original Medicare; it does not replace it or pay Medicare Advantage cost sharing.</p>
 
-          {/* Quick stats */}
-          <div className="flex flex-wrap gap-4 mb-8">
-            <div className="flex items-center gap-2 text-sm text-slate-300">
-              <Users className="w-4 h-4 text-teal-400" aria-hidden="true" />
-              <span>
-                <strong className="text-white">
-                  {ILLINOIS_STATS.medigapEnrollees}
-                </strong>{" "}
-                Illinois Medigap enrollees
-              </span>
-            </div>
-            <div className="flex items-center gap-2 text-sm text-slate-300">
-              <DollarSign className="w-4 h-4 text-teal-400" aria-hidden="true" />
-              <span>
-                Plan G from{" "}
-                <strong className="text-white">
-                  {ILLINOIS_STATS.lowestPlanGPremium}
-                </strong>{" "}
-                in Chicago
-              </span>
-            </div>
-            <div className="flex items-center gap-2 text-sm text-slate-300">
-              <TrendingDown className="w-4 h-4 text-teal-400" aria-hidden="true" />
-              <span>
-                Plan N from{" "}
-                <strong className="text-white">
-                  {ILLINOIS_STATS.lowestPlanNPremium}
-                </strong>
-              </span>
-            </div>
-            <div className="flex items-center gap-2 text-sm text-slate-300">
-              <PieChart className="w-4 h-4 text-amber-400" aria-hidden="true" />
-              <span>
-                BCBS Illinois holds{" "}
-                <strong className="text-white">48.2%</strong> market share
-              </span>
-            </div>
-          </div>
-
+          <p className="text-slate-300 mb-6"><Link href="/medicare-by-state/illinois/" className="text-white underline">Start with the Illinois Medicare hub</Link> for all coverage choices, enrollment and local help.</p>
           <div className="flex flex-wrap gap-3">
             <ZipFormModal
               pageSection="illinois_hero"
               triggerId="illinois-hero-compare"
               coverageType="ms"
               title="Compare Illinois Medigap Rates"
-              subtitle="Enter your ZIP code to see personalized rates from top Medigap carriers in your area of Illinois."
+              subtitle="Enter your ZIP code to see personalized rates from Medigap insurers in your area of Illinois."
               buttonLabel="Compare Plans"
               trigger={
                 <button className="inline-flex items-center gap-2 bg-teal-600 hover:bg-teal-500 text-white font-semibold px-6 py-3 rounded-lg transition-colors">
@@ -386,82 +145,11 @@ export default function IllinoisPageContent() {
         </div>
       </section>
 
-      {/* BCBS Illinois Spotlight Banner */}
-      <section className="bg-blue-50 border-b border-blue-200">
-        <div className="container py-5">
-          <div className="flex items-start gap-4 max-w-4xl">
-            <div className="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center shrink-0">
-              <PieChart className="w-5 h-5 text-blue-700" aria-hidden="true" />
-            </div>
-            <div>
-              <p className="font-bold text-blue-900 text-base mb-1">
-                Blue Cross Blue Shield of Illinois Dominates the Market
-              </p>
-              <p className="text-sm text-blue-800">
-                BCBS of Illinois holds a remarkable{" "}
-                <strong>48.2% of the state&apos;s Medigap market</strong> - the
-                largest share of any single carrier in any state we&apos;ve
-                reviewed. While BCBS Illinois is not in NerdWallet&apos;s national
-                top-rated list, its dominant local presence, strong brand
-                recognition, and broad provider network make it a carrier worth
-                comparing alongside the national options listed below.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Trust Bar */}
-      <section className="border-b border-slate-200 bg-slate-50">
-        <div className="container py-4">
-          <div className="flex flex-wrap items-center justify-center gap-6 text-xs text-slate-600">
-            <div className="flex items-center gap-1.5">
-              <Shield className="w-4 h-4 text-blue-600" aria-hidden="true" />
-              <span>
-                <strong>{ILLINOIS_CARRIERS.length}</strong> carriers analyzed
-              </span>
-            </div>
-            <div className="flex items-center gap-1.5">
-              <BarChart3 className="w-4 h-4 text-blue-600" aria-hidden="true" />
-              <span>Data-driven MedicareFAQ Scores</span>
-            </div>
-            <div className="flex items-center gap-1.5">
-              <DollarSign className="w-4 h-4 text-emerald-600" aria-hidden="true" />
-              <span>
-                Plan G from {ILLINOIS_STATS.lowestPlanGPremium} in Chicago
-              </span>
-            </div>
-            <div className="flex items-center gap-1.5">
-              <Award className="w-4 h-4 text-amber-500" aria-hidden="true" />
-              <span>State Farm rated #1 overall in Illinois</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* Intro Section */}
       <section className="py-12 border-b border-slate-100">
         <div className="container max-w-4xl">
-          <p className="text-slate-700 text-base leading-relaxed mb-4">
-            More than 750,000 people in Illinois have Medicare Supplement
-            Insurance, or Medigap - making Illinois one of the largest Medigap
-            markets in the country. Plan G starts at $113 per month in Chicago
-            for a 65-year-old female nonsmoker, offering strong value in a
-            competitive market. Illinois has over 30 carriers licensed to sell
-            Medigap, giving enrollees a wide range of options at various price
-            points.
-          </p>
-          <p className="text-slate-700 text-base leading-relaxed">
-            One notable feature of the Illinois market is the unusually high
-            adoption of Plan F (44% of enrollees), reflecting a large base of
-            legacy enrollees who enrolled before Plan F was discontinued for new
-            Medicare beneficiaries in 2020. For new enrollees, Plan G is the
-            most comprehensive option available, covering all out-of-pocket costs
-            except the annual Part B deductible ($283 in 2026). Illinois uses
-            attained-age rating, meaning premiums increase as you age, so
-            enrolling during your Open Enrollment Period at 65 is the best
-            strategy.
-          </p>
+          <p className="text-slate-700 text-base leading-relaxed mb-4">Start by comparing plan letters, then request quotes for the same policy version. Your age, location, tobacco status, discounts, eligibility and effective date can affect the premium. There is no single statewide price established by this guide.</p>
+          <p className="text-slate-700 text-base leading-relaxed">Plan G and Plan N are two options to compare. Neither covers the Part B deductible. Standard Plan G covers Part B excess charges; Plan N does not and can require certain office and emergency-room copays. The coverage chart below describes these differences.</p>
           <ArticleGuideCta path="/medicare-supplement-plans/illinois/" />
         </div>
       </section>
@@ -473,13 +161,9 @@ export default function IllinoisPageContent() {
             className="text-2xl md:text-3xl font-bold text-slate-900 mb-2"
             style={{ fontFamily: "'Merriweather', serif" }}
           >
-            Compare the Best Medicare Supplement Plans in Illinois
+            Request Illinois Medicare Supplement quotes
           </h2>
-          <p className="text-slate-600 mb-8">
-            Our top-rated Medigap carriers in Illinois, ranked by the MedicareFAQ
-            Score. Premiums shown are for a 65-year-old female nonsmoker in
-            Chicago. Rates in Springfield, Rockford, and other regions may vary.
-          </p>
+          <p className="text-slate-600 mb-8">Ask insurers about availability and terms using the quote options below. This is not a complete insurer directory or a ranked shortlist. Review the sourced carrier-document comparison below, and ask an agent which insurers they represent.</p>
 
           <div className="space-y-4">
             {ILLINOIS_CARRIERS.map((carrier, i) => (
@@ -498,71 +182,9 @@ export default function IllinoisPageContent() {
           >
             Medicare Supplement Prices in Illinois
           </h2>
-          <p className="text-slate-600 mb-6">
-            Sample monthly premiums from our top-scoring carriers. Rates shown
-            are for a 65-year-old female nonsmoker in Chicago and include
-            available household discounts. Illinois uses attained-age rating -
-            premiums will increase as you age. Rates in Springfield, Rockford,
-            and other cities may differ.
-          </p>
+          <p className="text-slate-600 mb-6">For a meaningful price comparison, obtain quotes for the same person, plan letter, policy version and effective date. Check how discounts and rating methods affect future premiums.</p>
 
-          <div className="bg-white rounded-xl border border-slate-200 overflow-hidden">
-            <div className="overflow-x-auto">
-              <table className="w-full text-sm">
-                <thead>
-                  <tr className="bg-blue-900 text-white">
-                    <th className="text-left px-5 py-3 font-semibold">
-                      Insurance Company
-                    </th>
-                    <th className="text-center px-5 py-3 font-semibold">
-                      Plan G Monthly
-                    </th>
-                    <th className="text-center px-5 py-3 font-semibold">
-                      Plan N Monthly
-                    </th>
-                    <th className="text-center px-5 py-3 font-semibold">
-                      MedicareFAQ Score
-                    </th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {ILLINOIS_CARRIERS.map((carrier, i) => (
-                    <tr
-                      key={carrier.id}
-                      className={i % 2 === 0 ? "bg-white" : "bg-slate-50"}
-                    >
-                      <td className="px-5 py-3 font-medium text-slate-900">
-                        {carrier.displayName}
-                      </td>
-                      <td className="px-5 py-3 text-center font-semibold text-slate-700">
-                        {carrier.planGMonthly}
-                      </td>
-                      <td className="px-5 py-3 text-center font-semibold text-slate-700">
-                        {carrier.planNMonthly}
-                      </td>
-                      <td className="px-5 py-3 text-center">
-                        <span
-                          className={`inline-block text-xs font-bold px-2 py-0.5 rounded-full border ${getScoreColor(
-                            carrier.medicareFaqScore
-                          )}`}
-                        >
-                          {carrier.medicareFaqScore.toFixed(1)}
-                        </span>
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-            <div className="px-5 py-3 bg-slate-50 border-t border-slate-200">
-              <p className="text-xs text-slate-500">
-                <strong>Lowest available in Illinois (Chicago):</strong> Plan G
-                from {ILLINOIS_STATS.lowestPlanGPremium} | Plan N from{" "}
-                {ILLINOIS_STATS.lowestPlanNPremium} | Source: CMS Medicare Plan
-                Finder, NerdWallet Feb 2026
-              </p>
-            </div>
-          </div>
+          <IllinoisCarrierComparison />
 
           <div className="mt-6 text-center">
             <ZipFormModal
@@ -570,7 +192,7 @@ export default function IllinoisPageContent() {
               triggerId="illinois-premium-table-cta"
               coverageType="ms"
               title="See Rates in Your Illinois ZIP Code"
-              subtitle="Premiums vary by city in Illinois. Enter your ZIP code to see exact rates from all available carriers in your area."
+              subtitle="Premiums vary by city in Illinois. Enter your ZIP code to see quotes from participating insurers in your area."
               buttonLabel="Compare Plans"
               trigger={
                 <button className="inline-flex items-center gap-2 bg-teal-600 hover:bg-teal-500 text-white font-semibold px-6 py-3 rounded-lg transition-colors">
@@ -591,10 +213,7 @@ export default function IllinoisPageContent() {
           >
             Plan G vs. Plan N in Illinois
           </h2>
-          <p className="text-slate-600 mb-6">
-            Plan G and Plan N are the two most popular Medicare Supplement plans
-            for new enrollees in Illinois. Here is how they compare.
-          </p>
+          <p className="text-slate-600 mb-6">Compare selected standard Plan G and Plan N benefits below. This is not a complete policy description; high-deductible Plan G is a separate version. Read the individual Illinois guides for additional detail.</p>
 
           <div className="bg-white rounded-xl border border-slate-200 overflow-hidden">
             <div className="overflow-x-auto">
@@ -625,12 +244,12 @@ export default function IllinoisPageContent() {
                       n: { covered: true, note: "*" },
                     },
                     {
-                      feature: "Part A deductible ($1,736)",
+                      feature: "Part A deductible ($1,736 in 2026; $1,776 in 2027)",
                       g: { covered: true },
                       n: { covered: true },
                     },
                     {
-                      feature: "Part B deductible ($283)",
+                      feature: "Part B deductible ($283 in 2026; $292 in 2027)",
                       g: { covered: false },
                       n: { covered: false },
                     },
@@ -645,7 +264,7 @@ export default function IllinoisPageContent() {
                       n: { covered: true },
                     },
                     {
-                      feature: "Foreign travel emergency",
+                      feature: "Foreign travel emergency (80%, subject to policy limits)",
                       g: { covered: true },
                       n: { covered: true },
                     },
@@ -660,7 +279,7 @@ export default function IllinoisPageContent() {
                       n: { text: "Up to $50" },
                     },
                     {
-                      feature: "Avg. monthly premium (Chicago)",
+                      feature: "Monthly premium",
                       g: {
                         text: ILLINOIS_STATS.averagePlanGPremium,
                         bold: true,
@@ -741,31 +360,6 @@ export default function IllinoisPageContent() {
         </div>
       </section>
 
-      {/* Eddie Pro Tip */}
-      <section className="py-0 pb-2">
-        <div className="container max-w-4xl">
-          <EddieProTip
-            tip={
-              <>
-                <strong>
-                  BCBS of Illinois holds 48.2% of the market but is not in the
-                  national top-rated lists - always compare it alongside national
-                  carriers.
-                </strong>{" "}
-                HealthSpring offers the lowest Plan G in Chicago at $118/mo but
-                has a far-higher-than-expected complaint rate. Wellabe at $124/mo
-                is a better middle ground. If you are currently on Plan F, you
-                cannot switch to Plan G without passing medical underwriting after
-                your OEP ends - so if you are happy with your coverage, staying
-                put may be the right call. State Farm is headquartered in
-                Bloomington, IL, giving it a strong local agent presence
-                throughout the state.
-              </>
-            }
-          />
-        </div>
-      </section>
-
       {/* Illinois-Specific Notes */}
       <section className="py-12 bg-slate-50">
         <div className="container max-w-4xl">
@@ -798,16 +392,9 @@ export default function IllinoisPageContent() {
               <AlertTriangle className="w-5 h-5 text-amber-600 shrink-0 mt-0.5" aria-hidden="true" />
               <div>
                 <p className="font-semibold text-slate-900 mb-1">
-                  No Birthday Rule in Illinois
+                  Illinois Birthday Rule: Ages 65–75
                 </p>
-                <p className="text-sm text-slate-600">
-                  Illinois does not have a birthday rule. Unlike California, which
-                  allows enrollees to switch to an equal or lesser plan during a
-                  60-day window each year around their birthday, Illinois enrollees
-                  can only switch Medigap plans after their OEP by passing medical
-                  underwriting. This makes your initial enrollment decision
-                  especially important.
-                </p>
+                <p className="text-sm text-slate-600">Existing Medigap policyholders ages 65 through 75 have a 45-day window beginning on their birthday to buy equal or lesser benefits from the same issuer or an affiliate authorized in Illinois, with protection against health-based denial or pricing discrimination. The rule does not allow unrestricted carrier changes or benefit upgrades. <Link href="/blog/illinois-birthday-rule/" className="text-blue-700 underline">Read the Illinois switching guide</Link>.</p>
               </div>
             </div>
 
@@ -815,15 +402,9 @@ export default function IllinoisPageContent() {
               <Info className="w-5 h-5 text-blue-600 shrink-0 mt-0.5" aria-hidden="true" />
               <div>
                 <p className="font-semibold text-slate-900 mb-1">
-                  Attained-Age Rating
+                  Compare Rating Methods
                 </p>
-                <p className="text-sm text-slate-600">
-                  Illinois uses attained-age rating, which means your Medigap
-                  premium increases as you get older. Premiums are based on your
-                  current age and rise each year. Enrolling during your OEP at
-                  age 65 is the best strategy to lock in the lowest possible
-                  starting rate.
-                </p>
+                <p className="text-sm text-slate-600">Ask how the insurer rates the exact policy. Attained-age premiums can rise as you age; issue-age and community-rated policies use different methods. Inflation and other factors can still raise premiums. Initial enrollment does not lock in a lifelong price.</p>
               </div>
             </div>
 
@@ -833,15 +414,7 @@ export default function IllinoisPageContent() {
                 <p className="font-semibold text-slate-900 mb-1">
                   Plan F Legacy Enrollees
                 </p>
-                <p className="text-sm text-slate-600">
-                  Illinois has one of the highest Plan F adoption rates in the
-                  country at 44%. Plan F is no longer available to new Medicare
-                  enrollees who became eligible on or after January 1, 2020.
-                  Existing Plan F enrollees can keep their coverage indefinitely,
-                  but cannot switch to Plan G without passing medical underwriting
-                  after their OEP ends. Plan G is the most comprehensive option
-                  available to new enrollees.
-                </p>
+                <p className="text-sm text-slate-600">People first eligible for Medicare on or after January 1, 2020 cannot buy Plan F or Plan C. Existing Plan F policyholders may keep coverage. A switch to Plan G may qualify for Illinois birthday-rule protection if the age, issuer or affiliate, timing and benefit conditions are met; otherwise check any separate enrollment rights or underwriting requirements.</p>
               </div>
             </div>
 
@@ -882,57 +455,8 @@ export default function IllinoisPageContent() {
         </div>
       </section>
 
-      {/* Scoring Methodology */}
-      <section className="py-12">
-        <div className="container max-w-4xl">
-          <h2
-            className="text-2xl md:text-3xl font-bold text-slate-900 mb-2"
-            style={{ fontFamily: "'Merriweather', serif" }}
-          >
-            MedicareFAQ Scoring Methodology
-          </h2>
-          <p className="text-slate-600 mb-6">
-            The MedicareFAQ Score rates Medicare Supplement carriers on a scale
-            of 1.0 to 5.0 based on five key factors. Our ratings are independent
-            and not influenced by advertising relationships.
-          </p>
+      <IllinoisMedigapReferences current="supplement" />
 
-          <div className="bg-white border border-slate-200 rounded-xl overflow-hidden">
-            {SCORING_METHODOLOGY.factors.map((factor, i) => (
-              <div
-                key={factor.name}
-                className={`flex items-start gap-4 p-4 ${
-                  i < SCORING_METHODOLOGY.factors.length - 1
-                    ? "border-b border-slate-100"
-                    : ""
-                }`}
-              >
-                <div className="w-16 shrink-0">
-                  <span className="text-sm font-bold text-blue-600">
-                    {factor.weight}
-                  </span>
-                </div>
-                <div>
-                  <p className="font-semibold text-slate-900 text-sm">
-                    {factor.name}
-                  </p>
-                  <p className="text-xs text-slate-500 mt-0.5">
-                    {factor.description}
-                  </p>
-                </div>
-              </div>
-            ))}
-            <div className="px-4 py-3 bg-slate-50 border-t border-slate-200">
-              <p className="text-xs text-slate-500">
-                Last updated: {SCORING_METHODOLOGY.lastUpdated} | Data sources:{" "}
-                {SCORING_METHODOLOGY.dataSource}
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      
       {/* ─── Explore Plans Section ─── */}
       <section className="py-12 bg-white border-t border-slate-100">
         <div className="container max-w-5xl">
@@ -956,13 +480,13 @@ export default function IllinoisPageContent() {
                 </div>
                 <div>
                   <div className="font-bold text-slate-900">Plan G Rates</div>
-                  <div className="text-xs text-teal-600 font-medium">Most Popular</div>
+                  <div className="text-xs text-teal-600 font-medium">Standard Benefits</div>
                 </div>
               </div>
               <p className="text-sm text-slate-600 mb-3">
-                Compare Plan G premiums from 30+ carriers in Illinois. Covers everything except the Part B deductible.
+                Understand standard Plan G benefits, remaining expenses and how to compare policy quotes.
               </p>
-              <p className="text-sm text-teal-700 mt-2 font-medium">Illinois has a limited birthday rule for ages 65-75 - you can switch within your current insurer annually.</p>
+              <p className="text-sm text-teal-700 mt-2 font-medium">Check the birthday rule’s age, issuer or affiliate, timing and benefit restrictions before switching.</p>
               <div className="flex items-center gap-1 text-teal-600 font-semibold text-sm group-hover:gap-2 transition-all mt-3">
                 Compare IL Plan G Rates
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" /></svg>
@@ -982,27 +506,27 @@ export default function IllinoisPageContent() {
                 </div>
               </div>
               <p className="text-sm text-slate-600 mb-3">
-                Lower premiums with small copays. A strong alternative to Plan G for healthy beneficiaries.
+                Compare premiums against office and emergency-room copays, excess charges and your expected care.
               </p>
               <div className="flex items-center gap-1 text-blue-600 font-semibold text-sm group-hover:gap-2 transition-all mt-3">
                 Compare Plan N Rates
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" /></svg>
               </div>
             </a>
-            <div className="block bg-slate-50 border-2 border-slate-200 rounded-2xl p-6 opacity-75">
+            <Link href="/medicare-supplement-plans/high-deductible-plan-g/" className="block bg-slate-50 border-2 border-slate-200 rounded-2xl p-6">
               <div className="flex items-center gap-3 mb-3">
                 <div className="w-10 h-10 bg-slate-200 rounded-xl flex items-center justify-center">
                   <span className="text-slate-500 font-bold text-sm">HD</span>
                 </div>
                 <div>
                   <div className="font-bold text-slate-700">High-Deductible Plan G</div>
-                  <div className="text-xs text-slate-500 font-medium">Coming Soon</div>
+                  <div className="text-xs text-slate-500 font-medium">National Guide</div>
                 </div>
               </div>
               <p className="text-sm text-slate-500 mb-3">
-                Lowest monthly premiums with a higher deductible. Best for those who rarely use healthcare.
+                A separate version with a higher deductible. Compare premium savings against the additional costs you could pay.
               </p>
-            </div>
+            </Link>
           </div>
         </div>
       </section>
@@ -1029,13 +553,12 @@ export default function IllinoisPageContent() {
         <div className="container max-w-4xl">
           <div className="p-8 bg-gradient-to-br from-blue-900 to-slate-900 rounded-2xl text-white">
             <h3 className="text-2xl font-bold mb-3">
-              Find the Best Medigap Rate in Your Illinois ZIP Code
+              Compare Medigap Options in Your Illinois ZIP Code
             </h3>
             <p className="text-slate-300 mb-6 max-w-2xl">
-              Illinois has over 30 Medigap carriers competing for your business.
-              Enter your ZIP code to see exact rates from all available carriers
-              in your area - and remember, your Open Enrollment Period is the
-              best time to lock in coverage without medical underwriting.
+              Enter your ZIP code to explore quotes from participating insurers.
+              Confirm your enrollment protections, policy version and effective
+              date before applying.
             </p>
             <div className="flex flex-wrap gap-3">
               <ZipFormModal
@@ -1043,7 +566,7 @@ export default function IllinoisPageContent() {
                 triggerId="illinois-bottom-cta-compare"
                 coverageType="ms"
                 title="Compare Illinois Medigap Rates"
-                subtitle="Enter your ZIP code to get personalized Medigap rates from all available carriers in your area of Illinois."
+                subtitle="Enter your ZIP code to explore Medigap options from participating insurers in your area of Illinois."
                 buttonLabel="Compare Plans"
                 trigger={
                   <button className="inline-flex items-center gap-2 bg-teal-600 hover:bg-teal-500 text-white font-semibold px-6 py-3 rounded-lg transition-colors">

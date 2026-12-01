@@ -3,15 +3,15 @@ import SiteLayout from "@/components/SiteLayout";
 import IllinoisPlanNContent from "./PageContent";
 
 export const metadata: Metadata = {
-  title: "Best Medicare Supplement Plan N Rates in Illinois (2026) | MedicareFAQ",
+  title: "Medicare Supplement Plan N in Illinois: Coverage and Costs",
   description:
-    "Compare Plan N rates from 30+ carriers in Illinois. See the cheapest Plan N premiums starting at $78/mo, carrier ratings, and discounts for 2026.",
+    "Compare Plan N benefits, policy costs and Illinois Medigap enrollment protections. Learn what to check when requesting carrier quotes.",
   alternates: {
     canonical: "https://www.medicarefaq.com/medicare-supplement-plans/illinois/plan-n/",
   },
   openGraph: {
-    title: "Best Medicare Supplement Plan N Rates in Illinois (2026) | MedicareFAQ",
-    description: "Compare Plan N rates from 30+ carriers in Illinois. Cheapest premiums, carrier ratings, and discounts for 2026.",
+    title: "Medicare Supplement Plan N in Illinois: Coverage and Costs",
+    description: "Compare Plan N benefits, policy costs and Illinois Medigap enrollment protections. Learn what to check when requesting carrier quotes.",
     url: "https://www.medicarefaq.com/medicare-supplement-plans/illinois/plan-n/",
     type: "article",
   },
@@ -21,10 +21,10 @@ export default function Page() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    headline: "Best Medicare Supplement Plan N Rates in Illinois (2026)",
-    description: "Compare Plan N rates from 30+ carriers in Illinois for 2026.",
+    headline: "Medicare Supplement Plan N in Illinois: Coverage and Costs",
+    description: "Compare Plan N benefits, policy costs and Illinois Medigap enrollment protections. Learn what to check when requesting carrier quotes.",
     url: "https://www.medicarefaq.com/medicare-supplement-plans/illinois/plan-n/",
-    dateModified: "2026-08-07",
+    dateModified: "2026-12-01",
     author: { "@type": "Organization", name: "MedicareFAQ" },
     publisher: { "@type": "Organization", name: "MedicareFAQ", logo: { "@type": "ImageObject", url: "https://www.medicarefaq.com/images/medicarefaq-logo.png" } },
   };

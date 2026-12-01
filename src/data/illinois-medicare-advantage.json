@@ -65,6 +65,10 @@
       "content": "This guide uses Cook, Sangamon and Effingham counties to show how that comparison works. The plans below are examples, not rankings or endorsements. For an introduction to how this coverage works, see our [Medicare Advantage overview](https://www.medicarefaq.com/medicare-part-c/medicare-advantage-plans/)."
     },
     {
+      "type": "paragraph",
+      "content": "For the wider coverage decision, use the [Illinois Medicare hub](/medicare-by-state/illinois/#compare-your-coverage-options). It explains Original Medicare, Medigap and Part D alongside state protections and [help paying Medicare costs](/medicare-by-state/illinois/#help-paying-medicare-costs-in-illinois). This guide focuses on comparing individual Advantage plans by county."
+    },
+    {
       "type": "heading",
       "level": 2,
       "text": "Start with your county and the correct plan year",
@@ -158,7 +162,7 @@
     },
     {
       "type": "paragraph",
-      "content": "An HMO generally requires network care, with exceptions such as emergencies and out-of-area urgent care. A PPO generally allows covered out-of-network care at a higher cost. HMO-POS benefits permit only the out-of-network services specified by that plan; the label does not mean unlimited access. Review [Medicare's HMO explanation](https://www.medicare.gov/health-drug-plans/health-plans/your-health-plan-options/HMO) and [PPO explanation](https://www.medicare.gov/health-drug-plans/health-plans/your-health-plan-options/PPO) before comparing the price difference."
+      "content": "An HMO generally requires network care, with exceptions such as emergencies, out-of-area urgent care and temporary out-of-area dialysis. A PPO generally allows covered out-of-network care at a higher cost. HMO-POS benefits permit only the out-of-network services specified by that plan; the label does not mean unlimited access. Review [Medicare's HMO explanation](https://www.medicare.gov/health-drug-plans/health-plans/your-health-plan-options/HMO) and [PPO explanation](https://www.medicare.gov/health-drug-plans/health-plans/your-health-plan-options/PPO) before comparing the price difference."
     },
     {
       "type": "heading",
@@ -387,7 +391,7 @@
     },
     {
       "type": "paragraph",
-      "content": "If you are considering Original Medicare with a supplement instead, compare that option separately using our [Illinois Medicare Supplement guide](https://www.medicarefaq.com/medicare-supplement-plans/illinois/). Do not assume an opportunity to leave Medicare Advantage also guarantees that a Medigap insurer must accept your application. Check your [Medigap enrollment protections](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy) separately."
+      "content": "If you are considering Original Medicare with a supplement instead, compare that option separately using our [Illinois Medicare Supplement guide](https://www.medicarefaq.com/medicare-supplement-plans/illinois/). Do not assume an opportunity to leave Medicare Advantage also guarantees that a Medigap insurer must accept your application. Check your [Medigap enrollment protections](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy) separately. Illinois’s [Medigap birthday rule](/blog/illinois-birthday-rule/) applies to qualifying existing Medigap policyholders, not to a first Medigap purchase after leaving Advantage. Review the hub’s [enrollment guidance](/medicare-by-state/illinois/#enrollment-and-changing-coverage) for the different coverage windows."
     },
     {
       "type": "heading",

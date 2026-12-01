@@ -3,16 +3,16 @@ import SiteLayout from "@/components/SiteLayout";
 import IllinoisPageContent from "./PageContent";
 
 export const metadata: Metadata = {
-  title: "Best Medicare Supplement Plans in Illinois 2026 | MedicareFAQ",
+  title: "Medicare Supplement Plans in Illinois: Coverage and Costs",
   description:
-    "Compare the best Medicare Supplement (Medigap) plans in Illinois for 2026. See top carrier ratings, Plan G premiums from $113/mo in Chicago, Illinois enrollment rules, and find the right coverage for your needs.",
+    "Compare Illinois Medigap benefits, carrier policy documents, costs and enrollment protections. Explore Plan G, Plan N and the Illinois birthday rule.",
   alternates: {
     canonical: "https://www.medicarefaq.com/medicare-supplement-plans/illinois/",
   },
   openGraph: {
-    title: "Best Medicare Supplement Plans in Illinois 2026 | MedicareFAQ",
+    title: "Medicare Supplement Plans in Illinois: Coverage and Costs",
     description:
-      "Compare the best Medicare Supplement (Medigap) plans in Illinois for 2026. See top carrier ratings, Plan G premiums from $113/mo in Chicago, Illinois enrollment rules, and find the right coverage for your needs.",
+      "Compare Illinois Medigap benefits, carrier policy documents, costs and enrollment protections. Explore Plan G, Plan N and the Illinois birthday rule.",
     url: "https://www.medicarefaq.com/medicare-supplement-plans/illinois/",
     type: "article",
     images: [
@@ -27,10 +27,10 @@ export default function Page() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    headline: "Best Medicare Supplement Plans in Illinois 2026 | MedicareFAQ",
-    description: "Compare the best Medicare Supplement (Medigap) plans in Illinois for 2026. See top carrier ratings, Plan G premiums from $113/mo in Chicago, Illinois enrollment rules, and find the right coverage for your needs.",
+    headline: "Medicare Supplement Plans in Illinois: Coverage and Costs",
+    description: "Compare Illinois Medigap benefits, carrier policy documents, costs and enrollment protections. Explore Plan G, Plan N and the Illinois birthday rule.",
     url: "https://www.medicarefaq.com/medicare-supplement-plans/illinois/",
-    dateModified: "2026-01-01",
+    dateModified: "2026-12-01",
     author: { "@type": "Organization", name: "MedicareFAQ" },
     publisher: {
       "@type": "Organization",

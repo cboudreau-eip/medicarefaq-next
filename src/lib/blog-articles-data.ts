@@ -8858,147 +8858,215 @@ export const blogArticles: BlogArticleData[] = [
       relatedSlugs: ["the-essentials-medicare-supplement-vs-medicare-advantage-explained", "key-questions-to-ask-when-comparing-medicare-advantage-plans", "medicare-advantage-uncovering-the-unexpected-out-of-pocket-expenses", "medicare-costs-2026", "medicare-advantage-extra-benefits-explained-whats-really-included", "alternative-to-medicare"],
     },
 {
-      slug: "illinois-birthday-rule",
-      seo: {
-        title: "Illinois Birthday Rule: How it Helps You Change Medigap Plans",
-        description: 'Illinois birthday rule: 45 days from your birthday to change Medigap plans through your current insurer, no underwriting. Ages 65\u201375. Check eligibility for 2026.',
-        canonical: "https://www.medicarefaq.com/blog/illinois-birthday-rule/",
-        ogImage: "https://images.pexels.com/photos/7810954/pexels-photo-7810954.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
-      },
-      title: "Illinois Birthday Rule: How it Helps You Change Medigap Plans",
-      excerpt: "Illinois gives Medicare Supplement policyholders a special annual window to switch plans without medical underwriting. Learn how the Illinois birthday rule works and how to use it.",
-      category: "Medicare Supplement",
-      categoryColor: "#4F46E5",
-      date: "April 8, 2026",
-      author: "David Haass",
-      reviewer: "Ashlee Zareczny",
-      readTime: "8 min read",
-      featured: false,
-      image: "https://images.pexels.com/photos/7810954/pexels-photo-7810954.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
-      imageAlt: "Couple toast with champagne beside gold \"60\" balloons and party bunting",
-      answerBlock: "Illinois gives Medigap policyholders ages 65\u201375 a 45-day window starting on their birthday to switch plans without medical underwriting. You can change to a plan with equal or lesser benefits from your current insurer or its affiliates. No health questions are asked during this window.",
-      keyTakeaways: ["Illinois allows Medicare Supplement policyholders ages 65\u201375 to switch plans once per year without health questions or medical underwriting during a 45-day window starting on their birthday", "The birthday rule applies to policyholders ages 65-75 with Medigap plans in Illinois, allowing them to switch to equal or lesser plans from their current insurer", "You must submit your application within 45 days of your birthday, and your new coverage takes effect on the first day of the following month", "This valuable benefit lets you upgrade plans, downgrade to save money, or switch carriers without worrying about pre-existing conditions being excluded"],
-      tableOfContents: [
-        { id: "what-is-the-illinois-birthday-rule", title: "What is the Illinois Birthday Rule?" },
-        { id: "how-the-birthday-rule-works", title: "How the Birthday Rule Works" },
-        { id: "eligible-plans-and-carriers", title: "Which Plans and Carriers are Eligible?" },
-        { id: "important-timing-requirements", title: "Important Timing Requirements" },
-        { id: "benefits-of-switching-plans", title: "Why Illinois Seniors Switch Plans" },
-        { id: "common-questions-answered", title: "Common Questions about the Birthday Rule" }],
-      sections: [
-        {
-          type: "paragraph",
-          content: "If you're a Medicare Supplement policyholder in Illinois, you have access to one of the most consumer-friendly protections in the country. The Illinois birthday rule gives policyholders ages 65\u201375 the opportunity to switch [Medigap plans](/medicare-supplement-plans) once each year without having to answer health questions or undergo medical underwriting. This means you won\'t be denied coverage due to pre-existing conditions, and you won\'t pay higher premiums based on your health status. For seniors managing multiple health conditions or looking to save money on premiums, this annual window can be a game-changer.",
-        },
-        {
-          type: "heading",
-          level: 2,
-          text: "What Is the Illinois Birthday Rule?",
-          id: "what-is-the-illinois-birthday-rule",
-        },
-        {
-          type: "paragraph",
-          content: "The Illinois birthday rule is a state insurance regulation that protects Medicare Supplement policyholders by guaranteeing them the right to switch Medigap plans during a 45-day window starting on their birthday without medical underwriting. This rule is unique to Illinois and represents a significant advantage for beneficiaries in the state. Unlike most other states where switching Medigap plans requires answering detailed health questions and potentially facing denials or higher rates, Illinois requires insurers to accept applications during the 45-day birthday window without any health-related restrictions.",
-        },
-        {
-          type: "paragraph",
-          content: "The rule applies regardless of your current health status, your age, or how long you've been enrolled in your current Medigap plan. Whether you\'re switching to a plan with better benefits, switching to a different carrier for lower premiums, or even downgrading to a less expensive plan, the insurance company must accept your application during the eligible window. This protection is particularly valuable for seniors who have developed new health conditions since their original Medigap enrollment or whose circumstances have changed.",
-        },
-        {
-          type: "heading",
-          level: 2,
-          text: "How the Birthday Rule Works",
-          id: "how-the-birthday-rule-works",
-        },
-        {
-          type: "paragraph",
-          content: "The Illinois birthday rule operates on a simple calendar-based system tied to your birthday. Here\'s how the process works in practice. Starting on your birthday each year, you have 45 days to apply for a different Medigap plan from your current insurer or its affiliates without undergoing medical underwriting. The insurance company cannot ask you health questions, cannot deny your application based on health status, and cannot charge you a higher premium due to pre-existing conditions.",
-        },
-        {
-          type: "paragraph",
-          content: "To use the birthday rule, contact your current insurer or its affiliates during your 45-day birthday window. You'll complete an application for your new Medigap plan, but unlike typical applications, you won\'t need to answer health history questions or submit medical records. The insurance company will process your application within the standard timeframe, and your new coverage will take effect on the first day of the month following your application. Your old policy will terminate, so you\'ll have continuous Medigap coverage without any gaps.",
-        },
-        {
-          type: "callout",
-          calloutType: "tip",
-          calloutTitle: "Mark Your Birthday",
-          calloutText: "Mark your birthday on your calendar. Your 45-day switching window starts on your birthday each year. This ensures you don\'t miss your annual window to switch plans. Many beneficiaries regret missing this opportunity and waiting another full year to switch.",
-        },
-        {
-          type: "heading",
-          level: 2,
-          text: "Which Plans and Carriers Are Eligible?",
-          id: "eligible-plans-and-carriers",
-        },
-        {
-          type: "paragraph",
-          content: "The Illinois birthday rule applies to all Medicare Supplement policies issued or renewed in Illinois after a certain effective date. Nearly all major Medigap carriers operating in Illinois must honor this rule, including companies like AARP, Mutual of Omaha, Cigna, Humana, and others. You can switch from any approved Medigap plan to any other approved plan, or from one insurance carrier to another. The rule covers all standard Medigap plans available in Illinois, such as [Plan A](/medicare-supplement-plans/plan-a), [Plan B](/medicare-supplement-plans/plan-b), Plan C, Plan D, [Plan F](/medicare-supplement-plans/plan-f), [Plan G](/medicare-supplement-plans/plan-g), Plan K, Plan L, Plan M, and [Plan N](/medicare-supplement-plans/plan-n).",
-        },
-        {
-          type: "paragraph",
-          content: "One important distinction is that the birthday rule applies only to Medigap policies, not to Medicare Advantage plans or other types of supplemental coverage. If you have a Medicare Advantage plan, you would follow different open enrollment rules. Additionally, if your current Medigap policy was issued or renewed outside of Illinois, the birthday rule may not apply, though you may have other protections depending on your state of residence.",
-        },
-        {
-          type: "heading",
-          level: 2,
-          text: "Important Timing Requirements",
-          id: "important-timing-requirements",
-        },
-        {
-          type: "paragraph",
-          content: "Timing is critical when using the Illinois birthday rule. You have exactly 45 days starting on your birthday to submit an application for a new Medigap plan. The day your policy renews or was originally issued is day zero. Days one through 45 represent your window. If you apply on day 31 or later, you'll be outside the birthday rule window and will need to answer health questions, which may result in coverage denials or exclusions for pre-existing conditions.",
-        },
-        {
-          type: "table",
-          headers: ["Timeline Element", "What Happens"],
-          rows: [["Birthday", "Your 45-day window starts on your birthday each year"], ["Days 1-45 After Birthday", "You can apply for a new plan from your current insurer without health underwriting"], ["Day 46 and Beyond", "Birthday rule no longer applies; standard health underwriting required"], ["New Coverage Effective Date", "First day of the month following your approved application"], ["Old Policy Termination", "Typically ends when new coverage begins; verify no coverage gaps"]],
-        },
-        {
-          type: "paragraph",
-          content: "Your new plan's effective date will be the first day of the month following your application approval. For example, if your birthday is March 15 and you apply on March 20, your new Medigap coverage will begin on May 1. Your old policy will end on April 30. This means you\'ll always have continuous coverage. Be mindful of billing dates, as your new carrier will bill according to their standard schedule for coverage beginning on the first of the month.",
-        },
-        {
-          type: "heading",
-          level: 2,
-          text: "Why Illinois Seniors Switch Plans",
-          id: "benefits-of-switching-plans",
-        },
-        {
-          type: "paragraph",
-          content: "Illinois seniors use the birthday rule for several practical reasons. The most common motivation is reducing monthly premiums. Medigap rates vary significantly among carriers and even among plans offered by the same company. Without the birthday rule, a senior with new health issues couldn't switch to a lower-cost plan because they\'d face medical underwriting. With the rule, you can shop for better rates annually. If you\'ve been paying $180 per month for your Plan G and find another carrier offering the same Plan G for $145 per month, you can make the switch during your birthday month.",
-        },
-        {
-          type: "paragraph",
-          content: "Another common reason is upgrading plan benefits. Perhaps when you first enrolled in Medicare Supplement coverage, Plan A seemed affordable, but now you find yourself frustrated with higher out-of-pocket costs. During your birthday month, you can upgrade to [Plan G](/medicare-supplement-plans/plan-g) or [Plan N](/medicare-supplement-plans/plan-n), which offer more comprehensive coverage. You might also switch if your health needs have changed and you want different covered services. The birthday rule makes these decisions truly optional rather than subject to health screening.",
-        },
-        {
-          type: "paragraph",
-          content: "Some seniors switch carriers for customer service reasons. If you've had poor experiences with your current insurance company\'s claims processing or customer service, the birthday rule lets you move to a carrier with better ratings. Others switch because they want to consolidate coverage with a company that also handles their Part D prescription drug plan or other insurance needs. The flexibility this rule provides means you\'re never locked into a plan or carrier due to health concerns.",
-        },
-        {
-          type: "heading",
-          level: 2,
-          text: "Common Questions About the Birthday Rule",
-          id: "common-questions-answered",
-        },
-        {
-          type: "faq",
-          faqs: [
-            { question: "What if I Miss My 45-day Birthday Window?", answer: "You'll need to wait until your next birthday to use the birthday rule again. If you want to switch outside the birthday month, you\'ll face standard medical underwriting, which may include health questions and potential coverage exclusions. Some carriers may also apply waiting periods or higher premiums. Mark your birthday and set a reminder to avoid missing this opportunity." },
-            { question: "Can I Switch Plans Multiple Times in One Calendar Year?", answer: "No. The Illinois birthday rule allows one switch per calendar year during your 45-day birthday window. You cannot make multiple switches during the same year, even if you change your mind. Choose your new plan carefully before submitting your application." },
-            { question: "Does the Birthday Rule Apply to My Current Insurer Only?", answer: "Yes. The Illinois birthday rule applies to your current insurer or its authorized affiliates. During your 45-day birthday window, your insurer must allow you to switch to a plan with equal or lesser benefits without medical underwriting." },
-            { question: "Will There be a Gap in My Coverage When I Switch Plans?", answer: "No, the birthday rule is designed to prevent coverage gaps. Your new plan takes effect on the first day of the month following your application, and your old plan terminates when the new one begins. Verify the effective dates with your new carrier to confirm continuous coverage." },
-            { question: "Can an Insurance Company Charge Me a Higher Rate Because of My Age or Health?", answer: "No. During your birthday month, insurance companies cannot use medical underwriting to adjust your rates or deny coverage. They must accept your application at standard rates for your age and the plan you're choosing. This protection is one of the primary benefits of the Illinois birthday rule." }],
-        }
-      ],
-      faqs: [
-        { question: "What Exactly is the Illinois Birthday Rule?", answer: "The Illinois birthday rule is a state regulation that allows Medicare Supplement policyholders ages 65\u201375 to switch Medigap plans once per year during a 45-day window starting on their birthday without medical underwriting, health questions, or risk of coverage denial." },
-        { question: "When Can I Use the Birthday Rule?", answer: "You can use it during the 45 days starting on your birthday each year. You must submit your application within this 45-day window to your current insurer or its affiliates." },
-        { question: "What Happens if I Apply outside My Birthday Window?", answer: "If you apply more than 45 days after your birthday, standard medical underwriting applies. The insurance company will ask health questions, may deny coverage for pre-existing conditions, and could charge higher premiums based on your health status. You'll need to wait until your next birthday month to avoid underwriting." },
-        { question: "Can I Switch to Any Medigap Plan or Carrier?", answer: "You can switch to a Medigap plan with equal or lesser benefits offered by your current insurer or its authorized affiliates. You could downgrade to save money or move to a different plan letter, all without health-related restrictions during your 45-day birthday window. Note: switching to a completely different carrier is not covered under this rule." },
-        { question: "How Much Could I Save by Using the Birthday Rule to Switch Plans?", answer: "Savings vary widely depending on the plans you're comparing and the carriers offering them. Some seniors save $20-$50 per month by switching carriers for the same plan. Others save more by switching to different plan types. Shopping during your birthday month is worth the effort, as these savings add up to hundreds or thousands of dollars annually." }],
-      relatedSlugs: ["when-to-switch-medigap-plans-what-you-need-to-know", "the-best-time-to-enroll-in-a-medicare-supplement-plan-and-why-it-matters", "how-the-medigap-free-look-period-protects-you", "10-questions-to-ask-before-buying-a-medicare-supplement-plan", "medigap-birthday-rule"],
+  "slug": "illinois-birthday-rule",
+  "seo": {
+    "title": "Illinois Birthday Rule: How it Helps You Change Medigap Plans",
+    "description": "Illinois Medigap birthday rule: ages 65–75, a 45-day window, equal or lesser benefits, and the same issuer or authorized affiliate. Learn how to coordinate a switch.",
+    "canonical": "https://www.medicarefaq.com/blog/illinois-birthday-rule/",
+    "ogImage": "https://images.pexels.com/photos/7810954/pexels-photo-7810954.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop"
+  },
+  "title": "Illinois Birthday Rule: How it Helps You Change Medigap Plans",
+  "excerpt": "Learn who qualifies for the Illinois Medigap birthday window, which policy changes it protects, and how to confirm deadlines and coverage dates.",
+  "category": "Medicare Supplement",
+  "categoryColor": "#4F46E5",
+  "date": "April 8, 2026",
+  "author": "David Haass",
+  "reviewer": "Ashlee Zareczny",
+  "readTime": "8 min read",
+  "featured": false,
+  "image": "https://images.pexels.com/photos/7810954/pexels-photo-7810954.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
+  "imageAlt": "Couple toast with champagne beside gold \"60\" balloons and party bunting",
+  "answerBlock": "Illinois Medigap policyholders ages 65 through 75 have a 45-day annual window beginning on their birthday to buy equal or lesser benefits from the same issuer or an affiliate authorized in Illinois. The rule protects against health-based denial or pricing discrimination; it does not allow unrestricted carrier changes or benefit upgrades.",
+  "keyTakeaways": [
+    "You must already have a Medigap policy and be age 65 through 75.",
+    "The 45-day window begins on your birthday, not your policy anniversary.",
+    "The replacement must offer equal or lesser benefits through the same issuer or an authorized affiliate.",
+    "Confirm application deadlines, approval, effective dates and cancellation instructions in writing."
+  ],
+  "tableOfContents": [
+    {
+      "id": "what-is-the-illinois-birthday-rule",
+      "title": "What is the Illinois Birthday Rule?"
     },
+    {
+      "id": "how-the-birthday-rule-works",
+      "title": "How the Birthday Rule Works"
+    },
+    {
+      "id": "eligible-plans-and-carriers",
+      "title": "Which Plans and Carriers are Eligible?"
+    },
+    {
+      "id": "important-timing-requirements",
+      "title": "Important Timing Requirements"
+    },
+    {
+      "id": "benefits-of-switching-plans",
+      "title": "Why Illinois Seniors Switch Plans"
+    },
+    {
+      "id": "common-questions-answered",
+      "title": "Common Questions about the Birthday Rule"
+    }
+  ],
+  "sections": [
+    {
+      "type": "paragraph",
+      "content": "**Sources checked December 1, 2026.** Use this guide to confirm your eligibility, compare permitted changes and coordinate a replacement policy. For other coverage choices, enrollment and local help, start with our [Illinois Medicare hub](/medicare-by-state/illinois/)."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "What Is the Illinois Birthday Rule?",
+      "id": "what-is-the-illinois-birthday-rule"
+    },
+    {
+      "type": "paragraph",
+      "content": "The birthday window is an Illinois Medigap protection, separate from federal Medicare Advantage and Part D enrollment periods. [Illinois Insurance Code, section 363(8)](https://www.ilga.gov/Documents/legislation/ilcs/documents/021500050K363.htm) specifies the age, timing, issuer and benefit conditions. The current law includes authorized affiliates, effective January 1, 2026."
+    },
+    {
+      "type": "paragraph",
+      "content": "Health protection does not guarantee the same premium or a lower price. Your new policy can have different benefits and pricing. It also does not create a right to buy Medigap for the first time after leaving Medicare Advantage."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "How the Birthday Rule Works",
+      "id": "how-the-birthday-rule-works"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Confirm your age, current policy and birthday-window dates with your insurer.",
+        "Ask for the legal names of eligible issuers or affiliates and the policies they offer. Do not infer affiliation from a similar brand name.",
+        "Obtain a written comparison showing equal or lesser benefits, current premiums, discounts and the proposed effective date.",
+        "Submit the application during the protected window and retain proof of submission.",
+        "Confirm approval and coordinate the end of the old policy. Do not assume the replacement automatically cancels it."
+      ]
+    },
+    {
+      "type": "callout",
+      "calloutType": "tip",
+      "calloutTitle": "Confirm the deadline before applying",
+      "calloutText": "Your birthday begins the 45-day window. Ask the insurer to confirm the last application date and required documents. Arrange effective dates separately; the statute does not promise an automatic gap-free replacement."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Which Plans and Carriers Are Eligible?",
+      "id": "eligible-plans-and-carriers"
+    },
+    {
+      "type": "paragraph",
+      "content": "The birthday rule permits equal or lesser benefits through the same issuer or an affiliate authorized to transact business in Illinois. It does not let you choose any unrelated insurer or upgrade to richer benefits. For example, moving from Plan N to standard Plan G adds benefits and is not protected by this rule. Ask the insurer to confirm any proposed benefit comparison."
+    },
+    {
+      "type": "paragraph",
+      "content": "Compare our [Illinois Plan G guide](/medicare-supplement-plans/illinois/plan-g/) and [Illinois Plan N guide](/medicare-supplement-plans/illinois/plan-n/), then use the [Illinois Supplement guide](/medicare-supplement-plans/illinois/) to compare policy versions and quote assumptions. Eligibility restrictions on Plans C and F remain relevant; a birthday window does not override them."
+    },
+    {
+      "type": "paragraph",
+      "content": "Medicare Advantage is a different coverage arrangement. If you are considering leaving it, review the [Illinois Advantage guide](/medicare-part-c/medicare-advantage-plans/illinois/) and check any separate Medigap protections before ending coverage."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Important Timing Requirements",
+      "id": "important-timing-requirements"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Stage",
+        "What to confirm"
+      ],
+      "rows": [
+        [
+          "Before your birthday",
+          "Gather your existing policy, benefits, renewal premium and questions."
+        ],
+        [
+          "Birthday and the 45-day window",
+          "Apply within the window beginning on your birthday; confirm the final date with the insurer."
+        ],
+        [
+          "After the window",
+          "A separate open-enrollment or guaranteed-issue protection may apply; otherwise underwriting may be required."
+        ],
+        [
+          "Replacement effective date",
+          "Obtain written approval and the actual start date."
+        ],
+        [
+          "Ending the old policy",
+          "Confirm cancellation instructions and any overlap or refund terms. Do not assume automatic termination."
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "The birthday application window and the policy effective date are different things. Ask the insurer when coverage starts and how the 30-day free-look period applies. [Medicare explains switching and policy review](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies); overlapping policies can require paying both premiums."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Why Illinois Seniors Switch Plans",
+      "id": "benefits-of-switching-plans"
+    },
+    {
+      "type": "paragraph",
+      "content": "A lower premium can be useful, but compare the annual savings against any benefits you give up. A move from standard Plan G to Plan N may introduce office and ER copays and exposure to Part B excess charges. Use actual quotes, not a statewide savings promise."
+    },
+    {
+      "type": "paragraph",
+      "content": "If the available issuer or affiliate does not meet your needs, ask whether a separate protected enrollment right applies. Outside a protection, insurers may use underwriting. The birthday rule itself does not guarantee a move to an unrelated carrier or a richer plan."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Common Questions About the Birthday Rule",
+      "id": "common-questions-answered"
+    },
+    {
+      "type": "paragraph",
+      "content": "For help with eligibility or dates, contact [Illinois SHIP](https://ilaging.illinois.gov/ship.html) at **1-800-252-8966 (711 TRS)**. Bring your current policy and proposed replacement. SHIP provides free counseling, separate from a brokerage quote request."
+    },
+    {
+      "type": "paragraph",
+      "content": "Sources: [Illinois Insurance Code, section 363](https://www.ilga.gov/Documents/legislation/ilcs/documents/021500050K363.htm), [Illinois SHIP Medicare Choices guide](https://ilaging.illinois.gov/content/dam/soi/en/web/aging/ship/documents/medicare-choices.pdf), [Medicare Medigap enrollment protections](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy), and [standardized benefit comparison](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I switch to any insurer or upgrade my benefits?",
+      "answer": "No. The birthday rule protects equal or lesser benefits from the same issuer or an affiliate authorized in Illinois. It does not protect an unrestricted carrier change or a benefit upgrade."
+    },
+    {
+      "question": "Does the rule apply at every age?",
+      "answer": "No. You must be at least 65 and no more than 75 and already have a Medigap policy. Other state or federal protections may apply outside those conditions."
+    },
+    {
+      "question": "What happens if I miss the window?",
+      "answer": "Check whether a separate open-enrollment or guaranteed-issue protection applies. Otherwise underwriting may apply. The birthday window recurs while you satisfy the statutory conditions."
+    },
+    {
+      "question": "Will my old policy automatically end when the new one starts?",
+      "answer": "Do not assume that it will. Confirm the replacement approval and effective date, then follow the old insurer’s cancellation instructions. Review overlap and free-look terms before ending coverage."
+    },
+    {
+      "question": "Does the rule guarantee lower premiums?",
+      "answer": "No. It protects against health-based denial or pricing discrimination for an eligible change. It does not freeze age-based pricing or guarantee savings. Compare actual premiums and benefits."
+    }
+  ],
+  "relatedSlugs": [
+    "when-to-switch-medigap-plans-what-you-need-to-know",
+    "the-best-time-to-enroll-in-a-medicare-supplement-plan-and-why-it-matters",
+    "how-the-medigap-free-look-period-protects-you",
+    "10-questions-to-ask-before-buying-a-medicare-supplement-plan",
+    "medigap-birthday-rule"
+  ]
+},
 {
       slug: "medicare-and-hsa-rules-what-happens-when-you-turn-65",
       seo: {
