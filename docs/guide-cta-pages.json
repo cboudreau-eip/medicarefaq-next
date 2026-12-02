@@ -272,7 +272,8 @@
     "https://www.medicarefaq.com/blog/7-essential-steps-for-minnesotans-facing-medicare-advantage/",
     "https://www.medicarefaq.com/medicare-part-c/medicare-advantage-plans/illinois/",
     "https://www.medicarefaq.com/blog/illinois-birthday-rule/",
-    "https://www.medicarefaq.com/medicare-part-d/illinois/"
+    "https://www.medicarefaq.com/medicare-part-d/illinois/",
+    "https://www.medicarefaq.com/medicare-by-state/illinois/help-paying-medicare-costs/"
   ],
   "automatic": {
     "/blog/medicare-acos-to-waive-part-b-copays-key-changes-in-2027/": {
@@ -938,6 +939,10 @@
     "/medicare-part-d/illinois/": {
       "variant": "part-d",
       "description": "Comparing prescription coverage in Illinois? Enter your ZIP code to explore Part D options, then review your medicines, pharmacies and estimated annual costs."
+    },
+    "/medicare-by-state/illinois/help-paying-medicare-costs/": {
+      "variant": "medicare",
+      "description": "Reviewing your coverage as well as assistance options? Enter your ZIP code to explore Medicare plans. This optional comparison form does not apply for Medicaid, a Medicare Savings Program or Extra Help."
     }
   }
 }

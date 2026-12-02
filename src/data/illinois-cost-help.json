@@ -1,0 +1,334 @@
+{
+  "title": "Help Paying Medicare Costs in Illinois",
+  "seoTitle": "Help Paying Medicare Costs in Illinois: MSP & Extra Help",
+  "description": "Find Illinois Medicare Savings Programs, Extra Help and free counseling. Review 2026 eligibility standards, application steps and help with Medicare bills.",
+  "checked": "December 2, 2026",
+  "date": "2026-12-02",
+  "keyTakeaways": [
+    "Illinois MSPs can help with Medicare premiums; QMB adds medical cost-sharing protections.",
+    "Extra Help addresses prescription drug costs and has a separate application route.",
+    "Income exclusions matter. Illinois DHS makes the eligibility decision.",
+    "Apply through official agencies or ask SHIP for free help."
+  ],
+  "sections": [
+    {
+      "type": "heading",
+      "text": "Which kind of Medicare cost do you need help paying?",
+      "id": "start-here",
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": "Start with the expense causing the problem: a premium deducted from Social Security, a medical bill, or a prescription at the pharmacy. Different programs address different costs. You can ask about more than one program; applying for assistance is separate from choosing an insurance plan."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Your concern",
+        "Program or next step"
+      ],
+      "rows": [
+        [
+          "Part B premiums or Medicare medical cost sharing",
+          "Ask Illinois about a Medicare Savings Program (MSP). QMB provides broader assistance than SLIB or QI-1."
+        ],
+        [
+          "Part D premiums and prescription costs",
+          "Check federal Extra Help through Social Security, or whether you already qualify automatically."
+        ],
+        [
+          "Additional medical or support needs",
+          "Ask Illinois about full Medicaid as well as MSP assistance. Their eligibility rules and benefits differ."
+        ],
+        [
+          "Timing of prescription payments",
+          "Ask your drug plan about the Medicare Prescription Payment Plan. It spreads payments but does not lower total drug costs."
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "For assistance applications, go directly to [Illinois ABE](https://abe.illinois.gov/access/) or [Social Security’s Extra Help application page](https://www.ssa.gov/medicare/part-d-extra-help). For help deciding where to start, contact [Illinois SHIP](https://ilaging.illinois.gov/ship.html) at **1-800-252-8966 (711 TRS)**. The optional coverage-comparison form below does not apply for these benefits."
+    },
+    {
+      "type": "heading",
+      "text": "Compare Illinois Medicare Savings Programs",
+      "id": "medicare-savings-programs",
+      "level": 2
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Program",
+        "What it helps pay",
+        "Important distinction"
+      ],
+      "rows": [
+        [
+          "Qualified Medicare Beneficiary (QMB)",
+          "Part A premiums, if owed; Part B premiums; Medicare-covered Part A/B deductibles, coinsurance and copayments",
+          "Includes federal protection against billing you for Medicare cost sharing."
+        ],
+        [
+          "Specified Low-Income Medicare Beneficiary (SLIB / SLMB)",
+          "Part B premiums",
+          "Illinois uses SLIB; Medicare.gov uses SLMB. It does not provide QMB’s full cost-sharing assistance."
+        ],
+        [
+          "Qualifying Individual (QI-1 / QI)",
+          "Part B premiums",
+          "Annual application is required. Funding is limited, with priority for previous recipients; QI is unavailable if you qualify for other Medicaid benefits."
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "QMB, SLIB and QI also qualify you for Extra Help. A separate, narrower program, **QDWI**, helps pay Part A premiums for certain people with disabilities who lost premium-free Part A after returning to work. Ask DHS whether that situation applies. [Medicare’s MSP overview](https://www.medicare.gov/basics/costs/help/medicare-savings-programs) explains these federal program categories."
+    },
+    {
+      "type": "heading",
+      "text": "Illinois income and resource standards: 2026",
+      "id": "eligibility",
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": "The table below uses the **2026 monthly income standards in the Illinois DHS manual**, checked December 2, 2026. These are program standards for income after applicable exclusions—not a simple test of your gross paycheck or Social Security deposit. They are not 2027 limits."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Program",
+        "One-person unit: monthly income",
+        "Two-person unit: monthly income"
+      ],
+      "rows": [
+        [
+          "QMB",
+          "Up to $1,330",
+          "Up to $1,803"
+        ],
+        [
+          "SLIB",
+          "$1,331–$1,595",
+          "$1,804–$2,163"
+        ],
+        [
+          "QI-1",
+          "$1,596–$1,794",
+          "$2,164–$2,433"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "The same [DHS standards](https://www.dhs.state.il.us/page.aspx?item=21741) list 2026 MSP resource limits of **$9,950 for one person** and **$14,910 for two people**. Resources and monthly income are separate tests. Ask DHS which assets and income count in your household."
+    },
+    {
+      "type": "paragraph",
+      "content": "The [Illinois SHIP chart](https://ilaging.illinois.gov/content/dam/soi/en/web/aging/ship/documents/medicare-savings-program-chart.pdf) notes a **$25 income disregard** and an additional burial allowance deduction of **$1,500/$3,000**. Its income figures are labeled estimates, so this guide uses the DHS manual’s exact ranges instead. Do not add exclusions twice or assume every asset counts. If you are near a limit, request a state eligibility review rather than ruling yourself out."
+    },
+    {
+      "type": "heading",
+      "text": "How to apply in Illinois",
+      "id": "apply",
+      "level": 2
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Gather your information.** Have household names and birth dates, Social Security numbers for applicants, insurance details, income information and relevant account balances available. Keep your Medicare information nearby.",
+        "**Use the official application route.** Open [Illinois ABE](https://abe.illinois.gov/access/) and choose Apply for Benefits. Select Medicare Savings Program assistance and any other benefits you want considered. You can also call DHS at **1-800-843-6154**, visit a Family Community Resource Center, or use the paper application linked in the [HFS application instructions](https://hfs.illinois.gov/medicalclients/medicaidguide/applying).",
+        "**Save your confirmation.** Record the online tracking number or request your case number when applying by phone.",
+        "**Respond to requests.** If the state cannot verify information electronically, it may request documents. Submit them by the deadline in the notice."
+      ],
+      "ordered": true
+    },
+    {
+      "type": "paragraph",
+      "content": "You do not need to buy a new Medicare plan through this website to request assistance. If you need help completing the application, ask SHIP or your local DHS office."
+    },
+    {
+      "type": "heading",
+      "text": "Extra Help with Illinois prescription costs",
+      "id": "extra-help",
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": "Extra Help is federal Part D assistance. You qualify automatically if you receive full-benefit Medicaid, MSP help paying Part B premiums, or SSI. Otherwise, [apply through Social Security](https://www.ssa.gov/medicare/part-d-extra-help); applications are accepted before or after Part D enrollment. Have bank and retirement-account statements and information about pensions and other benefits available. You can request an application appointment at **1-800-772-1213** (TTY **1-800-325-0778**)."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "2026 Extra Help screening figures",
+        "Individual",
+        "Married couple"
+      ],
+      "rows": [
+        [
+          "Annual income limit",
+          "$23,940",
+          "$32,460"
+        ],
+        [
+          "Resource limit",
+          "$18,090",
+          "$36,100"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "These are **2026 annual income figures**, unlike the monthly Illinois MSP table. [Medicare’s Extra Help page](https://www.medicare.gov/basics/costs/help/drug-costs) explains automatic eligibility and the limits. Social Security determines eligibility for applicants. Extra Help can reduce premiums, deductibles and prescription cost sharing; confirm the premium for your exact plan and subsidy level."
+    },
+    {
+      "type": "paragraph",
+      "content": "Use our [Illinois Part D comparison guide](/medicare-part-d/illinois/) to compare carriers, covered medicines and pharmacies with your assistance status entered correctly. A low advertised premium alone does not tell you the cost of your prescriptions."
+    },
+    {
+      "type": "heading",
+      "text": "If you have QMB and receive a medical bill",
+      "id": "qmb-billing",
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": "Federal law protects people in QMB from being billed for Part A or Part B deductibles, coinsurance and copayments on Medicare-covered care. This protection applies to Medicare providers even if they do not participate in Medicaid. It does not make every noncovered service free. See [CMS’s QMB billing protections](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program)."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Check that your QMB eligibility covers the service date, and keep the bill and benefit notice together.",
+        "Show the billing office your Medicare and Medicaid/QMB information and ask it to review the charge.",
+        "If the issue is unresolved, call **1-800-MEDICARE (1-800-633-4227)** or ask SHIP for help. If you already paid, ask about correcting the bill and a refund."
+      ],
+      "ordered": false
+    },
+    {
+      "type": "heading",
+      "text": "Full Medicaid, plan choices and payment arrangements",
+      "id": "medicaid-and-coverage",
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": "Full Medicaid can provide benefits beyond an MSP. For people with both Medicare and Medicaid, Medicare generally pays first for Medicare-covered services; Medicaid pays after Medicare and other insurance. [Medicare explains dual eligibility](https://www.medicare.gov/basics/costs/help/medicaid). Ask Illinois to evaluate the benefits you need instead of assuming MSP approval means full Medicaid coverage."
+    },
+    {
+      "type": "paragraph",
+      "content": "A Dual Eligible Special Needs Plan is a type of Medicare Advantage plan, not an application for Medicaid or Extra Help. Before switching, check eligibility, doctors, medications and coordination with your existing benefits. Our [Illinois Medicare Advantage guide](/medicare-part-c/medicare-advantage-plans/illinois/) explains county-based plan comparisons. [Illinois Medigap coverage](/medicare-supplement-plans/illinois/) is private supplemental insurance, not an income-based assistance program."
+    },
+    {
+      "type": "paragraph",
+      "content": "The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) lets you spread covered out-of-pocket drug costs across the calendar year through your existing drug coverage. Participation is optional and does not reduce the total you owe. Ask about Extra Help first if affordability, rather than payment timing, is the main problem."
+    },
+    {
+      "type": "heading",
+      "text": "After applying: status, decisions and renewals",
+      "id": "after-applying",
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "content": "Use [ABE Manage My Case](https://abe.illinois.gov/access/) to check application status, read notices, report changes and complete renewal activities. Keep your contact information current so requests reach you. Read the decision for the program approved, effective date and any next steps. If you disagree, follow the appeal instructions and deadline in the notice; ask DHS or SHIP to help you understand it."
+    },
+    {
+      "type": "paragraph",
+      "content": "Approval does not mean every earlier expense will be reimbursed. The [Illinois SHIP chart](https://ilaging.illinois.gov/content/dam/soi/en/web/aging/ship/documents/medicare-savings-program-chart.pdf) describes QMB coverage beginning the month after the eligibility determination; SLIB and QI premium assistance may include the application month and up to three preceding months. Ask the state which dates apply to your case. Do not stop paying a bill solely because you submitted an application."
+    },
+    {
+      "type": "heading",
+      "text": "What is national, Illinois-specific or local?",
+      "id": "state-county-national",
+      "level": 2
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Level",
+        "What to check"
+      ],
+      "rows": [
+        [
+          "National",
+          "Extra Help, Medicare benefit rules, QMB billing protections and the prescription payment option follow federal rules."
+        ],
+        [
+          "Illinois",
+          "DHS applies the state’s eligibility standards and income/resource rules; ABE is the Illinois benefits application and case-management route."
+        ],
+        [
+          "County / community",
+          "Your nearby DHS office and SHIP counseling location vary. County also matters for Medicare Advantage availability; it does not create a separate county MSP income table."
+        ],
+        [
+          "Year / individual case",
+          "Limits can change annually. Household circumstances, counted income/resources, eligibility dates and plan details determine your next steps."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Free help and official application contacts",
+      "id": "contacts",
+      "level": 2
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Contact",
+        "Use it for"
+      ],
+      "rows": [
+        [
+          "[Illinois SHIP](https://ilaging.illinois.gov/ship.html) · 1-800-252-8966 (711 TRS)",
+          "Free Medicare counseling and help understanding assistance options. Ask for a counselor serving your community."
+        ],
+        [
+          "[Illinois ABE / DHS](https://abe.illinois.gov/access/) · 1-800-843-6154",
+          "MSP and Medicaid applications, case questions and renewal information."
+        ],
+        [
+          "[Social Security Extra Help](https://www.ssa.gov/medicare/part-d-extra-help) · 1-800-772-1213",
+          "An Extra Help application appointment; TTY 1-800-325-0778."
+        ],
+        [
+          "[Medicare](https://www.medicare.gov/basics/costs/help/drug-costs) · 1-800-633-4227",
+          "Questions about drug assistance shown by your plan or Medicare billing; TTY 1-877-486-2048."
+        ]
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I get assistance without changing Medicare plans?",
+      "a": "Applying for an Illinois Medicare Savings Program is separate from choosing a plan. Ask about assistance before changing your current coverage."
+    },
+    {
+      "q": "Do I need to wait for Medicare Open Enrollment to apply for Extra Help?",
+      "a": "No. Social Security accepts Extra Help applications before or after you enroll in Part D. A benefits application and a request to change insurance plans are separate actions."
+    },
+    {
+      "q": "Does SLIB mean the same thing as SLMB?",
+      "a": "Yes. Illinois uses SLIB for the Specified Low-Income Medicare Beneficiary program; Medicare.gov uses SLMB. It helps pay Part B premiums."
+    },
+    {
+      "q": "Are the income limits on this page for 2027?",
+      "a": "No. The eligibility tables are labeled 2026 and were checked December 2, 2026. Confirm the current standards with Illinois DHS or Social Security when applying."
+    }
+  ],
+  "sources": {
+    "dhs": "https://www.dhs.state.il.us/page.aspx?item=21741",
+    "chart": "https://ilaging.illinois.gov/content/dam/soi/en/web/aging/ship/documents/medicare-savings-program-chart.pdf",
+    "msp": "https://www.medicare.gov/basics/costs/help/medicare-savings-programs",
+    "apply": "https://hfs.illinois.gov/medicalclients/medicaidguide/applying",
+    "abe": "https://abe.illinois.gov/access/",
+    "extra": "https://www.medicare.gov/basics/costs/help/drug-costs",
+    "ssa": "https://www.ssa.gov/medicare/part-d-extra-help",
+    "qmb": "https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program",
+    "medicaid": "https://www.medicare.gov/basics/costs/help/medicaid",
+    "payment": "https://www.medicare.gov/prescription-payment-plan",
+    "ship": "https://ilaging.illinois.gov/ship.html"
+  }
+}
