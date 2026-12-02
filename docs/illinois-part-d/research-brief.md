@@ -33,7 +33,7 @@ Outbound: Illinois hub, Medigap/G/N, Advantage, birthday rule; national Part D c
 
 ## Implementation and acceptance
 
-New page at /medicare-part-d/illinois/: reuse SiteLayout and approved Illinois CSS; one H1, canonical, readable mobile tables, dated sources, coherent FAQs and matching schema. Insert registered ArticleGuideCta immediately below At a glance with part-d variant and unchanged shared tracking implementation. Add sitemap entry. Existing hub and supporting changes limited to relevant internal links. Verify content arithmetic, 10 source rows, no duplicate route, working internal links and anchors, CTA within first 30%, correct modal, successful preview/production builds, HTTP 200 and indexable canonical on live site.
+New page at /medicare-part-d/illinois/: reuse SiteLayout and approved Illinois CSS; one H1, canonical, readable mobile tables, dated sources, coherent FAQs and matching schema. Insert registered ArticleGuideCta after the full How Part D fits your Illinois Medicare coverage section with part-d variant and unchanged shared tracking implementation. Add sitemap entry. Existing hub and supporting changes limited to relevant internal links. Verify content arithmetic, 10 source rows, no duplicate route, working internal links and anchors, CTA within first 30%, correct modal, successful preview/production builds, HTTP 200 and indexable canonical on live site.
 
 ## Refresh requirements
 

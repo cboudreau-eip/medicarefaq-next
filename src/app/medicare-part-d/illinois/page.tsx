@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Fragment } from "react";
 import SiteLayout from "@/components/SiteLayout";
 import ArticleGuideCta from "@/components/ArticleGuideCta";
 import { renderInline } from "@/components/ArticleInline";
@@ -72,8 +73,10 @@ export default function IllinoisPartDPage() {
         </nav><div className={styles.localHelp}><strong>Free Illinois counseling</strong><p>Illinois SHIP<br/><a href="tel:18002528966">1-800-252-8966</a><br/>711 TRS</p></div></aside>
         <article className={styles.article}>
           <section aria-labelledby="at-a-glance"><h2 id="at-a-glance" className="!mt-0">At a glance</h2><ul>{data.keyTakeaways.map(item => <li key={item}>{item}</li>)}</ul></section>
-          <div className={styles.cta}><ArticleGuideCta path={path} /></div>
-          {sections.map((section, index) => <Section key={index} section={section} index={index} />)}
+          {sections.map((section, index) => <Fragment key={index}>
+            {section.id === "plan-comparison" && <div className={styles.cta}><ArticleGuideCta path={path} /></div>}
+            <Section section={section} index={index} />
+          </Fragment>)}
           <section aria-labelledby="faqs"><h2 id="faqs">Frequently asked questions</h2>{data.faqs.map(faq => <div key={faq.q}><h3>{faq.q}</h3><p>{faq.a}</p></div>)}</section>
           <p><a href="/medicare-by-state/illinois/">Return to the Illinois Medicare hub</a> for coverage choices, state protections and local resources.</p>
         </article>

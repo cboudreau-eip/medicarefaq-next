@@ -11,8 +11,6 @@ Compare 2027 Illinois Part D plans, carriers, premiums and deductibles. Check pr
 - Deductible exemptions and pharmacy status can change your actual spending.
 - Use your assistance status and the correct plan year when comparing.
 
-[Tracked Guide CTA: Compare Part D Plans; part-d variant; trackingId=guide-cta; triggerId=part-d-enrollment-inline-cta; pageSection=guide_part_d_upper.]
-
 ## How Part D fits your Illinois Medicare coverage
 
 A stand-alone Medicare Part D plan adds prescription coverage to Original Medicare. You can pair it with an [Illinois Medicare Supplement policy](/medicare-supplement-plans/illinois/), including [Plan G](/medicare-supplement-plans/illinois/plan-g/) or [Plan N](/medicare-supplement-plans/illinois/plan-n/). Those Medigap plans do not provide outpatient prescription drug coverage.
@@ -20,6 +18,8 @@ A stand-alone Medicare Part D plan adds prescription coverage to Original Medica
 Most Medicare Advantage plans include drug coverage. If you are considering that route, use our [Illinois Medicare Advantage comparison guide](/medicare-part-c/medicare-advantage-plans/illinois/) and evaluate the medical and drug benefits together. Do not add a separate drug plan without checking compatibility with your current coverage; joining one can affect your Medicare Advantage enrollment.
 
 You generally need Part A and/or Part B and must live in the drug plan’s service area to join a stand-alone plan. Check with your benefits administrator before changing employer, union or retiree coverage. [Medicare explains the coverage options](https://www.medicare.gov/health-drug-plans/part-d/basics). For broader decisions, start with the [Illinois Medicare hub](/medicare-by-state/illinois/).
+
+[Tracked Guide CTA: Compare Part D Plans; part-d variant; trackingId=guide-cta; triggerId=part-d-enrollment-inline-cta; pageSection=guide_part_d_upper.]
 
 ## Compare 2027 Illinois Part D plans and carriers
 
