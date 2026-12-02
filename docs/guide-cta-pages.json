@@ -273,7 +273,8 @@
     "https://www.medicarefaq.com/medicare-part-c/medicare-advantage-plans/illinois/",
     "https://www.medicarefaq.com/blog/illinois-birthday-rule/",
     "https://www.medicarefaq.com/medicare-part-d/illinois/",
-    "https://www.medicarefaq.com/medicare-by-state/illinois/help-paying-medicare-costs/"
+    "https://www.medicarefaq.com/medicare-by-state/illinois/help-paying-medicare-costs/",
+    "https://www.medicarefaq.com/medicare-by-state/illinois/medicare-under-65/"
   ],
   "automatic": {
     "/blog/medicare-acos-to-waive-part-b-copays-key-changes-in-2027/": {
@@ -943,6 +944,10 @@
     "/medicare-by-state/illinois/help-paying-medicare-costs/": {
       "variant": "medicare",
       "description": "Reviewing your coverage as well as assistance options? Enter your ZIP code to explore Medicare plans. This optional comparison form does not apply for Medicaid, a Medicare Savings Program or Extra Help."
+    },
+    "/medicare-by-state/illinois/medicare-under-65/": {
+      "variant": "medicare",
+      "description": "Comparing Medicare coverage before age 65? Enter your ZIP code to explore plan options, then verify your enrollment rights, providers and prescriptions. This form does not apply for disability benefits or determine Medicare eligibility."
     }
   }
 }

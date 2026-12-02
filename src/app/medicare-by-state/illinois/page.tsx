@@ -14,6 +14,7 @@ export const metadata: Metadata = {
   openGraph: { title: data.title, description: data.description, url: canonical, type: "website" },
 };
 const related = [
+  { title: "Medicare Under 65 in Illinois", description: "Review disability-related Medigap rights, timing and coverage options.", href: "/medicare-by-state/illinois/medicare-under-65/" },
   { title: "Help Paying Medicare Costs", description: "Find Illinois savings programs, Extra Help and application steps.", href: "/medicare-by-state/illinois/help-paying-medicare-costs/" },
   { title: "Illinois Medicare Part D", description: "Compare drug plans, carriers and pharmacy costs.", href: "/medicare-part-d/illinois/" },
   { title: "Illinois Medicare Supplement", description: "Explore Medigap coverage and Illinois protections.", href: "/medicare-supplement-plans/illinois/" },
