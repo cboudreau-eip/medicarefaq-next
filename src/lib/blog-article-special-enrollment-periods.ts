@@ -7,7 +7,7 @@ export const specialEnrollmentPeriodsArticle: BlogArticleData = {
     "title": "Medicare Special Enrollment Periods: Reasons & Deadlines",
     "description": "Explore Medicare SEP qualifying reasons, deadlines, and permitted changes for Part A, Part B, Medicare Advantage, and Part D. Know which rules apply.",
     "canonical": "https://www.medicarefaq.com/blog/medicare-special-enrollment-periods/",
-    "ogImage": "/images/medicarefaq-cover.jpg"
+    "ogImage": "/images/generated/medicare-special-enrollment-periods.webp"
   },
   "title": "Medicare Special Enrollment Periods: Qualifying Reasons, Deadlines, and What You Can Change",
   "excerpt": "Find the Medicare Special Enrollment Period that fits your situation, understand its deadline, and learn which coverage changes it allows. Includes job changes, moving, Medicaid, Extra Help, plan problems, and enrollment corrections.",
@@ -18,7 +18,7 @@ export const specialEnrollmentPeriodsArticle: BlogArticleData = {
   "author": "David Haass",
   "reviewer": "",
   "readTime": "32 min read",
-  "image": "/images/medicarefaq-cover.jpg",
+  "image": "/images/generated/medicare-special-enrollment-periods.webp",
   "tableOfContents": [
     {
       "id": "what-is-a-medicare-special-enrollment-period",
@@ -976,5 +976,11 @@ export const specialEnrollmentPeriodsArticle: BlogArticleData = {
     "medicare-annual-enrollment-period",
     "eligibility-for-special-enrollment-period-after-medicare-coverage-loss",
     "checklist-preparing-for-medicare-enrollment-in-2026"
+  ],
+  "imageAlt": "Older couple reviewing Medicare enrollment paperwork beside a calendar at home.",
+  "keyTakeaways": [
+    "A qualifying life event or eligibility change may let you enroll or change coverage outside the usual windows. A missed deadline alone does not establish SEP eligibility.",
+    "Part A and Part B, Medicare Advantage, and Part D have different SEP rules. Confirm your permitted changes, application deadline and coverage start date before ending existing insurance.",
+    "A Medicare Advantage SEP does not automatically guarantee Medigap acceptance or erase a Part D penalty. Check Medigap protections separately and avoid gaps in creditable drug coverage."
   ]
 };
