@@ -2,18 +2,7 @@
 
 import { useState, useEffect } from "react";
 
-interface ShopperApprovedData {
-  totalReviews: number;
-  averageRating: number;
-  stars: { 5: number; 4: number; 3: number; 2: number; 1: number };
-}
-
-// Fallback values shown while loading or if the API fails
-const FALLBACK: ShopperApprovedData = {
-  totalReviews: 3675,
-  averageRating: 5.0,
-  stars: { 5: 3550, 4: 110, 3: 12, 2: 1, 1: 2 },
-};
+import { SHOPPER_APPROVED_UNAVAILABLE as FALLBACK, type ShopperApprovedData } from "@/lib/shopper-approved";
 
 // Module-level cache so multiple components share the same fetch
 let cachedData: ShopperApprovedData | null = null;
@@ -42,7 +31,7 @@ function fetchShopperApproved(): Promise<ShopperApprovedData> {
 
 /**
  * Hook that returns live Shopper Approved aggregate data.
- * Falls back to hardcoded values while loading or on error.
+ * Keeps the review link available without inventing counts on failure.
  */
 export function useShopperApproved(): ShopperApprovedData {
   const [data, setData] = useState<ShopperApprovedData>(cachedData ?? FALLBACK);

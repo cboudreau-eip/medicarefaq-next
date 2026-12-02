@@ -1,66 +1,37 @@
 import { NextResponse } from "next/server";
+import { parseShopperApproved, shopperApprovedUrl, SHOPPER_APPROVED_UNAVAILABLE } from "@/lib/shopper-approved";
 
-/**
- * GET /api/shopper-approved
- * Fetches aggregate review data from Shopper Approved API and caches it.
- * Returns { totalReviews: number, averageRating: number, stars: { 1: n, 2: n, ... } }
- *
- * Uses Next.js fetch revalidation (1 hour) so the data stays fresh
- * without hammering the SA API on every page load.
- */
-
-const SITE_ID = process.env.SHOPPER_APPROVED_SITE_ID ?? "";
-const TOKEN = process.env.SHOPPER_APPROVED_TOKEN ?? "";
-
-// Fallback values in case the API is unreachable
-const FALLBACK = {
-  totalReviews: 3675,
-  averageRating: 5.0,
-  stars: { 5: 3550, 4: 110, 3: 12, 2: 1, 1: 2 },
-};
+function unavailable(reason: string, upstreamStatus?: number) {
+  // Never log URLs, credentials, raw provider responses, or Error objects.
+  console.warn("Shopper Approved unavailable", { reason, upstreamStatus });
+  return NextResponse.json(SHOPPER_APPROVED_UNAVAILABLE, {
+    headers: { "Cache-Control": "public, s-maxage=300, stale-while-revalidate=60", "X-Review-Data": "unavailable" },
+  });
+}
 
 export async function GET() {
-  if (!SITE_ID || !TOKEN) {
-    // Return fallback if credentials are not configured
-    return NextResponse.json(FALLBACK, {
-      headers: { "Cache-Control": "public, s-maxage=3600, stale-while-revalidate=7200" },
-    });
-  }
-
+  const url = shopperApprovedUrl(process.env.SHOPPER_APPROVED_SITE_ID ?? "", process.env.SHOPPER_APPROVED_TOKEN ?? "");
+  if (!url) return unavailable("missing_or_invalid_configuration");
   try {
-    const res = await fetch(
-      `https://api.shopperapproved.com/aggregates/reviews/${SITE_ID}?token=${TOKEN}&xml=false`,
-      { next: { revalidate: 3600 } } // revalidate every hour
-    );
-
+    const res = await fetch(url, { next: { revalidate: 3600 }, signal: AbortSignal.timeout(10000) });
     if (!res.ok) {
-      console.error(`Shopper Approved API error: ${res.status} ${res.statusText}`);
-      return NextResponse.json(FALLBACK, {
-        headers: { "Cache-Control": "public, s-maxage=3600, stale-while-revalidate=7200" },
-      });
+      let reason = "upstream_http_error";
+      if (res.status === 401 || res.status === 403) {
+        reason = "upstream_access_denied";
+        // Distinguish the provider's credential rejection from a proxy/WAF block.
+        const error = await res.json().catch(() => null);
+        if (typeof error?.message === "string" && /correct siteid and token/i.test(error.message)) {
+          reason = "provider_rejected_site_id_or_api_token";
+        }
+      }
+      return unavailable(reason, res.status);
     }
-
-    const data = await res.json();
-
-    const result = {
-      totalReviews: data.total_reviews ?? FALLBACK.totalReviews,
-      averageRating: data.average_rating ?? FALLBACK.averageRating,
-      stars: {
-        5: data["5_star"] ?? 0,
-        4: data["4_star"] ?? 0,
-        3: data["3_star"] ?? 0,
-        2: data["2_star"] ?? 0,
-        1: data["1_star"] ?? 0,
-      },
-    };
-
+    const result = parseShopperApproved(await res.json());
+    if (!result) return unavailable("invalid_aggregate_response");
     return NextResponse.json(result, {
-      headers: { "Cache-Control": "public, s-maxage=3600, stale-while-revalidate=7200" },
+      headers: { "Cache-Control": "public, s-maxage=3600, stale-while-revalidate=7200", "X-Review-Data": "live" },
     });
-  } catch (error) {
-    console.error("Shopper Approved API fetch failed:", error);
-    return NextResponse.json(FALLBACK, {
-      headers: { "Cache-Control": "public, s-maxage=3600, stale-while-revalidate=7200" },
-    });
+  } catch {
+    return unavailable("network_timeout_or_invalid_json");
   }
 }

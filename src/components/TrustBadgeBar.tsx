@@ -9,8 +9,8 @@ import { useShopperApproved } from "@/hooks/useShopperApproved";
  */
 
 export default function TrustBadgeBar() {
-  const { totalReviews } = useShopperApproved();
-  const formattedReviews = totalReviews.toLocaleString();
+  const { totalReviews, averageRating } = useShopperApproved();
+  const formattedReviews = totalReviews === null ? "Customer reviews" : `${totalReviews.toLocaleString()} Ratings`;
   return (
     <section className="w-full border-t border-gray-200 bg-gray-50 py-6">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -51,12 +51,12 @@ export default function TrustBadgeBar() {
                 ✓
               </div>
               <div className="flex gap-0.5">
-                {[1, 2, 3, 4, 5].map((i) => (
+                {averageRating !== null && [1, 2, 3, 4, 5].map((i) => (
                   <svg
                     key={i}
                     className="w-4 h-4"
                     viewBox="0 0 20 20"
-                    fill={i <= 4 ? "#D97706" : "none"}
+                    fill={i <= Math.round(averageRating) ? "#D97706" : "none"}
                     stroke="#D97706"
                     strokeWidth="1.5"
                   >
@@ -66,7 +66,7 @@ export default function TrustBadgeBar() {
               </div>
             </div>
             <div className="text-[11px] font-medium text-gray-500">
-              {formattedReviews} Ratings
+              {formattedReviews}
             </div>
             <div
               className="text-[10px] font-semibold tracking-widest uppercase"
