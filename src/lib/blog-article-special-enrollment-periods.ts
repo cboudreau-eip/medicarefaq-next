@@ -17,12 +17,20 @@ export const specialEnrollmentPeriodsArticle: BlogArticleData = {
   "dateUpdated": "December 2, 2026",
   "author": "David Haass",
   "reviewer": "",
-  "readTime": "25 min",
+  "readTime": "32 min read",
   "image": "/images/medicarefaq-cover.jpg",
   "tableOfContents": [
     {
+      "id": "what-is-a-medicare-special-enrollment-period",
+      "title": "What is a Medicare Special Enrollment Period?"
+    },
+    {
       "id": "coverage-types",
       "title": "First, identify which coverage you need to change"
+    },
+    {
+      "id": "open-enrollment-vs-special-enrollment",
+      "title": "Medicare Open Enrollment Period vs. Special Enrollment Period"
     },
     {
       "id": "deadline-table",
@@ -30,11 +38,11 @@ export const specialEnrollmentPeriodsArticle: BlogArticleData = {
     },
     {
       "id": "original-medicare",
-      "title": "Part A and Part B: job changes and exceptional circumstances"
+      "title": "Medicare Special Enrollment Periods for Part A and Part B"
     },
     {
       "id": "moving",
-      "title": "Moving, returning to the United States, or leaving an institution"
+      "title": "Medicare Special Enrollment Periods for moving or changing residence"
     },
     {
       "id": "other-coverage",
@@ -49,8 +57,12 @@ export const specialEnrollmentPeriodsArticle: BlogArticleData = {
       "title": "Trial rights and changes in Medicare eligibility"
     },
     {
+      "id": "medigap-protections",
+      "title": "Medigap protections to check alongside a Medicare SEP"
+    },
+    {
       "id": "plan-problems",
-      "title": "Your plan changes, ends, or has a serious problem"
+      "title": "Medicare Special Enrollment Periods when your plan changes or ends"
     },
     {
       "id": "errors",
@@ -63,6 +75,10 @@ export const specialEnrollmentPeriodsArticle: BlogArticleData = {
     {
       "id": "mistakes",
       "title": "Common SEP mistakes that can create a coverage gap"
+    },
+    {
+      "id": "missing-your-sep",
+      "title": "Consequences of missing your Medicare Special Enrollment Period"
     },
     {
       "id": "how-to-enroll",
@@ -79,8 +95,14 @@ export const specialEnrollmentPeriodsArticle: BlogArticleData = {
   ],
   "sections": [
     {
+      "type": "heading",
+      "level": 2,
+      "id": "what-is-a-medicare-special-enrollment-period",
+      "text": "What is a Medicare Special Enrollment Period?"
+    },
+    {
       "type": "paragraph",
-      "content": "A Medicare Special Enrollment Period (SEP) lets an eligible person enroll in Medicare or change Medicare plan coverage outside the usual enrollment windows. Qualifying situations include leaving a job, moving, losing other insurance, changes in Medicaid or Extra Help, and certain plan problems or enrollment errors. **There is no single SEP deadline:** the coverage involved, qualifying event, and date of notice determine what you can do and when."
+      "content": "A Medicare Special Enrollment Period (SEP) is a limited opportunity to enroll in Medicare or change Medicare plan coverage outside the usual enrollment windows when you meet a qualifying condition. Events such as losing job-based insurance, moving, or a change in Medicaid eligibility may qualify you. Your deadline and permitted changes depend on the coverage involved and the specific event."
     },
     {
       "type": "paragraph",
@@ -103,6 +125,45 @@ export const specialEnrollmentPeriodsArticle: BlogArticleData = {
     {
       "type": "paragraph",
       "content": "**Medigap enrollment** is separate. A right to leave Medicare Advantage does not necessarily mean you can buy any Medicare Supplement policy without medical underwriting. Federal trial rights, guaranteed-issue protections, your six-month Medigap Open Enrollment Period, and state law must be checked independently. Read the [Medigap buying rules](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy) before ending coverage."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "open-enrollment-vs-special-enrollment",
+      "text": "Medicare Open Enrollment Period vs. Special Enrollment Period"
+    },
+    {
+      "type": "paragraph",
+      "content": "Open Enrollment follows a recurring calendar. A Special Enrollment Period depends on your circumstances. The fall Medicare Open Enrollment Period and the Medicare Advantage Open Enrollment Period are also different windows."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Enrollment opportunity",
+        "When it happens",
+        "What it allows"
+      ],
+      "rows": [
+        [
+          "Fall Medicare Open Enrollment (Annual Enrollment Period)",
+          "October 15 to December 7 each year",
+          "Eligible beneficiaries can join, switch or drop Medicare Advantage or Part D coverage. Changes generally start January 1."
+        ],
+        [
+          "Medicare Advantage Open Enrollment Period",
+          "January 1 to March 31 for people already enrolled in Medicare Advantage",
+          "Make one change to another Advantage plan, or return to Original Medicare and optionally join a separate Part D plan. Coverage generally starts the next month."
+        ],
+        [
+          "Medicare Special Enrollment Period",
+          "Triggered by a qualifying event or eligibility condition; deadlines vary",
+          "Only the actions allowed by that particular SEP. Part A/B rules differ from Medicare Advantage and Part D rules."
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "The January-to-March Advantage window does not let someone with Original Medicare join Medicare Advantage. Neither annual plan window is a general opportunity to enroll late in Part B or buy Medigap without underwriting. See [Medicare’s plan enrollment rules](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan) and our [Annual Enrollment Period guide](/faqs/medicare-annual-enrollment-period/)."
     },
     {
       "type": "heading",
@@ -178,7 +239,7 @@ export const specialEnrollmentPeriodsArticle: BlogArticleData = {
     {
       "type": "heading",
       "level": 2,
-      "text": "Part A and Part B: job changes and exceptional circumstances",
+      "text": "Medicare Special Enrollment Periods for Part A and Part B",
       "id": "original-medicare"
     },
     {
@@ -274,7 +335,7 @@ export const specialEnrollmentPeriodsArticle: BlogArticleData = {
     {
       "type": "heading",
       "level": 2,
-      "text": "Moving, returning to the United States, or leaving an institution",
+      "text": "Medicare Special Enrollment Periods for moving or changing residence",
       "id": "moving"
     },
     {
@@ -538,7 +599,46 @@ export const specialEnrollmentPeriodsArticle: BlogArticleData = {
     {
       "type": "heading",
       "level": 2,
-      "text": "Your plan changes, ends, or has a serious problem",
+      "id": "medigap-protections",
+      "text": "Medigap protections to check alongside a Medicare SEP"
+    },
+    {
+      "type": "paragraph",
+      "content": "Medigap has separate buying protections. An Advantage SEP alone does not guarantee acceptance. Check these federal examples before changing coverage:"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Situation",
+        "Protection",
+        "Timing"
+      ],
+      "rows": [
+        [
+          "You are 65 or older and enrolled in Part B",
+          "Medigap Open Enrollment; health conditions cannot be used to deny an available policy or charge more",
+          "Six months beginning the first month you meet both conditions. This is not a plan SEP."
+        ],
+        [
+          "You joined Medicare Advantage when first eligible at 65 and decide to return to Original Medicare",
+          "Federal trial right to buy an available Medigap policy, subject to eligibility rules",
+          "Return within the first 12 months. Apply from 60 days before Advantage coverage ends through 63 days afterward."
+        ],
+        [
+          "You dropped Medigap to try Medicare Advantage for the first time",
+          "Trial right to your former policy if still available; otherwise specified alternatives may apply",
+          "Return within 12 months. Apply from 60 days before Advantage coverage ends through 63 days afterward."
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "Policy eligibility restrictions still apply, including limits on Plans C and F for people newly eligible for Medicare on or after January 1, 2020. Keep coverage notices and coordinate start dates. State law may provide additional protections. See [Medicare’s Medigap buying protections](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/when), the [official Medigap guide](https://www.medicare.gov/publications/02110-choosing-a-medigap-policy.pdf), and our [Medigap guaranteed-issue guide](/faqs/medicare-guaranteed-issue/)."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Medicare Special Enrollment Periods when your plan changes or ends",
       "id": "plan-problems"
     },
     {
@@ -751,6 +851,38 @@ export const specialEnrollmentPeriodsArticle: BlogArticleData = {
     {
       "type": "heading",
       "level": 2,
+      "id": "missing-your-sep",
+      "text": "Consequences of missing your Medicare Special Enrollment Period"
+    },
+    {
+      "type": "paragraph",
+      "content": "Missing your SEP can leave you waiting for another enrollment opportunity, paying uncovered expenses, or facing a late enrollment penalty. These are different risks: missing a plan-change deadline does not automatically create a penalty if you keep qualifying coverage. Contact Medicare or Social Security promptly to check whether another window applies."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "part-d-penalty-after-sep",
+      "text": "How a drug-coverage gap can lead to a Part D penalty"
+    },
+    {
+      "type": "paragraph",
+      "content": "After your initial Part D enrollment period, going 63 consecutive days or more without Medicare drug coverage or other creditable prescription coverage can trigger a penalty. Creditable coverage is expected to pay, on average, at least as much as standard Medicare drug coverage. Do not treat an SEP’s final application date as a guarantee that you can wait without an uncovered gap."
+    },
+    {
+      "type": "paragraph",
+      "content": "The monthly penalty is generally 1% of the national base beneficiary premium multiplied by the number of full uncovered months, rounded to the nearest 10 cents. For example, 10 full uncovered months generally means 10% of that base premium, not 10% of your chosen plan’s premium. The amount may change each year and usually continues for as long as you have Part D."
+    },
+    {
+      "type": "paragraph",
+      "content": "You do not pay the Part D penalty while you receive Extra Help. Keep proof of prior creditable coverage, and follow the reconsideration instructions if you believe a penalty is incorrect. See [Medicare’s penalty guidance](https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties), [how Part D penalties are calculated](https://www.medicare.gov/publications/11109-your-guide-to-medicare-prescription-drug-coverage.pdf), and our [Extra Help guide](/faqs/medicare-extra-help-program/)."
+    },
+    {
+      "type": "eddie-pro-tip",
+      "content": "I would confirm both the last day to apply and the date the new coverage begins. Keep the enrollment confirmation and your prior coverage notice together so you can document the transition if questions arise."
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "How to use a Medicare Special Enrollment Period",
       "id": "how-to-enroll"
     },
@@ -823,14 +955,14 @@ export const specialEnrollmentPeriodsArticle: BlogArticleData = {
       "type": "list",
       "items": [
         "[Medicare.gov: Special Enrollment Periods for Medicare plans](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods)",
-        "[Medicare.gov: Part A and Part B enrollment and start dates](https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start)",
-        "[CMS: 2026 Part C and Part D enrollment guidance, section 30.6](https://www.cms.gov/files/document/cy-2026-cd-enrollment-and-disenrollment-guidance.pdf)",
-        "[Federal Part D SEP regulation, 42 CFR 423.38](https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-423/subpart-B/section-423.38)",
-        "[Social Security Act, section 1837: Part B enrollment exceptions](https://www.ssa.gov/OP_Home/ssact/title18/1837.htm)",
+        "[Medicare.gov: Original Medicare enrollment dates](https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start)",
+        "[CMS: 2026 plan enrollment guidance](https://www.cms.gov/files/document/cy-2026-cd-enrollment-and-disenrollment-guidance.pdf)",
+        "[Federal Part D SEP regulation](https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-423/subpart-B/section-423.38)",
+        "[Social Security Act: enrollment exceptions](https://www.ssa.gov/OP_Home/ssact/title18/1837.htm)",
         "[Medicare.gov: COBRA and Medicare](https://www.medicare.gov/supplements-other-insurance/how-medicare-works-with-other-insurance/cobra-7-important-facts)",
         "[Medicare.gov: buying Medigap](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)",
         "[Medicare.gov: Part D costs and late-enrollment penalties](https://www.medicare.gov/health-drug-plans/part-d/basics/costs)",
-        "[November 2026 final rule: January 2027 eligibility-related enrollment changes](https://www.federalregister.gov/documents/2026/11/09/2026-22743/medicare-and-medicaid-programs-cy-2027-payment-policies-under-the-physician-fee-schedule-and-other)"
+        "[Final rule: January 2027 enrollment changes](https://www.federalregister.gov/documents/2026/11/09/2026-22743/medicare-and-medicaid-programs-cy-2027-payment-policies-under-the-physician-fee-schedule-and-other)"
       ]
     },
     {
