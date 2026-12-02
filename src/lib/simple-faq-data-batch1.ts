@@ -907,12 +907,6 @@ export const simpleFAQBatch1: SimpleFAQArticleData[] = [
   "sections": [],
   "richSections": [
     {
-      "type": "callout",
-      "calloutType": "info",
-      "calloutTitle": "Review draft — not published",
-      "calloutText": "Prepared December 2, 2026. This expanded text is awaiting editorial approval and has not replaced the live guide. The page’s existing author attribution is retained; a new reviewer approval has not yet been recorded."
-    },
-    {
       "type": "paragraph",
       "content": "A Medicare Special Enrollment Period (SEP) lets an eligible person enroll in Medicare or change Medicare plan coverage outside the usual enrollment windows. Qualifying situations include leaving a job, moving, losing other insurance, changes in Medicaid or Extra Help, and certain plan problems or enrollment errors. **There is no single SEP deadline:** the coverage involved, qualifying event, and date of notice determine what you can do and when."
     },
@@ -1650,7 +1644,7 @@ export const simpleFAQBatch1: SimpleFAQArticleData[] = [
     {
       "type": "heading",
       "level": 2,
-      "text": "Official sources and editorial review notes",
+      "text": "Official sources and verification notes",
       "id": "sources"
     },
     {
