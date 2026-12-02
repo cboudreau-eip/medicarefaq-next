@@ -271,7 +271,8 @@
     "https://www.medicarefaq.com/blog/documentation-needed-apply-medicare/",
     "https://www.medicarefaq.com/blog/7-essential-steps-for-minnesotans-facing-medicare-advantage/",
     "https://www.medicarefaq.com/medicare-part-c/medicare-advantage-plans/illinois/",
-    "https://www.medicarefaq.com/blog/illinois-birthday-rule/"
+    "https://www.medicarefaq.com/blog/illinois-birthday-rule/",
+    "https://www.medicarefaq.com/medicare-part-d/illinois/"
   ],
   "automatic": {
     "/blog/medicare-acos-to-waive-part-b-copays-key-changes-in-2027/": {
@@ -933,6 +934,10 @@
     "/blog/illinois-birthday-rule/": {
       "variant": "medigap",
       "description": "Considering an Illinois Medigap change? Enter your ZIP code to explore coverage options, then confirm your birthday-window eligibility, issuer and benefit limits."
+    },
+    "/medicare-part-d/illinois/": {
+      "variant": "part-d",
+      "description": "Comparing prescription coverage in Illinois? Enter your ZIP code to explore Part D options, then review your medicines, pharmacies and estimated annual costs."
     }
   }
 }

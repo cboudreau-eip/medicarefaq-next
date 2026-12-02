@@ -452,6 +452,16 @@
     {
       "type": "paragraph",
       "content": "Shortlist two or three plans, resolve unanswered network and prescription questions, and confirm your enrollment window before making a choice. Recheck the dated examples against current plan documents before enrolling."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Considering separate prescription coverage?",
+      "id": "separate-prescription-coverage"
+    },
+    {
+      "type": "paragraph",
+      "content": "If you are comparing Original Medicare with separate drug coverage, use our [Illinois Part D comparison guide](/medicare-part-d/illinois/). Confirm compatibility before adding a stand-alone drug plan to any Medicare Advantage coverage."
     }
   ],
   "image": "/images/illinois-medicare-advantage-counties.webp",

@@ -12,6 +12,7 @@ const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://www.medicarefaq.co
 
 export function GET() {
   const entries: SitemapEntry[] = [
+    { url: `${BASE_URL}/medicare-part-d/illinois/`, lastmod: "2026-12-02T00:00:00.000Z", priority: "0.7", changefreq: "monthly" },
     { url: `${BASE_URL}/medicare-part-c/medicare-advantage-plans/illinois/`, lastmod: "2026-12-01T00:00:00.000Z", priority: "0.7", changefreq: "monthly" },
     { url: `${BASE_URL}/medicare-supplement-plans/medigap-by-carrier/cigna-medigap-plans/plan-g/`, priority: "0.7", changefreq: "monthly" },
     { url: `${BASE_URL}/medicare-supplement-plans/medigap-by-carrier/medico-medigap-plans/plan-g/`, priority: "0.7", changefreq: "monthly" },
