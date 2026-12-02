@@ -418,7 +418,7 @@ export default function LatePenalties() {  const [activeSection, setActiveSectio
                       <CheckCircle2 className="w-5 h-5 text-green-600 mt-0.5 shrink-0" aria-hidden="true" />
                       <div>
                         <h3 className="font-semibold text-green-900 mb-1">Use Your <strong>Special Enrollment Period</strong></h3>
-                        <p className="text-sm text-green-800">When your employer coverage ends, enroll in Medicare within your 8-month <Link href="/faqs/medicare-special-enrollment-periods" className="text-green-900 underline font-semibold hover:text-green-700">Special Enrollment Period</Link>. Don't wait — the clock starts when your employment or coverage ends.</p>
+                        <p className="text-sm text-green-800">When your employer coverage ends, enroll in Medicare within your 8-month <Link href="/blog/medicare-special-enrollment-periods" className="text-green-900 underline font-semibold hover:text-green-700">Special Enrollment Period</Link>. Don't wait — the clock starts when your employment or coverage ends.</p>
                       </div>
                     </div>
                   </li>

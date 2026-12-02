@@ -149,7 +149,7 @@
     "https://www.medicarefaq.com/faqs/medicare-low-income-subsidy/",
     "https://www.medicarefaq.com/faqs/does-medicare-cover-leqembi/",
     "https://www.medicarefaq.com/faqs/medicare-part-b-late-enrollment-penalty/",
-    "https://www.medicarefaq.com/faqs/medicare-special-enrollment-periods/",
+    "https://www.medicarefaq.com/blog/medicare-special-enrollment-periods/",
     "https://www.medicarefaq.com/medicare-supplement-plans/high-deductible-plan-f/",
     "https://www.medicarefaq.com/faqs/medicare-secondary-insurance/",
     "https://www.medicarefaq.com/faqs/deductible-copay-coinsurance-premium/",
@@ -449,7 +449,7 @@
       "variant": "medicare",
       "description": "Reviewing your Medicare coverage options? Enter your ZIP code to compare plans in your area. This form does not appeal or waive a Part B penalty."
     },
-    "/faqs/medicare-special-enrollment-periods/": {
+    "/blog/medicare-special-enrollment-periods/": {
       "variant": "medicare",
       "description": "Exploring Medicare coverage options? Enter your ZIP code to compare plans in your area. Special Enrollment Period eligibility requirements apply."
     },

@@ -7717,7 +7717,7 @@ export const coverageArticles: CoverageArticleData[] = [
         coverageLabel: "See Details",
         coverageType: "partial",
         paragraphs: [
-          "**Summary:** Having a Medicare Special Enrollment Period allows you to change your coverage when you may otherwise be unable to. You’ll need to experience a [qualifying life event](/faqs/medicare-special-enrollment-periods) to use a Special Enrollment Period for Medicare, but doing so will help you avoid penalties and lapses in coverage. **Estimated Read Time:** 16 mins"],
+          "**Summary:** Having a Medicare Special Enrollment Period allows you to change your coverage when you may otherwise be unable to. You’ll need to experience a [qualifying life event](/blog/medicare-special-enrollment-periods) to use a Special Enrollment Period for Medicare, but doing so will help you avoid penalties and lapses in coverage. **Estimated Read Time:** 16 mins"],
       },{
         planName: "Table of Contents:",
         icon: "shield",

@@ -49,7 +49,7 @@ const faqs: { q: string; a: ReactNode }[] = [
   },
   {
     q: "What happens if I miss my Initial Enrollment Period?",
-    a: <>If you miss your IEP and don&apos;t qualify for a <Link href="/faqs/medicare-special-enrollment-periods" className="text-amber-700 underline font-semibold hover:text-amber-900">Special Enrollment Period</Link>, you&apos;ll have to wait until the <Link href="/faqs/medicare-general-enrollment-period" className="text-amber-700 underline font-semibold hover:text-amber-900">General Enrollment Period</Link> (January 1 – March 31) to sign up. Your coverage won&apos;t start until July 1, and you may face a permanent <Link href="/faqs/medicare-part-b-late-enrollment-penalty" className="text-amber-700 underline font-semibold hover:text-amber-900">Part B late enrollment penalty</Link> of 10% for each full 12-month period you were eligible but didn&apos;t enroll.</>,
+    a: <>If you miss your IEP and don&apos;t qualify for a <Link href="/blog/medicare-special-enrollment-periods" className="text-amber-700 underline font-semibold hover:text-amber-900">Special Enrollment Period</Link>, you&apos;ll have to wait until the <Link href="/faqs/medicare-general-enrollment-period" className="text-amber-700 underline font-semibold hover:text-amber-900">General Enrollment Period</Link> (January 1 – March 31) to sign up. Your coverage won&apos;t start until July 1, and you may face a permanent <Link href="/faqs/medicare-part-b-late-enrollment-penalty" className="text-amber-700 underline font-semibold hover:text-amber-900">Part B late enrollment penalty</Link> of 10% for each full 12-month period you were eligible but didn&apos;t enroll.</>,
   },
   {
     q: "Will I be automatically enrolled in Medicare at 65?",
@@ -57,7 +57,7 @@ const faqs: { q: string; a: ReactNode }[] = [
   },
   {
     q: "Can I enroll in Medicare Part A only and delay Part B?",
-    a: <>Yes. Many people who are still working with employer coverage enroll in Part A (which is premium-free) while delaying Part B. This is perfectly fine as long as your employer coverage is creditable. When your employer coverage ends, you&apos;ll get a <Link href="/faqs/medicare-special-enrollment-periods" className="text-amber-700 underline font-semibold hover:text-amber-900">Special Enrollment Period</Link> to sign up for Part B without penalty.</>,
+    a: <>Yes. Many people who are still working with employer coverage enroll in Part A (which is premium-free) while delaying Part B. This is perfectly fine as long as your employer coverage is creditable. When your employer coverage ends, you&apos;ll get a <Link href="/blog/medicare-special-enrollment-periods" className="text-amber-700 underline font-semibold hover:text-amber-900">Special Enrollment Period</Link> to sign up for Part B without penalty.</>,
   },
   {
     q: "My birthday is on the 1st of the month. Does that change my IEP?",

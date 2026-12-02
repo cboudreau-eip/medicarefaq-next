@@ -134,7 +134,7 @@ export const simpleFAQBatch3: SimpleFAQArticleData[] = [  {
         ['5 years', '50%', '+$101.45', '$304.35'],
       ]},
       { type: 'heading', level: 2, text: 'When Can You Legally Delay Medicare Without Penalty?', id: 'when-can-you-delay' },
-      { type: 'paragraph', content: 'There is one primary situation in which you can delay Medicare Part B enrollment without facing a late enrollment penalty: you or your spouse are actively employed and covered under a group health plan from an employer with 20 or more employees. In this case, your employer coverage is considered creditable, and you can delay Part B until that coverage ends. When it does, you have an 8-month [Special Enrollment Period (SEP)](/faqs/medicare-special-enrollment-periods) to enroll in Part B without penalty.' },
+      { type: 'paragraph', content: 'There is one primary situation in which you can delay Medicare Part B enrollment without facing a late enrollment penalty: you or your spouse are actively employed and covered under a group health plan from an employer with 20 or more employees. In this case, your employer coverage is considered creditable, and you can delay Part B until that coverage ends. When it does, you have an 8-month [Special Enrollment Period (SEP)](/blog/medicare-special-enrollment-periods) to enroll in Part B without penalty.' },
       { type: 'table', title: 'Can You Delay Medicare Without Penalty?', headers: ['Your Situation', 'Can You Delay?', 'Notes'], rows: [
         ['Covered by active employer plan (employer has 20+ employees)', 'Yes', 'Enroll in Part B within 8 months of losing that coverage'],
         ['Covered by spouse\'s active employer plan (employer has 20+ employees)', 'Yes', 'Same 8-month SEP applies when coverage ends'],

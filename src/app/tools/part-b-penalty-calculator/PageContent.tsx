@@ -586,7 +586,7 @@ export default function PartBPenaltyCalculator() {
                     color: "amber",
                     title: "Use Your Special Enrollment Period",
                     desc: "When your employer coverage ends, you get an 8-month Special Enrollment Period to sign up for Part B without penalty.",
-                    link: "/faqs/medicare-special-enrollment-periods",
+                    link: "/blog/medicare-special-enrollment-periods",
                     linkText: "About Special Enrollment",
                   },
                   {

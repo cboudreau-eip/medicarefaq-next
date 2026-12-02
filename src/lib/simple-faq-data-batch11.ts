@@ -321,7 +321,7 @@ export const simpleFAQBatch11: SimpleFAQArticleData[] = [
       {
         type: 'paragraph',
         content:
-          'If you or your spouse have health coverage through a current employer with 20 or more employees, you can delay Medicare enrollment without penalty. When that employer coverage ends (through retirement or job change), you receive an 8-month [Special Enrollment Period](/faqs/medicare-special-enrollment-periods/) to sign up for Part B penalty-free. You must enroll within this window, as there is no extension.',
+          'If you or your spouse have health coverage through a current employer with 20 or more employees, you can delay Medicare enrollment without penalty. When that employer coverage ends (through retirement or job change), you receive an 8-month [Special Enrollment Period](/blog/medicare-special-enrollment-periods/) to sign up for Part B penalty-free. You must enroll within this window, as there is no extension.',
       },
       {
         type: 'callout',

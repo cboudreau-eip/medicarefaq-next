@@ -100,7 +100,7 @@ const sitemapSections = [
       { label: "Turning 65 Enrollment", href: "/medicare-enrollment/turning-65" },
       { label: "Late Enrollment Penalties", href: "/medicare-enrollment/late-penalties" },
       { label: "Employer Coverage & Medicare", href: "/faqs/medicare-and-employer-coverage/" },
-      { label: "Special Enrollment Periods", href: "/faqs/medicare-special-enrollment-periods/" },
+      { label: "Special Enrollment Periods", href: "/blog/medicare-special-enrollment-periods/" },
     ],
   },
   {

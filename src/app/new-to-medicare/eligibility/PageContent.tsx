@@ -197,7 +197,7 @@ const enrollmentWindows = [
     timing: "8 months after losing employer coverage",
     detail:
       "Available if you delayed Medicare because you had creditable employer coverage. No late penalty applies when you use an SEP.",
-    link: "/faqs/medicare-special-enrollment-periods/",
+    link: "/blog/medicare-special-enrollment-periods/",
   },
   {
     name: "Annual Enrollment Period (AEP)",
@@ -315,7 +315,7 @@ const relatedTopics = [
   {
     title: "Medicare Special Enrollment Periods",
     description: "When and how to use an SEP after losing employer coverage",
-    slug: "/faqs/medicare-special-enrollment-periods/",
+    slug: "/blog/medicare-special-enrollment-periods/",
     category: "enrollment",
   },
   {

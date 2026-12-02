@@ -628,7 +628,7 @@ export const simpleFAQBatch9: SimpleFAQArticleData[] = [
         '**Medicare Part A (Hospital Insurance):** Premium-free. Covers inpatient hospital stays, skilled nursing facility care, hospice, and some home health services.',
         '**Medicare Part B (Medical Insurance):** Standard monthly premium of $202.90 in 2026. Covers doctor visits, outpatient care, preventive services, durable medical equipment, and mental health services.',
       ]},
-      { type: 'paragraph', content: 'You can decline Part B if you have other creditable coverage (such as through an employer). However, if you decline and enroll later without qualifying for a [Special Enrollment Period](/faqs/medicare-special-enrollment-periods/), you may face a [Part B late enrollment penalty](/faqs/medicare-part-b-late-enrollment-penalty/).' },
+      { type: 'paragraph', content: 'You can decline Part B if you have other creditable coverage (such as through an employer). However, if you decline and enroll later without qualifying for a [Special Enrollment Period](/blog/medicare-special-enrollment-periods/), you may face a [Part B late enrollment penalty](/faqs/medicare-part-b-late-enrollment-penalty/).' },
       { type: 'heading', level: 2, text: 'Exceptions to the 24-Month Wait', id: 'exceptions' },
       { type: 'paragraph', content: 'Two conditions qualify for Medicare without the standard 24-month waiting period:' },
       { type: 'table', title: 'Medicare Waiting Period Exceptions', headers: ['Condition', 'Waiting Period', 'Details'], rows: [
@@ -778,7 +778,7 @@ export const simpleFAQBatch9: SimpleFAQArticleData[] = [
       ]},
       { type: 'callout', calloutType: 'tip', calloutTitle: 'Request a Certificate of Creditable Coverage', calloutText: 'When you leave employer coverage, ask your employer or plan administrator for a certificate of creditable coverage. This document proves you had qualifying coverage and protects you from penalties when you enroll in Medicare. Keep it in a safe place.' },
       { type: 'heading', level: 2, text: 'Special Enrollment Periods That Prevent Penalties', id: 'special-enrollment-periods' },
-      { type: 'paragraph', content: 'Several [Special Enrollment Periods](/faqs/medicare-special-enrollment-periods/) allow you to sign up for Medicare outside of standard enrollment windows without triggering a penalty:' },
+      { type: 'paragraph', content: 'Several [Special Enrollment Periods](/blog/medicare-special-enrollment-periods/) allow you to sign up for Medicare outside of standard enrollment windows without triggering a penalty:' },
       { type: 'list', ordered: false, items: [
         '**Employer Coverage SEP (Part B):** 8-month window starting when your employer coverage or employment ends (whichever comes first). Only applies if the employer has 20+ employees.',
         '**Loss of Creditable Coverage SEP (Part D):** 63-day window after your creditable drug coverage ends. Your former plan must notify you that coverage is ending.',

@@ -52,7 +52,7 @@ const faqs: { q: string; a: ReactNode }[] = [
   },
   {
     q: "When should I enroll in Part B after I stop working?",
-    a: <>You have an 8-month <Link href="/faqs/medicare-special-enrollment-periods" className="text-amber-700 underline font-semibold hover:text-amber-900">Special Enrollment Period (SEP)</Link> that begins the month after your employment ends or your employer coverage ends, whichever comes first. You should enroll in Part B during this window to avoid a gap in coverage and <Link href="/medicare-enrollment/late-penalties" className="text-amber-700 underline font-semibold hover:text-amber-900">late enrollment penalties</Link>.</>,
+    a: <>You have an 8-month <Link href="/blog/medicare-special-enrollment-periods" className="text-amber-700 underline font-semibold hover:text-amber-900">Special Enrollment Period (SEP)</Link> that begins the month after your employment ends or your employer coverage ends, whichever comes first. You should enroll in Part B during this window to avoid a gap in coverage and <Link href="/medicare-enrollment/late-penalties" className="text-amber-700 underline font-semibold hover:text-amber-900">late enrollment penalties</Link>.</>,
   },
   {
     q: "Can I keep my employer coverage and have Medicare too?",
