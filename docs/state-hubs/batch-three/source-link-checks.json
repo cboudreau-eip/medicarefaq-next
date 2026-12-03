@@ -1,0 +1,150 @@
+{
+  "checked": "2026-12-03T16:56:54.478Z",
+  "results": [
+    {
+      "url": "https://www.ncdoi.gov/consumers/new-medicare",
+      "status": 200,
+      "finalUrl": "https://www.ncdoi.gov/consumers/new-medicare"
+    },
+    {
+      "url": "https://www.ncdoi.gov/consumers/medicare-and-seniors-health-insurance-information-program-shiip/get-help-paying-your-medicare-costs",
+      "status": 200,
+      "finalUrl": "https://www.ncdoi.gov/consumers/medicare-and-seniors-health-insurance-information-program-shiip/get-help-paying-your-medicare-costs"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
+    },
+    {
+      "url": "https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf",
+      "status": 200,
+      "finalUrl": "https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf"
+    },
+    {
+      "url": "https://www.ncdoi.gov/consumers/medicare-and-seniors-health-insurance-information-program-shiip/medicare-supplement-medigap-plans",
+      "status": 200,
+      "finalUrl": "https://www.ncdoi.gov/consumers/medicare-and-seniors-health-insurance-information-program-shiip/medicare-supplement-medigap-plans"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+    },
+    {
+      "url": "https://www.medicare.gov/plan-compare/",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/plan-compare/"
+    },
+    {
+      "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+      "status": 200,
+      "finalUrl": "https://www.ssa.gov/medicare/part-d-extra-help"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/when",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/when"
+    },
+    {
+      "url": "https://www.chfs.ky.gov/agencies/dail/dql/Pages/ship.aspx",
+      "status": 200,
+      "finalUrl": "https://www.chfs.ky.gov/agencies/dail/dql/Pages/ship.aspx"
+    },
+    {
+      "url": "https://www.chfs.ky.gov/agencies/dms/dhpo/Pages/msp.aspx",
+      "status": 200,
+      "finalUrl": "https://www.chfs.ky.gov/agencies/dms/dhpo/Pages/msp.aspx"
+    },
+    {
+      "url": "https://insurance.ky.gov/ppc/Documents/MSGuide.5.2026.pdf",
+      "status": 200,
+      "finalUrl": "https://insurance.ky.gov/ppc/Documents/MSGuide.5.2026.pdf"
+    },
+    {
+      "url": "https://insurance.ky.gov/ppc/Documents/2024.01.24%20MEDICARE%20SUPPLEMENT%20ENROLLMENT%20CHANGES%20QA%20-%20Draft%202%20-%20Final.pdf",
+      "status": 200,
+      "finalUrl": "https://insurance.ky.gov/ppc/Documents/2024.01.24%20MEDICARE%20SUPPLEMENT%20ENROLLMENT%20CHANGES%20QA%20-%20Draft%202%20-%20Final.pdf"
+    },
+    {
+      "url": "https://www.ldi.la.gov/SHIIP/",
+      "status": 403,
+      "finalUrl": "https://www.ldi.la.gov/SHIIP/"
+    },
+    {
+      "url": "https://ldh.la.gov/medicaid/medicare-savings-program",
+      "status": 403,
+      "finalUrl": "https://ldh.la.gov/medicaid/medicare-savings-program"
+    },
+    {
+      "url": "https://www.legis.la.gov/legis/Law.aspx?d=1296623",
+      "status": 200,
+      "finalUrl": "https://www.legis.la.gov/legis/Law.aspx?d=1296623"
+    },
+    {
+      "url": "https://www.lablue.com/shop-plans/medicare/bc65",
+      "status": 200,
+      "finalUrl": "https://www.lablue.com/shop-plans/medicare/bc65"
+    },
+    {
+      "url": "https://www.humana.com/medicare/medicare-supplement-plans/plan-g",
+      "status": 200,
+      "finalUrl": "https://www.humana.com/medicare/medicare-supplement-plans/plan-g"
+    },
+    {
+      "url": "https://shiba.oregon.gov/Pages/index.aspx",
+      "status": 200,
+      "finalUrl": "https://shiba.oregon.gov/Pages/index.aspx"
+    },
+    {
+      "url": "https://www.oregon.gov/odhs/aging-disability-services/Pages/medicare-savings-programs.aspx",
+      "status": 200,
+      "finalUrl": "https://www.oregon.gov/odhs/aging-disability-services/Pages/medicare-savings-programs.aspx"
+    },
+    {
+      "url": "https://dfr.oregon.gov/laws-rules/Documents/OAR/div52-143_medicare-matrix-2023.pdf",
+      "status": 200,
+      "finalUrl": "https://dfr.oregon.gov/laws-rules/Documents/OAR/div52-143_medicare-matrix-2023.pdf"
+    },
+    {
+      "url": "https://shiba.oregon.gov/get-help/pages/medigap.aspx",
+      "status": 200,
+      "finalUrl": "https://shiba.oregon.gov/get-help/pages/medigap.aspx"
+    },
+    {
+      "url": "https://www.oid.ok.gov/consumers/information-for-seniors/",
+      "status": 200,
+      "finalUrl": "https://www.oid.ok.gov/consumers/information-for-seniors/"
+    },
+    {
+      "url": "https://oklahoma.gov/ohca/individuals/mysoonercare/apply-for-soonercare-online/where-to-apply.html",
+      "status": 200,
+      "finalUrl": "https://oklahoma.gov/ohca/individuals/mysoonercare/apply-for-soonercare-online/where-to-apply.html"
+    },
+    {
+      "url": "https://www.oid.ok.gov/medicare-supplement-open-enrollment-faqs/",
+      "status": 200,
+      "finalUrl": "https://www.oid.ok.gov/medicare-supplement-open-enrollment-faqs/"
+    },
+    {
+      "url": "https://www.oid.ok.gov/bulletin-no-10-2023-revised-2/",
+      "status": 200,
+      "finalUrl": "https://www.oid.ok.gov/bulletin-no-10-2023-revised-2/"
+    },
+    {
+      "url": "https://www.oid.ok.gov/consumers/information-for-seniors/senior-health-insurance-counseling-program-ship/supplemental-insurance/",
+      "status": 200,
+      "finalUrl": "https://www.oid.ok.gov/consumers/information-for-seniors/senior-health-insurance-counseling-program-ship/supplemental-insurance/"
+    },
+    {
+      "url": "https://www.bcbsok.com/medicare/shop-plans/medicare-supplement",
+      "status": 200,
+      "finalUrl": "https://www.bcbsok.com/medicare/shop-plans/medicare-supplement"
+    }
+  ]
+}

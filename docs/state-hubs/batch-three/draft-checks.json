@@ -1,0 +1,67 @@
+{
+  "checked": "2026-12-03T16:57:02.263Z",
+  "reports": [
+    {
+      "slug": "north-carolina",
+      "words": 1535,
+      "internalDestinations": [
+        "/medicare-supplement-plans/north-carolina/",
+        "/medicare-supplement-plans/north-carolina/plan-g/",
+        "/medicare-supplement-plans/north-carolina/plan-n/",
+        "/medicare-part-c/medicare-advantage-plans/",
+        "/original-medicare/medicare-parts/medicare-part-d/",
+        "/original-medicare/medicare-enrollment-periods/",
+        "/faqs/what-to-do-with-medicare-if-youre-moving-medicare-change-of-address/"
+      ],
+      "ok": true
+    },
+    {
+      "slug": "kentucky",
+      "words": 1467,
+      "internalDestinations": [
+        "/medicare-supplement-plans/kentucky/",
+        "/medicare-part-c/medicare-advantage-plans/",
+        "/original-medicare/medicare-parts/medicare-part-d/",
+        "/original-medicare/medicare-enrollment-periods/",
+        "/faqs/what-to-do-with-medicare-if-youre-moving-medicare-change-of-address/"
+      ],
+      "ok": true
+    },
+    {
+      "slug": "louisiana",
+      "words": 1515,
+      "internalDestinations": [
+        "/medicare-supplement-plans/louisiana/",
+        "/medicare-part-c/medicare-advantage-plans/",
+        "/original-medicare/medicare-parts/medicare-part-d/",
+        "/original-medicare/medicare-enrollment-periods/",
+        "/faqs/what-to-do-with-medicare-if-youre-moving-medicare-change-of-address/"
+      ],
+      "ok": true
+    },
+    {
+      "slug": "oregon",
+      "words": 1501,
+      "internalDestinations": [
+        "/medicare-supplement-plans/oregon/",
+        "/medicare-part-c/medicare-advantage-plans/",
+        "/original-medicare/medicare-parts/medicare-part-d/",
+        "/original-medicare/medicare-enrollment-periods/",
+        "/faqs/what-to-do-with-medicare-if-youre-moving-medicare-change-of-address/"
+      ],
+      "ok": true
+    },
+    {
+      "slug": "oklahoma",
+      "words": 1492,
+      "internalDestinations": [
+        "/medicare-supplement-plans/oklahoma/",
+        "/medicare-part-c/medicare-advantage-plans/",
+        "/original-medicare/medicare-parts/medicare-part-d/",
+        "/original-medicare/medicare-enrollment-periods/",
+        "/faqs/what-to-do-with-medicare-if-youre-moving-medicare-change-of-address/"
+      ],
+      "ok": true
+    }
+  ]
+}

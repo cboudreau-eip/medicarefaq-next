@@ -21,6 +21,6 @@ for(const slug of states){
  assert(!/\/(maryland|virginia)\/plan-[gn]\//.test(text));
  reports.push({slug,words,internalDestinations:[...new Set(paths)],ok:true});
 }
-fs.writeFileSync('docs/state-hubs/batch-two/draft-checks.json',JSON.stringify({checked:new Date().toISOString(),reports},null,2)+'\n');
+fs.writeFileSync(process.env.HUB_CHECK_REPORT || 'docs/state-hubs/batch-two/draft-checks.json',JSON.stringify({checked:new Date().toISOString(),reports},null,2)+'\n');
 console.log(reports);
 })().catch(e=>{console.error(e);process.exitCode=1});

@@ -1,0 +1,52 @@
+[
+  {
+    "url": "https://www.ncdoi.gov/consumers/new-medicare",
+    "checked": "2026-12-03",
+    "role": "State rule, local assistance or carrier evidence"
+  },
+  {
+    "url": "https://www.ncdoi.gov/consumers/medicare-and-seniors-health-insurance-information-program-shiip/get-help-paying-your-medicare-costs",
+    "checked": "2026-12-03",
+    "role": "State rule, local assistance or carrier evidence"
+  },
+  {
+    "url": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage",
+    "checked": "2026-12-03",
+    "role": "Federal coverage/enrollment reference"
+  },
+  {
+    "url": "https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf",
+    "checked": "2026-12-03",
+    "role": "State rule, local assistance or carrier evidence"
+  },
+  {
+    "url": "https://www.ncdoi.gov/consumers/medicare-and-seniors-health-insurance-information-program-shiip/medicare-supplement-medigap-plans",
+    "checked": "2026-12-03",
+    "role": "State rule, local assistance or carrier evidence"
+  },
+  {
+    "url": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits",
+    "checked": "2026-12-03",
+    "role": "Federal coverage/enrollment reference"
+  },
+  {
+    "url": "https://www.medicare.gov/plan-compare/",
+    "checked": "2026-12-03",
+    "role": "Federal coverage/enrollment reference"
+  },
+  {
+    "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+    "checked": "2026-12-03",
+    "role": "Federal assistance application"
+  },
+  {
+    "url": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan",
+    "checked": "2026-12-03",
+    "role": "Federal coverage/enrollment reference"
+  },
+  {
+    "url": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/when",
+    "checked": "2026-12-03",
+    "role": "Federal coverage/enrollment reference"
+  }
+]
