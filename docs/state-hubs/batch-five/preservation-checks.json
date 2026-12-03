@@ -1,0 +1,26 @@
+{
+  "reports": [
+    {
+      "slug": "arizona",
+      "onlyBacklinkChanged": true
+    },
+    {
+      "slug": "new-jersey",
+      "onlyBacklinkChanged": true
+    },
+    {
+      "slug": "tennessee",
+      "onlyBacklinkChanged": true
+    },
+    {
+      "slug": "missouri",
+      "onlyBacklinkChanged": true
+    },
+    {
+      "slug": "nevada",
+      "onlyBacklinkChanged": true
+    }
+  ],
+  "ctaHooksPreserved": true,
+  "otherBlogContentPreserved": true
+}

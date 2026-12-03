@@ -87,12 +87,17 @@
       "finalUrl": "https://www.tn.gov/disability-and-aging/disability-aging-programs/tn-ship.html"
     },
     {
-      "url": "https://www.tn.gov/tenncare/members-applicants/how-do-i-apply-for-tenncare.html",
-      "error": "fetch failed"
+      "url": "https://www.tn.gov/content/tn/tenncare/members-applicants/how-do-i-apply-for-tenncare.html",
+      "error": "fetch failed",
+      "originalUrl": "https://www.tn.gov/tenncare/members-applicants/how-do-i-apply-for-tenncare.html",
+      "manualReview": "Official content route opened and read with web tool December 3, 2026."
     },
     {
-      "url": "https://www.tn.gov/commerce/insurance/consumer-resources/health-insurance-information/medicare-supp-rates.html",
-      "error": "fetch failed"
+      "url": "https://www.tn.gov/content/tn/commerce/insurance/consumer-resources/health-insurance-information/medicare-supp-rates.html",
+      "originalUrl": "https://www.tn.gov/commerce/insurance/consumer-resources/health-insurance-information/medicare-supp-rates.html",
+      "status": 200,
+      "finalUrl": "https://www.tn.gov/content/tn/commerce/insurance/consumer-resources/health-insurance-information/medicare-supp-rates.html",
+      "manualReview": "Official content route opened and read with web tool December 3, 2026."
     },
     {
       "url": "https://medicare.bcbst.com/our-plans/medicare-plans",
