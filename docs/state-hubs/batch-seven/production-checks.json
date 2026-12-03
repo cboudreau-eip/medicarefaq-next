@@ -1,0 +1,192 @@
+{
+  "checked": "2026-12-03T20:38:00.406Z",
+  "base": "https://www.medicarefaq.com",
+  "ok": true,
+  "rows": [
+    {
+      "slug": "hawaii",
+      "url": "https://www.medicarefaq.com/medicare-by-state/hawaii/",
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schemaTypes": true,
+        "faqParity": true,
+        "uniqueIds": true,
+        "anchors": true,
+        "cta": true,
+        "ctaAfterIntroduction": true,
+        "ctaFirst30Percent": true,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1718,
+      "ctaFraction": 0.162,
+      "title": "Medicare in Hawaii: Coverage Options, Plans and Local Help | MedicareFAQ"
+    },
+    {
+      "slug": "massachusetts",
+      "url": "https://www.medicarefaq.com/medicare-by-state/massachusetts/",
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schemaTypes": true,
+        "faqParity": true,
+        "uniqueIds": true,
+        "anchors": true,
+        "cta": true,
+        "ctaAfterIntroduction": true,
+        "ctaFirst30Percent": true,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1717,
+      "ctaFraction": 0.155,
+      "title": "Medicare in Massachusetts: Coverage Options, Plans and Local Help | MedicareFAQ"
+    },
+    {
+      "slug": "vermont",
+      "url": "https://www.medicarefaq.com/medicare-by-state/vermont/",
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schemaTypes": true,
+        "faqParity": true,
+        "uniqueIds": true,
+        "anchors": true,
+        "cta": true,
+        "ctaAfterIntroduction": true,
+        "ctaFirst30Percent": true,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1711,
+      "ctaFraction": 0.157,
+      "title": "Medicare in Vermont: Coverage Options, Plans and Local Help | MedicareFAQ"
+    },
+    {
+      "slug": "wisconsin",
+      "url": "https://www.medicarefaq.com/medicare-by-state/wisconsin/",
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schemaTypes": true,
+        "faqParity": true,
+        "uniqueIds": true,
+        "anchors": true,
+        "cta": true,
+        "ctaAfterIntroduction": true,
+        "ctaFirst30Percent": true,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1743,
+      "ctaFraction": 0.156,
+      "title": "Medicare in Wisconsin: Coverage Options, Plans and Local Help | MedicareFAQ"
+    },
+    {
+      "slug": "washington",
+      "url": "https://www.medicarefaq.com/medicare-by-state/washington/",
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schemaTypes": true,
+        "faqParity": true,
+        "uniqueIds": true,
+        "anchors": true,
+        "cta": true,
+        "ctaAfterIntroduction": true,
+        "ctaFirst30Percent": true,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1717,
+      "ctaFraction": 0.162,
+      "title": "Medicare in Washington: Coverage Options, Plans and Local Help | MedicareFAQ"
+    }
+  ],
+  "linkResults": [
+    {
+      "path": "/medicare-supplement-plans/hawaii/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-c/medicare-advantage-plans/",
+      "status": 200
+    },
+    {
+      "path": "/blog/hmsa-plan-termination-may-raise-costs-for-hawaii-seniors/",
+      "status": 200
+    },
+    {
+      "path": "/original-medicare/medicare-parts/medicare-part-d/",
+      "status": 200
+    },
+    {
+      "path": "/original-medicare/medicare-enrollment-periods/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/what-to-do-with-medicare-if-youre-moving-medicare-change-of-address/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/massachusetts/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/vermont/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/wisconsin/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/washington/",
+      "status": 200
+    }
+  ],
+  "backlinks": [
+    {
+      "path": "/medicare-supplement-plans/hawaii/",
+      "status": 200,
+      "hasHubLink": true
+    },
+    {
+      "path": "/medicare-supplement-plans/massachusetts/",
+      "status": 200,
+      "hasHubLink": true
+    },
+    {
+      "path": "/medicare-supplement-plans/vermont/",
+      "status": 200,
+      "hasHubLink": true
+    },
+    {
+      "path": "/medicare-supplement-plans/wisconsin/",
+      "status": 200,
+      "hasHubLink": true
+    },
+    {
+      "path": "/medicare-supplement-plans/washington/",
+      "status": 200,
+      "hasHubLink": true
+    }
+  ],
+  "sitemapOk": true
+}

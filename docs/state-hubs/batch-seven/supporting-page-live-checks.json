@@ -1,0 +1,57 @@
+{
+  "checked": "2026-12-03T20:37:57.958Z",
+  "ok": true,
+  "blogBacklink": true,
+  "results": [
+    {
+      "slug": "hawaii",
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/hawaii/",
+      "checks": {
+        "http": true,
+        "required": true,
+        "staleClaimsAbsent": true,
+        "backlink": true
+      }
+    },
+    {
+      "slug": "massachusetts",
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/massachusetts/",
+      "checks": {
+        "http": true,
+        "required": true,
+        "staleClaimsAbsent": true,
+        "backlink": true
+      }
+    },
+    {
+      "slug": "vermont",
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/vermont/",
+      "checks": {
+        "http": true,
+        "required": true,
+        "staleClaimsAbsent": true,
+        "backlink": true
+      }
+    },
+    {
+      "slug": "wisconsin",
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/wisconsin/",
+      "checks": {
+        "http": true,
+        "required": true,
+        "staleClaimsAbsent": true,
+        "backlink": true
+      }
+    },
+    {
+      "slug": "washington",
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/washington/",
+      "checks": {
+        "http": true,
+        "required": true,
+        "staleClaimsAbsent": true,
+        "backlink": true
+      }
+    }
+  ]
+}

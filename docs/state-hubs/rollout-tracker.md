@@ -23,3 +23,7 @@ All site sitemaps audited: 725 URLs, 122 state candidates. Full raw inventory is
 ## Sixth batch completed — December 3, 2026
 
 Alabama, Mississippi, Nebraska, New Mexico and Wyoming are live and verified. See [sixth-batch tracker](batch-six/rollout-tracker.md) for research, checks and release evidence. Total: 31 state hubs including Illinois; 19 states remain.
+
+## Seventh batch completed — December 3, 2026
+
+Hawaii, Massachusetts, Vermont, Wisconsin and Washington are live and verified. See [seventh-batch tracker](batch-seven/rollout-tracker.md) for research, QA and release evidence. Total: 36 state hubs including Illinois; 14 remain.

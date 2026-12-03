@@ -4,11 +4,11 @@ Selected December 3, 2026: Hawaii, Massachusetts, Vermont, Wisconsin and Washing
 
 | State | Target | Status |
 | --- | --- | --- |
-| hawaii | /medicare-by-state/hawaii/ | Draft; QA pending |
-| massachusetts | /medicare-by-state/massachusetts/ | Draft; QA pending |
-| vermont | /medicare-by-state/vermont/ | Draft; QA pending |
-| wisconsin | /medicare-by-state/wisconsin/ | Draft; QA pending |
-| washington | /medicare-by-state/washington/ | Draft; QA pending |
+| hawaii | /medicare-by-state/hawaii/ | Verified live |
+| massachusetts | /medicare-by-state/massachusetts/ | Verified live |
+| vermont | /medicare-by-state/vermont/ | Verified live |
+| wisconsin | /medicare-by-state/wisconsin/ | Verified live |
+| washington | /medicare-by-state/washington/ | Verified live |
 
 ## Self-checking loop
 
@@ -34,3 +34,19 @@ Research → author → factual review → draft, metadata, schema, link and CTA
 ## Artifacts
 
 Each state folder contains complete-draft.md, research-brief.md and sources.json. This batch folder stores inventory, checks and release evidence.
+
+## Verified release
+
+Published commit 630c83a454925ac8c8697d7215937762f8db6033; deployment dpl_6CPvq9xBomw2DasucUPkPf72BE6y reached READY. Application commit d20df18 passed preview; the release added verification documentation only.
+
+All five public pages passed HTTP, H1, exact title/description, self-canonical, WebPage/Breadcrumb/FAQ schema and visible FAQ parity, anchor/ID checks, two tracked Guide CTAs with the upper after the coverage introduction and within 30%, indexability, internal destinations, reciprocal Supplement backlinks and sitemap inclusion. Targeted supporting-page state-rule regressions and the Hawaii article backlink passed.
+
+- [hawaii](https://www.medicarefaq.com/medicare-by-state/hawaii/) — upper CTA at 16.2% of article words.
+- [massachusetts](https://www.medicarefaq.com/medicare-by-state/massachusetts/) — upper CTA at 15.5% of article words.
+- [vermont](https://www.medicarefaq.com/medicare-by-state/vermont/) — upper CTA at 15.7% of article words.
+- [wisconsin](https://www.medicarefaq.com/medicare-by-state/wisconsin/) — upper CTA at 15.6% of article words.
+- [washington](https://www.medicarefaq.com/medicare-by-state/washington/) — upper CTA at 16.2% of article words.
+
+All five public upper Guide CTAs opened and closed the expected ZIP comparison dialog. No leads submitted; analytics ingestion not tested. Desktop/mobile preview scope and the transient first mobile dialog attempt are recorded in preview-review.md.
+
+Rollout total: 36 states published including Illinois; 14 remain: Alaska, Arkansas, Colorado, Indiana, Iowa, Kansas, Maine, Montana, New Hampshire, North Dakota, Rhode Island, South Carolina, South Dakota and West Virginia.
