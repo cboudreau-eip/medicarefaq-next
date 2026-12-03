@@ -1,3 +1,4 @@
+import StateHubBacklink from "@/components/StateHubBacklink";
 import type { Metadata } from "next";
 import SiteLayout from "@/components/SiteLayout";
 import FloridaPlanGContent from "./PageContent";
@@ -135,6 +136,7 @@ export default function Page() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
       <FloridaPlanGContent />
+    <StateHubBacklink slug="florida" name="Florida" />
     </SiteLayout>
   );
 }

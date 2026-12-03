@@ -1,3 +1,4 @@
+import StateHubBacklink from "@/components/StateHubBacklink";
 import type { Metadata } from "next";
 import SiteLayout from "@/components/SiteLayout";
 import CaliforniaPlanGContent from "./PageContent";
@@ -127,6 +128,7 @@ export default function Page() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
       <CaliforniaPlanGContent />
+    <StateHubBacklink slug="california" name="California" />
     </SiteLayout>
   );
 }

@@ -1,3 +1,4 @@
+import StateHubBacklink from "@/components/StateHubBacklink";
 import type { Metadata } from "next";
 import SiteLayout from "@/components/SiteLayout";
 import NewYorkPageContent from "./PageContent";
@@ -60,6 +61,7 @@ export default function Page() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
       <NewYorkPageContent />
+    <StateHubBacklink slug="new-york" name="New York" />
     </SiteLayout>
   );
 }
