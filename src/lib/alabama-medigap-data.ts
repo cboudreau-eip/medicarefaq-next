@@ -191,7 +191,7 @@ export const STATE_RULES: StateRule[] = [
   {
     title: "No Birthday Rule or Anniversary Rule in Alabama",
     description:
-      "Alabama does not have a birthday rule or anniversary rule. Outside of your 6-month Open Enrollment Period when you first turn 65 and enroll in Part B, medical underwriting may apply unless another protected enrollment or guaranteed-issue right applies if you try to switch Medigap carriers. This makes your initial plan choice especially important.",
+      "Alabama does not have a birthday rule or anniversary rule. Outside of your 6-month Open Enrollment Period when you first turn 65 and enroll in Part B, a carrier may use medical underwriting for a replacement unless another protected enrollment or guaranteed-issue right applies. This makes your initial plan choice especially important.",
   },
   {
     title: "Standard 6-Month Open Enrollment Period",
@@ -257,7 +257,7 @@ export const FAQS: FaqItem[] = [
   {
     question: "Does Alabama have a birthday rule for Medigap?",
     answer:
-      "No. Alabama does not have a birthday rule or anniversary rule. Outside of your 6-month Open Enrollment Period when you first turn 65 and enroll in Part B, medical underwriting may apply unless another protected enrollment or guaranteed-issue right applies if you try to switch Medigap carriers. This makes your initial plan choice very important. Compare carefully before enrolling.",
+      "No. Alabama does not have a birthday rule or anniversary rule. Outside of your 6-month Open Enrollment Period when you first turn 65 and enroll in Part B, a carrier may use medical underwriting for a replacement unless another protected enrollment or guaranteed-issue right applies. This makes your initial plan choice very important. Compare carefully before enrolling.",
   },
   {
     question: "How much does Medicare Supplement Plan G cost in Alabama?",

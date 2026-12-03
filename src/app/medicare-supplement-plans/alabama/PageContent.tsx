@@ -326,7 +326,7 @@ export default function AlabamaPageContent() {
               <p className="text-sm text-amber-800">
                 Unlike California, Oregon, and other states with birthday rules, Alabama does{" "}
                 <strong>not</strong> give you an annual window to switch Medigap carriers without
-                underwriting. Once your 6-month Open Enrollment Period ends, health questions may apply unless another protected enrollment or guaranteed-issue right applies if you try to change plans. Compare carriers carefully before you enroll
+                underwriting. Once your 6-month Open Enrollment Period ends, a replacement may involve health questions unless another protected enrollment or guaranteed-issue right applies. Compare carriers carefully before you enroll
                 and consider long-term rate stability, not just today&apos;s lowest premium.
               </p>
             </div>
