@@ -1,3 +1,4 @@
+import FAQS from "@/data/illinois-plan-n-faqs.json";
 import type { Metadata } from "next";
 import SiteLayout from "@/components/SiteLayout";
 import IllinoisPlanNContent from "./PageContent";
@@ -40,8 +41,14 @@ export default function Page() {
     ],
   };
 
+  const faqSchema = {
+    "@context": "https://schema.org", "@type": "FAQPage",
+    mainEntity: FAQS.map(faq => ({ "@type": "Question", name: faq.q,
+      acceptedAnswer: { "@type": "Answer", text: faq.a } })),
+  };
   return (
     <SiteLayout>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, "\\u003c") }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <IllinoisPlanNContent />

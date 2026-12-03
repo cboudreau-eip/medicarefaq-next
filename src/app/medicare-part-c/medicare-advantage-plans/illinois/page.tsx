@@ -33,7 +33,38 @@ function Section({ section, index }: { section: BlogSectionContent; index: numbe
 
 export default function IllinoisMedicareAdvantagePage() {
   const sections = article.sections as BlogSectionContent[];
+  // Build FAQ markup from the same sections rendered below.
+  const start = sections.findIndex(section => section.id === "frequently-asked-questions");
+  const end = sections.findIndex((section, index) => index > start && section.type === "heading" && section.level === 2);
+  const faqSections = start < 0 ? [] : sections.slice(start + 1, end < 0 ? undefined : end);
+  const questions = faqSections.flatMap((section, index) => {
+    if (section.type !== "heading" || section.level !== 3) return [];
+    const answers: string[] = [];
+    for (let i = index + 1; i < faqSections.length && faqSections[i].type !== "heading"; i++) {
+      if (faqSections[i].type === "paragraph" && faqSections[i].content) answers.push(faqSections[i].content!);
+    }
+    if (!answers.length) return [];
+    return [{ "@type": "Question", name: section.text, acceptedAnswer: { "@type": "Answer",
+      text: answers.join("\n\n").replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").replace(/\*\*/g, "") } }];
+  });
+  const schema = {
+    "@context": "https://schema.org",
+    "@graph": [
+      { "@type": "WebPage", "@id": canonical + "#webpage", url: canonical,
+        name: article.title, description: article.seoDescription, inLanguage: "en-US",
+        publisher: { "@type": "Organization", name: "MedicareFAQ", url: "https://www.medicarefaq.com/" },
+        primaryImageOfPage: { "@type": "ImageObject", url: "https://www.medicarefaq.com" + article.image },
+        breadcrumb: { "@id": canonical + "#breadcrumb" }, hasPart: { "@id": canonical + "#frequently-asked-questions" } },
+      { "@type": "BreadcrumbList", "@id": canonical + "#breadcrumb", itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.medicarefaq.com/" },
+        { "@type": "ListItem", position: 2, name: "Medicare Advantage", item: "https://www.medicarefaq.com/medicare-part-c/medicare-advantage-plans/" },
+        { "@type": "ListItem", position: 3, name: "Illinois", item: canonical },
+      ] },
+      { "@type": "FAQPage", "@id": canonical + "#frequently-asked-questions", mainEntity: questions },
+    ],
+  };
   return <SiteLayout>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
     <div className={styles.page}>
       {preview && <div className={styles.preview} role="status">Unpublished preview · Prepared for your review · Not available on the live site</div>}
       <nav aria-label="Breadcrumb" className={styles.breadcrumb}><a href="/">Home</a><span>/</span><a href="/medicare-part-c/medicare-advantage-plans/">Medicare Advantage</a><span>/</span><span>Illinois</span></nav>

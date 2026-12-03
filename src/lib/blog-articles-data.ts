@@ -8863,6 +8863,7 @@ export const blogArticles: BlogArticleData[] = [
     },
 {
   "slug": "illinois-birthday-rule",
+  "dateUpdated": "December 1, 2026",
   "seo": {
     "title": "Illinois Birthday Rule: How it Helps You Change Medigap Plans",
     "description": "Illinois Medigap birthday rule: ages 65–75, a 45-day window, equal or lesser benefits, and the same issuer or authorized affiliate. Learn how to coordinate a switch.",

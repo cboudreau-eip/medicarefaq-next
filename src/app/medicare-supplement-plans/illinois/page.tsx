@@ -1,3 +1,4 @@
+import { ILLINOIS_FAQS } from "@/lib/illinois-medigap-data";
 import type { Metadata } from "next";
 import SiteLayout from "@/components/SiteLayout";
 import IllinoisPageContent from "./PageContent";
@@ -49,8 +50,14 @@ export default function Page() {
     ],
   };
 
+  const faqSchema = {
+    "@context": "https://schema.org", "@type": "FAQPage",
+    mainEntity: ILLINOIS_FAQS.map(faq => ({ "@type": "Question", name: faq.question,
+      acceptedAnswer: { "@type": "Answer", text: faq.answer } })),
+  };
   return (
     <SiteLayout>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, "\\u003c") }} />
             <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
