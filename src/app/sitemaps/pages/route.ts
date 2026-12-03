@@ -5,6 +5,7 @@ import { FAQ_CATEGORIES } from "@/lib/faq-categories";
 const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://www.medicarefaq.com";
 
 const pages = [
+    { url: `${BASE_URL}/medicare-by-state/illinois/changing-medicare-coverage/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-03" },
     { url: `${BASE_URL}/medicare-by-state/illinois/medicare-under-65/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-02" },
     { url: `${BASE_URL}/medicare-by-state/illinois/help-paying-medicare-costs/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-02" },
     { url: `${BASE_URL}/medicare-by-state/illinois/`, priority: "0.7", changefreq: "monthly" },

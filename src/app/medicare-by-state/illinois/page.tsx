@@ -14,6 +14,7 @@ export const metadata: Metadata = {
   openGraph: { title: data.title, description: data.description, url: canonical, type: "website" },
 };
 const related = [
+  { title: "Changing Medicare Coverage in Illinois", description: "Coordinate enrollment rights, replacement coverage and effective dates before switching.", href: "/medicare-by-state/illinois/changing-medicare-coverage/" },
   { title: "Medicare Under 65 in Illinois", description: "Review disability-related Medigap rights, timing and coverage options.", href: "/medicare-by-state/illinois/medicare-under-65/" },
   { title: "Help Paying Medicare Costs", description: "Find Illinois savings programs, Extra Help and application steps.", href: "/medicare-by-state/illinois/help-paying-medicare-costs/" },
   { title: "Illinois Medicare Part D", description: "Compare drug plans, carriers and pharmacy costs.", href: "/medicare-part-d/illinois/" },

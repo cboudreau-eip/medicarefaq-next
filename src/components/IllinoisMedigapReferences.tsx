@@ -15,6 +15,7 @@ export function IllinoisCarrierComparison() {
 
 export function IllinoisMedigapReferences({ current }: { current: "supplement" | "g" | "n" }) {
   const links = [
+    ["changing", "/medicare-by-state/illinois/changing-medicare-coverage/", "Changing Medicare coverage in Illinois"],
     ["under-65", "/medicare-by-state/illinois/medicare-under-65/", "Illinois Medicare under 65"],
     ["part-d", "/medicare-part-d/illinois/", "Illinois Part D comparison"],
     ["hub", "/medicare-by-state/illinois/", "Illinois Medicare hub"],
