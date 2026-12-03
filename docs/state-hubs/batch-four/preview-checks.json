@@ -1,0 +1,156 @@
+{
+  "checked": "2026-12-03T17:42:06.438Z",
+  "base": "https://medicarefaq-next-a4p10ickx-elite-insurance-partners.vercel.app",
+  "ok": false,
+  "rows": [
+    {
+      "slug": "minnesota",
+      "url": "https://medicarefaq-next-a4p10ickx-elite-insurance-partners.vercel.app/medicare-by-state/minnesota/",
+      "checks": {
+        "http": true,
+        "h1": false,
+        "title": false,
+        "description": false,
+        "canonical": false,
+        "schemaTypes": false,
+        "faqParity": false,
+        "uniqueIds": true,
+        "anchors": false,
+        "cta": false,
+        "ctaAfterIntroduction": false,
+        "ctaFirst30Percent": false,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1,
+      "ctaFraction": 1,
+      "title": "Login – Vercel"
+    },
+    {
+      "slug": "utah",
+      "url": "https://medicarefaq-next-a4p10ickx-elite-insurance-partners.vercel.app/medicare-by-state/utah/",
+      "checks": {
+        "http": true,
+        "h1": false,
+        "title": false,
+        "description": false,
+        "canonical": false,
+        "schemaTypes": false,
+        "faqParity": false,
+        "uniqueIds": true,
+        "anchors": false,
+        "cta": false,
+        "ctaAfterIntroduction": false,
+        "ctaFirst30Percent": false,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1,
+      "ctaFraction": 1,
+      "title": "Login – Vercel"
+    },
+    {
+      "slug": "connecticut",
+      "url": "https://medicarefaq-next-a4p10ickx-elite-insurance-partners.vercel.app/medicare-by-state/connecticut/",
+      "checks": {
+        "http": true,
+        "h1": false,
+        "title": false,
+        "description": false,
+        "canonical": false,
+        "schemaTypes": false,
+        "faqParity": false,
+        "uniqueIds": true,
+        "anchors": false,
+        "cta": false,
+        "ctaAfterIntroduction": false,
+        "ctaFirst30Percent": false,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1,
+      "ctaFraction": 1,
+      "title": "Login – Vercel"
+    },
+    {
+      "slug": "delaware",
+      "url": "https://medicarefaq-next-a4p10ickx-elite-insurance-partners.vercel.app/medicare-by-state/delaware/",
+      "checks": {
+        "http": true,
+        "h1": false,
+        "title": false,
+        "description": false,
+        "canonical": false,
+        "schemaTypes": false,
+        "faqParity": false,
+        "uniqueIds": true,
+        "anchors": false,
+        "cta": false,
+        "ctaAfterIntroduction": false,
+        "ctaFirst30Percent": false,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1,
+      "ctaFraction": 1,
+      "title": "Login – Vercel"
+    },
+    {
+      "slug": "idaho",
+      "url": "https://medicarefaq-next-a4p10ickx-elite-insurance-partners.vercel.app/medicare-by-state/idaho/",
+      "checks": {
+        "http": true,
+        "h1": false,
+        "title": false,
+        "description": false,
+        "canonical": false,
+        "schemaTypes": false,
+        "faqParity": false,
+        "uniqueIds": true,
+        "anchors": false,
+        "cta": false,
+        "ctaAfterIntroduction": false,
+        "ctaFirst30Percent": false,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1,
+      "ctaFraction": 1,
+      "title": "Login – Vercel"
+    }
+  ],
+  "linkResults": [],
+  "backlinks": [
+    {
+      "path": "/medicare-supplement-plans/minnesota/",
+      "status": 200,
+      "hasHubLink": false
+    },
+    {
+      "path": "/medicare-supplement-plans/minnesota/plan-n/",
+      "status": 200,
+      "hasHubLink": false
+    },
+    {
+      "path": "/medicare-supplement-plans/utah/",
+      "status": 200,
+      "hasHubLink": false
+    },
+    {
+      "path": "/medicare-supplement-plans/connecticut/",
+      "status": 200,
+      "hasHubLink": false
+    },
+    {
+      "path": "/medicare-supplement-plans/delaware/",
+      "status": 200,
+      "hasHubLink": false
+    },
+    {
+      "path": "/medicare-supplement-plans/idaho/",
+      "status": 200,
+      "hasHubLink": false
+    }
+  ],
+  "sitemapOk": false
+}
