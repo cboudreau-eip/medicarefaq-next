@@ -20,7 +20,7 @@ Primary sources are linked inline in the complete draft and listed in sources.js
 
 ## Existing content and links
 
-Use existing /medicare-supplement-plans/north-carolina/ plus its /plan-g/ and /plan-n/ pages as topic destinations; add reciprocal main-hub links without moving URLs or changing CTAs. Legacy /medigap-by-state/north-carolina-medigap-plans/ overlaps; do not consolidate without traffic/ranking evidence. Older premium/ranking claims are not reused as evidence. Supporting-page editorial cleanup remains a separate backlog.
+Use existing /medicare-supplement-plans/north-carolina/ plus its /plan-g/ and /plan-n/ pages as topic destinations; add reciprocal main-hub links without moving URLs or changing CTAs. The inventory identified these three North Carolina supporting routes; no consolidation is proposed. Older premium/ranking claims are not reused as evidence. Supporting-page editorial cleanup remains a separate backlog.
 
 ## Acceptance criteria
 
