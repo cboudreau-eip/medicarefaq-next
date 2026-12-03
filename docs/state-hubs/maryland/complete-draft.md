@@ -139,4 +139,3 @@ Sources checked December 3, 2026. State directory dates are shown where relevant
 - [Medigap benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)
 - [Enrollment periods](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan)
 - [Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)
-
