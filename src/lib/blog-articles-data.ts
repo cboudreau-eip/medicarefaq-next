@@ -4029,6 +4029,7 @@ export const blogArticles: BlogArticleData[] = [
   },
 
   {
+    dateUpdated: "2026-12-03",
     slug: "is-your-humana-medicare-advantage-plan-being-cut",
     seo: {
       title: "Humana Medicare Advantage Plans Dropped: What to Do",
@@ -4076,7 +4077,7 @@ export const blogArticles: BlogArticleData[] = [
       { type: "callout", calloutType: "warning", calloutTitle: "Don't Wait Until the Deadline", calloutText: "If your plan is discontinued and you take no action, you could be auto-enrolled into a plan that doesn't match your doctors, prescriptions, or budget." },
       { type: "heading", level: 2, text: "Will Your Doctors and Prescriptions Still Be Covered?", id: "doctors-and-prescriptions" },
       { type: "paragraph", content: "Before choosing a new plan, check whether your current doctors and specialists are included in its provider network. A plan can look appealing on paper but leave out a physician you have seen for years." },
-      { type: "paragraph", content: "Next, compare your prescription drug list, or formulary, against any new plan you are considering. Two plans can cover the same medication at very different costs, especially once you factor in the 2026 Part D deductible cap of $615 and the catastrophic coverage threshold of $2,100." },
+      { type: "paragraph", content: "Next, compare your [prescription drug list, or formulary](/blog/600-000-seniors-join-medicare-s-2026-obesity-drug-program/), against any new plan you are considering. Two plans can cover the same medication at very different costs, especially once you factor in the 2026 Part D deductible cap of $615 and the catastrophic coverage threshold of $2,100." },
       { type: "list", ordered: true, items: ["Pull your current provider list and prescription list together", "Search each new plan's provider directory for your specific doctors", "Check the plan's formulary tier for each medication you take", "Compare copay amounts for both doctor visits and prescriptions side by side"] },
       { type: "eddie-pro-tip", content: "I always tell people not to assume that because two Humana plans have similar names, they cover the same doctors or drugs the same way. I've seen members keep the same premium but end up paying hundreds more out of pocket because a specialist or maintenance medication moved to a different tier. Take fifteen minutes to check both lists before you sign anything." },
       { type: "heading", level: 2, text: "Avoiding Enrollment Deadlines, Penalties, and Costly Mistakes", id: "deadlines-and-penalties" },
@@ -8364,6 +8365,7 @@ export const blogArticles: BlogArticleData[] = [
       relatedSlugs: ["understanding-how-medicare-works-with-employer-health-plans", "your-guide-to-medicare-enrollment-periods-when-to-sign-up", "medicare-starter-guide-what-to-do-in-your-first-90-days", "when-should-you-enroll-in-medicare-if-still-working", "medicare-and-employment-how-to-navigate-coverage-when-youre-still-on-the-job", "medicare-and-retiree-insurance"],
     },
 {
+    dateUpdated: "2026-12-03",
       slug: "what-happens-to-your-medicare-when-you-move-states",
       seo: {
         title: "What Happens to Your Medicare When You Move States?",
@@ -8407,7 +8409,7 @@ export const blogArticles: BlogArticleData[] = [
         },
         {
           type: "paragraph",
-          content: "If you're enrolled in Original Medicare (Part A and Part B), your coverage follows you wherever you move in the country. Part A covers inpatient hospital care, skilled nursing facility care, hospice, and some home health services. Part B covers doctor visits, outpatient services, and preventive care. Both parts work identically in every state because Medicare is a federal program administered uniformly nationwide.",
+          content: "If you're enrolled in Original Medicare (Part A and Part B), your coverage follows you wherever you move in the country. Part A covers inpatient hospital care, skilled nursing facility care, hospice, and [some home health services](/blog/cms-prolongs-2026-moratorium-on-medicare-home-health-enrollm/). Part B covers doctor visits, outpatient services, and preventive care. Both parts work identically in every state because Medicare is a federal program administered uniformly nationwide.",
         },
         {
           type: "paragraph",
@@ -14866,6 +14868,7 @@ imageAlt: "Older couple link arms drinking champagne at a party with bunting and
     relatedSlugs: ["medicare-extra-help-program", "reduce-medicare-premiums", "qualified-medicare-beneficiary-program", "does-medicare-have-cost-sharing"],
   },
   {
+    dateUpdated: "2026-12-03",
     slug: "medicare-glp-1-bridge-program",
     seo: {
       title: "Medicare GLP-1 Bridge Program 2026: $50/Month Weight Loss Medication Coverage",
@@ -14939,7 +14942,7 @@ imageAlt: "Older couple link arms drinking champagne at a party with bunting and
       { type: "paragraph", content: "The flat $50 monthly copay is one of the most appealing features of the Bridge program, but there are several important nuances to understand." },
       { type: "paragraph", content: "Because the Bridge operates outside of your Part D benefit, the $50 you pay each month does not count toward your Part D deductible. It also does not count toward the $2,100 annual out-of-pocket maximum in 2026 (rising to $2,400 in 2027). In other words, the money you spend on GLP-1s through the Bridge is completely separate from your Part D spending. Your $50 copay remains the same every month regardless of which Part D benefit phase you are in, whether you are in the deductible phase, the initial coverage phase, or have already hit your out-of-pocket cap." },
       { type: "paragraph", content: "This distinction matters most for beneficiaries who are also taking expensive Part D medications. The Bridge copay will not help you reach your Part D out-of-pocket maximum any faster." },
-      { type: "callout", calloutType: "warning", calloutTitle: "A Critical Note for Low-Income Subsidy (LIS) Beneficiaries", calloutText: "If you receive Extra Help (the Low-Income Subsidy program), be aware that LIS cost-sharing subsidies do not apply under the Medicare GLP-1 Bridge. LIS typically reduces or eliminates copays for Part D medications, but because the Bridge operates outside of Part D, those protections do not carry over. You would still pay the full $50 monthly copay. The Kaiser Family Foundation has noted that the $50 copay may be unaffordable for some low- and modest-income beneficiaries who would otherwise qualify for the program." },
+      { type: "callout", calloutType: "warning", calloutTitle: "A Critical Note for Low-Income Subsidy (LIS) Beneficiaries", calloutText: "If you receive Extra Help (the Low-Income Subsidy program), be aware that [LIS cost-sharing subsidies do not apply under the Medicare GLP-1 Bridge](/blog/50-essential-steps-to-join-medicare-s-50-glp-1-weight-loss/). LIS typically reduces or eliminates copays for Part D medications, but because the Bridge operates outside of Part D, those protections do not carry over. You would still pay the full $50 monthly copay. The Kaiser Family Foundation has noted that the $50 copay may be unaffordable for some low- and modest-income beneficiaries who would otherwise qualify for the program." },
 
       { type: "image", src: "/images/cta-banner-find-plan.jpg", alt: "Find the Right Medicare Plan for You - Answer a few quick questions and get matched with plans in your area", link: "https://demographics.medicarecompared.com/ms/" },
       { type: "heading", level: 2, text: "Who Cannot Use the Bridge Program", id: "exclusions" },
@@ -15440,6 +15443,7 @@ imageAlt: "Older couple link arms drinking champagne at a party with bunting and
     relatedSlugs: ["medicare-costs-2026", "medicare-parts-a-b-c-and-d-explained-simply", "the-essentials-medicare-supplement-vs-medicare-advantage-explained", "finding-your-best-medigap-plan", "medicare-physician-fee-schedule"],
   },
   {
+    dateUpdated: "2026-12-03",
     slug: "what-does-medicare-cover",
     seo: {
       focusKeyword: "",
@@ -15511,7 +15515,7 @@ imageAlt: "Older couple link arms drinking champagne at a party with bunting and
       { type: "heading", level: 2, text: "What Does Medicare Part D Cover?", id: "what-does-part-d-cover" },
       { type: "paragraph", content: "[Medicare Part D](/original-medicare/medicare-parts/medicare-part-d/) is prescription drug coverage. It is offered through private insurance companies as either a standalone plan (paired with Original Medicare) or built into a Medicare Advantage plan." },
       { type: "paragraph", content: "Part D covers:" },
-      { type: "list", ordered: false, items: ["**Brand-name and generic prescription drugs** (varies by plan formulary)", "**Specialty medications** including biologics and cancer drugs", "**Vaccines** covered under Part D (shingles, Tdap, RSV)", "**Insulin** capped at $35 per month"] },
+      { type: "list", ordered: false, items: ["**Brand-name and generic prescription drugs** (varies by plan formulary)", "**Specialty medications** including biologics and cancer drugs", "**[Vaccines** covered under Part D (shingles, Tdap, RSV)](/blog/complications-of-shingles-in-the-elderly/)", "**Insulin** capped at $35 per month"] },
       { type: "paragraph", content: "In 2026, the maximum Part D deductible is $615, and the out-of-pocket cap is $2,100 per year. Once you reach $2,100 in total drug spending, your plan pays 100% for the rest of the year. You can also spread your costs monthly through the Medicare Prescription Payment Plan." },
       { type: "paragraph", content: "For details on how Part D is changing, see our guide on [Medicare Part D changes in 2026](/blog/how-is-medicare-part-d-changing-in-2026/)." },
       { type: "eddie-pro-tip", content: "I tell everyone the same thing: do not assume you are covered. Before any procedure, surgery, or new treatment, call your plan and ask three questions. (1) Is this service covered under my plan? (2) Does my doctor or facility need to be in-network? (3) Do I need prior authorization? Those three questions can save you thousands of dollars in surprise bills. Original Medicare is straightforward, but if you have a Medicare Advantage plan, network rules and prior auth requirements vary widely between plans." },
