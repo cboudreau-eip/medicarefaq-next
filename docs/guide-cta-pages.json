@@ -280,7 +280,12 @@
     "https://www.medicarefaq.com/medicare-by-state/texas/",
     "https://www.medicarefaq.com/medicare-by-state/california/",
     "https://www.medicarefaq.com/medicare-by-state/new-york/",
-    "https://www.medicarefaq.com/medicare-by-state/ohio/"
+    "https://www.medicarefaq.com/medicare-by-state/ohio/",
+    "https://www.medicarefaq.com/medicare-by-state/georgia/",
+    "https://www.medicarefaq.com/medicare-by-state/michigan/",
+    "https://www.medicarefaq.com/medicare-by-state/pennsylvania/",
+    "https://www.medicarefaq.com/medicare-by-state/virginia/",
+    "https://www.medicarefaq.com/medicare-by-state/maryland/"
   ],
   "automatic": {
     "/blog/medicare-acos-to-waive-part-b-copays-key-changes-in-2027/": {

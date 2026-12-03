@@ -1,0 +1,71 @@
+{
+  "checked": "2026-12-03T15:47:51.152Z",
+  "reports": [
+    {
+      "slug": "georgia",
+      "words": 1531,
+      "internalDestinations": [
+        "/medicare-supplement-plans/georgia/",
+        "/medicare-supplement-plans/georgia/plan-g/",
+        "/medicare-supplement-plans/georgia/plan-n/",
+        "/medicare-part-c/medicare-advantage-plans/",
+        "/original-medicare/medicare-parts/medicare-part-d/",
+        "/original-medicare/medicare-enrollment-periods/",
+        "/faqs/what-to-do-with-medicare-if-youre-moving-medicare-change-of-address/"
+      ],
+      "ok": true
+    },
+    {
+      "slug": "michigan",
+      "words": 1528,
+      "internalDestinations": [
+        "/medicare-supplement-plans/michigan/",
+        "/medicare-supplement-plans/michigan/plan-g/",
+        "/medicare-supplement-plans/michigan/plan-n/",
+        "/medicare-part-c/medicare-advantage-plans/",
+        "/original-medicare/medicare-parts/medicare-part-d/",
+        "/original-medicare/medicare-enrollment-periods/",
+        "/faqs/what-to-do-with-medicare-if-youre-moving-medicare-change-of-address/"
+      ],
+      "ok": true
+    },
+    {
+      "slug": "pennsylvania",
+      "words": 1551,
+      "internalDestinations": [
+        "/medicare-supplement-plans/pennsylvania/",
+        "/medicare-supplement-plans/pennsylvania/plan-g/",
+        "/medicare-supplement-plans/pennsylvania/plan-n/",
+        "/medicare-part-c/medicare-advantage-plans/",
+        "/original-medicare/medicare-parts/medicare-part-d/",
+        "/original-medicare/medicare-enrollment-periods/",
+        "/faqs/what-to-do-with-medicare-if-youre-moving-medicare-change-of-address/"
+      ],
+      "ok": true
+    },
+    {
+      "slug": "virginia",
+      "words": 1536,
+      "internalDestinations": [
+        "/medicare-supplement-plans/virginia/",
+        "/medicare-part-c/medicare-advantage-plans/",
+        "/original-medicare/medicare-parts/medicare-part-d/",
+        "/original-medicare/medicare-enrollment-periods/",
+        "/faqs/what-to-do-with-medicare-if-youre-moving-medicare-change-of-address/"
+      ],
+      "ok": true
+    },
+    {
+      "slug": "maryland",
+      "words": 1575,
+      "internalDestinations": [
+        "/medicare-supplement-plans/maryland/",
+        "/medicare-part-c/medicare-advantage-plans/",
+        "/original-medicare/medicare-parts/medicare-part-d/",
+        "/original-medicare/medicare-enrollment-periods/",
+        "/faqs/what-to-do-with-medicare-if-youre-moving-medicare-change-of-address/"
+      ],
+      "ok": true
+    }
+  ]
+}

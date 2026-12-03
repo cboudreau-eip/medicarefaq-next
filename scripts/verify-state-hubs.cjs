@@ -1,9 +1,9 @@
 // Checks rendered output, visible FAQ/schema parity, CTA placement and internal destinations.
-// Usage: node scripts/verify-state-hubs.cjs <base-url> <report-path>
+// Usage: node scripts/verify-state-hubs.cjs <base-url> <report-path> [comma-separated-slugs]
 const fs=require('fs'),path=require('path');
 const base=process.argv[2]||'http://127.0.0.1:3025';
 const report=process.argv[3]||'docs/state-hubs/local-checks.json';
-const states=['florida','texas','california','new-york','ohio'];
+const states=process.argv[4]?.split(',')||['florida','texas','california','new-york','ohio'];
 const plain=s=>s.replace(/<[^>]*>/g,' ').replace(/&amp;/g,'&').replace(/&#x27;/g,"'").replace(/&quot;/g,'"').replace(/\s+/g,' ').trim();
 async function get(url){for(let attempt=1;attempt<=3;attempt++){try{const r=await fetch(url,{signal:AbortSignal.timeout(240000)});return {status:r.status,url:r.url,html:await r.text()}}catch(e){if(attempt===3)throw e;console.log('Retrying timed-out request',url);}}}
 (async()=>{const rows=[];const links=new Set();
@@ -31,7 +31,7 @@ for(const slug of states){
  fs.mkdirSync(path.dirname(report),{recursive:true});fs.writeFileSync(report,JSON.stringify({checked:new Date().toISOString(),base,ok:false,status:'in-progress',rows},null,2)+'\n');
 }
 const linkResults=[];for(const link of links){const r=await get(base+link);linkResults.push({path:link,status:r.status});console.log('Link',r.status,link);}
-const backlinks=[];for(const slug of states){for(const suffix of ['','plan-g/','plan-n/']){const p='/medicare-supplement-plans/'+slug+'/'+suffix;const r=await get(base+p);backlinks.push({path:p,status:r.status,hasHubLink:r.html.includes('href="/medicare-by-state/'+slug+'/"')});}}
+const backlinks=[];for(const slug of states){const data=require('../src/data/state-hubs/'+slug+'.json');for(const suffix of data.related?['']:['','plan-g/','plan-n/']){const p='/medicare-supplement-plans/'+slug+'/'+suffix;const r=await get(base+p);backlinks.push({path:p,status:r.status,hasHubLink:r.html.includes('href="/medicare-by-state/'+slug+'/"')});}}
 const sitemap=await get(base+'/sitemaps/pages/');const sitemapOk=states.every(s=>sitemap.html.includes('/medicare-by-state/'+s+'/'));
 const ok=rows.every(r=>Object.values(r.checks).every(Boolean))&&linkResults.every(r=>r.status===200)&&backlinks.every(r=>r.status===200&&r.hasHubLink)&&sitemapOk;
 fs.mkdirSync(path.dirname(report),{recursive:true});fs.writeFileSync(report,JSON.stringify({checked:new Date().toISOString(),base,ok,rows,linkResults,backlinks,sitemapOk},null,2)+'\n');console.log('PASS:',ok,'links',linkResults.length,'backlinks',backlinks.length);if(!ok)process.exitCode=1;

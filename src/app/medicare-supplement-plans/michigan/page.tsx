@@ -1,3 +1,4 @@
+import StateHubBacklink from "@/components/StateHubBacklink";
 import type { Metadata } from "next";
 import SiteLayout from "@/components/SiteLayout";
 import MichiganPageContent from "./PageContent";
@@ -55,6 +56,7 @@ export default function MichiganPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
       <MichiganPageContent />
+    <StateHubBacklink slug="michigan" name="Michigan" />
     </SiteLayout>
   );
 }

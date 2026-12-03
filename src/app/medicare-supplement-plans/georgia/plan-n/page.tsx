@@ -1,3 +1,4 @@
+import StateHubBacklink from "@/components/StateHubBacklink";
 import type { Metadata } from "next";
 import SiteLayout from "@/components/SiteLayout";
 import GeorgiaPlanNContent from "./PageContent";
@@ -45,6 +46,7 @@ export default function Page() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <GeorgiaPlanNContent />
+    <StateHubBacklink slug="georgia" name="Georgia" />
     </SiteLayout>
   );
 }

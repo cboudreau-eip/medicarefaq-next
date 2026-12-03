@@ -1,3 +1,4 @@
+import StateHubBacklink from "@/components/StateHubBacklink";
 import type { Metadata } from "next";
 import SiteLayout from "@/components/SiteLayout";
 import PennsylvaniaPlanGContent from "./PageContent";
@@ -60,6 +61,7 @@ export default function Page() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <PennsylvaniaPlanGContent />
+    <StateHubBacklink slug="pennsylvania" name="Pennsylvania" />
     </SiteLayout>
   );
 }

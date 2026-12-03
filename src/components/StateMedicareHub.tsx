@@ -8,6 +8,8 @@ import styles from "@/app/medicare-by-state/illinois/page.module.css";
 type HubData = {
   name: string; slug: string; title: string; description: string; dek: string;
   reviewed: string; ship: string; phone: string; shipUrl: string;
+  phoneNote?: string;
+  related?: { title: string; description: string; href: string }[];
   sections: unknown[]; tableOfContents: { id: string; title: string }[];
 };
 const site = "https://www.medicarefaq.com";
@@ -55,7 +57,7 @@ export default function StateMedicareHub({ data }: { data: HubData }) {
     ] },
     { "@type": "FAQPage", "@id": `${canonical}#frequently-asked-questions`, isPartOf: { "@id": `${canonical}#webpage` }, mainEntity: questions },
   ] };
-  const related = [
+  const related = data.related ?? [
     { title: `${data.name} Medicare Supplement`, description: "Read more about Medigap coverage and policy choices.", href: `/medicare-supplement-plans/${data.slug}/` },
     { title: `${data.name} Plan G`, description: "Explore Plan G benefits and comparison questions.", href: `/medicare-supplement-plans/${data.slug}/plan-g/` },
     { title: `${data.name} Plan N`, description: "Understand Plan N cost sharing and policy choices.", href: `/medicare-supplement-plans/${data.slug}/plan-n/` },
@@ -72,7 +74,7 @@ export default function StateMedicareHub({ data }: { data: HubData }) {
         <nav className={styles.quickLinks} aria-label="Choose a coverage topic"><a href="#compare-medigap-plans-and-carriers">Medicare Supplement</a><a href="#compare-medicare-advantage-plans-and-carriers">Medicare Advantage</a><a href="#compare-part-d-using-your-prescriptions">Prescription coverage</a><a href="#help-paying-costs">Help paying costs</a></nav>
       </div></header>
       <div className={`container ${styles.layout}`}>
-        <aside className={styles.contents}><nav aria-label="On this page"><h2>In this {data.name} guide</h2>{data.tableOfContents.map(item => <a key={item.id} href={`#${item.id}`}>{item.title}</a>)}</nav><div className={styles.localHelp}><strong>Free {data.name} counseling</strong><p><a href={data.shipUrl}>{data.ship}</a><br/><a href={`tel:${data.phone.replaceAll("-", "")}`}>{data.phone}</a></p></div></aside>
+        <aside className={styles.contents}><nav aria-label="On this page"><h2>In this {data.name} guide</h2>{data.tableOfContents.map(item => <a key={item.id} href={`#${item.id}`}>{item.title}</a>)}</nav><div className={styles.localHelp}><strong>Free {data.name} counseling</strong><p><a href={data.shipUrl}>{data.ship}</a><br/><a href={`tel:${data.phone.replaceAll("-", "")}`}>{data.phone}</a>{data.phoneNote && <><br/>{data.phoneNote}</>}</p></div></aside>
         <article className={styles.article}>
           {sections.map((section, index) => <Section key={index} section={section} index={index} slug={data.slug} />)}
           <section className={styles.related}><h2>Explore more {data.name} guides</h2><div className={styles.cards}>{related.map(item => <a href={item.href} key={item.href}><h3>{item.title}</h3><p>{item.description}</p><span>Read the guide</span></a>)}</div></section>
