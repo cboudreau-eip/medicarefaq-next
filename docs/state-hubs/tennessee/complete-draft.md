@@ -43,7 +43,7 @@ Original Medicare alone has no annual medical out-of-pocket limit. Advantage pla
 | Annual policy changes | The same [NAIC chart](https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf) lists no Tennessee birthday rule. A proposed bill is not an enrollment right. Before replacing Medigap, identify an applicable guaranteed-issue protection or obtain underwriting acceptance. |
 | Rate filings versus personal quotes | Tennessee publishes supplement rate-filing information. A filing is not a personalized quote or proof of acceptance; match the insurer, policy, effective date and applicant category. |
 
-[State guidance](https://www.tn.gov/commerce/insurance/consumer-resources/health-insurance-information/medicare-supp-rates.html). Turning 65 provides a new federal Medigap open enrollment opportunity when enrolled in Part B. Ask SHIP to check deadlines before you cancel a policy or leave other coverage; under-65 rates can differ from age-65 rates.
+[State guidance](https://www.tn.gov/content/tn/commerce/insurance/consumer-resources/health-insurance-information/medicare-supp-rates.html). Turning 65 provides a new federal Medigap open enrollment opportunity when enrolled in Part B. Ask SHIP to check deadlines before you cancel a policy or leave other coverage; under-65 rates can differ from age-65 rates.
 
 ## Compare Medigap plans and carriers
 
@@ -102,7 +102,7 @@ Start with [Medicare Plan Finder](https://www.medicare.gov/plan-compare/) and ou
 
 TennCare provides online, phone and paper application routes for health assistance. Ask Tennessee SHIP to help identify Medicare Savings Programs and the appropriate application for help with Medicare expenses. Bring current income, resource and coverage information; eligibility is determined by the administering program.
 
-[State assistance and application information](https://www.tn.gov/tenncare/members-applicants/how-do-i-apply-for-tenncare.html). [Social Security’s Extra Help program](https://www.ssa.gov/medicare/part-d-extra-help) is a separate source of Part D assistance. You can apply throughout the year; an agency must determine eligibility.
+[State assistance and application information](https://www.tn.gov/content/tn/tenncare/members-applicants/how-do-i-apply-for-tenncare.html). [Social Security’s Extra Help program](https://www.ssa.gov/medicare/part-d-extra-help) is a separate source of Part D assistance. You can apply throughout the year; an agency must determine eligibility.
 
 ## Enrollment and changing coverage
 
@@ -131,9 +131,9 @@ Not necessarily. Access and pricing are separate questions. Request a quote for 
 
 Sources checked December 3, 2026. State directory dates are shown where relevant. This educational guide does not provide personalized quotes or a complete plan inventory. Plan availability, premiums, formularies and assistance limits can change; verify the effective year before enrolling.
 
-- [Tennessee rules and guidance](https://www.tn.gov/commerce/insurance/consumer-resources/health-insurance-information/medicare-supp-rates.html)
+- [Tennessee rules and guidance](https://www.tn.gov/content/tn/commerce/insurance/consumer-resources/health-insurance-information/medicare-supp-rates.html)
 - [Tennessee SHIP](https://www.tn.gov/disability-and-aging/disability-aging-programs/tn-ship.html)
-- [State financial assistance](https://www.tn.gov/tenncare/members-applicants/how-do-i-apply-for-tenncare.html)
+- [State financial assistance](https://www.tn.gov/content/tn/tenncare/members-applicants/how-do-i-apply-for-tenncare.html)
 - [Medicare coverage comparison](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)
 - [Medigap benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)
 - [Enrollment periods](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan)

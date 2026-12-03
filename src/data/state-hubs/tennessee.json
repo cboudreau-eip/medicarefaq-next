@@ -28,7 +28,7 @@
   "ship": "Tennessee SHIP",
   "phone": "1-877-801-0044",
   "shipUrl": "https://www.tn.gov/disability-and-aging/disability-aging-programs/tn-ship.html",
-  "helpUrl": "https://www.tn.gov/tenncare/members-applicants/how-do-i-apply-for-tenncare.html",
+  "helpUrl": "https://www.tn.gov/content/tn/tenncare/members-applicants/how-do-i-apply-for-tenncare.html",
   "title": "Medicare in Tennessee: Coverage Options, Plans and Local Help",
   "reviewed": "2026-12-03",
   "sections": [
@@ -147,7 +147,7 @@
     },
     {
       "type": "paragraph",
-      "content": "[State guidance](https://www.tn.gov/commerce/insurance/consumer-resources/health-insurance-information/medicare-supp-rates.html). Turning 65 provides a new federal Medigap open enrollment opportunity when enrolled in Part B. Ask SHIP to check deadlines before you cancel a policy or leave other coverage; under-65 rates can differ from age-65 rates."
+      "content": "[State guidance](https://www.tn.gov/content/tn/commerce/insurance/consumer-resources/health-insurance-information/medicare-supp-rates.html). Turning 65 provides a new federal Medigap open enrollment opportunity when enrolled in Part B. Ask SHIP to check deadlines before you cancel a policy or leave other coverage; under-65 rates can differ from age-65 rates."
     },
     {
       "type": "heading",
@@ -322,7 +322,7 @@
     },
     {
       "type": "paragraph",
-      "content": "[State assistance and application information](https://www.tn.gov/tenncare/members-applicants/how-do-i-apply-for-tenncare.html). [Social Security’s Extra Help program](https://www.ssa.gov/medicare/part-d-extra-help) is a separate source of Part D assistance. You can apply throughout the year; an agency must determine eligibility."
+      "content": "[State assistance and application information](https://www.tn.gov/content/tn/tenncare/members-applicants/how-do-i-apply-for-tenncare.html). [Social Security’s Extra Help program](https://www.ssa.gov/medicare/part-d-extra-help) is a separate source of Part D assistance. You can apply throughout the year; an agency must determine eligibility."
     },
     {
       "type": "heading",
@@ -392,9 +392,9 @@
     {
       "type": "list",
       "items": [
-        "[Tennessee rules and guidance](https://www.tn.gov/commerce/insurance/consumer-resources/health-insurance-information/medicare-supp-rates.html)",
+        "[Tennessee rules and guidance](https://www.tn.gov/content/tn/commerce/insurance/consumer-resources/health-insurance-information/medicare-supp-rates.html)",
         "[Tennessee SHIP](https://www.tn.gov/disability-and-aging/disability-aging-programs/tn-ship.html)",
-        "[State financial assistance](https://www.tn.gov/tenncare/members-applicants/how-do-i-apply-for-tenncare.html)",
+        "[State financial assistance](https://www.tn.gov/content/tn/tenncare/members-applicants/how-do-i-apply-for-tenncare.html)",
         "[Medicare coverage comparison](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)",
         "[Medigap benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)",
         "[Enrollment periods](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan)",
