@@ -2,7 +2,7 @@
 /**
  * New Mexico Medicare Supplement Comparison Page
  * Route: /medicare-supplement-plans/new-mexico/
- * Key differentiators: No birthday rule, birthday rule bill pending (HB 90 2025),
+ * Key differentiators: Birthday replacement protection effective January 1, 2027,
  *                      LifeShield National lowest Plan G at $138/mo,
  *                      State Farm A++ with local agents, Presbyterian Health Plan regional option,
  *                      SHIP free counseling at (800) 432-2080
@@ -227,7 +227,7 @@ export default function NewMexicoPageContent() {
               Updated May 2026
             </span>
             <span className="text-xs font-bold px-3 py-1 rounded-full border bg-slate-100 text-slate-800 border-slate-200">
-              No Birthday Rule
+              Birthday Rule Starts January 1, 2027
             </span>
           </div>
           <h1
@@ -300,7 +300,7 @@ export default function NewMexicoPageContent() {
         </div>
       </section>
 
-      {/* No Birthday Rule Alert */}
+      {/* Birthday Rule Starts January 1, 2027 Alert */}
       <section className="bg-amber-50 border-b border-amber-200">
         <div className="container py-5">
           <div className="flex items-start gap-4 max-w-4xl">
@@ -308,17 +308,8 @@ export default function NewMexicoPageContent() {
               <AlertTriangle className="w-5 h-5 text-amber-700" aria-hidden="true" />
             </div>
             <div>
-              <p className="font-bold text-amber-900 text-base mb-1">
-                New Mexico Has No Birthday Rule: Your Initial Plan Choice Matters
-              </p>
-              <p className="text-sm text-amber-800">
-                New Mexico does <strong>not</strong> currently have a birthday rule, though
-                legislation (HB 90) was introduced in 2025 and may be reconsidered. Until a
-                birthday rule is signed into law, your 6-month Open Enrollment Period when you
-                first turn 65 and enroll in Part B is your best opportunity to lock in coverage
-                without health questions. After that window closes, carriers can use medical
-                underwriting to deny your application or charge higher premiums.
-              </p>
+              <p className="font-bold text-amber-900 text-base mb-1">New Mexico’s Birthday Rule Starts January 1, 2027</p>
+              <p className="text-sm text-amber-800">New Mexico enacted a Medigap birthday replacement rule effective January 1, 2027. For existing policyholders age 65 or older, it provides at least 60 days starting on the first day of the birthday month to replace a policy with equal or lesser benefits from any issuer, without health-based denial or pricing discrimination. It is not active at this December 2026 review. <a href="https://www.nmlegis.gov/sessions/26%20Regular/final/SB0021.PDF" className="underline">Read the state rule</a>.</p>
             </div>
           </div>
         </div>
@@ -338,7 +329,7 @@ export default function NewMexicoPageContent() {
             </div>
             <div className="flex items-center gap-1.5">
               <AlertTriangle className="w-4 h-4 text-amber-500" aria-hidden="true" />
-              <span>No birthday rule yet: initial enrollment is critical</span>
+              <span>Birthday protection begins January 1, 2027</span>
             </div>
             <div className="flex items-center gap-1.5">
               <Award className="w-4 h-4 text-amber-500" aria-hidden="true" />
@@ -358,14 +349,7 @@ export default function NewMexicoPageContent() {
             for new enrollees, covering nearly all Medicare out-of-pocket costs except the annual
             Part B deductible ($283 in 2026).
           </p>
-          <p className="text-slate-700 text-base leading-relaxed mb-4">
-            New Mexico does not currently have a birthday rule, which means your 6-month Open
-            Enrollment Period when you first turn 65 and enroll in Part B is your best and most
-            important opportunity to lock in coverage. After that window closes, carriers can use
-            medical underwriting to deny your application or charge higher premiums based on your
-            health history. Legislation to add a birthday rule was introduced in 2025 but did not
-            pass; watch for updates in future legislative sessions.
-          </p>
+          <p className="text-slate-700 text-base leading-relaxed mb-4">New Mexico enacted a Medigap birthday replacement rule effective January 1, 2027. For existing policyholders age 65 or older, it provides at least 60 days starting on the first day of the birthday month to replace a policy with equal or lesser benefits from any issuer, without health-based denial or pricing discrimination. It is not active at this December 2026 review. <a href="https://www.nmlegis.gov/sessions/26%20Regular/final/SB0021.PDF" className="underline">Read the state rule</a>.</p>
           <p className="text-slate-700 text-base leading-relaxed">
             Plan G premiums in Albuquerque range from $138/mo (LifeShield National) to $244/mo
             (AARP/UHC) for a 65-year-old. LifeShield National and Mutual of Omaha are the top
@@ -562,17 +546,12 @@ export default function NewMexicoPageContent() {
           <EddieProTip
             tip={
               <>
-                <strong>
-                  New Mexico has no birthday rule yet, so your initial enrollment decision is the
-                  most important one you will make.
-                </strong>{" "}
+                <strong>New Mexico’s birthday protection begins January 1, 2027.</strong>{" "}
                 LifeShield National at $138/mo is the lowest Plan G in Albuquerque, but it is a
                 smaller carrier with fewer local resources. Mutual of Omaha at $145/mo offers a
                 better balance of price, A+ rating, and low complaint ratio. State Farm at $152/mo
                 is the best pick if you want an A++ rating and prefer working with a local agent
-                in Albuquerque, Santa Fe, or Las Cruces. If New Mexico passes a birthday rule in
-                a future legislative session, you will gain an annual window to switch. Until then,
-                compare carefully at 65. Call NM SHIP at {STATE_STATS.shipPhone} for free help.
+                in Albuquerque, Santa Fe, or Las Cruces. The enacted birthday protection starts January 1, 2027; confirm eligibility and dates before replacing a policy. Call NM SHIP at {STATE_STATS.shipPhone} for free help.
               </>
             }
           />
@@ -714,11 +693,7 @@ export default function NewMexicoPageContent() {
             <h3 className="text-2xl font-bold mb-3">
               Find the Best Medigap Rate in Your New Mexico ZIP Code
             </h3>
-            <p className="text-slate-300 mb-6 max-w-2xl">
-              New Mexico has no birthday rule, so your Open Enrollment Period is your best chance
-              to lock in coverage without health questions. Plan G starts at $138/mo in
-              Albuquerque. Compare all available carriers in your area before enrolling.
-            </p>
+            <p className="text-slate-300 mb-6 max-w-2xl">Compare current quotes and confirm your enrollment rights. New Mexico’s birthday protection begins January 1, 2027 for eligible existing policyholders age 65 or older.</p>
             <div className="flex flex-wrap gap-3">
               <ZipFormModal
                 pageSection="new_mexico_bottom_cta"

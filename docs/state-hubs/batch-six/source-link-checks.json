@@ -1,0 +1,154 @@
+{
+  "checked": "2026-12-03T19:28:35.814Z",
+  "results": [
+    {
+      "url": "https://alabamaageline.gov/ship/",
+      "status": 200,
+      "finalUrl": "https://alabamaageline.gov/ship/"
+    },
+    {
+      "url": "https://www.medicaid.alabama.gov/CONTENT/3.0_apply/3.2_Qualifying/3.2.6_Help_Paying_Medicare.aspx",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
+    },
+    {
+      "url": "https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf",
+      "status": 200,
+      "finalUrl": "https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf"
+    },
+    {
+      "url": "https://aldoi.gov/Consumers/MedDisabilityInfo.aspx",
+      "status": 200,
+      "finalUrl": "https://aldoi.gov/Consumers/MedDisabilityInfo.aspx"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+    },
+    {
+      "url": "https://www.statefarm.com/insurance/health/medicare-supplemental-alabama",
+      "status": 200,
+      "finalUrl": "https://www.statefarm.com/insurance/health/medicare-supplemental-alabama"
+    },
+    {
+      "url": "https://www.humana.com/medicare/medicare-supplement-plans/plan-g",
+      "status": 200,
+      "finalUrl": "https://www.humana.com/medicare/medicare-supplement-plans/plan-g"
+    },
+    {
+      "url": "https://www.medicare.gov/plan-compare/",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/plan-compare/"
+    },
+    {
+      "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+      "status": 200,
+      "finalUrl": "https://www.ssa.gov/medicare/part-d-extra-help"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/when",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/when"
+    },
+    {
+      "url": "https://www.mdhs.ms.gov/aging/finding-services-for-older-adults/",
+      "status": 200,
+      "finalUrl": "https://www.mdhs.ms.gov/aging/finding-services-for-older-adults/"
+    },
+    {
+      "url": "https://www.medicaid.ms.gov/sites/dom/files/Eligibility/Medicare%20Cost-Sharing%202026.pdf",
+      "status": 200,
+      "finalUrl": "https://www.medicaid.ms.gov/sites/dom/files/Eligibility/Medicare%20Cost-Sharing%202026.pdf"
+    },
+    {
+      "url": "https://www.mid.ms.gov/wp-content/uploads/2024/07/2023MedicareSupplementGuide.pdf",
+      "status": 200,
+      "finalUrl": "https://www.mid.ms.gov/wp-content/uploads/2024/07/2023MedicareSupplementGuide.pdf"
+    },
+    {
+      "url": "https://www.statefarm.com/insurance/health/medicare-supplemental-mississippi",
+      "status": 200,
+      "finalUrl": "https://www.statefarm.com/insurance/health/medicare-supplemental-mississippi"
+    },
+    {
+      "url": "https://doi.nebraska.gov/consumer/nebraska-ship-smp",
+      "status": 200,
+      "finalUrl": "https://doi.nebraska.gov/consumer/nebraska-ship-smp"
+    },
+    {
+      "url": "https://dhhs.ne.gov/Pages/What-is-the-Portal.aspx",
+      "status": 200,
+      "finalUrl": "https://dhhs.ne.gov/Pages/What-is-the-Portal.aspx"
+    },
+    {
+      "url": "https://doi.nebraska.gov/sites/default/files/doc/Medicare%20for%20People%20Under%2065%20-%202025%20edit%20medsup.pdf",
+      "status": 200,
+      "finalUrl": "https://doi.nebraska.gov/sites/default/files/doc/Medicare%20for%20People%20Under%2065%20-%202025%20edit%20medsup.pdf"
+    },
+    {
+      "url": "https://doi.nebraska.gov/sites/default/files/doc/Supplement%20Fact%20Sheet%202026.pdf",
+      "status": 200,
+      "finalUrl": "https://doi.nebraska.gov/sites/default/files/doc/Supplement%20Fact%20Sheet%202026.pdf"
+    },
+    {
+      "url": "https://doi.nebraska.gov/ndoi-reminds-public-expansion-medicare-supplement-people-under-65",
+      "status": 200,
+      "finalUrl": "https://doi.nebraska.gov/ndoi-reminds-public-expansion-medicare-supplement-people-under-65"
+    },
+    {
+      "url": "https://www.statefarm.com/insurance/health/medicare-supplemental-nebraska",
+      "status": 200,
+      "finalUrl": "https://www.statefarm.com/insurance/health/medicare-supplemental-nebraska"
+    },
+    {
+      "url": "https://www.aging.nm.gov/consumer-and-elder-rights/medicare/",
+      "status": 200,
+      "finalUrl": "https://www.aging.nm.gov/consumer-and-elder-rights/medicare/"
+    },
+    {
+      "url": "https://www.aging.nm.gov/2026/03/11/governor-signs-medigap-bill-into-law/",
+      "status": 200,
+      "finalUrl": "https://www.aging.nm.gov/2026/03/11/governor-signs-medigap-bill-into-law/"
+    },
+    {
+      "url": "https://www.nmlegis.gov/sessions/26%20Regular/final/SB0021.PDF",
+      "status": 200,
+      "finalUrl": "https://www.nmlegis.gov/sessions/26%20Regular/final/SB0021.PDF"
+    },
+    {
+      "url": "https://www.statefarm.com/insurance/health/medicare-supplemental-new-mexico",
+      "status": 200,
+      "finalUrl": "https://www.statefarm.com/insurance/health/medicare-supplemental-new-mexico"
+    },
+    {
+      "url": "https://www.wyomingseniors.com/services/wyoming-state-health-insurance-information-program",
+      "status": 200,
+      "finalUrl": "https://www.wyomingseniors.com/services/wyoming-state-health-insurance-information-program"
+    },
+    {
+      "url": "https://health.wyo.gov/healthcarefin/medicaid/programs-and-eligibility/",
+      "status": 200,
+      "finalUrl": "https://health.wyo.gov/healthcarefin/medicaid/programs-and-eligibility/"
+    },
+    {
+      "url": "https://rules.wyo.gov/AjaxHandler.ashx?RULE_VERSION_ID=24713&handler=GetRuleVersionHTML",
+      "status": 200,
+      "finalUrl": "https://rules.wyo.gov/AjaxHandler.ashx?RULE_VERSION_ID=24713&handler=GetRuleVersionHTML"
+    },
+    {
+      "url": "https://www.statefarm.com/insurance/health/medicare-supplemental-wyoming",
+      "status": 200,
+      "finalUrl": "https://www.statefarm.com/insurance/health/medicare-supplemental-wyoming"
+    }
+  ]
+}

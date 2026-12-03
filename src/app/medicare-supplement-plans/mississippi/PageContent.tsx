@@ -331,7 +331,7 @@ export default function MississippiPageContent() {
                 Mississippi does not give policyholders an annual window to switch Medigap
                 plans without medical underwriting. Your initial Open Enrollment Period (the
                 6 months after you turn 65 and enroll in Part B) is the most important window
-                for securing coverage. After that window closes, carriers can use medical
+                for securing coverage. Outside a protected enrollment or guaranteed-issue opportunity, carriers can use medical
                 underwriting to approve or deny your application. Enroll in the best plan you
                 can afford during your initial Open Enrollment Period.
               </p>

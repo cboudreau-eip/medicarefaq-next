@@ -191,7 +191,7 @@ export const STATE_RULES: StateRule[] = [
   {
     title: "No Birthday Rule or Anniversary Rule in Alabama",
     description:
-      "Alabama does not have a birthday rule or anniversary rule. Outside of your 6-month Open Enrollment Period when you first turn 65 and enroll in Part B, you will face medical underwriting if you try to switch Medigap carriers. This makes your initial plan choice especially important.",
+      "Alabama does not have a birthday rule or anniversary rule. Outside of your 6-month Open Enrollment Period when you first turn 65 and enroll in Part B, medical underwriting may apply unless another protected enrollment or guaranteed-issue right applies if you try to switch Medigap carriers. This makes your initial plan choice especially important.",
   },
   {
     title: "Standard 6-Month Open Enrollment Period",
@@ -257,7 +257,7 @@ export const FAQS: FaqItem[] = [
   {
     question: "Does Alabama have a birthday rule for Medigap?",
     answer:
-      "No. Alabama does not have a birthday rule or anniversary rule. Outside of your 6-month Open Enrollment Period when you first turn 65 and enroll in Part B, you will face medical underwriting if you try to switch Medigap carriers. This makes your initial plan choice very important. Compare carefully before enrolling.",
+      "No. Alabama does not have a birthday rule or anniversary rule. Outside of your 6-month Open Enrollment Period when you first turn 65 and enroll in Part B, medical underwriting may apply unless another protected enrollment or guaranteed-issue right applies if you try to switch Medigap carriers. This makes your initial plan choice very important. Compare carefully before enrolling.",
   },
   {
     question: "How much does Medicare Supplement Plan G cost in Alabama?",
@@ -272,7 +272,7 @@ export const FAQS: FaqItem[] = [
   {
     question: "Can I switch Medicare Supplement plans in Alabama?",
     answer:
-      "You can apply to switch at any time, but outside of your initial 6-month Open Enrollment Period, you will face medical underwriting. Alabama has no birthday rule, so carriers can deny your application or charge higher premiums based on your health history. Your best opportunity to lock in coverage is during your Open Enrollment Period when you first turn 65 and enroll in Part B.",
+      "You can apply to switch at any time, but outside of your initial 6-month Open Enrollment Period, medical underwriting may apply unless another protected enrollment or guaranteed-issue right applies. Alabama has no birthday rule, so carriers can deny your application or charge higher premiums based on your health history. Your best opportunity to lock in coverage is during your Open Enrollment Period when you first turn 65 and enroll in Part B.",
   },
   {
     question: "What is the Alabama household discount for Medicare Supplement?",

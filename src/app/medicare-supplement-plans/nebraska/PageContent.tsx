@@ -305,8 +305,7 @@ export default function NebraskaPageContent() {
               <p className="text-sm text-amber-800">
                 Unlike California, Oregon, and other states with birthday rules, Nebraska does{" "}
                 <strong>not</strong> give you an annual window to switch Medigap carriers without
-                underwriting. Once your 6-month Open Enrollment Period ends, you will face health
-                questions if you try to change plans. Compare carriers carefully before you enroll
+                underwriting. Once your 6-month Open Enrollment Period ends, health questions may apply unless another protected enrollment or guaranteed-issue right applies if you try to change plans. Compare carriers carefully before you enroll
                 and consider long-term rate stability, not just today&apos;s lowest premium.
               </p>
             </div>
@@ -351,7 +350,7 @@ export default function NebraskaPageContent() {
           <p className="text-slate-700 text-base leading-relaxed mb-4">
             Nebraska does not have a birthday rule or anniversary rule, which means your 6-month
             Open Enrollment Period when you first turn 65 and enroll in Part B is your best and
-            most important opportunity to lock in coverage. After that window closes, carriers can
+            most important opportunity to lock in coverage. Outside a protected enrollment or guaranteed-issue opportunity, carriers can
             use medical underwriting to deny your application or charge higher premiums based on
             your health history.
           </p>

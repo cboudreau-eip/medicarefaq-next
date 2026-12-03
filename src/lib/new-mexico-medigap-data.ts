@@ -1,7 +1,7 @@
 /**
  * New Mexico Medicare Supplement Data
  * Source: MoneyGeek, NM Office of Superintendent of Insurance, FairSquare Medicare, May 2026
- * Key facts: No birthday rule, attained-age pricing dominant,
+ * Key facts: Birthday rule effective January 1, 2027, attained-age pricing dominant,
  *            MedMutual Protect lowest Plan G at $122/mo, State Farm A++ lowest Plans A/C/D,
  *            Government Personnel Mutual (GPM) at $126/mo Plan G,
  *            SHIP: (800) 432-2080
@@ -152,9 +152,8 @@ export const PREMIUM_TABLE = [
 
 export const STATE_RULES = [
   {
-    title: "No Birthday Rule in New Mexico",
-    description:
-      "New Mexico does not have a birthday rule. Once your 6-month Open Enrollment Period ends, you will face medical underwriting if you try to switch carriers or plans. Your initial enrollment decision is the most important one you will make.",
+    title: "Birthday Rule Starts January 1, 2027",
+    description: "New Mexico enacted a Medigap birthday replacement rule effective January 1, 2027. For existing policyholders age 65 or older, it provides at least 60 days starting on the first day of the birthday month to replace a policy with equal or lesser benefits from any issuer, without health-based denial or pricing discrimination. It is not active at this December 2026 review.",
   },
   {
     title: "Attained-Age Pricing is the Dominant Method",
@@ -225,7 +224,7 @@ export const FAQS = [
   {
     question: "Does New Mexico have a birthday rule for Medigap?",
     answer:
-      "No. New Mexico does not have a birthday rule. Unlike California, Oregon, and other states that give you an annual window to switch carriers without underwriting, New Mexico follows standard federal rules. Once your Open Enrollment Period ends, you will face health questions if you try to change plans.",
+      "New Mexico enacted a Medigap birthday replacement rule effective January 1, 2027. For existing policyholders age 65 or older, it provides at least 60 days starting on the first day of the birthday month to replace a policy with equal or lesser benefits from any issuer, without health-based denial or pricing discrimination. It is not active at this December 2026 review.",
   },
   {
     question: "What is the best Medicare Supplement carrier in New Mexico?",

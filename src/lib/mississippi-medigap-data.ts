@@ -174,9 +174,8 @@ export const STATE_RULES = [
       "Mississippi has 38 carriers licensed to sell Medigap plans, one of the larger markets in the South. This competition keeps Plan G rates among the lowest in the country, with LifeShield National at $123/mo.",
   },
   {
-    title: "Under-65 Coverage Not Required",
-    description:
-      "Mississippi does not require carriers to offer Medigap to Medicare beneficiaries under age 65 who qualify due to disability. Some carriers voluntarily offer coverage. Contact Mississippi SHIP at (844) 822-4622 for guidance.",
+    title: "Under-65 Disability Enrollment Protection",
+    description: "Mississippi provides a six-month Medigap enrollment opportunity for people under 65 with Medicare disability, tied to Part B. For retroactive Part B, the state guide uses the approval date. Ask Mississippi SHIP at (844) 822-4622 to confirm the deadline, available policy and premium. A new enrollment opportunity applies at 65.",
   },
   {
     title: "Excess Charges Allowed",
@@ -247,7 +246,7 @@ export const FAQS = [
   {
     question: "Can I get Medigap if I am under 65 in Mississippi?",
     answer:
-      "Mississippi does not require carriers to offer Medigap to Medicare beneficiaries under age 65. Some carriers voluntarily offer coverage. Contact Mississippi SHIP at (844) 822-4622 for a list of carriers that do.",
+      "Mississippi provides a six-month Medigap enrollment opportunity for people under 65 with Medicare disability, tied to Part B. For retroactive Part B, the state guide uses the approval date. Ask Mississippi SHIP at (844) 822-4622 to confirm the deadline, available policy and premium. A new enrollment opportunity applies at 65.",
   },
   {
     question: "Does Plan N cover excess charges in Mississippi?",

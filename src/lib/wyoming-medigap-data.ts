@@ -9,7 +9,7 @@
  * - MedMutual Protect lowest Plan F at $171/mo and Plan N at $105/mo
  * - Transamerica: all 10 plan types + issue-age pricing
  * - Montana Health Co-Op available as a regional option
- * - No birthday rule in Wyoming
+ * - Birthday replacement rule effective June 4, 2025
  * - Under-65 coverage NOT required by state law
  * - SHIP free counseling: 1-800-856-4398
  * - WY DOI: doi.wyo.gov
@@ -190,9 +190,8 @@ export const PREMIUM_TABLE: PremiumRow[] = [
 
 export const STATE_RULES: StateRule[] = [
   {
-    title: "No Birthday Rule or Anniversary Rule in Wyoming",
-    description:
-      "Wyoming does not have a birthday rule or anniversary rule. Outside of your 6-month Open Enrollment Period when you first turn 65 and enroll in Part B, you will face medical underwriting if you try to switch Medigap carriers. This makes your initial plan choice especially important.",
+    title: "Birthday Replacement Rule",
+    description: "Wyoming has a Medigap birthday replacement rule effective June 4, 2025. For qualifying existing policyholders, the application period begins on the birthday and ends 63 days afterward. A replacement from any issuer must have comparable or lesser benefits. Confirm eligibility and replacement acceptance before canceling coverage.",
   },
   {
     title: "Standard 6-Month Open Enrollment Period",
@@ -258,7 +257,7 @@ export const FAQS: FaqItem[] = [
   {
     question: "Does Wyoming have a birthday rule for Medigap?",
     answer:
-      "No. Wyoming does not have a birthday rule or anniversary rule. Outside of your 6-month Open Enrollment Period when you first turn 65 and enroll in Part B, you will face medical underwriting if you try to switch Medigap carriers. This makes your initial plan choice very important.",
+      "Wyoming has a Medigap birthday replacement rule effective June 4, 2025. For qualifying existing policyholders, the application period begins on the birthday and ends 63 days afterward. A replacement from any issuer must have comparable or lesser benefits. Confirm eligibility and replacement acceptance before canceling coverage.",
   },
   {
     question: "How much does Medicare Supplement Plan G cost in Wyoming?",
@@ -273,7 +272,7 @@ export const FAQS: FaqItem[] = [
   {
     question: "Can I switch Medicare Supplement plans in Wyoming?",
     answer:
-      "You can apply to switch at any time, but outside of your initial 6-month Open Enrollment Period, you will face medical underwriting. Wyoming has no birthday rule, so carriers can deny your application or charge higher premiums based on your health history. Your best opportunity to lock in coverage is during your Open Enrollment Period.",
+      "Wyoming has a Medigap birthday replacement rule effective June 4, 2025. For qualifying existing policyholders, the application period begins on the birthday and ends 63 days afterward. A replacement from any issuer must have comparable or lesser benefits. Confirm eligibility and replacement acceptance before canceling coverage. Outside a protected enrollment or guaranteed-issue opportunity, underwriting may apply.",
   },
   {
     question: "What is Montana Health Co-Op?",

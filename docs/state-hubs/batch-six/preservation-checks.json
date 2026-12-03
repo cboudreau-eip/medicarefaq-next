@@ -1,0 +1,27 @@
+[
+  {
+    "slug": "alabama",
+    "onlyBacklinkChangedInRoute": true,
+    "ctaHooksPreserved": true
+  },
+  {
+    "slug": "mississippi",
+    "onlyBacklinkChangedInRoute": true,
+    "ctaHooksPreserved": true
+  },
+  {
+    "slug": "nebraska",
+    "onlyBacklinkChangedInRoute": true,
+    "ctaHooksPreserved": true
+  },
+  {
+    "slug": "new-mexico",
+    "onlyBacklinkChangedInRoute": true,
+    "ctaHooksPreserved": true
+  },
+  {
+    "slug": "wyoming",
+    "onlyBacklinkChangedInRoute": true,
+    "ctaHooksPreserved": true
+  }
+]

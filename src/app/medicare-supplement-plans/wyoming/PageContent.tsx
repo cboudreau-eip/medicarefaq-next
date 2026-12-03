@@ -2,7 +2,7 @@
 /**
  * Wyoming Medicare Supplement Comparison Page
  * Route: /medicare-supplement-plans/wyoming/
- * Key differentiators: No birthday rule, Plan G from $148/mo (Mutual of Omaha),
+ * Key differentiators: Birthday replacement protection, Plan G from $148/mo (Mutual of Omaha),
  *                      BCBS of Wyoming dominant local carrier, smallest state population,
  *                      limited carrier availability, attained-age rating,
  *                      SHIP free counseling at 1-800-856-4398
@@ -233,7 +233,7 @@ export default function WyomingPageContent() {
               Updated May 2026
             </span>
             <span className="text-xs font-bold px-3 py-1 rounded-full border bg-slate-100 text-slate-800 border-slate-200">
-              No Birthday Rule
+              Birthday Replacement Rule
             </span>
           </div>
           <h1
@@ -305,7 +305,7 @@ export default function WyomingPageContent() {
         </div>
       </section>
 
-      {/* No Birthday Rule Alert */}
+      {/* Birthday Replacement Rule Alert */}
       <section className="bg-amber-50 border-b border-amber-200">
         <div className="container py-5">
           <div className="flex items-start gap-4 max-w-4xl">
@@ -313,16 +313,8 @@ export default function WyomingPageContent() {
               <AlertTriangle className="w-5 h-5 text-amber-700" aria-hidden="true" />
             </div>
             <div>
-              <p className="font-bold text-amber-900 text-base mb-1">
-                Wyoming Has No Birthday Rule: Your Initial Plan Choice Matters
-              </p>
-              <p className="text-sm text-amber-800">
-                Unlike California, Oregon, and other states with birthday rules, Wyoming does{" "}
-                <strong>not</strong> give you an annual window to switch Medigap carriers without
-                underwriting. Once your 6-month Open Enrollment Period ends, you will face health
-                questions if you try to change plans. Compare carriers carefully before you enroll
-                and consider long-term rate stability, not just today&apos;s lowest premium.
-              </p>
+              <p className="font-bold text-amber-900 text-base mb-1">Wyoming Has a Medigap Birthday Replacement Rule</p>
+              <p className="text-sm text-amber-800">Wyoming has a Medigap birthday replacement rule effective June 4, 2025. For qualifying existing policyholders, the application period begins on the birthday and ends 63 days afterward. A replacement from any issuer must have comparable or lesser benefits. Confirm eligibility and replacement acceptance before canceling coverage. <a href="https://rules.wyo.gov/AjaxHandler.ashx?RULE_VERSION_ID=24713&handler=GetRuleVersionHTML" className="underline">Read the state rule</a>.</p>
             </div>
           </div>
         </div>
@@ -342,7 +334,7 @@ export default function WyomingPageContent() {
             </div>
             <div className="flex items-center gap-1.5">
               <AlertTriangle className="w-4 h-4 text-amber-500" aria-hidden="true" />
-              <span>No birthday rule: initial enrollment is critical</span>
+              <span>Birthday window: birthday through 63 days afterward</span>
             </div>
             <div className="flex items-center gap-1.5">
               <Building2 className="w-4 h-4 text-blue-600" aria-hidden="true" />
@@ -363,13 +355,7 @@ export default function WyomingPageContent() {
             choice for new enrollees, covering nearly all Medicare out-of-pocket costs except the
             annual Part B deductible ($283 in 2026).
           </p>
-          <p className="text-slate-700 text-base leading-relaxed mb-4">
-            Wyoming does not have a birthday rule or anniversary rule, which means your 6-month
-            Open Enrollment Period when you first turn 65 and enroll in Part B is your best and
-            most important opportunity to lock in coverage. After that window closes, carriers can
-            use medical underwriting to deny your application or charge higher premiums based on
-            your health history.
-          </p>
+          <p className="text-slate-700 text-base leading-relaxed mb-4">Wyoming has a Medigap birthday replacement rule effective June 4, 2025. For qualifying existing policyholders, the application period begins on the birthday and ends 63 days afterward. A replacement from any issuer must have comparable or lesser benefits. Confirm eligibility and replacement acceptance before canceling coverage. <a href="https://rules.wyo.gov/AjaxHandler.ashx?RULE_VERSION_ID=24713&handler=GetRuleVersionHTML" className="underline">Read the state rule</a>.</p>
           <p className="text-slate-700 text-base leading-relaxed">
             Plan G premiums in Cheyenne range from $148/mo (Mutual of Omaha) to $210/mo
             (AARP/UHC) for a 65-year-old. BCBS of Wyoming is the dominant local carrier with
@@ -564,10 +550,7 @@ export default function WyomingPageContent() {
           <EddieProTip
             tip={
               <>
-                <strong>
-                  Wyoming has no birthday rule, so your initial enrollment decision is the most
-                  important one you will make.
-                </strong>{" "}
+                <strong>Wyoming provides a protected birthday replacement opportunity.</strong>{" "}
                 With only {STATE_STATS.carriers} carriers in the state, your options are more
                 limited than in larger markets. Mutual of Omaha at $148/mo offers the best value
                 Plan G for most Wyoming seniors. BCBS of Wyoming is the dominant local carrier
@@ -694,11 +677,7 @@ export default function WyomingPageContent() {
             <h3 className="text-2xl font-bold mb-3">
               Find the Best Medigap Rate in Your Wyoming ZIP Code
             </h3>
-            <p className="text-slate-300 mb-6 max-w-2xl">
-              Wyoming has no birthday rule, so your Open Enrollment Period is your best chance to
-              lock in coverage without health questions. Plan G starts at $148/mo in Cheyenne.
-              Compare all available carriers in your area before enrolling.
-            </p>
+            <p className="text-slate-300 mb-6 max-w-2xl">Compare current quotes and confirm whether your replacement qualifies for Wyoming’s birthday protection. Keep existing coverage until acceptance and effective dates are confirmed.</p>
             <div className="flex flex-wrap gap-3">
               <ZipFormModal
                 pageSection="wyoming_bottom_cta"

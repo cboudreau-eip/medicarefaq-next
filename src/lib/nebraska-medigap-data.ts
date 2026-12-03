@@ -7,7 +7,7 @@
  * - ~290,000 Nebraska Medigap enrollees
  * - Plan G avg $326/mo statewide; MedMutual Protect lowest at $152/mo in Omaha
  * - No birthday rule or anniversary rule
- * - Under-65 coverage NOT required by state law
+ * - Under-65 disability access expanded January 1, 2025
  * - SHIP free counseling: (800) 234-7119
  * - Nebraska DOI: doi.nebraska.gov
  * - Attained-age rating dominates; Transamerica uses issue-age
@@ -176,7 +176,7 @@ export const STATE_RULES: StateRule[] = [
   {
     title: "No Birthday Rule or Anniversary Rule in Nebraska",
     description:
-      "Nebraska does not have a birthday rule or anniversary rule. Your 6-month Open Enrollment Period when you first turn 65 and enroll in Part B is your best opportunity to get Medigap coverage without medical underwriting. After that window, carriers can deny coverage or charge higher rates based on your health history.",
+      "Nebraska does not have a birthday rule or anniversary rule. Your 6-month Open Enrollment Period when you first turn 65 and enroll in Part B is your best opportunity to get Medigap coverage without medical underwriting. Outside a protected enrollment or guaranteed-issue opportunity, carriers can deny coverage or charge higher rates based on your health history.",
   },
   {
     title: "Standard 6-Month Open Enrollment Period",
@@ -189,9 +189,8 @@ export const STATE_RULES: StateRule[] = [
       "Most Nebraska Medigap carriers use attained-age pricing, meaning premiums increase as you age. Transamerica is a notable exception, offering issue-age pricing that locks your rate at enrollment.",
   },
   {
-    title: "Under-65 Coverage Not Required",
-    description:
-      "Nebraska does not require Medigap carriers to offer coverage to Medicare beneficiaries under age 65 on disability. Some carriers offer coverage voluntarily, but availability and pricing vary.",
+    title: "Under-65 Disability Enrollment Protection",
+    description: "Nebraska expanded Medigap access effective January 1, 2025 for people under 65 with Medicare disability. The state describes a six-month enrollment opportunity tied to Part B; not every policy letter must be offered. This protection does not extend to ESRD-only eligibility. Ask Nebraska SHIP to confirm your deadline and policy options.",
   },
   {
     title: "Excess Charges Apply",
@@ -240,7 +239,7 @@ export const FAQS: FaqItem[] = [
   {
     question: "Does Nebraska have a birthday rule for Medigap?",
     answer:
-      "No. Nebraska does not have a birthday rule or anniversary rule. Your initial 6-month Open Enrollment Period when you turn 65 and enroll in Part B is your best opportunity to enroll without medical underwriting. After that window, insurers can deny coverage or charge higher rates based on your health history.",
+      "No. Nebraska does not have a birthday rule or anniversary rule. Your initial 6-month Open Enrollment Period when you turn 65 and enroll in Part B is your best opportunity to enroll without medical underwriting. Outside a protected enrollment or guaranteed-issue opportunity, insurers can deny coverage or charge higher rates based on your health history.",
   },
   {
     question: "What is MedMutual Protect and is it a good company?",
@@ -260,7 +259,7 @@ export const FAQS: FaqItem[] = [
   {
     question: "Can I get Medigap if I am under 65 and on Medicare disability in Nebraska?",
     answer:
-      "Nebraska does not require insurers to offer Medigap to people under 65 on Medicare disability. Some carriers offer coverage voluntarily, but availability and pricing vary widely. Your guaranteed right to enroll without underwriting begins at age 65 when you enroll in Part B.",
+      "Nebraska expanded Medigap access effective January 1, 2025 for people under 65 with Medicare disability. The state describes a six-month enrollment opportunity tied to Part B; not every policy letter must be offered. This protection does not extend to ESRD-only eligibility. Ask Nebraska SHIP to confirm your deadline and policy options.",
   },
   {
     question: "What is Nebraska SHIP and how can it help me?",
