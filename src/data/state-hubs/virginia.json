@@ -26,8 +26,8 @@
   "description": "Understand Medicare in Virginia, the Medigap birthday rule, under-65 access, carrier comparisons, county and city networks, VICAP and help with costs.",
   "dek": "Understand Virginia’s same-benefits birthday rule, compare coverage and carriers, and find VICAP counseling and cost assistance.",
   "ship": "Virginia VICAP",
-  "phone": "1-800-552-3402",
-  "shipUrl": "https://www.dars.virginia.gov/downloads/publications/VICAP/VICAP-brochure_English.pdf",
+  "phone": "1-804-662-7000",
+  "shipUrl": "https://dars.virginia.gov/aging/home-community/medicare-counseling/",
   "helpUrl": "https://coverva.dmas.virginia.gov/learn/coverage-for-adults/medicaid-for-persons-who-are-aged-blind-or-disabled-abd/",
   "title": "Medicare in Virginia: Coverage Options, Plans and Local Help",
   "reviewed": "2026-12-03",
@@ -351,7 +351,7 @@
     },
     {
       "type": "paragraph",
-      "content": "[Virginia VICAP](https://www.dars.virginia.gov/downloads/publications/VICAP/VICAP-brochure_English.pdf) provides Medicare counseling. Call **1-800-552-3402**. Bring your Medicare start dates, coverage notices, medication list, provider list and any proposed policy documents. This public counseling resource is separate from MedicareFAQ’s optional plan-comparison form."
+      "content": "[Virginia VICAP](https://dars.virginia.gov/aging/home-community/medicare-counseling/) provides Medicare counseling. Schedule counseling through your local Area Agency on Aging using the VICAP page. For help finding the agency, call the DARS main line at **1-804-662-7000**. Bring your Medicare start dates, coverage notices, medication list, provider list and any proposed policy documents. This public counseling resource is separate from MedicareFAQ’s optional plan-comparison form."
     },
     {
       "type": "heading",
@@ -393,7 +393,7 @@
       "type": "list",
       "items": [
         "[Virginia rules and guidance](https://www.scc.virginia.gov/consumers/insurance/health-insurance-consumer/tips,-guides-publications/medigap-birthday-rule/)",
-        "[Virginia VICAP](https://www.dars.virginia.gov/downloads/publications/VICAP/VICAP-brochure_English.pdf)",
+        "[Virginia VICAP](https://dars.virginia.gov/aging/home-community/medicare-counseling/)",
         "[State financial assistance](https://coverva.dmas.virginia.gov/learn/coverage-for-adults/medicaid-for-persons-who-are-aged-blind-or-disabled-abd/)",
         "[Medicare coverage comparison](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)",
         "[Medigap benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)",
@@ -447,5 +447,6 @@
       "id": "sources",
       "title": "Sources and review notes"
     }
-  ]
+  ],
+  "phoneNote": "DARS main line: ask for your local aging agency"
 }

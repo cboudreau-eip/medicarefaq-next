@@ -115,7 +115,7 @@ Virginia’s Medicare Savings Programs help eligible people pay Medicare premium
 
 ## Local Medicare help in Virginia
 
-[Virginia VICAP](https://www.dars.virginia.gov/downloads/publications/VICAP/VICAP-brochure_English.pdf) provides Medicare counseling. Call **1-800-552-3402**. Bring your Medicare start dates, coverage notices, medication list, provider list and any proposed policy documents. This public counseling resource is separate from MedicareFAQ’s optional plan-comparison form.
+[Virginia VICAP](https://dars.virginia.gov/aging/home-community/medicare-counseling/) provides Medicare counseling. Schedule counseling through your local Area Agency on Aging using the VICAP page. For help finding the agency, call the DARS main line at **1-804-662-7000**. Bring your Medicare start dates, coverage notices, medication list, provider list and any proposed policy documents. This public counseling resource is separate from MedicareFAQ’s optional plan-comparison form.
 
 ## Frequently asked questions
 
@@ -132,7 +132,7 @@ The birthday rule protects qualifying switches by existing Medigap policyholders
 Sources checked December 3, 2026. State directory dates are shown where relevant. This educational guide does not provide personalized quotes or a complete plan inventory. Plan availability, premiums, formularies and assistance limits can change; verify the effective year before enrolling.
 
 - [Virginia rules and guidance](https://www.scc.virginia.gov/consumers/insurance/health-insurance-consumer/tips,-guides-publications/medigap-birthday-rule/)
-- [Virginia VICAP](https://www.dars.virginia.gov/downloads/publications/VICAP/VICAP-brochure_English.pdf)
+- [Virginia VICAP](https://dars.virginia.gov/aging/home-community/medicare-counseling/)
 - [State financial assistance](https://coverva.dmas.virginia.gov/learn/coverage-for-adults/medicaid-for-persons-who-are-aged-blind-or-disabled-abd/)
 - [Medicare coverage comparison](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)
 - [Medigap benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)

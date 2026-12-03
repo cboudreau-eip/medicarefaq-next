@@ -1,0 +1,158 @@
+[
+  {
+    "url": "https://aging.georgia.gov/georgia-ship",
+    "status": 200,
+    "final": "https://aging.georgia.gov/georgia-ship"
+  },
+  {
+    "url": "https://aging.georgia.gov/georgia-ship/medicare-financial-assistance-programs",
+    "status": 200,
+    "final": "https://aging.georgia.gov/georgia-ship/medicare-financial-assistance-programs"
+  },
+  {
+    "url": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage",
+    "status": 200,
+    "final": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
+  },
+  {
+    "url": "https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf",
+    "status": 200,
+    "final": "https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf"
+  },
+  {
+    "url": "https://rules.sos.ga.gov/gac/120-2-8",
+    "status": 403,
+    "final": "https://rules.sos.ga.gov/gac/120-2-8",
+    "note": "Direct automation received 403; official text successfully read using web tool."
+  },
+  {
+    "url": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits",
+    "status": 200,
+    "final": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+  },
+  {
+    "url": "https://www.anthem.com/ga/medicare/medicare-supplement-plans-medigap",
+    "status": 200,
+    "final": "https://www.anthem.com/ga/medicare/medicare-supplement-plans-medigap"
+  },
+  {
+    "url": "https://www.humana.com/medicare/medicare-supplement-plans",
+    "status": 200,
+    "final": "https://www.humana.com/medicare/medicare-supplement-plans"
+  },
+  {
+    "url": "https://www.medicare.gov/plan-compare/",
+    "status": 200,
+    "final": "https://www.medicare.gov/plan-compare/"
+  },
+  {
+    "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+    "status": 200,
+    "final": "https://www.ssa.gov/medicare/part-d-extra-help"
+  },
+  {
+    "url": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan",
+    "status": 200,
+    "final": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan"
+  },
+  {
+    "url": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/when",
+    "status": 200,
+    "final": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/when"
+  },
+  {
+    "url": "https://www.michigan.gov/mdhhs/adult-child-serv/adults-and-seniors/acls/state-health-insurance-assistance-program",
+    "status": 200,
+    "final": "https://www.michigan.gov/mdhhs/adult-child-serv/adults-and-seniors/acls/state-health-insurance-assistance-program"
+  },
+  {
+    "url": "https://www.michigan.gov/mdhhs/assistance-programs/medicaid/health-care-programs-eligibility",
+    "status": 200,
+    "final": "https://www.michigan.gov/mdhhs/assistance-programs/medicaid/health-care-programs-eligibility"
+  },
+  {
+    "url": "https://www.michigan.gov/difs/consumers/insurance/health-insurance/seniors/medicare-supp",
+    "status": 200,
+    "final": "https://www.michigan.gov/difs/consumers/insurance/health-insurance/seniors/medicare-supp"
+  },
+  {
+    "url": "https://www.michigan.gov/difs/industry/insurance/regulated-insurance-entities/authorized-medicare-supplement-companies",
+    "status": 200,
+    "final": "https://www.michigan.gov/difs/industry/insurance/regulated-insurance-entities/authorized-medicare-supplement-companies"
+  },
+  {
+    "url": "https://www.pa.gov/agencies/aging/aging-programs-and-services/pa-medi-medicare-counseling",
+    "status": 200,
+    "final": "https://www.pa.gov/agencies/aging/aging-programs-and-services/pa-medi-medicare-counseling"
+  },
+  {
+    "url": "https://www.pa.gov/services/aging/apply-for-the-pharmaceutical-assistance-contract-for-the-elderly",
+    "status": 200,
+    "final": "https://www.pa.gov/services/aging/apply-for-the-pharmaceutical-assistance-contract-for-the-elderly"
+  },
+  {
+    "url": "https://www.insurance.pa.gov/Coverage/Documents/Older%20Pennsylvanians/Medigap4-16.pdf",
+    "status": 200,
+    "final": "https://www.pa.gov/search"
+  },
+  {
+    "url": "https://producer.highmark.com/content/dam/highmark/en/highmarkblueshieldsepa/shopx/plan-documents/2026/medigap/hbs-sepa-ooc-medigap.pdf",
+    "status": 200,
+    "final": "https://producer.highmark.com/content/dam/highmark/en/highmarkblueshieldsepa/shopx/plan-documents/2026/medigap/hbs-sepa-ooc-medigap.pdf"
+  },
+  {
+    "url": "https://dars.virginia.gov/aging/home-community/medicare-counseling/",
+    "status": 200,
+    "note": "Replaced retired brochure (404) with current DARS counseling page; main-line number and local-AAA scheduling verified from fetched page."
+  },
+  {
+    "url": "https://coverva.dmas.virginia.gov/learn/coverage-for-adults/medicaid-for-persons-who-are-aged-blind-or-disabled-abd/",
+    "status": 200,
+    "final": "https://coverva.dmas.virginia.gov/learn/coverage-for-adults/medicaid-for-persons-who-are-aged-blind-or-disabled-abd/"
+  },
+  {
+    "url": "https://www.scc.virginia.gov/consumers/insurance/health-insurance-consumer/tips,-guides-publications/virginia-medigap-guide/",
+    "status": 200,
+    "final": "https://www.scc.virginia.gov/consumers/insurance/health-insurance-consumer/tips,-guides-publications/virginia-medigap-guide/"
+  },
+  {
+    "url": "https://www.scc.virginia.gov/consumers/insurance/health-insurance-consumer/tips,-guides-publications/medigap-birthday-rule/",
+    "status": 200,
+    "final": "https://www.scc.virginia.gov/consumers/insurance/health-insurance-consumer/tips,-guides-publications/medigap-birthday-rule/"
+  },
+  {
+    "url": "https://www.scc.virginia.gov/consumers/insurance/health-insurance-consumer/senior-resources/med-premium-finder/",
+    "status": 200,
+    "final": "https://www.scc.virginia.gov/consumers/insurance/health-insurance-consumer/senior-resources/med-premium-finder/"
+  },
+  {
+    "url": "https://www.anthem.com/va/medicare/medicare-supplement-plans-medigap",
+    "status": 200,
+    "final": "https://www.anthem.com/va/medicare/medicare-supplement-plans-medigap"
+  },
+  {
+    "url": "https://aging.maryland.gov/programs-and-services/medicare-support/state-health-insurance-assistance-program",
+    "status": 200,
+    "final": "https://aging.maryland.gov/programs-and-services/medicare-support/state-health-insurance-assistance-program"
+  },
+  {
+    "url": "https://health.maryland.gov/mmcp/eligibility/Pages/medicare-savings-programs.aspx",
+    "status": 200,
+    "final": "https://health.maryland.gov/mmcp/eligibility/Pages/medicare-savings-programs.aspx"
+  },
+  {
+    "url": "https://insurance.maryland.gov/Consumer/Pages/medicare-supplement-faqs.aspx",
+    "status": 200,
+    "final": "https://insurance.maryland.gov/Consumer/Pages/medicare-supplement-faqs.aspx"
+  },
+  {
+    "url": "https://insurance.maryland.gov/Consumer/Pages/medicare-birthday-rule.aspx",
+    "status": 200,
+    "final": "https://insurance.maryland.gov/Consumer/Pages/medicare-birthday-rule.aspx"
+  },
+  {
+    "url": "https://insurance.maryland.gov/Consumer/Pages/med-sup-ind-policies.aspx",
+    "status": 200,
+    "final": "https://insurance.maryland.gov/Consumer/Pages/med-sup-ind-policies.aspx"
+  }
+]
