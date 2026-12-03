@@ -163,7 +163,7 @@ export const STATE_RULES = [
   {
     title: "No Birthday Rule in Hawaii",
     description:
-      "Hawaii does not have a birthday rule. Outside of your initial 6-month Open Enrollment Period, switching Medigap plans requires medical underwriting. Carriers can deny your application or charge higher premiums based on health history. Your initial enrollment window is the most important time to choose the right plan.",
+      "Hawaii does not have a birthday rule. Outside of your initial 6-month Open Enrollment Period, switching Medigap plans may require medical underwriting unless another protected enrollment or guaranteed-issue right applies. Carriers can deny your application or charge higher premiums based on health history. Your initial enrollment window is the most important time to choose the right plan.",
   },
   {
     title: "Prepaid Health Plans Are Common",
@@ -178,7 +178,7 @@ export const STATE_RULES = [
   {
     title: "Attained-Age Rating Is Standard",
     description:
-      "Most Hawaii Medigap policies use attained-age rating, meaning premiums increase as you get older. Issue-age policies, where premiums are locked at your enrollment age, are available from select carriers and may save money long-term for enrollees who plan to keep the same carrier for many years.",
+      "Most Hawaii Medigap policies use attained-age rating, meaning premiums increase as you get older. Issue-age policies, which use your age at issue but can still have increases for other reasons, are available from select carriers and may save money long-term for enrollees who plan to keep the same carrier for many years.",
   },
   {
     title: "Free Counseling via Hawaii SHIP",
@@ -186,9 +186,9 @@ export const STATE_RULES = [
       "Hawaii's State Health Insurance Assistance Program (SHIP) provides free, unbiased Medicare counseling. Call 1-888-875-9229 to speak with a trained counselor who can help you compare plans, understand your rights, and enroll. There is no cost and counselors do not sell insurance.",
   },
   {
-    title: "Under-65 Coverage: Limited Availability",
+    title: "Part B Enrollment Protection at Any Age",
     description:
-      "Hawaii does not require insurance companies to sell Medigap plans to Medicare beneficiaries under 65 who qualify due to disability. Some carriers voluntarily offer under-65 coverage, but availability is limited. Check with individual carriers for options if you are under 65.",
+      "Hawaii Administrative Rules 16-12-6.2 provide a six-month protected Medigap enrollment period beginning with the first month of Part B enrollment, without regard to age. Ask Hawaii SHIP to confirm your dates and how prior creditable coverage affects any preexisting-condition waiting period.",
   },
 ];
 
@@ -209,7 +209,7 @@ export const FAQS: FaqItem[] = [
   {
     question: "Does Hawaii have a birthday rule for Medigap?",
     answer:
-      "No. Hawaii does not have a birthday rule. Outside of your initial 6-month Open Enrollment Period when you first turn 65 and enroll in Part B, switching Medigap plans requires medical underwriting. Carriers can deny your application or charge higher premiums based on health history. Your initial enrollment window is the most important time to choose the right plan.",
+      "No. Hawaii does not have a birthday rule. Outside of your initial 6-month Open Enrollment Period tied to Part B enrollment regardless of age, switching Medigap plans may require medical underwriting unless another protected enrollment or guaranteed-issue right applies. Carriers can deny your application or charge higher premiums based on health history. Your initial enrollment window is the most important time to choose the right plan.",
   },
   {
     question: "How much does Medicare Supplement Plan G cost in Hawaii?",
@@ -234,7 +234,7 @@ export const FAQS: FaqItem[] = [
   {
     question: "When is the best time to enroll in a Medicare Supplement plan in Hawaii?",
     answer:
-      "The best time to enroll is during your 6-month Open Enrollment Period, which starts the month you turn 65 and are enrolled in Medicare Part B. During this window, carriers cannot deny your application or charge higher premiums based on health. Because Hawaii has no birthday rule, this initial window is especially important.",
+      "Hawaii Administrative Rules 16-12-6.2 provide a six-month protected Medigap enrollment period beginning with the first month of Part B enrollment, without regard to age. Ask Hawaii SHIP to confirm your dates and how prior creditable coverage affects any preexisting-condition waiting period.",
   },
   {
     question: "Where can I get free Medicare Supplement help in Hawaii?",

@@ -5,7 +5,7 @@
  * Route: /medicare-supplement-plans/massachusetts/
  * Key differentiators: Unique plan system (Core Plan, Supplement 1A - not federal A-N),
  *                      community rating (same premium for all ages),
- *                      continuous year-round open enrollment (no underwriting ever),
+ *                      carrier-specific enrollment availability,
  *                      no Medicare excess charges allowed,
  *                      BCBS MA dominates with 70.9% market share,
  *                      SHINE free counseling at 1-800-243-4636
@@ -382,18 +382,7 @@ export default function MassachusettsPageContent() {
                 Massachusetts Uses Its Own Medigap Plan System with Community Rating and
                 Year-Round Open Enrollment
               </p>
-              <p className="text-sm text-blue-800">
-                Unlike most states that use federal Plan A through Plan N, Massachusetts
-                has its own standardized plans: the <strong>Core Plan</strong> (basic
-                coverage) and <strong>Supplement 1A</strong> (the most comprehensive plan,
-                equivalent to Plan G in other states). Massachusetts also requires{" "}
-                <strong>community rating</strong> - a 65-year-old and an 85-year-old pay
-                the same monthly premium - and{" "}
-                <strong>continuous year-round open enrollment</strong>, meaning you can
-                enroll or switch any month without health questions. Massachusetts also
-                prohibits Medicare excess charges, making it one of the most
-                consumer-friendly Medigap markets in the country.
-              </p>
+              <p className="text-sm text-blue-800">Massachusetts uses Core, Supplement 1 and Supplement 1A benefits rather than federal plan letters. Supplement 1 includes the Part B deductible and is restricted to people eligible for Medicare before January 1, 2020. Supplement 1A does not cover that deductible. Compare the state benefit chart rather than treating either policy as identical to Plan G. The Massachusetts 2026/2027 product directory lists continuous enrollment for several insurers, including Blue Cross Blue Shield of Massachusetts and Fallon. Confirm the chosen insurer’s current availability, eligibility and switching conditions with SHINE before canceling an existing policy.</p>
             </div>
           </div>
         </div>
@@ -446,13 +435,7 @@ export default function MassachusettsPageContent() {
             significant advantage.
           </p>
           <p className="text-slate-700 text-base leading-relaxed">
-            Massachusetts also requires continuous year-round open enrollment, meaning you
-            can enroll in, switch, or cancel a Medigap plan any month of the year without
-            medical underwriting. Insurers cannot deny coverage or require a waiting
-            period based on pre-existing conditions. Additionally, Massachusetts law
-            prohibits Medicare excess charges, so providers cannot bill you more than the
-            Medicare-approved amount. Blue Cross Blue Shield of Massachusetts dominates
-            the market with approximately 70.9% market share.
+            The Massachusetts 2026/2027 product directory lists continuous enrollment for several insurers, including Blue Cross Blue Shield of Massachusetts and Fallon. Confirm the chosen insurer’s current availability, eligibility and switching conditions with SHINE before canceling an existing policy.
           </p>
           <ArticleGuideCta path="/medicare-supplement-plans/massachusetts/" />
         </div>
@@ -571,9 +554,7 @@ export default function MassachusettsPageContent() {
             Core Plan vs. Supplement 1A in Massachusetts
           </h2>
           <p className="text-slate-600 mb-6">
-            Massachusetts offers two main Medigap plan types. Supplement 1A is the most
-            comprehensive and is the equivalent of Plan G in other states. Here is how
-            they compare.
+            Massachusetts uses Core, Supplement 1 and Supplement 1A benefits rather than federal plan letters. Supplement 1 includes the Part B deductible and is restricted to people eligible for Medicare before January 1, 2020. Supplement 1A does not cover that deductible. Compare the state benefit chart rather than treating either policy as identical to Plan G.
           </p>
 
           <div className="bg-white rounded-xl border border-slate-200 overflow-hidden">

@@ -177,7 +177,7 @@ export const STATE_RULES = [
   {
     title: "No Birthday Rule or Anniversary Rule",
     description:
-      "Wisconsin does not have a birthday rule or anniversary rule. Your guaranteed-issue window is your 6-month Open Enrollment Period when you first enroll in Medicare Part B. After that window closes, insurers can apply medical underwriting and deny coverage or charge higher premiums based on health conditions.",
+      "Wisconsin does not have a birthday rule or anniversary rule. Your guaranteed-issue window is your 6-month Open Enrollment Period when you first enroll in Medicare Part B. Outside a protected enrollment or guaranteed-issue opportunity, insurers can apply medical underwriting and deny coverage or charge higher premiums based on health conditions.",
   },
   {
     title: "Wisconsin OCI Regulates Medigap",
@@ -208,7 +208,7 @@ export const FAQS: FaqItem[] = [
   {
     question: "What is the best Medicare Supplement plan in Wisconsin for 2026?",
     answer:
-      "For most Wisconsin enrollees, the Basic Plan with the Part A deductible rider provides the most comprehensive coverage, similar to Plan G in other states. Wisconsin Physicians Service (WPS) consistently ranks highest for financial strength and customer satisfaction among Wisconsin-based carriers. Physicians Mutual offers the lowest premium at $102/mo in Milwaukee but carries a slightly higher complaint ratio.",
+      "Compare the complete Basic Plan and rider package; one rider does not make it equivalent to Plan G. Wisconsin Physicians Service (WPS) consistently ranks highest for financial strength and customer satisfaction among Wisconsin-based carriers. Physicians Mutual offers the lowest premium at $102/mo in Milwaukee but carries a slightly higher complaint ratio.",
   },
   {
     question: "How much does Medicare Supplement cost in Wisconsin?",
@@ -218,17 +218,17 @@ export const FAQS: FaqItem[] = [
   {
     question: "What is the Wisconsin Basic Plan and how does it compare to Plan G?",
     answer:
-      "Wisconsin's Basic Plan covers Part A hospital coinsurance, Part A skilled nursing facility coinsurance, Part B coinsurance, blood transfusions, inpatient mental health, and home health care. Adding the Part A deductible rider (100%) makes it functionally equivalent to Plan G in other states, covering everything except the annual Part B deductible ($283 in 2026). The main difference is that Wisconsin's system lets you customize coverage by adding only the riders you need.",
+      "Wisconsin uses a Basic Plan and optional riders. Adding the Part A deductible rider alone does not create all Plan G benefits. Check excess-charge, foreign-travel and other riders separately, along with any cost-sharing provisions, using the Wisconsin outline of coverage.",
   },
   {
     question: "Does Wisconsin have a birthday rule for Medigap?",
     answer:
-      "No. Wisconsin does not have a birthday rule or anniversary rule. Your guaranteed-issue window is your 6-month Open Enrollment Period when you first enroll in Medicare Part B at age 65. After that window closes, insurers can apply medical underwriting. Wisconsin does require insurers to offer coverage to under-65 Medicare beneficiaries, which is a stronger protection than most states.",
+      "No. Wisconsin does not have a birthday rule or anniversary rule. Your guaranteed-issue window is your 6-month Open Enrollment Period when you enroll in Medicare Part B regardless of age. After that window closes, insurers can apply medical underwriting. Wisconsin does require insurers to offer coverage to under-65 Medicare beneficiaries, which is a stronger protection than most states.",
   },
   {
     question: "Can I switch Medicare Supplement plans in Wisconsin?",
     answer:
-      "Yes, you can apply to switch Medigap plans at any time in Wisconsin, but outside of your Open Enrollment Period you will face medical underwriting. The new carrier will ask health questions and can deny coverage or charge higher premiums based on pre-existing conditions. Wisconsin has no birthday rule or other special switching protections, so your OEP is the best time to lock in the right plan and riders.",
+      "You can apply to replace a Wisconsin supplement, but acceptance may involve medical underwriting unless a protected enrollment or guaranteed-issue right applies. Have the Medigap Helpline review your eligibility before canceling the existing policy.",
   },
   {
     question: "What is the Wisconsin high-deductible Medigap plan?",

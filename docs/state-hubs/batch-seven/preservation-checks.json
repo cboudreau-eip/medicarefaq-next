@@ -1,0 +1,27 @@
+[
+  {
+    "slug": "hawaii",
+    "onlyBacklinkChangedInRoute": true,
+    "ctaHooksPreserved": true
+  },
+  {
+    "slug": "massachusetts",
+    "onlyBacklinkChangedInRoute": true,
+    "ctaHooksPreserved": true
+  },
+  {
+    "slug": "vermont",
+    "onlyBacklinkChangedInRoute": true,
+    "ctaHooksPreserved": true
+  },
+  {
+    "slug": "wisconsin",
+    "onlyBacklinkChangedInRoute": true,
+    "ctaHooksPreserved": true
+  },
+  {
+    "slug": "washington",
+    "onlyBacklinkChangedInRoute": true,
+    "ctaHooksPreserved": true
+  }
+]

@@ -1,0 +1,171 @@
+{
+  "checked": "2026-12-03T20:19:46.359Z",
+  "results": [
+    {
+      "url": "https://www.hawaiiship.org/",
+      "status": 200,
+      "finalUrl": "https://www.hawaiiship.org/"
+    },
+    {
+      "url": "https://www.hawaiiship.org/information/financial-assistance/",
+      "status": 200,
+      "finalUrl": "https://www.hawaiiship.org/information/financial-assistance/"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
+    },
+    {
+      "url": "https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf",
+      "status": 200,
+      "finalUrl": "https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf"
+    },
+    {
+      "url": "https://cca.hawaii.gov/wp-content/uploads/2026/02/HAR-16-12-Standard.pdf",
+      "status": 200,
+      "finalUrl": "https://cca.hawaii.gov/wp-content/uploads/2026/02/HAR-16-12-Standard.pdf"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+    },
+    {
+      "url": "https://www.cca.hawaii.gov/wp-content/uploads/2026/02/3.-2026-01_MedSupp-Insurers-List.pdf",
+      "status": 200,
+      "finalUrl": "https://www.cca.hawaii.gov/wp-content/uploads/2026/02/3.-2026-01_MedSupp-Insurers-List.pdf"
+    },
+    {
+      "url": "https://www.medicare.gov/plan-compare/",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/plan-compare/"
+    },
+    {
+      "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+      "status": 200,
+      "finalUrl": "https://www.ssa.gov/medicare/part-d-extra-help"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/when",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/when"
+    },
+    {
+      "url": "https://www.mass.gov/shine-program",
+      "status": 200,
+      "finalUrl": "https://www.mass.gov/shine-program"
+    },
+    {
+      "url": "https://www.mass.gov/info-details/get-help-paying-medicare-costs",
+      "status": 200,
+      "finalUrl": "https://www.mass.gov/info-details/get-help-paying-medicare-costs"
+    },
+    {
+      "url": "https://www.mass.gov/doc/20262027-medicare-supplement-product-listing/download",
+      "status": 200,
+      "finalUrl": "https://www.mass.gov/doc/20262027-medicare-supplement-product-listing/download"
+    },
+    {
+      "url": "https://www.medicare.gov/supplements-other-insurance/how-to-compare-medigap-policies/medigap-in-massachusetts",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/supplements-other-insurance/how-to-compare-medigap-policies/medigap-in-massachusetts"
+    },
+    {
+      "url": "https://www.mass.gov/info-details/prescription-advantage-documents-and-resources",
+      "status": 200,
+      "finalUrl": "https://www.mass.gov/info-details/prescription-advantage-documents-and-resources"
+    },
+    {
+      "url": "https://ddsd.vermont.gov/get-help/information-referral-assistance",
+      "status": 200,
+      "finalUrl": "https://ddsd.vermont.gov/get-help/information-referral-assistance"
+    },
+    {
+      "url": "https://dvha.vermont.gov/members/medicare-savings-program",
+      "status": 200,
+      "finalUrl": "https://dvha.vermont.gov/members/medicare-savings-program"
+    },
+    {
+      "url": "https://dfr.vermont.gov/sites/finreg/files/documents/Medicare-Supplement-Guaranteed-Issue-Info-Sheet.pdf",
+      "status": 200,
+      "finalUrl": "https://dfr.vermont.gov/sites/finreg/files/documents/Medicare-Supplement-Guaranteed-Issue-Info-Sheet.pdf"
+    },
+    {
+      "url": "https://www.statefarm.com/insurance/health/medicare-supplemental-vermont",
+      "status": 200,
+      "finalUrl": "https://www.statefarm.com/insurance/health/medicare-supplemental-vermont"
+    },
+    {
+      "url": "https://www.humana.com/medicare/medicare-supplement-plans/plan-g",
+      "status": 200,
+      "finalUrl": "https://www.humana.com/medicare/medicare-supplement-plans/plan-g"
+    },
+    {
+      "url": "https://dvha.vermont.gov/members/prescription-assistance",
+      "status": 200,
+      "finalUrl": "https://dvha.vermont.gov/members/prescription-assistance"
+    },
+    {
+      "url": "https://oci.wi.gov/Pages/Consumers/AnnualMedicareOpenEnrollmentPeriod.aspx",
+      "status": 200,
+      "finalUrl": "https://oci.wi.gov/Pages/Consumers/AnnualMedicareOpenEnrollmentPeriod.aspx"
+    },
+    {
+      "url": "https://www.dhs.wisconsin.gov/medicaid/older-adults.htm",
+      "status": 200,
+      "finalUrl": "https://www.dhs.wisconsin.gov/medicaid/older-adults.htm"
+    },
+    {
+      "url": "https://oci.wi.gov/Documents/Consumers/PI-002.pdf",
+      "status": 200,
+      "finalUrl": "https://oci.wi.gov/Documents/Consumers/PI-002.pdf"
+    },
+    {
+      "url": "https://www.medicare.gov/supplements-other-insurance/how-to-compare-medigap-policies/medigap-in-wisconsin",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/supplements-other-insurance/how-to-compare-medigap-policies/medigap-in-wisconsin"
+    },
+    {
+      "url": "https://oci.wi.gov/Documents/Consumers/PI-010.pdf",
+      "status": 404,
+      "finalUrl": "https://oci.wi.gov/Documents/Consumers/PI-010.pdf",
+      "resolution": "Replaced with https://public.oci.wi.gov/medsupp/public/ (HTTP 200 and browser-verified current OCI tool)."
+    },
+    {
+      "url": "https://www.dhs.wisconsin.gov/seniorcare/index.htm",
+      "status": 200,
+      "finalUrl": "https://www.dhs.wisconsin.gov/seniorcare/index.htm"
+    },
+    {
+      "url": "https://www.insurance.wa.gov/insurance-resources/medicare/get-free-medicare-help-shiba",
+      "status": 200,
+      "finalUrl": "https://www.insurance.wa.gov/insurance-resources/medicare/get-free-medicare-help-shiba"
+    },
+    {
+      "url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-help-others-apply-and-access-apple-health/medicare-savings-program-msp",
+      "status": 200,
+      "finalUrl": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-help-others-apply-and-access-apple-health/medicare-savings-program-msp"
+    },
+    {
+      "url": "https://www.insurance.wa.gov/insurance-resources/medicare/health-and-drug-plans/medigap-medicare-supplement-plan-coverage-and-costs",
+      "status": 200,
+      "finalUrl": "https://www.insurance.wa.gov/insurance-resources/medicare/health-and-drug-plans/medigap-medicare-supplement-plan-coverage-and-costs"
+    },
+    {
+      "url": "https://www.statefarm.com/insurance/health/medicare-supplemental-washington",
+      "status": 200,
+      "finalUrl": "https://www.statefarm.com/insurance/health/medicare-supplemental-washington"
+    },
+    {
+      "url": "https://www.premera.com/wa/producer/products/medicare-supplement-plans/",
+      "status": 200,
+      "finalUrl": "https://www.premera.com/wa/producer/products/medicare-supplement-plans/"
+    }
+  ]
+}

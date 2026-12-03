@@ -305,7 +305,12 @@
     "https://www.medicarefaq.com/medicare-by-state/mississippi/",
     "https://www.medicarefaq.com/medicare-by-state/nebraska/",
     "https://www.medicarefaq.com/medicare-by-state/new-mexico/",
-    "https://www.medicarefaq.com/medicare-by-state/wyoming/"
+    "https://www.medicarefaq.com/medicare-by-state/wyoming/",
+    "https://www.medicarefaq.com/medicare-by-state/hawaii/",
+    "https://www.medicarefaq.com/medicare-by-state/massachusetts/",
+    "https://www.medicarefaq.com/medicare-by-state/vermont/",
+    "https://www.medicarefaq.com/medicare-by-state/wisconsin/",
+    "https://www.medicarefaq.com/medicare-by-state/washington/"
   ],
   "automatic": {
     "/blog/medicare-acos-to-waive-part-b-copays-key-changes-in-2027/": {

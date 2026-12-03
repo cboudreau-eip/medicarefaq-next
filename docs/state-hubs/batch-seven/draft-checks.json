@@ -1,0 +1,66 @@
+{
+  "checked": "2026-12-03T20:19:57.673Z",
+  "reports": [
+    {
+      "slug": "hawaii",
+      "words": 1478,
+      "internalDestinations": [
+        "/medicare-supplement-plans/hawaii/",
+        "/medicare-part-c/medicare-advantage-plans/",
+        "/blog/hmsa-plan-termination-may-raise-costs-for-hawaii-seniors/",
+        "/original-medicare/medicare-parts/medicare-part-d/",
+        "/original-medicare/medicare-enrollment-periods/",
+        "/faqs/what-to-do-with-medicare-if-youre-moving-medicare-change-of-address/"
+      ],
+      "ok": true
+    },
+    {
+      "slug": "massachusetts",
+      "words": 1472,
+      "internalDestinations": [
+        "/medicare-supplement-plans/massachusetts/",
+        "/medicare-part-c/medicare-advantage-plans/",
+        "/original-medicare/medicare-parts/medicare-part-d/",
+        "/original-medicare/medicare-enrollment-periods/",
+        "/faqs/what-to-do-with-medicare-if-youre-moving-medicare-change-of-address/"
+      ],
+      "ok": true
+    },
+    {
+      "slug": "vermont",
+      "words": 1471,
+      "internalDestinations": [
+        "/medicare-supplement-plans/vermont/",
+        "/medicare-part-c/medicare-advantage-plans/",
+        "/original-medicare/medicare-parts/medicare-part-d/",
+        "/original-medicare/medicare-enrollment-periods/",
+        "/faqs/what-to-do-with-medicare-if-youre-moving-medicare-change-of-address/"
+      ],
+      "ok": true
+    },
+    {
+      "slug": "wisconsin",
+      "words": 1503,
+      "internalDestinations": [
+        "/medicare-supplement-plans/wisconsin/",
+        "/medicare-part-c/medicare-advantage-plans/",
+        "/original-medicare/medicare-parts/medicare-part-d/",
+        "/original-medicare/medicare-enrollment-periods/",
+        "/faqs/what-to-do-with-medicare-if-youre-moving-medicare-change-of-address/"
+      ],
+      "ok": true
+    },
+    {
+      "slug": "washington",
+      "words": 1477,
+      "internalDestinations": [
+        "/medicare-supplement-plans/washington/",
+        "/medicare-part-c/medicare-advantage-plans/",
+        "/original-medicare/medicare-parts/medicare-part-d/",
+        "/original-medicare/medicare-enrollment-periods/",
+        "/faqs/what-to-do-with-medicare-if-youre-moving-medicare-change-of-address/"
+      ],
+      "ok": true
+    }
+  ]
+}

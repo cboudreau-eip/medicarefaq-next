@@ -4,7 +4,7 @@
  * Wisconsin Medicare Supplement Comparison Page
  * Route: /medicare-supplement-plans/wisconsin/
  * Key differentiators: Wisconsin uses a unique Basic Plan + rider system instead of federal lettered plans,
- *                      community rating required, under-65 coverage required, WPS Health Insurance is the
+ *                      rating method must be checked, under-65 coverage required, WPS Health Insurance is the
  *                      dominant local carrier, Basic Plan from $102/mo in Milwaukee,
  *                      no birthday rule, OCI regulation, SHIP free counseling at 1-800-242-1060
  */
@@ -327,9 +327,7 @@ export default function WisconsinPageContent() {
                 Unlike the other 47 states that use the standard federal lettered plans (A through N),
                 Wisconsin has its own standardized plan structure. Instead of Plan G or Plan N, Wisconsin
                 offers a <strong>Basic Plan</strong> with optional riders that let you customize your
-                coverage. Wisconsin also requires <strong>community rating</strong>, meaning carriers
-                cannot charge higher premiums based on your age. This makes Wisconsin one of the most
-                consumer-friendly Medigap markets in the country.
+                coverage. Ask each insurer how the policy is rated and how premiums can change. Compare the Basic Plan and each optional rider using the current outline of coverage.
               </p>
             </div>
           </div>
@@ -354,7 +352,7 @@ export default function WisconsinPageContent() {
             </div>
             <div className="flex items-center gap-1.5">
               <Layers className="w-4 h-4 text-blue-600" aria-hidden="true" />
-              <span>Community rating required statewide</span>
+              <span>Compare rating methods and riders</span>
             </div>
           </div>
         </div>
@@ -371,12 +369,7 @@ export default function WisconsinPageContent() {
             Basic Plan and then add optional riders for additional coverage.
           </p>
           <p className="text-slate-700 text-base leading-relaxed">
-            Wisconsin also requires community rating, meaning carriers must charge the same premium
-            to all enrollees regardless of age. This is a major advantage over attained-age states
-            where premiums rise every year as you get older. Wisconsin also requires insurers to offer
-            coverage to Medicare beneficiaries under age 65, which is stronger protection than most
-            states. WPS Health Insurance is the dominant local carrier with roughly 35% of the
-            Wisconsin Medigap market.
+            Wisconsin provides a six-month Medigap enrollment period when Part B begins, regardless of age, and another at age 65. Ask each insurer how premiums are rated and which optional riders are included. Compare the complete benefit package before selecting coverage.
           </p>
           <ArticleGuideCta path="/medicare-supplement-plans/wisconsin/" />
         </div>
@@ -393,9 +386,7 @@ export default function WisconsinPageContent() {
           </h2>
           <p className="text-slate-600 mb-8">
             Our top-rated Medigap carriers in Wisconsin, ranked by the MedicareFAQ Score.
-            Premiums shown are for a 65-year-old female nonsmoker in Milwaukee. Because Wisconsin
-            uses community rating, these premiums apply to enrollees of all ages. Rates in Madison,
-            Green Bay, and other regions may vary slightly.
+            Premiums shown are for a 65-year-old female nonsmoker in Milwaukee. Current premiums depend on the insurer, applicant and benefit package. Ask for a dated quote and the rating method.
           </p>
 
           <div className="space-y-4">
@@ -416,9 +407,7 @@ export default function WisconsinPageContent() {
             Medicare Supplement Prices in Wisconsin
           </h2>
           <p className="text-slate-600 mb-6">
-            Sample monthly premiums from top carriers in Milwaukee. Because Wisconsin uses community
-            rating, these premiums apply to enrollees of all ages. Rates shown may include available
-            household discounts. Madison and Green Bay rates may differ slightly.
+            Sample monthly premiums from top carriers in Milwaukee. These are illustrative historical figures, not current quotes. Confirm the applicant assumptions, rating method, riders and discounts directly with the insurer.
           </p>
 
           <div className="bg-white rounded-xl border border-slate-200 overflow-hidden">
@@ -478,11 +467,10 @@ export default function WisconsinPageContent() {
             className="text-2xl md:text-3xl font-bold text-slate-900 mb-2"
             style={{ fontFamily: "'Merriweather', serif" }}
           >
-            Wisconsin Basic Plan vs. Plan N Equivalent
+            Wisconsin Basic Plan and Optional Benefits
           </h2>
           <p className="text-slate-600 mb-6">
-            Wisconsin&apos;s Basic Plan is the most comprehensive standard option, comparable to Plan G
-            in other states. Here is how it compares to the lower-cost Plan N equivalent.
+            Compare the Basic Plan with the exact optional benefits included in your quote. A rider package should not be treated as identical to another state’s Plan G or Plan N.
           </p>
 
           <div className="bg-white rounded-xl border border-slate-200 overflow-hidden">
@@ -492,67 +480,75 @@ export default function WisconsinPageContent() {
                   <tr className="bg-blue-900 text-white">
                     <th className="text-left px-5 py-3 font-semibold">Coverage Feature</th>
                     <th className="text-center px-5 py-3 font-semibold">Basic Plan</th>
-                    <th className="text-center px-5 py-3 font-semibold">Plan N equiv.</th>
+                    <th className="text-center px-5 py-3 font-semibold">Optional benefit or check</th>
                   </tr>
                 </thead>
                 <tbody>
                   {[
-                    {
-                      feature: "Part A hospital coinsurance",
-                      g: { covered: true },
-                      n: { covered: true },
+          {
+                    "feature": "Part A hospital coinsurance",
+                    "g": {
+                              "covered": true
                     },
-                    {
-                      feature: "Part B coinsurance (20%)",
-                      g: { covered: true },
-                      n: { covered: true, note: "*" },
+                    "n": {
+                              "text": "Included in Basic"
+                    }
+          },
+          {
+                    "feature": "Part A deductible",
+                    "g": {
+                              "covered": false
                     },
-                    {
-                      feature: "Part A deductible ($1,736)",
-                      g: { covered: true },
-                      n: { covered: true },
+                    "n": {
+                              "text": "Optional full or 50% rider"
+                    }
+          },
+          {
+                    "feature": "Part B deductible",
+                    "g": {
+                              "covered": false
                     },
-                    {
-                      feature: "Part B deductible ($283)",
-                      g: { covered: false },
-                      n: { covered: false },
+                    "n": {
+                              "text": "Rider only if first Medicare eligibility predates 2020"
+                    }
+          },
+          {
+                    "feature": "Part B excess charges",
+                    "g": {
+                              "covered": false
                     },
-                    {
-                      feature: "Part B excess charges",
-                      g: { text: "Prohibited in WI" },
-                      n: { text: "Prohibited in WI" },
+                    "n": {
+                              "text": "Optional rider; verify provider assignment"
+                    }
+          },
+          {
+                    "feature": "Foreign travel benefit",
+                    "g": {
+                              "covered": false
                     },
-                    {
-                      feature: "Skilled nursing coinsurance",
-                      g: { covered: true },
-                      n: { covered: true },
+                    "n": {
+                              "text": "Optional rider with policy limits"
+                    }
+          },
+          {
+                    "feature": "Part B coinsurance",
+                    "g": {
+                              "covered": true
                     },
-                    {
-                      feature: "Foreign travel emergency",
-                      g: { covered: true },
-                      n: { covered: true },
+                    "n": {
+                              "text": "Check any copayment or coinsurance rider"
+                    }
+          },
+          {
+                    "feature": "Premium",
+                    "g": {
+                              "text": "Request a current quote"
                     },
-                    {
-                      feature: "Office visit copay",
-                      g: { text: "$0" },
-                      n: { text: "Up to $20" },
-                    },
-                    {
-                      feature: "ER copay (no admission)",
-                      g: { text: "$0" },
-                      n: { text: "Up to $50" },
-                    },
-                    {
-                      feature: "Community rating",
-                      g: { text: "Yes" },
-                      n: { text: "Yes" },
-                    },
-                    {
-                      feature: "Avg. monthly premium (Milwaukee)",
-                      g: { text: "$102-$145", bold: true },
-                      n: { text: "$78-$110", bold: true },
-                    },
-                  ].map((row, i) => (
+                    "n": {
+                              "text": "Compare each rider and total premium"
+                    }
+          }
+].map((row, i) => (
                     <tr key={i} className={i % 2 === 0 ? "bg-white" : "bg-slate-50"}>
                       <td className="px-5 py-3 text-slate-700">{row.feature}</td>
                       <td className="px-5 py-3 text-center">
@@ -597,9 +593,7 @@ export default function WisconsinPageContent() {
             </div>
             <div className="px-5 py-3 bg-slate-50 border-t border-slate-200">
               <p className="text-xs text-slate-500">
-                *Wisconsin prohibits Part B excess charges, so both plans provide the same protection
-                against balance billing. Wisconsin&apos;s community rating means premiums are the same
-                for all enrollees regardless of age.
+                OCI lists Part B excess-charge coverage as an optional rider. Compare the full policy and riders; adding a Part A deductible rider alone does not make a Wisconsin policy equivalent to federal Plan G.
               </p>
             </div>
           </div>
@@ -612,17 +606,7 @@ export default function WisconsinPageContent() {
           <EddieProTip
             tip={
               <>
-                <strong>
-                  Wisconsin&apos;s community rating is a major advantage, but it does not mean all
-                  carriers charge the same price.
-                </strong>{" "}
-                WPS Health Insurance is the dominant local carrier with roughly 35% of the market and
-                strong Wisconsin roots, but their premiums run higher than some national competitors.
-                Mutual of Omaha at $118/mo offers the best combination of price, financial strength
-                (A+ AM Best), and customer service. Wisconsin also prohibits Part B excess charges
-                statewide, so you do not need to worry about balance billing regardless of which
-                plan you choose. Your 6-month Open Enrollment Period at age 65 is your best window
-                to lock in coverage without medical underwriting. Wisconsin has no birthday rule.
+                <strong>Compare the complete Wisconsin benefit package.</strong>{" "}Ask which riders are included, how premiums can change, and whether your enrollment is protected. OCI lists excess-charge coverage as an optional rider; do not assume the Basic Plan covers it.
               </>
             }
           />
@@ -743,11 +727,7 @@ export default function WisconsinPageContent() {
               Find the Best Medigap Rate in Your Wisconsin ZIP Code
             </h3>
             <p className="text-slate-300 mb-6 max-w-2xl">
-              Wisconsin&apos;s community rating means premiums are the same for all ages, giving you
-              more flexibility than most states. With Basic Plan coverage starting at just{" "}
-              {STATE_STATS.lowestPlanG}/mo in Milwaukee, Wisconsin offers competitive rates and strong
-              consumer protections. Enter your ZIP code to see exact rates from all available carriers
-              in your area.
+              Compare current quotes for the same Basic Plan and riders. Confirm your enrollment rights, rating method and effective date before replacing coverage.
             </p>
             <div className="flex flex-wrap gap-3">
               <ZipFormModal

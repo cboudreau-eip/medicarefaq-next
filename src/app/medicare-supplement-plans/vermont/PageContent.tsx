@@ -2,7 +2,7 @@
 /**
  * Vermont Medicare Supplement Comparison Page
  * Route: /medicare-supplement-plans/vermont/
- * Key differentiators: Community rating (same premium at any age), guaranteed issue year-round,
+ * Key differentiators: Community rating (same premium at any age), eligibility-based guaranteed issue,
  *                      Plan G from $262/mo (MVP Health Care), only ~20,000 Medigap enrollees,
  *                      small market with fewer carriers, BCBS VT dominant,
  *                      SHIP free counseling at 1-800-642-5119
@@ -131,7 +131,7 @@ function CarrierCard({ carrier, rank }: { carrier: Carrier; rank: number }) {
             />
             <a
               href="tel:+18883358996"
-              
+
               data-invoca-phone-number="18883358996"
               onClick={() =>
                 trackPhoneClick({
@@ -236,7 +236,7 @@ export default function VermontPageContent() {
               Community Rating
             </span>
             <span className="text-xs font-bold px-3 py-1 rounded-full border bg-emerald-100 text-emerald-800 border-emerald-200">
-              Guaranteed Issue Year-Round
+              Check Enrollment Rights
             </span>
           </div>
           <h1
@@ -249,7 +249,7 @@ export default function VermontPageContent() {
             Compare the top-rated Medigap carriers in Vermont. Plan G starts at{" "}
             <strong className="text-white">{STATE_STATS.lowestPlanG}</strong> with{" "}
             <strong className="text-white">{STATE_STATS.carriers}</strong> carriers licensed statewide.
-            Vermont uses community rating and guarantees year-round open enrollment.
+            Check your guaranteed-issue eligibility before replacing coverage.
           </p>
           <div className="flex flex-wrap gap-4 mb-8">
             <div className="flex items-center gap-2 text-sm text-slate-300">
@@ -293,7 +293,7 @@ export default function VermontPageContent() {
             />
             <a
               href="tel:+18883358996"
-              
+
               data-invoca-phone-number="18883358996"
               onClick={() =>
                 trackPhoneClick({
@@ -318,16 +318,9 @@ export default function VermontPageContent() {
             </div>
             <div>
               <p className="font-bold text-emerald-900 text-base mb-1">
-                Vermont Uses Community Rating and Guarantees Year-Round Open Enrollment
+                Confirm Vermont Medigap Acceptance Before Switching
               </p>
-              <p className="text-sm text-emerald-800">
-                Vermont is one of only a handful of states that requires{" "}
-                <strong>community rating</strong> for all Medigap policies. This means every
-                enrollee pays the same premium regardless of age or health status. Vermont also
-                guarantees <strong>year-round open enrollment</strong>, so you can switch carriers
-                at any time without medical underwriting. These protections give Vermont seniors
-                more flexibility than residents of most other states.
-              </p>
+              <p className="text-sm text-emerald-800">Vermont DFR distinguishes guaranteed-issue applications from applications that may be medically underwritten and denied. Eligibility depends on your circumstances and the requested policy. Applying during the year does not guarantee acceptance without health questions. Confirm your rights, permitted policy letters and deadline before canceling coverage. <a href="https://dfr.vermont.gov/sites/finreg/files/documents/Medicare-Supplement-Guaranteed-Issue-Info-Sheet.pdf" className="underline">Read Vermont DFR guidance</a>.</p>
             </div>
           </div>
         </div>
@@ -351,7 +344,7 @@ export default function VermontPageContent() {
             </div>
             <div className="flex items-center gap-1.5">
               <CheckCircle2 className="w-4 h-4 text-emerald-500" aria-hidden="true" />
-              <span>Guaranteed issue year-round</span>
+              <span>Check enrollment rights</span>
             </div>
           </div>
         </div>
@@ -360,24 +353,12 @@ export default function VermontPageContent() {
       {/* Intro */}
       <section className="py-12 border-b border-slate-100">
         <div className="container max-w-4xl">
-          <p className="text-slate-700 text-base leading-relaxed mb-4">
-            Approximately 20,000 Vermont residents have Medicare Supplement Insurance, also called
-            Medigap. Vermont follows standard federal Medigap plan letters (A through N) but adds
-            two critical consumer protections: community rating and guaranteed issue year-round.
-            Plan G is the most popular choice for new enrollees, covering nearly all Medicare
-            out-of-pocket costs except the annual Part B deductible ($283 in 2026).
-          </p>
-          <p className="text-slate-700 text-base leading-relaxed mb-4">
-            Because Vermont requires community rating, your premium will not increase based on
-            your age. A 65-year-old and a 75-year-old pay the same rate for the same plan from
-            the same carrier. And because Vermont guarantees year-round open enrollment, you can
-            switch carriers at any time without answering health questions or facing denial.
-          </p>
+          <p className="text-slate-700 text-base leading-relaxed mb-4">Vermont DFR distinguishes guaranteed-issue applications from applications that may be medically underwritten and denied. Eligibility depends on your circumstances and the requested policy. Applying during the year does not guarantee acceptance without health questions. Confirm your rights, permitted policy letters and deadline before canceling coverage. <a href="https://dfr.vermont.gov/sites/finreg/files/documents/Medicare-Supplement-Guaranteed-Issue-Info-Sheet.pdf" className="underline">Read Vermont DFR guidance</a>.</p>
+
           <p className="text-slate-700 text-base leading-relaxed">
             Plan G premiums in Burlington range from $262/mo (MVP Health Care) to $310/mo
             (AARP/UHC) for any age. Vermont premiums are higher than the national average because
-            community rating spreads costs evenly across all ages, but the trade-off is permanent
-            flexibility and no risk of being locked into a bad plan.
+            community rating does not increase premiums solely because of age. It does not guarantee acceptance when switching policies; check the applicable enrollment protection.
           </p>
         </div>
       </section>
@@ -566,17 +547,8 @@ export default function VermontPageContent() {
           <EddieProTip
             tip={
               <>
-                <strong>
-                  Vermont is one of the best states in the country for Medigap flexibility.
-                </strong>{" "}
-                Because you can switch carriers year-round with no health questions, there is no
-                pressure to make a perfect decision on day one. Start with the lowest-cost carrier
-                (MVP Health Care at $262/mo for Plan G) and switch later if you find a better
-                option. The trade-off is that Vermont premiums are higher than the national average
-                because community rating spreads costs evenly. But you will never be trapped in a
-                plan you dislike, and your premium will never increase just because you got older.
-                If you are healthy and want to save $60-$70/mo, Plan N at $195/mo is a strong
-                choice since Vermont does not allow excess charges in practice.
+                <strong>Confirm acceptance before replacing Medigap.</strong>{" "}
+                Vermont DFR distinguishes guaranteed-issue applications from applications that may be medically underwritten and denied. Eligibility depends on your circumstances and the requested policy. Applying during the year does not guarantee acceptance without health questions. Confirm your rights, permitted policy letters and deadline before canceling coverage.
               </>
             }
           />
@@ -695,11 +667,7 @@ export default function VermontPageContent() {
             <h3 className="text-2xl font-bold mb-3">
               Find the Best Medigap Rate in Vermont
             </h3>
-            <p className="text-slate-300 mb-6 max-w-2xl">
-              Vermont guarantees year-round open enrollment with community rating, so you can
-              switch carriers at any time without health questions. Plan G starts at $262/mo.
-              Compare all available carriers to find the best value.
-            </p>
+            <p className="text-slate-300 mb-6 max-w-2xl">Vermont DFR distinguishes guaranteed-issue applications from applications that may be medically underwritten and denied. Eligibility depends on your circumstances and the requested policy. Applying during the year does not guarantee acceptance without health questions. Confirm your rights, permitted policy letters and deadline before canceling coverage. <a href="https://dfr.vermont.gov/sites/finreg/files/documents/Medicare-Supplement-Guaranteed-Issue-Info-Sheet.pdf" className="underline">Read Vermont DFR guidance</a>.</p>
             <div className="flex flex-wrap gap-3">
               <ZipFormModal
                 pageSection="vermont_bottom_cta"
@@ -716,7 +684,7 @@ export default function VermontPageContent() {
               />
               <a
                 href="tel:+18883358996"
-                
+
                 data-invoca-phone-number="18883358996"
                 onClick={() =>
                   trackPhoneClick({

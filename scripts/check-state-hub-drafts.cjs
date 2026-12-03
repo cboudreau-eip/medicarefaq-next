@@ -18,6 +18,8 @@ for(const slug of states){
  if(d.related)for(const c of d.related)assert(fs.existsSync(path.join('src/app',c.href,'page.tsx')),c.href);
  assert(text.includes('Carrier example')&&text.includes('Plan N'));
  if(slug==='minnesota')assert(text.includes('Extended Basic')&&text.includes('optional riders')&&!text.includes('Standard Plan G'));
+ else if(slug==='massachusetts')assert(text.includes('Supplement 1A')&&text.includes('Core')&&!text.includes('Standard Plan G'));
+ else if(slug==='wisconsin')assert(text.includes('Basic Plan')&&text.includes('rider')&&!text.includes('Standard Plan G'));
  else assert(text.includes('Standard Plan G'));
  assert(text.includes('National')&&text.includes('County, service area and plan'));
  assert(!/\/(maryland|virginia)\/plan-[gn]\//.test(text));

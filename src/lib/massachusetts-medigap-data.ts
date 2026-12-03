@@ -160,7 +160,7 @@ export const STATE_RULES = [
   {
     title: "Massachusetts Uses a Unique Plan System",
     description:
-      "Massachusetts does not use the standard federal Medigap plan letters (A through N). Instead, Massachusetts offers three plan types: Core Plan (basic hospital and coinsurance coverage), Supplement 1 (available only to those eligible for Medicare before January 1, 2020), and Supplement 1A (the most comprehensive plan, equivalent to Plan G in other states). When comparing Massachusetts plans to other states, Supplement 1A is the closest equivalent to Plan G.",
+      "Massachusetts uses Core, Supplement 1 and Supplement 1A benefits rather than federal plan letters. Supplement 1 includes the Part B deductible and is restricted to people eligible for Medicare before January 1, 2020. Supplement 1A does not cover that deductible. Compare the state benefit chart rather than treating either policy as identical to Plan G.",
   },
   {
     title: "Community Rating Required Statewide",
@@ -170,7 +170,7 @@ export const STATE_RULES = [
   {
     title: "Continuous Open Enrollment Year-Round",
     description:
-      "Massachusetts requires Medigap insurers to offer continuous open enrollment, meaning you can enroll in, switch, or cancel a Medigap plan any month of the year without medical underwriting. Insurers cannot deny coverage, exclude pre-existing conditions, or require a waiting period. This is the most consumer-friendly Medigap enrollment rule in the country.",
+      "The Massachusetts 2026/2027 product directory lists continuous enrollment for several insurers, including Blue Cross Blue Shield of Massachusetts and Fallon. Confirm the chosen insurer’s current availability, eligibility and switching conditions with SHINE before canceling an existing policy.",
   },
   {
     title: "No Medicare Excess Charges in Massachusetts",
@@ -196,12 +196,12 @@ export const FAQS: FaqItem[] = [
   {
     question: "What Medicare Supplement plans are available in Massachusetts?",
     answer:
-      "Massachusetts does not use the standard federal Medigap plan letters. Instead, Massachusetts offers three plan types: Core Plan (basic coverage), Supplement 1 (only available to those eligible for Medicare before January 1, 2020), and Supplement 1A (the most comprehensive plan, equivalent to Plan G in other states). Most new enrollees choose Supplement 1A for the most complete coverage.",
+      "Massachusetts uses Core, Supplement 1 and Supplement 1A benefits rather than federal plan letters. Supplement 1 includes the Part B deductible and is restricted to people eligible for Medicare before January 1, 2020. Supplement 1A does not cover that deductible. Compare the state benefit chart rather than treating either policy as identical to Plan G.",
   },
   {
     question: "What is the Massachusetts Supplement 1A plan?",
     answer:
-      "Supplement 1A is the most comprehensive Medigap plan available in Massachusetts. It covers Medicare Part A coinsurance and hospital costs, Part B coinsurance, the first three pints of blood, Part A hospice coinsurance, skilled nursing facility coinsurance, Part A deductible, and foreign travel emergency coverage. It is the closest equivalent to Plan G in other states. Premiums range from $176/mo (Humana) to $254/mo (Health New England) in Boston.",
+      "Massachusetts uses Core, Supplement 1 and Supplement 1A benefits rather than federal plan letters. Supplement 1 includes the Part B deductible and is restricted to people eligible for Medicare before January 1, 2020. Supplement 1A does not cover that deductible. Compare the state benefit chart rather than treating either policy as identical to Plan G.",
   },
   {
     question: "Does Massachusetts have community rating for Medigap?",
@@ -211,7 +211,7 @@ export const FAQS: FaqItem[] = [
   {
     question: "Can I enroll in Medigap at any time in Massachusetts?",
     answer:
-      "Yes. Massachusetts requires continuous open enrollment, meaning you can enroll in, switch, or cancel a Medigap plan any month of the year without medical underwriting. Insurers cannot deny coverage or require a waiting period based on pre-existing conditions. This is the most consumer-friendly Medigap enrollment rule in the country.",
+      "The Massachusetts 2026/2027 product directory lists continuous enrollment for several insurers, including Blue Cross Blue Shield of Massachusetts and Fallon. Confirm the chosen insurer’s current availability, eligibility and switching conditions with SHINE before canceling an existing policy.",
   },
   {
     question: "Who is the largest Medigap insurer in Massachusetts?",

@@ -7,9 +7,9 @@
  * - ~45,000 Vermont Medigap enrollees
  * - Plan G avg $271/mo statewide; Medco Containment lowest at $190/mo
  * - Vermont uses COMMUNITY RATING: same premium regardless of age
- * - Vermont has GUARANTEED ISSUE year-round (one of only a few states)
+ * - Guaranteed issue depends on eligibility; otherwise underwriting may apply
  * - State Farm A++ rated, lowest Plan N at $147/mo
- * - No birthday rule needed because guaranteed issue applies year-round
+ * - No general birthday switching rule
  * - Under-65 coverage IS required by state law
  * - SHIP free counseling: 1-800-642-5119
  * - VT DFR: dfr.vermont.gov
@@ -193,9 +193,9 @@ export const PREMIUM_TABLE: PremiumRow[] = [
 
 export const STATE_RULES: StateRule[] = [
   {
-    title: "Guaranteed Issue Year-Round",
+    title: "Check Guaranteed-Issue Eligibility",
     description:
-      "Vermont is one of only a handful of states that provides guaranteed issue rights year-round. You can switch Medigap carriers at any time without medical underwriting. No carrier can deny you coverage or charge higher premiums based on your health status. This is one of the strongest consumer protections in the country.",
+      "Vermont DFR distinguishes guaranteed-issue applications from applications that may be medically underwritten and denied. Eligibility depends on your circumstances and the requested policy. Applying during the year does not guarantee acceptance without health questions. Confirm your rights, permitted policy letters and deadline before canceling coverage.",
   },
   {
     title: "Community Rating Required by Law",
@@ -205,12 +205,12 @@ export const STATE_RULES: StateRule[] = [
   {
     title: "Under-65 Coverage Required",
     description:
-      "Vermont requires Medigap carriers to offer coverage to Medicare beneficiaries under age 65 (such as those with disabilities). This is a stronger protection than most states, where under-65 coverage is not guaranteed. Premiums may be higher for under-65 enrollees but coverage cannot be denied.",
+      "Vermont requires Medigap carriers to offer coverage to Medicare beneficiaries under age 65 (such as those with disabilities). This is a stronger protection than most states, where under-65 coverage is not guaranteed. Ask SHIP to confirm the protected enrollment period, policy options and premium.",
   },
   {
-    title: "No Birthday Rule Needed",
+    title: "Confirm Replacement Acceptance",
     description:
-      "Because Vermont already provides year-round guaranteed issue, a birthday rule is not needed. You can switch plans or carriers at any time without waiting for a specific window. This gives Vermont residents the most flexibility of any state when it comes to Medigap enrollment.",
+      "Vermont DFR distinguishes guaranteed-issue applications from applications that may be medically underwritten and denied. Eligibility depends on your circumstances and the requested policy. Applying during the year does not guarantee acceptance without health questions. Confirm your rights, permitted policy letters and deadline before canceling coverage.",
   },
   {
     title: "Excess Charges Are Allowed in Vermont",
@@ -261,7 +261,7 @@ export const FAQS: FaqItem[] = [
   {
     question: "Does Vermont have guaranteed issue for Medigap?",
     answer:
-      "Yes. Vermont is one of only a handful of states that provides guaranteed issue rights year-round. You can switch Medigap carriers at any time without medical underwriting. No carrier can deny you coverage or charge higher premiums based on your health status. This is one of the strongest consumer protections in the country.",
+      "Vermont DFR distinguishes guaranteed-issue applications from applications that may be medically underwritten and denied. Eligibility depends on your circumstances and the requested policy. Applying during the year does not guarantee acceptance without health questions. Confirm your rights, permitted policy letters and deadline before canceling coverage.",
   },
   {
     question: "How much does Medicare Supplement Plan G cost in Vermont?",
@@ -276,7 +276,7 @@ export const FAQS: FaqItem[] = [
   {
     question: "Can I switch Medicare Supplement plans in Vermont at any time?",
     answer:
-      "Yes. Vermont provides year-round guaranteed issue rights for Medigap. You can switch carriers or plan types at any time without medical underwriting. No carrier can deny your application or charge higher premiums based on your health history. This makes Vermont one of the most consumer-friendly states for Medigap enrollment.",
+      "Vermont DFR distinguishes guaranteed-issue applications from applications that may be medically underwritten and denied. Eligibility depends on your circumstances and the requested policy. Applying during the year does not guarantee acceptance without health questions. Confirm your rights, permitted policy letters and deadline before canceling coverage.",
   },
   {
     question: "What is the difference between Plan G and Plan N in Vermont?",
@@ -286,7 +286,7 @@ export const FAQS: FaqItem[] = [
   {
     question: "Does Vermont require Medigap coverage for people under 65?",
     answer:
-      "Yes. Vermont requires Medigap carriers to offer coverage to Medicare beneficiaries under 65 who qualify due to disability. This is a stronger protection than most states. Premiums may be higher for under-65 enrollees, but coverage cannot be denied.",
+      "Yes. Vermont requires Medigap carriers to offer coverage to Medicare beneficiaries under 65 who qualify due to disability. This is a stronger protection than most states. Ask SHIP to confirm the applicable protected enrollment period, policy options and premium.",
   },
   {
     question: "Where can I get free Medicare Supplement help in Vermont?",
