@@ -1,0 +1,197 @@
+{
+  "checked": "2026-12-03T17:46:33.851Z",
+  "base": "https://www.medicarefaq.com",
+  "ok": true,
+  "rows": [
+    {
+      "slug": "minnesota",
+      "url": "https://www.medicarefaq.com/medicare-by-state/minnesota/",
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schemaTypes": true,
+        "faqParity": true,
+        "uniqueIds": true,
+        "anchors": true,
+        "cta": true,
+        "ctaAfterIntroduction": true,
+        "ctaFirst30Percent": true,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1843,
+      "ctaFraction": 0.154,
+      "title": "Medicare in Minnesota: Coverage Options, Plans and Local Help | MedicareFAQ"
+    },
+    {
+      "slug": "utah",
+      "url": "https://www.medicarefaq.com/medicare-by-state/utah/",
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schemaTypes": true,
+        "faqParity": true,
+        "uniqueIds": true,
+        "anchors": true,
+        "cta": true,
+        "ctaAfterIntroduction": true,
+        "ctaFirst30Percent": true,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1718,
+      "ctaFraction": 0.159,
+      "title": "Medicare in Utah: Coverage Options, Plans and Local Help | MedicareFAQ"
+    },
+    {
+      "slug": "connecticut",
+      "url": "https://www.medicarefaq.com/medicare-by-state/connecticut/",
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schemaTypes": true,
+        "faqParity": true,
+        "uniqueIds": true,
+        "anchors": true,
+        "cta": true,
+        "ctaAfterIntroduction": true,
+        "ctaFirst30Percent": true,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1774,
+      "ctaFraction": 0.158,
+      "title": "Medicare in Connecticut: Coverage Options, Plans and Local Help | MedicareFAQ"
+    },
+    {
+      "slug": "delaware",
+      "url": "https://www.medicarefaq.com/medicare-by-state/delaware/",
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schemaTypes": true,
+        "faqParity": true,
+        "uniqueIds": true,
+        "anchors": true,
+        "cta": true,
+        "ctaAfterIntroduction": true,
+        "ctaFirst30Percent": true,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1741,
+      "ctaFraction": 0.16,
+      "title": "Medicare in Delaware: Coverage Options, Plans and Local Help | MedicareFAQ"
+    },
+    {
+      "slug": "idaho",
+      "url": "https://www.medicarefaq.com/medicare-by-state/idaho/",
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schemaTypes": true,
+        "faqParity": true,
+        "uniqueIds": true,
+        "anchors": true,
+        "cta": true,
+        "ctaAfterIntroduction": true,
+        "ctaFirst30Percent": true,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1715,
+      "ctaFraction": 0.162,
+      "title": "Medicare in Idaho: Coverage Options, Plans and Local Help | MedicareFAQ"
+    }
+  ],
+  "linkResults": [
+    {
+      "path": "/medicare-supplement-plans/minnesota/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/minnesota/plan-n/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-c/medicare-advantage-plans/",
+      "status": 200
+    },
+    {
+      "path": "/original-medicare/medicare-parts/medicare-part-d/",
+      "status": 200
+    },
+    {
+      "path": "/original-medicare/medicare-enrollment-periods/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/what-to-do-with-medicare-if-youre-moving-medicare-change-of-address/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/utah/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/connecticut/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/delaware/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/idaho/",
+      "status": 200
+    }
+  ],
+  "backlinks": [
+    {
+      "path": "/medicare-supplement-plans/minnesota/",
+      "status": 200,
+      "hasHubLink": true
+    },
+    {
+      "path": "/medicare-supplement-plans/minnesota/plan-n/",
+      "status": 200,
+      "hasHubLink": true
+    },
+    {
+      "path": "/medicare-supplement-plans/utah/",
+      "status": 200,
+      "hasHubLink": true
+    },
+    {
+      "path": "/medicare-supplement-plans/connecticut/",
+      "status": 200,
+      "hasHubLink": true
+    },
+    {
+      "path": "/medicare-supplement-plans/delaware/",
+      "status": 200,
+      "hasHubLink": true
+    },
+    {
+      "path": "/medicare-supplement-plans/idaho/",
+      "status": 200,
+      "hasHubLink": true
+    }
+  ],
+  "sitemapOk": true
+}

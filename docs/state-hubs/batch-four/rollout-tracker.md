@@ -4,11 +4,11 @@ Selected December 3, 2026: Minnesota, Utah, Connecticut, Delaware and Idaho. The
 
 | State | New target | Research/draft | Preview | Live |
 | --- | --- | --- | --- | --- |
-| Minnesota | /medicare-by-state/minnesota/ | Saved | Pending | Unpublished |
-| Utah | /medicare-by-state/utah/ | Saved | Pending | Unpublished |
-| Connecticut | /medicare-by-state/connecticut/ | Saved | Pending | Unpublished |
-| Delaware | /medicare-by-state/delaware/ | Saved | Pending | Unpublished |
-| Idaho | /medicare-by-state/idaho/ | Saved | Pending | Unpublished |
+| Minnesota | /medicare-by-state/minnesota/ | Saved | Passed | Published and verified |
+| Utah | /medicare-by-state/utah/ | Saved | Passed | Published and verified |
+| Connecticut | /medicare-by-state/connecticut/ | Saved | Passed | Published and verified |
+| Delaware | /medicare-by-state/delaware/ | Saved | Passed | Published and verified |
+| Idaho | /medicare-by-state/idaho/ | Saved | Passed | Published and verified |
 
 ## Self-checking loop
 
@@ -33,3 +33,11 @@ Research → draft → factual/editorial review → metadata/schema/link/CTA che
 ## Evidence gaps and review triggers
 
 No traffic/ranking data or complete county-level carrier inventory obtained. MA/PDP sections provide a comparison method, not fabricated local plan listings or price recommendations. Named Medigap examples are documented listings/products; quotes and acceptance require current verification. Recheck before annual enrollment, after state law changes and when agencies release new assistance limits. Each state directory contains the research brief, complete draft and source list. Batch reports retain preflight and release checks.
+
+## Verified release
+
+Published December 3, 2026. Production deployment dpl_BSBKUWc1gNfCZJJinNvJRZeJGpcL reached READY for release commit 63c6cf9. Live public checks passed for all five hubs: HTTP, titles, descriptions, self-canonicals, schema/visible FAQ parity, anchors, unique IDs, indexability, two tracked CTAs, upper CTA after introduction and within 30%, internal destinations, six reciprocal links and sitemap inclusion.
+
+Guide dialogs opened and closed on all five live pages with the expected ZIP prompt; no lead data submitted. See production-checks.json and live-browser-checks.json. Shared Illinois template/CSS and global site elements unchanged. Six existing supporting routes received hub backlinks only; original content and CTAs preserved.
+
+Minnesota Aging Pathways returned a bot-validation redirect to the standalone source checker but loaded correctly in the browser, confirming its name, free counseling and 800-333-2433 phone. Other source statuses and prepublication checks are saved. Preview HTTP access failure was resolved through authenticated rendered-browser checks; public production checks passed. Existing supporting-page editorial issues remain in the separate backlog above.

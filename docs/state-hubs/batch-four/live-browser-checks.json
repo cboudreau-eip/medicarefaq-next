@@ -1,0 +1,45 @@
+{
+  "checked": "2026-12-03T17:47:05.758Z",
+  "browser": "ChatGPT in-app browser",
+  "productionDeployment": "dpl_BSBKUWc1gNfCZJJinNvJRZeJGpcL",
+  "releaseCommit": "63c6cf958d4c8cdddaccbbb0307b29848a03498c",
+  "leadSubmitted": false,
+  "viewportReset": true,
+  "results": [
+    {
+      "slug": "minnesota",
+      "url": "https://www.medicarefaq.com/medicare-by-state/minnesota/",
+      "guideDialogOpened": true,
+      "zipPromptPresent": true,
+      "guideDialogClosed": true
+    },
+    {
+      "slug": "utah",
+      "url": "https://www.medicarefaq.com/medicare-by-state/utah/",
+      "guideDialogOpened": true,
+      "zipPromptPresent": true,
+      "guideDialogClosed": true
+    },
+    {
+      "slug": "connecticut",
+      "url": "https://www.medicarefaq.com/medicare-by-state/connecticut/",
+      "guideDialogOpened": true,
+      "zipPromptPresent": true,
+      "guideDialogClosed": true
+    },
+    {
+      "slug": "delaware",
+      "url": "https://www.medicarefaq.com/medicare-by-state/delaware/",
+      "guideDialogOpened": true,
+      "zipPromptPresent": true,
+      "guideDialogClosed": true
+    },
+    {
+      "slug": "idaho",
+      "url": "https://www.medicarefaq.com/medicare-by-state/idaho/",
+      "guideDialogOpened": true,
+      "zipPromptPresent": true,
+      "guideDialogClosed": true
+    }
+  ]
+}

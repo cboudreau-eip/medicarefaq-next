@@ -4,7 +4,8 @@
     {
       "url": "https://mn.gov/board-on-aging/direct-services/aging-pathways/",
       "status": 200,
-      "finalUrl": "http://validate.perfdrive.com/d5bd5333eafe8b0ccd6023ba818d1aa6/?ssa=1c8fb96d-6699-46a3-b9c0-a495e29bf8ce&ssb=36116268699&ssc=https%3A%2F%2Fmn.gov%2Fboard-on-aging%2Fdirect-services%2Faging-pathways%2F&ssi=1e785b76-bf56-445a-a6d4-188f3feb4b65&ssk=support@shieldsquare.com&ssm=38463144379330644108301607413123&ssn=cb306bf0c7cb29597b9341decf3f7fb247a3ca4a49b1-e429-468a-923880&sso=b62a982f-581a0f6dd2eedc26e87a9d34bdfc6a46a99f12aaf05a6a57&ssp=78595403341796384453179637543005613&ssq=71029351936012984929819360697977903844790&ssr=MTcyLjEwOS4xNzIuMjUw&sst=node&ssu=&ssv=&ssw=&ssx=W10="
+      "finalUrl": "http://validate.perfdrive.com/d5bd5333eafe8b0ccd6023ba818d1aa6/",
+      "note": "Automated client reached a bot-validation page. Minnesota Aging Pathways subsequently verified in the browser."
     },
     {
       "url": "https://mn.gov/dhs/health-care/apply/over-65-blind-disabled/medicare-costs/",
