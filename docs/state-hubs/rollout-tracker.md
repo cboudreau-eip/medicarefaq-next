@@ -4,11 +4,11 @@ Authorized: create and publish Florida, Texas, California, New York and Ohio wit
 
 | State | Research/draft | Automated checks | Visual/CTA | Build | Production |
 | --- | --- | --- | --- | --- | --- |
-| Florida | Saved | Pending | Pending | Pending | Unpublished |
-| Texas | Saved | Pending | Pending | Pending | Unpublished |
-| California | Saved | Pending | Pending | Pending | Unpublished |
-| New York | Saved | Pending | Pending | Pending | Unpublished |
-| Ohio | Saved | Pending | Pending | Pending | Unpublished |
+| Florida | Saved | Preview passed | Passed | READY | Awaiting release verification |
+| Texas | Saved | Preview passed | Passed | READY | Awaiting release verification |
+| California | Saved | Preview passed | Passed | READY | Awaiting release verification |
+| New York | Saved | Preview passed | Passed | READY | Awaiting release verification |
+| Ohio | Saved | Preview passed | Passed | READY | Awaiting release verification |
 
 ## Loop
 

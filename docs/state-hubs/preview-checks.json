@@ -1,0 +1,201 @@
+{
+  "checked": "2026-12-03T15:06:12.519Z",
+  "base": "https://medicarefaq-next-jd7clrbbx-elite-insurance-partners.vercel.app",
+  "ok": false,
+  "rows": [
+    {
+      "slug": "florida",
+      "url": "https://medicarefaq-next-jd7clrbbx-elite-insurance-partners.vercel.app/medicare-by-state/florida/",
+      "checks": {
+        "http": true,
+        "h1": false,
+        "title": false,
+        "description": false,
+        "canonical": false,
+        "schemaTypes": false,
+        "faqParity": false,
+        "uniqueIds": true,
+        "anchors": false,
+        "cta": false,
+        "ctaAfterIntroduction": false,
+        "ctaFirst30Percent": false,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1,
+      "ctaFraction": 1,
+      "title": "Login – Vercel"
+    },
+    {
+      "slug": "texas",
+      "url": "https://medicarefaq-next-jd7clrbbx-elite-insurance-partners.vercel.app/medicare-by-state/texas/",
+      "checks": {
+        "http": true,
+        "h1": false,
+        "title": false,
+        "description": false,
+        "canonical": false,
+        "schemaTypes": false,
+        "faqParity": false,
+        "uniqueIds": true,
+        "anchors": false,
+        "cta": false,
+        "ctaAfterIntroduction": false,
+        "ctaFirst30Percent": false,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1,
+      "ctaFraction": 1,
+      "title": "Login – Vercel"
+    },
+    {
+      "slug": "california",
+      "url": "https://medicarefaq-next-jd7clrbbx-elite-insurance-partners.vercel.app/medicare-by-state/california/",
+      "checks": {
+        "http": true,
+        "h1": false,
+        "title": false,
+        "description": false,
+        "canonical": false,
+        "schemaTypes": false,
+        "faqParity": false,
+        "uniqueIds": true,
+        "anchors": false,
+        "cta": false,
+        "ctaAfterIntroduction": false,
+        "ctaFirst30Percent": false,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1,
+      "ctaFraction": 1,
+      "title": "Login – Vercel"
+    },
+    {
+      "slug": "new-york",
+      "url": "https://medicarefaq-next-jd7clrbbx-elite-insurance-partners.vercel.app/medicare-by-state/new-york/",
+      "checks": {
+        "http": true,
+        "h1": false,
+        "title": false,
+        "description": false,
+        "canonical": false,
+        "schemaTypes": false,
+        "faqParity": false,
+        "uniqueIds": true,
+        "anchors": false,
+        "cta": false,
+        "ctaAfterIntroduction": false,
+        "ctaFirst30Percent": false,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1,
+      "ctaFraction": 1,
+      "title": "Login – Vercel"
+    },
+    {
+      "slug": "ohio",
+      "url": "https://medicarefaq-next-jd7clrbbx-elite-insurance-partners.vercel.app/medicare-by-state/ohio/",
+      "checks": {
+        "http": true,
+        "h1": false,
+        "title": false,
+        "description": false,
+        "canonical": false,
+        "schemaTypes": false,
+        "faqParity": false,
+        "uniqueIds": true,
+        "anchors": false,
+        "cta": false,
+        "ctaAfterIntroduction": false,
+        "ctaFirst30Percent": false,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1,
+      "ctaFraction": 1,
+      "title": "Login – Vercel"
+    }
+  ],
+  "linkResults": [],
+  "backlinks": [
+    {
+      "path": "/medicare-supplement-plans/florida/",
+      "status": 200,
+      "hasHubLink": false
+    },
+    {
+      "path": "/medicare-supplement-plans/florida/plan-g/",
+      "status": 200,
+      "hasHubLink": false
+    },
+    {
+      "path": "/medicare-supplement-plans/florida/plan-n/",
+      "status": 200,
+      "hasHubLink": false
+    },
+    {
+      "path": "/medicare-supplement-plans/texas/",
+      "status": 200,
+      "hasHubLink": false
+    },
+    {
+      "path": "/medicare-supplement-plans/texas/plan-g/",
+      "status": 200,
+      "hasHubLink": false
+    },
+    {
+      "path": "/medicare-supplement-plans/texas/plan-n/",
+      "status": 200,
+      "hasHubLink": false
+    },
+    {
+      "path": "/medicare-supplement-plans/california/",
+      "status": 200,
+      "hasHubLink": false
+    },
+    {
+      "path": "/medicare-supplement-plans/california/plan-g/",
+      "status": 200,
+      "hasHubLink": false
+    },
+    {
+      "path": "/medicare-supplement-plans/california/plan-n/",
+      "status": 200,
+      "hasHubLink": false
+    },
+    {
+      "path": "/medicare-supplement-plans/new-york/",
+      "status": 200,
+      "hasHubLink": false
+    },
+    {
+      "path": "/medicare-supplement-plans/new-york/plan-g/",
+      "status": 200,
+      "hasHubLink": false
+    },
+    {
+      "path": "/medicare-supplement-plans/new-york/plan-n/",
+      "status": 200,
+      "hasHubLink": false
+    },
+    {
+      "path": "/medicare-supplement-plans/ohio/",
+      "status": 200,
+      "hasHubLink": false
+    },
+    {
+      "path": "/medicare-supplement-plans/ohio/plan-g/",
+      "status": 200,
+      "hasHubLink": false
+    },
+    {
+      "path": "/medicare-supplement-plans/ohio/plan-n/",
+      "status": 200,
+      "hasHubLink": false
+    }
+  ],
+  "sitemapOk": false
+}
