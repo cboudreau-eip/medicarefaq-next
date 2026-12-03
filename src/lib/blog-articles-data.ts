@@ -12074,7 +12074,7 @@ export const blogArticles: BlogArticleData[] = [
     slug: "nevada-birthday-rule",
     seo: {
       title: "Nevada Birthday Rule: How it Helps You Change Medigap Plans",
-      description: 'Nevada birthday rule: 60 days each year to change Medigap plans, any carrier, no underwriting. Check your exact window dates and eligibility for 2026.',
+      description: 'Nevada’s Medigap birthday window starts the first day of your birthday month and lasts at least 60 days. Compare equal or lesser benefits and confirm eligibility.',
       canonical: "https://www.medicarefaq.com/blog/nevada-birthday-rule/",
       ogImage: "https://www.medicarefaq.com/images/medicarefaq-cover.jpg",
     },
@@ -12089,11 +12089,11 @@ export const blogArticles: BlogArticleData[] = [
     featured: false,
     image: "https://images.unsplash.com/photo-1581351721010-8cf859cb14a4?w=800&h=500&fit=crop",
     imageAlt: "Las Vegas Strip skyline at night with illuminated hotels, a Ferris wheel and fountains",
-    answerBlock: "Nevada gives Medigap policyholders 60 days after their birthday to switch plans without medical underwriting. You can change to any carrier and any plan letter with equal or lesser benefits. No health questions are asked during this window. Your new coverage begins the first of the month after approval.",
+    answerBlock: "Nevada gives existing Medigap policyholders a window starting the first day of their birthday month and lasting at least 60 days to replace coverage without medical underwriting. You can change to any carrier and any plan letter with equal or lesser benefits. No health questions are asked during this window. Confirm the replacement effective date with the insurer before canceling your existing coverage.",
       keyTakeaways: [
-      "Nevada's birthday rule gives Medigap enrollees a 60-day window around their birthday to switch plans without underwriting",
+      "Nevada's birthday rule gives Medigap enrollees a window beginning the first day of their birthday month and lasting at least 60 days to switch plans without underwriting",
       "You can switch to an equal or lesser plan from any carrier",
-      "This is one of the most consumer-friendly Medigap rules in the country"
+      "Confirm the application deadline and replacement effective date before canceling coverage"
     ],
     tableOfContents: [
       { id: "what-is-it", title: "What is the Nevada Birthday Rule?" },
@@ -12101,9 +12101,10 @@ export const blogArticles: BlogArticleData[] = [
       { id: "how-to", title: "How to Find a Medigap Plan in Nevada" },
       { id: "faqs", title: "Frequently Asked Questions" }],
     sections: [
+      { type: "paragraph", content: "Timing checked December 3, 2026 against [NRS 687B.352](https://www.leg.state.nv.us/nrs/NRS-687B.html#NRS687BSec352). For broader coverage, carrier comparisons and assistance, see our [Nevada Medicare hub](/medicare-by-state/nevada/)." },
       { type: "heading", level: 2, text: "What Is the Nevada Birthday Rule?", id: "what-is-it" },
-      { type: "paragraph", content: "Nevada's birthday rule is a state law that gives [Medicare Supplement (Medigap)](/blog/the-essentials-medicare-supplement-vs-medicare-advantage-explained) policyholders a 60-day window starting on their birthday each year to [switch to an equal or lesser Medigap plan](/blog/when-to-switch-medigap-plans-what-you-need-to-know) from any carrier - without medical underwriting. This means you can shop for a lower premium on the same plan level without risking denial due to health conditions." },
-      { type: "callout", calloutType: "info", calloutTitle: "Nevada Birthday Rule Window", calloutText: "You have 60 days starting on your birthday each year to switch Medigap plans without underwriting. You can switch to a plan with equal or lesser benefits from any insurer." },
+      { type: "paragraph", content: "Nevada's birthday rule is a state law that gives [Medicare Supplement (Medigap)](/blog/the-essentials-medicare-supplement-vs-medicare-advantage-explained) policyholders a window starting on the first day of their birthday month each year and lasting at least 60 days to [switch to an equal or lesser Medigap plan](/blog/when-to-switch-medigap-plans-what-you-need-to-know) from any carrier - without medical underwriting. This means you can shop for a lower premium on the same plan level without risking denial due to health conditions." },
+      { type: "callout", calloutType: "info", calloutTitle: "Nevada Birthday Rule Window", calloutText: "Your window begins on the first day of your birthday month each year and lasts at least 60 days to switch Medigap plans without underwriting. You can switch to a plan with equal or lesser benefits from any insurer." },
       { type: "heading", level: 2, text: "Why Should I Utilize the Nevada Birthday Rule?", id: "why-use" },
       { type: "list", ordered: false, items: [
         "Lower your monthly premium by switching to a carrier with better rates",
@@ -12117,11 +12118,11 @@ export const blogArticles: BlogArticleData[] = [
         "Get a personalized quote and apply during your birthday window"]},
       { type: "faq", faqs: [
         { question: "Does Nevada's birthday rule apply to Medicare Advantage plans?", answer: "No. The birthday rule only applies to Medicare Supplement (Medigap) plans, not Medicare Advantage." },
-        { question: "Can I Switch to a Plan with More Benefits Using the Birthday Rule?", answer: "No. The birthday rule only allows switching to an equal or lesser plan. To upgrade to a plan with more benefits, you would need to pass medical underwriting." },
-        { question: "What Other States Have Birthday Rules?", answer: "California, Oregon, Idaho, Illinois, Louisiana, and Missouri have similar birthday rule protections for Medigap enrollees." }]}],
+        { question: "Can I Switch to a Plan with More Benefits Using the Birthday Rule?", answer: "No. The birthday rule only allows switching to an equal or lesser plan. To upgrade to a plan with more benefits, you may need medical underwriting unless a separate acceptance protection applies." },
+        { question: "What Other States Have Birthday Rules?", answer: "Several states have birthday rules, but their timing, benefits and insurer restrictions differ. Missouri instead has a policy-anniversary rule. Check the rule for your own state before applying." }]}],
     faqs: [
-      { question: "When Does My Nevada Birthday Rule Window Open?", answer: "Your 60-day window opens on your birthday each year. For example, if your birthday is June 15, your window runs from June 15 to August 13." },
-      { question: "Do I Need to Notify My Current Insurer before Switching?", answer: "You should apply with the new insurer first. Once approved, they will coordinate the transition. Your old policy will be cancelled when the new one begins." }],
+      { question: "When Does My Nevada Birthday Rule Window Open?", answer: "Your window opens on the first day of your birthday month and lasts at least 60 days thereafter. For a June 15 birthday, it starts June 1. Confirm the final application date with the insurer." },
+      { question: "Do I Need to Notify My Current Insurer before Switching?", answer: "Apply for the replacement first and obtain written acceptance and its effective date. Coordinate cancellation with your current insurer; do not assume the old policy ends automatically." }],
     relatedSlugs: ["when-to-switch-medigap-plans-what-you-need-to-know", "the-best-time-to-enroll-in-a-medicare-supplement-plan-and-why-it-matters", "nevada-medigap-plans", "oklahoma-birthday-rule"],
   },
   {

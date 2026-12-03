@@ -5,6 +5,11 @@ import { FAQ_CATEGORIES } from "@/lib/faq-categories";
 const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://www.medicarefaq.com";
 
 const pages = [
+    { url: `${BASE_URL}/medicare-by-state/arizona/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-03" },
+    { url: `${BASE_URL}/medicare-by-state/new-jersey/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-03" },
+    { url: `${BASE_URL}/medicare-by-state/tennessee/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-03" },
+    { url: `${BASE_URL}/medicare-by-state/missouri/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-03" },
+    { url: `${BASE_URL}/medicare-by-state/nevada/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-03" },
     { url: `${BASE_URL}/medicare-by-state/minnesota/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-03" },
     { url: `${BASE_URL}/medicare-by-state/utah/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-03" },
     { url: `${BASE_URL}/medicare-by-state/connecticut/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-03" },

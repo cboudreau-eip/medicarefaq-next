@@ -1,0 +1,163 @@
+{
+  "checked": "2026-12-03T19:01:40.693Z",
+  "results": [
+    {
+      "url": "https://des.az.gov/medicare-assistance",
+      "status": 403,
+      "finalUrl": "https://des.az.gov/medicare-assistance"
+    },
+    {
+      "url": "https://www.azahcccs.gov/Members/GetCovered/Apply.html",
+      "status": 200,
+      "finalUrl": "https://www.azahcccs.gov/Members/GetCovered/Apply.html"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
+    },
+    {
+      "url": "https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf",
+      "status": 200,
+      "finalUrl": "https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf"
+    },
+    {
+      "url": "https://www.azleg.gov/ars/20/01133.htm",
+      "status": 200,
+      "finalUrl": "https://www.azleg.gov/ars/20/01133.htm"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+    },
+    {
+      "url": "https://www.azblue.com/medicare/resources/documents-medicare-supplement-plan",
+      "status": 200,
+      "finalUrl": "https://www.azblue.com/medicare/resources/documents-medicare-supplement-plan"
+    },
+    {
+      "url": "https://www.statefarm.com/insurance/health/medicare-supplemental-arizona",
+      "status": 200,
+      "finalUrl": "https://www.statefarm.com/insurance/health/medicare-supplemental-arizona"
+    },
+    {
+      "url": "https://www.medicare.gov/plan-compare/",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/plan-compare/"
+    },
+    {
+      "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+      "status": 200,
+      "finalUrl": "https://www.ssa.gov/medicare/part-d-extra-help"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/when",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/when"
+    },
+    {
+      "url": "https://www.nj.gov/humanservices/doas/services/q-z/ship/",
+      "status": 200,
+      "finalUrl": "https://www.nj.gov/humanservices/doas/services/q-z/ship/"
+    },
+    {
+      "url": "https://www.nj.gov/humanservices/doas/services/l-p/njsave/",
+      "status": 200,
+      "finalUrl": "https://www.nj.gov/humanservices/doas/services/l-p/njsave/"
+    },
+    {
+      "url": "https://www.nj.gov/dobi/division_insurance/medsuppunder50/intro.html",
+      "status": 200,
+      "finalUrl": "https://www.nj.gov/dobi/division_insurance/medsuppunder50/intro.html"
+    },
+    {
+      "url": "https://www.nj.gov/humanservices/doas/documents/medicare-supplement-medigap-insurance-companies-offering-policies-in-new-jersey-%208.26.26-Final.pdf",
+      "status": 200,
+      "finalUrl": "https://www.nj.gov/humanservices/doas/documents/medicare-supplement-medigap-insurance-companies-offering-policies-in-new-jersey-%208.26.26-Final.pdf"
+    },
+    {
+      "url": "https://www.tn.gov/disability-and-aging/disability-aging-programs/tn-ship.html",
+      "status": 200,
+      "finalUrl": "https://www.tn.gov/disability-and-aging/disability-aging-programs/tn-ship.html"
+    },
+    {
+      "url": "https://www.tn.gov/tenncare/members-applicants/how-do-i-apply-for-tenncare.html",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://www.tn.gov/commerce/insurance/consumer-resources/health-insurance-information/medicare-supp-rates.html",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://medicare.bcbst.com/our-plans/medicare-plans",
+      "status": 200,
+      "finalUrl": "https://medicare.bcbst.com/our-plans/medicare-plans"
+    },
+    {
+      "url": "https://www.statefarm.com/insurance/health/medicare-supplemental-tennessee",
+      "status": 200,
+      "finalUrl": "https://www.statefarm.com/insurance/health/medicare-supplemental-tennessee"
+    },
+    {
+      "url": "https://www.missouriship.org/",
+      "status": 200,
+      "finalUrl": "https://www.missouriship.org/"
+    },
+    {
+      "url": "https://dss.mo.gov/healthcare/seniors-disabled",
+      "status": 200,
+      "finalUrl": "https://dss.mo.gov/healthcare/seniors-disabled"
+    },
+    {
+      "url": "https://insurance.mo.gov/sites/insurance/files/2026-04/2025-medigap-shopping-guide_AOD.pdf",
+      "status": 200,
+      "finalUrl": "https://insurance.mo.gov/sites/insurance/files/2026-04/2025-medigap-shopping-guide_AOD.pdf"
+    },
+    {
+      "url": "https://insurance.mo.gov/medigap-insurance/medigap-rate-shopper-tool",
+      "status": 200,
+      "finalUrl": "https://insurance.mo.gov/medigap-insurance/medigap-rate-shopper-tool"
+    },
+    {
+      "url": "https://www.statefarm.com/insurance/health/medicare-supplemental-missouri",
+      "status": 200,
+      "finalUrl": "https://www.statefarm.com/insurance/health/medicare-supplemental-missouri"
+    },
+    {
+      "url": "https://www.humana.com/medicare/medicare-supplement-plans/plan-g",
+      "status": 200,
+      "finalUrl": "https://www.humana.com/medicare/medicare-supplement-plans/plan-g"
+    },
+    {
+      "url": "https://www.nevadacareconnection.org/medicare-assistance-program-map/",
+      "status": 200,
+      "finalUrl": "https://www.nevadacareconnection.org/medicare-assistance-program-map/"
+    },
+    {
+      "url": "https://www.dss.nv.gov/programs/Medicaid/general-medical-information/2-general-information-4mb/",
+      "status": 200,
+      "finalUrl": "https://www.dss.nv.gov/programs/Medicaid/general-medical-information/2-general-information-4mb/"
+    },
+    {
+      "url": "https://www.leg.state.nv.us/nrs/NRS-687B.html#NRS687BSec351",
+      "status": 200,
+      "finalUrl": "https://www.leg.state.nv.us/nrs/NRS-687B.html"
+    },
+    {
+      "url": "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Insurers/Life_and_Health/AB_250_%20Guidance.pdf",
+      "status": 200,
+      "finalUrl": "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Insurers/Life_and_Health/AB_250_%20Guidance.pdf"
+    },
+    {
+      "url": "https://www.statefarm.com/insurance/health/medicare-supplemental-nevada",
+      "status": 200,
+      "finalUrl": "https://www.statefarm.com/insurance/health/medicare-supplemental-nevada"
+    }
+  ]
+}

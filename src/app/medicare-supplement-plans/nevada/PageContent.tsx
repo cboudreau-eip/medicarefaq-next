@@ -2,7 +2,7 @@
 /**
  * Nevada Medicare Supplement Comparison Page
  * Route: /medicare-supplement-plans/nevada/
- * Key differentiators: No birthday rule, Plan G from $160/mo (LifeShield National),
+ * Key differentiators: Medigap birthday rule, Plan G from $160/mo (LifeShield National),
  *                      USAA A++ military $160/mo, State Farm A++ local agents,
  *                      Large MA market in Las Vegas and Reno,
  *                      MAP counseling at (800) 307-4444
@@ -224,7 +224,7 @@ export default function NevadaPageContent() {
               Updated May 2026
             </span>
             <span className="text-xs font-bold px-3 py-1 rounded-full border bg-slate-100 text-slate-800 border-slate-200">
-              No Birthday Rule
+              Medigap Birthday Rule
             </span>
           </div>
           <h1
@@ -290,7 +290,7 @@ export default function NevadaPageContent() {
         </div>
       </section>
 
-      {/* No Birthday Rule Alert */}
+      {/* Medigap Birthday Rule Alert */}
       <section className="bg-amber-50 border-b border-amber-200">
         <div className="container py-5">
           <div className="flex items-start gap-4 max-w-4xl">
@@ -299,16 +299,14 @@ export default function NevadaPageContent() {
             </div>
             <div>
               <p className="font-bold text-amber-900 text-base mb-1">
-                Nevada Has No Birthday Rule: Your Initial Plan Choice Matters
+                Nevada Has a Medigap Birthday Replacement Rule
               </p>
               <p className="text-sm text-amber-800">
-                Unlike California, Oregon, and other states with birthday rules, Nevada does{" "}
-                <strong>not</strong> give you an annual window to switch Medigap carriers without
-                underwriting. Once your 6-month Open Enrollment Period ends, you will face health
-                questions if you try to change plans. Nevada also has a large Medicare Advantage
-                market in Las Vegas and Reno. If you enroll in MA and later want to switch to
-                Medigap, you will generally need to pass medical underwriting unless you qualify
-                for a guaranteed issue right.
+                Nevada lets existing Medigap policyholders replace coverage with equal or lesser
+                benefits through the same or another insurer without medical underwriting during
+                a window beginning on the first day of their birthday month and lasting at least
+                60 days. This does not apply to leaving Medicare Advantage. Confirm your application
+                and replacement effective dates. See the <a className="underline" href="https://www.leg.state.nv.us/nrs/NRS-687B.html#NRS687BSec352">Nevada statute</a>.
               </p>
             </div>
           </div>
@@ -329,7 +327,7 @@ export default function NevadaPageContent() {
             </div>
             <div className="flex items-center gap-1.5">
               <AlertTriangle className="w-4 h-4 text-amber-500" aria-hidden="true" />
-              <span>No birthday rule: initial enrollment is critical</span>
+              <span>Birthday replacement: equal or lesser benefits</span>
             </div>
             <div className="flex items-center gap-1.5">
               <Award className="w-4 h-4 text-amber-500" aria-hidden="true" />
@@ -560,8 +558,8 @@ export default function NevadaPageContent() {
                 $117/mo is the best value in Nevada. If you want the highest financial strength
                 with local agents in Las Vegas, Henderson, and Reno, State Farm at $180/mo with
                 an A++ rating is the top pick. Military members should check USAA first at
-                $160/mo with an A++ rating. Nevada has no birthday rule, so your initial
-                enrollment decision is the most important one you will make.
+                $160/mo with an A++ rating. Nevada’s birthday rule can protect qualifying
+                replacements with equal or lesser benefits; confirm eligibility before switching.
               </>
             }
           />
@@ -681,8 +679,8 @@ export default function NevadaPageContent() {
               Find the Best Medigap Rate in Your Nevada ZIP Code
             </h3>
             <p className="text-slate-300 mb-6 max-w-2xl">
-              Nevada has no birthday rule, so your Open Enrollment Period is your best chance to
-              lock in coverage without health questions. Plan G starts at $160/mo in Las Vegas.
+              Review your initial enrollment rights or Nevada’s birthday replacement protection
+              before applying for coverage. Plan G starts at $160/mo in Las Vegas.
               Compare all available carriers in your area before enrolling.
             </p>
             <div className="flex flex-wrap gap-3">

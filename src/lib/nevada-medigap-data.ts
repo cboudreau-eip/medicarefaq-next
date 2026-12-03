@@ -6,7 +6,7 @@
  * Key facts:
  * - ~420,000 Nevada Medigap enrollees
  * - Plan G avg $212/mo statewide; LifeShield National lowest at $160/mo in Las Vegas
- * - No birthday rule or anniversary rule
+ * - Birthday replacement protection
  * - Large Medicare Advantage market in Las Vegas and Reno
  * - SHIP free counseling: (800) 307-4444
  * - Nevada DOI: doi.nv.gov
@@ -172,9 +172,9 @@ export const PREMIUM_TABLE: PremiumRow[] = [
 ];
 export const STATE_RULES: StateRule[] = [
   {
-    title: "No Birthday Rule or Anniversary Rule in Nevada",
+    title: "Nevada Medigap Birthday Replacement Rule",
     description:
-      "Nevada does not have a birthday rule or anniversary rule. Your 6-month Open Enrollment Period when you first turn 65 and enroll in Part B is your best opportunity to get Medigap coverage without medical underwriting. After that window, carriers can deny coverage or charge higher rates based on your health history.",
+      "Nevada protects qualifying replacements of existing Medigap with equal or lesser benefits through the same or another insurer. The window begins on the first day of the birthday month and lasts at least 60 days. It does not apply to leaving Medicare Advantage; confirm the application and effective dates.",
   },
   {
     title: "Standard 6-Month Open Enrollment Period",
@@ -192,9 +192,9 @@ export const STATE_RULES: StateRule[] = [
       "Nevada allows Medicare excess charges. Plan G covers these charges; Plan N does not. If your doctors do not accept Medicare assignment, Plan G provides more complete protection.",
   },
   {
-    title: "Under-65 Coverage Not Required",
+    title: "Under-65 Medigap Protections",
     description:
-      "Nevada does not require Medigap carriers to offer coverage to Medicare beneficiaries under age 65 on disability. Some carriers offer coverage voluntarily, but availability and pricing vary.",
+      "Nevada requires insurers to offer their new age-65 Medigap policies to qualifying under-65 beneficiaries with disability or ESRD. The initial protected period lasts at least six months from the first month of Part B. Plans A, B and D have an age-65 premium ceiling; other plans have a 200% ceiling. See NRS 687B.351 and ask MAP to confirm your eligibility.",
   },
   {
     title: "Free MAP Counseling",
@@ -238,7 +238,7 @@ export const FAQS: FaqItem[] = [
   {
     question: "Does Nevada have a birthday rule for Medigap?",
     answer:
-      "No. Nevada does not have a birthday rule or anniversary rule. Your initial 6-month Open Enrollment Period when you turn 65 and enroll in Part B is your best opportunity to enroll without medical underwriting. After that window, insurers can deny coverage or charge higher rates based on your health history.",
+      "Nevada protects qualifying replacements of existing Medigap with equal or lesser benefits through the same or another insurer. The window begins on the first day of the birthday month and lasts at least 60 days. It does not apply to leaving Medicare Advantage; confirm the application and effective dates.",
   },
   {
     question: "Should I choose Medigap or Medicare Advantage in Nevada?",
