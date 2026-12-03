@@ -1,0 +1,188 @@
+{
+  "checked": "2026-12-03T19:42:14.524Z",
+  "base": "https://www.medicarefaq.com",
+  "ok": true,
+  "rows": [
+    {
+      "slug": "alabama",
+      "url": "https://www.medicarefaq.com/medicare-by-state/alabama/",
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schemaTypes": true,
+        "faqParity": true,
+        "uniqueIds": true,
+        "anchors": true,
+        "cta": true,
+        "ctaAfterIntroduction": true,
+        "ctaFirst30Percent": true,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1712,
+      "ctaFraction": 0.159,
+      "title": "Medicare in Alabama: Coverage Options, Plans and Local Help | MedicareFAQ"
+    },
+    {
+      "slug": "mississippi",
+      "url": "https://www.medicarefaq.com/medicare-by-state/mississippi/",
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schemaTypes": true,
+        "faqParity": true,
+        "uniqueIds": true,
+        "anchors": true,
+        "cta": true,
+        "ctaAfterIntroduction": true,
+        "ctaFirst30Percent": true,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1736,
+      "ctaFraction": 0.158,
+      "title": "Medicare in Mississippi: Coverage Options, Plans and Local Help | MedicareFAQ"
+    },
+    {
+      "slug": "nebraska",
+      "url": "https://www.medicarefaq.com/medicare-by-state/nebraska/",
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schemaTypes": true,
+        "faqParity": true,
+        "uniqueIds": true,
+        "anchors": true,
+        "cta": true,
+        "ctaAfterIntroduction": true,
+        "ctaFirst30Percent": true,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1716,
+      "ctaFraction": 0.159,
+      "title": "Medicare in Nebraska: Coverage Options, Plans and Local Help | MedicareFAQ"
+    },
+    {
+      "slug": "new-mexico",
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-mexico/",
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schemaTypes": true,
+        "faqParity": true,
+        "uniqueIds": true,
+        "anchors": true,
+        "cta": true,
+        "ctaAfterIntroduction": true,
+        "ctaFirst30Percent": true,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1762,
+      "ctaFraction": 0.157,
+      "title": "Medicare in New Mexico: Coverage Options, Plans and Local Help | MedicareFAQ"
+    },
+    {
+      "slug": "wyoming",
+      "url": "https://www.medicarefaq.com/medicare-by-state/wyoming/",
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schemaTypes": true,
+        "faqParity": true,
+        "uniqueIds": true,
+        "anchors": true,
+        "cta": true,
+        "ctaAfterIntroduction": true,
+        "ctaFirst30Percent": true,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1736,
+      "ctaFraction": 0.157,
+      "title": "Medicare in Wyoming: Coverage Options, Plans and Local Help | MedicareFAQ"
+    }
+  ],
+  "linkResults": [
+    {
+      "path": "/medicare-supplement-plans/alabama/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-c/medicare-advantage-plans/",
+      "status": 200
+    },
+    {
+      "path": "/original-medicare/medicare-parts/medicare-part-d/",
+      "status": 200
+    },
+    {
+      "path": "/original-medicare/medicare-enrollment-periods/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/what-to-do-with-medicare-if-youre-moving-medicare-change-of-address/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/mississippi/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/nebraska/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/new-mexico/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/wyoming/",
+      "status": 200
+    }
+  ],
+  "backlinks": [
+    {
+      "path": "/medicare-supplement-plans/alabama/",
+      "status": 200,
+      "hasHubLink": true
+    },
+    {
+      "path": "/medicare-supplement-plans/mississippi/",
+      "status": 200,
+      "hasHubLink": true
+    },
+    {
+      "path": "/medicare-supplement-plans/nebraska/",
+      "status": 200,
+      "hasHubLink": true
+    },
+    {
+      "path": "/medicare-supplement-plans/new-mexico/",
+      "status": 200,
+      "hasHubLink": true
+    },
+    {
+      "path": "/medicare-supplement-plans/wyoming/",
+      "status": 200,
+      "hasHubLink": true
+    }
+  ],
+  "sitemapOk": true
+}

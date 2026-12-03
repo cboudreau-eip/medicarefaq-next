@@ -1,0 +1,46 @@
+{
+  "checked": "2026-12-03T19:42:17.528Z",
+  "ok": true,
+  "results": [
+    {
+      "slug": "mississippi",
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/mississippi/",
+      "checks": {
+        "http": true,
+        "required": true,
+        "staleClaimsAbsent": true,
+        "backlink": true
+      }
+    },
+    {
+      "slug": "nebraska",
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/nebraska/",
+      "checks": {
+        "http": true,
+        "required": true,
+        "staleClaimsAbsent": true,
+        "backlink": true
+      }
+    },
+    {
+      "slug": "new-mexico",
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/new-mexico/",
+      "checks": {
+        "http": true,
+        "required": true,
+        "staleClaimsAbsent": true,
+        "backlink": true
+      }
+    },
+    {
+      "slug": "wyoming",
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/wyoming/",
+      "checks": {
+        "http": true,
+        "required": true,
+        "staleClaimsAbsent": true,
+        "backlink": true
+      }
+    }
+  ]
+}

@@ -4,11 +4,11 @@ Selected December 3, 2026: Alabama, Mississippi, Nebraska, New Mexico and Wyomin
 
 | State | New URL | Research/draft | Preview | Live |
 | --- | --- | --- | --- | --- |
-| Alabama | /medicare-by-state/alabama/ | Saved | Pending | Unpublished |
-| Mississippi | /medicare-by-state/mississippi/ | Saved | Pending | Unpublished |
-| Nebraska | /medicare-by-state/nebraska/ | Saved | Pending | Unpublished |
-| New Mexico | /medicare-by-state/new-mexico/ | Saved | Pending | Unpublished |
-| Wyoming | /medicare-by-state/wyoming/ | Saved | Pending | Unpublished |
+| Alabama | /medicare-by-state/alabama/ | Saved | Passed | Verified live |
+| Mississippi | /medicare-by-state/mississippi/ | Saved | Passed | Verified live |
+| Nebraska | /medicare-by-state/nebraska/ | Saved | Passed | Verified live |
+| New Mexico | /medicare-by-state/new-mexico/ | Saved | Passed | Verified live |
+| Wyoming | /medicare-by-state/wyoming/ | Saved | Passed | Verified live |
 
 ## Self-checking loop
 
@@ -34,3 +34,19 @@ Research → author → factual review → draft/metadata/schema/link/CTA checks
 ## Artifacts
 
 Each state folder contains a research brief, complete draft and sources.json. This folder stores inventory, QA and release evidence.
+
+## Release and verification
+
+Published commit 6d3dd16627f710c3cbf62573982782e3ba2ee3e1; production deployment dpl_DGWYk3XhY96ihbZZCfdeEnLPDV2d reached READY. Preview tested application commit 36dcc7d; the release added QA documentation and a check script only.
+
+All five production hubs passed HTTP, unique H1, exact title/description, self-canonical, WebPage/Breadcrumb/FAQ schema and visible FAQ parity, IDs/anchors, two tracked Guide CTAs, upper placement after introduction and within 30%, indexability, nine internal destinations, five reciprocal Supplement backlinks and sitemap inclusion. All four targeted state-rights regression checks passed. See production-checks.json and supporting-page-live-checks.json.
+
+- [alabama live hub](https://www.medicarefaq.com/medicare-by-state/alabama/) — upper CTA at 15.9% of rendered article words.
+- [mississippi live hub](https://www.medicarefaq.com/medicare-by-state/mississippi/) — upper CTA at 15.8% of rendered article words.
+- [nebraska live hub](https://www.medicarefaq.com/medicare-by-state/nebraska/) — upper CTA at 15.9% of rendered article words.
+- [new-mexico live hub](https://www.medicarefaq.com/medicare-by-state/new-mexico/) — upper CTA at 15.7% of rendered article words.
+- [wyoming live hub](https://www.medicarefaq.com/medicare-by-state/wyoming/) — upper CTA at 15.7% of rendered article words.
+
+All five live upper CTAs independently opened and closed the expected ZIP-code comparison dialog. No leads submitted; analytics ingestion not tested. Preview mobile/desktop scope and the existing automatic workbook-overlay interaction are documented in preview-review.md.
+
+Rollout total after this batch: 31 states published including Illinois; 19 states remain.
