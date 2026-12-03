@@ -1,0 +1,151 @@
+{
+  "checked": "2026-12-03T20:33:56.018Z",
+  "base": "https://medicarefaq-next-20663wz2d-elite-insurance-partners.vercel.app",
+  "ok": false,
+  "rows": [
+    {
+      "slug": "hawaii",
+      "url": "https://medicarefaq-next-20663wz2d-elite-insurance-partners.vercel.app/medicare-by-state/hawaii/",
+      "checks": {
+        "http": true,
+        "h1": false,
+        "title": false,
+        "description": false,
+        "canonical": false,
+        "schemaTypes": false,
+        "faqParity": false,
+        "uniqueIds": true,
+        "anchors": false,
+        "cta": false,
+        "ctaAfterIntroduction": false,
+        "ctaFirst30Percent": false,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1,
+      "ctaFraction": 1,
+      "title": "Login – Vercel"
+    },
+    {
+      "slug": "massachusetts",
+      "url": "https://medicarefaq-next-20663wz2d-elite-insurance-partners.vercel.app/medicare-by-state/massachusetts/",
+      "checks": {
+        "http": true,
+        "h1": false,
+        "title": false,
+        "description": false,
+        "canonical": false,
+        "schemaTypes": false,
+        "faqParity": false,
+        "uniqueIds": true,
+        "anchors": false,
+        "cta": false,
+        "ctaAfterIntroduction": false,
+        "ctaFirst30Percent": false,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1,
+      "ctaFraction": 1,
+      "title": "Login – Vercel"
+    },
+    {
+      "slug": "vermont",
+      "url": "https://medicarefaq-next-20663wz2d-elite-insurance-partners.vercel.app/medicare-by-state/vermont/",
+      "checks": {
+        "http": true,
+        "h1": false,
+        "title": false,
+        "description": false,
+        "canonical": false,
+        "schemaTypes": false,
+        "faqParity": false,
+        "uniqueIds": true,
+        "anchors": false,
+        "cta": false,
+        "ctaAfterIntroduction": false,
+        "ctaFirst30Percent": false,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1,
+      "ctaFraction": 1,
+      "title": "Login – Vercel"
+    },
+    {
+      "slug": "wisconsin",
+      "url": "https://medicarefaq-next-20663wz2d-elite-insurance-partners.vercel.app/medicare-by-state/wisconsin/",
+      "checks": {
+        "http": true,
+        "h1": false,
+        "title": false,
+        "description": false,
+        "canonical": false,
+        "schemaTypes": false,
+        "faqParity": false,
+        "uniqueIds": true,
+        "anchors": false,
+        "cta": false,
+        "ctaAfterIntroduction": false,
+        "ctaFirst30Percent": false,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1,
+      "ctaFraction": 1,
+      "title": "Login – Vercel"
+    },
+    {
+      "slug": "washington",
+      "url": "https://medicarefaq-next-20663wz2d-elite-insurance-partners.vercel.app/medicare-by-state/washington/",
+      "checks": {
+        "http": true,
+        "h1": false,
+        "title": false,
+        "description": false,
+        "canonical": false,
+        "schemaTypes": false,
+        "faqParity": false,
+        "uniqueIds": true,
+        "anchors": false,
+        "cta": false,
+        "ctaAfterIntroduction": false,
+        "ctaFirst30Percent": false,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1,
+      "ctaFraction": 1,
+      "title": "Login – Vercel"
+    }
+  ],
+  "linkResults": [],
+  "backlinks": [
+    {
+      "path": "/medicare-supplement-plans/hawaii/",
+      "status": 200,
+      "hasHubLink": false
+    },
+    {
+      "path": "/medicare-supplement-plans/massachusetts/",
+      "status": 200,
+      "hasHubLink": false
+    },
+    {
+      "path": "/medicare-supplement-plans/vermont/",
+      "status": 200,
+      "hasHubLink": false
+    },
+    {
+      "path": "/medicare-supplement-plans/wisconsin/",
+      "status": 200,
+      "hasHubLink": false
+    },
+    {
+      "path": "/medicare-supplement-plans/washington/",
+      "status": 200,
+      "hasHubLink": false
+    }
+  ],
+  "sitemapOk": false
+}
