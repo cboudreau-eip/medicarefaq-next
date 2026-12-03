@@ -16,7 +16,9 @@ for(const slug of states){
  const paths=[...text.matchAll(/\]\((\/[^)]+)\)/g)].map(m=>m[1]);
  for(const p of paths)if(!fs.existsSync(path.join('src/app',p,'page.tsx'))){const r=await fetch('https://www.medicarefaq.com'+p);assert.equal(r.status,200,slug+' unavailable dynamic route '+p);}
  if(d.related)for(const c of d.related)assert(fs.existsSync(path.join('src/app',c.href,'page.tsx')),c.href);
- assert(text.includes('Carrier example')&&text.includes('Standard Plan G')&&text.includes('Plan N'));
+ assert(text.includes('Carrier example')&&text.includes('Plan N'));
+ if(slug==='minnesota')assert(text.includes('Extended Basic')&&text.includes('optional riders')&&!text.includes('Standard Plan G'));
+ else assert(text.includes('Standard Plan G'));
  assert(text.includes('National')&&text.includes('County, service area and plan'));
  assert(!/\/(maryland|virginia)\/plan-[gn]\//.test(text));
  reports.push({slug,words,internalDestinations:[...new Set(paths)],ok:true});

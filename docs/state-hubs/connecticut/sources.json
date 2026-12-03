@@ -1,0 +1,52 @@
+[
+  {
+    "url": "https://portal.ct.gov/ads/programs-and-services/choices",
+    "checked": "2026-12-03",
+    "role": "State rule, assistance or carrier evidence"
+  },
+  {
+    "url": "https://portal.ct.gov/DSS/Health-And-Home-Care/Medicare-Savings-Program/Medicare-Savings-Program/FAQ",
+    "checked": "2026-12-03",
+    "role": "State rule, assistance or carrier evidence"
+  },
+  {
+    "url": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage",
+    "checked": "2026-12-03",
+    "role": "Federal coverage/enrollment"
+  },
+  {
+    "url": "https://portal.ct.gov/ads/-/media/ads-beta/choices/ct-medigap-supplement-guide.pdf?rev=0a8cf1d542284a51bc73715a245061d0",
+    "checked": "2026-12-03",
+    "role": "State rule, assistance or carrier evidence"
+  },
+  {
+    "url": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits",
+    "checked": "2026-12-03",
+    "role": "Federal coverage/enrollment"
+  },
+  {
+    "url": "https://portal.ct.gov/cid/-/media/cid/1_lifehealth/medicare_supplement_insurance_rates.pdf?rev=94565003e50e4b489cbbb87f02d1b5ab",
+    "checked": "2026-12-03",
+    "role": "State rule, assistance or carrier evidence"
+  },
+  {
+    "url": "https://www.medicare.gov/plan-compare/",
+    "checked": "2026-12-03",
+    "role": "Federal coverage/enrollment"
+  },
+  {
+    "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+    "checked": "2026-12-03",
+    "role": "Federal assistance"
+  },
+  {
+    "url": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan",
+    "checked": "2026-12-03",
+    "role": "Federal coverage/enrollment"
+  },
+  {
+    "url": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/when",
+    "checked": "2026-12-03",
+    "role": "Federal coverage/enrollment"
+  }
+]

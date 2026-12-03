@@ -1,3 +1,4 @@
+import StateHubBacklink from "@/components/StateHubBacklink";
 import type { Metadata } from "next";
 import SiteLayout from "@/components/SiteLayout";
 import MinnesotaPlanNContent from "./PageContent";
@@ -19,5 +20,6 @@ export default function MinnesotaPlanNPage() {
       { "@type": "ListItem", position: 3, name: "Minnesota Plan N", item: url },
     ] },
   ];
-  return <SiteLayout><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} /><MinnesotaPlanNContent /></SiteLayout>;
+  return <SiteLayout><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} /><MinnesotaPlanNContent /><StateHubBacklink slug="minnesota" name="Minnesota" />
+    </SiteLayout>;
 }
