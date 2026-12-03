@@ -1883,7 +1883,7 @@ export const simpleFAQBatch1: SimpleFAQArticleData[] = [
         ['2 months after your birthday month', '3 months after you enroll'],
         ['3 months after your birthday month', '3 months after you enroll'],
       ]},
-      { type: 'callout', calloutType: 'info', calloutTitle: 'Enroll Early for the Smoothest Start', calloutText: 'Enrolling in the 3 months before your birthday month ensures your coverage starts on the first day of your birthday month, with no gap. Waiting until your birthday month or after delays your start date.' },
+      { type: 'callout', calloutType: 'info', calloutTitle: 'Enroll Early for the Smoothest Start', calloutText: "Enrolling in the 3 months before your birthday month ensures your coverage starts on the first day of your birthday month, with no gap. [Waiting until your birthday month or after delays your start date](/faqs/how-long-does-it-take-to-get-medicare-part-b/)." },
       { type: 'heading', level: 2, text: 'What Can You Enroll In During Your IEP?', id: 'what-to-enroll-in' },
       { type: 'paragraph', content: 'During your IEP, you can enroll in Medicare Part A (hospital insurance), Part B (medical insurance), a Medicare Advantage (Part C) plan, and a Medicare Part D prescription drug plan. Most people enroll in Parts A and B first, then decide between Original Medicare with a Medigap plan and Part D, or a Medicare Advantage plan.' },
       { type: 'heading', level: 2, text: 'Automatic Enrollment', id: 'automatic-enrollment' },
