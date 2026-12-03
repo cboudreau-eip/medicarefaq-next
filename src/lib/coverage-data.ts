@@ -39597,8 +39597,8 @@ export const coverageArticles: CoverageArticleData[] = [
   {
   slug: "medicare-grocery-allowance",
   seo: {
-    title: "Medicare Grocery Allowance Card: Who Qualifies and How It Works (2026)",
-    description: "Learn how the Medicare grocery allowance card works, who qualifies, how much you can receive, and which Medicare Advantage plans offer grocery benefits in 2026.",
+    title: "Medicare Grocery Allowance Card: How to Get It, Who Qualifies & How It Works (2026)",
+    description: "Learn how to get the Medicare grocery allowance card by enrolling in a qualifying Medicare Advantage plan, who qualifies, how much you can receive, and which plans offer grocery benefits in 2026.",
     canonical: "https://www.medicarefaq.com/faqs/medicare-grocery-allowance/",
     ogImage: "https://www.medicarefaq.com/images/medicarefaq-cover.jpg",
     focusKeyword: "medicare grocery card",
@@ -39622,7 +39622,7 @@ export const coverageArticles: CoverageArticleData[] = [
   },
   readTime: "8 min read",
   quickAnswer: {
-    text: "The Medicare grocery allowance card is a <strong>supplemental benefit</strong> offered by select <a href='/medicare-part-c/medicare-advantage-plans'>Medicare Advantage</a> plans that gives members a monthly credit to purchase healthy food. It is <strong>not available through Original Medicare or Medigap</strong>. Typical monthly amounts range from <strong>$25 to $200</strong> per month depending on your plan. To qualify, you generally need to enroll in a plan that offers this benefit, with the most generous allowances available through Special Needs Plans (SNPs) for members with chronic conditions or dual Medicare-Medicaid eligibility.",
+    text: "The Medicare grocery allowance card is a <strong>supplemental benefit</strong> offered by select <a href='/medicare-part-c/medicare-advantage-plans'>Medicare Advantage</a> plans that gives members a monthly credit to purchase healthy food. It is <strong>not available through Original Medicare or Medigap</strong>. Typical monthly amounts range from <strong>$25 to $200</strong> per month depending on your plan. To qualify, you generally need to enroll in a plan that offers this benefit, with the most generous allowances available through Special Needs Plans (SNPs) for members with chronic conditions or dual Medicare-Medicaid eligibility. <strong>There is no separate application for the card itself</strong> — once you enroll in a qualifying plan, the card is issued automatically, though benefits offered as Special Supplemental Benefits for the Chronically Ill (SSBCI) require your plan to first confirm you meet its chronic-illness eligibility criteria (<a href=\"https://www.cms.gov/medicare/health-plans/healthplansgeninfo/downloads/supplemental_benefits_chronically_ill_hpms_042419.pdf\">CMS SSBCI guidance</a>); see the full process section below for how to find and enroll in a plan offering this benefit.",
     badges: [
       {
         plan: "Original Medicare",
