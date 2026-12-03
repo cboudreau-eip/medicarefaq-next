@@ -578,7 +578,6 @@ export default function WisconsinPageContent() {
                         ) : "covered" in row.n && row.n.covered ? (
                           <span className="text-emerald-600 font-semibold">
                             <CheckCircle2 className="w-4 h-4 inline" aria-hidden="true" /> Covered
-                            {"note" in row.n ? row.n.note : ""}
                           </span>
                         ) : (
                           <span className="text-red-500 font-semibold">
