@@ -1,0 +1,278 @@
+{
+  "checked": "2026-12-03T15:14:21.024Z",
+  "base": "https://www.medicarefaq.com",
+  "ok": true,
+  "rows": [
+    {
+      "slug": "florida",
+      "url": "https://www.medicarefaq.com/medicare-by-state/florida/",
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schemaTypes": true,
+        "faqParity": true,
+        "uniqueIds": true,
+        "anchors": true,
+        "cta": true,
+        "ctaAfterIntroduction": true,
+        "ctaFirst30Percent": true,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1796,
+      "ctaFraction": 0.158,
+      "title": "Medicare in Florida: Coverage Options, Plans and Local Help | MedicareFAQ"
+    },
+    {
+      "slug": "texas",
+      "url": "https://www.medicarefaq.com/medicare-by-state/texas/",
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schemaTypes": true,
+        "faqParity": true,
+        "uniqueIds": true,
+        "anchors": true,
+        "cta": true,
+        "ctaAfterIntroduction": true,
+        "ctaFirst30Percent": true,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1778,
+      "ctaFraction": 0.157,
+      "title": "Medicare in Texas: Coverage Options, Plans and Local Help | MedicareFAQ"
+    },
+    {
+      "slug": "california",
+      "url": "https://www.medicarefaq.com/medicare-by-state/california/",
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schemaTypes": true,
+        "faqParity": true,
+        "uniqueIds": true,
+        "anchors": true,
+        "cta": true,
+        "ctaAfterIntroduction": true,
+        "ctaFirst30Percent": true,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1789,
+      "ctaFraction": 0.157,
+      "title": "Medicare in California: Coverage Options, Plans and Local Help | MedicareFAQ"
+    },
+    {
+      "slug": "new-york",
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-york/",
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schemaTypes": true,
+        "faqParity": true,
+        "uniqueIds": true,
+        "anchors": true,
+        "cta": true,
+        "ctaAfterIntroduction": true,
+        "ctaFirst30Percent": true,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1809,
+      "ctaFraction": 0.155,
+      "title": "Medicare in New York: Coverage Options, Plans and Local Help | MedicareFAQ"
+    },
+    {
+      "slug": "ohio",
+      "url": "https://www.medicarefaq.com/medicare-by-state/ohio/",
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schemaTypes": true,
+        "faqParity": true,
+        "uniqueIds": true,
+        "anchors": true,
+        "cta": true,
+        "ctaAfterIntroduction": true,
+        "ctaFirst30Percent": true,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1768,
+      "ctaFraction": 0.16,
+      "title": "Medicare in Ohio: Coverage Options, Plans and Local Help | MedicareFAQ"
+    }
+  ],
+  "linkResults": [
+    {
+      "path": "/medicare-supplement-plans/florida/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/florida/plan-g/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/florida/plan-n/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-c/medicare-advantage-plans/",
+      "status": 200
+    },
+    {
+      "path": "/original-medicare/medicare-parts/medicare-part-d/",
+      "status": 200
+    },
+    {
+      "path": "/original-medicare/medicare-enrollment-periods/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/what-to-do-with-medicare-if-youre-moving-medicare-change-of-address/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/texas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/texas/plan-g/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/texas/plan-n/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/california/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/california/plan-g/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/california/plan-n/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/new-york/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/new-york/plan-g/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/new-york/plan-n/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/ohio/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/ohio/plan-g/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/ohio/plan-n/",
+      "status": 200
+    }
+  ],
+  "backlinks": [
+    {
+      "path": "/medicare-supplement-plans/florida/",
+      "status": 200,
+      "hasHubLink": true
+    },
+    {
+      "path": "/medicare-supplement-plans/florida/plan-g/",
+      "status": 200,
+      "hasHubLink": true
+    },
+    {
+      "path": "/medicare-supplement-plans/florida/plan-n/",
+      "status": 200,
+      "hasHubLink": true
+    },
+    {
+      "path": "/medicare-supplement-plans/texas/",
+      "status": 200,
+      "hasHubLink": true
+    },
+    {
+      "path": "/medicare-supplement-plans/texas/plan-g/",
+      "status": 200,
+      "hasHubLink": true
+    },
+    {
+      "path": "/medicare-supplement-plans/texas/plan-n/",
+      "status": 200,
+      "hasHubLink": true
+    },
+    {
+      "path": "/medicare-supplement-plans/california/",
+      "status": 200,
+      "hasHubLink": true
+    },
+    {
+      "path": "/medicare-supplement-plans/california/plan-g/",
+      "status": 200,
+      "hasHubLink": true
+    },
+    {
+      "path": "/medicare-supplement-plans/california/plan-n/",
+      "status": 200,
+      "hasHubLink": true
+    },
+    {
+      "path": "/medicare-supplement-plans/new-york/",
+      "status": 200,
+      "hasHubLink": true
+    },
+    {
+      "path": "/medicare-supplement-plans/new-york/plan-g/",
+      "status": 200,
+      "hasHubLink": true
+    },
+    {
+      "path": "/medicare-supplement-plans/new-york/plan-n/",
+      "status": 200,
+      "hasHubLink": true
+    },
+    {
+      "path": "/medicare-supplement-plans/ohio/",
+      "status": 200,
+      "hasHubLink": true
+    },
+    {
+      "path": "/medicare-supplement-plans/ohio/plan-g/",
+      "status": 200,
+      "hasHubLink": true
+    },
+    {
+      "path": "/medicare-supplement-plans/ohio/plan-n/",
+      "status": 200,
+      "hasHubLink": true
+    }
+  ],
+  "sitemapOk": true
+}

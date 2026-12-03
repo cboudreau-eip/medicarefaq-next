@@ -4,11 +4,13 @@ Authorized: create and publish Florida, Texas, California, New York and Ohio wit
 
 | State | Research/draft | Automated checks | Visual/CTA | Build | Production |
 | --- | --- | --- | --- | --- | --- |
-| Florida | Saved | Preview passed | Passed | READY | Awaiting release verification |
-| Texas | Saved | Preview passed | Passed | READY | Awaiting release verification |
-| California | Saved | Preview passed | Passed | READY | Awaiting release verification |
-| New York | Saved | Preview passed | Passed | READY | Awaiting release verification |
-| Ohio | Saved | Preview passed | Passed | READY | Awaiting release verification |
+| Florida | Saved | Passed | Passed | READY | [Live and verified](https://www.medicarefaq.com/medicare-by-state/florida/) |
+| Texas | Saved | Passed | Passed | READY | [Live and verified](https://www.medicarefaq.com/medicare-by-state/texas/) |
+| California | Saved | Passed | Passed | READY | [Live and verified](https://www.medicarefaq.com/medicare-by-state/california/) |
+| New York | Saved | Passed | Passed | READY | [Live and verified](https://www.medicarefaq.com/medicare-by-state/new-york/) |
+| Ohio | Saved | Passed | Passed | READY | [Live and verified](https://www.medicarefaq.com/medicare-by-state/ohio/) |
+
+Production release: 9a474afffc2e2a8550f1644be4914c178b93f5bf, Vercel dpl_5UnUVPtT152QoUFN1XJR71fzxXL3 (READY). Public verification: production-checks.json — all five page checks passed, 19 internal destinations HTTP 200, 15 reciprocal links present, sitemap contains all five hubs. Live browser independently opened every hub and successfully opened/closed its upper Guide CTA. No leads submitted. Research, complete drafts and source registers are in each state folder; detailed prepublication review is saved alongside this tracker.
 
 ## Loop
 
