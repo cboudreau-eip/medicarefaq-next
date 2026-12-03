@@ -43,3 +43,7 @@ Before release: review exact diff against current production, validate source/an
 ## Additional overlap review and self-review
 
 The existing national blog /blog/making-the-switch-a-guide-to-moving-from-a-medicare-advantage-to-a-medicare-supplement-plan/ also owns the general Advantage-to-Medigap explanation. Its source includes underwriting, calendar and application steps. /blog/when-to-switch-medigap-plans-what-you-need-to-know/ owns general supplement switching. The Illinois page remains a multi-path local coordination guide, with state-protection routing and a county-moving example; no claim that these national topics were absent. Self-review added the missing Original Medicare-to-Advantage pathway and the consequences of dropping Medigap. Official indexed Public Act 103-0747 page 8 was retrieved on December 3 and directly corroborates the complete birthday summary and January 1, 2026 effective date.
+
+## Separate cleanup finding
+
+The national blog /blog/making-the-switch-a-guide-to-moving-from-a-medicare-advantage-to-a-medicare-supplement-plan/ contains inaccurate FAQ claims that January–March Advantage Open Enrollment itself guarantees Medigap acceptance, and that Plan G covers the Part B deductible. Do not use it as an authority or link from this new guide until corrected. Logged for separate editorial cleanup; no unrelated national article changes included in this release.
