@@ -1,0 +1,42 @@
+{
+  "checked": "2026-12-03T16:01:31.516Z",
+  "deployment": "dpl_HrP1xLnSbxFe5nm6hYbegqW97t4J",
+  "commit": "19563c7",
+  "rows": [
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/georgia/",
+      "h1Verified": true,
+      "upperCtaOpens": true,
+      "dialogCloses": true,
+      "leadSubmitted": false
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/michigan/",
+      "h1Verified": true,
+      "upperCtaOpens": true,
+      "dialogCloses": true,
+      "leadSubmitted": false
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/pennsylvania/",
+      "h1Verified": true,
+      "upperCtaOpens": true,
+      "dialogCloses": true,
+      "leadSubmitted": false
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/virginia/",
+      "h1Verified": true,
+      "upperCtaOpens": true,
+      "dialogCloses": true,
+      "leadSubmitted": false
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/maryland/",
+      "h1Verified": true,
+      "upperCtaOpens": true,
+      "dialogCloses": true,
+      "leadSubmitted": false
+    }
+  ]
+}

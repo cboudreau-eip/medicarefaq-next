@@ -4,11 +4,11 @@ Selected from the 725-URL sitemap inventory and 122 state-content candidates: Ge
 
 | State | Hub | Research/draft | Preview gates | Production |
 | --- | --- | --- | --- | --- |
-| Georgia | /medicare-by-state/georgia/ | Saved | Pending | Unpublished |
-| Michigan | /medicare-by-state/michigan/ | Saved | Pending | Unpublished |
-| Pennsylvania | /medicare-by-state/pennsylvania/ | Saved | Pending | Unpublished |
-| Virginia | /medicare-by-state/virginia/ | Saved | Pending | Unpublished |
-| Maryland | /medicare-by-state/maryland/ | Saved | Pending | Unpublished |
+| Georgia | /medicare-by-state/georgia/ | Saved | Passed | Live and verified 19563c7 |
+| Michigan | /medicare-by-state/michigan/ | Saved | Passed | Live and verified 19563c7 |
+| Pennsylvania | /medicare-by-state/pennsylvania/ | Saved | Passed | Live and verified 19563c7 |
+| Virginia | /medicare-by-state/virginia/ | Saved | Passed | Live and verified 19563c7 |
+| Maryland | /medicare-by-state/maryland/ | Saved | Passed | Live and verified 19563c7 |
 
 ## Self-checking loop
 
@@ -30,3 +30,7 @@ Each hub links to its existing state Supplement page and national Advantage, Par
 ## Implementation acceptance
 
 New five hub routes: unique state research and comparative guidance; primary sources; approved Illinois styling; tracked upper CTA after coverage introduction and within first 30%; valid canonical/title/description and visible FAQ schema; correct internal destinations and reciprocal links; build, desktop/mobile, CTA and live checks. Existing eleven support routes: only backlink addition, preserve content/CTAs/URL. Shared component: optional related cards and phone notes, defaults unchanged for earlier hubs. Sitemap and CTA registry: register all five.
+
+## Completion evidence
+
+Production deployment dpl_HrP1xLnSbxFe5nm6hYbegqW97t4J reached READY at commit 19563c7, preserving CMS edit 82c192d. All five public URLs returned HTTP 200 and passed metadata, canonical, schema/visible FAQ parity, unique IDs, anchors, CTA position/count and indexability checks. Fifteen linked destinations returned HTTP 200; all eleven reciprocal links and all five sitemap entries passed. See production-checks.json. Live browser checks opened and closed the upper CTA ZIP dialog on each hub; no lead was submitted. Desktop/mobile preview evidence is recorded in prepublication-review.md.
