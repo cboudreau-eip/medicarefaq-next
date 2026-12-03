@@ -1,0 +1,188 @@
+{
+  "checked": "2026-12-03T19:10:40.099Z",
+  "base": "https://www.medicarefaq.com",
+  "ok": true,
+  "rows": [
+    {
+      "slug": "arizona",
+      "url": "https://www.medicarefaq.com/medicare-by-state/arizona/",
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schemaTypes": true,
+        "faqParity": true,
+        "uniqueIds": true,
+        "anchors": true,
+        "cta": true,
+        "ctaAfterIntroduction": true,
+        "ctaFirst30Percent": true,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1731,
+      "ctaFraction": 0.166,
+      "title": "Medicare in Arizona: Coverage Options, Plans and Local Help | MedicareFAQ"
+    },
+    {
+      "slug": "new-jersey",
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-jersey/",
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schemaTypes": true,
+        "faqParity": true,
+        "uniqueIds": true,
+        "anchors": true,
+        "cta": true,
+        "ctaAfterIntroduction": true,
+        "ctaFirst30Percent": true,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1740,
+      "ctaFraction": 0.155,
+      "title": "Medicare in New Jersey: Coverage Options, Plans and Local Help | MedicareFAQ"
+    },
+    {
+      "slug": "tennessee",
+      "url": "https://www.medicarefaq.com/medicare-by-state/tennessee/",
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schemaTypes": true,
+        "faqParity": true,
+        "uniqueIds": true,
+        "anchors": true,
+        "cta": true,
+        "ctaAfterIntroduction": true,
+        "ctaFirst30Percent": true,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1710,
+      "ctaFraction": 0.167,
+      "title": "Medicare in Tennessee: Coverage Options, Plans and Local Help | MedicareFAQ"
+    },
+    {
+      "slug": "missouri",
+      "url": "https://www.medicarefaq.com/medicare-by-state/missouri/",
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schemaTypes": true,
+        "faqParity": true,
+        "uniqueIds": true,
+        "anchors": true,
+        "cta": true,
+        "ctaAfterIntroduction": true,
+        "ctaFirst30Percent": true,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1726,
+      "ctaFraction": 0.167,
+      "title": "Medicare in Missouri: Coverage Options, Plans and Local Help | MedicareFAQ"
+    },
+    {
+      "slug": "nevada",
+      "url": "https://www.medicarefaq.com/medicare-by-state/nevada/",
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schemaTypes": true,
+        "faqParity": true,
+        "uniqueIds": true,
+        "anchors": true,
+        "cta": true,
+        "ctaAfterIntroduction": true,
+        "ctaFirst30Percent": true,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1755,
+      "ctaFraction": 0.161,
+      "title": "Medicare in Nevada: Coverage Options, Plans and Local Help | MedicareFAQ"
+    }
+  ],
+  "linkResults": [
+    {
+      "path": "/medicare-supplement-plans/arizona/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-c/medicare-advantage-plans/",
+      "status": 200
+    },
+    {
+      "path": "/original-medicare/medicare-parts/medicare-part-d/",
+      "status": 200
+    },
+    {
+      "path": "/original-medicare/medicare-enrollment-periods/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/what-to-do-with-medicare-if-youre-moving-medicare-change-of-address/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/new-jersey/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/tennessee/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/missouri/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/nevada/",
+      "status": 200
+    }
+  ],
+  "backlinks": [
+    {
+      "path": "/medicare-supplement-plans/arizona/",
+      "status": 200,
+      "hasHubLink": true
+    },
+    {
+      "path": "/medicare-supplement-plans/new-jersey/",
+      "status": 200,
+      "hasHubLink": true
+    },
+    {
+      "path": "/medicare-supplement-plans/tennessee/",
+      "status": 200,
+      "hasHubLink": true
+    },
+    {
+      "path": "/medicare-supplement-plans/missouri/",
+      "status": 200,
+      "hasHubLink": true
+    },
+    {
+      "path": "/medicare-supplement-plans/nevada/",
+      "status": 200,
+      "hasHubLink": true
+    }
+  ],
+  "sitemapOk": true
+}

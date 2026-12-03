@@ -4,11 +4,11 @@ Selected December 3, 2026: Arizona, New Jersey, Tennessee, Missouri and Nevada. 
 
 | State | New target | Research/draft | Preview | Live |
 | --- | --- | --- | --- | --- |
-| Arizona | /medicare-by-state/arizona/ | Saved | Pending | Unpublished |
-| New Jersey | /medicare-by-state/new-jersey/ | Saved | Pending | Unpublished |
-| Tennessee | /medicare-by-state/tennessee/ | Saved | Pending | Unpublished |
-| Missouri | /medicare-by-state/missouri/ | Saved | Pending | Unpublished |
-| Nevada | /medicare-by-state/nevada/ | Saved | Pending | Unpublished |
+| Arizona | /medicare-by-state/arizona/ | Saved | Passed | Verified live |
+| New Jersey | /medicare-by-state/new-jersey/ | Saved | Passed | Verified live |
+| Tennessee | /medicare-by-state/tennessee/ | Saved | Passed | Verified live |
+| Missouri | /medicare-by-state/missouri/ | Saved | Passed | Verified live |
+| Nevada | /medicare-by-state/nevada/ | Saved | Passed | Verified live |
 
 ## Self-checking loop
 
@@ -34,3 +34,17 @@ Research → author → factual/editorial review → draft/metadata/schema/link/
 ## Artifacts
 
 Each state folder has a research brief, complete draft and sources.json. This folder stores inventory, checks and release evidence.
+
+## Release and verification
+
+Published commit 745d2b4c4a885c274ac58395c1a07fe01da1f9df; production deployment dpl_2umc4yDtHVMfqqwQcu7pxdkvSgN8 reached READY. Preview tested application commit e6b5a63; the release added check documentation only.
+
+All five production pages passed HTTP, unique H1, exact title/description, self-canonical, WebPage/Breadcrumb/FAQ schema and visible FAQ parity, IDs/anchors, two tracked Guide CTAs, upper placement after intro and within 30%, indexability, internal destinations, five reciprocal Supplement backlinks and sitemap inclusion. See production-checks.json.
+
+- [arizona live hub](https://www.medicarefaq.com/medicare-by-state/arizona/) — upper CTA at 16.6% of rendered article words.
+- [new-jersey live hub](https://www.medicarefaq.com/medicare-by-state/new-jersey/) — upper CTA at 15.5% of rendered article words.
+- [tennessee live hub](https://www.medicarefaq.com/medicare-by-state/tennessee/) — upper CTA at 16.7% of rendered article words.
+- [missouri live hub](https://www.medicarefaq.com/medicare-by-state/missouri/) — upper CTA at 16.7% of rendered article words.
+- [nevada live hub](https://www.medicarefaq.com/medicare-by-state/nevada/) — upper CTA at 16.1% of rendered article words.
+
+Browser review scope and the existing automatic workbook-overlay interaction are recorded in preview-review.md. Live modal interactions are recorded separately in live-review.md. No lead form was submitted and analytics delivery was not tested.
