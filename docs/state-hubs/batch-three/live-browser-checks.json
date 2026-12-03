@@ -1,0 +1,46 @@
+{
+  "checked": "2026-12-03T17:16:11.663Z",
+  "browser": "Chrome",
+  "productionDeployment": "dpl_CQRPqZQUVmq69vuj39pR2agry6te",
+  "releaseCommit": "014a342c9bbe9439d0f05c75766fc85bcef706e1",
+  "leadSubmitted": false,
+  "viewportReset": true,
+  "results": [
+    {
+      "slug": "north-carolina",
+      "url": "https://www.medicarefaq.com/medicare-by-state/north-carolina/",
+      "guideDialogOpened": true,
+      "zipPromptPresent": true,
+      "guideDialogClosed": true
+    },
+    {
+      "slug": "kentucky",
+      "url": "https://www.medicarefaq.com/medicare-by-state/kentucky/",
+      "guideDialogOpened": true,
+      "zipPromptPresent": true,
+      "guideDialogClosed": true
+    },
+    {
+      "slug": "louisiana",
+      "url": "https://www.medicarefaq.com/medicare-by-state/louisiana/",
+      "guideDialogOpened": true,
+      "zipPromptPresent": true,
+      "guideDialogClosed": true
+    },
+    {
+      "slug": "oregon",
+      "url": "https://www.medicarefaq.com/medicare-by-state/oregon/",
+      "guideDialogOpened": true,
+      "zipPromptPresent": true,
+      "guideDialogClosed": true
+    },
+    {
+      "slug": "oklahoma",
+      "url": "https://www.medicarefaq.com/medicare-by-state/oklahoma/",
+      "guideDialogOpened": true,
+      "zipPromptPresent": true,
+      "guideDialogClosed": true
+    }
+  ],
+  "note": "Browser navigation/CDP timeouts were resolved by checking the settled page and retrying the targeted control. All five live dialogs verified."
+}

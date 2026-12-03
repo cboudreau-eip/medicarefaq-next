@@ -6,11 +6,11 @@ All 15 selected supporting candidates returned 200; all five proposed hubs retur
 
 | State | New target | Research/draft | Preview | Live |
 | --- | --- | --- | --- | --- |
-| North Carolina | /medicare-by-state/north-carolina/ | Saved | Pending | Unpublished |
-| Kentucky | /medicare-by-state/kentucky/ | Saved | Pending | Unpublished |
-| Louisiana | /medicare-by-state/louisiana/ | Saved | Pending | Unpublished |
-| Oregon | /medicare-by-state/oregon/ | Saved | Pending | Unpublished |
-| Oklahoma | /medicare-by-state/oklahoma/ | Saved | Pending | Unpublished |
+| North Carolina | /medicare-by-state/north-carolina/ | Saved | Passed | Published and verified |
+| Kentucky | /medicare-by-state/kentucky/ | Saved | Passed | Published and verified |
+| Louisiana | /medicare-by-state/louisiana/ | Saved | Passed | Published and verified |
+| Oregon | /medicare-by-state/oregon/ | Saved | Passed | Published and verified |
+| Oklahoma | /medicare-by-state/oklahoma/ | Saved | Passed | Published and verified |
 
 ## Self-checking loop
 
@@ -37,3 +37,11 @@ Research → draft → factual/editorial review → metadata/schema/internal-lin
 ## Saved artifacts
 
 Each state directory contains research-brief.md, complete-draft.md and sources.json. This batch directory stores inventory and check reports. Failed gates must be repaired and rechecked before publication.
+
+## Verified release
+
+Published December 3, 2026. Production deployment dpl_CQRPqZQUVmq69vuj39pR2agry6te reached READY for commit 014a342; Next.js build approximately 117 seconds. Live HTTP checks passed for all five hubs, titles, descriptions, self-canonicals, schema/visible FAQ parity, anchors, unique IDs, indexability, two tracked CTAs, upper CTA after introduction and within 30%, 11 internal destinations, seven reciprocal links and sitemap inclusion.
+
+Guide dialogs opened and closed on all five live pages; no lead data submitted. See production-checks.json and live-browser-checks.json. Approved shared template/CSS unchanged. Only two added lines (backlink import/component) in each of the seven supporting routes; existing content and tracked CTAs preserved.
+
+Both Louisiana agency URLs loaded in Chrome despite automated-client 403 responses. No unresolved release gate. Legacy supporting-page factual/SEO issues remain in the separate backlog above.

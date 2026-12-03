@@ -23,3 +23,7 @@ Release content commit: 2fe190e. Vercel preview dpl_GApXfVLEt7HE6t1MnRT24K6U8ttZ
 Only five new hubs, their research/drafts/check reports, seven reciprocal supporting-page backlinks, sitemap/CTA registry entries and an optional output-path argument for the draft checker. Shared layout/CSS, earlier hubs, CMS/admin and chat gates unchanged. Current origin/main remained 4e202bd at release review; no concurrent CMS commits to merge.
 
 Production verification remains required after release.
+
+## External-link follow-up
+
+Both Louisiana agency URLs subsequently loaded successfully in Chrome. LDH displayed the Medicare Savings Program heading and program details; LaSHIP displayed the current program name and 1-800-259-5300 contact. The 403 results are specific to the automated HTTP client, not broken destinations.
