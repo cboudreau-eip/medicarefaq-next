@@ -61,6 +61,7 @@ export default function Page() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
       <CaliforniaPageContent />
+    <p className="container my-6">Need assistance with premiums or medical bills? Read <a className="text-[#0066cc] underline" href="/medicare-by-state/california/help-paying-medicare-costs/">help paying Medicare costs in California</a> for state programs and application steps.</p>
     <StateHubBacklink slug="california" name="California" />
     </SiteLayout>
   );

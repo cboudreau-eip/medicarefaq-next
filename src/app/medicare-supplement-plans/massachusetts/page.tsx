@@ -56,6 +56,7 @@ export default function MassachusettsPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
       <PageContent />
+    <p className="container my-6">Need assistance with premiums or medical bills? Read <a className="text-[#0066cc] underline" href="/medicare-by-state/massachusetts/help-paying-medicare-costs/">help paying Medicare costs in Massachusetts</a> for state programs and application steps.</p>
     <StateHubBacklink slug="massachusetts" name="Massachusetts" />
     </SiteLayout>
   );

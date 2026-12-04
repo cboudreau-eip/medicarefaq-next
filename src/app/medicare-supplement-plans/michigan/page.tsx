@@ -56,6 +56,7 @@ export default function MichiganPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
       <MichiganPageContent />
+    <p className="container my-6">Need assistance with premiums or medical bills? Read <a className="text-[#0066cc] underline" href="/medicare-by-state/michigan/help-paying-medicare-costs/">help paying Medicare costs in Michigan</a> for state programs and application steps.</p>
     <StateHubBacklink slug="michigan" name="Michigan" />
     </SiteLayout>
   );

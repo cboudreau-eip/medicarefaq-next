@@ -3,6 +3,11 @@
   "slug": "connecticut",
   "related": [
     {
+      "title": "Help Paying Medicare Costs in Connecticut",
+      "description": "Find Connecticut Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
+      "href": "/medicare-by-state/connecticut/help-paying-medicare-costs/"
+    },
+    {
       "title": "Connecticut Medicare Supplement",
       "description": "Explore state Medigap coverage and policy choices.",
       "href": "/medicare-supplement-plans/connecticut/"
@@ -315,6 +320,10 @@
       "level": 2,
       "text": "Help paying Medicare costs in Connecticut",
       "id": "help-paying-costs"
+    },
+    {
+      "type": "paragraph",
+      "content": "For eligibility guidance, application routes and follow-up steps, read [Help Paying Medicare Costs in Connecticut](/medicare-by-state/connecticut/help-paying-medicare-costs/)."
     },
     {
       "type": "paragraph",

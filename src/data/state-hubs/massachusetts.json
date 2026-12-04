@@ -3,6 +3,11 @@
   "slug": "massachusetts",
   "related": [
     {
+      "title": "Help Paying Medicare Costs in Massachusetts",
+      "description": "Find Massachusetts Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
+      "href": "/medicare-by-state/massachusetts/help-paying-medicare-costs/"
+    },
+    {
       "title": "Massachusetts Medicare Supplement",
       "description": "Explore state Medigap coverage and policy choices.",
       "href": "/medicare-supplement-plans/massachusetts/"
@@ -321,6 +326,10 @@
       "level": 2,
       "text": "Help paying Medicare costs in Massachusetts",
       "id": "help-paying-costs"
+    },
+    {
+      "type": "paragraph",
+      "content": "For eligibility guidance, application routes and follow-up steps, read [Help Paying Medicare Costs in Massachusetts](/medicare-by-state/massachusetts/help-paying-medicare-costs/)."
     },
     {
       "type": "paragraph",

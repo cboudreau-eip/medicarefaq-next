@@ -1,0 +1,206 @@
+{
+  "ok": true,
+  "checked": "2026-12-04T19:05:37.790Z",
+  "results": [
+    {
+      "url": "https://www.dhcs.ca.gov/medi-cal/updates/medi-cal-changes/",
+      "status": 200,
+      "finalUrl": "https://www.dhcs.ca.gov/medi-cal/updates/medi-cal-changes/"
+    },
+    {
+      "url": "https://www.dhcs.ca.gov/individuals/medicare-savings-programs-in-california/",
+      "status": 200,
+      "finalUrl": "https://www.dhcs.ca.gov/individuals/medicare-savings-programs-in-california/"
+    },
+    {
+      "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+      "status": 200,
+      "finalUrl": "https://www.ssa.gov/medicare/part-d-extra-help"
+    },
+    {
+      "url": "https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/costs/help/medicare-savings-programs",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/costs/help/medicare-savings-programs"
+    },
+    {
+      "url": "https://www.medicare.gov/prescription-payment-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/prescription-payment-plan"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/california/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/california/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/medicare-savings-programs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/medicare-savings-programs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/california/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/california/"
+    },
+    {
+      "url": "https://www.aging.ca.gov/programs_and_services/Medicare_Counseling/",
+      "status": 200,
+      "finalUrl": "https://www.aging.ca.gov/programs_and_services/Medicare_Counseling/"
+    },
+    {
+      "url": "https://www.mass.gov/doc/medicare-savings-programs-application/download",
+      "status": 200,
+      "finalUrl": "https://www.mass.gov/doc/medicare-savings-programs-application/download"
+    },
+    {
+      "url": "https://www.mass.gov/doc/medicare-savings-program-msp-flyer-0/download",
+      "status": 200,
+      "finalUrl": "https://www.mass.gov/doc/medicare-savings-program-msp-flyer-0/download"
+    },
+    {
+      "url": "https://www.mass.gov/info-details/get-help-paying-medicare-costs",
+      "status": 200,
+      "finalUrl": "https://www.mass.gov/info-details/get-help-paying-medicare-costs"
+    },
+    {
+      "url": "https://www.mass.gov/info-details/prescription-advantage-documents-and-resources",
+      "status": 200,
+      "finalUrl": "https://www.mass.gov/info-details/prescription-advantage-documents-and-resources"
+    },
+    {
+      "url": "https://www.mass.gov/shine-program",
+      "status": 200,
+      "finalUrl": "https://www.mass.gov/shine-program"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/massachusetts/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/massachusetts/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/massachusetts/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/massachusetts/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/connecticut/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/connecticut/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/connecticut/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/connecticut/"
+    },
+    {
+      "url": "https://portal.ct.gov/dss/health-and-home-care/medicare-savings-program/medicare-savings-program/apply",
+      "status": 200,
+      "finalUrl": "https://portal.ct.gov/dss/health-and-home-care/medicare-savings-program/medicare-savings-program/apply"
+    },
+    {
+      "url": "https://portal.ct.gov/dss/health-and-home-care/medicare-savings-program/medicare-savings-program/eligibility",
+      "status": 200,
+      "finalUrl": "https://portal.ct.gov/dss/health-and-home-care/medicare-savings-program/medicare-savings-program/eligibility"
+    },
+    {
+      "url": "https://www.dhs.wisconsin.gov/sites/default/files/dam/document/e/p10062.pdf",
+      "status": 200,
+      "finalUrl": "https://www.dhs.wisconsin.gov/sites/default/files/dam/document/e/p10062.pdf"
+    },
+    {
+      "url": "https://www.dhs.wisconsin.gov/sites/default/files/dam/document/0/p00079.pdf",
+      "status": 200,
+      "finalUrl": "https://www.dhs.wisconsin.gov/sites/default/files/dam/document/0/p00079.pdf"
+    },
+    {
+      "url": "https://portal.ct.gov/ads/programs-and-services/choices",
+      "status": 200,
+      "finalUrl": "https://portal.ct.gov/ads/programs-and-services/choices"
+    },
+    {
+      "url": "https://www.dhs.wisconsin.gov/seniorcare/fpl.htm",
+      "status": 200,
+      "finalUrl": "https://www.dhs.wisconsin.gov/seniorcare/fpl.htm"
+    },
+    {
+      "url": "https://www.dhs.wisconsin.gov/forwardhealth/apply.htm",
+      "status": 200,
+      "finalUrl": "https://www.dhs.wisconsin.gov/forwardhealth/apply.htm"
+    },
+    {
+      "url": "https://www.dhs.wisconsin.gov/seniorcare/apply.htm",
+      "status": 200,
+      "finalUrl": "https://www.dhs.wisconsin.gov/seniorcare/apply.htm"
+    },
+    {
+      "url": "https://portal.ct.gov/dss/health-and-home-care/medicare-savings-program/medicare-savings-program/faq",
+      "status": 200,
+      "finalUrl": "https://portal.ct.gov/dss/health-and-home-care/medicare-savings-program/medicare-savings-program/faq"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/wisconsin/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/wisconsin/"
+    },
+    {
+      "url": "https://www.dhs.wisconsin.gov/medicaid/qmb.htm",
+      "status": 200,
+      "finalUrl": "https://www.dhs.wisconsin.gov/medicaid/qmb.htm"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/wisconsin/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/wisconsin/"
+    },
+    {
+      "url": "https://www.dhs.wisconsin.gov/seniorcare/factsheets/p10074.htm",
+      "status": 200,
+      "finalUrl": "https://www.dhs.wisconsin.gov/seniorcare/factsheets/p10074.htm"
+    },
+    {
+      "url": "https://oci.wi.gov/Pages/Consumers/AnnualMedicareOpenEnrollmentPeriod.aspx",
+      "status": 200,
+      "finalUrl": "https://oci.wi.gov/Pages/Consumers/AnnualMedicareOpenEnrollmentPeriod.aspx"
+    },
+    {
+      "url": "https://www.michigan.gov/mdhhs/assistance-programs/healthcare/disabilities/dualeligible/medicare-savings-programs",
+      "status": 200,
+      "finalUrl": "https://www.michigan.gov/mdhhs/assistance-programs/healthcare/disabilities/dualeligible/medicare-savings-programs"
+    },
+    {
+      "url": "https://www.michigan.gov/mdhhs/assistance-programs/medicaid/portalhome/beneficiaries/apply",
+      "status": 200,
+      "finalUrl": "https://www.michigan.gov/mdhhs/assistance-programs/medicaid/portalhome/beneficiaries/apply"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/michigan/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/michigan/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/michigan/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/michigan/"
+    },
+    {
+      "url": "https://www.michigan.gov/mdhhs/adult-child-serv/adults-and-seniors/acls/state-health-insurance-assistance-program",
+      "status": 200,
+      "finalUrl": "https://www.michigan.gov/mdhhs/adult-child-serv/adults-and-seniors/acls/state-health-insurance-assistance-program"
+    },
+    {
+      "url": "https://www.michigan.gov/mdhhs/keep-mi-healthy/chronicdiseases/disabhealth/finding-your-way/finding-your-way-mdhhs",
+      "status": 200,
+      "finalUrl": "https://www.michigan.gov/mdhhs/keep-mi-healthy/chronicdiseases/disabhealth/finding-your-way/finding-your-way-mdhhs"
+    },
+    {
+      "url": "https://www.michigan.gov/mdhhs/doing-business/providers/integrated/accordion/beneficiary-enrollee-resources/resource-contact-information-for",
+      "status": 200,
+      "finalUrl": "https://www.michigan.gov/mdhhs/doing-business/providers/integrated/accordion/beneficiary-enrollee-resources/resource-contact-information-for"
+    }
+  ]
+}

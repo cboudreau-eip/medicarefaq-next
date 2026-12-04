@@ -1,0 +1,32 @@
+[
+  {
+    "key": "california-cost-help",
+    "path": "/medicare-by-state/california/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in California",
+    "slug": "california"
+  },
+  {
+    "key": "massachusetts-cost-help",
+    "path": "/medicare-by-state/massachusetts/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in Massachusetts",
+    "slug": "massachusetts"
+  },
+  {
+    "key": "connecticut-cost-help",
+    "path": "/medicare-by-state/connecticut/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in Connecticut",
+    "slug": "connecticut"
+  },
+  {
+    "key": "wisconsin-cost-help",
+    "path": "/medicare-by-state/wisconsin/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in Wisconsin",
+    "slug": "wisconsin"
+  },
+  {
+    "key": "michigan-cost-help",
+    "path": "/medicare-by-state/michigan/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in Michigan",
+    "slug": "michigan"
+  }
+]

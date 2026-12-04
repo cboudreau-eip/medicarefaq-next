@@ -3,6 +3,11 @@
   "slug": "wisconsin",
   "related": [
     {
+      "title": "Help Paying Medicare Costs in Wisconsin",
+      "description": "Find Wisconsin Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
+      "href": "/medicare-by-state/wisconsin/help-paying-medicare-costs/"
+    },
+    {
       "title": "Wisconsin Medicare Supplement",
       "description": "Explore state Medigap coverage and policy choices.",
       "href": "/medicare-supplement-plans/wisconsin/"
@@ -315,6 +320,10 @@
       "level": 2,
       "text": "Help paying Medicare costs in Wisconsin",
       "id": "help-paying-costs"
+    },
+    {
+      "type": "paragraph",
+      "content": "For eligibility guidance, application routes and follow-up steps, read [Help Paying Medicare Costs in Wisconsin](/medicare-by-state/wisconsin/help-paying-medicare-costs/)."
     },
     {
       "type": "paragraph",
