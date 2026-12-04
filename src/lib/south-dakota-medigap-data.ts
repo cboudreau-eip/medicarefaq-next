@@ -225,7 +225,7 @@ export const FAQS = [
   {
     question: "What is the best Medicare Supplement plan in South Dakota?",
     answer:
-      "Plan G is the best Medicare Supplement plan for most new enrollees in South Dakota. It covers nearly all Medicare out-of-pocket costs except the annual Part B deductible ($257 in 2026). LifeShield National offers Plan G at $145/mo, the lowest in the state. Plan N at $102/mo (MedMutual Protect) is the best value if you are comfortable with up to $20 office visit copays.",
+      "Plan G is the best Medicare Supplement plan for most new enrollees in South Dakota. It covers nearly all Medicare out-of-pocket costs except the annual Part B deductible ($283 in 2026). LifeShield National offers Plan G at $145/mo, the lowest in the state. Plan N at $102/mo (MedMutual Protect) is the best value if you are comfortable with up to $20 office visit copays.",
   },
   {
     question: "Does South Dakota have a birthday rule for Medigap?",
@@ -255,7 +255,7 @@ export const FAQS = [
   {
     question: "What is the difference between Plan G and Plan N in South Dakota?",
     answer:
-      "Plan G covers nearly all Medicare out-of-pocket costs except the annual Part B deductible ($257). Plan N also covers most costs but charges up to $20 for some office visits and up to $50 for ER visits that do not result in inpatient admission. Plan N does not cover Part B excess charges. In South Dakota, LifeShield Plan G is $145/mo and MedMutual Plan N is $102/mo.",
+      "Plan G covers nearly all Medicare out-of-pocket costs except the annual Part B deductible ($283). Plan N also covers most costs but charges up to $20 for some office visits and up to $50 for ER visits that do not result in inpatient admission. Plan N does not cover Part B excess charges. In South Dakota, LifeShield Plan G is $145/mo and MedMutual Plan N is $102/mo.",
   },
   {
     question: "Is LifeShield National a reliable carrier?",
