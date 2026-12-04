@@ -1,0 +1,178 @@
+{
+  "checked": "2026-12-04T19:35:18.768Z",
+  "base": "https://www.medicarefaq.com",
+  "ok": true,
+  "results": [
+    {
+      "key": "arkansas-under-65",
+      "url": "https://www.medicarefaq.com/medicare-by-state/arkansas/medicare-under-65/",
+      "words": 1283,
+      "ctaFraction": 0.172,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "colorado-under-65",
+      "url": "https://www.medicarefaq.com/medicare-by-state/colorado/medicare-under-65/",
+      "words": 1231,
+      "ctaFraction": 0.171,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "maryland-under-65",
+      "url": "https://www.medicarefaq.com/medicare-by-state/maryland/medicare-under-65/",
+      "words": 1283,
+      "ctaFraction": 0.164,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "mississippi-under-65",
+      "url": "https://www.medicarefaq.com/medicare-by-state/mississippi/medicare-under-65/",
+      "words": 1248,
+      "ctaFraction": 0.169,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "montana-under-65",
+      "url": "https://www.medicarefaq.com/medicare-by-state/montana/medicare-under-65/",
+      "words": 1258,
+      "ctaFraction": 0.164,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/medicare-supplement-plans/arkansas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/arkansas/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/colorado/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/colorado/",
+      "status": 200
+    },
+    {
+      "path": "/blog/maryland-medicare-supplement-birthday-rule/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/maryland/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/maryland/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/mississippi/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/mississippi/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/montana/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/montana/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}
