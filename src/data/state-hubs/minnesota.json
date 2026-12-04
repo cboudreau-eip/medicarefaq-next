@@ -3,6 +3,11 @@
   "slug": "minnesota",
   "related": [
     {
+      "title": "Changing Medicare Coverage in Minnesota",
+      "description": "Review Minnesota Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.",
+      "href": "/medicare-by-state/minnesota/changing-medicare-coverage/"
+    },
+    {
       "title": "Minnesota Medicare Supplement",
       "description": "Explore state Medigap coverage and policy choices.",
       "href": "/medicare-supplement-plans/minnesota/"
@@ -334,6 +339,10 @@
       "level": 2,
       "text": "Enrollment and changing coverage",
       "id": "enrollment"
+    },
+    {
+      "type": "paragraph",
+      "content": "Planning a change? Read [Changing Medicare Coverage in Minnesota](/medicare-by-state/minnesota/changing-medicare-coverage/) for state Medigap protections, Medicare election dates and a coverage-transition checklist."
     },
     {
       "type": "list",

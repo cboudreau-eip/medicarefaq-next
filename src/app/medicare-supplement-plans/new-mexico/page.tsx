@@ -47,6 +47,7 @@ export default function Page() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
       <PageContent />
+    <p className="container my-6">Considering a replacement policy? Read our <a className="text-[#0066cc] underline" href="/medicare-by-state/new-mexico/changing-medicare-coverage/">New Mexico Medicare coverage switching guide</a> before changing coverage.</p>
     <StateHubBacklink slug="new-mexico" name="New Mexico" />
     </SiteLayout>
   );

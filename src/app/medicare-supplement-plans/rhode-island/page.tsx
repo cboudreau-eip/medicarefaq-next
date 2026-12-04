@@ -46,6 +46,7 @@ export default function Page() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
       <PageContent />
+    <p className="container my-6">Considering a replacement policy? Read our <a className="text-[#0066cc] underline" href="/medicare-by-state/rhode-island/changing-medicare-coverage/">Rhode Island Medicare coverage switching guide</a> before changing coverage.</p>
     <StateHubBacklink slug="rhode-island" name="Rhode Island" />
     </SiteLayout>
   );

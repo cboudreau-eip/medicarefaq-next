@@ -9,6 +9,11 @@
   "helpUrl": "https://www.maine.gov/dhhs/oads/get-support/older-adults-disabilities/older-adult-services/ship-medicare-assistance",
   "related": [
     {
+      "title": "Changing Medicare Coverage in Maine",
+      "description": "Review Maine Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.",
+      "href": "/medicare-by-state/maine/changing-medicare-coverage/"
+    },
+    {
       "title": "Maine Medicare Supplement",
       "description": "Explore state Medigap coverage and policy choices.",
       "href": "/medicare-supplement-plans/maine/"
@@ -329,6 +334,10 @@
       "level": 2,
       "text": "Enrollment and changing coverage",
       "id": "enrollment"
+    },
+    {
+      "type": "paragraph",
+      "content": "Planning a change? Read [Changing Medicare Coverage in Maine](/medicare-by-state/maine/changing-medicare-coverage/) for state Medigap protections, Medicare election dates and a coverage-transition checklist."
     },
     {
       "type": "list",

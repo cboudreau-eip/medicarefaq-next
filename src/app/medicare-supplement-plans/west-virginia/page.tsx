@@ -46,6 +46,7 @@ export default function WestVirginiaPageContentPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
       <PageContent />
+    <p className="container my-6">Considering a replacement policy? Read our <a className="text-[#0066cc] underline" href="/medicare-by-state/west-virginia/changing-medicare-coverage/">West Virginia Medicare coverage switching guide</a> before changing coverage.</p>
     <StateHubBacklink slug="west-virginia" name="West Virginia" />
     </SiteLayout>
   );

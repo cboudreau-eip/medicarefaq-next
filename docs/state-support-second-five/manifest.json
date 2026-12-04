@@ -1,0 +1,32 @@
+[
+  {
+    "key": "rhode-island-changing-coverage",
+    "path": "/medicare-by-state/rhode-island/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in Rhode Island",
+    "slug": "rhode-island"
+  },
+  {
+    "key": "maine-changing-coverage",
+    "path": "/medicare-by-state/maine/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in Maine",
+    "slug": "maine"
+  },
+  {
+    "key": "minnesota-changing-coverage",
+    "path": "/medicare-by-state/minnesota/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in Minnesota",
+    "slug": "minnesota"
+  },
+  {
+    "key": "west-virginia-changing-coverage",
+    "path": "/medicare-by-state/west-virginia/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in West Virginia",
+    "slug": "west-virginia"
+  },
+  {
+    "key": "new-mexico-changing-coverage",
+    "path": "/medicare-by-state/new-mexico/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in New Mexico",
+    "slug": "new-mexico"
+  }
+]

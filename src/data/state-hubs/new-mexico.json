@@ -3,6 +3,11 @@
   "slug": "new-mexico",
   "related": [
     {
+      "title": "Changing Medicare Coverage in New Mexico",
+      "description": "Review New Mexico Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.",
+      "href": "/medicare-by-state/new-mexico/changing-medicare-coverage/"
+    },
+    {
       "title": "New Mexico Medicare Supplement",
       "description": "Explore state Medigap coverage and policy choices.",
       "href": "/medicare-supplement-plans/new-mexico/"
@@ -329,6 +334,10 @@
       "level": 2,
       "text": "Enrollment and changing coverage",
       "id": "enrollment"
+    },
+    {
+      "type": "paragraph",
+      "content": "Planning a change? Read [Changing Medicare Coverage in New Mexico](/medicare-by-state/new-mexico/changing-medicare-coverage/) for state Medigap protections, Medicare election dates and a coverage-transition checklist."
     },
     {
       "type": "list",

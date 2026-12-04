@@ -1,0 +1,118 @@
+# Changing Medicare Coverage in West Virginia
+
+Review West Virginia Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.
+
+## At a glance
+
+- West Virginia’s birthday replacement rule requires 24 months of continuous policy coverage and generally limits the replacement to the same insurer or an affiliate.
+- A Medigap purchase right and a Medicare Advantage election period are separate checks.
+- Confirm replacement approval, providers, prescriptions and start dates before ending current coverage.
+
+## Start with the coverage change you want
+
+West Virginia’s birthday rule can help certain people replace an existing Medicare Supplement policy, but it is not a general opportunity to leave Medicare Advantage or shop every carrier without restrictions. Before requesting quotes, identify your current policy’s effective date, issuing company and benefit design. Those details determine which replacements may qualify.
+
+| Your proposed change | First question |
+| --- | --- |
+| Medigap to another Medigap policy | Is the replacement protected under a state or federal right, or subject to underwriting? |
+| Medicare Advantage to Original Medicare | Can you make the Medicare election, buy the desired Medigap policy and arrange drug coverage? |
+| One Advantage or Part D plan to another | Which election period permits the change, and does the exact replacement cover your needs? |
+
+For the broader coverage comparison, start with the [West Virginia Medicare hub](/medicare-by-state/west-virginia/). The optional comparison form below does not change or cancel your current coverage.
+
+## Match the change to a Medicare enrollment window
+
+| Federal window | Typical permitted change | Start date |
+| --- | --- | --- |
+| October 15–December 7 | Change Advantage or Part D, or move between Advantage and Original Medicare | January 1 of the next year |
+| January 1–March 31, for current Advantage enrollees | Make one Advantage change or return to Original Medicare and add Part D | Generally the first of the following month |
+| A qualifying Special Enrollment Period | Changes allowed for that particular event, such as an eligible move | Depends on the event and request |
+
+These are federal health and drug-plan rules. They do not independently guarantee acceptance into Medigap. See [Medicare’s enrollment guidance](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan) and our [Medicare enrollment-period guide](/original-medicare/medicare-enrollment-periods/).
+
+## West Virginia’s birthday replacement rule
+
+Under [West Virginia Code §33-15F-1](https://code.wvlegislature.gov/33-15F-1/), the existing Medigap policy must have been continuously in force for at least 24 months when its replacement takes effect. The application window starts on the first day of the birthday month and ends 60 days thereafter. The applicant must hold Medigap on the birthday. Replacement benefits must be the same or lesser, generally through the same issuer or an affiliate.
+
+An outside-carrier exception applies when neither the insurer nor its affiliates has accepted applications for comparable same-or-lesser coverage for at least 12 months. The 24-month requirement still applies. Each protected replacement starts a new 24-month requirement before another replacement under this provision.
+
+The window controls the application date, not necessarily the effective date. The law allows a requested delay of up to 90 days after application to coordinate termination and avoid overlapping premiums. Separately, people 65 or older who lose full or partial Medicaid eligibility have a 63-day Medigap purchase protection. Leaving Advantage alone does not establish that Medicaid-loss right.
+
+| Situation | Practical next step |
+| --- | --- |
+| An established policy and a birthday approaching | Ask the issuer for an affiliate list and eligible same-or-lesser replacements. Confirm 24 months will be satisfied on the replacement effective date. |
+| A policy replaced less than two years ago | Do not assume another birthday restarts eligibility. Have SHIP review other protections before relying on this rule. |
+| An attractive quote from an unrelated insurer | Ask whether the statutory outside-carrier exception applies and request documentation. Price alone does not establish access. |
+
+Illustrative scenario: a Charleston resident with an April birthday has held the same Medigap policy continuously for more than three years. The state application window starts April 1, not on the birthday itself. Before choosing a cheaper offer, the person should confirm that the issuing company is the current insurer or an affiliate, or document the narrow exception. Obtain the exact application deadline and replacement effective date in writing.
+
+For benefits and policy options, read the [West Virginia Medicare Supplement guide](/medicare-supplement-plans/west-virginia/). Our [national guaranteed-issue guide](/faqs/medicare-guaranteed-issue/) explains how other qualifying events can create protections. Confirm the rule and its deadline for your own application.
+
+## Leaving Medicare Advantage for Original Medicare
+
+Treat this as three coordinated decisions: the Medicare election, any Medigap application and prescription coverage. Medicare’s [Open Enrollment guidance](https://www.medicare.gov/health-drug-plans/open-enrollment) notes that returning to Original Medicare may require a separate drug plan and that Medigap purchase opportunities are limited. Do not treat an agent’s estimate as an issued policy.
+
+1. Ask the prospective Medigap insurer to identify the applicable protection or underwriting requirements and confirm acceptance and the requested effective date.
+2. Confirm how and when your Advantage enrollment will end under the election period you are using.
+3. Compare a compatible stand-alone Part D plan if you need prescription coverage, and coordinate its start with the change.
+4. Keep written confirmations and verify which coverage applies to appointments and refills around the transition.
+
+Read our [Advantage-to-Medicare-Supplement guide](/faqs/switch-medicare-advantage-to-medicare-supplement/) for the national process. If you have employer or retiree coverage, consult its benefits administrator before making changes.
+
+## Compare plans and carriers before submitting applications
+
+If your doctors or hospitals are across the border in Ohio, Pennsylvania, Kentucky, Maryland or Virginia, verify their participation in the exact Advantage plan you are considering. When comparing ordinary Medigap policies, start with benefits and premiums; ask separately whether a quoted policy is Medicare Select and has network conditions.
+
+| Coverage being compared | Use the same inputs for every carrier | What to request |
+| --- | --- | --- |
+| Medigap | Matching benefits, riders, effective date and applicable enrollment protection | A written quote, discount terms, rate basis and confirmation of any underwriting or surcharge |
+| Medicare Advantage | Exact county and plan ID; doctors, hospitals, medicines and expected care | Summary of Benefits, Evidence of Coverage, provider confirmations and drug formulary |
+| Stand-alone Part D | Exact drug names, doses, quantities and the same pharmacies | Annual cost estimate, restrictions, deductible treatment and preferred-pharmacy pricing |
+
+Compare the full year’s expected costs, not just a monthly premium. Record each quote’s date, coverage year and assumptions. For an Advantage plan, include medical copays and the medical out-of-pocket limit; for drug coverage, price the same prescription list at the same pharmacies. This guide does not rank carriers or identify one best plan for every resident.
+
+## What changes nationally, by state and by county
+
+| Level | What it controls | Why it matters when switching |
+| --- | --- | --- |
+| National | Original Medicare framework and Advantage/Part D election rules | An available state Medigap right does not create a new federal election period |
+| West Virginia | The state Medigap protections described above | Your age, coverage history, benefit choice or application date may determine access |
+| County, service area and local providers | Advantage availability and practical access to care | Verify your address and exact network; a statewide carrier name is insufficient |
+| Personal prescriptions and pharmacies | Drug coverage suitability and estimated cost | Use your own medication list rather than another resident’s premium comparison |
+
+## Moving, losing coverage or receiving a termination notice
+
+A qualifying move can create a Special Enrollment Period for Advantage or Part D. If you notify the plan before an eligible move, the opportunity generally begins the month before the move and lasts through two full months afterward. Medicare also describes other events with different deadlines, including Medicaid loss and plan termination. Check the [specific event on Medicare.gov](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods) rather than applying one deadline to every situation.
+
+A Medigap replacement is a separate question. Tell your insurer about a permanent address change and ask whether the existing policy can continue and whether the rate changes. Before replacing it, confirm the destination state’s protections. Temporary travel and a permanent move should not be treated as the same event. Keep termination letters and other evidence needed to document a protected application.
+
+## Your coverage-change checklist
+
+1. Write down the current and proposed coverage, policy or plan IDs, and reason for switching.
+2. Document the Medicare election period and any separate Medigap right, including all dates and eligibility evidence.
+3. Compare exact benefits, providers, pharmacies and annual costs using the same assumptions.
+4. Obtain written acceptance and effective dates, then coordinate the old coverage’s end date through the appropriate process.
+5. Confirm cards and enrollment records; check the first refill or appointment after the transition.
+
+Ask about any applicable Medigap replacement free-look rights and premium obligations before canceling a policy; [Medicare explains switching and cancellation considerations](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies). For free, independent help in West Virginia, contact [West Virginia SHIP](https://www.shiphelp.org/ships/west-virginia/) at **1-877-987-4463**. Medicare is available at **1-800-633-4227** (TTY **1-877-486-2048**).
+
+## Sources and review date
+
+Reviewed December 4, 2026. State protections and implementation guidance can change. Plan availability, networks and drug details must be checked for the intended coverage year. Examples are illustrative and are not insurance quotes or individual eligibility decisions.
+
+- [West Virginia Code §33-15F-1](https://code.wvlegislature.gov/33-15F-1/)
+- [Medicare enrollment periods](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan)
+- [Medicare fall Open Enrollment](https://www.medicare.gov/health-drug-plans/open-enrollment)
+- [Medicare Special Enrollment Periods](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods)
+- [Medicare: changing Medigap](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies)
+- [West Virginia SHIP](https://www.shiphelp.org/ships/west-virginia/)
+
+## Frequently asked questions
+
+### Can I use West Virginia’s birthday rule to switch to any insurer?
+
+Generally it is limited to the current insurer or an affiliate. A narrow exception applies when neither has accepted applications for comparable same-or-lesser coverage for at least 12 months. The other eligibility conditions still apply.
+
+### Does West Virginia’s birthday window start on my birthday?
+
+No. It begins on the first day of your birthday month and ends 60 days thereafter. Confirm the precise deadline with the carrier; it is an application window, not a requirement that coverage start within it.

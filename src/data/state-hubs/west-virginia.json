@@ -9,6 +9,11 @@
   "helpUrl": "https://wvstateu.edu/about/community/metro-aaa/state-health-insurance-program-ship/",
   "related": [
     {
+      "title": "Changing Medicare Coverage in West Virginia",
+      "description": "Review West Virginia Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.",
+      "href": "/medicare-by-state/west-virginia/changing-medicare-coverage/"
+    },
+    {
       "title": "West Virginia Medicare Supplement",
       "description": "Explore state Medigap coverage and policy choices.",
       "href": "/medicare-supplement-plans/west-virginia/"
@@ -329,6 +334,10 @@
       "level": 2,
       "text": "Enrollment and changing coverage",
       "id": "enrollment"
+    },
+    {
+      "type": "paragraph",
+      "content": "Planning a change? Read [Changing Medicare Coverage in West Virginia](/medicare-by-state/west-virginia/changing-medicare-coverage/) for state Medigap protections, Medicare election dates and a coverage-transition checklist."
     },
     {
       "type": "list",

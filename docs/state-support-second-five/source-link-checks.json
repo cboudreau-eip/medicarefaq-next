@@ -1,0 +1,171 @@
+{
+  "ok": false,
+  "checked": "2026-12-04T16:49:22.285Z",
+  "results": [
+    {
+      "url": "https://ohic.ri.gov/regulations-and-enforcement/subregulatory-guidance",
+      "status": 403,
+      "finalUrl": "https://ohic.ri.gov/regulations-and-enforcement/subregulatory-guidance"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/open-enrollment",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/open-enrollment"
+    },
+    {
+      "url": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan"
+    },
+    {
+      "url": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods"
+    },
+    {
+      "url": "https://webserver.rilegislature.gov/PublicLaws/law26/law26194.htm",
+      "status": 200,
+      "finalUrl": "https://webserver.rilegislature.gov/PublicLaws/law26/law26194.htm"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies"
+    },
+    {
+      "url": "https://www.shiphelp.org/ships/rhode-island/",
+      "status": 200,
+      "finalUrl": "https://www.shiphelp.org/ships/rhode-island/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/rhode-island/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/rhode-island/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/rhode-island/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/rhode-island/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/original-medicare/medicare-enrollment-periods/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/original-medicare/medicare-enrollment-periods/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/medicare-guaranteed-issue/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/medicare-guaranteed-issue/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/switch-medicare-advantage-to-medicare-supplement/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/switch-medicare-advantage-to-medicare-supplement/"
+    },
+    {
+      "url": "https://www.maine.gov/pfr/insurance/consumers/medicare-supplement-insurance/buy-switch-outside-open-enrollment",
+      "status": 403,
+      "finalUrl": "https://www.maine.gov/pfr/insurance/consumers/medicare-supplement-insurance/buy-switch-outside-open-enrollment"
+    },
+    {
+      "url": "https://www.maine.gov/dhhs/oads/get-support/older-adults-disabilities/older-adult-services/ship-medicare-assistance",
+      "status": 403,
+      "finalUrl": "https://www.maine.gov/dhhs/oads/get-support/older-adults-disabilities/older-adult-services/ship-medicare-assistance"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/maine/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/maine/"
+    },
+    {
+      "url": "https://www.legislature.maine.gov/statutes/24-a/title24-Asec5002-B.html",
+      "status": 200,
+      "finalUrl": "https://www.legislature.maine.gov/statutes/24-a/title24-Asec5002-B.html"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/maine/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/maine/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/minnesota/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/minnesota/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/minnesota/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/minnesota/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/minnesota/plan-n/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/minnesota/plan-n/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/blog/7-essential-steps-for-minnesotans-facing-medicare-advantage/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/blog/7-essential-steps-for-minnesotans-facing-medicare-advantage/"
+    },
+    {
+      "url": "https://mn.gov/commerce-stat/insurance/industry/bulletins/2026/administrative_bulletin_2026-3.pdf",
+      "status": 200,
+      "finalUrl": "https://mn.gov/commerce-stat/insurance/industry/bulletins/2026/administrative_bulletin_2026-3.pdf"
+    },
+    {
+      "url": "https://mn.gov/board-on-aging/direct-services/aging-pathways/",
+      "status": 200,
+      "finalUrl": "https://mn.gov/board-on-aging/direct-services/aging-pathways/"
+    },
+    {
+      "url": "https://mn.gov/commerce/insurance/health/consumer-protections/medicare/",
+      "status": 200,
+      "finalUrl": "https://mn.gov/commerce/insurance/health/consumer-protections/medicare/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/west-virginia/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/west-virginia/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/west-virginia/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/west-virginia/"
+    },
+    {
+      "url": "https://www.shiphelp.org/ships/west-virginia/",
+      "status": 200,
+      "finalUrl": "https://www.shiphelp.org/ships/west-virginia/"
+    },
+    {
+      "url": "https://www.aging.nm.gov/consumer-and-elder-rights/medicare/",
+      "status": 200,
+      "finalUrl": "https://www.aging.nm.gov/consumer-and-elder-rights/medicare/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-mexico/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/new-mexico/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/new-mexico/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/new-mexico/"
+    },
+    {
+      "url": "https://code.wvlegislature.gov/33-15F-1/",
+      "status": 200,
+      "finalUrl": "https://code.wvlegislature.gov/33-15F-1/"
+    },
+    {
+      "url": "https://www.nmlegis.gov/Sessions/26%20Regular/final/SB0021.pdf",
+      "status": 200,
+      "finalUrl": "https://www.nmlegis.gov/Sessions/26%20Regular/final/SB0021.pdf"
+    },
+    {
+      "url": "https://www.aging.nm.gov/2026/03/11/governor-signs-medigap-bill-into-law/",
+      "status": 200,
+      "finalUrl": "https://www.aging.nm.gov/2026/03/11/governor-signs-medigap-bill-into-law/"
+    }
+  ]
+}

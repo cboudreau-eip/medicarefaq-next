@@ -1,0 +1,318 @@
+{
+  "checked": "2026-12-04T16:43:10.436Z",
+  "maps": [
+    {
+      "url": "https://www.medicarefaq.com/sitemap.xml",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/pages/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/plans/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/faqs/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/blog/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/enrollment/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/original-medicare/",
+      "status": 200
+    }
+  ],
+  "total": 780,
+  "pages": [
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/maine/",
+      "status": 200,
+      "title": "Medicare in Maine: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Maine guide",
+        "Maine at a glance",
+        "How Medicare coverage fits together in Maine",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Maine Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Maine by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Maine",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Maine",
+        "Frequently asked questions",
+        "Can I freely change from Plan N to Plan G in Maine?",
+        "Does Maine’s three-year trial rule let me leave Advantage whenever I want?",
+        "Sources and review notes",
+        "Explore more Maine guides",
+        "Maine Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/rhode-island/",
+      "status": 200,
+      "title": "Medicare in Rhode Island: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Rhode Island guide",
+        "Rhode Island at a glance",
+        "How Medicare coverage fits together in Rhode Island",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Rhode Island Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Rhode Island by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Rhode Island",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Rhode Island",
+        "Frequently asked questions",
+        "Is Rhode Island’s annual Medigap window the same as a birthday rule?",
+        "Does Rhode Island’s under-65 protection guarantee Plan G?",
+        "Sources and review notes",
+        "Explore more Rhode Island guides",
+        "Rhode Island Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/west-virginia/",
+      "status": 200,
+      "title": "Medicare in West Virginia: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this West Virginia guide",
+        "West Virginia at a glance",
+        "How Medicare coverage fits together in West Virginia",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "West Virginia Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in West Virginia by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in West Virginia",
+        "Enrollment and changing coverage",
+        "Local Medicare help in West Virginia",
+        "Frequently asked questions",
+        "Can West Virginia’s birthday rule move me to any insurer?",
+        "Can I use the birthday rule immediately after buying Medigap?",
+        "Sources and review notes",
+        "Explore more West Virginia guides",
+        "West Virginia Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-mexico/",
+      "status": 200,
+      "title": "Medicare in New Mexico: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this New Mexico guide",
+        "New Mexico at a glance",
+        "How Medicare coverage fits together in New Mexico",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "New Mexico Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in New Mexico by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in New Mexico",
+        "Enrollment and changing coverage",
+        "Local Medicare help in New Mexico",
+        "Frequently asked questions",
+        "When does New Mexico’s Medigap birthday rule begin?",
+        "Does the New Mexico birthday rule let me leave Medicare Advantage at any time?",
+        "Sources and review notes",
+        "Explore more New Mexico guides",
+        "New Mexico Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/minnesota/",
+      "status": 200,
+      "title": "Medicare in Minnesota: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Minnesota guide",
+        "Minnesota at a glance",
+        "How Medicare coverage fits together in Minnesota",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Minnesota Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Minnesota by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Minnesota",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Minnesota",
+        "Frequently asked questions",
+        "Should I use a national Plan G chart to compare Minnesota Medigap?",
+        "Does Minnesota’s new enrollment rule let everyone switch Medigap without underwriting?",
+        "Sources and review notes",
+        "Explore more Minnesota guides",
+        "Minnesota Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Minnesota Plan N comparisons",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/maine/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Maine 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in Maine",
+        "Medco Containment",
+        "State Farm",
+        "Anthem",
+        "United American",
+        "Mutual of Omaha",
+        "Maine Medigap Premium Comparison",
+        "Plan G vs. Plan N in Maine",
+        "Maine Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Check Eligibility Before Switching Maine Medigap Plans"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/minnesota/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Minnesota 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "What Do Minnesota Medicare Supplement Plans Cover?",
+        "Explore Your Medicare Supplement Options",
+        "Medicare Supplement Rate Comparison — Minnesota Carriers",
+        "See Medigap Rates in Your ZIP Code",
+        "How to Compare Medicare Supplement Plans in Minnesota",
+        "Pricing Methods in Minnesota",
+        "Discounts That Lower Your Premium",
+        "Basic vs. Extended Basic vs. Plan N in Minnesota",
+        "Minnesota Medigap Rules You Need to Know",
+        "Initial Enrollment Protection",
+        "First-Time Buyer Protection",
+        "Enrollment Surcharges",
+        "Switching an Existing Policy",
+        "How to Enroll in Medigap in Minnesota",
+        "Confirm you have Medicare Part A and Part B",
+        "Compare rates from multiple carriers",
+        "Apply during your open enrollment period",
+        "Coordinate your coverage dates",
+        "Frequently Asked Questions: Medigap in Minnesota",
+        "Compare Medigap Options in Your Area",
+        "Related Pages"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/minnesota/plan-n/",
+      "status": 200,
+      "title": "Medicare Supplement Plan N in Minnesota: Costs &amp; Coverage | MedicareFAQ",
+      "headings": [
+        "What Does Plan N Cover?",
+        "Explore Your Medicare Supplement Options",
+        "Plan N Rates in Minnesota: Published Example",
+        "See Plan N Rates in Your ZIP Code",
+        "How to Find the Cheapest Plan N in Minnesota",
+        "Pricing Methods in Minnesota",
+        "Discounts That Lower Your Premium",
+        "Plan N vs. Basic in Minnesota: Compare Benefits",
+        "Minnesota Medigap Rules You Need to Know",
+        "Initial Enrollment Protection",
+        "First-Time Buyer Protection",
+        "Enrollment Surcharges",
+        "Switching an Existing Policy",
+        "How to Enroll in Plan N in Minnesota",
+        "Confirm you have Medicare Part A and Part B",
+        "Compare rates from multiple carriers",
+        "Apply during your open enrollment period",
+        "Coordinate your coverage dates",
+        "Frequently Asked Questions: Plan N in Minnesota",
+        "Compare Plan N Options in Your Area",
+        "Related Pages"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/new-mexico/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in New Mexico 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in New Mexico",
+        "MedMutual Protect",
+        "State Farm",
+        "Government Personnel Mutual (GPM)",
+        "Transamerica",
+        "United American",
+        "Medicare Supplement Prices in New Mexico",
+        "Plan G vs. Plan N in New Mexico",
+        "New Mexico Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your New Mexico ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/rhode-island/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in RhodeIsland 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in Rhode Island",
+        "USAA",
+        "Humana",
+        "AFLAC",
+        "Transamerica",
+        "Mutual of Omaha",
+        "Medicare Supplement Prices in Rhode Island",
+        "Plan G vs. Plan N in Rhode Island",
+        "Rhode Island Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Rhode Island ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/west-virginia/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in West Virginia (2026) | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Compare the Best Medicare Supplement Plans in West Virginia",
+        "Government Personnel Mutual (GPM)",
+        "MedMutual Protect (Medical Mutual of Ohio)",
+        "USAA",
+        "The Health Plan (THP Insurance Co.)",
+        "Transamerica",
+        "Medicare Supplement Prices in West Virginia",
+        "Plan G vs. Plan N in West Virginia",
+        "West Virginia Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your West Virginia ZIP Code"
+      ]
+    }
+  ],
+  "proposedAbsent": true
+}
