@@ -1,0 +1,190 @@
+{
+  "checked": "2026-12-04T16:52:36.066Z",
+  "base": "https://medicarefaq-next-ls94xubmt-elite-insurance-partners.vercel.app",
+  "ok": true,
+  "results": [
+    {
+      "key": "rhode-island-changing-coverage",
+      "url": "https://medicarefaq-next-ls94xubmt-elite-insurance-partners.vercel.app/medicare-by-state/rhode-island/changing-medicare-coverage/",
+      "words": 1553,
+      "ctaFraction": 0.149,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "previewNoindex": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "maine-changing-coverage",
+      "url": "https://medicarefaq-next-ls94xubmt-elite-insurance-partners.vercel.app/medicare-by-state/maine/changing-medicare-coverage/",
+      "words": 1617,
+      "ctaFraction": 0.142,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "previewNoindex": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "minnesota-changing-coverage",
+      "url": "https://medicarefaq-next-ls94xubmt-elite-insurance-partners.vercel.app/medicare-by-state/minnesota/changing-medicare-coverage/",
+      "words": 1616,
+      "ctaFraction": 0.143,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "previewNoindex": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "west-virginia-changing-coverage",
+      "url": "https://medicarefaq-next-ls94xubmt-elite-insurance-partners.vercel.app/medicare-by-state/west-virginia/changing-medicare-coverage/",
+      "words": 1581,
+      "ctaFraction": 0.149,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "previewNoindex": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "new-mexico-changing-coverage",
+      "url": "https://medicarefaq-next-ls94xubmt-elite-insurance-partners.vercel.app/medicare-by-state/new-mexico/changing-medicare-coverage/",
+      "words": 1559,
+      "ctaFraction": 0.148,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "previewNoindex": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/medicare-by-state/rhode-island/",
+      "status": 200
+    },
+    {
+      "path": "/original-medicare/medicare-enrollment-periods/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/rhode-island/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-guaranteed-issue/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/switch-medicare-advantage-to-medicare-supplement/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/maine/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/maine/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/minnesota/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/minnesota/",
+      "status": 200
+    },
+    {
+      "path": "/blog/7-essential-steps-for-minnesotans-facing-medicare-advantage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/minnesota/plan-n/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/west-virginia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/west-virginia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-mexico/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/new-mexico/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}
