@@ -1,0 +1,174 @@
+{
+  "checked": "2026-12-04T19:14:03.262Z",
+  "base": "https://www.medicarefaq.com",
+  "ok": true,
+  "results": [
+    {
+      "key": "california-cost-help",
+      "url": "https://www.medicarefaq.com/medicare-by-state/california/help-paying-medicare-costs/",
+      "words": 1647,
+      "ctaFraction": 0.143,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "massachusetts-cost-help",
+      "url": "https://www.medicarefaq.com/medicare-by-state/massachusetts/help-paying-medicare-costs/",
+      "words": 1583,
+      "ctaFraction": 0.142,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "connecticut-cost-help",
+      "url": "https://www.medicarefaq.com/medicare-by-state/connecticut/help-paying-medicare-costs/",
+      "words": 1598,
+      "ctaFraction": 0.143,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "wisconsin-cost-help",
+      "url": "https://www.medicarefaq.com/medicare-by-state/wisconsin/help-paying-medicare-costs/",
+      "words": 1611,
+      "ctaFraction": 0.138,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "michigan-cost-help",
+      "url": "https://www.medicarefaq.com/medicare-by-state/michigan/help-paying-medicare-costs/",
+      "words": 1642,
+      "ctaFraction": 0.14,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/medicare-by-state/california/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/california/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/massachusetts/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/massachusetts/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/connecticut/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/connecticut/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/wisconsin/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/wisconsin/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/michigan/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/michigan/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}
