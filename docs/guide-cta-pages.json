@@ -310,7 +310,8 @@
     "https://www.medicarefaq.com/medicare-by-state/massachusetts/",
     "https://www.medicarefaq.com/medicare-by-state/vermont/",
     "https://www.medicarefaq.com/medicare-by-state/wisconsin/",
-    "https://www.medicarefaq.com/medicare-by-state/washington/"
+    "https://www.medicarefaq.com/medicare-by-state/washington/",
+    "https://www.medicarefaq.com/blog/medicare-part-b-cover/"
   ],
   "automatic": {
     "/blog/medicare-acos-to-waive-part-b-copays-key-changes-in-2027/": {
@@ -988,6 +989,10 @@
     "/medicare-by-state/illinois/changing-medicare-coverage/": {
       "variant": "medicare",
       "description": "Considering a Medicare coverage change in Illinois? Enter your ZIP code to explore options, then confirm your enrollment rights and effective dates. This form does not cancel or change your current coverage."
+    },
+    "/blog/medicare-part-b-cover/": {
+      "variant": "medicare",
+      "description": "Exploring Medicare coverage options? Enter your ZIP code to compare plans in your area."
     }
   }
 }
