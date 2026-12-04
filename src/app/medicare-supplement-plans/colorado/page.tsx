@@ -56,6 +56,7 @@ export default function ColoradoPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
       <PageContent />
+    <p className="container my-6">Starting Medicare before 65? Read our <a className="text-[#0066cc] underline" href="/medicare-by-state/colorado/medicare-under-65/">Colorado Medicare under 65 guide</a> for disability enrollment and coverage comparisons.</p>
     <StateHubBacklink slug="colorado" name="Colorado" />
     </SiteLayout>
   );

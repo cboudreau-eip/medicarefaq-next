@@ -1,0 +1,32 @@
+[
+  {
+    "key": "arkansas-under-65",
+    "path": "/medicare-by-state/arkansas/medicare-under-65/",
+    "title": "Medicare Under 65 in Arkansas: Eligibility and Coverage",
+    "slug": "arkansas"
+  },
+  {
+    "key": "colorado-under-65",
+    "path": "/medicare-by-state/colorado/medicare-under-65/",
+    "title": "Medicare Under 65 in Colorado: Eligibility and Coverage",
+    "slug": "colorado"
+  },
+  {
+    "key": "maryland-under-65",
+    "path": "/medicare-by-state/maryland/medicare-under-65/",
+    "title": "Medicare Under 65 in Maryland: Eligibility and Coverage",
+    "slug": "maryland"
+  },
+  {
+    "key": "mississippi-under-65",
+    "path": "/medicare-by-state/mississippi/medicare-under-65/",
+    "title": "Medicare Under 65 in Mississippi: Eligibility and Coverage",
+    "slug": "mississippi"
+  },
+  {
+    "key": "montana-under-65",
+    "path": "/medicare-by-state/montana/medicare-under-65/",
+    "title": "Medicare Under 65 in Montana: Eligibility and Coverage",
+    "slug": "montana"
+  }
+]

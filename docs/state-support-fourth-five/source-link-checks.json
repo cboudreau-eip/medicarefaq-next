@@ -1,0 +1,161 @@
+{
+  "ok": true,
+  "checked": "2026-12-04T19:28:07.300Z",
+  "results": [
+    {
+      "url": "https://insurance.arkansas.gov/wp-content/uploads/2026/02/AR-SHIIP-Quick-Guide-to-Medicare-2025.pdf",
+      "status": 200,
+      "finalUrl": "https://insurance.arkansas.gov/wp-content/uploads/2026/02/AR-SHIIP-Quick-Guide-to-Medicare-2025.pdf"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/coordination/who-pays-first",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/coordination/who-pays-first"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/get-started-with-medicare/other-paths",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/get-started-with-medicare/other-paths"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/end-stage-renal-disease",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/end-stage-renal-disease"
+    },
+    {
+      "url": "https://insurance.arkansas.gov/consumer-assistance/medicare-resources/shiip/",
+      "status": 200,
+      "finalUrl": "https://insurance.arkansas.gov/consumer-assistance/medicare-resources/shiip/"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy"
+    },
+    {
+      "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+      "status": 200,
+      "finalUrl": "https://www.ssa.gov/medicare/part-d-extra-help"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/get-started-with-medicare/before-65",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/get-started-with-medicare/before-65"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/arkansas/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/arkansas/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/arkansas/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/arkansas/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/medicare-savings-programs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/medicare-savings-programs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/colorado/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/colorado/"
+    },
+    {
+      "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=9384",
+      "status": 200,
+      "finalUrl": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=9384"
+    },
+    {
+      "url": "https://www.cms.gov/about-cms/contact/directory/senior-health-insurance-assistance-program-ship/1562026",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/about-cms/contact/directory/senior-health-insurance-assistance-program-ship/1562026"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/colorado/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/colorado/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/maryland/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/maryland/"
+    },
+    {
+      "url": "https://aging.maryland.gov/programs-and-services/medicare-support/state-health-insurance-assistance-program",
+      "status": 200,
+      "finalUrl": "https://aging.maryland.gov/programs-and-services/medicare-support/state-health-insurance-assistance-program"
+    },
+    {
+      "url": "https://codeofarrules.arkansas.gov/Rules/Rule?chapterID=39&levelType=section&partID=1189&sectionID=43212&subChapterID=51&subPartID=6648&titleID=23",
+      "status": 200,
+      "finalUrl": "https://codeofarrules.arkansas.gov/Rules/Rule?chapterID=39&levelType=section&partID=1189&sectionID=43212&subChapterID=51&subPartID=6648&titleID=23"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/maryland/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/maryland/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/mississippi/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/mississippi/"
+    },
+    {
+      "url": "https://www.mid.ms.gov/wp-content/uploads/2024/07/2023MedicareSupplementGuide.pdf",
+      "status": 200,
+      "finalUrl": "https://www.mid.ms.gov/wp-content/uploads/2024/07/2023MedicareSupplementGuide.pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/mississippi/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/mississippi/"
+    },
+    {
+      "url": "https://insurance.maryland.gov/Consumer/Pages/medicare-supplement-faqs.aspx",
+      "status": 200,
+      "finalUrl": "https://insurance.maryland.gov/Consumer/Pages/medicare-supplement-faqs.aspx"
+    },
+    {
+      "url": "https://csimt.gov/your-insurance/medicare/",
+      "status": 200,
+      "finalUrl": "https://csimt.gov/your-insurance/medicare/"
+    },
+    {
+      "url": "https://insurance.maryland.gov/Consumer/Pages/med-sup-ind-policies.aspx",
+      "status": 200,
+      "finalUrl": "https://insurance.maryland.gov/Consumer/Pages/med-sup-ind-policies.aspx"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/montana/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/montana/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/montana/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/montana/"
+    },
+    {
+      "url": "https://www.bcbsmt.com/medicare/basics/how-medicare-works/medicare-supplement",
+      "status": 200,
+      "finalUrl": "https://www.bcbsmt.com/medicare/basics/how-medicare-works/medicare-supplement"
+    },
+    {
+      "url": "https://www.bcbsmt.com/medicare/shop-plans/medicare-supplement/eligibility-and-enrollment",
+      "status": 200,
+      "finalUrl": "https://www.bcbsmt.com/medicare/shop-plans/medicare-supplement/eligibility-and-enrollment"
+    },
+    {
+      "url": "https://www.mdhs.ms.gov/aging/finding-services-for-older-adults/",
+      "status": 200,
+      "finalUrl": "https://www.mdhs.ms.gov/aging/finding-services-for-older-adults/"
+    },
+    {
+      "url": "https://dphhs.mt.gov/SLTC/aging/SHIP",
+      "status": 200,
+      "finalUrl": "https://dphhs.mt.gov/SLTC/aging/SHIP"
+    }
+  ]
+}

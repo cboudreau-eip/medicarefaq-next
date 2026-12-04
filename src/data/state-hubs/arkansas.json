@@ -9,6 +9,11 @@
   "helpUrl": "https://humanservices.arkansas.gov/divisions-shared-services/county-operations/medicaid-quick-reference-chart/",
   "related": [
     {
+      "title": "Medicare Under 65 in Arkansas: Eligibility and Coverage",
+      "description": "Compare Medicare before 65 in Arkansas, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
+      "href": "/medicare-by-state/arkansas/medicare-under-65/"
+    },
+    {
       "title": "Arkansas Medicare Supplement",
       "description": "Explore state Medigap coverage and policy choices.",
       "href": "/medicare-supplement-plans/arkansas/"
@@ -123,6 +128,10 @@
       "level": 2,
       "text": "Arkansas Medigap rights and differences",
       "id": "state-protections"
+    },
+    {
+      "type": "paragraph",
+      "content": "Starting Medicare before 65? Read [Medicare Under 65 in Arkansas: Eligibility and Coverage](/medicare-by-state/arkansas/medicare-under-65/) for disability-related supplement access, application timing and coverage comparisons."
     },
     {
       "type": "table",

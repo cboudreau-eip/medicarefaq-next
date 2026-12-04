@@ -1,0 +1,324 @@
+{
+  "checked": "2026-12-04T19:28:04.726Z",
+  "maps": [
+    {
+      "url": "https://www.medicarefaq.com/sitemap.xml",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/pages/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/plans/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/faqs/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/blog/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/enrollment/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/original-medicare/",
+      "status": 200
+    }
+  ],
+  "total": 790,
+  "pages": [
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/montana/",
+      "status": 200,
+      "title": "Medicare in Montana: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Montana guide",
+        "Montana at a glance",
+        "How Medicare coverage fits together in Montana",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Montana Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Montana by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Montana",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Montana",
+        "Frequently asked questions",
+        "Is Montana Medigap limited to people age 65 and older?",
+        "Can I switch Montana supplements every birthday without underwriting?",
+        "Sources and review notes",
+        "Explore more Montana guides",
+        "Montana Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/arkansas/",
+      "status": 200,
+      "title": "Medicare in Arkansas: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Arkansas guide",
+        "Arkansas at a glance",
+        "How Medicare coverage fits together in Arkansas",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Arkansas Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Arkansas by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Arkansas",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Arkansas",
+        "Frequently asked questions",
+        "Is Medigap available before 65 in Arkansas?",
+        "Does an Arkansas Advantage plan automatically cover Memphis providers?",
+        "Sources and review notes",
+        "Explore more Arkansas guides",
+        "Arkansas Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/colorado/",
+      "status": 200,
+      "title": "Medicare in Colorado: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Colorado guide",
+        "Colorado at a glance",
+        "How Medicare coverage fits together in Colorado",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Colorado Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Colorado by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Colorado",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Colorado",
+        "Frequently asked questions",
+        "Can I buy Medigap before age 65 in Colorado?",
+        "Will a Colorado Advantage plan cover my specialist in Denver?",
+        "Sources and review notes",
+        "Explore more Colorado guides",
+        "Colorado Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/mississippi/",
+      "status": 200,
+      "title": "Medicare in Mississippi: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Mississippi guide",
+        "Mississippi at a glance",
+        "How Medicare coverage fits together in Mississippi",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Mississippi Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Mississippi by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Mississippi",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Mississippi",
+        "Frequently asked questions",
+        "Can a Mississippi resident with Medicare disability buy Medigap before 65?",
+        "Do savings automatically disqualify me from Mississippi Medicare cost-sharing help?",
+        "Sources and review notes",
+        "Explore more Mississippi guides",
+        "Mississippi Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/maryland/",
+      "status": 200,
+      "title": "Medicare in Maryland: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Maryland guide",
+        "Maryland at a glance",
+        "How Medicare coverage fits together in Maryland",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Maryland Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Maryland by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Maryland",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Maryland",
+        "Frequently asked questions",
+        "How long is Maryland’s Medigap birthday window?",
+        "Is Maryland’s birthday rule the same as Virginia’s?",
+        "Sources and review notes",
+        "Explore more Maryland guides",
+        "Maryland Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/arkansas/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Arkansas 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in Arkansas",
+        "Mutual of Omaha",
+        "Wellcare",
+        "MedMutual Protect",
+        "State Farm",
+        "Aetna",
+        "Medicare Supplement Prices in Arkansas",
+        "Plan G vs. Plan N in Arkansas",
+        "Arkansas Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Arkansas ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/colorado/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Colorado 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in Colorado",
+        "Mutual of Omaha",
+        "AARP / UnitedHealthcare",
+        "Cigna / HealthSpring",
+        "Humana",
+        "Wellabe",
+        "Medicare Supplement Prices in Colorado",
+        "Plan G vs. Plan N in Colorado",
+        "Colorado Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Colorado ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/maryland/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Maryland 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in Maryland",
+        "Mutual of Omaha",
+        "AARP / UnitedHealthcare",
+        "Humana",
+        "Physicians Life",
+        "Wellabe",
+        "Medicare Supplement Prices in Maryland",
+        "Plan G vs. Plan N in Maryland",
+        "Maryland Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Maryland ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/mississippi/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Mississippi 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in Mississippi",
+        "LifeShield National",
+        "MedMutual Protect",
+        "New Era",
+        "Blue Cross Blue Shield of Mississippi",
+        "Transamerica",
+        "Mississippi Medigap Premium Comparison",
+        "Plan G vs. Plan N in Mississippi",
+        "Mississippi Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Mississippi Has No Birthday Rule: Enroll Right During Your Open Enrollment Period"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/montana/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Montana 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Best Medicare Supplement Companies in Montana",
+        "WMI Mutual",
+        "Transamerica",
+        "Nassau",
+        "Mutual of Omaha",
+        "State Farm",
+        "Medicare Supplement Prices in Montana",
+        "Plan G vs. Plan N in Montana",
+        "Montana Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Montana ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/mississippi-medigap-plans/",
+      "status": 200,
+      "title": "Mississippi Medigap Plans 2026: Best Medicare Supplement Plans in MS | MedicareFAQ",
+      "headings": [
+        "Medigap in Mississippi",
+        "Mississippi Medigap Rules",
+        "Top Carriers in Mississippi",
+        "Most Popular Plans in Mississippi",
+        "Explore Medigap Plans in Nearby States",
+        "Compare Mississippi Medigap Rates"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/maryland-medigap-plans/",
+      "status": 200,
+      "title": "Maryland Medigap Plans 2026: Medicare Supplement Plans in MD | MedicareFAQ",
+      "headings": [
+        "Medigap in Maryland",
+        "Maryland Medigap Rules",
+        "Top Carriers in Maryland",
+        "Most Popular Plans in Maryland",
+        "Explore Medigap Plans in Nearby States",
+        "Compare Maryland Medigap Rates"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/blog/maryland-medicare-supplement-birthday-rule/",
+      "status": 200,
+      "title": "Maryland Birthday Rule: How it Helps You Change Medigap Plans | MedicareFAQ",
+      "headings": [
+        "What Is the Maryland Medicare Supplement Birthday Rule?",
+        "Key Takeaways",
+        "How Does the Birthday Rule Work?",
+        "Eligibility Requirements",
+        "How to Switch Plans Under Birthday Rule",
+        "Important Deadlines and Timeframes",
+        "Frequently Asked Questions",
+        "Related Articles",
+        "Have Medicare questions?",
+        "In This Article"
+      ]
+    }
+  ],
+  "proposedAbsent": true
+}
