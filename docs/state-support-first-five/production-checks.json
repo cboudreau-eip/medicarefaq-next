@@ -1,0 +1,181 @@
+{
+  "checked": "2026-12-04T16:35:16.966Z",
+  "base": "https://www.medicarefaq.com",
+  "ok": true,
+  "results": [
+    {
+      "key": "new-york-cost-help",
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-york/help-paying-medicare-costs/",
+      "words": 1216,
+      "ctaFraction": 0.161,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "pennsylvania-cost-help",
+      "url": "https://www.medicarefaq.com/medicare-by-state/pennsylvania/help-paying-medicare-costs/",
+      "words": 1140,
+      "ctaFraction": 0.17,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "new-jersey-cost-help",
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-jersey/help-paying-medicare-costs/",
+      "words": 1153,
+      "ctaFraction": 0.17,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "texas-under-65",
+      "url": "https://www.medicarefaq.com/medicare-by-state/texas/medicare-under-65/",
+      "words": 1085,
+      "ctaFraction": 0.188,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "florida-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/florida/",
+      "words": 1149,
+      "ctaFraction": 0.149,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/medicare-by-state/new-york/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/new-york/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/pennsylvania/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/pennsylvania/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-jersey/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/new-jersey/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/texas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/texas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/florida/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/florida/",
+      "status": 200
+    }
+  ],
+  "mspChecks": {
+    "http": true,
+    "updatedFigures": true,
+    "oldFiguresAbsent": true,
+    "qiExtraHelp": true,
+    "badges": true,
+    "cta": true,
+    "canonical": true,
+    "schema": true,
+    "description": true,
+    "indexable": true
+  },
+  "sitemap": true
+}

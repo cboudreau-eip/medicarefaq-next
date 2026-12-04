@@ -21,3 +21,5 @@ Sources:
 - [Extra Help applications](https://www.ssa.gov/medicare/part-d-extra-help)
 - [QMB billing protections](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program)
 - [Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan)
+
+Final review: added the full-Medicaid exclusion and actual Part D enrollment requirement from [EPIC eligibility](https://www.health.ny.gov/health_care/epic/eligibility). New York pages restrict automated HTTP access; current official indexed content was reviewed.
