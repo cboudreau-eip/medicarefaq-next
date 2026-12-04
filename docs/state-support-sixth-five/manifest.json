@@ -1,0 +1,32 @@
+[
+  {
+    "key": "nebraska-under-65",
+    "path": "/medicare-by-state/nebraska/medicare-under-65/",
+    "title": "Medicare Under 65 in Nebraska: Eligibility and Coverage",
+    "slug": "nebraska"
+  },
+  {
+    "key": "nevada-under-65",
+    "path": "/medicare-by-state/nevada/medicare-under-65/",
+    "title": "Medicare Under 65 in Nevada: Eligibility and Coverage",
+    "slug": "nevada"
+  },
+  {
+    "key": "new-hampshire-under-65",
+    "path": "/medicare-by-state/new-hampshire/medicare-under-65/",
+    "title": "Medicare Under 65 in New Hampshire: Eligibility and Coverage",
+    "slug": "new-hampshire"
+  },
+  {
+    "key": "oklahoma-under-65",
+    "path": "/medicare-by-state/oklahoma/medicare-under-65/",
+    "title": "Medicare Under 65 in Oklahoma: Eligibility and Coverage",
+    "slug": "oklahoma"
+  },
+  {
+    "key": "south-dakota-under-65",
+    "path": "/medicare-by-state/south-dakota/medicare-under-65/",
+    "title": "Medicare Under 65 in South Dakota: Eligibility and Coverage",
+    "slug": "south-dakota"
+  }
+]

@@ -1,0 +1,176 @@
+{
+  "ok": true,
+  "checked": "2026-12-04T19:57:20.859Z",
+  "results": [
+    {
+      "url": "https://doi.nebraska.gov/sites/default/files/doc/Supplement%20Fact%20Sheet%202026.pdf",
+      "status": 200,
+      "finalUrl": "https://doi.nebraska.gov/sites/default/files/doc/Supplement%20Fact%20Sheet%202026.pdf"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/get-started-with-medicare/before-65",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/get-started-with-medicare/before-65"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/get-started-with-medicare/other-paths",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/get-started-with-medicare/other-paths"
+    },
+    {
+      "url": "https://doi.nebraska.gov/medicare-supplement-coverage-expands-people-under-65-2025",
+      "status": 200,
+      "finalUrl": "https://doi.nebraska.gov/medicare-supplement-coverage-expands-people-under-65-2025"
+    },
+    {
+      "url": "https://doi.nebraska.gov/sites/default/files/doc/Medicare%20for%20People%20Under%2065%20-%202025%20edit%20medsup.pdf",
+      "status": 200,
+      "finalUrl": "https://doi.nebraska.gov/sites/default/files/doc/Medicare%20for%20People%20Under%2065%20-%202025%20edit%20medsup.pdf"
+    },
+    {
+      "url": "https://doi.nebraska.gov/consumer/nebraska-ship-smp",
+      "status": 200,
+      "finalUrl": "https://doi.nebraska.gov/consumer/nebraska-ship-smp"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/end-stage-renal-disease",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/end-stage-renal-disease"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/coordination/who-pays-first",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/coordination/who-pays-first"
+    },
+    {
+      "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+      "status": 200,
+      "finalUrl": "https://www.ssa.gov/medicare/part-d-extra-help"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/nebraska/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/nebraska/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/medicare-savings-programs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/medicare-savings-programs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/nebraska/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/nebraska/"
+    },
+    {
+      "url": "https://www.leg.state.nv.us/nrs/NRS-687B.html#NRS687BSec351",
+      "status": 200,
+      "finalUrl": "https://www.leg.state.nv.us/nrs/NRS-687B.html"
+    },
+    {
+      "url": "https://doi.nv.gov/uploadedFiles/doinvgov/Content/News_Notices/Bulletins/25-002.pdf",
+      "status": 200,
+      "finalUrl": "https://doi.nv.gov/uploadedFiles/doinvgov/Content/News_Notices/Bulletins/25-002.pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/nevada/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/nevada/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/nevada/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/nevada/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/new-hampshire/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/new-hampshire/"
+    },
+    {
+      "url": "https://gc.nh.gov/rules/state_agencies/ins1900.html",
+      "status": 200,
+      "finalUrl": "https://gc.nh.gov/rules/state_agencies/ins1900.html"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-hampshire/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/new-hampshire/"
+    },
+    {
+      "url": "https://www.shiphelp.org/ships/new-hampshire/",
+      "status": 200,
+      "finalUrl": "https://www.shiphelp.org/ships/new-hampshire/"
+    },
+    {
+      "url": "https://www.oid.ok.gov/consumers/information-for-seniors/senior-health-insurance-counseling-program-ship/supplemental-insurance/",
+      "status": 200,
+      "finalUrl": "https://www.oid.ok.gov/consumers/information-for-seniors/senior-health-insurance-counseling-program-ship/supplemental-insurance/"
+    },
+    {
+      "url": "https://www.nevadacareconnection.org/medicare-assistance-program-map/",
+      "status": 200,
+      "finalUrl": "https://www.nevadacareconnection.org/medicare-assistance-program-map/"
+    },
+    {
+      "url": "https://www.oid.ok.gov/medicare-supplement-open-enrollment-faqs/",
+      "status": 200,
+      "finalUrl": "https://www.oid.ok.gov/medicare-supplement-open-enrollment-faqs/"
+    },
+    {
+      "url": "https://doi.nv.gov/Consumers/Medicare-Supplement/",
+      "status": 200,
+      "finalUrl": "https://doi.nv.gov/Consumers/Medicare-Supplement/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/oklahoma/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/oklahoma/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/oklahoma/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/oklahoma/"
+    },
+    {
+      "url": "https://www.oid.ok.gov/consumers/information-for-seniors/",
+      "status": 200,
+      "finalUrl": "https://www.oid.ok.gov/consumers/information-for-seniors/"
+    },
+    {
+      "url": "https://www.shiphelp.org/ships/south-dakota/",
+      "status": 200,
+      "finalUrl": "https://www.shiphelp.org/ships/south-dakota/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/south-dakota/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/south-dakota/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/south-dakota/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/south-dakota/"
+    },
+    {
+      "url": "https://dlr.sd.gov/insurance/company_listings/medicare_supplement.aspx",
+      "status": 200,
+      "finalUrl": "https://dlr.sd.gov/insurance/company_listings/medicare_supplement.aspx"
+    },
+    {
+      "url": "https://dlr.sd.gov/insurance/medicare_supplement_policies.aspx",
+      "status": 200,
+      "finalUrl": "https://dlr.sd.gov/insurance/medicare_supplement_policies.aspx"
+    },
+    {
+      "url": "https://www.oid.ok.gov/special-notice-2024-01/",
+      "status": 200,
+      "finalUrl": "https://www.oid.ok.gov/special-notice-2024-01/"
+    }
+  ]
+}

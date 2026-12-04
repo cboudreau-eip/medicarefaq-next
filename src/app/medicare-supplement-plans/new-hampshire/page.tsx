@@ -47,6 +47,7 @@ export default function Page() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
       <PageContent />
+    <p className="container my-6">Starting Medicare before 65? Read our <a className="text-[#0066cc] underline" href="/medicare-by-state/new-hampshire/medicare-under-65/">New Hampshire Medicare under 65 guide</a> for disability enrollment and coverage comparisons.</p>
     <StateHubBacklink slug="new-hampshire" name="New Hampshire" />
     </SiteLayout>
   );

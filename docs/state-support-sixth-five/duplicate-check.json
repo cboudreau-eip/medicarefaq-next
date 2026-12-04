@@ -1,0 +1,339 @@
+{
+  "checked": "2026-12-04T19:54:42.350Z",
+  "maps": [
+    {
+      "url": "https://www.medicarefaq.com/sitemap.xml",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/pages/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/plans/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/faqs/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/blog/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/enrollment/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/original-medicare/",
+      "status": 200
+    }
+  ],
+  "total": 800,
+  "pages": [
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/south-dakota/",
+      "status": 200,
+      "title": "Medicare in South Dakota: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this South Dakota guide",
+        "South Dakota at a glance",
+        "How Medicare coverage fits together in South Dakota",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "South Dakota Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in South Dakota by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in South Dakota",
+        "Enrollment and changing coverage",
+        "Local Medicare help in South Dakota",
+        "Frequently asked questions",
+        "Does South Dakota require Medigap access before age 65?",
+        "Can SHIINE help with an application for Medicare cost assistance?",
+        "Sources and review notes",
+        "Explore more South Dakota guides",
+        "South Dakota Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-hampshire/",
+      "status": 200,
+      "title": "Medicare in New Hampshire: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this New Hampshire guide",
+        "New Hampshire at a glance",
+        "How Medicare coverage fits together in New Hampshire",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "New Hampshire Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in New Hampshire by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in New Hampshire",
+        "Enrollment and changing coverage",
+        "Local Medicare help in New Hampshire",
+        "Frequently asked questions",
+        "Does New Hampshire protect initial Medigap applications before 65?",
+        "Can a New Hampshire Advantage plan cover my Boston specialist?",
+        "Sources and review notes",
+        "Explore more New Hampshire guides",
+        "New Hampshire Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/nebraska/",
+      "status": 200,
+      "title": "Medicare in Nebraska: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Nebraska guide",
+        "Nebraska at a glance",
+        "How Medicare coverage fits together in Nebraska",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Nebraska Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Nebraska by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Nebraska",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Nebraska",
+        "Frequently asked questions",
+        "Did Nebraska change under-65 Medigap access?",
+        "Does an issue-age Medigap policy keep the premium fixed?",
+        "Sources and review notes",
+        "Explore more Nebraska guides",
+        "Nebraska Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/nevada/",
+      "status": 200,
+      "title": "Medicare in Nevada: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Nevada guide",
+        "Nevada at a glance",
+        "How Medicare coverage fits together in Nevada",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Nevada Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Nevada by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Nevada",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Nevada",
+        "Frequently asked questions",
+        "Does Nevada’s Medigap birthday window begin on my birthday?",
+        "Does Nevada’s birthday rule let me move from Medicare Advantage to Medigap?",
+        "Sources and review notes",
+        "Explore more Nevada guides",
+        "Nevada Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/oklahoma/",
+      "status": 200,
+      "title": "Medicare in Oklahoma: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Oklahoma guide",
+        "Oklahoma at a glance",
+        "How Medicare coverage fits together in Oklahoma",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Oklahoma Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Oklahoma by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Oklahoma",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Oklahoma",
+        "Frequently asked questions",
+        "Does Oklahoma’s birthday protection let me increase Medigap benefits?",
+        "Who offers free Medicare counseling in Oklahoma?",
+        "Sources and review notes",
+        "Explore more Oklahoma guides",
+        "Oklahoma Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/nebraska/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Nebraska 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Best Medicare Supplement Companies in Nebraska",
+        "MedMutual Protect",
+        "USAA",
+        "Transamerica",
+        "Globe Life",
+        "Philadelphia American",
+        "Medicare Supplement Prices in Nebraska",
+        "Plan G vs. Plan N in Nebraska",
+        "Nebraska Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Nebraska ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/nevada/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Nevada 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Best Medicare Supplement Companies in Nevada",
+        "LifeShield National",
+        "USAA",
+        "State Farm",
+        "Transamerica",
+        "Aetna",
+        "Medicare Supplement Prices in Nevada",
+        "Plan G vs. Plan N in Nevada",
+        "Nevada Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Nevada ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/new-hampshire/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in New Hampshire 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in New Hampshire",
+        "Anthem Blue Cross Blue Shield",
+        "State Farm",
+        "First Health Life and Health",
+        "Mutual of Omaha",
+        "Transamerica",
+        "Medicare Supplement Prices in New Hampshire",
+        "Plan G vs. Plan N in New Hampshire",
+        "New Hampshire Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your New Hampshire ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/oklahoma/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Oklahoma 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Compare the Best Medicare Supplement Plans in Oklahoma",
+        "MedMutual Protect",
+        "Farm Bureau Insurance",
+        "Transamerica",
+        "State Farm",
+        "United American",
+        "Medicare Supplement Prices in Oklahoma",
+        "Plan G vs. Plan N in Oklahoma",
+        "Oklahoma Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Oklahoma ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/south-dakota/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in South Dakota 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Best Medicare Supplement Companies in South Dakota",
+        "Explore Your Medicare Supplement Options",
+        "LifeShield National",
+        "MedMutual Protect",
+        "Farm Bureau Insurance",
+        "Transamerica",
+        "Avera Health Plans",
+        "South Dakota Medigap Premium Comparison",
+        "Plan G vs. Plan N in South Dakota",
+        "South Dakota Medigap Rules and Regulations",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your South Dakota ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/oklahoma-medigap-plans/",
+      "status": 200,
+      "title": "Oklahoma Medigap Plans 2026: Best Medicare Supplement Plans in OK | MedicareFAQ",
+      "headings": [
+        "Medigap in Oklahoma",
+        "Oklahoma Medigap Rules",
+        "Top Carriers in Oklahoma",
+        "Most Popular Plans in Oklahoma",
+        "Explore Medigap Plans in Nearby States",
+        "Compare Oklahoma Medigap Rates"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/nebraska-medigap-plans/",
+      "status": 200,
+      "title": "Nebraska Medigap Plans 2026: Medicare Supplement Plans in NE | MedicareFAQ",
+      "headings": [
+        "Medigap in Nebraska",
+        "Nebraska Medigap Rules",
+        "Top Carriers in Nebraska",
+        "Most Popular Plans in Nebraska",
+        "Explore Medigap Plans in Nearby States",
+        "Compare Nebraska Medigap Rates"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/blog/oklahoma-birthday-rule/",
+      "status": 200,
+      "title": "Oklahoma Birthday Rule: How it Helps You Change Medigap Plans | MedicareFAQ",
+      "headings": [
+        "Oklahoma Birthday Rule: How it Helps You Change Medigap Plans",
+        "Key Takeaways",
+        "What is the Birthday Rule?",
+        "Oklahoma Medigap Rights",
+        "How to Use the Birthday Rule",
+        "Switching Medigap Plans in Oklahoma",
+        "Important Deadlines and Dates",
+        "Frequently Asked Questions",
+        "Related Articles",
+        "Have Medicare questions?",
+        "In This Article"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/blog/nevada-birthday-rule/",
+      "status": 200,
+      "title": "Nevada Birthday Rule: How it Helps You Change Medigap Plans | MedicareFAQ",
+      "headings": [
+        "What Is the Nevada Birthday Rule?",
+        "Key Takeaways",
+        "Why Should I Utilize the Nevada Birthday Rule?",
+        "How Do I Find a Medigap Plan in Nevada?",
+        "Frequently Asked Questions",
+        "Related Articles",
+        "Have Medicare questions?",
+        "In This Article"
+      ]
+    }
+  ],
+  "proposedAbsent": true
+}

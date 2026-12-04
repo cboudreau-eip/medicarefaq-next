@@ -3,6 +3,11 @@
   "slug": "nebraska",
   "related": [
     {
+      "title": "Medicare Under 65 in Nebraska: Eligibility and Coverage",
+      "description": "Compare Medicare before 65 in Nebraska, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
+      "href": "/medicare-by-state/nebraska/medicare-under-65/"
+    },
+    {
       "title": "Nebraska Medicare Supplement",
       "description": "Explore state Medigap coverage and policy choices.",
       "href": "/medicare-supplement-plans/nebraska/"
@@ -123,6 +128,10 @@
       "level": 2,
       "text": "Nebraska Medigap rights and differences",
       "id": "state-protections"
+    },
+    {
+      "type": "paragraph",
+      "content": "Starting Medicare before 65? Read [Medicare Under 65 in Nebraska: Eligibility and Coverage](/medicare-by-state/nebraska/medicare-under-65/) for disability-related supplement access, application timing and coverage comparisons."
     },
     {
       "type": "table",

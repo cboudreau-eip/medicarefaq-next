@@ -46,6 +46,7 @@ export default function SouthDakotaPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
       <SouthDakotaPageContent />
+    <p className="container my-6">Starting Medicare before 65? Read our <a className="text-[#0066cc] underline" href="/medicare-by-state/south-dakota/medicare-under-65/">South Dakota Medicare under 65 guide</a> for disability enrollment and coverage comparisons.</p>
     <StateHubBacklink slug="south-dakota" name="South Dakota" />
     </SiteLayout>
   );

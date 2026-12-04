@@ -9,6 +9,11 @@
   "helpUrl": "https://dss.sd.gov/formsandpubs/docs/MEDELGBLTY/MedicareSavingsProgramBrochureEntire.pdf",
   "related": [
     {
+      "title": "Medicare Under 65 in South Dakota: Eligibility and Coverage",
+      "description": "Compare Medicare before 65 in South Dakota, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
+      "href": "/medicare-by-state/south-dakota/medicare-under-65/"
+    },
+    {
       "title": "South Dakota Medicare Supplement",
       "description": "Explore state Medigap coverage and policy choices.",
       "href": "/medicare-supplement-plans/south-dakota/"
@@ -123,6 +128,10 @@
       "level": 2,
       "text": "South Dakota Medigap rights and differences",
       "id": "state-protections"
+    },
+    {
+      "type": "paragraph",
+      "content": "Starting Medicare before 65? Read [Medicare Under 65 in South Dakota: Eligibility and Coverage](/medicare-by-state/south-dakota/medicare-under-65/) for disability-related supplement access, application timing and coverage comparisons."
     },
     {
       "type": "table",

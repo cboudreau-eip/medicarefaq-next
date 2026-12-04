@@ -5,6 +5,11 @@ import { FAQ_CATEGORIES } from "@/lib/faq-categories";
 const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://www.medicarefaq.com";
 
 const pages = [
+    { url: `${BASE_URL}/medicare-by-state/nebraska/medicare-under-65/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-04" },
+    { url: `${BASE_URL}/medicare-by-state/nevada/medicare-under-65/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-04" },
+    { url: `${BASE_URL}/medicare-by-state/new-hampshire/medicare-under-65/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-04" },
+    { url: `${BASE_URL}/medicare-by-state/oklahoma/medicare-under-65/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-04" },
+    { url: `${BASE_URL}/medicare-by-state/south-dakota/medicare-under-65/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-04" },
     { url: `${BASE_URL}/medicare-by-state/alabama/help-paying-medicare-costs/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-04" },
     { url: `${BASE_URL}/medicare-by-state/iowa/help-paying-medicare-costs/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-04" },
     { url: `${BASE_URL}/medicare-by-state/kansas/help-paying-medicare-costs/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-04" },

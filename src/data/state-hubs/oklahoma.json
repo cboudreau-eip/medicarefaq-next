@@ -3,6 +3,11 @@
   "slug": "oklahoma",
   "related": [
     {
+      "title": "Medicare Under 65 in Oklahoma: Eligibility and Coverage",
+      "description": "Compare Medicare before 65 in Oklahoma, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
+      "href": "/medicare-by-state/oklahoma/medicare-under-65/"
+    },
+    {
       "title": "Oklahoma Medicare Supplement",
       "description": "Explore Medigap coverage and policy choices.",
       "href": "/medicare-supplement-plans/oklahoma/"
@@ -124,6 +129,10 @@
       "level": 2,
       "text": "Oklahoma Medigap rights and differences",
       "id": "state-protections"
+    },
+    {
+      "type": "paragraph",
+      "content": "Starting Medicare before 65? Read [Medicare Under 65 in Oklahoma: Eligibility and Coverage](/medicare-by-state/oklahoma/medicare-under-65/) for disability-related supplement access, application timing and coverage comparisons."
     },
     {
       "type": "table",
