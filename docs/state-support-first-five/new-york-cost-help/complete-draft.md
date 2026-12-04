@@ -35,6 +35,8 @@ These figures already include the $20 disregard; do not add it again. QMB can pa
 
 EPIC is New York prescription assistance for eligible residents age 65 or older who are enrolled in or eligible for Part D. It supplements drug coverage and is not a replacement Part D policy. The [2026 EPIC program schedule](https://www.health.ny.gov/health_care/epic/member_info/program_highlights_2026.htm) sets the following annual income bands.
 
+EPIC eligibility also requires that you are not receiving full Medicaid benefits. Its income assessment uses the previous year, and you must actually have Part D to receive EPIC benefits. See the [official EPIC eligibility rules](https://www.health.ny.gov/health_care/epic/eligibility).
+
 | EPIC option | Single annual income | Married annual income | How it works |
 | --- | --- | --- | --- |
 | Fee Plan | Up to $20,000 | Up to $26,000 | Annual fee based on income; covered-drug copays apply |
@@ -95,6 +97,7 @@ Sources checked December 4, 2026. Eligibility and plan details can change. Confi
 - [Extra Help applications](https://www.ssa.gov/medicare/part-d-extra-help)
 - [QMB billing protections](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program)
 - [Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan)
+- [EPIC eligibility](https://www.health.ny.gov/health_care/epic/eligibility)
 
 ## Frequently asked questions
 

@@ -101,6 +101,10 @@
       "content": "EPIC is New York prescription assistance for eligible residents age 65 or older who are enrolled in or eligible for Part D. It supplements drug coverage and is not a replacement Part D policy. The [2026 EPIC program schedule](https://www.health.ny.gov/health_care/epic/member_info/program_highlights_2026.htm) sets the following annual income bands."
     },
     {
+      "type": "paragraph",
+      "content": "EPIC eligibility also requires that you are not receiving full Medicaid benefits. Its income assessment uses the previous year, and you must actually have Part D to receive EPIC benefits. See the [official EPIC eligibility rules](https://www.health.ny.gov/health_care/epic/eligibility)."
+    },
+    {
       "type": "table",
       "headers": [
         "EPIC option",
@@ -258,7 +262,8 @@
         "[Federal MSPs](https://www.medicare.gov/basics/costs/help/medicare-savings-programs)",
         "[Extra Help applications](https://www.ssa.gov/medicare/part-d-extra-help)",
         "[QMB billing protections](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program)",
-        "[Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan)"
+        "[Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan)",
+        "[EPIC eligibility](https://www.health.ny.gov/health_care/epic/eligibility)"
       ],
       "ordered": false
     }
@@ -313,6 +318,10 @@
     [
       "Prescription Payment Plan",
       "https://www.medicare.gov/prescription-payment-plan"
+    ],
+    [
+      "EPIC eligibility",
+      "https://www.health.ny.gov/health_care/epic/eligibility"
     ]
   ]
 }
