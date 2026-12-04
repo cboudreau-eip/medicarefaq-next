@@ -1,0 +1,155 @@
+{
+  "checked": "2026-12-04T13:23:00.558Z",
+  "results": [
+    {
+      "url": "https://www.cms.gov/about-cms/contact/directory/senior-health-insurance-assistance-program-ship/1562026",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/about-cms/contact/directory/senior-health-insurance-assistance-program-ship/1562026"
+    },
+    {
+      "url": "https://www.douglasco.gov/human-services/assistance/medical-assistance/medicare-savings-program/",
+      "status": 200,
+      "finalUrl": "https://www.douglasco.gov/human-services/assistance/medical-assistance/medicare-savings-program/"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
+    },
+    {
+      "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=9384",
+      "status": 200,
+      "finalUrl": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=9384"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+    },
+    {
+      "url": "https://www.statefarm.com/insurance/health/medicare-supplemental-colorado",
+      "status": 200,
+      "finalUrl": "https://www.statefarm.com/insurance/health/medicare-supplemental-colorado"
+    },
+    {
+      "url": "https://www.humana.com/medicare/medicare-supplement-plans/plan-g",
+      "status": 200,
+      "finalUrl": "https://www.humana.com/medicare/medicare-supplement-plans/plan-g"
+    },
+    {
+      "url": "https://www.medicare.gov/plan-compare/",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/plan-compare/"
+    },
+    {
+      "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+      "status": 200,
+      "finalUrl": "https://www.ssa.gov/medicare/part-d-extra-help"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/when",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/when"
+    },
+    {
+      "url": "https://www.in.gov/ship/",
+      "status": 200,
+      "finalUrl": "https://www.in.gov/ship/"
+    },
+    {
+      "url": "https://www.in.gov/ship/help-paying-for-your-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.in.gov/ship/help-paying-for-your-medicare-costs/"
+    },
+    {
+      "url": "https://www.in.gov/ship/files/SEA215_release1.pdf",
+      "status": 200,
+      "finalUrl": "https://www.in.gov/ship/files/SEA215_release1.pdf"
+    },
+    {
+      "url": "https://secure.in.gov/ship/files/AskSHIP%207-26.pdf",
+      "status": 200,
+      "finalUrl": "https://secure.in.gov/ship/files/AskSHIP%207-26.pdf"
+    },
+    {
+      "url": "https://www.statefarm.com/insurance/health/medicare-supplemental-indiana",
+      "status": 200,
+      "finalUrl": "https://www.statefarm.com/insurance/health/medicare-supplemental-indiana"
+    },
+    {
+      "url": "https://shiip.iowa.gov/",
+      "status": 200,
+      "finalUrl": "https://shiip.iowa.gov/"
+    },
+    {
+      "url": "https://shiip.iowa.gov/medicare-savings-programs",
+      "status": 200,
+      "finalUrl": "https://shiip.iowa.gov/medicare-savings-programs"
+    },
+    {
+      "url": "https://shiip.iowa.gov/media/76/download",
+      "status": 200,
+      "finalUrl": "https://shiip.iowa.gov/media/76/download"
+    },
+    {
+      "url": "https://www.kdads.ks.gov/services-programs/aging/medicare-programs/senior-health-insurance-counseling-for-kansas-shick",
+      "status": 200,
+      "finalUrl": "https://www.kdads.ks.gov/services-programs/aging/medicare-programs/senior-health-insurance-counseling-for-kansas-shick"
+    },
+    {
+      "url": "https://www.kancare.ks.gov/apply-now",
+      "status": 200,
+      "finalUrl": "https://www.kancare.ks.gov/apply-now"
+    },
+    {
+      "url": "https://www.kdads.ks.gov/services-programs/aging/medicare-programs/senior-health-insurance-counseling-for-kansas-shick/disability-and-medicare",
+      "status": 200,
+      "finalUrl": "https://www.kdads.ks.gov/services-programs/aging/medicare-programs/senior-health-insurance-counseling-for-kansas-shick/disability-and-medicare"
+    },
+    {
+      "url": "https://kslegislature.gov/b2025_26/laws///040_000_0000_chapter/040_022_0000_article/040_022_0021_section/040_022_0021_k/",
+      "status": 403,
+      "finalUrl": "https://kslegislature.gov/b2025_26/laws///040_000_0000_chapter/040_022_0000_article/040_022_0021_section/040_022_0021_k/"
+    },
+    {
+      "url": "https://insurance.ks.gov/documents/department/publications/medicare-supplement-ins-shoppers-guide.pdf",
+      "status": 200,
+      "finalUrl": "https://insurance.ks.gov/documents/department/publications/medicare-supplement-ins-shoppers-guide.pdf"
+    },
+    {
+      "url": "https://www.bcbsks.com/medicare/medicare-supplement",
+      "status": 200,
+      "finalUrl": "https://www.bcbsks.com/medicare/medicare-supplement"
+    },
+    {
+      "url": "https://www.bcbsks.com/medicare/faqs/supplements",
+      "status": 200,
+      "finalUrl": "https://www.bcbsks.com/medicare/faqs/supplements"
+    },
+    {
+      "url": "https://aging.sc.gov/programs-initiatives/medicare-and-medicare-fraud",
+      "status": 200,
+      "finalUrl": "https://aging.sc.gov/programs-initiatives/medicare-and-medicare-fraud"
+    },
+    {
+      "url": "https://aging.sc.gov/",
+      "status": 200,
+      "finalUrl": "https://aging.sc.gov/"
+    },
+    {
+      "url": "https://doi.sc.gov/DocumentCenter/View/14582/2026-Medicare-Supplement-Shoppers-Guide",
+      "status": 200,
+      "finalUrl": "https://doi.sc.gov/DocumentCenter/View/14582/2026-Medicare-Supplement-Shoppers-Guide"
+    },
+    {
+      "url": "https://www.statefarm.com/insurance/health/medicare-supplemental-south-carolina",
+      "status": 200,
+      "finalUrl": "https://www.statefarm.com/insurance/health/medicare-supplemental-south-carolina"
+    }
+  ]
+}

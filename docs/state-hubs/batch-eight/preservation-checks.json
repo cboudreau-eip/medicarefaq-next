@@ -1,0 +1,34 @@
+{
+  "reports": [
+    {
+      "slug": "colorado",
+      "onlyBacklinkChangedInRoute": true,
+      "ctaHooksPreserved": true
+    },
+    {
+      "slug": "indiana",
+      "onlyBacklinkChangedInRoute": true,
+      "ctaHooksPreserved": true
+    },
+    {
+      "slug": "iowa",
+      "onlyBacklinkChangedInRoute": true,
+      "ctaHooksPreserved": true
+    },
+    {
+      "slug": "kansas",
+      "onlyBacklinkChangedInRoute": true,
+      "ctaHooksPreserved": true
+    },
+    {
+      "slug": "south-carolina",
+      "onlyBacklinkChangedInRoute": true,
+      "ctaHooksPreserved": true
+    }
+  ],
+  "unchanged": [
+    "src/components/SiteLayout.tsx",
+    "src/lib/blog-articles-data.ts",
+    "src/middleware.ts"
+  ]
+}

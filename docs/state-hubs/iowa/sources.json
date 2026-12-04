@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://shiip.iowa.gov/",
+    "checked": "2026-12-04",
+    "role": "State rule, local assistance or carrier evidence"
+  },
+  {
+    "url": "https://shiip.iowa.gov/medicare-savings-programs",
+    "checked": "2026-12-04",
+    "role": "State rule, local assistance or carrier evidence"
+  },
+  {
+    "url": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage",
+    "checked": "2026-12-04",
+    "role": "Federal coverage/enrollment reference"
+  },
+  {
+    "url": "https://shiip.iowa.gov/media/76/download",
+    "checked": "2026-12-04",
+    "role": "State rule, local assistance or carrier evidence"
+  },
+  {
+    "url": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits",
+    "checked": "2026-12-04",
+    "role": "Federal coverage/enrollment reference"
+  },
+  {
+    "url": "https://www.medicare.gov/plan-compare/",
+    "checked": "2026-12-04",
+    "role": "Federal coverage/enrollment reference"
+  },
+  {
+    "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+    "checked": "2026-12-04",
+    "role": "Federal assistance application"
+  },
+  {
+    "url": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan",
+    "checked": "2026-12-04",
+    "role": "Federal coverage/enrollment reference"
+  },
+  {
+    "url": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/when",
+    "checked": "2026-12-04",
+    "role": "Federal coverage/enrollment reference"
+  }
+]

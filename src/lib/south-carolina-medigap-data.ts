@@ -161,7 +161,7 @@ export const STATE_RULES = [
   {
     title: "No Birthday Rule in South Carolina",
     description:
-      "South Carolina does not have a birthday rule. Once your 6-month Open Enrollment Period ends, you will face health underwriting if you try to change Medigap plans or carriers. Compare all options carefully before enrolling.",
+      "South Carolina does not have a birthday rule. Once your 6-month Open Enrollment Period ends, you may face health underwriting unless another guaranteed-issue right applies when you try to change Medigap plans or carriers. Compare all options carefully before enrolling.",
   },
   {
     title: "Open Enrollment Period: 6 Months Starting at 65",
@@ -174,9 +174,9 @@ export const STATE_RULES = [
       "Most South Carolina carriers use attained-age pricing, which means your premium increases as you get older. Transamerica uses issue-age pricing, which locks in your rate at enrollment. Farm Bureau uses attained-age pricing but starts with the lowest premiums in the state.",
   },
   {
-    title: "Under-65 Coverage Not Required",
+    title: "Under-65 Pool Coverage",
     description:
-      "South Carolina does not require carriers to offer Medigap to Medicare beneficiaries under age 65. If you have Medicare due to disability, you may have limited options until you turn 65.",
+      "South Carolina’s 2026 DOI guide identifies the South Carolina Health Insurance Pool (SCHIP) as the guaranteed-issue Medigap route for people under 65 on Medicare due to disability. SCHIP is a state program administered by BlueCross BlueShield of South Carolina, not its commercial policy. Ask SHIP about eligibility, current premiums and the Medigap open enrollment opportunity at 65.",
   },
   {
     title: "Excess Charges Allowed",
@@ -232,7 +232,7 @@ export const FAQS = [
   {
     question: "Does South Carolina have a birthday rule for Medigap?",
     answer:
-      "No. South Carolina does not have a birthday rule. Once your 6-month Open Enrollment Period ends, you will face health underwriting if you try to change Medigap plans or carriers. Your initial enrollment decision is the most important one you will make.",
+      "No. South Carolina does not have a birthday rule. Once your 6-month Open Enrollment Period ends, you may face health underwriting unless another guaranteed-issue right applies when you try to change Medigap plans or carriers. Your initial enrollment decision is the most important one you will make.",
   },
   {
     question: "How much does Medicare Supplement insurance cost in South Carolina?",
@@ -252,7 +252,7 @@ export const FAQS = [
   {
     question: "Can I get Medicare Supplement insurance if I am under 65 in South Carolina?",
     answer:
-      "South Carolina does not require carriers to offer Medigap to Medicare beneficiaries under age 65. If you have Medicare due to disability, you may have limited options. Once you turn 65, you are guaranteed the right to enroll in any Medigap plan during your 6-month Open Enrollment Period.",
+      "South Carolina’s 2026 DOI guide identifies the South Carolina Health Insurance Pool (SCHIP) as the guaranteed-issue Medigap route for people under 65 on Medicare due to disability. SCHIP is a state program administered by BlueCross BlueShield of South Carolina, not its commercial policy. Ask SHIP about eligibility, current premiums and the Medigap open enrollment opportunity at 65.",
   },
   {
     question: "What is the difference between Plan G and Plan N in South Carolina?",

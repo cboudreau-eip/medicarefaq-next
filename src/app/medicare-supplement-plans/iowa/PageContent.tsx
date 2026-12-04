@@ -3,7 +3,7 @@
 /**
  * Iowa Medicare Supplement Comparison Page
  * Route: /medicare-supplement-plans/iowa/
- * Key differentiators: No birthday rule (pending legislation SF 71),
+ * Key differentiators: Eligibility-based Medigap enrollment rights,
  *                      MedMutual Protect lowest Plan G at $128/mo and Plan N at $92/mo,
  *                      State Farm A++ with local agents,
  *                      Transamerica issue-age pricing with all 10 plan types,
@@ -236,7 +236,7 @@ export default function IowaPageContent() {
               Updated May 2026
             </span>
             <span className="text-xs font-bold px-3 py-1 rounded-full border bg-amber-100 text-amber-800 border-amber-200">
-              No Birthday Rule (Legislation Pending)
+              Check Enrollment Rights
             </span>
           </div>
 
@@ -322,15 +322,10 @@ export default function IowaPageContent() {
             </div>
             <div>
               <p className="font-bold text-amber-900 text-base mb-1">
-                Iowa Does Not Currently Have a Birthday Rule
+                Check Your Medigap Switching Rights
               </p>
               <p className="text-sm text-amber-800">
-                A birthday rule bill (SF 71) was introduced in Iowa in January 2025 to create a
-                30-day annual switching window starting January 1, 2026. As of early 2026, the
-                bill had not been signed into law. Until a birthday rule is enacted, your
-                six-month Open Enrollment Period when you turn 65 is the most important time to
-                choose your Medigap plan. Contact Iowa SHIIP at (800) 351-4664 for the latest
-                status on the legislation.
+                Iowa’s current SHIIP guide distinguishes open enrollment and event-based guaranteed-issue rights from medically underwritten applications. Confirm your eligibility, policy letters and deadline before switching; an application at any time does not mean guaranteed acceptance. Call SHIIP at 1-800-351-4664.
               </p>
             </div>
           </div>

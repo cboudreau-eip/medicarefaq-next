@@ -1,3 +1,4 @@
+import StateHubBacklink from "@/components/StateHubBacklink";
 import type { Metadata } from "next";
 import SiteLayout from "@/components/SiteLayout";
 import SouthCarolinaPageContent from "./PageContent";
@@ -45,6 +46,7 @@ export default function SouthCarolinaPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
       <SouthCarolinaPageContent />
+    <StateHubBacklink slug="south-carolina" name="South Carolina" />
     </SiteLayout>
   );
 }

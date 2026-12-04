@@ -154,17 +154,17 @@ export const STATE_RULES = [
   {
     title: "No Birthday Rule in Kansas",
     description:
-      "Kansas does not have a birthday rule. After your initial Open Enrollment Period, you can apply to switch Medigap plans at any time, but carriers can deny coverage or charge higher premiums based on your health. Your initial enrollment window is the most important time to choose your plan.",
+      "Kansas does not have a birthday rule. After your initial Open Enrollment Period, you can apply to switch Medigap plans at any time, but carriers may underwrite unless a guaranteed-issue right applies. Your initial enrollment window is the most important time to choose your plan.",
   },
   {
     title: "Open Enrollment Period Is Your Best Window",
     description:
-      "Your six-month Open Enrollment Period starts when you turn 65 and enroll in Medicare Part B. During this window, carriers must accept you regardless of health conditions and cannot charge higher premiums for pre-existing conditions.",
+      "Kansas law protects qualifying disability-based Medigap applications during the six months tied to Part B enrollment. Insurers must offer the policy types available to age-eligible beneficiaries, with premiums limited to the insurer’s age-65 premium for the plan. A second open enrollment opportunity applies at 65. Confirm your circumstances with SHICK.",
   },
   {
     title: "Farm Bureau Is Kansas-Specific",
     description:
-      "Farm Bureau Insurance is a regional carrier available in Kansas and select other states. It is not available nationwide. If you move out of Kansas, you may need to switch carriers.",
+      "Farm Bureau Insurance is a regional carrier available in Kansas and select other states. It is not available nationwide. Moving does not automatically require replacing traditional Medigap. Check the policy, any SELECT network and premium changes before deciding.",
   },
   {
     title: "Attained-Age Pricing Is Standard",
@@ -172,9 +172,9 @@ export const STATE_RULES = [
       "Most Kansas carriers use attained-age pricing, meaning premiums increase as you get older. There are no community-rated carriers in Kansas. Locking in a low rate during your Open Enrollment Period is important.",
   },
   {
-    title: "Under-65 Coverage Not Required",
+    title: "Under-65 Disability Enrollment Protection",
     description:
-      "Kansas insurers are not required to offer Medigap to Medicare beneficiaries under age 65 who qualify due to disability. Some carriers offer coverage voluntarily, but premiums are typically much higher.",
+      "Kansas law protects qualifying disability-based Medigap applications during the six months tied to Part B enrollment. Insurers must offer the policy types available to age-eligible beneficiaries, with premiums limited to the insurer’s age-65 premium for the plan. A second open enrollment opportunity applies at 65. Confirm your circumstances with SHICK.",
   },
   {
     title: "Free Counseling Through Kansas SHICK",
@@ -255,6 +255,6 @@ export const FAQS = [
   {
     question: "Can I get Medigap in Kansas if I am under 65?",
     answer:
-      "Kansas insurers are not required to offer Medigap to Medicare beneficiaries under age 65 who qualify due to disability. Some carriers offer coverage voluntarily, but premiums are typically much higher than for 65-year-olds.",
+      "Kansas law protects qualifying disability-based Medigap applications during the six months tied to Part B enrollment. Insurers must offer the policy types available to age-eligible beneficiaries, with premiums limited to the insurer’s age-65 premium for the plan. A second open enrollment opportunity applies at 65. Confirm your circumstances with SHICK.",
   },
 ];

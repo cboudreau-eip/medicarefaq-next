@@ -159,9 +159,9 @@ export const PREMIUM_TABLE: PremiumRow[] = [
 
 export const STATE_RULES = [
   {
-    title: "No Birthday Rule or Anniversary Rule",
+    title: "Birthday Switching Protection at 65 or Older",
     description:
-      "Indiana does not have a birthday rule or anniversary rule. Unlike California (birthday rule), Missouri (anniversary rule), or Virginia (birthday rule), Indiana only guarantees your right to enroll in any Medigap plan without medical underwriting during your 6-month Open Enrollment Period when you first turn 65 and enroll in Medicare Part B. After that window closes, insurers can deny coverage or charge higher premiums based on health conditions.",
+      "Indiana’s birthday rule protects qualifying Medigap policyholders age 65 or older who change to a different insurer’s same lettered plan. SHIP’s July 2026 guidance describes a window from one month before through one month after the birthday. It does not guarantee a change of plan letter or entry from Medicare Advantage. Confirm your dates and replacement effective date with SHIP.",
   },
   {
     title: "Attained-Age Rating Standard",
@@ -179,9 +179,9 @@ export const STATE_RULES = [
       "The Indiana Department of Insurance (IDOI) oversees all Medigap policies sold in the state. Carriers must file rate changes and receive approval before implementing increases. You can verify carrier licenses and file complaints at in.gov/idoi.",
   },
   {
-    title: "Under-65 Coverage Not Required",
+    title: "Under-65 Enrollment Protection",
     description:
-      "Indiana does not require Medigap carriers to offer coverage to Medicare beneficiaries under age 65 who qualify due to disability or End-Stage Renal Disease. If you are under 65 and on Medicare, your options may be limited. Contact SHIP Indiana for guidance on available coverage.",
+      "Indiana expanded protected Medigap enrollment for people under 65 beginning in 2025. People newly entering Medicare under 65 have a six-month opportunity; the one-time January–June 2025 window for earlier beneficiaries has ended. Plans A, B and D have an age-65 premium ceiling; other standardized letters have a 200% ceiling. Ask SHIP to confirm eligibility, dates and current quotes.",
   },
   {
     title: "Free Counseling via SHIP Indiana",
@@ -207,7 +207,7 @@ export const FAQS: FaqItem[] = [
   {
     question: "Does Indiana have a birthday rule for Medigap?",
     answer:
-      "No. Indiana does not have a birthday rule or anniversary rule. Unlike California (birthday rule), Missouri (anniversary rule), or Virginia (birthday rule), Indiana only guarantees your right to enroll in any Medigap plan without medical underwriting during your 6-month Open Enrollment Period when you first turn 65 and enroll in Medicare Part B. After that window, insurers can deny coverage based on health conditions.",
+      "Indiana’s birthday rule protects qualifying Medigap policyholders age 65 or older who change to a different insurer’s same lettered plan. SHIP’s July 2026 guidance describes a window from one month before through one month after the birthday. It does not guarantee a change of plan letter or entry from Medicare Advantage. Confirm your dates and replacement effective date with SHIP.",
   },
   {
     question: "How much does Medicare Supplement Plan G cost in Indiana?",
@@ -227,7 +227,7 @@ export const FAQS: FaqItem[] = [
   {
     question: "Can I switch Medicare Supplement plans in Indiana?",
     answer:
-      "Yes, you can apply to switch Medigap plans at any time in Indiana, but outside of your Open Enrollment Period you will face medical underwriting. The new carrier will ask approximately 20 health questions and can deny coverage or charge higher premiums based on pre-existing conditions. Indiana has no birthday rule or other special switching protections, so your OEP is the best time to lock in the right plan.",
+      "Indiana’s birthday rule protects qualifying Medigap policyholders age 65 or older who change to a different insurer’s same lettered plan. SHIP’s July 2026 guidance describes a window from one month before through one month after the birthday. It does not guarantee a change of plan letter or entry from Medicare Advantage. Confirm your dates and replacement effective date with SHIP.",
   },
   {
     question: "What is High-Deductible Plan G and is it a good option in Indiana?",

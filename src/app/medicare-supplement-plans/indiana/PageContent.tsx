@@ -4,7 +4,7 @@
  * Indiana Medicare Supplement Comparison Page
  * Route: /medicare-supplement-plans/indiana/
  * Key differentiators: 250,000+ Medigap enrollees, Plan G from $93/mo in Indianapolis,
- *                      no birthday/anniversary rule, Mutual of Omaha #1 overall,
+ *                      birthday switching protection, Mutual of Omaha #1 overall,
  *                      household discount widely available, SHIP Indiana free counseling at 1-800-452-4800
  */
 
@@ -426,8 +426,7 @@ export default function IndianaPageContent() {
             Part B deductible ($283 in 2026). Indiana uses attained-age rating, meaning
             premiums increase as you age, so enrolling during your 6-month Open
             Enrollment Period at age 65 is the best way to lock in the lowest possible
-            rate. Unlike California, Missouri, or Virginia, Indiana has no birthday rule
-            or anniversary rule. Your OEP is your primary guaranteed-issue window.
+            rate. Indiana’s birthday rule protects qualifying Medigap policyholders age 65 or older who change to a different insurer’s same lettered plan. SHIP’s July 2026 guidance describes a window from one month before through one month after the birthday. It does not guarantee a change of plan letter or entry from Medicare Advantage. Confirm your dates and replacement effective date with SHIP.
           </p>
           <ArticleGuideCta path="/medicare-supplement-plans/indiana/" />
         </div>
@@ -699,9 +698,7 @@ export default function IndianaPageContent() {
                 household discount if your spouse or partner also enrolls. Humana is worth
                 a look if you are an active retiree in Indianapolis or Bloomington, since
                 their SilverSneakers benefit gives you free access to thousands of gyms
-                statewide. Indiana has no birthday rule, so your 6-month Open Enrollment
-                Period at age 65 is your best chance to lock in coverage without medical
-                underwriting.
+                statewide. Indiana’s birthday rule protects qualifying Medigap policyholders age 65 or older who change to a different insurer’s same lettered plan. SHIP’s July 2026 guidance describes a window from one month before through one month after the birthday. It does not guarantee a change of plan letter or entry from Medicare Advantage. Confirm your dates and replacement effective date with SHIP.
               </>
             }
           />

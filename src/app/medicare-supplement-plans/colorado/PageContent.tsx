@@ -378,10 +378,7 @@ export default function ColoradoPageContent() {
                 <strong>235,000+</strong> Medigap policyholders. Denver, Boulder, Fort
                 Collins, and Colorado Springs attract active retirees who value
                 comprehensive coverage. Plan G starts at just{" "}
-                <strong>{STATE_STATS.lowestPlanG}</strong> in Denver. Colorado has no
-                birthday rule or anniversary rule, so your 6-month Open Enrollment Period
-                at age 65 is your best chance to lock in coverage without medical
-                underwriting.
+                <strong>{STATE_STATS.lowestPlanG}</strong> in Denver. Colorado Regulation 4-3-1 protects a six-month Medigap application period tied to Part B for applicants under 65, as well as the period at age 65 or older. Later changes may require underwriting unless a guaranteed-issue right applies. Ask SHIP to confirm eligibility, prior-coverage waiting-period rules and premiums before replacing a policy.
               </p>
             </div>
           </div>
@@ -705,9 +702,7 @@ export default function ColoradoPageContent() {
                 discount if your spouse or partner also enrolls. Humana is worth a look
                 if you are an active retiree in Denver or Boulder, since their
                 SilverSneakers benefit gives you free access to thousands of gyms
-                statewide. Colorado has no birthday rule, so your 6-month Open Enrollment
-                Period at age 65 is your best chance to lock in coverage without medical
-                underwriting.
+                statewide. Colorado Regulation 4-3-1 protects a six-month Medigap application period tied to Part B for applicants under 65, as well as the period at age 65 or older. Later changes may require underwriting unless a guaranteed-issue right applies. Ask SHIP to confirm eligibility, prior-coverage waiting-period rules and premiums before replacing a policy.
               </>
             }
           />

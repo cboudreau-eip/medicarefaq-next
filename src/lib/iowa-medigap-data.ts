@@ -25,7 +25,7 @@ export const STATE_STATS = {
   shipPhone: "(800) 351-4664",
   shipName: "SHIIP",
   birthdayRule: false,
-  birthdayRuleNote: "Iowa had a birthday rule bill (SF 71) introduced in January 2025 for a 30-day annual window starting January 1, 2026. As of early 2026, the bill had not yet been signed into law. Check with Iowa SHIIP for the latest status.",
+  birthdayRuleNote: "Iowa’s current SHIIP guide distinguishes open enrollment and event-based guaranteed-issue rights from medically underwritten applications. Confirm your eligibility, policy letters and deadline before switching; an application at any time does not mean guaranteed acceptance. Call SHIIP at 1-800-351-4664.",
 };
 
 export const CARRIERS: Carrier[] = [
@@ -158,7 +158,7 @@ export const STATE_RULES = [
   {
     title: "No Birthday Rule (Pending Legislation)",
     description:
-      "Iowa does not currently have a birthday rule. A bill (SF 71) was introduced in January 2025 to create a 30-day annual switching window starting January 1, 2026. As of early 2026, the bill had not been signed into law. Contact Iowa SHIIP at (800) 351-4664 for the latest status.",
+      "Iowa’s current SHIIP guide distinguishes open enrollment and event-based guaranteed-issue rights from medically underwritten applications. Confirm your eligibility, policy letters and deadline before switching; an application at any time does not mean guaranteed acceptance. Call SHIIP at 1-800-351-4664.",
   },
   {
     title: "Open Enrollment Period Is Your Best Window",
@@ -229,7 +229,7 @@ export const FAQS = [
   {
     question: "Does Iowa have a birthday rule for Medigap?",
     answer:
-      "Iowa does not currently have a birthday rule. A bill (SF 71) was introduced in January 2025 to create a 30-day annual switching window starting January 1, 2026. As of early 2026, the bill had not been signed into law. Contact Iowa SHIIP at (800) 351-4664 for the latest status.",
+      "Iowa’s current SHIIP guide distinguishes open enrollment and event-based guaranteed-issue rights from medically underwritten applications. Confirm your eligibility, policy letters and deadline before switching; an application at any time does not mean guaranteed acceptance. Call SHIIP at 1-800-351-4664.",
   },
   {
     question: "How much does Medicare Supplement cost in Iowa?",
@@ -254,7 +254,7 @@ export const FAQS = [
   {
     question: "Can I switch Medigap plans in Iowa?",
     answer:
-      "Outside of your initial Open Enrollment Period, you can apply to switch Medigap plans at any time, but carriers can deny coverage or charge higher premiums based on your health. Iowa does not currently have a birthday rule that would give you a guaranteed switching window.",
+      "Outside of your initial Open Enrollment Period, you can apply to switch Medigap plans at any time, but carriers may underwrite unless a guaranteed-issue right applies. Iowa does not currently have a birthday rule that would give you a guaranteed switching window.",
   },
   {
     question: "Does Iowa require carriers to offer Medigap to people under 65?",

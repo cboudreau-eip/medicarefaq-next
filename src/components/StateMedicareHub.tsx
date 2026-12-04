@@ -70,7 +70,7 @@ export default function StateMedicareHub({ data }: { data: HubData }) {
         <nav aria-label="Breadcrumb" className={styles.breadcrumb}><a href="/">Home</a><span>/</span><span>{data.name} Medicare</span></nav>
         <p className={styles.eyebrow}>MEDICARE IN {data.name.toUpperCase()}</p>
         <h1>{data.title}</h1><p className={styles.dek}>{data.dek}</p>
-        <p className={styles.date}>Sources checked December 3, 2026 · Check the effective year when comparing plans</p>
+        <p className={styles.date}>Sources checked {new Intl.DateTimeFormat("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" }).format(new Date(`${data.reviewed}T00:00:00Z`))} · Check the effective year when comparing plans</p>
         <nav className={styles.quickLinks} aria-label="Choose a coverage topic"><a href="#compare-medigap-plans-and-carriers">Medicare Supplement</a><a href="#compare-medicare-advantage-plans-and-carriers">Medicare Advantage</a><a href="#compare-part-d-using-your-prescriptions">Prescription coverage</a><a href="#help-paying-costs">Help paying costs</a></nav>
       </div></header>
       <div className={`container ${styles.layout}`}>

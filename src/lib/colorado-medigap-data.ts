@@ -159,9 +159,9 @@ export const PREMIUM_TABLE: PremiumRow[] = [
 
 export const STATE_RULES = [
   {
-    title: "No Birthday Rule or Anniversary Rule",
+    title: "Check Protected Enrollment Rights",
     description:
-      "Colorado does not have a birthday rule or anniversary rule. Unlike California (birthday rule) or Missouri (anniversary rule), Colorado only guarantees your right to enroll in any Medigap plan without medical underwriting during your 6-month Open Enrollment Period when you first turn 65 and enroll in Medicare Part B. After that window closes, insurers can deny coverage or charge higher premiums based on health conditions.",
+      "Colorado Regulation 4-3-1 protects a six-month Medigap application period tied to Part B for applicants under 65, as well as the period at age 65 or older. Later changes may require underwriting unless a guaranteed-issue right applies. Ask SHIP to confirm eligibility, prior-coverage waiting-period rules and premiums before replacing a policy.",
   },
   {
     title: "Attained-Age Rating Standard",
@@ -202,7 +202,7 @@ export const FAQS: FaqItem[] = [
   {
     question: "Does Colorado have a birthday rule for Medigap?",
     answer:
-      "No. Colorado does not have a birthday rule or anniversary rule. Unlike California (birthday rule) or Missouri (anniversary rule), Colorado only guarantees your right to enroll in any Medigap plan without medical underwriting during your 6-month Open Enrollment Period when you first turn 65 and enroll in Medicare Part B. After that window, insurers can deny coverage based on health conditions.",
+      "Colorado Regulation 4-3-1 protects a six-month Medigap application period tied to Part B for applicants under 65, as well as the period at age 65 or older. Later changes may require underwriting unless a guaranteed-issue right applies. Ask SHIP to confirm eligibility, prior-coverage waiting-period rules and premiums before replacing a policy.",
   },
   {
     question: "How much does Medicare Supplement Plan G cost in Colorado?",
@@ -222,7 +222,7 @@ export const FAQS: FaqItem[] = [
   {
     question: "Can I switch Medicare Supplement plans in Colorado?",
     answer:
-      "Yes, you can apply to switch Medigap plans at any time in Colorado, but outside of your Open Enrollment Period you will face medical underwriting. The new carrier will ask approximately 20 health questions and can deny coverage or charge higher premiums based on pre-existing conditions. Colorado has no birthday rule or other special switching protections, so your OEP is the best time to lock in the right plan.",
+      "Colorado Regulation 4-3-1 protects a six-month Medigap application period tied to Part B for applicants under 65, as well as the period at age 65 or older. Later changes may require underwriting unless a guaranteed-issue right applies. Ask SHIP to confirm eligibility, prior-coverage waiting-period rules and premiums before replacing a policy.",
   },
   {
     question: "What is High-Deductible Plan G and is it a good option in Colorado?",
