@@ -35,3 +35,7 @@ Colorado, Indiana, Iowa, Kansas and South Carolina are live and verified. See [e
 ## Ninth batch completed — December 4, 2026
 
 Arkansas, Maine, New Hampshire, Rhode Island and West Virginia are live and verified. See [ninth-batch tracker](batch-nine/rollout-tracker.md) for research, QA and release evidence. Total: 46 state hubs including Illinois; 4 remain: Alaska, Montana, North Dakota and South Dakota.
+
+## Final batch completed — December 4, 2026
+
+Alaska, Montana, North Dakota and South Dakota are live and verified. All 50 main state hubs are published; none remain. All 50 public URLs returned HTTP 200 with self-canonicals and sitemap entries. See [final-batch tracker](batch-ten/rollout-tracker.md). Supporting-page expansion and legacy price/ranking review are separate work.

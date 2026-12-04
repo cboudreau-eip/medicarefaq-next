@@ -1,0 +1,33 @@
+{
+  "ok": true,
+  "rows": [
+    {
+      "slug": "alaska",
+      "http": true,
+      "required": true,
+      "staleAbsent": true,
+      "backlink": true
+    },
+    {
+      "slug": "montana",
+      "http": true,
+      "required": true,
+      "staleAbsent": true,
+      "backlink": true
+    },
+    {
+      "slug": "north-dakota",
+      "http": true,
+      "required": true,
+      "staleAbsent": true,
+      "backlink": true
+    },
+    {
+      "slug": "south-dakota",
+      "http": true,
+      "required": true,
+      "staleAbsent": true,
+      "backlink": true
+    }
+  ]
+}

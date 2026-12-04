@@ -1,0 +1,357 @@
+{
+  "checked": "2026-12-04T15:13:11.809Z",
+  "ok": true,
+  "count": 50,
+  "rows": [
+    {
+      "slug": "alabama",
+      "url": "https://www.medicarefaq.com/medicare-by-state/alabama/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "alaska",
+      "url": "https://www.medicarefaq.com/medicare-by-state/alaska/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "arizona",
+      "url": "https://www.medicarefaq.com/medicare-by-state/arizona/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "arkansas",
+      "url": "https://www.medicarefaq.com/medicare-by-state/arkansas/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "california",
+      "url": "https://www.medicarefaq.com/medicare-by-state/california/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "colorado",
+      "url": "https://www.medicarefaq.com/medicare-by-state/colorado/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "connecticut",
+      "url": "https://www.medicarefaq.com/medicare-by-state/connecticut/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "delaware",
+      "url": "https://www.medicarefaq.com/medicare-by-state/delaware/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "florida",
+      "url": "https://www.medicarefaq.com/medicare-by-state/florida/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "georgia",
+      "url": "https://www.medicarefaq.com/medicare-by-state/georgia/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "hawaii",
+      "url": "https://www.medicarefaq.com/medicare-by-state/hawaii/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "idaho",
+      "url": "https://www.medicarefaq.com/medicare-by-state/idaho/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "illinois",
+      "url": "https://www.medicarefaq.com/medicare-by-state/illinois/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "indiana",
+      "url": "https://www.medicarefaq.com/medicare-by-state/indiana/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "iowa",
+      "url": "https://www.medicarefaq.com/medicare-by-state/iowa/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "kansas",
+      "url": "https://www.medicarefaq.com/medicare-by-state/kansas/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "kentucky",
+      "url": "https://www.medicarefaq.com/medicare-by-state/kentucky/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "louisiana",
+      "url": "https://www.medicarefaq.com/medicare-by-state/louisiana/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "maine",
+      "url": "https://www.medicarefaq.com/medicare-by-state/maine/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "maryland",
+      "url": "https://www.medicarefaq.com/medicare-by-state/maryland/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "massachusetts",
+      "url": "https://www.medicarefaq.com/medicare-by-state/massachusetts/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "michigan",
+      "url": "https://www.medicarefaq.com/medicare-by-state/michigan/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "minnesota",
+      "url": "https://www.medicarefaq.com/medicare-by-state/minnesota/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "mississippi",
+      "url": "https://www.medicarefaq.com/medicare-by-state/mississippi/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "missouri",
+      "url": "https://www.medicarefaq.com/medicare-by-state/missouri/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "montana",
+      "url": "https://www.medicarefaq.com/medicare-by-state/montana/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "nebraska",
+      "url": "https://www.medicarefaq.com/medicare-by-state/nebraska/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "nevada",
+      "url": "https://www.medicarefaq.com/medicare-by-state/nevada/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "new-hampshire",
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-hampshire/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "new-jersey",
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-jersey/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "new-mexico",
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-mexico/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "new-york",
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-york/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "north-carolina",
+      "url": "https://www.medicarefaq.com/medicare-by-state/north-carolina/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "north-dakota",
+      "url": "https://www.medicarefaq.com/medicare-by-state/north-dakota/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "ohio",
+      "url": "https://www.medicarefaq.com/medicare-by-state/ohio/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "oklahoma",
+      "url": "https://www.medicarefaq.com/medicare-by-state/oklahoma/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "oregon",
+      "url": "https://www.medicarefaq.com/medicare-by-state/oregon/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "pennsylvania",
+      "url": "https://www.medicarefaq.com/medicare-by-state/pennsylvania/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "rhode-island",
+      "url": "https://www.medicarefaq.com/medicare-by-state/rhode-island/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "south-carolina",
+      "url": "https://www.medicarefaq.com/medicare-by-state/south-carolina/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "south-dakota",
+      "url": "https://www.medicarefaq.com/medicare-by-state/south-dakota/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "tennessee",
+      "url": "https://www.medicarefaq.com/medicare-by-state/tennessee/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "texas",
+      "url": "https://www.medicarefaq.com/medicare-by-state/texas/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "utah",
+      "url": "https://www.medicarefaq.com/medicare-by-state/utah/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "vermont",
+      "url": "https://www.medicarefaq.com/medicare-by-state/vermont/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "virginia",
+      "url": "https://www.medicarefaq.com/medicare-by-state/virginia/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "washington",
+      "url": "https://www.medicarefaq.com/medicare-by-state/washington/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "west-virginia",
+      "url": "https://www.medicarefaq.com/medicare-by-state/west-virginia/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "wisconsin",
+      "url": "https://www.medicarefaq.com/medicare-by-state/wisconsin/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    },
+    {
+      "slug": "wyoming",
+      "url": "https://www.medicarefaq.com/medicare-by-state/wyoming/",
+      "status": 200,
+      "selfCanonical": true,
+      "inSitemap": true
+    }
+  ]
+}
