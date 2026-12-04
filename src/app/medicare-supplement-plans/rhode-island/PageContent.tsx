@@ -346,7 +346,7 @@ export default function RhodeIslandPageContent() {
             Medigap. Rhode Island follows standard federal Medigap rules, offering plans A through
             N with no state-specific modifications. Plan G is the most popular choice for new
             enrollees, covering nearly all Medicare out-of-pocket costs except the annual Part B
-            deductible ($257 in 2026).
+            deductible ($283 in 2026).
           </p>
           <p className="text-slate-700 text-base leading-relaxed mb-4">
             USAA offers the lowest Plan G in Rhode Island at $148/mo (military members and families
@@ -469,7 +469,7 @@ export default function RhodeIslandPageContent() {
                     { feature: "Part A hospital coinsurance", g: true, n: true },
                     { feature: "Part B coinsurance (20%)", g: true, n: true, nNote: "*" },
                     { feature: "Part A deductible ($1,676)", g: true, n: true },
-                    { feature: "Part B deductible ($257)", g: false, n: false },
+                    { feature: "Part B deductible ($283)", g: false, n: false },
                     { feature: "Part B excess charges", g: true, n: false },
                     { feature: "Skilled nursing coinsurance", g: true, n: true },
                     { feature: "Foreign travel emergency", g: true, n: true },
