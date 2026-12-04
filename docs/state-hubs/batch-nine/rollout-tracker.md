@@ -4,11 +4,11 @@ Selected December 4, 2026 from the remaining-state inventory: Arkansas, Maine, N
 
 | State | Target | Status |
 | --- | --- | --- |
-| Arkansas | /medicare-by-state/arkansas/ | Draft; QA pending |
-| Maine | /medicare-by-state/maine/ | Draft; QA pending |
-| New Hampshire | /medicare-by-state/new-hampshire/ | Draft; QA pending |
-| Rhode Island | /medicare-by-state/rhode-island/ | Draft; QA pending |
-| West Virginia | /medicare-by-state/west-virginia/ | Draft; QA pending |
+| Arkansas | /medicare-by-state/arkansas/ | Verified live |
+| Maine | /medicare-by-state/maine/ | Verified live |
+| New Hampshire | /medicare-by-state/new-hampshire/ | Verified live |
+| Rhode Island | /medicare-by-state/rhode-island/ | Verified live |
+| West Virginia | /medicare-by-state/west-virginia/ | Verified live |
 
 ## Tasks and acceptance
 
@@ -23,3 +23,19 @@ Research → draft → factual/self-review → repair → static/link/CTA checks
 ## Evidence gaps
 
 Current personalized quotes, county-specific MA/PDP plan inventories and network participation require applicant details and effective-year documents. No search/traffic metrics used. No redirects, consolidation or new supporting pages. Some source servers restrict automated fetches; distinguish fetch errors from invalid content. Research briefs record conflicts and source-selection decisions.
+
+## Verified release
+
+Initial release 1e22f4adcddf365e1e88772d5d437fdb908da8e7 deployed as dpl_2D63b7zf7FknEiAzGmJ6UchR8MjA. Follow-up correction fcdb28cd832a1d490353fd63f450a1558be9bbb0 deployed as dpl_E5vST1kgcZXKdUQbL9FQTvNFPFqQ; both reached READY. The live self-check caught two remaining outdated Rhode Island deductible references, which were corrected before final sign-off. Preview build fe72f988 passed; release additionally repaired a Maine citation and saved QA evidence.
+
+All five public hubs passed HTTP, H1, exact title/description, self-canonical, WebPage/Breadcrumb/FAQ schema and visible FAQ parity, anchor/ID checks, two tracked Guide CTAs with the upper after the coverage introduction and within 30%, indexability, internal destinations, reciprocal Supplement backlinks and sitemap inclusion. Targeted supporting-page state-rule regressions passed.
+
+- [arkansas](https://www.medicarefaq.com/medicare-by-state/arkansas/) — upper CTA at 15.6% of article words.
+- [maine](https://www.medicarefaq.com/medicare-by-state/maine/) — upper CTA at 15.3% of article words.
+- [new-hampshire](https://www.medicarefaq.com/medicare-by-state/new-hampshire/) — upper CTA at 15.5% of article words.
+- [rhode-island](https://www.medicarefaq.com/medicare-by-state/rhode-island/) — upper CTA at 15.2% of article words.
+- [west-virginia](https://www.medicarefaq.com/medicare-by-state/west-virginia/) — upper CTA at 15.4% of article words.
+
+All five public upper Guide CTAs opened and closed the expected ZIP comparison dialog. No leads submitted; analytics ingestion not tested. Desktop/mobile preview details and the existing Decision Kit popup are recorded in preview-review.md.
+
+Rollout total: 46 states published including Illinois; 4 remain: Alaska, Montana, North Dakota and South Dakota.

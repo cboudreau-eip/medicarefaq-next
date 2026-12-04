@@ -1,0 +1,56 @@
+{
+  "checked": "2026-12-04T14:47:51.071Z",
+  "ok": true,
+  "results": [
+    {
+      "slug": "arkansas",
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/arkansas/",
+      "checks": {
+        "http": true,
+        "required": true,
+        "staleClaimsAbsent": true,
+        "backlink": true
+      }
+    },
+    {
+      "slug": "maine",
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/maine/",
+      "checks": {
+        "http": true,
+        "required": true,
+        "staleClaimsAbsent": true,
+        "backlink": true
+      }
+    },
+    {
+      "slug": "new-hampshire",
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/new-hampshire/",
+      "checks": {
+        "http": true,
+        "required": true,
+        "staleClaimsAbsent": true,
+        "backlink": true
+      }
+    },
+    {
+      "slug": "rhode-island",
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/rhode-island/",
+      "checks": {
+        "http": true,
+        "required": true,
+        "staleClaimsAbsent": true,
+        "backlink": true
+      }
+    },
+    {
+      "slug": "west-virginia",
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/west-virginia/",
+      "checks": {
+        "http": true,
+        "required": true,
+        "staleClaimsAbsent": true,
+        "backlink": true
+      }
+    }
+  ]
+}

@@ -31,3 +31,7 @@ Hawaii, Massachusetts, Vermont, Wisconsin and Washington are live and verified. 
 ## Eighth batch completed — December 4, 2026
 
 Colorado, Indiana, Iowa, Kansas and South Carolina are live and verified. See [eighth-batch tracker](batch-eight/rollout-tracker.md) for research, QA and release evidence. Total: 41 state hubs including Illinois; 9 remain.
+
+## Ninth batch completed — December 4, 2026
+
+Arkansas, Maine, New Hampshire, Rhode Island and West Virginia are live and verified. See [ninth-batch tracker](batch-nine/rollout-tracker.md) for research, QA and release evidence. Total: 46 state hubs including Illinois; 4 remain: Alaska, Montana, North Dakota and South Dakota.

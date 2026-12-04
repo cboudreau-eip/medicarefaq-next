@@ -1,0 +1,188 @@
+{
+  "checked": "2026-12-04T14:44:44.850Z",
+  "base": "https://www.medicarefaq.com",
+  "ok": true,
+  "rows": [
+    {
+      "slug": "arkansas",
+      "url": "https://www.medicarefaq.com/medicare-by-state/arkansas/",
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schemaTypes": true,
+        "faqParity": true,
+        "uniqueIds": true,
+        "anchors": true,
+        "cta": true,
+        "ctaAfterIntroduction": true,
+        "ctaFirst30Percent": true,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1739,
+      "ctaFraction": 0.156,
+      "title": "Medicare in Arkansas: Coverage Options, Plans and Local Help | MedicareFAQ"
+    },
+    {
+      "slug": "maine",
+      "url": "https://www.medicarefaq.com/medicare-by-state/maine/",
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schemaTypes": true,
+        "faqParity": true,
+        "uniqueIds": true,
+        "anchors": true,
+        "cta": true,
+        "ctaAfterIntroduction": true,
+        "ctaFirst30Percent": true,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1751,
+      "ctaFraction": 0.153,
+      "title": "Medicare in Maine: Coverage Options, Plans and Local Help | MedicareFAQ"
+    },
+    {
+      "slug": "new-hampshire",
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-hampshire/",
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schemaTypes": true,
+        "faqParity": true,
+        "uniqueIds": true,
+        "anchors": true,
+        "cta": true,
+        "ctaAfterIntroduction": true,
+        "ctaFirst30Percent": true,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1751,
+      "ctaFraction": 0.155,
+      "title": "Medicare in New Hampshire: Coverage Options, Plans and Local Help | MedicareFAQ"
+    },
+    {
+      "slug": "rhode-island",
+      "url": "https://www.medicarefaq.com/medicare-by-state/rhode-island/",
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schemaTypes": true,
+        "faqParity": true,
+        "uniqueIds": true,
+        "anchors": true,
+        "cta": true,
+        "ctaAfterIntroduction": true,
+        "ctaFirst30Percent": true,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1767,
+      "ctaFraction": 0.152,
+      "title": "Medicare in Rhode Island: Coverage Options, Plans and Local Help | MedicareFAQ"
+    },
+    {
+      "slug": "west-virginia",
+      "url": "https://www.medicarefaq.com/medicare-by-state/west-virginia/",
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schemaTypes": true,
+        "faqParity": true,
+        "uniqueIds": true,
+        "anchors": true,
+        "cta": true,
+        "ctaAfterIntroduction": true,
+        "ctaFirst30Percent": true,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1795,
+      "ctaFraction": 0.154,
+      "title": "Medicare in West Virginia: Coverage Options, Plans and Local Help | MedicareFAQ"
+    }
+  ],
+  "linkResults": [
+    {
+      "path": "/medicare-supplement-plans/arkansas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-c/medicare-advantage-plans/",
+      "status": 200
+    },
+    {
+      "path": "/original-medicare/medicare-parts/medicare-part-d/",
+      "status": 200
+    },
+    {
+      "path": "/original-medicare/medicare-enrollment-periods/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/what-to-do-with-medicare-if-youre-moving-medicare-change-of-address/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/maine/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/new-hampshire/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/rhode-island/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/west-virginia/",
+      "status": 200
+    }
+  ],
+  "backlinks": [
+    {
+      "path": "/medicare-supplement-plans/arkansas/",
+      "status": 200,
+      "hasHubLink": true
+    },
+    {
+      "path": "/medicare-supplement-plans/maine/",
+      "status": 200,
+      "hasHubLink": true
+    },
+    {
+      "path": "/medicare-supplement-plans/new-hampshire/",
+      "status": 200,
+      "hasHubLink": true
+    },
+    {
+      "path": "/medicare-supplement-plans/rhode-island/",
+      "status": 200,
+      "hasHubLink": true
+    },
+    {
+      "path": "/medicare-supplement-plans/west-virginia/",
+      "status": 200,
+      "hasHubLink": true
+    }
+  ],
+  "sitemapOk": true
+}
