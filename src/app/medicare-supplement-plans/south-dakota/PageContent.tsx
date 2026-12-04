@@ -6,7 +6,7 @@ import ArticleGuideCta from "@/components/ArticleGuideCta";
  * Key differentiators: No birthday rule, LifeShield National lowest Plan G at $145/mo,
  *                      MedMutual Protect lowest Plan N at $102/mo and Plan F at $165/mo,
  *                      Avera Health Plans dominant local carrier, Transamerica all 10 plan types,
- *                      SD SHIP free counseling at 1-833-663-9673
+ *                      SHIINE free counseling at 1-888-854-5321
  */
 import { useState } from "react";
 import Link from "next/link";
@@ -324,8 +324,7 @@ export default function SouthDakotaPageContent() {
               <p className="text-sm text-amber-800">
                 Unlike California, Oregon, and other states with birthday rules, South Dakota does{" "}
                 <strong>not</strong> give you an annual window to switch Medigap carriers without
-                underwriting. Once your 6-month Open Enrollment Period ends, you will face health
-                questions if you try to change plans. Compare carriers carefully before you enroll
+                underwriting. Outside protected enrollment, health questions may apply unless you have a guaranteed-issue right. Compare carriers carefully before you enroll
                 and consider long-term rate stability, not just today&apos;s lowest premium.
               </p>
             </div>
@@ -333,6 +332,7 @@ export default function SouthDakotaPageContent() {
         </div>
       </section>
 
+      <p className="max-w-6xl mx-auto px-4 py-4 text-sm text-slate-700">State enrollment guidance checked December 4, 2026. <a className="underline" href="https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf">Review state protections</a> and ask South Dakota SHIINE about your application rights before changing coverage.</p>
       {/* Trust Bar */}
       <section className="border-b border-slate-200 bg-slate-50">
         <div className="container py-4">
@@ -454,7 +454,7 @@ export default function SouthDakotaPageContent() {
                   { feature: "Part A hospital coinsurance", g: true, n: true },
                   { feature: "Part B coinsurance (20%)", g: true, n: true, nNote: "*" },
                   { feature: "Part A deductible ($1,736)", g: true, n: true },
-                  { feature: "Part B deductible ($257)", g: false, n: false },
+                  { feature: "Part B deductible ($283)", g: false, n: false },
                   { feature: "Part B excess charges", g: true, n: false },
                   { feature: "Skilled nursing coinsurance", g: true, n: true },
                   { feature: "Foreign travel emergency", g: true, n: true },
@@ -544,7 +544,7 @@ export default function SouthDakotaPageContent() {
                 Avera Health Plans at $151/mo is integrated with the dominant hospital network in
                 eastern South Dakota. If you want all 10 plan types or issue-age pricing that
                 locks in your rate at enrollment, Transamerica is the right long-term pick. Call
-                the SD SHIP at 1-833-663-9673 for free, unbiased counseling before you enroll.
+                the SHIINE at 1-888-854-5321 for free, unbiased counseling before you enroll.
               </>
             }
           />
@@ -560,7 +560,7 @@ export default function SouthDakotaPageContent() {
             </div>
             <div>
               <p className="font-bold text-blue-900 text-base mb-1">
-                Free Medicare Counseling: South Dakota SHIP
+                Free Medicare Counseling: South Dakota SHIINE
               </p>
               <p className="text-sm text-blue-800 mb-3">
                 South Dakota&apos;s State Health Insurance Assistance Program and Aging and
@@ -570,10 +570,10 @@ export default function SouthDakotaPageContent() {
                 to you.
               </p>
               <a
-                href="tel:18336639673"
+                href="tel:18888545321"
                 className="inline-flex items-center gap-2 bg-blue-700 hover:bg-blue-600 text-white font-semibold px-4 py-2 rounded-lg text-sm transition-colors"
               >
-                <Phone className="w-4 h-4" aria-hidden="true" /> Call SD SHIP: 1-833-663-9673
+                <Phone className="w-4 h-4" aria-hidden="true" /> Call SHIINE: 1-888-854-5321
               </a>
             </div>
           </div>

@@ -1,0 +1,122 @@
+[
+  {
+    "url": "https://health.alaska.gov/en/education/medicare/",
+    "status": 200,
+    "finalUrl": "https://health.alaska.gov/en/education/medicare/"
+  },
+  {
+    "url": "https://health.alaska.gov/en/services/extra-help-on-medicare-drug-costs/",
+    "status": 200,
+    "finalUrl": "https://health.alaska.gov/en/services/extra-help-on-medicare-drug-costs/"
+  },
+  {
+    "url": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage",
+    "status": 200,
+    "finalUrl": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
+  },
+  {
+    "url": "https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf",
+    "status": 200,
+    "finalUrl": "https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf"
+  },
+  {
+    "url": "https://www.commerce.alaska.gov/web/portals/11/pub/consumers/medicare-rate-guide.pdf",
+    "status": 200,
+    "finalUrl": "https://www.commerce.alaska.gov/web/portals/11/pub/consumers/medicare-rate-guide.pdf"
+  },
+  {
+    "url": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits",
+    "status": 200,
+    "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+  },
+  {
+    "url": "https://www.statefarm.com/insurance/health/medicare-supplemental-alaska",
+    "status": 200,
+    "finalUrl": "https://www.statefarm.com/insurance/health/medicare-supplemental-alaska"
+  },
+  {
+    "url": "https://www.humana.com/medicare/medicare-supplement-plans/plan-g",
+    "status": 200,
+    "finalUrl": "https://www.humana.com/medicare/medicare-supplement-plans/plan-g"
+  },
+  {
+    "url": "https://www.cms.gov/files/document/2027-medicare-advantage-part-d-landscape-state-state-fact-sheets.pdf",
+    "status": 200,
+    "finalUrl": "https://www.cms.gov/files/document/2027-medicare-advantage-part-d-landscape-state-state-fact-sheets.pdf"
+  },
+  {
+    "url": "https://www.medicare.gov/plan-compare/",
+    "status": 200,
+    "finalUrl": "https://www.medicare.gov/plan-compare/"
+  },
+  {
+    "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+    "status": 200,
+    "finalUrl": "https://www.ssa.gov/medicare/part-d-extra-help"
+  },
+  {
+    "url": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan",
+    "status": 200,
+    "finalUrl": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan"
+  },
+  {
+    "url": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/when",
+    "status": 200,
+    "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/when"
+  },
+  {
+    "url": "https://dphhs.mt.gov/SLTC/aging/SHIP",
+    "status": 200,
+    "finalUrl": "https://dphhs.mt.gov/SLTC/aging/SHIP"
+  },
+  {
+    "url": "https://www.dphhs.mt.gov/assets/hcsd/mamanual/ABD009.pdf",
+    "status": 200,
+    "finalUrl": "https://www.dphhs.mt.gov/assets/hcsd/mamanual/ABD009.pdf"
+  },
+  {
+    "url": "https://csimt.gov/your-insurance/medicare/",
+    "status": 200,
+    "finalUrl": "https://csimt.gov/your-insurance/medicare/"
+  },
+  {
+    "url": "https://www.statefarm.com/insurance/health/medicare-supplemental-montana",
+    "status": 200,
+    "finalUrl": "https://www.statefarm.com/insurance/health/medicare-supplemental-montana"
+  },
+  {
+    "url": "https://www.insurance.nd.gov/consumers/medicare",
+    "status": 200,
+    "finalUrl": "https://www.insurance.nd.gov/consumers/medicare"
+  },
+  {
+    "url": "https://www.insurance.nd.gov/consumers/medicare/medicare-financial-assistance-programs",
+    "status": 200,
+    "finalUrl": "https://www.insurance.nd.gov/consumers/medicare/medicare-financial-assistance-programs"
+  },
+  {
+    "url": "https://www.statefarm.com/insurance/health/medicare-supplemental-north-dakota",
+    "status": 200,
+    "finalUrl": "https://www.statefarm.com/insurance/health/medicare-supplemental-north-dakota"
+  },
+  {
+    "url": "https://www.bcbsnd.com/producers/products-solutions/medicare-plans",
+    "status": 200,
+    "finalUrl": "https://www.bcbsnd.com/members/medicare/medicare-coverage-options/medicare-supplement-plans"
+  },
+  {
+    "url": "https://www.shiphelp.org/ships/south-dakota/",
+    "status": 200,
+    "finalUrl": "https://www.shiphelp.org/ships/south-dakota/"
+  },
+  {
+    "url": "https://dss.sd.gov/formsandpubs/docs/MEDELGBLTY/MedicareSavingsProgramBrochureEntire.pdf",
+    "status": 200,
+    "finalUrl": "https://dss.sd.gov/formsandpubs/docs/MEDELGBLTY/MedicareSavingsProgramBrochureEntire.pdf"
+  },
+  {
+    "url": "https://www.statefarm.com/insurance/health/medicare-supplemental-south-dakota",
+    "status": 200,
+    "finalUrl": "https://www.statefarm.com/insurance/health/medicare-supplemental-south-dakota"
+  }
+]

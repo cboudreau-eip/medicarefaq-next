@@ -2,7 +2,7 @@
  * South Dakota Medigap Data
  * Sources: MoneyGeek Mar 2026, CMS Medicare Plan Finder, NAIC, AM Best
  * Reference city: Sioux Falls, SD (65-year-old female nonsmoker)
- * No birthday rule. LifeShield National lowest Plan G. SHIP: 1-833-663-9673
+ * No birthday rule. LifeShield National lowest Plan G. SHIP: 1-888-854-5321
  */
 
 export interface Carrier {
@@ -138,7 +138,7 @@ export const STATE_STATS = {
   lowestPlanG: "$145",
   avgPlanN: "$196",
   lowestPlanN: "$102",
-  shipPhone: "1-833-663-9673",
+  shipPhone: "1-888-854-5321",
   shipName: "SD SHIP",
 };
 
@@ -159,7 +159,7 @@ export const STATE_RULES = [
   {
     title: "No Birthday Rule in South Dakota",
     description:
-      "South Dakota does not have a birthday rule. Once your 6-month Open Enrollment Period ends, you will face health underwriting if you try to change Medigap plans or carriers. Compare all options carefully before enrolling.",
+      "South Dakota has no birthday rule identified in the NAIC May 2026 chart. Outside protected enrollment, underwriting may apply unless a guaranteed-issue right protects you. Ask South Dakota SHIINE to review your coverage history and deadline before replacing a policy.",
   },
   {
     title: "Open Enrollment Period: 6 Months Starting at 65",
@@ -172,9 +172,9 @@ export const STATE_RULES = [
       "Most South Dakota carriers use attained-age pricing, which means your premium increases as you get older. Transamerica uses issue-age pricing, which locks in your rate at enrollment. LifeShield National uses attained-age pricing but starts with the lowest Plan G in the state.",
   },
   {
-    title: "Under-65 Coverage Not Required",
+    title: "Under-65 Medigap Access",
     description:
-      "South Dakota does not require carriers to offer Medigap to Medicare beneficiaries under age 65. If you have Medicare due to disability, you may have limited options until you turn 65.",
+      "South Dakota requires under-65 Medigap access. Ask SHIINE about the application window tied to Part B enrollment, available policies and premiums for your eligibility category.",
   },
   {
     title: "Excess Charges Allowed",
@@ -184,7 +184,7 @@ export const STATE_RULES = [
   {
     title: "SD SHIP Free Counseling Available",
     description:
-      "South Dakota's State Health Insurance Assistance Program (SHIP) and Aging and Disability Resource Center offer free, unbiased Medicare counseling. Call 1-833-663-9673 to speak with a trained resource specialist who can help you compare plans.",
+      "South Dakota's State Health Insurance Assistance Program (SHIP) and Aging and Disability Resource Center offer free, unbiased Medicare counseling. Call 1-888-854-5321 to speak with a trained resource specialist who can help you compare plans.",
   },
 ];
 
@@ -230,7 +230,7 @@ export const FAQS = [
   {
     question: "Does South Dakota have a birthday rule for Medigap?",
     answer:
-      "No. South Dakota does not have a birthday rule. Once your 6-month Open Enrollment Period ends, you will face health underwriting if you try to change Medigap plans or carriers. Your initial enrollment decision is the most important one you will make.",
+      "South Dakota has no birthday rule identified in the NAIC May 2026 chart. Outside protected enrollment, underwriting may apply unless a guaranteed-issue right protects you. Ask South Dakota SHIINE to review your coverage history and deadline before replacing a policy.",
   },
   {
     question: "How much does Medicare Supplement insurance cost in South Dakota?",
@@ -245,12 +245,12 @@ export const FAQS = [
   {
     question: "What is the SD SHIP and how can it help me?",
     answer:
-      "South Dakota's State Health Insurance Assistance Program (SHIP) and Aging and Disability Resource Center offer free, unbiased Medicare counseling. Call 1-833-663-9673 to speak with a trained specialist who can help you compare Medigap plans, understand enrollment rules, and avoid insurance fraud.",
+      "South Dakota's State Health Insurance Assistance Program (SHIP) and Aging and Disability Resource Center offer free, unbiased Medicare counseling. Call 1-888-854-5321 to speak with a trained specialist who can help you compare Medigap plans, understand enrollment rules, and avoid insurance fraud.",
   },
   {
     question: "Can I get Medicare Supplement insurance if I am under 65 in South Dakota?",
     answer:
-      "South Dakota does not require carriers to offer Medigap to Medicare beneficiaries under age 65. If you have Medicare due to disability, you may have limited options. Once you turn 65, you are guaranteed the right to enroll in any Medigap plan during your 6-month Open Enrollment Period.",
+      "South Dakota requires under-65 Medigap access. Ask SHIINE about the application window tied to Part B enrollment, available policies and premiums for your eligibility category.",
   },
   {
     question: "What is the difference between Plan G and Plan N in South Dakota?",

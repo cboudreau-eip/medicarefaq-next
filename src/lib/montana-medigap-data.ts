@@ -7,7 +7,7 @@
  * - ~185,000 Montana Medigap enrollees
  * - Plan G avg $237/mo statewide; WMI Mutual lowest at $129/mo in Billings
  * - No birthday rule or anniversary rule
- * - Under-65 coverage NOT required by state law
+ * - Under-65 access identified by regulator
  * - SHIP free counseling: (800) 551-3191
  * - Montana CSI: csimt.gov
  * - Attained-age rating dominates; Transamerica uses issue-age
@@ -180,7 +180,7 @@ export const STATE_RULES: StateRule[] = [
   {
     title: "No Birthday Rule or Anniversary Rule in Montana",
     description:
-      "Montana does not have a birthday rule or anniversary rule. Your 6-month Open Enrollment Period when you first turn 65 and enroll in Part B is your best opportunity to get Medigap coverage without medical underwriting. After that window, carriers can deny coverage or charge higher rates based on your health history.",
+      "Montana has no birthday rule identified in the NAIC May 2026 chart. Outside protected enrollment, underwriting may apply unless a guaranteed-issue right protects you. Ask Montana SHIP to review your coverage history and deadline before replacing a policy.",
   },
   {
     title: "Standard 6-Month Open Enrollment Period",
@@ -193,9 +193,9 @@ export const STATE_RULES: StateRule[] = [
       "Most Montana Medigap carriers use attained-age pricing, meaning premiums increase as you age. Transamerica is a notable exception, offering issue-age pricing that locks your rate at enrollment.",
   },
   {
-    title: "Under-65 Coverage Not Required",
+    title: "Under-65 Medigap Access",
     description:
-      "Montana does not require Medigap carriers to offer coverage to Medicare beneficiaries under age 65 on disability. Some carriers offer coverage voluntarily, but availability and pricing vary.",
+      "Montana CSI states that companies offering Medigap to people over 65 also offer it under 65. Ask SHIP about the protected application window, available letters and premium for your circumstances.",
   },
   {
     title: "Excess Charges Apply",
@@ -244,7 +244,7 @@ export const FAQS: FaqItem[] = [
   {
     question: "Does Montana have a birthday rule for Medigap?",
     answer:
-      "No. Montana does not have a birthday rule or anniversary rule. Your initial 6-month Open Enrollment Period when you turn 65 and enroll in Part B is your best opportunity to enroll without medical underwriting. After that window, insurers can deny coverage or charge higher rates based on your health history.",
+      "Montana has no birthday rule identified in the NAIC May 2026 chart. Outside protected enrollment, underwriting may apply unless a guaranteed-issue right protects you. Ask Montana SHIP to review your coverage history and deadline before replacing a policy.",
   },
   {
     question: "What is WMI Mutual and is it a good company?",
@@ -264,7 +264,7 @@ export const FAQS: FaqItem[] = [
   {
     question: "Can I get Medigap if I am under 65 and on Medicare disability in Montana?",
     answer:
-      "Montana does not require insurers to offer Medigap to people under 65 on Medicare disability. Some carriers offer coverage voluntarily, but availability and pricing vary widely. Your guaranteed right to enroll without underwriting begins at age 65 when you enroll in Part B.",
+      "Montana CSI states that companies offering Medigap to people over 65 also offer it under 65. Ask SHIP about the protected application window, available letters and premium for your circumstances.",
   },
   {
     question: "What is Montana SHIP and how can it help me?",

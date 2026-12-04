@@ -199,7 +199,7 @@ export const STATE_RULES: StateRule[] = [
   {
     title: "No Birthday Rule or Anniversary Rule",
     description:
-      "Alaska does not have a birthday rule or anniversary rule. Outside of your 6-month Open Enrollment Period when you first turn 65 and enroll in Part B, you will face medical underwriting if you try to switch Medigap carriers. This makes your initial plan choice especially important.",
+      "Alaska has no birthday rule identified in the NAIC May 2026 chart. Outside protected enrollment, underwriting may apply unless a guaranteed-issue right protects you. Ask Alaska Medicare Information Office to review your coverage history and deadline before replacing a policy.",
   },
   {
     title: "Standard 6-Month Open Enrollment Period",
@@ -265,7 +265,7 @@ export const FAQS: FaqItem[] = [
   {
     question: "Does Alaska have a birthday rule for Medigap?",
     answer:
-      "No. Alaska does not have a birthday rule or anniversary rule. Outside of your 6-month Open Enrollment Period when you first turn 65 and enroll in Part B, you will face medical underwriting if you try to switch Medigap carriers. Compare carriers carefully before enrolling.",
+      "Alaska has no birthday rule identified in the NAIC May 2026 chart. Outside protected enrollment, underwriting may apply unless a guaranteed-issue right protects you. Ask Alaska Medicare Information Office to review your coverage history and deadline before replacing a policy.",
   },
   {
     question: "How much does Medicare Supplement Plan G cost in Alaska?",

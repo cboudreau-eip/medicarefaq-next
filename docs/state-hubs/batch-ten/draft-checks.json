@@ -1,0 +1,53 @@
+{
+  "checked": "2026-12-04T15:05:03.744Z",
+  "reports": [
+    {
+      "slug": "alaska",
+      "words": 1547,
+      "internalDestinations": [
+        "/medicare-supplement-plans/alaska/",
+        "/medicare-part-c/medicare-advantage-plans/",
+        "/original-medicare/medicare-parts/medicare-part-d/",
+        "/original-medicare/medicare-enrollment-periods/",
+        "/faqs/what-to-do-with-medicare-if-youre-moving-medicare-change-of-address/"
+      ],
+      "ok": true
+    },
+    {
+      "slug": "montana",
+      "words": 1535,
+      "internalDestinations": [
+        "/medicare-supplement-plans/montana/",
+        "/medicare-part-c/medicare-advantage-plans/",
+        "/original-medicare/medicare-parts/medicare-part-d/",
+        "/original-medicare/medicare-enrollment-periods/",
+        "/faqs/what-to-do-with-medicare-if-youre-moving-medicare-change-of-address/"
+      ],
+      "ok": true
+    },
+    {
+      "slug": "north-dakota",
+      "words": 1552,
+      "internalDestinations": [
+        "/medicare-supplement-plans/north-dakota/",
+        "/medicare-part-c/medicare-advantage-plans/",
+        "/original-medicare/medicare-parts/medicare-part-d/",
+        "/original-medicare/medicare-enrollment-periods/",
+        "/faqs/what-to-do-with-medicare-if-youre-moving-medicare-change-of-address/"
+      ],
+      "ok": true
+    },
+    {
+      "slug": "south-dakota",
+      "words": 1556,
+      "internalDestinations": [
+        "/medicare-supplement-plans/south-dakota/",
+        "/medicare-part-c/medicare-advantage-plans/",
+        "/original-medicare/medicare-parts/medicare-part-d/",
+        "/original-medicare/medicare-enrollment-periods/",
+        "/faqs/what-to-do-with-medicare-if-youre-moving-medicare-change-of-address/"
+      ],
+      "ok": true
+    }
+  ]
+}

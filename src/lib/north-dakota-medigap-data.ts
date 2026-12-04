@@ -158,7 +158,7 @@ export const STATE_RULES = [
   {
     title: "No Birthday Rule in North Dakota",
     description:
-      "North Dakota does not have a birthday rule. Once your 6-month Open Enrollment Period ends, you will face medical underwriting if you try to switch carriers or plans. Your initial enrollment decision is the most important one you will make.",
+      "North Dakota has no birthday rule identified in the NAIC May 2026 chart. Outside protected enrollment, underwriting may apply unless a guaranteed-issue right protects you. Ask North Dakota SHIP to review your coverage history and deadline before replacing a policy.",
   },
   {
     title: "Attained-Age Pricing is the Dominant Method",
@@ -229,7 +229,7 @@ export const FAQS = [
   {
     question: "Does North Dakota have a birthday rule for Medigap?",
     answer:
-      "No. North Dakota does not have a birthday rule. Unlike California, Oregon, and other states that give you an annual window to switch carriers without underwriting, North Dakota follows standard federal rules. Once your Open Enrollment Period ends, you will face health questions if you try to change plans.",
+      "North Dakota has no birthday rule identified in the NAIC May 2026 chart. Outside protected enrollment, underwriting may apply unless a guaranteed-issue right protects you. Ask North Dakota SHIP to review your coverage history and deadline before replacing a policy.",
   },
   {
     question: "What is the best Medicare Supplement carrier in North Dakota?",

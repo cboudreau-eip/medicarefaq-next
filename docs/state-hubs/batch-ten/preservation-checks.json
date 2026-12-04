@@ -1,0 +1,30 @@
+{
+  "reports": [
+    {
+      "slug": "alaska",
+      "onlyBacklinkAndDescriptionChangedInRoute": true,
+      "ctaHooksPreserved": true
+    },
+    {
+      "slug": "montana",
+      "onlyBacklinkAndDescriptionChangedInRoute": true,
+      "ctaHooksPreserved": true
+    },
+    {
+      "slug": "north-dakota",
+      "onlyBacklinkAndDescriptionChangedInRoute": true,
+      "ctaHooksPreserved": true
+    },
+    {
+      "slug": "south-dakota",
+      "onlyBacklinkAndDescriptionChangedInRoute": true,
+      "ctaHooksPreserved": true
+    }
+  ],
+  "unchanged": [
+    "src/components/SiteLayout.tsx",
+    "src/lib/blog-articles-data.ts",
+    "src/middleware.ts",
+    "src/components/StateMedicareHub.tsx"
+  ]
+}

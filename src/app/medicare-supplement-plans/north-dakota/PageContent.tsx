@@ -313,8 +313,7 @@ export default function NorthDakotaPageContent() {
               <p className="text-sm text-amber-800">
                 Unlike California, Oregon, and other states with birthday rules, North Dakota does{" "}
                 <strong>not</strong> give you an annual window to switch Medigap carriers without
-                underwriting. Once your 6-month Open Enrollment Period ends, you will face health
-                questions if you try to change plans. Compare carriers carefully before you enroll
+                underwriting. Outside protected enrollment, health questions may apply unless you have a guaranteed-issue right. Compare carriers carefully before you enroll
                 and consider long-term rate stability, not just today&apos;s lowest premium.
               </p>
             </div>
@@ -322,6 +321,7 @@ export default function NorthDakotaPageContent() {
         </div>
       </section>
 
+      <p className="max-w-6xl mx-auto px-4 py-4 text-sm text-slate-700">State enrollment guidance checked December 4, 2026. <a className="underline" href="https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf">Review state protections</a> and ask North Dakota SHIP about your application rights before changing coverage.</p>
       {/* Trust Bar */}
       <section className="border-b border-slate-200 bg-slate-50">
         <div className="container py-4">

@@ -340,6 +340,7 @@ export default function AlaskaPageContent() {
         </div>
       </section>
 
+      <p className="max-w-6xl mx-auto px-4 py-4 text-sm text-slate-700">State enrollment guidance checked December 4, 2026. <a className="underline" href="https://www.commerce.alaska.gov/web/portals/11/pub/consumers/medicare-rate-guide.pdf">Review state protections</a> and ask Alaska Medicare Information Office about your application rights before changing coverage.</p>
       {/* Trust Bar */}
       <section className="border-b border-slate-200 bg-slate-50">
         <div className="container py-4">
