@@ -47,6 +47,7 @@ export default function Page() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
       <PageContent />
+    <p className="container my-6">Need assistance with premiums or medical bills? Read <a className="text-[#0066cc] underline" href="/medicare-by-state/north-dakota/help-paying-medicare-costs/">help paying Medicare costs in North Dakota</a> for state programs and application steps.</p>
     <StateHubBacklink slug="north-dakota" name="North Dakota" />
     </SiteLayout>
   );

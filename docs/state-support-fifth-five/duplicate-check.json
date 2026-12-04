@@ -1,0 +1,294 @@
+{
+  "checked": "2026-12-04T19:39:18.979Z",
+  "maps": [
+    {
+      "url": "https://www.medicarefaq.com/sitemap.xml",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/pages/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/plans/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/faqs/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/blog/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/enrollment/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/original-medicare/",
+      "status": 200
+    }
+  ],
+  "total": 795,
+  "pages": [
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/north-dakota/",
+      "status": 200,
+      "title": "Medicare in North Dakota: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this North Dakota guide",
+        "North Dakota at a glance",
+        "How Medicare coverage fits together in North Dakota",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "North Dakota Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in North Dakota by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in North Dakota",
+        "Enrollment and changing coverage",
+        "Local Medicare help in North Dakota",
+        "Frequently asked questions",
+        "Can I use a North Dakota Advantage plan in Minnesota?",
+        "Where can I get help with a confusing Medicare bill in North Dakota?",
+        "Sources and review notes",
+        "Explore more North Dakota guides",
+        "North Dakota Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/iowa/",
+      "status": 200,
+      "title": "Medicare in Iowa: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Iowa guide",
+        "Iowa at a glance",
+        "How Medicare coverage fits together in Iowa",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Iowa Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Iowa by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Iowa",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Iowa",
+        "Frequently asked questions",
+        "Are Iowa’s age-65 Medigap examples valid for someone younger with a disability?",
+        "Can I use an Iowa Advantage plan for care across the state border?",
+        "Sources and review notes",
+        "Explore more Iowa guides",
+        "Iowa Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/kansas/",
+      "status": 200,
+      "title": "Medicare in Kansas: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Kansas guide",
+        "Kansas at a glance",
+        "How Medicare coverage fits together in Kansas",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Kansas Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Kansas by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Kansas",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Kansas",
+        "Frequently asked questions",
+        "Does Kansas require Medigap access for qualifying people under 65?",
+        "Is a Kansas Medicare SELECT policy the same as a traditional supplement?",
+        "Sources and review notes",
+        "Explore more Kansas guides",
+        "Kansas Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/south-carolina/",
+      "status": 200,
+      "title": "Medicare in South Carolina: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this South Carolina guide",
+        "South Carolina at a glance",
+        "How Medicare coverage fits together in South Carolina",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "South Carolina Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in South Carolina by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in South Carolina",
+        "Enrollment and changing coverage",
+        "Local Medicare help in South Carolina",
+        "Frequently asked questions",
+        "Is SCHIP the same as a BlueCross BlueShield Medigap policy?",
+        "What should I compare if I am under 65 on Medicare in South Carolina?",
+        "Sources and review notes",
+        "Explore more South Carolina guides",
+        "South Carolina Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/alabama/",
+      "status": 200,
+      "title": "Medicare in Alabama: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Alabama guide",
+        "Alabama at a glance",
+        "How Medicare coverage fits together in Alabama",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Alabama Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Alabama by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Alabama",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Alabama",
+        "Frequently asked questions",
+        "Does Medicare disability before 65 guarantee Medigap in Alabama?",
+        "How can I compare care in two Alabama counties?",
+        "Sources and review notes",
+        "Explore more Alabama guides",
+        "Alabama Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/alabama/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Alabama 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in Alabama",
+        "Mutual of Omaha",
+        "USAA",
+        "State Farm",
+        "AARP / UnitedHealthcare",
+        "MedMutual Protect (Medical Mutual of Ohio)",
+        "Medicare Supplement Prices in Alabama",
+        "Plan G vs. Plan N in Alabama",
+        "Alabama Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Alabama ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/iowa/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Iowa 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in Iowa",
+        "MedMutual Protect",
+        "State Farm",
+        "Transamerica",
+        "Wellcare",
+        "Philadelphia American",
+        "Iowa Medigap Premium Comparison",
+        "Plan G vs. Plan N in Iowa",
+        "Iowa Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Compare Iowa Medigap Rates Before Your Open Enrollment Window Closes"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/kansas/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Kansas 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Compare the Best Medicare Supplement Plans in Kansas",
+        "Farm Bureau Insurance",
+        "Wellcare",
+        "Aetna",
+        "New Era Life",
+        "Blue Cross Blue Shield of Kansas",
+        "Kansas Medigap Premium Comparison",
+        "Plan G vs. Plan N in Kansas",
+        "Kansas Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Compare Kansas Medigap Rates Before Your Open Enrollment Window Closes"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/north-dakota/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in North Dakota 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Compare the Best Medicare Supplement Plans in North Dakota",
+        "Atlantic Capital",
+        "Cigna",
+        "Blue Cross Blue Shield of North Dakota",
+        "State Farm",
+        "Transamerica",
+        "Medicare Supplement Prices in North Dakota",
+        "Plan G vs. Plan N in North Dakota",
+        "North Dakota Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your North Dakota ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/south-carolina/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in South Carolina 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Best Medicare Supplement Companies in South Carolina",
+        "Farm Bureau Insurance",
+        "Transamerica",
+        "Mutual of Omaha",
+        "USAA",
+        "Nassau",
+        "South Carolina Medigap Premium Comparison",
+        "Plan G vs. Plan N in South Carolina",
+        "South Carolina Medigap Rules and Regulations",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your South Carolina ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/alabama-medigap-plans/",
+      "status": 200,
+      "title": "Alabama Medigap Plans 2026: Best Medicare Supplement Plans in AL | MedicareFAQ",
+      "headings": [
+        "Medigap in Alabama",
+        "Alabama Medigap Rules",
+        "Top Carriers in Alabama",
+        "Most Popular Plans in Alabama",
+        "Explore Medigap Plans in Nearby States",
+        "Compare Alabama Medigap Rates"
+      ]
+    }
+  ],
+  "proposedAbsent": true,
+  "notes": "Kansas substring search initially included Arkansas; unrelated matches excluded. Existing Alabama Medigap alternative retained; no cost-help route found."
+}

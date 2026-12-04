@@ -56,6 +56,7 @@ export default function KansasPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
       <PageContent />
+    <p className="container my-6">Need assistance with premiums or medical bills? Read <a className="text-[#0066cc] underline" href="/medicare-by-state/kansas/help-paying-medicare-costs/">help paying Medicare costs in Kansas</a> for state programs and application steps.</p>
     <StateHubBacklink slug="kansas" name="Kansas" />
     </SiteLayout>
   );

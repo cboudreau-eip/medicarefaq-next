@@ -3,6 +3,11 @@
   "slug": "south-carolina",
   "related": [
     {
+      "title": "Help Paying Medicare Costs in South Carolina",
+      "description": "Find South Carolina Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
+      "href": "/medicare-by-state/south-carolina/help-paying-medicare-costs/"
+    },
+    {
       "title": "South Carolina Medicare Supplement",
       "description": "Explore state Medigap coverage and policy choices.",
       "href": "/medicare-supplement-plans/south-carolina/"
@@ -315,6 +320,10 @@
       "level": 2,
       "text": "Help paying Medicare costs in South Carolina",
       "id": "help-paying-costs"
+    },
+    {
+      "type": "paragraph",
+      "content": "For eligibility guidance, application routes and follow-up steps, read [Help Paying Medicare Costs in South Carolina](/medicare-by-state/south-carolina/help-paying-medicare-costs/)."
     },
     {
       "type": "paragraph",

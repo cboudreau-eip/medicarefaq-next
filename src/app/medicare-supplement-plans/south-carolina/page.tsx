@@ -46,6 +46,7 @@ export default function SouthCarolinaPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
       <SouthCarolinaPageContent />
+    <p className="container my-6">Need assistance with premiums or medical bills? Read <a className="text-[#0066cc] underline" href="/medicare-by-state/south-carolina/help-paying-medicare-costs/">help paying Medicare costs in South Carolina</a> for state programs and application steps.</p>
     <StateHubBacklink slug="south-carolina" name="South Carolina" />
     </SiteLayout>
   );

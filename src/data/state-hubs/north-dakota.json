@@ -9,6 +9,11 @@
   "helpUrl": "https://www.insurance.nd.gov/consumers/medicare/medicare-financial-assistance-programs",
   "related": [
     {
+      "title": "Help Paying Medicare Costs in North Dakota",
+      "description": "Find North Dakota Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
+      "href": "/medicare-by-state/north-dakota/help-paying-medicare-costs/"
+    },
+    {
       "title": "North Dakota Medicare Supplement",
       "description": "Explore state Medigap coverage and policy choices.",
       "href": "/medicare-supplement-plans/north-dakota/"
@@ -315,6 +320,10 @@
       "level": 2,
       "text": "Help paying Medicare costs in North Dakota",
       "id": "help-paying-costs"
+    },
+    {
+      "type": "paragraph",
+      "content": "For eligibility guidance, application routes and follow-up steps, read [Help Paying Medicare Costs in North Dakota](/medicare-by-state/north-dakota/help-paying-medicare-costs/)."
     },
     {
       "type": "paragraph",

@@ -1,0 +1,32 @@
+[
+  {
+    "key": "alabama-cost-help",
+    "path": "/medicare-by-state/alabama/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in Alabama",
+    "slug": "alabama"
+  },
+  {
+    "key": "iowa-cost-help",
+    "path": "/medicare-by-state/iowa/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in Iowa",
+    "slug": "iowa"
+  },
+  {
+    "key": "kansas-cost-help",
+    "path": "/medicare-by-state/kansas/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in Kansas",
+    "slug": "kansas"
+  },
+  {
+    "key": "north-dakota-cost-help",
+    "path": "/medicare-by-state/north-dakota/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in North Dakota",
+    "slug": "north-dakota"
+  },
+  {
+    "key": "south-carolina-cost-help",
+    "path": "/medicare-by-state/south-carolina/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in South Carolina",
+    "slug": "south-carolina"
+  }
+]

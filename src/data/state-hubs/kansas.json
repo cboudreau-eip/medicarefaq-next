@@ -3,6 +3,11 @@
   "slug": "kansas",
   "related": [
     {
+      "title": "Help Paying Medicare Costs in Kansas",
+      "description": "Find Kansas Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
+      "href": "/medicare-by-state/kansas/help-paying-medicare-costs/"
+    },
+    {
       "title": "Kansas Medicare Supplement",
       "description": "Explore state Medigap coverage and policy choices.",
       "href": "/medicare-supplement-plans/kansas/"
@@ -315,6 +320,10 @@
       "level": 2,
       "text": "Help paying Medicare costs in Kansas",
       "id": "help-paying-costs"
+    },
+    {
+      "type": "paragraph",
+      "content": "For eligibility guidance, application routes and follow-up steps, read [Help Paying Medicare Costs in Kansas](/medicare-by-state/kansas/help-paying-medicare-costs/)."
     },
     {
       "type": "paragraph",

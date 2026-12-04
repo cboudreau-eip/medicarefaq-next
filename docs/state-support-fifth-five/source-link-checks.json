@@ -1,0 +1,208 @@
+{
+  "ok": true,
+  "checked": "2026-12-04T19:43:43.810Z",
+  "results": [
+    {
+      "url": "https://medicaid.alabama.gov/content/10.0_contact/10.2_Applicant_Contacts.aspx",
+      "status": 0,
+      "error": "fetch failed",
+      "browserStatus": 200,
+      "browserTitle": "Alabama Medicaid",
+      "verification": "Edge default TLS validation"
+    },
+    {
+      "url": "https://www.medicaid.alabama.gov/content/7.0_Providers/7.1_Third_Party/7.1.3_Medicare-Related_Programs.aspx",
+      "status": 0,
+      "error": "fetch failed",
+      "browserStatus": 200,
+      "browserTitle": "Alabama Medicaid",
+      "verification": "Edge default TLS validation"
+    },
+    {
+      "url": "https://www.medicaid.alabama.gov/content/3.0_Apply/3.2_Qualifying/3.2.6_Help_Paying_Medicare.aspx",
+      "status": 0,
+      "error": "fetch failed",
+      "browserStatus": 200,
+      "browserTitle": "Alabama Medicaid",
+      "verification": "Edge default TLS validation"
+    },
+    {
+      "url": "https://medicaid.alabama.gov/documents/9.0_Resources/9.2_Administrative_Code/9.2_Adm_Code_Chap_25_Eligibility_7-15-23.pdf",
+      "status": 0,
+      "error": "fetch failed",
+      "browserStatus": 200,
+      "browserTitle": "",
+      "verification": "Edge default TLS validation"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/costs/help/medicare-savings-programs",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/costs/help/medicare-savings-programs"
+    },
+    {
+      "url": "https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program"
+    },
+    {
+      "url": "https://www.medicare.gov/prescription-payment-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/prescription-payment-plan"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/alabama/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/alabama/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/medicare-savings-programs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/medicare-savings-programs/"
+    },
+    {
+      "url": "https://hhs.iowa.gov/medicaid/plans-programs/fee-service/medicare-savings-program",
+      "status": 200,
+      "finalUrl": "https://hhs.iowa.gov/medicaid/plans-programs/fee-service/medicare-savings-program"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/alabama/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/alabama/"
+    },
+    {
+      "url": "https://alabamaageline.gov/ship/",
+      "status": 200,
+      "finalUrl": "https://alabamaageline.gov/ship/"
+    },
+    {
+      "url": "https://shiip.iowa.gov/medicare-savings-programs",
+      "status": 200,
+      "finalUrl": "https://shiip.iowa.gov/medicare-savings-programs"
+    },
+    {
+      "url": "https://hhs.iowa.gov/assistance-programs/apply",
+      "status": 200,
+      "finalUrl": "https://hhs.iowa.gov/assistance-programs/apply"
+    },
+    {
+      "url": "https://shiip.iowa.gov/",
+      "status": 200,
+      "finalUrl": "https://shiip.iowa.gov/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/iowa/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/iowa/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/iowa/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/iowa/"
+    },
+    {
+      "url": "https://www.kancare.ks.gov/apply-now",
+      "status": 200,
+      "finalUrl": "https://www.kancare.ks.gov/apply-now"
+    },
+    {
+      "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+      "status": 200,
+      "finalUrl": "https://www.ssa.gov/medicare/part-d-extra-help"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/kansas/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/kansas/"
+    },
+    {
+      "url": "https://www.kancare.ks.gov/home/showpublisheddocument/6666/639105562892800000",
+      "status": 200,
+      "finalUrl": "https://www.kancare.ks.gov/home/showpublisheddocument/6666/639105562892800000"
+    },
+    {
+      "url": "https://www.kancare.ks.gov/home/showpublisheddocument/4221/638646958629200000",
+      "status": 200,
+      "finalUrl": "https://www.kancare.ks.gov/home/showpublisheddocument/4221/638646958629200000"
+    },
+    {
+      "url": "https://www.kancare.ks.gov/home/showpublisheddocument/6204/639013856776770000",
+      "status": 200,
+      "finalUrl": "https://www.kancare.ks.gov/home/showpublisheddocument/6204/639013856776770000"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/kansas/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/kansas/"
+    },
+    {
+      "url": "https://www.kdads.ks.gov/services-programs/aging/medicare-programs/senior-health-insurance-counseling-for-kansas-shick",
+      "status": 200,
+      "finalUrl": "https://www.kdads.ks.gov/services-programs/aging/medicare-programs/senior-health-insurance-counseling-for-kansas-shick"
+    },
+    {
+      "url": "https://www.hhs.nd.gov/sites/default/files/documents/EA/application-for-assistance-guidebook-exclusion.pdf",
+      "status": 200,
+      "finalUrl": "https://www.hhs.nd.gov/sites/default/files/documents/EA/application-for-assistance-guidebook-exclusion.pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/north-dakota/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/north-dakota/"
+    },
+    {
+      "url": "https://www.hhs.nd.gov/healthcare/medicaid/eligibility",
+      "status": 200,
+      "finalUrl": "https://www.hhs.nd.gov/healthcare/medicaid/eligibility"
+    },
+    {
+      "url": "https://www.hhs.nd.gov/applyforhelp",
+      "status": 200,
+      "finalUrl": "https://www.hhs.nd.gov/applyforhelp"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/north-dakota/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/north-dakota/"
+    },
+    {
+      "url": "https://www.insurance.nd.gov/consumers/medicare/medicare-financial-assistance-programs",
+      "status": 200,
+      "finalUrl": "https://www.insurance.nd.gov/consumers/medicare/medicare-financial-assistance-programs"
+    },
+    {
+      "url": "https://www.scdhhs.gov/members/program-eligibility-and-income-limits",
+      "status": 200,
+      "finalUrl": "https://www.scdhhs.gov/members/program-eligibility-and-income-limits"
+    },
+    {
+      "url": "https://www.scdhhs.gov/members/getting-started",
+      "status": 200,
+      "finalUrl": "https://www.scdhhs.gov/members/getting-started"
+    },
+    {
+      "url": "https://www.insurance.nd.gov/consumers/medicare",
+      "status": 200,
+      "finalUrl": "https://www.insurance.nd.gov/consumers/medicare"
+    },
+    {
+      "url": "https://www.scdhhs.gov/members/annual-reviews/resources",
+      "status": 200,
+      "finalUrl": "https://www.scdhhs.gov/members/annual-reviews/resources"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/south-carolina/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/south-carolina/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/south-carolina/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/south-carolina/"
+    },
+    {
+      "url": "https://aging.sc.gov/programs-initiatives/medicare-and-medicare-fraud",
+      "status": 200,
+      "finalUrl": "https://aging.sc.gov/programs-initiatives/medicare-and-medicare-fraud"
+    }
+  ]
+}
