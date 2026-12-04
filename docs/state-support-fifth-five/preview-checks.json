@@ -1,0 +1,174 @@
+{
+  "checked": "2026-12-04T19:47:12.208Z",
+  "base": "https://medicarefaq-next-78o40jor0-elite-insurance-partners.vercel.app",
+  "ok": true,
+  "results": [
+    {
+      "key": "alabama-cost-help",
+      "url": "https://medicarefaq-next-78o40jor0-elite-insurance-partners.vercel.app/medicare-by-state/alabama/help-paying-medicare-costs/",
+      "words": 1522,
+      "ctaFraction": 0.15,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "previewNoindex": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "iowa-cost-help",
+      "url": "https://medicarefaq-next-78o40jor0-elite-insurance-partners.vercel.app/medicare-by-state/iowa/help-paying-medicare-costs/",
+      "words": 1481,
+      "ctaFraction": 0.148,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "previewNoindex": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "kansas-cost-help",
+      "url": "https://medicarefaq-next-78o40jor0-elite-insurance-partners.vercel.app/medicare-by-state/kansas/help-paying-medicare-costs/",
+      "words": 1520,
+      "ctaFraction": 0.142,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "previewNoindex": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "north-dakota-cost-help",
+      "url": "https://medicarefaq-next-78o40jor0-elite-insurance-partners.vercel.app/medicare-by-state/north-dakota/help-paying-medicare-costs/",
+      "words": 1551,
+      "ctaFraction": 0.148,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "previewNoindex": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "south-carolina-cost-help",
+      "url": "https://medicarefaq-next-78o40jor0-elite-insurance-partners.vercel.app/medicare-by-state/south-carolina/help-paying-medicare-costs/",
+      "words": 1512,
+      "ctaFraction": 0.146,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "previewNoindex": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/medicare-by-state/alabama/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/alabama/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/iowa/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/iowa/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/kansas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/kansas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/north-dakota/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/north-dakota/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/south-carolina/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/south-carolina/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}
