@@ -5,7 +5,7 @@
   "dek": "Compare coverage for everyday care and time away from home, understand Florida Medigap protections, and find local help.",
   "ship": "SHINE",
   "phone": "1-800-963-5337",
-  "shipUrl": "https://www.floridashine.org/Contact-Us.aspx",
+  "shipUrl": "https://elderaffairs.org/contact-us/",
   "helpUrl": "https://www.myflfamilies.com/medicaid/",
   "title": "Medicare in Florida: Coverage Options, Plans and Local Help",
   "reviewed": "2026-12-03",
@@ -333,7 +333,7 @@
     },
     {
       "type": "paragraph",
-      "content": "[SHINE](https://www.floridashine.org/Contact-Us.aspx) provides Medicare counseling. Call **1-800-963-5337**. Bring your Medicare start dates, coverage notices, medication list, provider list and any proposed policy documents. This public counseling resource is separate from MedicareFAQ’s optional plan-comparison form."
+      "content": "[SHINE](https://elderaffairs.org/contact-us/) provides Medicare counseling. Call **1-800-963-5337**. Bring your Medicare start dates, coverage notices, medication list, provider list and any proposed policy documents. This public counseling resource is separate from MedicareFAQ’s optional plan-comparison form."
     },
     {
       "type": "heading",
@@ -375,7 +375,7 @@
       "type": "list",
       "items": [
         "[Florida rules and guidance](https://www.myfloridacfo.com/division/consumers/understanding-insurance/medicare-supplement-insurance-overview)",
-        "[SHINE](https://www.floridashine.org/Contact-Us.aspx)",
+        "[SHINE](https://elderaffairs.org/contact-us/)",
         "[State financial assistance](https://www.myflfamilies.com/medicaid/)",
         "[Medicare coverage comparison](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)",
         "[Medigap benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)",

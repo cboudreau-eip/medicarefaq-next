@@ -21,6 +21,6 @@ Sources:
 - [Drug coverage choices](https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage)
 - [Enrollment](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan)
 - [Special Enrollment Periods](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods)
-- [SHINE](https://www.floridashine.org/Contact-Us.aspx)
+- [SHINE](https://elderaffairs.org/contact-us/)
 - [Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)
 - [Payment Plan](https://www.medicare.gov/prescription-payment-plan)

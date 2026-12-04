@@ -53,7 +53,7 @@ A concrete pharmacy example: Humana Value Rx’s 2027 Florida summary lists a 30
 
 ## Help paying for Florida prescriptions
 
-Ask [Florida SHINE](https://www.floridashine.org/Contact-Us.aspx) for free counseling at **1-800-963-5337** (TDD/TTY 1-800-955-8770). [Social Security’s Extra Help application](https://www.ssa.gov/medicare/part-d-extra-help) is available before or after Part D enrollment. Enter your assistance status correctly when comparing premiums and refills. The optional plan form on this page does not apply for Extra Help.
+Ask [Florida SHINE](https://elderaffairs.org/contact-us/) for free counseling at **1-800-963-5337** (TDD/TTY 1-800-955-8770). [Social Security’s Extra Help application](https://www.ssa.gov/medicare/part-d-extra-help) is available before or after Part D enrollment. Enter your assistance status correctly when comparing premiums and refills. The optional plan form on this page does not apply for Extra Help.
 
 For Medicare premium help, review [Medicare Savings Programs](/faqs/medicare-savings-programs/). The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) can spread covered drug payments, but it is not a discount and does not replace assistance screening.
 
@@ -83,7 +83,7 @@ Sources checked December 4, 2026. Eligibility and plan details can change. Confi
 - [Drug coverage choices](https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage)
 - [Enrollment](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan)
 - [Special Enrollment Periods](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods)
-- [SHINE](https://www.floridashine.org/Contact-Us.aspx)
+- [SHINE](https://elderaffairs.org/contact-us/)
 - [Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)
 - [Payment Plan](https://www.medicare.gov/prescription-payment-plan)
 

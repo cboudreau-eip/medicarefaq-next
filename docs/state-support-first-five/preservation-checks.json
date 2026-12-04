@@ -1,0 +1,28 @@
+{
+  "supportingPages": [
+    {
+      "file": "src/app/medicare-supplement-plans/florida/page.tsx",
+      "trackingPreserved": true
+    },
+    {
+      "file": "src/app/medicare-supplement-plans/new-jersey/page.tsx",
+      "trackingPreserved": true
+    },
+    {
+      "file": "src/app/medicare-supplement-plans/new-york/page.tsx",
+      "trackingPreserved": true
+    },
+    {
+      "file": "src/app/medicare-supplement-plans/pennsylvania/page.tsx",
+      "trackingPreserved": true
+    },
+    {
+      "file": "src/app/medicare-supplement-plans/texas/page.tsx",
+      "trackingPreserved": true
+    }
+  ],
+  "unrelatedNationalArticlesUnchanged": true,
+  "siteLayoutUnchanged": true,
+  "sharedCtaUnchanged": true,
+  "cmsAndChatGatesUnchanged": true
+}

@@ -70,7 +70,7 @@ export default function StateSupportPage() {
       <div className={`container ${styles.layout}`}>
         <aside className={styles.contents}><nav aria-label="On this page"><h2>In this Florida guide</h2>
           {headings.map(section => <a key={section.id} href={`#${section.id}`}>{section.text}</a>)}<a href="#faqs">Frequently asked questions</a>
-        </nav><div className={styles.localHelp}><strong>Free Florida counseling</strong><p><a href="https://www.floridashine.org/Contact-Us.aspx">SHINE</a><br/><a href="tel:18009635337">1-800-963-5337</a></p></div></aside>
+        </nav><div className={styles.localHelp}><strong>Free Florida counseling</strong><p><a href="https://elderaffairs.org/contact-us/">SHINE</a><br/><a href="tel:18009635337">1-800-963-5337</a></p></div></aside>
         <article className={styles.article}>
           <section aria-labelledby="at-a-glance"><h2 id="at-a-glance" className="!mt-0">At a glance</h2><ul>{data.keyTakeaways.map(item => <li key={item}>{item}</li>)}</ul></section>
           {sections.map((section, index) => <Fragment key={index}>
