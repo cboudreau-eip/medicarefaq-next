@@ -1,0 +1,188 @@
+{
+  "checked": "2026-12-04T13:32:46.617Z",
+  "base": "https://www.medicarefaq.com",
+  "ok": true,
+  "rows": [
+    {
+      "slug": "colorado",
+      "url": "https://www.medicarefaq.com/medicare-by-state/colorado/",
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schemaTypes": true,
+        "faqParity": true,
+        "uniqueIds": true,
+        "anchors": true,
+        "cta": true,
+        "ctaAfterIntroduction": true,
+        "ctaFirst30Percent": true,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1732,
+      "ctaFraction": 0.159,
+      "title": "Medicare in Colorado: Coverage Options, Plans and Local Help | MedicareFAQ"
+    },
+    {
+      "slug": "indiana",
+      "url": "https://www.medicarefaq.com/medicare-by-state/indiana/",
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schemaTypes": true,
+        "faqParity": true,
+        "uniqueIds": true,
+        "anchors": true,
+        "cta": true,
+        "ctaAfterIntroduction": true,
+        "ctaFirst30Percent": true,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1764,
+      "ctaFraction": 0.156,
+      "title": "Medicare in Indiana: Coverage Options, Plans and Local Help | MedicareFAQ"
+    },
+    {
+      "slug": "iowa",
+      "url": "https://www.medicarefaq.com/medicare-by-state/iowa/",
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schemaTypes": true,
+        "faqParity": true,
+        "uniqueIds": true,
+        "anchors": true,
+        "cta": true,
+        "ctaAfterIntroduction": true,
+        "ctaFirst30Percent": true,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1750,
+      "ctaFraction": 0.157,
+      "title": "Medicare in Iowa: Coverage Options, Plans and Local Help | MedicareFAQ"
+    },
+    {
+      "slug": "kansas",
+      "url": "https://www.medicarefaq.com/medicare-by-state/kansas/",
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schemaTypes": true,
+        "faqParity": true,
+        "uniqueIds": true,
+        "anchors": true,
+        "cta": true,
+        "ctaAfterIntroduction": true,
+        "ctaFirst30Percent": true,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1727,
+      "ctaFraction": 0.158,
+      "title": "Medicare in Kansas: Coverage Options, Plans and Local Help | MedicareFAQ"
+    },
+    {
+      "slug": "south-carolina",
+      "url": "https://www.medicarefaq.com/medicare-by-state/south-carolina/",
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schemaTypes": true,
+        "faqParity": true,
+        "uniqueIds": true,
+        "anchors": true,
+        "cta": true,
+        "ctaAfterIntroduction": true,
+        "ctaFirst30Percent": true,
+        "noPlaceholders": true,
+        "indexable": true
+      },
+      "words": 1766,
+      "ctaFraction": 0.16,
+      "title": "Medicare in South Carolina: Coverage Options, Plans and Local Help | MedicareFAQ"
+    }
+  ],
+  "linkResults": [
+    {
+      "path": "/medicare-supplement-plans/colorado/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-c/medicare-advantage-plans/",
+      "status": 200
+    },
+    {
+      "path": "/original-medicare/medicare-parts/medicare-part-d/",
+      "status": 200
+    },
+    {
+      "path": "/original-medicare/medicare-enrollment-periods/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/what-to-do-with-medicare-if-youre-moving-medicare-change-of-address/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/indiana/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/iowa/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/kansas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/south-carolina/",
+      "status": 200
+    }
+  ],
+  "backlinks": [
+    {
+      "path": "/medicare-supplement-plans/colorado/",
+      "status": 200,
+      "hasHubLink": true
+    },
+    {
+      "path": "/medicare-supplement-plans/indiana/",
+      "status": 200,
+      "hasHubLink": true
+    },
+    {
+      "path": "/medicare-supplement-plans/iowa/",
+      "status": 200,
+      "hasHubLink": true
+    },
+    {
+      "path": "/medicare-supplement-plans/kansas/",
+      "status": 200,
+      "hasHubLink": true
+    },
+    {
+      "path": "/medicare-supplement-plans/south-carolina/",
+      "status": 200,
+      "hasHubLink": true
+    }
+  ],
+  "sitemapOk": true
+}

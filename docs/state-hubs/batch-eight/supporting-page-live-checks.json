@@ -1,0 +1,56 @@
+{
+  "checked": "2026-12-04T13:32:43.458Z",
+  "ok": true,
+  "results": [
+    {
+      "slug": "colorado",
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/colorado/",
+      "checks": {
+        "http": true,
+        "required": true,
+        "staleClaimsAbsent": true,
+        "backlink": true
+      }
+    },
+    {
+      "slug": "indiana",
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/indiana/",
+      "checks": {
+        "http": true,
+        "required": true,
+        "staleClaimsAbsent": true,
+        "backlink": true
+      }
+    },
+    {
+      "slug": "iowa",
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/iowa/",
+      "checks": {
+        "http": true,
+        "required": true,
+        "staleClaimsAbsent": true,
+        "backlink": true
+      }
+    },
+    {
+      "slug": "kansas",
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/kansas/",
+      "checks": {
+        "http": true,
+        "required": true,
+        "staleClaimsAbsent": true,
+        "backlink": true
+      }
+    },
+    {
+      "slug": "south-carolina",
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/south-carolina/",
+      "checks": {
+        "http": true,
+        "required": true,
+        "staleClaimsAbsent": true,
+        "backlink": true
+      }
+    }
+  ]
+}
