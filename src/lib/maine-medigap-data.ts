@@ -2,7 +2,7 @@
  * Maine Medicare Supplement Data
  * Key facts:
  * - Community rating: same premium regardless of age or gender
- * - Year-round guaranteed issue: insurers cannot deny coverage or charge more for pre-existing conditions
+ * - Conditional continuity-of-coverage switching protection
  * - Maine extends Medicare Advantage trial period to 3 years (vs. 1 year federally)
  * - No birthday rule
  * - Medco Containment: lowest Plan G at $235/mo, lowest Plan N at $189/mo
@@ -131,7 +131,7 @@ export const CARRIERS: Carrier[] = [
     planNMonthly: "$N/A",
     amBest: "A+",
     highlight:
-      "Mutual of Omaha offers the lowest Plan M in Maine at $186/mo and is one of the few carriers using community pricing in Maine, meaning your premium stays the same regardless of age. HDG Plan G is available from $58/mo.",
+      "Mutual of Omaha offers the lowest Plan M in Maine at $186/mo and is subject to Maine rating rules. Confirm current rates and discounts. HDG Plan G is available from $58/mo.",
     pros: [
       "Lowest Plan M in Maine at $186/mo",
       "Community pricing: same rate at any age",
@@ -163,29 +163,29 @@ export const STATE_RULES = [
       "Maine law requires all Medigap carriers to use community rating, meaning every enrollee pays the same premium regardless of age or gender. Your premium will not increase simply because you get older. Premiums can still rise due to inflation and medical cost trends, but age alone is never a factor.",
   },
   {
-    title: "Year-Round Guaranteed Issue",
+    title: "Maine protects qualifying replacements to the same or lesser benefits when there has been no gap in supplemental coverage exceeding 90 days since open enrollment. Each insurer also designates an annual guaranteed-issue period for Plan A. These protections do not guarantee unrestricted changes to any letter. Ask Maine SHIP to confirm your rights and dates.",
     description:
-      "Maine is one of a small number of states that requires carriers to offer guaranteed issue Medigap coverage year-round. Insurers cannot deny your application or charge a higher premium based on pre-existing conditions at any time of year, not just during your initial Open Enrollment Period.",
+      "Maine protects qualifying replacements to the same or lesser benefits when there has been no gap in supplemental coverage exceeding 90 days since open enrollment. Each insurer also designates an annual guaranteed-issue period for Plan A. These protections do not guarantee unrestricted changes to any letter. Ask Maine SHIP to confirm your rights and dates.",
   },
   {
     title: "Extended Medicare Advantage Trial Period",
     description:
-      "Federal law gives you one year to try Medicare Advantage and return to Original Medicare with guaranteed Medigap rights. Maine extends this trial period to three years. If you enrolled in an MA plan and want to switch back to Medigap, you have up to three years to do so with full guaranteed issue protections.",
+      "Maine has extended three-year Medicare Advantage trial rights for qualifying first-time situations. The applicable supplement benefits and 90-day application deadline depend on how you entered Advantage. You must also have a valid Medicare election period to leave Advantage. Ask SHIP to coordinate both sets of rules.",
   },
   {
     title: "No Birthday Rule",
     description:
-      "Maine does not have a birthday rule. However, because Maine already requires year-round guaranteed issue, a birthday rule is unnecessary. You can switch Medigap plans at any time of year without medical underwriting.",
+      "Maine protects qualifying replacements to the same or lesser benefits when there has been no gap in supplemental coverage exceeding 90 days since open enrollment. Each insurer also designates an annual guaranteed-issue period for Plan A. These protections do not guarantee unrestricted changes to any letter. Ask Maine SHIP to confirm your rights and dates.",
   },
   {
     title: "Attained-Age vs. Community Pricing",
     description:
-      "While Maine law requires community rating, some carriers use attained-age pricing structures in their filings. Always confirm the pricing method with the carrier before enrolling. Community-rated plans are generally the better long-term value because your premium does not increase as you age.",
+      "Maine requires community rating. Confirm the current premium, any permitted discounts and renewal changes for the policy. Community rating does not mean rates can never rise.",
   },
   {
-    title: "Under-65 Coverage Not Required",
+    title: "Under-65 Open Enrollment",
     description:
-      "Maine does not require carriers to offer Medigap to Medicare beneficiaries under age 65 who qualify due to disability. If you are under 65 and on Medicare, contact the Maine Bureau of Insurance at (800) 300-5000 to learn which carriers voluntarily offer coverage.",
+      "Maine provides disabled Medicare beneficiaries a six-month Medigap open enrollment period tied to Part B and another six-month opportunity at age 65. Ask SHIP at 1-877-353-3771 about your dates, premiums and policy choices.",
   },
 ];
 
@@ -221,12 +221,12 @@ export const FAQS = [
   {
     question: "Does Maine have a birthday rule for Medigap?",
     answer:
-      "No, Maine does not have a birthday rule. However, Maine already provides year-round guaranteed issue, which is a stronger protection than a birthday rule. You can switch Medigap plans at any time without medical underwriting.",
+      "Maine protects qualifying replacements to the same or lesser benefits when there has been no gap in supplemental coverage exceeding 90 days since open enrollment. Each insurer also designates an annual guaranteed-issue period for Plan A. These protections do not guarantee unrestricted changes to any letter. Ask Maine SHIP to confirm your rights and dates.",
   },
   {
     question: "Can I be denied Medigap coverage in Maine?",
     answer:
-      "No. Maine law requires carriers to offer guaranteed issue Medigap coverage year-round. Insurers cannot deny your application or charge higher premiums based on pre-existing conditions at any time of year.",
+      "Maine protects qualifying replacements to the same or lesser benefits when there has been no gap in supplemental coverage exceeding 90 days since open enrollment. Each insurer also designates an annual guaranteed-issue period for Plan A. These protections do not guarantee unrestricted changes to any letter. Ask Maine SHIP to confirm your rights and dates.",
   },
   {
     question: "What is community rating and how does it benefit Maine residents?",
@@ -241,12 +241,12 @@ export const FAQS = [
   {
     question: "What is Maine's extended Medicare Advantage trial period?",
     answer:
-      "Federal law gives you one year to try Medicare Advantage and return to Original Medicare with guaranteed Medigap rights. Maine extends this to three years. If you enrolled in a Medicare Advantage plan and want to switch back to Medigap, you have up to three years to do so without medical underwriting.",
+      "Maine has extended three-year Medicare Advantage trial rights for qualifying first-time situations. The applicable supplement benefits and 90-day application deadline depend on how you entered Advantage. You must also have a valid Medicare election period to leave Advantage. Ask SHIP to coordinate both sets of rules.",
   },
   {
     question: "Is Medigap available to Medicare beneficiaries under 65 in Maine?",
     answer:
-      "Maine does not require carriers to offer Medigap to under-65 Medicare beneficiaries. However, some carriers voluntarily offer coverage. Contact the Maine Bureau of Insurance at (800) 300-5000 or Maine SHIP at (877) 353-3771 for a list of carriers that do.",
+      "Maine provides disabled Medicare beneficiaries a six-month Medigap open enrollment period tied to Part B and another six-month opportunity at age 65. Ask SHIP at 1-877-353-3771 about your dates, premiums and policy choices.",
   },
   {
     question: "What is the best Medigap carrier in Maine for financial strength?",

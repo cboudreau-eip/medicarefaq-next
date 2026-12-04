@@ -1,0 +1,62 @@
+[
+  {
+    "url": "https://insurance.arkansas.gov/consumer-assistance/medicare-resources/shiip/",
+    "checked": "2026-12-04",
+    "role": "State rule, local assistance or carrier evidence"
+  },
+  {
+    "url": "https://humanservices.arkansas.gov/divisions-shared-services/county-operations/medicaid-quick-reference-chart/",
+    "checked": "2026-12-04",
+    "role": "State rule, local assistance or carrier evidence"
+  },
+  {
+    "url": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage",
+    "checked": "2026-12-04",
+    "role": "Federal coverage/enrollment reference"
+  },
+  {
+    "url": "https://codeofarrules.arkansas.gov/Rules/Rule?chapterID=39&levelType=section&partID=1189&sectionID=43198&subChapterID=51&subPartID=6648&titleID=23",
+    "checked": "2026-12-04",
+    "role": "State rule, local assistance or carrier evidence"
+  },
+  {
+    "url": "https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf",
+    "checked": "2026-12-04",
+    "role": "State rule, local assistance or carrier evidence"
+  },
+  {
+    "url": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits",
+    "checked": "2026-12-04",
+    "role": "Federal coverage/enrollment reference"
+  },
+  {
+    "url": "https://www.statefarm.com/insurance/health/medicare-supplemental-arkansas",
+    "checked": "2026-12-04",
+    "role": "State rule, local assistance or carrier evidence"
+  },
+  {
+    "url": "https://www.humana.com/medicare/medicare-supplement-plans/plan-g",
+    "checked": "2026-12-04",
+    "role": "State rule, local assistance or carrier evidence"
+  },
+  {
+    "url": "https://www.medicare.gov/plan-compare/",
+    "checked": "2026-12-04",
+    "role": "Federal coverage/enrollment reference"
+  },
+  {
+    "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+    "checked": "2026-12-04",
+    "role": "Federal assistance application"
+  },
+  {
+    "url": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan",
+    "checked": "2026-12-04",
+    "role": "Federal coverage/enrollment reference"
+  },
+  {
+    "url": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/when",
+    "checked": "2026-12-04",
+    "role": "Federal coverage/enrollment reference"
+  }
+]

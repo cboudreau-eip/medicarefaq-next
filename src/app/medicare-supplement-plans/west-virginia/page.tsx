@@ -1,3 +1,4 @@
+import StateHubBacklink from "@/components/StateHubBacklink";
 import type { Metadata } from "next";
 import SiteLayout from "@/components/SiteLayout";
 import PageContent from "./PageContent";
@@ -45,6 +46,7 @@ export default function WestVirginiaPageContentPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
       <PageContent />
+    <StateHubBacklink slug="west-virginia" name="West Virginia" />
     </SiteLayout>
   );
 }

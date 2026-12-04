@@ -4,7 +4,7 @@
  * Maine Medicare Supplement Comparison Page
  * Route: /medicare-supplement-plans/maine/
  * Key differentiators: Community rating (same premium at any age),
- *                      Year-round guaranteed issue (no medical underwriting ever),
+ *                      Conditional continuity-of-coverage switching protection,
  *                      Extended MA trial period (3 years vs. 1 year federally),
  *                      Medco Containment lowest Plan G at $235/mo and Plan N at $189/mo,
  *                      State Farm A++ rated with local agents,
@@ -237,7 +237,7 @@ export default function MainePageContent() {
               Updated May 2026
             </span>
             <span className="text-xs font-bold px-3 py-1 rounded-full border bg-emerald-100 text-emerald-800 border-emerald-200">
-              Year-Round Guaranteed Issue
+              Conditional Switching Rights
             </span>
             <span className="text-xs font-bold px-3 py-1 rounded-full border bg-blue-100 text-blue-800 border-blue-200">
               Community Rating
@@ -250,12 +250,7 @@ export default function MainePageContent() {
           >
             Best Medicare Supplement Plans in Maine 2026
           </h1>
-          <p className="text-lg text-slate-300 max-w-2xl mb-6">
-            Maine requires community rating (same premium at any age) and year-round guaranteed
-            issue (no medical underwriting ever). Medco Containment offers the lowest Plan G
-            at {STATE_STATS.lowestPlanG} and Plan N at {STATE_STATS.lowestPlanN}. Over{" "}
-            {STATE_STATS.carriers} carriers serve Maine.
-          </p>
+          <p className="text-lg text-slate-300 max-w-2xl mb-6">Compare Maine supplement choices, current premiums and the conditions for protected enrollment or replacement. Check your coverage history before changing policies.</p>
 
           <div className="flex flex-wrap gap-4 mb-8">
             <div className="flex items-center gap-2 text-sm text-slate-300">
@@ -327,16 +322,9 @@ export default function MainePageContent() {
             </div>
             <div>
               <p className="font-bold text-emerald-900 text-base mb-1">
-                Maine: Community Rating and Year-Round Guaranteed Issue
+                Maine: Check Your Medigap Switching Rights
               </p>
-              <p className="text-sm text-emerald-800 mb-3">
-                Maine is one of a small number of states that requires both community rating and
-                year-round guaranteed issue. Community rating means every enrollee pays the same
-                premium regardless of age or gender. Guaranteed issue means no carrier can deny
-                your application or charge more based on pre-existing conditions at any time of
-                year. Maine also extends the Medicare Advantage trial period to three years,
-                giving you more time to switch back to Medigap if you try MA and want to return.
-              </p>
+              <p className="text-sm text-emerald-800 mb-3">Maine protects qualifying replacements to the same or lesser benefits when there has been no gap in supplemental coverage exceeding 90 days since open enrollment. Each insurer also designates an annual guaranteed-issue period for Plan A. These protections do not guarantee unrestricted changes to any letter. Ask Maine SHIP to confirm your rights and dates.</p>
               <div className="grid sm:grid-cols-3 gap-3">
                 <div className="bg-white border border-emerald-200 rounded-lg p-3">
                   <p className="text-xs font-bold text-emerald-700 uppercase tracking-wider mb-1">Community Rating</p>
@@ -344,11 +332,11 @@ export default function MainePageContent() {
                 </div>
                 <div className="bg-white border border-emerald-200 rounded-lg p-3">
                   <p className="text-xs font-bold text-emerald-700 uppercase tracking-wider mb-1">Guaranteed Issue</p>
-                  <p className="text-sm font-semibold text-slate-900">Year-round, no underwriting</p>
+                  <p className="text-sm font-semibold text-slate-900">Same or lesser benefits; coverage history matters</p>
                 </div>
                 <div className="bg-white border border-emerald-200 rounded-lg p-3">
                   <p className="text-xs font-bold text-emerald-700 uppercase tracking-wider mb-1">MA Trial Period</p>
-                  <p className="text-sm font-semibold text-slate-900">3 years (vs. 1 year federal)</p>
+                  <p className="text-sm font-semibold text-slate-900">Up to 3 years for qualifying trials</p>
                 </div>
               </div>
             </div>
@@ -356,6 +344,7 @@ export default function MainePageContent() {
         </div>
       </section>
 
+      <div className="container py-4 text-sm"><a className="text-blue-700 underline" href="https://www.maine.gov/pfr/insurance/consumers/medicare-supplement-insurance/buy-switch-outside-open-enrollment">Current Maine Medigap rules and guidance</a> — reviewed December 4, 2026.</div>
       {/* Trust Bar */}
       <section className="border-b border-slate-200 bg-slate-50">
         <div className="container py-4">
@@ -383,13 +372,7 @@ export default function MainePageContent() {
       {/* Intro */}
       <section className="py-12 border-b border-slate-100">
         <div className="container max-w-4xl">
-          <p className="text-slate-700 text-base leading-relaxed mb-4">
-            More than 200,000 Maine residents have Medicare Supplement Insurance, also called
-            Medigap. Maine stands out from most states because it requires community rating and
-            year-round guaranteed issue. Community rating means every enrollee pays the same
-            premium regardless of age or gender. Guaranteed issue means no carrier can deny
-            your application or charge more based on pre-existing conditions at any time of year.
-          </p>
+          <p className="text-slate-700 text-base leading-relaxed mb-4">Maine protects qualifying replacements to the same or lesser benefits when there has been no gap in supplemental coverage exceeding 90 days since open enrollment. Each insurer also designates an annual guaranteed-issue period for Plan A. These protections do not guarantee unrestricted changes to any letter. Ask Maine SHIP to confirm your rights and dates.</p>
           <p className="text-slate-700 text-base leading-relaxed mb-4">
             Plan G is the most popular choice for new enrollees, covering nearly all Medicare
             out-of-pocket costs except the annual Part B deductible ($283 in 2026). Plan G
@@ -400,10 +383,7 @@ export default function MainePageContent() {
           <p className="text-slate-700 text-base leading-relaxed">
             Medco Containment is the standout carrier for value, offering the lowest Plan G
             ($235/mo) and Plan N ($189/mo) in Maine. State Farm provides the highest financial
-            strength (A++) with a large local agent network. United American uses issue-age
-            pricing, which locks your premium at your enrollment age. Mutual of Omaha is the
-            only carrier offering community pricing in Maine, meaning your premium stays the
-            same regardless of age.
+            strength (A++) with a large local agent network. Compare current written premiums for the same benefits and applicant details. Maine community-rating protections do not prevent all future rate changes.
           </p>
           <ArticleGuideCta path="/medicare-supplement-plans/maine/" />
         </div>
@@ -531,7 +511,7 @@ export default function MainePageContent() {
                     { feature: "Part B excess charges", g: "Covered", n: "Not covered" },
                     { feature: "Office visit copay", g: "None", n: "Up to $20" },
                     { feature: "ER visit copay (no admission)", g: "None", n: "Up to $50" },
-                    { feature: "Maine guaranteed issue switching", g: "Can switch to Plan N anytime", n: "Can switch to Plan G anytime" },
+                    { feature: "Maine guaranteed issue switching", g: "Check replacement chart and coverage history", n: "Not automatically protected" },
                     { feature: "Best for", g: "Frequent care, predictable costs", n: "Healthy seniors, low monthly costs" },
                   ].map((row, i) => (
                     <tr key={i} className={i % 2 === 0 ? "bg-white" : "bg-slate-50"}>
@@ -553,17 +533,7 @@ export default function MainePageContent() {
           <EddieProTip
             tip={
               <>
-                <strong>
-                  Maine's year-round guaranteed issue is the most powerful Medigap protection
-                  in the country. You can switch plans at any time without medical underwriting.
-                </strong>{" "}
-                Medco Containment at $235/mo is the lowest Plan G in Maine, saving $56/mo vs.
-                the state average. Because Maine requires community rating, your premium will
-                not increase simply because you age. Review your plan every year and switch to
-                a lower-cost carrier if one becomes available. For the highest financial
-                strength, State Farm (A++) offers Plan G at $261/mo with local agents
-                statewide. Call Maine SHIP at (877) 353-3771 for free help comparing plans and
-                understanding your guaranteed issue rights.
+                Maine protects qualifying replacements to the same or lesser benefits when there has been no gap in supplemental coverage exceeding 90 days since open enrollment. Each insurer also designates an annual guaranteed-issue period for Plan A. These protections do not guarantee unrestricted changes to any letter. Ask Maine SHIP to confirm your rights and dates.
               </>
             }
           />
@@ -682,13 +652,9 @@ export default function MainePageContent() {
         <div className="container max-w-4xl">
           <div className="p-8 bg-gradient-to-br from-blue-900 to-slate-900 rounded-2xl text-white">
             <h3 className="text-2xl font-bold mb-3">
-              Maine's Guaranteed Issue Means You Can Switch Plans Anytime
+              Check Eligibility Before Switching Maine Medigap Plans
             </h3>
-            <p className="text-slate-300 mb-6 max-w-2xl">
-              Maine requires year-round guaranteed issue and community rating. Medco
-              Containment offers Plan G from $235/mo, saving $56/mo vs. the state average.
-              Call Maine SHIP at (877) 353-3771 for free counseling.
-            </p>
+            <p className="text-slate-300 mb-6 max-w-2xl">Confirm your purchase right, available benefits and effective dates before replacing coverage. Maine SHIP offers free counseling at 1-877-353-3771.</p>
             <div className="flex flex-wrap gap-3">
               <ZipFormModal
                 pageSection="maine_bottom_cta"

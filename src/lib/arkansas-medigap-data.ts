@@ -9,7 +9,7 @@
  * - Arkansas Blue Cross (Medi-Pak) is the dominant local carrier
  * - All carriers use community pricing in Arkansas
  * - No birthday rule or anniversary rule in Arkansas
- * - Under-65 coverage NOT required by state law
+ * - Under-65 disability coverage required
  * - SHIP (SMP) free counseling: 1-800-224-6330
  * - Arkansas Insurance Department: www.insurance.arkansas.gov
  * - Aetna lowest Plan N at $111/mo
@@ -203,9 +203,9 @@ export const STATE_RULES: StateRule[] = [
       "Federal law gives you a 6-month Open Enrollment Period starting the month you turn 65 and enroll in Medicare Part B. During this window, no carrier can deny you coverage or charge higher premiums due to pre-existing conditions. This is your best opportunity to lock in coverage.",
   },
   {
-    title: "Under-65 Coverage Not Required",
+    title: "Under-65 Disability Access",
     description:
-      "Arkansas does not require Medigap carriers to offer coverage to Medicare beneficiaries under age 65 (such as those with disabilities). If you are under 65 and on Medicare in Arkansas, you may have difficulty finding Medigap coverage. Some carriers offer it voluntarily at higher rates.",
+      "Arkansas requires Medigap access for qualifying people with disabilities under 65. Ask Arkansas SHIIP at 501-371-2782 about current policies, application timing and premiums. Do not assume that an age-65 quote or eligibility rule applies unchanged to an under-65 applicant.",
   },
   {
     title: "Excess Charges Are Allowed in Arkansas",
@@ -286,7 +286,7 @@ export const FAQS: FaqItem[] = [
   {
     question: "Can I switch Medicare Supplement plans in Arkansas?",
     answer:
-      "Outside of your initial Open Enrollment Period, switching Medigap plans in Arkansas requires medical underwriting. Carriers can deny your application or charge higher premiums based on your health history. Arkansas does not have a birthday rule or anniversary rule that would give you a guaranteed switching window. If you are in good health and want to switch to a lower-cost plan, you can apply at any time, but approval is not guaranteed.",
+      "Outside of your initial Open Enrollment Period, switching Medigap plans in Arkansas may require medical underwriting unless a guaranteed-issue right applies. Carriers can deny your application or charge higher premiums based on your health history. Arkansas does not have a birthday rule or anniversary rule that would give you a guaranteed switching window. If you are in good health and want to switch to a lower-cost plan, you can apply at any time, but approval is not guaranteed.",
   },
   {
     question: "Where can I get free Medicare Supplement help in Arkansas?",

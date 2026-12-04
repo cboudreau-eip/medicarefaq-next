@@ -339,6 +339,7 @@ export default function ArkansasPageContent() {
         </div>
       </section>
 
+      <div className="container py-4 text-sm"><a className="text-blue-700 underline" href="https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf">Current Arkansas Medigap rules and guidance</a> — reviewed December 4, 2026.</div>
       {/* Trust Bar */}
       <section className="border-b border-slate-200 bg-slate-50">
         <div className="container py-4">

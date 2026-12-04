@@ -2,7 +2,7 @@
 /**
  * Rhode Island Medicare Supplement Comparison Page
  * Route: /medicare-supplement-plans/rhode-island/
- * Key differentiators: No birthday rule, community rating NOT required (attained-age dominates),
+ * Key differentiators: Annual Guaranteed-Issue Rights, community rating NOT required (attained-age dominates),
  *                      USAA lowest Plan G at $148/mo (military only), Humana lowest Plans B/C/F,
  *                      AFLAC lowest Plan N at $123/mo, Transamerica all 10 plan types + issue-age,
  *                      SHIP free counseling at (888) 884-8721
@@ -226,7 +226,7 @@ export default function RhodeIslandPageContent() {
               Updated May 2026
             </span>
             <span className="text-xs font-bold px-3 py-1 rounded-full border bg-slate-100 text-slate-800 border-slate-200">
-              No Birthday Rule
+              Annual Guaranteed-Issue Rights
             </span>
           </div>
           <h1
@@ -298,7 +298,7 @@ export default function RhodeIslandPageContent() {
           </div>
         </div>
       </section>
-      {/* No Birthday Rule Alert */}
+      {/* Annual Guaranteed-Issue Rights Alert */}
       <section className="bg-amber-50 border-b border-amber-200">
         <div className="container py-5">
           <div className="flex items-start gap-4 max-w-4xl">
@@ -307,19 +307,14 @@ export default function RhodeIslandPageContent() {
             </div>
             <div>
               <p className="font-bold text-amber-900 text-base mb-1">
-                Rhode Island Has No Birthday Rule: Your Initial Plan Choice Matters
+                Rhode Island: Check Your Switching Rights
               </p>
-              <p className="text-sm text-amber-800">
-                Unlike California, Oregon, and other states with birthday rules, Rhode Island does{" "}
-                <strong>not</strong> give you an annual window to switch Medigap carriers without
-                underwriting. Once your 6-month Open Enrollment Period ends, you will face health
-                questions if you try to change plans. Compare carriers carefully before you enroll
-                and consider long-term rate stability, not just today&apos;s lowest premium.
-              </p>
+              <p className="text-sm text-amber-800">Rhode Island has an annual Medigap guaranteed-issue opportunity aligned with October 15 through December 7 for January 1 coverage. OHIC Bulletin 2026-02 explains qualifying coverage history with no gap exceeding 90 days since the Medigap open enrollment period. Eligible applications are protected from individual medical underwriting; confirm your eligibility and documentation with SHIP.</p>
             </div>
           </div>
         </div>
       </section>
+      <div className="container py-4 text-sm"><a className="text-blue-700 underline" href="https://ohic.ri.gov/sites/g/files/xkgbur736/files/2026-09/OHIC%20Bulletin%202026-02-%20Medicare%20Supplement-09042026V2.pdf">Current Rhode Island Medigap rules and guidance</a> — reviewed December 4, 2026.</div>
       {/* Trust Bar */}
       <section className="border-b border-slate-200 bg-slate-50">
         <div className="container py-4">
@@ -334,7 +329,7 @@ export default function RhodeIslandPageContent() {
             </div>
             <div className="flex items-center gap-1.5">
               <AlertTriangle className="w-4 h-4 text-amber-500" aria-hidden="true" />
-              <span>No birthday rule: initial enrollment is critical</span>
+              <span>Check protected enrollment and switching rights</span>
             </div>
             <div className="flex items-center gap-1.5">
               <Award className="w-4 h-4 text-amber-500" aria-hidden="true" />
@@ -359,11 +354,7 @@ export default function RhodeIslandPageContent() {
             in the state. AFLAC offers the lowest Plan N at $123/mo. Transamerica is the only
             carrier offering all 10 standardized plan types with issue-age pricing.
           </p>
-          <p className="text-slate-700 text-base leading-relaxed">
-            Rhode Island has no birthday rule, so your initial Open Enrollment Period is your most
-            important enrollment window. Use it to compare carriers carefully and choose a plan
-            you can keep long-term.
-          </p>
+          <p className="text-slate-700 text-base leading-relaxed">Rhode Island has an annual Medigap guaranteed-issue opportunity aligned with October 15 through December 7 for January 1 coverage. OHIC Bulletin 2026-02 explains qualifying coverage history with no gap exceeding 90 days since the Medigap open enrollment period. Eligible applications are protected from individual medical underwriting; confirm your eligibility and documentation with SHIP.</p>
           <ArticleGuideCta path="/medicare-supplement-plans/rhode-island/" />
         </div>
       </section>
@@ -550,10 +541,7 @@ export default function RhodeIslandPageContent() {
           <EddieProTip
             tip={
               <>
-                <strong>
-                  Rhode Island has no birthday rule, so your initial enrollment decision is the
-                  most important one you will make.
-                </strong>{" "}
+                <strong>Rhode Island has an annual Medigap guaranteed-issue opportunity aligned with October 15 through December 7 for January 1 coverage. OHIC Bulletin 2026-02 explains qualifying coverage history with no gap exceeding 90 days since the Medigap open enrollment period. Eligible applications are protected from individual medical underwriting; confirm your eligibility and documentation with SHIP.</strong>{" "}
                 If you have a military background, USAA at $148/mo with an A++ rating is the
                 clear winner. For civilians, Humana at $167/mo offers the best value: competitive
                 Plan G, the lowest Plans B, C, and F in the state, and an A financial strength
@@ -675,12 +663,7 @@ export default function RhodeIslandPageContent() {
             <h3 className="text-2xl font-bold mb-3">
               Find the Best Medigap Rate in Your Rhode Island ZIP Code
             </h3>
-            <p className="text-slate-300 mb-6 max-w-2xl">
-              Rhode Island has no birthday rule, so your Open Enrollment Period is your best
-              chance to lock in coverage without health questions. Plan G starts at $148/mo for
-              military members and $167/mo for civilians in Providence. Compare all available
-              carriers before enrolling.
-            </p>
+            <p className="text-slate-300 mb-6 max-w-2xl">Rhode Island has an annual Medigap guaranteed-issue opportunity aligned with October 15 through December 7 for January 1 coverage. OHIC Bulletin 2026-02 explains qualifying coverage history with no gap exceeding 90 days since the Medigap open enrollment period. Eligible applications are protected from individual medical underwriting; confirm your eligibility and documentation with SHIP.</p>
             <div className="flex flex-wrap gap-3">
               <ZipFormModal
                 pageSection="rhode_island_bottom_cta"

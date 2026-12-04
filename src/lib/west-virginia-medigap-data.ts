@@ -8,7 +8,7 @@
  * - Plan G avg $245/mo statewide; Government Personnel Mutual lowest at $132/mo
  * - MedMutual Protect lowest Plan F at $162/mo
  * - Transamerica: all 10 plan types + issue-age pricing
- * - No birthday rule in West Virginia
+ * - Conditional birthday rule in West Virginia
  * - Under-65 coverage NOT required by state law
  * - SHIP free counseling: 1-877-987-4463
  * - WV OIC: www.wvinsurance.gov
@@ -191,7 +191,7 @@ export const STATE_RULES: StateRule[] = [
   {
     title: "No Birthday Rule or Anniversary Rule in West Virginia",
     description:
-      "West Virginia does not have a birthday rule or anniversary rule. Outside of your 6-month Open Enrollment Period when you first turn 65 and enroll in Part B, you will face medical underwriting if you try to switch Medigap carriers. This makes your initial plan choice especially important.",
+      "West Virginia now has a conditional birthday rule under section 33-15F-1. The application window starts on the first day of the birthday month and ends 60 days thereafter. The existing policy generally needs 24 continuous months in force; replacements generally stay with the same insurer or an affiliate and offer the same or lesser benefits. Ask SHIP about exceptions and effective dates.",
   },
   {
     title: "Standard 6-Month Open Enrollment Period",
@@ -257,7 +257,7 @@ export const FAQS: FaqItem[] = [
   {
     question: "Does West Virginia have a birthday rule for Medigap?",
     answer:
-      "No. West Virginia does not have a birthday rule or anniversary rule. Outside of your 6-month Open Enrollment Period when you first turn 65 and enroll in Part B, you will face medical underwriting if you try to switch Medigap carriers. This makes your initial plan choice very important.",
+      "West Virginia now has a conditional birthday rule under section 33-15F-1. The application window starts on the first day of the birthday month and ends 60 days thereafter. The existing policy generally needs 24 continuous months in force; replacements generally stay with the same insurer or an affiliate and offer the same or lesser benefits. Ask SHIP about exceptions and effective dates.",
   },
   {
     question: "How much does Medicare Supplement Plan G cost in West Virginia?",
@@ -272,7 +272,7 @@ export const FAQS: FaqItem[] = [
   {
     question: "Can I switch Medicare Supplement plans in West Virginia?",
     answer:
-      "You can apply to switch at any time, but outside of your initial 6-month Open Enrollment Period, you will face medical underwriting. West Virginia has no birthday rule, so carriers can deny your application or charge higher premiums based on your health history. Your best opportunity to lock in coverage is during your Open Enrollment Period.",
+      "West Virginia now has a conditional birthday rule under section 33-15F-1. The application window starts on the first day of the birthday month and ends 60 days thereafter. The existing policy generally needs 24 continuous months in force; replacements generally stay with the same insurer or an affiliate and offer the same or lesser benefits. Ask SHIP about exceptions and effective dates.",
   },
   {
     question: "What is The Health Plan (THP) in West Virginia?",

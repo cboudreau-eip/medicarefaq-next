@@ -1,0 +1,451 @@
+{
+  "name": "Maine",
+  "slug": "maine",
+  "description": "Explore Medicare in Maine: compare Medigap plans and carriers, understand switching and trial rights, check rural care, and find SHIP and savings help.",
+  "dek": "Understand Maine’s conditional Medigap switching rights, compare plans and carriers, and find local counseling and cost help.",
+  "ship": "Maine SHIP",
+  "phone": "1-877-353-3771",
+  "shipUrl": "https://www.maine.gov/dhhs/oads/get-support/older-adults-disabilities/older-adult-services/ship-medicare-assistance",
+  "helpUrl": "https://www.maine.gov/dhhs/oads/get-support/older-adults-disabilities/older-adult-services/ship-medicare-assistance",
+  "related": [
+    {
+      "title": "Maine Medicare Supplement",
+      "description": "Explore state Medigap coverage and policy choices.",
+      "href": "/medicare-supplement-plans/maine/"
+    },
+    {
+      "title": "Medicare Advantage",
+      "description": "Understand networks and plan comparisons.",
+      "href": "/medicare-part-c/medicare-advantage-plans/"
+    },
+    {
+      "title": "Medicare Part D",
+      "description": "Compare prescription drug coverage.",
+      "href": "/original-medicare/medicare-parts/medicare-part-d/"
+    },
+    {
+      "title": "Medicare enrollment periods",
+      "description": "Review the timing for coverage decisions.",
+      "href": "/original-medicare/medicare-enrollment-periods/"
+    }
+  ],
+  "title": "Medicare in Maine: Coverage Options, Plans and Local Help",
+  "reviewed": "2026-12-04",
+  "sections": [
+    {
+      "type": "paragraph",
+      "content": "Maine has additional Medigap protections, but they are not an unrestricted right to buy any policy at any time. Your coverage history, proposed benefits and application dates matter. Combine that review with practical questions about rural travel, specialists and prescription access before comparing insurance companies."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Maine at a glance",
+      "id": "at-a-glance"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Maine’s continuous-coverage switching protection is limited to the same or lesser benefits.",
+        "Each issuer designates an annual guaranteed-issue period for Plan A; this does not guarantee every letter.",
+        "A lower-benefit choice today can affect which changes are protected later."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "How Medicare coverage fits together in Maine",
+      "id": "coverage-options"
+    },
+    {
+      "type": "paragraph",
+      "content": "Original Medicare provides Part A hospital and Part B medical coverage. Medigap can help pay some of its cost sharing; it cannot supplement a Medicare Advantage plan. Part D is drug coverage, available separately with Original Medicare or included in many Medicare Advantage plans."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Choice",
+        "What to compare",
+        "What to budget for"
+      ],
+      "rows": [
+        [
+          "Original Medicare, with optional Medigap and Part D",
+          "Providers accepting Medicare; the supplement’s benefits and acceptance rules; a separate drug formulary.",
+          "Part B and any policy premiums, deductibles and remaining cost sharing."
+        ],
+        [
+          "Medicare Advantage (Part C)",
+          "The exact plan’s network, referrals, authorizations and included drug coverage.",
+          "Part B, any plan premium, copays and the limit for covered medical services."
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "Original Medicare alone has no annual medical out-of-pocket limit. Advantage plans have a limit for covered medical services, but premiums and drug costs need separate attention. [Compare the federal coverage pathways](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)."
+    },
+    {
+      "type": "callout"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "What is national, state-specific or local?",
+      "id": "national-state-county"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Level",
+        "What it determines",
+        "What you should check"
+      ],
+      "rows": [
+        [
+          "National",
+          "Medicare eligibility, core A/B benefits, standard Medigap benefits and federal enrollment periods.",
+          "Which Medicare parts and enrollment period apply to you."
+        ],
+        [
+          "Maine",
+          "Additional Medigap protections and state-administered assistance.",
+          "Your eligibility category, application dates and state program instructions."
+        ],
+        [
+          "County, service area and plan",
+          "Medicare Advantage availability, networks and benefit details. Drug-plan service regions and pharmacy arrangements also matter.",
+          "Your permanent address, exact plan ID, doctors, prescriptions and plan year."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Maine Medigap rights and differences",
+      "id": "state-protections"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Situation",
+        "What matters"
+      ],
+      "rows": [
+        [
+          "Replacing existing Medigap",
+          "Maine permits protected changes to the same or lesser benefits when qualifying supplemental coverage has had no gap exceeding 90 days since your open enrollment period. Use the Bureau’s replacement chart; do not assume Plan N to Plan G is protected."
+        ],
+        [
+          "Annual Plan A opportunity",
+          "Each insurer must designate at least one month each year for guaranteed acceptance into Plan A. The issuer chooses the month; other letters are not automatically included. Plan A is a supplement design, not Medicare Part A."
+        ],
+        [
+          "Under 65 and trial rights",
+          "The [Maine consumer guide](https://www.maine.gov/pfr/insurance/sites/maine.gov.pfr.insurance/files/inline-files/consumer-guide-medicare-supplement.pdf) describes a six-month Part B-linked enrollment opportunity for disabled beneficiaries and another at 65. It also describes extended three-year Advantage trial rights for qualifying first-time situations, with application deadlines and benefit limits."
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "[State guidance](https://www.maine.gov/pfr/insurance/consumers/medicare-supplement-insurance/buy-switch-outside-open-enrollment). The state’s trial right does not create permission to leave Advantage on any date. Coordinate a valid Medicare election period with the separate Medigap acceptance deadline."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Compare Medigap plans and carriers",
+      "id": "compare-medigap-plans-and-carriers"
+    },
+    {
+      "type": "paragraph",
+      "content": "Compare the lettered benefits first, then the issuer. Read our [Maine Supplement guide](/medicare-supplement-plans/maine/) for more on Medigap. Obtain a current quote for your circumstances."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Benefit or cost",
+        "Standard Plan G",
+        "Plan N"
+      ],
+      "rows": [
+        [
+          "Part B deductible",
+          "You pay it.",
+          "You pay it."
+        ],
+        [
+          "Part B coinsurance",
+          "Covered for Medicare-covered services after the deductible.",
+          "Covered, except up to $20 for some office visits and up to $50 for an ER visit without inpatient admission."
+        ],
+        [
+          "Part B excess charges",
+          "Covered.",
+          "Not covered; ask whether the provider accepts assignment."
+        ],
+        [
+          "Monthly premium",
+          "Request a quote for your eligibility and location.",
+          "Compare any premium savings against the cost sharing you retain."
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "These are selected differences, not the entire policy. High-deductible G has different upfront costs. [Medicare’s full benefit chart](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits) explains all letters; Plans C and F are unavailable to people first eligible for Medicare on or after January 1, 2020."
+    },
+    {
+      "type": "paragraph",
+      "content": "Compare each insurer’s available letter and your purchase right before comparing price. A product page is not confirmation that a particular replacement qualifies for protected acceptance."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Carrier example",
+        "Verified comparison point",
+        "Questions before choosing",
+        "Source"
+      ],
+      "rows": [
+        [
+          "State Farm Mutual Automobile Insurance Company",
+          "Its Maine page lists Plan G and Plan N.",
+          "Ask whether the proposed replacement is permitted by Maine’s benefit chart and request the issuer’s Plan A guaranteed-issue month if needed.",
+          "[Maine product page](https://www.statefarm.com/insurance/health/medicare-supplemental-maine)"
+        ],
+        [
+          "Humana Insurance Company",
+          "Humana’s disclosure names this issuer for Maine supplements.",
+          "Confirm the policy form, current premium and discounts, and obtain written acceptance for your coverage history.",
+          "[Issuer disclosure](https://www.humana.com/medicare/medicare-supplement-plans/plan-g)"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "For a fair price comparison, request the same letter, standard or high-deductible version, effective date and applicant details. Ask for the premium before and after discounts, rating method, past rate changes and acceptance conditions. Standardized medical benefits do not become broader simply because a carrier charges more. No carrier is ranked “best” here."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Compare Medicare Advantage in Maine by county",
+      "id": "compare-medicare-advantage-plans-and-carriers"
+    },
+    {
+      "type": "paragraph",
+      "content": "Use [Medicare Plan Finder](https://www.medicare.gov/plan-compare/) with your ZIP code and county. Select the year you want: 2026 coverage and 2027 coverage are separate comparisons. Save the exact plan name and contract/plan ID; one carrier’s HMO and PPO can have different networks and costs. See our [Medicare Advantage overview](/medicare-part-c/medicare-advantage-plans/) for the coverage basics."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Where you receive care",
+        "Local comparison to make"
+      ],
+      "rows": [
+        [
+          "Cumberland / Portland",
+          "Check each hospital campus and specialist office under your exact plan."
+        ],
+        [
+          "Penobscot / Bangor",
+          "Verify regional referrals as well as routine local providers."
+        ],
+        [
+          "Aroostook and Washington",
+          "Compare travel for specialty care, accessible pharmacies and any cross-border care needs."
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "For a resident of northern Maine, the important comparison may be local routine care plus a specialist in Bangor or Portland. List both locations and check the actual clinician and facility. A Canadian border crossing is a different question from an interstate referral: do not assume ordinary out-of-country care is covered. If you spend winters elsewhere, ask how routine care, prescriptions and residency requirements work before choosing a plan."
+    },
+    {
+      "type": "list",
+      "items": [
+        "First compare doctors, hospitals and prescriptions. Confirm participation with both the plan and the provider’s office for the coming year.",
+        "Then compare specialist and hospital cost sharing, the medical out-of-pocket maximum and any out-of-network terms. A $0 plan premium does not mean $0 total costs.",
+        "Check extra benefits last: eligibility limits, allowances, participating vendors and expiration rules matter more than a headline benefit."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "These county examples are a shopping checklist, not a claim that a particular carrier or plan is offered there. Use the plan’s current Summary of Benefits, Evidence of Coverage and provider directory to complete your comparison."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Compare Part D using your prescriptions",
+      "id": "compare-part-d-using-your-prescriptions"
+    },
+    {
+      "type": "paragraph",
+      "content": "Build one medication list with drug name, strength, quantity and refill schedule. Compare each plan using that same list and the pharmacies you can actually use. Record estimated annual premiums plus drug spending—not just the lowest monthly premium."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Comparison",
+        "Why it can change the answer"
+      ],
+      "rows": [
+        [
+          "Formulary and restrictions",
+          "Check every drug’s tier, prior authorization, step therapy and quantity limits."
+        ],
+        [
+          "Pharmacy arrangements",
+          "Compare your local pharmacy, another convenient pharmacy and mail order when available. Preferred and standard network costs can differ."
+        ],
+        [
+          "Carrier versus exact plan",
+          "A familiar insurance brand is not enough; its different drug plans may price the same medicines differently."
+        ],
+        [
+          "Annual changes",
+          "Recheck the next plan year and your Annual Notice of Change before renewing."
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "Start with [Medicare Plan Finder](https://www.medicare.gov/plan-compare/) and our [Part D guide](/original-medicare/medicare-parts/medicare-part-d/). Most Medicare Advantage HMOs and PPOs include their own drug coverage; adding a separate drug plan can affect your enrollment. Confirm how your current coverage works before applying."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Help paying Medicare costs in Maine",
+      "id": "help-paying-costs"
+    },
+    {
+      "type": "paragraph",
+      "content": "Maine SHIP counselors work through local Aging and Disability Resource Centers. They can help compare coverage and help residents enroll in Medicare Savings Programs. Ask for an assistance review using your current household circumstances, including whether you need prescription Extra Help. Bring income information, Medicare start dates and any MaineCare notices. A counselor can help distinguish cost assistance from buying a supplement; they are separate decisions."
+    },
+    {
+      "type": "paragraph",
+      "content": "[State assistance and application information](https://www.maine.gov/dhhs/oads/get-support/older-adults-disabilities/older-adult-services/ship-medicare-assistance). [Social Security’s Extra Help program](https://www.ssa.gov/medicare/part-d-extra-help) is a separate source of Part D assistance. You can apply throughout the year; an agency must determine eligibility."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Enrollment and changing coverage",
+      "id": "enrollment"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Turning 65: review your initial Medicare enrollment timing, current employer coverage and when Part B should start. Ask the employer benefits administrator before delaying enrollment.",
+        "October 15–December 7: the annual Medicare enrollment period allows eligible health and drug plan changes generally effective January 1. It is not a general Medigap guaranteed-acceptance period.",
+        "January 1–March 31: people already in Medicare Advantage can make a permitted change during its open enrollment period. It is not an unrestricted Part D switching period for everyone.",
+        "Moving or losing coverage: ask about a Special Enrollment Period and any separate Medigap right. Coordinate written acceptance and effective dates before canceling coverage."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "[Federal plan enrollment rules](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan); [Medigap buying rights](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/when). For more detail, read our [enrollment-period guide](/original-medicare/medicare-enrollment-periods/) and [moving with Medicare guide](/faqs/what-to-do-with-medicare-if-youre-moving-medicare-change-of-address/)."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Local Medicare help in Maine",
+      "id": "local-help"
+    },
+    {
+      "type": "paragraph",
+      "content": "[Maine SHIP](https://www.maine.gov/dhhs/oads/get-support/older-adults-disabilities/older-adult-services/ship-medicare-assistance) provides Medicare counseling. Call **1-877-353-3771**. Bring your Medicare start dates, coverage notices, medication list, provider list and any proposed policy documents. This public counseling resource is separate from MedicareFAQ’s optional plan-comparison form."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Frequently asked questions",
+      "id": "frequently-asked-questions"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Can I freely change from Plan N to Plan G in Maine?",
+      "id": "faq-1"
+    },
+    {
+      "type": "paragraph",
+      "content": "Do not assume so. Maine’s continuous-coverage replacement protection applies to the same or lesser benefits. Check the Bureau’s replacement chart and obtain acceptance before canceling Plan N."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Does Maine’s three-year trial rule let me leave Advantage whenever I want?",
+      "id": "faq-2"
+    },
+    {
+      "type": "paragraph",
+      "content": "No. The state trial protection has eligibility and application conditions, and Medicare still controls when you may leave an Advantage plan. Ask SHIP to coordinate both sets of dates."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Sources and review notes",
+      "id": "sources"
+    },
+    {
+      "type": "paragraph",
+      "content": "Sources checked December 4, 2026. State directory dates are shown where relevant. This educational guide does not provide personalized quotes or a complete plan inventory. Plan availability, premiums, formularies and assistance limits can change; verify the effective year before enrolling."
+    },
+    {
+      "type": "list",
+      "items": [
+        "[Maine rules and guidance](https://www.maine.gov/pfr/insurance/consumers/medicare-supplement-insurance/buy-switch-outside-open-enrollment)",
+        "[Maine SHIP](https://www.maine.gov/dhhs/oads/get-support/older-adults-disabilities/older-adult-services/ship-medicare-assistance)",
+        "[State financial assistance](https://www.maine.gov/dhhs/oads/get-support/older-adults-disabilities/older-adult-services/ship-medicare-assistance)",
+        "[Medicare coverage comparison](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)",
+        "[Medigap benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)",
+        "[Enrollment periods](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan)",
+        "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)"
+      ]
+    }
+  ],
+  "tableOfContents": [
+    {
+      "id": "coverage-options",
+      "title": "How Medicare coverage fits together in Maine"
+    },
+    {
+      "id": "national-state-county",
+      "title": "What is national, state-specific or local?"
+    },
+    {
+      "id": "state-protections",
+      "title": "Maine Medigap rights and differences"
+    },
+    {
+      "id": "compare-medigap-plans-and-carriers",
+      "title": "Compare Medigap plans and carriers"
+    },
+    {
+      "id": "compare-medicare-advantage-plans-and-carriers",
+      "title": "Compare Medicare Advantage in Maine by county"
+    },
+    {
+      "id": "compare-part-d-using-your-prescriptions",
+      "title": "Compare Part D using your prescriptions"
+    },
+    {
+      "id": "help-paying-costs",
+      "title": "Help paying Medicare costs in Maine"
+    },
+    {
+      "id": "enrollment",
+      "title": "Enrollment and changing coverage"
+    },
+    {
+      "id": "local-help",
+      "title": "Local Medicare help in Maine"
+    },
+    {
+      "id": "frequently-asked-questions",
+      "title": "Frequently asked questions"
+    },
+    {
+      "id": "sources",
+      "title": "Sources and review notes"
+    }
+  ]
+}

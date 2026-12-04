@@ -311,18 +311,13 @@ export default function NewHampshirePageContent() {
               <p className="font-bold text-amber-900 text-base mb-1">
                 New Hampshire Has No Birthday Rule: Your Initial Plan Choice Matters
               </p>
-              <p className="text-sm text-amber-800">
-                Unlike California, Oregon, and other states with birthday rules, New Hampshire does{" "}
-                <strong>not</strong> give you an annual window to switch Medigap carriers without
-                underwriting. Once your 6-month Open Enrollment Period ends, you will face health
-                questions if you try to change plans. Compare carriers carefully before you enroll
-                and consider long-term rate stability, not just today&apos;s lowest premium.
-              </p>
+              <p className="text-sm text-amber-800">New Hampshire Ins 1905.13 protects a six-month initial application period tied to Part B enrollment without regard to age. Prior creditable coverage can reduce or remove a preexisting-condition waiting period. Later changes may require underwriting unless a guaranteed-issue right applies. Ask SHIP to review your coverage history and dates.</p>
             </div>
           </div>
         </div>
       </section>
 
+      <div className="container py-4 text-sm"><a className="text-blue-700 underline" href="https://gc.nh.gov/rules/state_agencies/ins1900.html">Current New Hampshire Medigap rules and guidance</a> — reviewed December 4, 2026.</div>
       {/* Trust Bar */}
       <section className="border-b border-slate-200 bg-slate-50">
         <div className="container py-4">
@@ -337,7 +332,7 @@ export default function NewHampshirePageContent() {
             </div>
             <div className="flex items-center gap-1.5">
               <AlertTriangle className="w-4 h-4 text-amber-500" aria-hidden="true" />
-              <span>No birthday rule: initial enrollment is critical</span>
+              <span>Check protected enrollment and switching rights</span>
             </div>
             <div className="flex items-center gap-1.5">
               <Award className="w-4 h-4 text-amber-500" aria-hidden="true" />
@@ -357,13 +352,7 @@ export default function NewHampshirePageContent() {
             for new enrollees, covering nearly all Medicare out-of-pocket costs except the annual
             Part B deductible ($283 in 2026).
           </p>
-          <p className="text-slate-700 text-base leading-relaxed mb-4">
-            New Hampshire does not have a birthday rule or anniversary rule, which means your
-            6-month Open Enrollment Period when you first turn 65 and enroll in Part B is your
-            best and most important opportunity to lock in coverage. After that window closes,
-            carriers can use medical underwriting to deny your application or charge higher
-            premiums based on your health history.
-          </p>
+          <p className="text-slate-700 text-base leading-relaxed mb-4">New Hampshire Ins 1905.13 protects a six-month initial application period tied to Part B enrollment without regard to age. Prior creditable coverage can reduce or remove a preexisting-condition waiting period. Later changes may require underwriting unless a guaranteed-issue right applies. Ask SHIP to review your coverage history and dates.</p>
           <p className="text-slate-700 text-base leading-relaxed">
             Plan G premiums in Manchester range from $180/mo (Anthem) to $267/mo (AARP/UHC) for
             a 65-year-old. Most New Hampshire carriers use issue-age pricing, which locks your
@@ -561,10 +550,7 @@ export default function NewHampshirePageContent() {
           <EddieProTip
             tip={
               <>
-                <strong>
-                  New Hampshire has no birthday rule, so your initial enrollment decision is the
-                  most important one you will make.
-                </strong>{" "}
+                <strong>New Hampshire Ins 1905.13 protects a six-month initial application period tied to Part B enrollment without regard to age. Prior creditable coverage can reduce or remove a preexisting-condition waiting period. Later changes may require underwriting unless a guaranteed-issue right applies. Ask SHIP to review your coverage history and dates.</strong>{" "}
                 Most carriers in New Hampshire use issue-age pricing, which is a major advantage
                 over states dominated by attained-age pricing. Enrolling at 65 locks in your
                 rate, and it will only increase due to general inflation, not because you are
@@ -713,12 +699,7 @@ export default function NewHampshirePageContent() {
             <h3 className="text-2xl font-bold mb-3">
               Find the Best Medigap Rate in Your New Hampshire ZIP Code
             </h3>
-            <p className="text-slate-300 mb-6 max-w-2xl">
-              New Hampshire has no birthday rule, so your Open Enrollment Period is your best
-              chance to lock in coverage without health questions. Plan G starts at $180/mo in
-              Manchester. Most carriers use issue-age pricing, so enrolling at 65 gives you the
-              lowest possible rate for life.
-            </p>
+            <p className="text-slate-300 mb-6 max-w-2xl">New Hampshire Ins 1905.13 protects a six-month initial application period tied to Part B enrollment without regard to age. Prior creditable coverage can reduce or remove a preexisting-condition waiting period. Later changes may require underwriting unless a guaranteed-issue right applies. Ask SHIP to review your coverage history and dates.</p>
             <div className="flex flex-wrap gap-3">
               <ZipFormModal
                 pageSection="new_hampshire_bottom_cta"

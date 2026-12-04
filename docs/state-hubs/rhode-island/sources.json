@@ -1,0 +1,62 @@
+[
+  {
+    "url": "https://www.shiphelp.org/ships/rhode-island/",
+    "checked": "2026-12-04",
+    "role": "State rule, local assistance or carrier evidence"
+  },
+  {
+    "url": "https://eohhs.ri.gov/Consumer/ProgramsServices/MedicarePremiumPaymentProgram.aspx?language=en",
+    "checked": "2026-12-04",
+    "role": "State rule, local assistance or carrier evidence"
+  },
+  {
+    "url": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage",
+    "checked": "2026-12-04",
+    "role": "Federal coverage/enrollment reference"
+  },
+  {
+    "url": "https://webserver.rilegislature.gov/Statutes/TITLE27/27-18.2/27-18.2-3.htm",
+    "checked": "2026-12-04",
+    "role": "State rule, local assistance or carrier evidence"
+  },
+  {
+    "url": "https://ohic.ri.gov/sites/g/files/xkgbur736/files/2026-09/OHIC%20Bulletin%202026-02-%20Medicare%20Supplement-09042026V2.pdf",
+    "checked": "2026-12-04",
+    "role": "State rule, local assistance or carrier evidence"
+  },
+  {
+    "url": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits",
+    "checked": "2026-12-04",
+    "role": "Federal coverage/enrollment reference"
+  },
+  {
+    "url": "https://www.bcbsri.com/providers/update/plan65-g-and-n-liability-changeupdate",
+    "checked": "2026-12-04",
+    "role": "State rule, local assistance or carrier evidence"
+  },
+  {
+    "url": "https://www.humana.com/medicare/medicare-supplement-plans/plan-g",
+    "checked": "2026-12-04",
+    "role": "State rule, local assistance or carrier evidence"
+  },
+  {
+    "url": "https://www.medicare.gov/plan-compare/",
+    "checked": "2026-12-04",
+    "role": "Federal coverage/enrollment reference"
+  },
+  {
+    "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+    "checked": "2026-12-04",
+    "role": "Federal assistance application"
+  },
+  {
+    "url": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan",
+    "checked": "2026-12-04",
+    "role": "Federal coverage/enrollment reference"
+  },
+  {
+    "url": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/when",
+    "checked": "2026-12-04",
+    "role": "Federal coverage/enrollment reference"
+  }
+]

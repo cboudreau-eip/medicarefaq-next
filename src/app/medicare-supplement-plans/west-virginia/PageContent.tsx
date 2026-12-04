@@ -2,7 +2,7 @@
 /**
  * West Virginia Medicare Supplement Comparison Page
  * Route: /medicare-supplement-plans/west-virginia/
- * Key differentiators: No birthday rule, Plan G from $138/mo (LifeShield National),
+ * Key differentiators: Conditional Birthday Rule, Plan G from $138/mo (LifeShield National),
  *                      Highmark BCBS WV dominant local carrier, under-65 coverage available,
  *                      attained-age rating dominates, SHIP free counseling at 1-877-987-4463
  */
@@ -232,7 +232,7 @@ export default function WestVirginiaPageContent() {
               Updated May 2026
             </span>
             <span className="text-xs font-bold px-3 py-1 rounded-full border bg-slate-100 text-slate-800 border-slate-200">
-              No Birthday Rule
+              Conditional Birthday Rule
             </span>
           </div>
           <h1
@@ -304,7 +304,7 @@ export default function WestVirginiaPageContent() {
         </div>
       </section>
 
-      {/* No Birthday Rule Alert */}
+      {/* Conditional Birthday Rule Alert */}
       <section className="bg-amber-50 border-b border-amber-200">
         <div className="container py-5">
           <div className="flex items-start gap-4 max-w-4xl">
@@ -313,20 +313,15 @@ export default function WestVirginiaPageContent() {
             </div>
             <div>
               <p className="font-bold text-amber-900 text-base mb-1">
-                West Virginia Has No Birthday Rule: Your Initial Plan Choice Matters
+                West Virginia: Check Your Switching Rights
               </p>
-              <p className="text-sm text-amber-800">
-                Unlike California, Oregon, and other states with birthday rules, West Virginia does{" "}
-                <strong>not</strong> give you an annual window to switch Medigap carriers without
-                underwriting. Once your 6-month Open Enrollment Period ends, you will face health
-                questions if you try to change plans. Compare carriers carefully before you enroll
-                and consider long-term rate stability, not just today&apos;s lowest premium.
-              </p>
+              <p className="text-sm text-amber-800">West Virginia now has a conditional birthday rule under section 33-15F-1. The application window starts on the first day of the birthday month and ends 60 days thereafter. The existing policy generally needs 24 continuous months in force; replacements generally stay with the same insurer or an affiliate and offer the same or lesser benefits. Ask SHIP about exceptions and effective dates.</p>
             </div>
           </div>
         </div>
       </section>
 
+      <div className="container py-4 text-sm"><a className="text-blue-700 underline" href="https://code.wvlegislature.gov/33-15F-1/">Current West Virginia Medigap rules and guidance</a> — reviewed December 4, 2026.</div>
       {/* Trust Bar */}
       <section className="border-b border-slate-200 bg-slate-50">
         <div className="container py-4">
@@ -341,7 +336,7 @@ export default function WestVirginiaPageContent() {
             </div>
             <div className="flex items-center gap-1.5">
               <AlertTriangle className="w-4 h-4 text-amber-500" aria-hidden="true" />
-              <span>No birthday rule: initial enrollment is critical</span>
+              <span>Check protected enrollment and switching rights</span>
             </div>
             <div className="flex items-center gap-1.5">
               <Building2 className="w-4 h-4 text-blue-600" aria-hidden="true" />
@@ -361,13 +356,7 @@ export default function WestVirginiaPageContent() {
             for new enrollees, covering nearly all Medicare out-of-pocket costs except the annual
             Part B deductible ($283 in 2026).
           </p>
-          <p className="text-slate-700 text-base leading-relaxed mb-4">
-            West Virginia does not have a birthday rule or anniversary rule, which means your
-            6-month Open Enrollment Period when you first turn 65 and enroll in Part B is your
-            best and most important opportunity to lock in coverage. After that window closes,
-            carriers can use medical underwriting to deny your application or charge higher
-            premiums based on your health history.
-          </p>
+          <p className="text-slate-700 text-base leading-relaxed mb-4">West Virginia now has a conditional birthday rule under section 33-15F-1. The application window starts on the first day of the birthday month and ends 60 days thereafter. The existing policy generally needs 24 continuous months in force; replacements generally stay with the same insurer or an affiliate and offer the same or lesser benefits. Ask SHIP about exceptions and effective dates.</p>
           <p className="text-slate-700 text-base leading-relaxed">
             Plan G premiums in Charleston range from $138/mo (LifeShield National) to $195/mo
             (AARP/UHC) for a 65-year-old. Highmark BCBS of West Virginia is the dominant local
@@ -562,10 +551,7 @@ export default function WestVirginiaPageContent() {
           <EddieProTip
             tip={
               <>
-                <strong>
-                  West Virginia has no birthday rule, so your initial enrollment decision is the
-                  most important one you will make.
-                </strong>{" "}
+                <strong>West Virginia now has a conditional birthday rule under section 33-15F-1. The application window starts on the first day of the birthday month and ends 60 days thereafter. The existing policy generally needs 24 continuous months in force; replacements generally stay with the same insurer or an affiliate and offer the same or lesser benefits. Ask SHIP about exceptions and effective dates.</strong>{" "}
                 Do not just pick the cheapest premium today. Consider long-term rate stability:
                 attained-age plans (most carriers) will increase every year as you age. LifeShield
                 National at $138/mo is the best value Plan G for most West Virginia seniors.
@@ -691,11 +677,7 @@ export default function WestVirginiaPageContent() {
             <h3 className="text-2xl font-bold mb-3">
               Find the Best Medigap Rate in Your West Virginia ZIP Code
             </h3>
-            <p className="text-slate-300 mb-6 max-w-2xl">
-              West Virginia has no birthday rule, so your Open Enrollment Period is your best
-              chance to lock in coverage without health questions. Plan G starts at $138/mo in
-              Charleston. Compare all available carriers in your area before enrolling.
-            </p>
+            <p className="text-slate-300 mb-6 max-w-2xl">West Virginia now has a conditional birthday rule under section 33-15F-1. The application window starts on the first day of the birthday month and ends 60 days thereafter. The existing policy generally needs 24 continuous months in force; replacements generally stay with the same insurer or an affiliate and offer the same or lesser benefits. Ask SHIP about exceptions and effective dates.</p>
             <div className="flex flex-wrap gap-3">
               <ZipFormModal
                 pageSection="west_virginia_bottom_cta"

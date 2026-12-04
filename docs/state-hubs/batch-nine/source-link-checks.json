@@ -1,0 +1,147 @@
+[
+  {
+    "url": "https://insurance.arkansas.gov/consumer-assistance/medicare-resources/shiip/",
+    "status": 200,
+    "finalUrl": "https://insurance.arkansas.gov/consumer-assistance/medicare-resources/shiip/"
+  },
+  {
+    "url": "https://humanservices.arkansas.gov/divisions-shared-services/county-operations/medicaid-quick-reference-chart/",
+    "status": 200,
+    "finalUrl": "https://humanservices.arkansas.gov/divisions-shared-services/county-operations/medicaid-quick-reference-chart/"
+  },
+  {
+    "url": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage",
+    "status": 200,
+    "finalUrl": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
+  },
+  {
+    "url": "https://codeofarrules.arkansas.gov/Rules/Rule?chapterID=39&levelType=section&partID=1189&sectionID=43198&subChapterID=51&subPartID=6648&titleID=23",
+    "status": 200,
+    "finalUrl": "https://codeofarrules.arkansas.gov/Rules/Rule?chapterID=39&levelType=section&partID=1189&sectionID=43198&subChapterID=51&subPartID=6648&titleID=23"
+  },
+  {
+    "url": "https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf",
+    "status": 200,
+    "finalUrl": "https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf"
+  },
+  {
+    "url": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits",
+    "status": 200,
+    "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+  },
+  {
+    "url": "https://www.statefarm.com/insurance/health/medicare-supplemental-arkansas",
+    "status": 200,
+    "finalUrl": "https://www.statefarm.com/insurance/health/medicare-supplemental-arkansas"
+  },
+  {
+    "url": "https://www.humana.com/medicare/medicare-supplement-plans/plan-g",
+    "status": 200,
+    "finalUrl": "https://www.humana.com/medicare/medicare-supplement-plans/plan-g"
+  },
+  {
+    "url": "https://www.medicare.gov/plan-compare/",
+    "status": 200,
+    "finalUrl": "https://www.medicare.gov/plan-compare/"
+  },
+  {
+    "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+    "status": 200,
+    "finalUrl": "https://www.ssa.gov/medicare/part-d-extra-help"
+  },
+  {
+    "url": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan",
+    "status": 200,
+    "finalUrl": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan"
+  },
+  {
+    "url": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/when",
+    "status": 200,
+    "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/when"
+  },
+  {
+    "url": "https://www.maine.gov/dhhs/oads/get-support/older-adults-disabilities/older-adult-services/ship-medicare-assistance",
+    "status": 403,
+    "finalUrl": "https://www.maine.gov/dhhs/oads/get-support/older-adults-disabilities/older-adult-services/ship-medicare-assistance"
+  },
+  {
+    "url": "https://www1.maine.gov/pfr/insurance/sites/maine.gov.pfr.insurance/files/inline-files/consumer-guide-medicare-supplement.pdf",
+    "status": 403,
+    "finalUrl": "https://www.maine.gov/pfr/insurance"
+  },
+  {
+    "url": "https://www.maine.gov/pfr/insurance/consumers/medicare-supplement-insurance/buy-switch-outside-open-enrollment",
+    "status": 403,
+    "finalUrl": "https://www.maine.gov/pfr/insurance/consumers/medicare-supplement-insurance/buy-switch-outside-open-enrollment"
+  },
+  {
+    "url": "https://www.statefarm.com/insurance/health/medicare-supplemental-maine",
+    "status": 200,
+    "finalUrl": "https://www.statefarm.com/insurance/health/medicare-supplemental-maine"
+  },
+  {
+    "url": "https://www.shiphelp.org/ships/new-hampshire/",
+    "status": 200,
+    "finalUrl": "https://www.shiphelp.org/ships/new-hampshire/"
+  },
+  {
+    "url": "https://gc.nh.gov/rules/state_agencies/he-w800.html",
+    "status": 200,
+    "finalUrl": "https://gc.nh.gov/rules/state_agencies/he-w800.html"
+  },
+  {
+    "url": "https://gc.nh.gov/rules/state_agencies/ins1900.html",
+    "status": 200,
+    "finalUrl": "https://gc.nh.gov/rules/state_agencies/ins1900.html"
+  },
+  {
+    "url": "https://www.statefarm.com/insurance/health/medicare-supplemental-new-hampshire",
+    "status": 200,
+    "finalUrl": "https://www.statefarm.com/insurance/health/medicare-supplemental-new-hampshire"
+  },
+  {
+    "url": "https://www.shiphelp.org/ships/rhode-island/",
+    "status": 200,
+    "finalUrl": "https://www.shiphelp.org/ships/rhode-island/"
+  },
+  {
+    "url": "https://eohhs.ri.gov/Consumer/ProgramsServices/MedicarePremiumPaymentProgram.aspx?language=en",
+    "status": 403,
+    "finalUrl": "https://eohhs.ri.gov/Consumer/ProgramsServices/MedicarePremiumPaymentProgram.aspx?language=en"
+  },
+  {
+    "url": "https://webserver.rilegislature.gov/Statutes/TITLE27/27-18.2/27-18.2-3.htm",
+    "status": 200,
+    "finalUrl": "https://webserver.rilegislature.gov/Statutes/TITLE27/27-18.2/27-18.2-3.htm"
+  },
+  {
+    "url": "https://ohic.ri.gov/sites/g/files/xkgbur736/files/2026-09/OHIC%20Bulletin%202026-02-%20Medicare%20Supplement-09042026V2.pdf",
+    "status": 200,
+    "finalUrl": "https://ohic.ri.gov/sites/g/files/xkgbur736/files/2026-09/OHIC%20Bulletin%202026-02-%20Medicare%20Supplement-09042026V2.pdf"
+  },
+  {
+    "url": "https://www.bcbsri.com/providers/update/plan65-g-and-n-liability-changeupdate",
+    "status": 200,
+    "finalUrl": "https://www.bcbsri.com/providers/update/plan65-g-and-n-liability-changeupdate"
+  },
+  {
+    "url": "https://www.shiphelp.org/ships/west-virginia/",
+    "status": 200,
+    "finalUrl": "https://www.shiphelp.org/ships/west-virginia/"
+  },
+  {
+    "url": "https://wvstateu.edu/about/community/metro-aaa/state-health-insurance-program-ship/",
+    "status": 200,
+    "finalUrl": "https://wvstateu.edu/about/community/metro-aaa/state-health-insurance-program-ship/"
+  },
+  {
+    "url": "https://code.wvlegislature.gov/33-15F-1/",
+    "status": 200,
+    "finalUrl": "https://code.wvlegislature.gov/33-15F-1/"
+  },
+  {
+    "url": "https://www.statefarm.com/insurance/health/medicare-supplemental-west-virginia",
+    "status": 200,
+    "finalUrl": "https://www.statefarm.com/insurance/health/medicare-supplemental-west-virginia"
+  }
+]

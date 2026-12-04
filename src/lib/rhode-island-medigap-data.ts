@@ -10,7 +10,7 @@
  * - AFLAC lowest Plan N at $123/mo
  * - Transamerica all 10 plan types + issue-age pricing
  * - No birthday rule in Rhode Island
- * - Under-65 coverage NOT required by state law
+ * - Under-65 Plan A protection
  * - SHIP free counseling: 1-888-884-8721
  * - Rhode Island DBR: dbr.ri.gov
  * - Attained-age rating dominates; Transamerica uses issue-age
@@ -176,9 +176,9 @@ export const PREMIUM_TABLE: PremiumRow[] = [
 ];
 export const STATE_RULES: StateRule[] = [
   {
-    title: "No Birthday Rule in Rhode Island",
+    title: "Annual Guaranteed-Issue Opportunity",
     description:
-      "Rhode Island does not have a birthday rule. Outside of your 6-month Open Enrollment Period when you first turn 65 and enroll in Part B, you will face medical underwriting if you try to switch Medigap carriers. This makes your initial plan choice especially important.",
+      "Rhode Island has an annual Medigap guaranteed-issue opportunity aligned with October 15 through December 7 for January 1 coverage. OHIC Bulletin 2026-02 explains qualifying coverage history with no gap exceeding 90 days since the Medigap open enrollment period. Eligible applications are protected from individual medical underwriting; confirm your eligibility and documentation with SHIP.",
   },
   {
     title: "Standard 6-Month Open Enrollment Period",
@@ -186,9 +186,9 @@ export const STATE_RULES: StateRule[] = [
       "Federal law gives you a 6-month Open Enrollment Period starting the month you turn 65 and enroll in Medicare Part B. During this window, no carrier can deny you coverage or charge higher premiums due to pre-existing conditions. This is the best time to enroll.",
   },
   {
-    title: "Under-65 Coverage Not Required",
+    title: "Under-65 Plan A Protection",
     description:
-      "Rhode Island does not require Medigap carriers to offer coverage to Medicare beneficiaries under age 65 (such as those with disabilities). If you are under 65 and on Medicare, you may have difficulty finding Medigap coverage in Rhode Island. Some carriers offer it voluntarily at higher rates.",
+      "Rhode Island requires Plan A access for qualifying applicants under 65 due to disability or ESRD during the first six months after initial Part B eligibility. Separate rights apply at 65, and the annual under-65 protection is limited to Plan A. Ask SHIP at 1-888-884-8721 to review your category and dates.",
   },
   {
     title: "Attained-Age Rating Dominates",
@@ -242,7 +242,7 @@ export const FAQS: FaqItem[] = [
   {
     question: "Does Rhode Island have a birthday rule for Medigap?",
     answer:
-      "No. Rhode Island does not have a birthday rule. Outside of your 6-month Open Enrollment Period when you first turn 65 and enroll in Part B, you will face medical underwriting if you try to switch Medigap carriers. This makes your initial plan choice very important.",
+      "Rhode Island has an annual Medigap guaranteed-issue opportunity aligned with October 15 through December 7 for January 1 coverage. OHIC Bulletin 2026-02 explains qualifying coverage history with no gap exceeding 90 days since the Medigap open enrollment period. Eligible applications are protected from individual medical underwriting; confirm your eligibility and documentation with SHIP.",
   },
   {
     question: "What is the cheapest Medicare Supplement plan in Rhode Island?",
@@ -252,7 +252,7 @@ export const FAQS: FaqItem[] = [
   {
     question: "What is the difference between Plan G and Plan N in Rhode Island?",
     answer:
-      "Plan G covers everything except the annual Part B deductible ($257 in 2026). Plan N also skips the Part B deductible but adds copays of up to $20 for doctor visits and up to $50 for emergency room visits. In Rhode Island, Plan N averages $181/mo vs. Plan G at $234/mo.",
+      "Plan G covers everything except the annual Part B deductible ($283 in 2026). Plan N also skips the Part B deductible but adds copays of up to $20 for doctor visits and up to $50 for emergency room visits. In Rhode Island, Plan N averages $181/mo vs. Plan G at $234/mo.",
   },
   {
     question: "Is USAA Medigap available to civilians in Rhode Island?",
@@ -267,11 +267,11 @@ export const FAQS: FaqItem[] = [
   {
     question: "Does Rhode Island require insurers to sell Medigap to people under 65?",
     answer:
-      "No. Rhode Island does not require insurers to sell Medigap to Medicare beneficiaries under 65. Some carriers offer under-65 plans voluntarily. Contact the Rhode Island Department of Business Regulation at (401) 462-9520 for a current list.",
+      "Rhode Island requires Plan A access for qualifying applicants under 65 due to disability or ESRD during the first six months after initial Part B eligibility. Separate rights apply at 65, and the annual under-65 protection is limited to Plan A. Ask SHIP at 1-888-884-8721 to review your category and dates.",
   },
   {
     question: "What is the disadvantage of Plan G in Rhode Island?",
     answer:
-      "Plan G does not cover the Medicare Part B deductible, which is $257 in 2026. You pay that amount out of pocket before Plan G coverage starts each year. USAA offers Plan G at $148/mo, so weigh that annual deductible gap against your monthly premium to see what works for your budget.",
+      "Plan G does not cover the Medicare Part B deductible, which is $283 in 2026. You pay that amount out of pocket before Plan G coverage starts each year. USAA offers Plan G at $148/mo, so weigh that annual deductible gap against your monthly premium to see what works for your budget.",
   },
 ];

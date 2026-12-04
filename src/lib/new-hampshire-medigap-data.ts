@@ -153,7 +153,7 @@ export const STATE_RULES = [
   {
     title: "No Birthday Rule in New Hampshire",
     description:
-      "New Hampshire does not have a birthday rule. Once your 6-month Open Enrollment Period ends, you will face medical underwriting if you try to switch carriers or plans. Your initial enrollment decision is the most important one you will make.",
+      "New Hampshire Ins 1905.13 protects a six-month initial application period tied to Part B enrollment without regard to age. Prior creditable coverage can reduce or remove a preexisting-condition waiting period. Later changes may require underwriting unless a guaranteed-issue right applies. Ask SHIP to review your coverage history and dates.",
   },
   {
     title: "Issue-Age Pricing is the Dominant Pricing Method",
@@ -161,9 +161,9 @@ export const STATE_RULES = [
       "Most New Hampshire carriers use issue-age pricing, which locks your premium at your enrollment age. This is more favorable than attained-age pricing, which increases as you get older. Enrolling at 65 locks in the lowest possible rate.",
   },
   {
-    title: "Open Enrollment Period: 6 Months Starting at 65",
+    title: "Initial Part B Enrollment, Including Under 65",
     description:
-      "Your Medigap Open Enrollment Period begins the month you turn 65 and enroll in Medicare Part B. During this 6-month window, no carrier can deny you coverage or charge higher rates due to health conditions.",
+      "New Hampshire Ins 1905.13 protects a six-month initial application period tied to Part B enrollment without regard to age. Prior creditable coverage can reduce or remove a preexisting-condition waiting period. Later changes may require underwriting unless a guaranteed-issue right applies. Ask SHIP to review your coverage history and dates.",
   },
   {
     title: "Guaranteed Issue Rights Apply in Specific Situations",
@@ -224,7 +224,7 @@ export const FAQS = [
   {
     question: "Does New Hampshire have a birthday rule for Medigap?",
     answer:
-      "No. New Hampshire does not have a birthday rule. Unlike California, Oregon, and other states that give you an annual window to switch carriers without underwriting, New Hampshire follows standard federal rules. Once your Open Enrollment Period ends, you will face health questions if you try to change plans.",
+      "New Hampshire Ins 1905.13 protects a six-month initial application period tied to Part B enrollment without regard to age. Prior creditable coverage can reduce or remove a preexisting-condition waiting period. Later changes may require underwriting unless a guaranteed-issue right applies. Ask SHIP to review your coverage history and dates.",
   },
   {
     question: "What is the best Medicare Supplement carrier in New Hampshire?",

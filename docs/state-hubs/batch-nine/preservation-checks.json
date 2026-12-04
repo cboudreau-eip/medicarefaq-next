@@ -1,0 +1,35 @@
+{
+  "reports": [
+    {
+      "slug": "arkansas",
+      "onlyBacklinkChangedInRoute": true,
+      "ctaHooksPreserved": true
+    },
+    {
+      "slug": "maine",
+      "onlyBacklinkChangedInRoute": true,
+      "ctaHooksPreserved": true
+    },
+    {
+      "slug": "new-hampshire",
+      "onlyBacklinkChangedInRoute": true,
+      "ctaHooksPreserved": true
+    },
+    {
+      "slug": "rhode-island",
+      "onlyBacklinkChangedInRoute": true,
+      "ctaHooksPreserved": true
+    },
+    {
+      "slug": "west-virginia",
+      "onlyBacklinkChangedInRoute": true,
+      "ctaHooksPreserved": true
+    }
+  ],
+  "unchanged": [
+    "src/components/SiteLayout.tsx",
+    "src/lib/blog-articles-data.ts",
+    "src/middleware.ts",
+    "src/components/StateMedicareHub.tsx"
+  ]
+}
