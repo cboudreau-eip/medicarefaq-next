@@ -325,7 +325,12 @@
     "https://www.medicarefaq.com/medicare-by-state/alaska/",
     "https://www.medicarefaq.com/medicare-by-state/montana/",
     "https://www.medicarefaq.com/medicare-by-state/north-dakota/",
-    "https://www.medicarefaq.com/medicare-by-state/south-dakota/"
+    "https://www.medicarefaq.com/medicare-by-state/south-dakota/",
+    "https://www.medicarefaq.com/medicare-by-state/new-york/help-paying-medicare-costs/",
+    "https://www.medicarefaq.com/medicare-by-state/pennsylvania/help-paying-medicare-costs/",
+    "https://www.medicarefaq.com/medicare-by-state/new-jersey/help-paying-medicare-costs/",
+    "https://www.medicarefaq.com/medicare-by-state/texas/medicare-under-65/",
+    "https://www.medicarefaq.com/medicare-part-d/florida/"
   ],
   "automatic": {
     "/blog/medicare-acos-to-waive-part-b-copays-key-changes-in-2027/": {
@@ -1007,6 +1012,26 @@
     "/blog/medicare-part-b-cover/": {
       "variant": "medicare",
       "description": "Exploring Medicare coverage options? Enter your ZIP code to compare plans in your area."
+    },
+    "/medicare-by-state/new-york/help-paying-medicare-costs/": {
+      "variant": "medicare",
+      "description": "Reviewing Medicare coverage? Enter your ZIP code to explore plan options. This form compares insurance plans; it does not apply for MSP, Extra Help or state prescription assistance."
+    },
+    "/medicare-by-state/pennsylvania/help-paying-medicare-costs/": {
+      "variant": "medicare",
+      "description": "Reviewing Medicare coverage? Enter your ZIP code to explore plan options. This form compares insurance plans; it does not apply for MSP, Extra Help or state prescription assistance."
+    },
+    "/medicare-by-state/new-jersey/help-paying-medicare-costs/": {
+      "variant": "medicare",
+      "description": "Reviewing Medicare coverage? Enter your ZIP code to explore plan options. This form compares insurance plans; it does not apply for MSP, Extra Help or state prescription assistance."
+    },
+    "/medicare-by-state/texas/medicare-under-65/": {
+      "variant": "medicare",
+      "description": "Compare Medicare coverage options before age 65. Confirm your enrollment rights, doctors and prescriptions. This form does not apply for disability benefits or determine Medicare eligibility."
+    },
+    "/medicare-part-d/florida/": {
+      "variant": "part-d",
+      "description": "Compare prescription coverage options in your area, then verify your medicines, pharmacies and total annual costs. This form does not apply for Extra Help."
     }
   }
 }

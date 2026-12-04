@@ -61,6 +61,7 @@ export default function Page() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
       <TexasPageContent />
+    <div className="container py-4"><p>Comparing coverage before age 65? <a className="text-blue-700 underline" href="/medicare-by-state/texas/medicare-under-65/">Medicare Under 65 in Texas: Eligibility and Coverage</a>.</p></div>
     <StateHubBacklink slug="texas" name="Texas" />
     </SiteLayout>
   );

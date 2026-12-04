@@ -1,0 +1,265 @@
+{
+  "slug": "medicare-savings-programs",
+  "seo": {
+    "title": "Medicare Savings Programs: QMB, SLMB, QI, and QDWI Explained (2026)",
+    "description": "Compare 2026 Medicare Savings Programs: QMB, SLMB, QI and QDWI income limits, Extra Help eligibility, billing protections and official state applications.",
+    "canonical": "https://www.medicarefaq.com/faqs/medicare-savings-programs/",
+    "ogImage": "/images/medicarefaq-cover.jpg"
+  },
+  "title": "Medicare Savings Programs: QMB, SLMB, QI, and QDWI Explained (2026)",
+  "subtitle": "Medicare Savings Programs (MSPs) are state-run programs that help people with limited income and resources pay for Medicare costs. There are four types: QMB, SLMB, QI, and QDWI.",
+  "category": "Costs & Savings",
+  "dateUpdated": "December 4, 2026",
+  "lastReviewed": "2026-12-04",
+  "author": {
+    "name": "David Haass",
+    "initials": "DH",
+    "role": "CTO & Co-Founder",
+    "bio": "David Haass is a licensed Medicare expert who helps beneficiaries understand their Medicare options."
+  },
+  "reviewer": {
+    "name": "Ashlee Zareczny",
+    "initials": "AZ",
+    "role": "Reviewer",
+    "bio": "Ashlee Zareczny is a licensed Medicare agent dedicated to helping those eligible for Medicare find the best coverage options."
+  },
+  "readTime": "6 min read",
+  "quickAnswer": {
+    "text": "Medicare Savings Programs help eligible people pay Medicare premiums. QMB also protects against Medicare medical cost-sharing bills. QMB, SLMB and QI qualify you automatically for Part D Extra Help. Your state determines eligibility; federal screening figures are not a universal cutoff.",
+    "badges": [
+      {
+        "plan": "QMB",
+        "status": "covered",
+        "statusText": "Premiums + cost sharing"
+      },
+      {
+        "plan": "SLMB",
+        "status": "partial",
+        "statusText": "Part B premium"
+      },
+      {
+        "plan": "QI",
+        "status": "partial",
+        "statusText": "Part B premium"
+      },
+      {
+        "plan": "QDWI",
+        "status": "partial",
+        "statusText": "Part A premium"
+      }
+    ]
+  },
+  "comparisonTable": [
+    {
+      "planType": "QMB (Qualified Medicare Beneficiary)",
+      "coverage": "Most Comprehensive",
+      "icon": "shield",
+      "notes": "Pays Part A & B premiums + deductibles + copays"
+    },
+    {
+      "planType": "SLMB (Specified Low-Income Medicare Beneficiary)",
+      "coverage": "Part B Premium Only",
+      "icon": "shield",
+      "notes": "Pays Part B premium only"
+    },
+    {
+      "planType": "QI (Qualifying Individual)",
+      "coverage": "Part B Premium Only",
+      "icon": "shield",
+      "notes": "Pays Part B premium; limited slots, first-come basis"
+    },
+    {
+      "planType": "QDWI (Qualified Disabled & Working Individual)",
+      "coverage": "Part A Premium Only",
+      "icon": "shield",
+      "notes": "For disabled workers who lost premium-free Part A"
+    }
+  ],
+  "planBreakdowns": [
+    {
+      "planName": "QMB - Qualified Medicare Beneficiary",
+      "icon": "shield",
+      "iconColor": "#059669",
+      "coverageLabel": "Most Comprehensive",
+      "coverageType": "covered",
+      "paragraphs": [
+        "[CMS explains QMB billing protections](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program): Medicare providers cannot charge QMB beneficiaries Part A/B deductibles, coinsurance or copayments for Medicare-covered care, even if the provider does not accept Medicaid. This applies with Original Medicare and Medicare Advantage. A small Medicaid copayment may apply.",
+        "If billed, show your Medicare and Medicaid/QMB information and request a billing review. Keep your eligibility notice and the bill. Ask about a refund if you already paid; call 1-800-MEDICARE (1-800-633-4227) if the issue remains unresolved. Noncovered care is a separate question."
+      ],
+      "whatItCovers": [],
+      "whatItDoesntCover": []
+    },
+    {
+      "planName": "SLMB - Specified Low-Income Medicare Beneficiary",
+      "icon": "dollar-sign",
+      "iconColor": "#1B2A4A",
+      "coverageLabel": "Part B Premium Only",
+      "coverageType": "partial",
+      "paragraphs": [
+        "SLMB addresses the Part B premium rather than medical deductibles and copays. You must have both Part A and Part B. Drug-cost assistance comes through Extra Help, not through SLMB paying pharmacy claims directly."
+      ],
+      "whatItCovers": [],
+      "whatItDoesntCover": []
+    },
+    {
+      "planName": "QI - Qualifying Individual",
+      "icon": "users",
+      "iconColor": "#7C3AED",
+      "coverageLabel": "Part B Premium Only",
+      "coverageType": "partial",
+      "paragraphs": [
+        "QI also pays the Part B premium and automatically qualifies recipients for Extra Help. You must apply annually. Funding is limited; states give priority to previous recipients. QI is unavailable to people eligible for other Medicaid coverage or benefits."
+      ],
+      "whatItCovers": [],
+      "whatItDoesntCover": []
+    },
+    {
+      "planName": "QDWI - Qualified Disabled and Working Individual",
+      "icon": "activity",
+      "iconColor": "#D97706",
+      "coverageLabel": "Part A Premium Only",
+      "coverageType": "partial",
+      "paragraphs": [
+        "QDWI helps certain people with disabilities who work and lost premium-free Part A after returning to work. It pays the Part A premium, not Part B or medical cost sharing. Its resource ceiling is lower than the other programs, but its published income ceiling is higher. Ask your state to assess your circumstances."
+      ],
+      "whatItCovers": [],
+      "whatItDoesntCover": []
+    }
+  ],
+  "costTable": {
+    "title": "2026 federal MSP screening figures",
+    "headers": [
+      "Program",
+      "Monthly income: individual / couple",
+      "Resources: individual / couple",
+      "Benefit"
+    ],
+    "rows": [
+      {
+        "Program": "QMB",
+        "Monthly income: individual / couple": "$1,350 / $1,824",
+        "Resources: individual / couple": "$9,950 / $14,910",
+        "Benefit": "Part A/B premiums and covered medical cost sharing"
+      },
+      {
+        "Program": "SLMB",
+        "Monthly income: individual / couple": "$1,616 / $2,184",
+        "Resources: individual / couple": "$9,950 / $14,910",
+        "Benefit": "Part B premium"
+      },
+      {
+        "Program": "QI",
+        "Monthly income: individual / couple": "$1,816 / $2,455",
+        "Resources: individual / couple": "$9,950 / $14,910",
+        "Benefit": "Part B premium"
+      },
+      {
+        "Program": "QDWI",
+        "Monthly income: individual / couple": "$5,405 / $7,299",
+        "Resources: individual / couple": "$4,000 / $6,000",
+        "Benefit": "Part A premium"
+      }
+    ],
+    "footnote": "Source: [Medicare.gov 2026 MSP tables](https://www.medicare.gov/basics/costs/help/medicare-savings-programs), checked December 4, 2026. Alaska and Hawaii have higher income limits. States may use more generous rules or exclude income/resources. These are 2026 figures, not 2027 eligibility standards."
+  },
+  "exceptionsSection": {
+    "title": "State rules and other coverage",
+    "items": [
+      {
+        "title": "Do not rule yourself out from a national table",
+        "text": "Ask your state which income and resources count and whether exclusions apply. MSP assistance and full Medicaid are different eligibility decisions. New York, for example, publishes separate state limits."
+      },
+      {
+        "title": "Medigap and Medicare Advantage are insurance choices",
+        "text": "MSPs are assistance programs, not insurance carriers. A plan advertised with a premium reduction is not an MSP award. Before changing existing coverage, review the approval notice, benefits and any Medigap rights with a counselor."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Does QI qualify me automatically for Extra Help?",
+      "answer": "Yes. QI, QMB and SLMB automatically qualify recipients for Extra Help with Part D costs. QDWI alone does not provide that automatic qualification."
+    },
+    {
+      "question": "Are the federal income figures the final limits in my state?",
+      "answer": "No. States can use more generous rules and income or resource exclusions. Ask the state to evaluate your application, even if you appear above a published federal figure."
+    },
+    {
+      "question": "Do I have to renew every year?",
+      "answer": "QI requires an annual application. For other MSPs, follow your state renewal notices and respond to requests for information; do not assume everyone must submit a new application each year."
+    },
+    {
+      "question": "Can I apply through the coverage-comparison form?",
+      "answer": "No. Apply for benefits through your state agency. The optional form on this page compares insurance coverage and does not submit an MSP application."
+    },
+    {
+      "question": "What if my assistance ends?",
+      "answer": "Read the state notice for its effective date, reason and appeal instructions. Ask the agency about your options and contact a benefits counselor to review how the change affects your premiums and drug assistance."
+    }
+  ],
+  "quickReference": [
+    {
+      "icon": "check",
+      "text": "QMB, SLMB and QI automatically qualify recipients for Extra Help."
+    },
+    {
+      "icon": "info",
+      "text": "2026 income figures are monthly; resources are a separate test."
+    },
+    {
+      "icon": "alert",
+      "text": "QI requires annual application and has limited funding."
+    },
+    {
+      "icon": "info",
+      "text": "Apply through your state agency; keep the decision notice."
+    }
+  ],
+  "relatedTopics": [
+    {
+      "title": "Qualified Medicare Beneficiary Program",
+      "description": "Deep dive into QMB eligibility and billing protections.",
+      "slug": "qualified-medicare-beneficiary-program"
+    },
+    {
+      "title": "Medicare Extra Help Program",
+      "description": "How Extra Help reduces Part D drug costs.",
+      "slug": "medicare-extra-help-program"
+    },
+    {
+      "title": "Reduce Medicare Premiums",
+      "description": "5 strategies to lower your monthly Medicare costs.",
+      "slug": "reduce-medicare-premiums"
+    },
+    {
+      "title": "Medicare vs. Medicaid",
+      "description": "Key differences between Medicare and Medicaid.",
+      "slug": "medicare-vs-medicaid"
+    }
+  ],
+  "sidebarRelatedLinks": [
+    "qualified-medicare-beneficiary-program",
+    "medicare-extra-help-program",
+    "reduce-medicare-premiums"
+  ],
+  "ctaBanner": {
+    "title": "Reviewing your Medicare coverage?",
+    "text": "Our optional plan-comparison service can help you explore insurance options. Apply for Medicare Savings Programs through your state agency, which determines benefit eligibility."
+  },
+  "relatedSlugs": [
+    "qualified-medicare-beneficiary-program",
+    "medicare-extra-help-program",
+    "reduce-medicare-premiums",
+    "irmaa",
+    "how-the-medicare-part-b-giveback-can-lower-your-monthly-costs"
+  ],
+  "alternativesSection": {
+    "title": "Apply through an official agency",
+    "paragraphs": [
+      "Use the [Medicaid.gov state agency directory](https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip) to find your state application and contact information. Ask specifically about Medicare Savings Programs, including whether you should also apply for full Medicaid. The state makes the eligibility decision.",
+      "Prepare Medicare and insurance information, household details, income records and requested resource documentation. Save a submission confirmation. Read notices for verification requests, the program approved, effective dates, renewal steps and appeal deadlines. Do not assume an application cancels an existing bill or guarantees retroactive payment.",
+      "For local steps, see [New York cost assistance](/medicare-by-state/new-york/help-paying-medicare-costs/), [Pennsylvania cost assistance](/medicare-by-state/pennsylvania/help-paying-medicare-costs/) and [New Jersey cost assistance](/medicare-by-state/new-jersey/help-paying-medicare-costs/).",
+      "If you do not qualify automatically for Extra Help, [Social Security accepts applications](https://www.ssa.gov/medicare/part-d-extra-help) before or after Part D enrollment. Have financial records ready, including bank, retirement-account and pension information. Call 1-800-772-1213 (TTY 1-800-325-0778) for an appointment."
+    ]
+  }
+}

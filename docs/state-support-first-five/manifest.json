@@ -1,0 +1,32 @@
+[
+  {
+    "key": "new-york-cost-help",
+    "path": "/medicare-by-state/new-york/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in New York",
+    "slug": "new-york"
+  },
+  {
+    "key": "pennsylvania-cost-help",
+    "path": "/medicare-by-state/pennsylvania/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in Pennsylvania",
+    "slug": "pennsylvania"
+  },
+  {
+    "key": "new-jersey-cost-help",
+    "path": "/medicare-by-state/new-jersey/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in New Jersey",
+    "slug": "new-jersey"
+  },
+  {
+    "key": "texas-under-65",
+    "path": "/medicare-by-state/texas/medicare-under-65/",
+    "title": "Medicare Under 65 in Texas: Eligibility and Coverage",
+    "slug": "texas"
+  },
+  {
+    "key": "florida-part-d",
+    "path": "/medicare-part-d/florida/",
+    "title": "Medicare Part D Plans in Florida: Compare 2027 Coverage",
+    "slug": "florida"
+  }
+]

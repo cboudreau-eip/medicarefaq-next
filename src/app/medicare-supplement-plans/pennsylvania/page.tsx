@@ -61,6 +61,7 @@ export default function Page() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
       <PennsylvaniaPageContent />
+    <div className="container py-4"><p>Need help with premiums or prescriptions? <a className="text-blue-700 underline" href="/medicare-by-state/pennsylvania/help-paying-medicare-costs/">Help Paying Medicare Costs in Pennsylvania</a>.</p></div>
     <StateHubBacklink slug="pennsylvania" name="Pennsylvania" />
     </SiteLayout>
   );

@@ -3,6 +3,11 @@
   "slug": "new-jersey",
   "related": [
     {
+      "title": "Help Paying Medicare Costs in New Jersey",
+      "description": "Compare Medicare premium and prescription assistance in New Jersey, review state programs and find official applications and free counseling.",
+      "href": "/medicare-by-state/new-jersey/help-paying-medicare-costs/"
+    },
+    {
       "title": "New Jersey Medicare Supplement",
       "description": "Explore state Medigap coverage and policy choices.",
       "href": "/medicare-supplement-plans/new-jersey/"
@@ -315,6 +320,10 @@
       "level": 2,
       "text": "Help paying Medicare costs in New Jersey",
       "id": "help-paying-costs"
+    },
+    {
+      "type": "paragraph",
+      "content": "For detailed next steps, read our [Help Paying Medicare Costs in New Jersey](/medicare-by-state/new-jersey/help-paying-medicare-costs/)."
     },
     {
       "type": "paragraph",

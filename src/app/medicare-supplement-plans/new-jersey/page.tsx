@@ -56,6 +56,7 @@ export default function NewJerseyPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
       <PageContent />
+    <div className="container py-4"><p>Need help with premiums or prescriptions? <a className="text-blue-700 underline" href="/medicare-by-state/new-jersey/help-paying-medicare-costs/">Help Paying Medicare Costs in New Jersey</a>.</p></div>
     <StateHubBacklink slug="new-jersey" name="New Jersey" />
     </SiteLayout>
   );

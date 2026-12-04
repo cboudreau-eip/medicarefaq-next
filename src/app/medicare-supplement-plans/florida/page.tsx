@@ -61,6 +61,7 @@ export default function Page() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
       <FloridaPageContent />
+    <div className="container py-4"><p>Need separate prescription coverage with Medigap? <a className="text-blue-700 underline" href="/medicare-part-d/florida/">Medicare Part D Plans in Florida: Compare 2027 Coverage</a>.</p></div>
     <StateHubBacklink slug="florida" name="Florida" />
     </SiteLayout>
   );
