@@ -2,27 +2,27 @@
   "reports": [
     {
       "slug": "arkansas",
-      "onlyBacklinkChangedInRoute": true,
+      "onlyBacklinkAndDescriptionChangedInRoute": true,
       "ctaHooksPreserved": true
     },
     {
       "slug": "maine",
-      "onlyBacklinkChangedInRoute": true,
+      "onlyBacklinkAndDescriptionChangedInRoute": true,
       "ctaHooksPreserved": true
     },
     {
       "slug": "new-hampshire",
-      "onlyBacklinkChangedInRoute": true,
+      "onlyBacklinkAndDescriptionChangedInRoute": true,
       "ctaHooksPreserved": true
     },
     {
       "slug": "rhode-island",
-      "onlyBacklinkChangedInRoute": true,
+      "onlyBacklinkAndDescriptionChangedInRoute": true,
       "ctaHooksPreserved": true
     },
     {
       "slug": "west-virginia",
-      "onlyBacklinkChangedInRoute": true,
+      "onlyBacklinkAndDescriptionChangedInRoute": true,
       "ctaHooksPreserved": true
     }
   ],
