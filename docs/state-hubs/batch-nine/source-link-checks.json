@@ -143,5 +143,10 @@
     "url": "https://www.statefarm.com/insurance/health/medicare-supplemental-west-virginia",
     "status": 200,
     "finalUrl": "https://www.statefarm.com/insurance/health/medicare-supplemental-west-virginia"
+  },
+  {
+    "url": "https://legislature.maine.gov/statutes/24-a/title24-Asec5010-A.pdf",
+    "status": 200,
+    "note": "Replaces consumer-guide URL that displayed Page not found in browser; statute and separate regulator trial-rights page support the revised citation."
   }
 ]
