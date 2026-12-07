@@ -23,3 +23,5 @@ Require successful build, rendered metadata/canonical/schema/FAQ/sitemap/interna
 Preview build: commit 7a5dfddad3fa89f491cfc56a9683f6c80f491231 reached READY as deployment dpl_37jRiFNx5sVsBgEKuKDctqm9waN6. Application content remains identical to that build.
 
 Local HTTP and browser checks passed for all five pages. CTA interactions, mobile overflow, accessible tables, metadata, schema, reciprocal links and sitemap checks passed. Additional repository search found no other matching Part D content outside state hubs/supports.
+
+Production deployment dpl_CNpL22WrGfgqyychcUUVKKNQeVw5 reached READY for 9500f7157a69589e680e7b8fb5e41a17c4820a26. All five public HTTP, metadata/canonical/schema, sitemap, reciprocal link, CTA dialog and desktop/mobile checks passed December 7, 2026. Production screenshots inspected. No lead forms submitted. Inventory updated only after both production reports passed: 60 supporting pages across 12 batches.
