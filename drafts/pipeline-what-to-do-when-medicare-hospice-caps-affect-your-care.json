@@ -1,7 +1,22 @@
 {
   "title": "Medicare Hospice Cap: What It Means for You",
+  "rawContent": "",
   "slug": "what-to-do-when-medicare-hospice-caps-affect-your-care",
+  "excerpt": "The Medicare hospice cap limits what Medicare pays hospice agencies yearly, not how much care you can receive. Learn what it means for your coverage.",
   "category": "general",
+  "author": "David Haass",
+  "reviewer": "Ashlee Zareczny",
+  "image": "/images/generated/what-to-do-when-medicare-hospice-caps-affect-your-care-04dc1cb6933b.png",
+  "imageAlt": "",
+  "keyTakeaways": [
+    "The Medicare hospice cap limits total yearly Medicare payments to a hospice provider, not an individual patient's care",
+    "The cap is calculated per provider across all patients served, not per beneficiary",
+    "You cannot be billed directly because your hospice provider is near or over its cap",
+    "Hospice eligibility depends on a doctor's terminal prognosis certification, not the provider's financial cap status",
+    "Recertification follows a set clinical schedule of two 90-day periods followed by unlimited 60-day periods, regardless of cap status"
+  ],
+  "seoTitle": "Medicare Hospice Cap: What It Means for You",
+  "seoDescription": "Learn how the Medicare hospice cap works, what it limits, and why it should not affect your access to hospice care, coverage, or benefits.",
   "sections": [
     {
       "type": "heading",
@@ -15,7 +30,32 @@
     },
     {
       "type": "paragraph",
-      "content": "This distinction matters because the cap is a financial accounting tool between Medicare and the hospice agency. It has nothing to do with how long you personally can stay on hospice or whether your symptoms still qualify you for care. The cap amount is recalculated each year by the [Centers for Medicare & Medicaid Services](https://www.cms.gov/) and applies per provider, not per patient, so a busy hospice serving many patients spreads that cap across its entire patient population rather than against any one person's care."
+      "content": "This distinction matters because the cap is a financial accounting tool between Medicare and the hospice agency. It has nothing to do with how long you personally can stay on hospice or whether your symptoms still qualify you for care. The cap amount is recalculated each year by the [Centers for Medicare & Medicaid Services](https://www.cms.gov/) and applies per provider, not per patient, so a busy hospice serving many patients spreads that cap across its entire patient population rather than against any one person's care. The cap is established under federal regulation at [42 CFR 418.309](https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-418/subpart-F/section-418.309), and MedPAC also publishes periodic reports analyzing how the cap affects hospice payment patterns nationally."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Concept",
+        "How It Works"
+      ],
+      "rows": [
+        [
+          "Benefit periods",
+          "Two initial 90-day periods, followed by an unlimited number of 60-day periods, as long as a doctor recertifies that you still meet terminal illness criteria"
+        ],
+        [
+          "What the benefit period controls",
+          "How often your eligibility for hospice care is clinically reviewed and recertified"
+        ],
+        [
+          "The hospice cap",
+          "A yearly limit on total Medicare payments to a hospice provider, calculated across all of its patients"
+        ],
+        [
+          "What the cap controls",
+          "The provider's aggregate Medicare reimbursement, not any individual patient's access to care or length of stay"
+        ]
+      ]
     },
     {
       "type": "heading",
@@ -43,7 +83,7 @@
     },
     {
       "type": "paragraph",
-      "content": "That certification is re-evaluated at set intervals through the benefit period structure. Medicare's hospice benefit is organized into two initial 90-day periods, followed by an unlimited number of 60-day periods, as long as a hospice doctor or your attending physician recertifies that you continue to meet the terminal illness criteria, according to [Medicare's hospice benefit guidelines](https://www.medicare.gov/coverage/hospice-care). Recertification happens on this clinical schedule regardless of where a provider stands on its annual cap, so a conversation about recertification should be grounded in your medical condition, not in billing concerns."
+      "content": "That certification is re-evaluated at set intervals through the [benefit period structure](https://www.medicarefaq.com/faqs/hospice-benefit-periods/). Medicare's hospice benefit is organized into two initial 90-day periods, followed by an unlimited number of 60-day periods, as long as a hospice doctor or your attending physician recertifies that you continue to meet the terminal illness criteria, according to [Medicare's [hospice benefit guidelines](/faqs/does-medicare-cover-hospice/)](https://www.medicare.gov/coverage/hospice-care). Recertification happens on this clinical schedule regardless of where a provider stands on its annual cap, so a conversation about recertification should be grounded in your medical condition, not in billing concerns."
     },
     {
       "type": "heading",
@@ -77,9 +117,9 @@
       "items": [
         "Ask the hospice in writing for a clear explanation of any proposed discharge or transfer, including the specific clinical reason behind it",
         "Request your doctor's documentation supporting your continued eligibility for hospice care",
-        "Contact your State Health Insurance Assistance Program (SHIP) for free, unbiased guidance on your situation",
+        "Contact your [State Health Insurance Assistance Program (SHIP)](https://www.medicarefaq.com/faqs/state-health-insurance-assistance-program/) for free, unbiased guidance on your situation",
         "File a complaint with your state hospice survey agency if you suspect an improper or retaliatory discharge",
-        "Use your right to appeal through your Medicare Administrative Contractor if you disagree with a coverage decision"
+        "Use your right to [[appeal](/faqs/medicare-appeals/)](https://www.medicarefaq.com/faqs/medicare-appeals/) through your Medicare Administrative Contractor if you disagree with a coverage decision"
       ]
     },
     {
@@ -195,21 +235,43 @@
       "content": "A licensed Medicare agent or your local SHIP counselor can offer a no-cost review of your specific hospice situation and help you sort out whether a concern is worth raising. Reaching out early, before a disagreement escalates, is often the simplest way to keep your care on track."
     }
   ],
-  "seoTitle": "Medicare Hospice Cap: What It Means for You",
-  "seoDescription": "Learn how the Medicare hospice cap works, what it limits, and why it should not affect your access to hospice care or coverage.",
-  "excerpt": "The Medicare hospice cap limits what Medicare pays hospice agencies yearly, not how much care you can receive. Learn what it means for your coverage.",
-  "keyTakeaways": [
-    "The Medicare hospice cap limits total yearly Medicare payments to a hospice provider, not an individual patient's care",
-    "The cap is calculated per provider across all patients served, not per beneficiary",
-    "You cannot be billed directly because your hospice provider is near or over its cap",
-    "Hospice eligibility depends on a doctor's terminal prognosis certification, not the provider's financial cap status",
-    "Recertification follows a set clinical schedule of two 90-day periods followed by unlimited 60-day periods, regardless of cap status"
+  "relatedSlugs": [
+    "medicare-part-b-cover",
+    "medicare-savings-programs",
+    "medicare-advantage-vs-medicare-supplement"
   ],
-  "image": "/images/generated/what-to-do-when-medicare-hospice-caps-affect-your-care-04dc1cb6933b.png",
-  "relatedSlugs": [],
-  "sourceUrl": "https://www.nytimes.com/2026/11/24/business/medicare-hospice-caps-patients-lose-care.html",
-  "pipelineId": "disc-0cea2789e255294f583f1152c8e31559d2d2ed735e238081c1ffc44ba65aa7aa",
+  "linkSuggestions": [
+    {
+      "phrase": "State Health Insurance Assistance Program (SHIP)",
+      "url": "/faqs/state-health-insurance-assistance-program/",
+      "title": "State Health Insurance Assistance Program (SHIP)",
+      "reason": "Linking to this page offers readers access to resources for unbiased guidance regarding their Medicare options, which is crucial in the context of hospice care."
+    },
+    {
+      "phrase": "Medicare's conditions of participation",
+      "url": "/faqs/your-medicare-rights-and-protections/",
+      "title": "Your Medicare Rights and Protections",
+      "reason": "Linking to this page provides readers with information about their rights under Medicare, which is relevant when discussing provider decisions."
+    }
+  ],
+  "acceptedLinks": [
+    {
+      "phrase": "hospice benefit guidelines",
+      "url": "/faqs/does-medicare-cover-hospice/",
+      "title": "Does Medicare Cover Hospice and Palliative Care?"
+    },
+    {
+      "phrase": "appeal",
+      "url": "/faqs/medicare-appeals/",
+      "title": "Don't Give Up: Your Step-by-Step Guide to Appealing a Medicare Denial in 2026"
+    },
+    {
+      "phrase": "recertification happens",
+      "url": "/faqs/medicare-supplement-vs-medicare-advantage/",
+      "title": "Medicare Supplement vs Medicare Advantage: Crucial Questions to Ask before Enrolling"
+    }
+  ],
   "id": "pipeline-what-to-do-when-medicare-hospice-caps-affect-your-care",
-  "updatedAt": "2026-12-07T11:51:56.309Z",
-  "createdAt": "2026-12-07T11:51:56.309Z"
+  "updatedAt": "2026-12-07T12:06:10.863Z",
+  "createdAt": "2026-12-07T12:06:10.863Z"
 }
