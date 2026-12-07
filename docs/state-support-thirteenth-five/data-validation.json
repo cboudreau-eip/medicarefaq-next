@@ -24,8 +24,10 @@
       "count": 10
     }
   ],
-  "uniquePlans": true,
   "noSanctions": true,
   "allCounties": true,
-  "coverageYear": 2027
+  "coverageYear": 2027,
+  "uniquePlanSegmentsWithinEachState": true,
+  "totalStatePlanEntries": 48,
+  "sharedRegionalEntries": "Iowa and North Dakota share nine plan entries"
 }

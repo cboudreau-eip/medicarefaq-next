@@ -1,0 +1,199 @@
+{
+  "checked": "2026-12-07T17:06:12.571Z",
+  "base": "http://localhost:3026",
+  "ok": true,
+  "results": [
+    {
+      "key": "iowa-part-d",
+      "url": "http://localhost:3026/medicare-part-d/iowa/",
+      "words": 1661,
+      "ctaFraction": 0.103,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "kansas-part-d",
+      "url": "http://localhost:3026/medicare-part-d/kansas/",
+      "words": 1683,
+      "ctaFraction": 0.102,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "north-dakota-part-d",
+      "url": "http://localhost:3026/medicare-part-d/north-dakota/",
+      "words": 1645,
+      "ctaFraction": 0.107,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "maine-part-d",
+      "url": "http://localhost:3026/medicare-part-d/maine/",
+      "words": 1626,
+      "ctaFraction": 0.105,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "vermont-part-d",
+      "url": "http://localhost:3026/medicare-part-d/vermont/",
+      "words": 1671,
+      "ctaFraction": 0.102,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/medicare-by-state/iowa/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/iowa/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/iowa/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/kansas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/kansas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/kansas/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/north-dakota/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/north-dakota/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/north-dakota/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/maine/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/maine/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/maine/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/vermont/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/vermont/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/vermont/changing-medicare-coverage/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}

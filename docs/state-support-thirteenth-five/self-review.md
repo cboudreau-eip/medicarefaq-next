@@ -21,3 +21,7 @@ Maine's primary www-hosted pages rejected automated fetches; used the publicly i
 Approved Illinois shared styles and Part D layout retained; correct MedicareFAQ header/footer. Tracked CTA stays after the full coverage introduction within the first 30%. Only reciprocal paragraphs added to five hubs, five Supplement pages, three cost-help pages and two changing-coverage pages. Static before/after checks confirm existing content and CTA hooks preserved. No global template, admin, chat, or tracking settings changed.
 
 Require successful preview build; rendered metadata, canonical, schema and visible FAQ parity; sitemap, anchors and reciprocal links; desktop/mobile layout, scrollable tables and CTA dialog checks. Do not submit lead forms. Publish only after prepublication checks; update inventory only after production HTTP and browser checks pass.
+
+Preview build READY: dpl_AeFewcNF9eYLLXWbxAd2sZzpca5e, application commit 8d9923e4fff27bb1a5cf9ee33ebdd020b6fdfa56. All 48 state plan entries and annual comparison calculations passed independent data validation.
+
+Local HTTP and browser checks passed for all five pages. CTA dialogs open/close, no page overflow at 390px, accessible scrollable tables, correct logos/footer. CTA falls at 10.2–10.7% of article words, after the complete introduction. Representative desktop/mobile screenshots inspected.
