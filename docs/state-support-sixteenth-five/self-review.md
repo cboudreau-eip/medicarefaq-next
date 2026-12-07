@@ -13,3 +13,5 @@ Approved Illinois styling and Part D CTA follow the introductory coverage sectio
 Self-review improvement: replaced the dated PEIA citation with its current 2027 resource page before publication.
 
 Prepublication checks passed for all five pages: rendered metadata, schema/FAQ parity, internal and reciprocal links, sitemap, CTA placement, desktop/mobile branding, footer, accessible tables and CTA open/close. Preview app commit d6cc1e4 reached READY.
+
+Production commit c031cc0 reached READY. All five public URLs passed HTTP, metadata, canonical, schema/FAQ parity, sitemap, internal-link and reciprocal-link checks. All five live desktop/mobile browser checks passed, including proper branding/footer, accessible tables, no page overflow and CTA open/close. Inventory updated to 80 supporting pages across 16 batches.
