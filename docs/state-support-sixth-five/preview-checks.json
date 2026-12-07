@@ -1,0 +1,129 @@
+{
+  "checked": "2026-12-05T20:28:53.499Z",
+  "base": "https://medicarefaq-next-kt7a9713m-elite-insurance-partners.vercel.app",
+  "ok": false,
+  "results": [
+    {
+      "key": "nebraska-under-65",
+      "url": "https://medicarefaq-next-kt7a9713m-elite-insurance-partners.vercel.app/medicare-by-state/nebraska/medicare-under-65/",
+      "words": 1,
+      "ctaFraction": 1,
+      "checks": {
+        "http": false,
+        "h1": false,
+        "title": false,
+        "description": false,
+        "canonical": false,
+        "schema": false,
+        "faqParity": false,
+        "cta": false,
+        "ctaAfterIntro": false,
+        "ctaFirst30Percent": false,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "previewNoindex": false,
+        "supplementBacklink": false,
+        "hubBacklink": false
+      }
+    },
+    {
+      "key": "nevada-under-65",
+      "url": "https://medicarefaq-next-kt7a9713m-elite-insurance-partners.vercel.app/medicare-by-state/nevada/medicare-under-65/",
+      "words": 1,
+      "ctaFraction": 1,
+      "checks": {
+        "http": false,
+        "h1": false,
+        "title": false,
+        "description": false,
+        "canonical": false,
+        "schema": false,
+        "faqParity": false,
+        "cta": false,
+        "ctaAfterIntro": false,
+        "ctaFirst30Percent": false,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "previewNoindex": false,
+        "supplementBacklink": false,
+        "hubBacklink": false
+      }
+    },
+    {
+      "key": "new-hampshire-under-65",
+      "url": "https://medicarefaq-next-kt7a9713m-elite-insurance-partners.vercel.app/medicare-by-state/new-hampshire/medicare-under-65/",
+      "words": 1,
+      "ctaFraction": 1,
+      "checks": {
+        "http": false,
+        "h1": false,
+        "title": false,
+        "description": false,
+        "canonical": false,
+        "schema": false,
+        "faqParity": false,
+        "cta": false,
+        "ctaAfterIntro": false,
+        "ctaFirst30Percent": false,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "previewNoindex": false,
+        "supplementBacklink": false,
+        "hubBacklink": false
+      }
+    },
+    {
+      "key": "oklahoma-under-65",
+      "url": "https://medicarefaq-next-kt7a9713m-elite-insurance-partners.vercel.app/medicare-by-state/oklahoma/medicare-under-65/",
+      "words": 1,
+      "ctaFraction": 1,
+      "checks": {
+        "http": false,
+        "h1": false,
+        "title": false,
+        "description": false,
+        "canonical": false,
+        "schema": false,
+        "faqParity": false,
+        "cta": false,
+        "ctaAfterIntro": false,
+        "ctaFirst30Percent": false,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "previewNoindex": false,
+        "supplementBacklink": false,
+        "hubBacklink": false
+      }
+    },
+    {
+      "key": "south-dakota-under-65",
+      "url": "https://medicarefaq-next-kt7a9713m-elite-insurance-partners.vercel.app/medicare-by-state/south-dakota/medicare-under-65/",
+      "words": 1,
+      "ctaFraction": 1,
+      "checks": {
+        "http": false,
+        "h1": false,
+        "title": false,
+        "description": false,
+        "canonical": false,
+        "schema": false,
+        "faqParity": false,
+        "cta": false,
+        "ctaAfterIntro": false,
+        "ctaFirst30Percent": false,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "previewNoindex": false,
+        "supplementBacklink": false,
+        "hubBacklink": false
+      }
+    }
+  ],
+  "internal": [],
+  "sitemap": false
+}

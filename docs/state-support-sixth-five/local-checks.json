@@ -1,0 +1,174 @@
+{
+  "checked": "2026-12-07T12:28:14.799Z",
+  "base": "http://127.0.0.1:3026",
+  "ok": true,
+  "results": [
+    {
+      "key": "nebraska-under-65",
+      "url": "http://127.0.0.1:3026/medicare-by-state/nebraska/medicare-under-65/",
+      "words": 1268,
+      "ctaFraction": 0.162,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "nevada-under-65",
+      "url": "http://127.0.0.1:3026/medicare-by-state/nevada/medicare-under-65/",
+      "words": 1288,
+      "ctaFraction": 0.168,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "new-hampshire-under-65",
+      "url": "http://127.0.0.1:3026/medicare-by-state/new-hampshire/medicare-under-65/",
+      "words": 1262,
+      "ctaFraction": 0.174,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "oklahoma-under-65",
+      "url": "http://127.0.0.1:3026/medicare-by-state/oklahoma/medicare-under-65/",
+      "words": 1270,
+      "ctaFraction": 0.17,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "south-dakota-under-65",
+      "url": "http://127.0.0.1:3026/medicare-by-state/south-dakota/medicare-under-65/",
+      "words": 1268,
+      "ctaFraction": 0.171,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/medicare-supplement-plans/nebraska/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/nebraska/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/nevada/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/nevada/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/new-hampshire/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-hampshire/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/oklahoma/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/oklahoma/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/south-dakota/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/south-dakota/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}

@@ -11,3 +11,5 @@ Self-review: Nebraska disability versus ESRD-only eligibility; Nevada expired tr
 Existing content follow-up: /blog/oklahoma-birthday-rule/ contains contradictory 31-day and 60-day windows and overbroad coverage-history statements. Preserve the URL and queue a source-based cleanup. New guide cites OID directly rather than linking readers to contradictory guidance. Nevada birthday blog remains an existing separate replacement topic; no new switching page commissioned.
 
 Preview and production verification pending.
+
+December 7 prepublication: all local rendered checks and browser checks passed for all five pages. Source and preservation checks passed. Vercel build dpl_3dtJNdXC2s9yA9HESaUGbcruv9Wt READY at 5a6d3a297159b165f5c15ed7cda180dc98e42e13. Protected preview HTTP checks were blocked by the VPN-only firewall; local checks replaced preview browsing without altering access restrictions. Latest CMS hospice article and its CTA preserved. Desktop/mobile screenshots inspected. Production verification pending.
