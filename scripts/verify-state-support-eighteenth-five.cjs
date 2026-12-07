@@ -9,4 +9,3 @@ const supplement=await get('/medicare-supplement-plans/'+r.slug+'/');checks.supp
 const internal=[];for(const p of links){const response=await fetch('https://www.medicarefaq.com'+p,{signal:AbortSignal.timeout(30000)});const r={status:response.status};await response.body?.cancel();internal.push({path:p,status:r.status});}
 const sm=await get('/sitemaps/pages/');const sitemap=manifest.every(r=>sm.html.includes(r.path));const ok=results.every(r=>Object.values(r.checks).every(Boolean))&&internal.every(r=>r.status===200)&&sitemap;fs.mkdirSync(path.dirname(report),{recursive:true});fs.writeFileSync(report,JSON.stringify({checked:new Date().toISOString(),base,ok,results,internal,sitemap},null,2)+'\n');console.log('PASS',ok);if(!ok)process.exitCode=1;
 })().catch(e=>{console.error(e);process.exitCode=1});
-
