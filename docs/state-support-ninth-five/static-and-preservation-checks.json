@@ -1,0 +1,85 @@
+{
+  "ok": true,
+  "results": [
+    {
+      "key": "delaware-part-d",
+      "checks": {
+        "tsxSyntax": true,
+        "sharedStyles": true,
+        "noIllinoisLeak": true,
+        "uniqueIds": true,
+        "cta": true,
+        "hubContentPreserved": true,
+        "hubRelatedPreserved": true,
+        "supplementContentPreserved": true,
+        "sitemap": true,
+        "uniqueTitle": true,
+        "faq": true
+      }
+    },
+    {
+      "key": "idaho-part-d",
+      "checks": {
+        "tsxSyntax": true,
+        "sharedStyles": true,
+        "noIllinoisLeak": true,
+        "uniqueIds": true,
+        "cta": true,
+        "hubContentPreserved": true,
+        "hubRelatedPreserved": true,
+        "supplementContentPreserved": true,
+        "sitemap": true,
+        "uniqueTitle": true,
+        "faq": true
+      }
+    },
+    {
+      "key": "kentucky-part-d",
+      "checks": {
+        "tsxSyntax": true,
+        "sharedStyles": true,
+        "noIllinoisLeak": true,
+        "uniqueIds": true,
+        "cta": true,
+        "hubContentPreserved": true,
+        "hubRelatedPreserved": true,
+        "supplementContentPreserved": true,
+        "sitemap": true,
+        "uniqueTitle": true,
+        "faq": true
+      }
+    },
+    {
+      "key": "louisiana-part-d",
+      "checks": {
+        "tsxSyntax": true,
+        "sharedStyles": true,
+        "noIllinoisLeak": true,
+        "uniqueIds": true,
+        "cta": true,
+        "hubContentPreserved": true,
+        "hubRelatedPreserved": true,
+        "supplementContentPreserved": true,
+        "sitemap": true,
+        "uniqueTitle": true,
+        "faq": true
+      }
+    },
+    {
+      "key": "oregon-part-d",
+      "checks": {
+        "tsxSyntax": true,
+        "sharedStyles": true,
+        "noIllinoisLeak": true,
+        "uniqueIds": true,
+        "cta": true,
+        "hubContentPreserved": true,
+        "hubRelatedPreserved": true,
+        "supplementContentPreserved": true,
+        "sitemap": true,
+        "uniqueTitle": true,
+        "faq": true
+      }
+    }
+  ]
+}

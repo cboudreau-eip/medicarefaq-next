@@ -1,0 +1,32 @@
+[
+  {
+    "key": "delaware-part-d",
+    "path": "/medicare-part-d/delaware/",
+    "title": "Medicare Part D Plans in Delaware: Compare 2027 Coverage",
+    "slug": "delaware"
+  },
+  {
+    "key": "idaho-part-d",
+    "path": "/medicare-part-d/idaho/",
+    "title": "Medicare Part D Plans in Idaho: Compare 2027 Coverage",
+    "slug": "idaho"
+  },
+  {
+    "key": "kentucky-part-d",
+    "path": "/medicare-part-d/kentucky/",
+    "title": "Medicare Part D Plans in Kentucky: Compare 2027 Coverage",
+    "slug": "kentucky"
+  },
+  {
+    "key": "louisiana-part-d",
+    "path": "/medicare-part-d/louisiana/",
+    "title": "Medicare Part D Plans in Louisiana: Compare 2027 Coverage",
+    "slug": "louisiana"
+  },
+  {
+    "key": "oregon-part-d",
+    "path": "/medicare-part-d/oregon/",
+    "title": "Medicare Part D Plans in Oregon: Compare 2027 Coverage",
+    "slug": "oregon"
+  }
+]

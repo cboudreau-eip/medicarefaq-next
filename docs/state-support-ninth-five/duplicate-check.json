@@ -1,0 +1,410 @@
+{
+  "checked": "2026-12-07T13:47:56.169Z",
+  "maps": [
+    {
+      "url": "https://www.medicarefaq.com/sitemap.xml",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/pages/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/plans/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/faqs/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/blog/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/enrollment/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/original-medicare/",
+      "status": 200
+    }
+  ],
+  "total": 816,
+  "pages": [
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/delaware/",
+      "status": 200,
+      "title": "Medicare in Delaware: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Delaware guide",
+        "Delaware at a glance",
+        "How Medicare coverage fits together in Delaware",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Delaware Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Delaware by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Delaware",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Delaware",
+        "Frequently asked questions",
+        "Is Delaware’s birthday rule the same as its Medicare Advantage transition protection?",
+        "Where can I get free Medicare counseling in Delaware?",
+        "Sources and review notes",
+        "Explore more Delaware guides",
+        "Delaware Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/idaho/",
+      "status": 200,
+      "title": "Medicare in Idaho: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Idaho guide",
+        "Idaho at a glance",
+        "How Medicare coverage fits together in Idaho",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Idaho Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Idaho by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Idaho",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Idaho",
+        "Frequently asked questions",
+        "Can I use Idaho’s Medigap birthday rule to leave Medicare Advantage?",
+        "Does Idaho community rating mean my premium cannot rise?",
+        "Sources and review notes",
+        "Explore more Idaho guides",
+        "Idaho Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/kentucky/",
+      "status": 200,
+      "title": "Medicare in Kentucky: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Kentucky guide",
+        "Kentucky at a glance",
+        "How Medicare coverage fits together in Kentucky",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Kentucky Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Kentucky by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Kentucky",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Kentucky",
+        "Frequently asked questions",
+        "Can I switch from Plan G to Plan N using Kentucky’s birthday rule?",
+        "Where can I get free Medicare counseling in Kentucky?",
+        "Sources and review notes",
+        "Explore more Kentucky guides",
+        "Kentucky Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/louisiana/",
+      "status": 200,
+      "title": "Medicare in Louisiana: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Louisiana guide",
+        "Louisiana at a glance",
+        "How Medicare coverage fits together in Louisiana",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Louisiana Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Louisiana by parish",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Louisiana",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Louisiana",
+        "Frequently asked questions",
+        "Can Louisiana’s birthday rule move me to any Medigap carrier?",
+        "Why does my Louisiana parish matter for Medicare Advantage?",
+        "Sources and review notes",
+        "Explore more Louisiana guides",
+        "Louisiana Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/oregon/",
+      "status": 200,
+      "title": "Medicare in Oregon: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Oregon guide",
+        "Oregon at a glance",
+        "How Medicare coverage fits together in Oregon",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Oregon Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Oregon by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Oregon",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Oregon",
+        "Frequently asked questions",
+        "Can I change Medigap insurers around my birthday in Oregon?",
+        "Do savings automatically disqualify me from an Oregon Medicare Savings Program?",
+        "Sources and review notes",
+        "Explore more Oregon guides",
+        "Oregon Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/delaware/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Delaware 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Compare the Best Medicare Supplement Plans in Delaware",
+        "Mutual of Omaha",
+        "LifeShield National",
+        "State Farm",
+        "Transamerica",
+        "AARP / UnitedHealthcare",
+        "Delaware Medigap Premium Comparison",
+        "Plan G vs. Plan N in Delaware",
+        "Delaware Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Compare Delaware Medigap Rates and Use Your Birthday Rule"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/idaho/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Idaho 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Compare the Best Medicare Supplement Plans in Idaho",
+        "Globe Life",
+        "State Farm",
+        "Mutual of Omaha",
+        "Blue Cross of Idaho",
+        "Transamerica",
+        "Idaho Medigap Premium Comparison",
+        "Plan G vs. Plan N in Idaho",
+        "Idaho Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Compare Idaho Medigap Rates and Use Your Birthday Rule"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/kentucky/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Kentucky 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in Kentucky",
+        "LifeShield National",
+        "Transamerica",
+        "State Farm",
+        "Globe Life",
+        "MedMutual Protect",
+        "Kentucky Medigap Premium Comparison",
+        "Plan G vs. Plan N in Kentucky",
+        "Kentucky Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Use Kentucky&#x27;s Birthday Rule to Find a Better Rate This Year"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/louisiana/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Louisiana 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Compare the Best Medicare Supplement Plans in Louisiana",
+        "Mutual of Omaha",
+        "AARP / UnitedHealthcare",
+        "State Farm",
+        "Louisiana Health Service",
+        "Humana",
+        "Medicare Supplement Prices in Louisiana",
+        "Plan G vs. Plan N in Louisiana",
+        "Louisiana Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Louisiana ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/oregon/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Oregon 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in Oregon",
+        "Moda Health",
+        "State Farm",
+        "USAA",
+        "Everence Association",
+        "Transamerica",
+        "Medicare Supplement Prices in Oregon",
+        "Plan G vs. Plan N in Oregon",
+        "Oregon Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Oregon ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/louisiana-medigap-plans/",
+      "status": 200,
+      "title": "Louisiana Medigap Plans 2026: Best Medicare Supplement Plans in LA | MedicareFAQ",
+      "headings": [
+        "Medigap in Louisiana",
+        "Louisiana Medigap Rules",
+        "Top Carriers in Louisiana",
+        "Most Popular Plans in Louisiana",
+        "Explore Medigap Plans in Nearby States",
+        "Compare Louisiana Medigap Rates"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/kentucky-medigap-plans/",
+      "status": 200,
+      "title": "Kentucky Medigap Plans 2026: Best Medicare Supplement Plans in KY | MedicareFAQ",
+      "headings": [
+        "Medigap in Kentucky",
+        "Kentucky Medigap Rules",
+        "Top Carriers in Kentucky",
+        "Most Popular Plans in Kentucky",
+        "Explore Medigap Plans in Nearby States",
+        "Compare Kentucky Medigap Rates"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/oregon-medigap-plans/",
+      "status": 200,
+      "title": "Oregon Medigap Plans 2026: Best Medicare Supplement Plans in OR | MedicareFAQ",
+      "headings": [
+        "Medigap in Oregon",
+        "Oregon Medigap Rules",
+        "Top Carriers in Oregon",
+        "Most Popular Plans in Oregon",
+        "Explore Medigap Plans in Nearby States",
+        "Compare Oregon Medigap Rates"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/blog/louisiana-birthday-rule/",
+      "status": 200,
+      "title": "Louisiana Birthday Rule: How it Helps You Change Medigap Plans | MedicareFAQ",
+      "headings": [
+        "Louisiana Birthday Rule: How It Helps You Change Medigap Plans",
+        "Key Takeaways",
+        "What Is Louisiana&#x27;s Birthday Rule?",
+        "How Does the Birthday Rule Work?",
+        "Eligibility Requirements",
+        "Comparing Medigap Plans in Louisiana",
+        "Step-by-Step Switching Process and Timeline",
+        "Important Considerations and Limitations",
+        "How to Maximize Your Birthday Rule Benefits",
+        "Frequently Asked Questions",
+        "Related Articles",
+        "Have Medicare questions?",
+        "In This Article"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/blog/kentucky-birthday-rule/",
+      "status": 200,
+      "title": "Kentucky Birthday Rule: How it Helps You Change Medigap Plans | MedicareFAQ",
+      "headings": [
+        "What is the Medigap Birthday Rule?",
+        "Key Takeaways",
+        "Eligibility Requirements in Kentucky",
+        "Standard Medigap Plans and 2026 Costs",
+        "Your Switching Timeline and Deadlines",
+        "Comparing Medigap Plans Before Switching",
+        "How to Enroll in a New Plan",
+        "Frequently Asked Questions",
+        "Related Articles",
+        "Have Medicare questions?",
+        "In This Article"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/blog/oregon-birthday-rule/",
+      "status": 200,
+      "title": "Oregon Birthday Rule: How it Helps You Change Medigap Plans | MedicareFAQ",
+      "headings": [
+        "What is the Medigap Birthday Rule?",
+        "Key Takeaways",
+        "Eligibility Requirements in Oregon",
+        "Standard Medigap Plans and 2026 Costs",
+        "Your Switching Timeline and Deadlines",
+        "Comparing Medigap Plans before Switching",
+        "How to Enroll in a New Plan",
+        "Frequently Asked Questions",
+        "Related Articles",
+        "Have Medicare questions?",
+        "In This Article"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/blog/idaho-birthday-rule/",
+      "status": 200,
+      "title": "Idaho Birthday Rule: How it Helps You Change Medigap Plans | MedicareFAQ",
+      "headings": [
+        "What is the Medigap Birthday Rule?",
+        "Key Takeaways",
+        "Eligibility Requirements in Idaho",
+        "Standard Medigap Plans and 2026 Costs",
+        "Your Switching Timeline and Deadlines",
+        "Comparing Medigap Plans before Switching",
+        "How to Enroll in a New Plan",
+        "Frequently Asked Questions",
+        "Related Articles",
+        "Have Medicare questions?",
+        "In This Article"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/blog/delaware-birthday-rule/",
+      "status": 200,
+      "title": "Delaware Birthday Rule: How it Helps You Change Medigap Plans | MedicareFAQ",
+      "headings": [
+        "What is the Medigap Birthday Rule?",
+        "Key Takeaways",
+        "Eligibility Requirements in Delaware",
+        "Standard Medigap Plans and 2026 Costs",
+        "Your Switching Timeline and Deadlines",
+        "Comparing Medigap Plans before Switching",
+        "How to Enroll in a New Plan",
+        "Frequently Asked Questions",
+        "Related Articles",
+        "Have Medicare questions?",
+        "In This Article"
+      ]
+    }
+  ],
+  "proposedAbsent": true
+}

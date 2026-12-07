@@ -3,6 +3,11 @@
   "slug": "oregon",
   "related": [
     {
+      "title": "Medicare Part D Plans in Oregon: Compare 2027 Coverage",
+      "description": "Compare 2027 Oregon Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
+      "href": "/medicare-part-d/oregon/"
+    },
+    {
       "title": "Oregon Medicare Supplement",
       "description": "Explore Medigap coverage and policy choices.",
       "href": "/medicare-supplement-plans/oregon/"
@@ -276,6 +281,10 @@
       "level": 2,
       "text": "Compare Part D using your prescriptions",
       "id": "compare-part-d-using-your-prescriptions"
+    },
+    {
+      "type": "paragraph",
+      "content": "See our [Oregon Part D comparison guide](/medicare-part-d/oregon/) for 2027 plan IDs, carrier premiums, deductible differences and a prescription-and-pharmacy checklist."
     },
     {
       "type": "paragraph",

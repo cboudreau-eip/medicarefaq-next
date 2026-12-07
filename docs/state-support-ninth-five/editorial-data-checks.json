@@ -1,0 +1,55 @@
+{
+  "ok": true,
+  "rows": [
+    {
+      "key": "delaware-part-d",
+      "plans": 9,
+      "region": "Mid-Atlantic (Delaware, District of Columbia, and Maryland)",
+      "figuresMatchCMS": true,
+      "annualArithmetic": true,
+      "carrierDocument": "S5884_184",
+      "carrierHeading": "2027\nSummary of Benefits\nHumana Value Rx Plan (PDP) S5884-184\nStates of DC, DE, MD\nOur service area includes the following state(s): Delaware, District of Columbia,\nMaryland.\nSBOSB032\nS5884_SB_PD_PDP_184000_2027_M\nS5884184000SB27 Summary of Benefits 1\n\n-- 1 of 16 --\n\nPr",
+      "noStaleState": true
+    },
+    {
+      "key": "idaho-part-d",
+      "plans": 8,
+      "region": "Idaho, Utah",
+      "figuresMatchCMS": true,
+      "annualArithmetic": true,
+      "carrierDocument": "S5884_210",
+      "carrierHeading": "2027\nSummary of Benefits\nHumana Value Rx Plan (PDP) S5884-210\nStates of Idaho and Utah\nOur service area includes the following state(s): Idaho, Utah.\nSBOSB032\nS5884_SB_PD_PDP_210000_2027_M\nS5884210000SB27 Summary of Benefits 1\n\n-- 1 of 16 --\n\nPre-Enrollment Checklist\nBe",
+      "noStaleState": true
+    },
+    {
+      "key": "kentucky-part-d",
+      "plans": 8,
+      "region": "Indiana, Kentucky",
+      "figuresMatchCMS": true,
+      "annualArithmetic": true,
+      "carrierDocument": "S5884_194",
+      "carrierHeading": "2027\nSummary of Benefits\nHumana Value Rx Plan (PDP) S5884-194\nStates of Indiana and Kentucky\nOur service area includes the following state(s): Indiana, Kentucky.\nSBOSB032\nS5884_SB_PD_PDP_194000_2027_M\nS5884194000SB27 Summary of Benefits 1\n\n-- 1 of 16 --\n\nPre-Enrollment ",
+      "noStaleState": true
+    },
+    {
+      "key": "louisiana-part-d",
+      "plans": 8,
+      "region": "Louisiana",
+      "figuresMatchCMS": true,
+      "annualArithmetic": true,
+      "carrierDocument": "S5884_200",
+      "carrierHeading": "2027\nSummary of Benefits\nHumana Value Rx Plan (PDP) S5884-200\nState of Louisiana\nOur service area includes the following state(s): Louisiana.\nSBOSB032\nS5884_SB_PD_PDP_200000_2027_M\nS5884200000SB27 Summary of Benefits 1\n\n-- 1 of 16 --\n\nPre-Enrollment Checklist\nBefore mak",
+      "noStaleState": true
+    },
+    {
+      "key": "oregon-part-d",
+      "plans": 8,
+      "region": "Oregon, Washington",
+      "figuresMatchCMS": true,
+      "annualArithmetic": true,
+      "carrierDocument": "S5884_209",
+      "carrierHeading": "2027\nSummary of Benefits\nHumana Value Rx Plan (PDP) S5884-209\nStates of Oregon and Washington\nOur service area includes the following state(s): Oregon, Washington.\nSBOSB032\nS5884_SB_PD_PDP_209000_2027_M\nS5884209000SB27 Summary of Benefits 1\n\n-- 1 of 16 --\n\nPre-Enrollmen",
+      "noStaleState": true
+    }
+  ]
+}

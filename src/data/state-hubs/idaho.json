@@ -3,6 +3,11 @@
   "slug": "idaho",
   "related": [
     {
+      "title": "Medicare Part D Plans in Idaho: Compare 2027 Coverage",
+      "description": "Compare 2027 Idaho Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
+      "href": "/medicare-part-d/idaho/"
+    },
+    {
       "title": "Idaho Medicare Supplement",
       "description": "Explore state Medigap coverage and policy choices.",
       "href": "/medicare-supplement-plans/idaho/"
@@ -276,6 +281,10 @@
       "level": 2,
       "text": "Compare Part D using your prescriptions",
       "id": "compare-part-d-using-your-prescriptions"
+    },
+    {
+      "type": "paragraph",
+      "content": "See our [Idaho Part D comparison guide](/medicare-part-d/idaho/) for 2027 plan IDs, carrier premiums, deductible differences and a prescription-and-pharmacy checklist."
     },
     {
       "type": "paragraph",
