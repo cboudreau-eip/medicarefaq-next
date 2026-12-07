@@ -3,6 +3,11 @@
   "slug": "virginia",
   "related": [
     {
+      "title": "Medicare Part D Plans in Virginia: Compare 2027 Coverage",
+      "description": "Compare 2027 Virginia Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
+      "href": "/medicare-part-d/virginia/"
+    },
+    {
       "title": "Medicare Under 65 in Virginia: Eligibility and Coverage",
       "description": "Compare Medicare before 65 in Virginia, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
       "href": "/medicare-by-state/virginia/medicare-under-65/"
@@ -285,6 +290,10 @@
       "level": 2,
       "text": "Compare Part D using your prescriptions",
       "id": "compare-part-d-using-your-prescriptions"
+    },
+    {
+      "type": "paragraph",
+      "content": "See our [Virginia Part D comparison guide](/medicare-part-d/virginia/) for 2027 plan IDs, carrier premiums, deductible differences and a prescription-and-pharmacy checklist."
     },
     {
       "type": "paragraph",

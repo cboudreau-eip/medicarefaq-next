@@ -1,0 +1,32 @@
+[
+  {
+    "key": "maryland-part-d",
+    "path": "/medicare-part-d/maryland/",
+    "title": "Medicare Part D Plans in Maryland: Compare 2027 Coverage",
+    "slug": "maryland"
+  },
+  {
+    "key": "virginia-part-d",
+    "path": "/medicare-part-d/virginia/",
+    "title": "Medicare Part D Plans in Virginia: Compare 2027 Coverage",
+    "slug": "virginia"
+  },
+  {
+    "key": "colorado-part-d",
+    "path": "/medicare-part-d/colorado/",
+    "title": "Medicare Part D Plans in Colorado: Compare 2027 Coverage",
+    "slug": "colorado"
+  },
+  {
+    "key": "nevada-part-d",
+    "path": "/medicare-part-d/nevada/",
+    "title": "Medicare Part D Plans in Nevada: Compare 2027 Coverage",
+    "slug": "nevada"
+  },
+  {
+    "key": "oklahoma-part-d",
+    "path": "/medicare-part-d/oklahoma/",
+    "title": "Medicare Part D Plans in Oklahoma: Compare 2027 Coverage",
+    "slug": "oklahoma"
+  }
+]

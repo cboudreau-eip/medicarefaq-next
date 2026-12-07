@@ -1,0 +1,530 @@
+{
+  "checked": "2026-12-07T17:23:48.342Z",
+  "maps": [
+    {
+      "url": "https://www.medicarefaq.com/sitemap.xml",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/pages/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/plans/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/faqs/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/blog/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/enrollment/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/original-medicare/",
+      "status": 200
+    }
+  ],
+  "total": 841,
+  "pages": [
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/virginia/medicare-under-65/",
+      "status": 200,
+      "title": "Medicare Under 65 in Virginia: Eligibility and Coverage | MedicareFAQ",
+      "headings": [
+        "In this Virginia guide",
+        "At a glance",
+        "How Medicare before 65 works in Virginia",
+        "Explore Your Medicare Coverage Options",
+        "Virginia protects access and caps qualifying under-65 premiums",
+        "Compare coverage and carriers using the same facts",
+        "Local treatment and referral checks",
+        "ESRD, treatment access and existing insurance",
+        "Prepare before your enrollment window closes",
+        "Prescription costs and financial help",
+        "What changes at age 65?",
+        "National, Virginia and county differences",
+        "Sources and review notes",
+        "Frequently asked questions",
+        "Must every Virginia insurer sell me Plan G before 65?",
+        "Is Medigap Plan A the same as Medicare Part A?",
+        "Will I have another Medigap opportunity at 65?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/nevada/medicare-under-65/",
+      "status": 200,
+      "title": "Medicare Under 65 in Nevada: Eligibility and Coverage | MedicareFAQ",
+      "headings": [
+        "In this Nevada guide",
+        "At a glance",
+        "How Medicare before 65 works in Nevada",
+        "Explore Your Medicare Coverage Options",
+        "Nevada protects disability and ESRD access and limits premiums",
+        "Compare coverage and carriers using the same facts",
+        "Local treatment and referral checks",
+        "ESRD, treatment access and existing insurance",
+        "Prepare before your enrollment window closes",
+        "Prescription costs and financial help",
+        "What changes at age 65?",
+        "National, Nevada and county differences",
+        "Sources and review notes",
+        "Frequently asked questions",
+        "Can I still use Nevada’s 2025–2026 transitional window?",
+        "Is Medigap Plan A the same as Medicare Part A?",
+        "Will I have another Medigap opportunity at 65?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/oklahoma/medicare-under-65/",
+      "status": 200,
+      "title": "Medicare Under 65 in Oklahoma: Eligibility and Coverage | MedicareFAQ",
+      "headings": [
+        "In this Oklahoma guide",
+        "At a glance",
+        "How Medicare before 65 works in Oklahoma",
+        "Explore Your Medicare Coverage Options",
+        "Oklahoma’s Plan A access and birthday switching are different rights",
+        "Compare coverage and carriers using the same facts",
+        "Local treatment and referral checks",
+        "ESRD, treatment access and existing insurance",
+        "Prepare before your enrollment window closes",
+        "Prescription costs and financial help",
+        "What changes at age 65?",
+        "National, Oklahoma and county differences",
+        "Sources and review notes",
+        "Frequently asked questions",
+        "Does Oklahoma’s birthday rule guarantee a move from Plan A to Plan G?",
+        "Is Medigap Plan A the same as Medicare Part A?",
+        "Will I have another Medigap opportunity at 65?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/colorado/medicare-under-65/",
+      "status": 200,
+      "title": "Medicare Under 65 in Colorado: Eligibility and Coverage | MedicareFAQ",
+      "headings": [
+        "In this Colorado guide",
+        "At a glance",
+        "How Medicare before 65 works in Colorado",
+        "Explore Your Medicare Coverage Options",
+        "Colorado protects a six-month under-65 application period",
+        "Compare coverage and carriers using the same facts",
+        "Local treatment and referral checks",
+        "ESRD, treatment access and existing insurance",
+        "Prepare before your enrollment window closes",
+        "Prescription costs and financial help",
+        "What changes at age 65?",
+        "National, Colorado and county differences",
+        "Sources and review notes",
+        "Frequently asked questions",
+        "Does Colorado guarantee an age-65 premium before 65?",
+        "Is Medigap Plan A the same as Medicare Part A?",
+        "Will I have another Medigap opportunity at 65?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/maryland/medicare-under-65/",
+      "status": 200,
+      "title": "Medicare Under 65 in Maryland: Eligibility and Coverage | MedicareFAQ",
+      "headings": [
+        "In this Maryland guide",
+        "At a glance",
+        "How Medicare before 65 works in Maryland",
+        "Explore Your Medicare Coverage Options",
+        "Maryland’s under-65 rights name specific plan letters",
+        "Compare coverage and carriers using the same facts",
+        "Local treatment and referral checks",
+        "ESRD, treatment access and existing insurance",
+        "Prepare before your enrollment window closes",
+        "Prescription costs and financial help",
+        "What changes at age 65?",
+        "National, Maryland and county differences",
+        "Sources and review notes",
+        "Frequently asked questions",
+        "Can Maryland’s birthday rule move me from Advantage into any Medigap plan?",
+        "Is Medigap Plan A the same as Medicare Part A?",
+        "Will I have another Medigap opportunity at 65?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/colorado/",
+      "status": 200,
+      "title": "Medicare in Colorado: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Colorado guide",
+        "Colorado at a glance",
+        "How Medicare coverage fits together in Colorado",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Colorado Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Colorado by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Colorado",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Colorado",
+        "Frequently asked questions",
+        "Can I buy Medigap before age 65 in Colorado?",
+        "Will a Colorado Advantage plan cover my specialist in Denver?",
+        "Sources and review notes",
+        "Explore more Colorado guides",
+        "Medicare Under 65 in Colorado: Eligibility and Coverage",
+        "Colorado Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/nevada/",
+      "status": 200,
+      "title": "Medicare in Nevada: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Nevada guide",
+        "Nevada at a glance",
+        "How Medicare coverage fits together in Nevada",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Nevada Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Nevada by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Nevada",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Nevada",
+        "Frequently asked questions",
+        "Does Nevada’s Medigap birthday window begin on my birthday?",
+        "Does Nevada’s birthday rule let me move from Medicare Advantage to Medigap?",
+        "Sources and review notes",
+        "Explore more Nevada guides",
+        "Medicare Under 65 in Nevada: Eligibility and Coverage",
+        "Nevada Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/oklahoma/",
+      "status": 200,
+      "title": "Medicare in Oklahoma: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Oklahoma guide",
+        "Oklahoma at a glance",
+        "How Medicare coverage fits together in Oklahoma",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Oklahoma Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Oklahoma by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Oklahoma",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Oklahoma",
+        "Frequently asked questions",
+        "Does Oklahoma’s birthday protection let me increase Medigap benefits?",
+        "Who offers free Medicare counseling in Oklahoma?",
+        "Sources and review notes",
+        "Explore more Oklahoma guides",
+        "Medicare Under 65 in Oklahoma: Eligibility and Coverage",
+        "Oklahoma Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/virginia/",
+      "status": 200,
+      "title": "Medicare in Virginia: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Virginia guide",
+        "Virginia at a glance",
+        "How Medicare coverage fits together in Virginia",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Virginia Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Virginia by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Virginia",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Virginia",
+        "Frequently asked questions",
+        "Can I switch from Plan G to Plan N using Virginia’s birthday rule?",
+        "Does Virginia’s birthday rule let me leave Advantage and buy Medigap?",
+        "Sources and review notes",
+        "Explore more Virginia guides",
+        "Medicare Under 65 in Virginia: Eligibility and Coverage",
+        "Virginia Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/maryland/",
+      "status": 200,
+      "title": "Medicare in Maryland: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Maryland guide",
+        "Maryland at a glance",
+        "How Medicare coverage fits together in Maryland",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Maryland Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Maryland by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Maryland",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Maryland",
+        "Frequently asked questions",
+        "How long is Maryland’s Medigap birthday window?",
+        "Is Maryland’s birthday rule the same as Virginia’s?",
+        "Sources and review notes",
+        "Explore more Maryland guides",
+        "Medicare Under 65 in Maryland: Eligibility and Coverage",
+        "Maryland Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/colorado/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Colorado 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in Colorado",
+        "Mutual of Omaha",
+        "AARP / UnitedHealthcare",
+        "Cigna / HealthSpring",
+        "Humana",
+        "Wellabe",
+        "Medicare Supplement Prices in Colorado",
+        "Plan G vs. Plan N in Colorado",
+        "Colorado Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Colorado ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/maryland/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Maryland 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in Maryland",
+        "Mutual of Omaha",
+        "AARP / UnitedHealthcare",
+        "Humana",
+        "Physicians Life",
+        "Wellabe",
+        "Medicare Supplement Prices in Maryland",
+        "Plan G vs. Plan N in Maryland",
+        "Maryland Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Maryland ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/nevada/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Nevada 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Best Medicare Supplement Companies in Nevada",
+        "LifeShield National",
+        "USAA",
+        "State Farm",
+        "Transamerica",
+        "Aetna",
+        "Medicare Supplement Prices in Nevada",
+        "Plan G vs. Plan N in Nevada",
+        "Nevada Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Nevada ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/oklahoma/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Oklahoma 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Compare the Best Medicare Supplement Plans in Oklahoma",
+        "MedMutual Protect",
+        "Farm Bureau Insurance",
+        "Transamerica",
+        "State Farm",
+        "United American",
+        "Medicare Supplement Prices in Oklahoma",
+        "Plan G vs. Plan N in Oklahoma",
+        "Oklahoma Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Oklahoma ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/virginia/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Virginia 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in Virginia",
+        "State Farm",
+        "AARP / UnitedHealthcare",
+        "Mutual of Omaha",
+        "Humana",
+        "Wellabe (formerly Great Western / Medico)",
+        "Medicare Supplement Prices in Virginia",
+        "Plan G vs. Plan N in Virginia",
+        "Virginia Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Virginia ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/oklahoma-medigap-plans/",
+      "status": 200,
+      "title": "Oklahoma Medigap Plans 2026: Best Medicare Supplement Plans in OK | MedicareFAQ",
+      "headings": [
+        "Medigap in Oklahoma",
+        "Oklahoma Medigap Rules",
+        "Top Carriers in Oklahoma",
+        "Most Popular Plans in Oklahoma",
+        "Explore Medigap Plans in Nearby States",
+        "Compare Oklahoma Medigap Rates"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/virginia-medigap-plans/",
+      "status": 200,
+      "title": "Virginia Medigap Plans 2026: Best Medicare Supplement Plans in VA | MedicareFAQ",
+      "headings": [
+        "Medigap in Virginia",
+        "Virginia Medigap Rules",
+        "Top Carriers in Virginia",
+        "Most Popular Plans in Virginia",
+        "Explore Medigap Plans in Nearby States",
+        "Compare Virginia Medigap Rates"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/maryland-medigap-plans/",
+      "status": 200,
+      "title": "Maryland Medigap Plans 2026: Medicare Supplement Plans in MD | MedicareFAQ",
+      "headings": [
+        "Medigap in Maryland",
+        "Maryland Medigap Rules",
+        "Top Carriers in Maryland",
+        "Most Popular Plans in Maryland",
+        "Explore Medigap Plans in Nearby States",
+        "Compare Maryland Medigap Rates"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/blog/maryland-medicare-supplement-birthday-rule/",
+      "status": 200,
+      "title": "Maryland Birthday Rule: How it Helps You Change Medigap Plans | MedicareFAQ",
+      "headings": [
+        "What Is the Maryland Medicare Supplement Birthday Rule?",
+        "Key Takeaways",
+        "How Does the Birthday Rule Work?",
+        "Eligibility Requirements",
+        "How to Switch Plans Under Birthday Rule",
+        "Important Deadlines and Timeframes",
+        "Frequently Asked Questions",
+        "Related Articles",
+        "Have Medicare questions?",
+        "In This Article"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/blog/oklahoma-birthday-rule/",
+      "status": 200,
+      "title": "Oklahoma Birthday Rule: How it Helps You Change Medigap Plans | MedicareFAQ",
+      "headings": [
+        "Oklahoma Birthday Rule: How it Helps You Change Medigap Plans",
+        "Key Takeaways",
+        "What is the Birthday Rule?",
+        "Oklahoma Medigap Rights",
+        "How to Use the Birthday Rule",
+        "Switching Medigap Plans in Oklahoma",
+        "Important Deadlines and Dates",
+        "Frequently Asked Questions",
+        "Related Articles",
+        "Have Medicare questions?",
+        "In This Article"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/blog/virginia-utah-adopt-medigap-birthday-rules-expanding-consumer-choice/",
+      "status": 200,
+      "title": "Virginia and Utah Adopt Medigap Birthday Rules: What it Means for You | MedicareFAQ",
+      "headings": [
+        "What Is the Medigap Birthday Rule?",
+        "Key Takeaways",
+        "How Virginia and Utah Are Implementing the Rule",
+        "Who Benefits Most From This Change?",
+        "2026 Medicare Cost Summary",
+        "How to Enroll During Your Birthday Month",
+        "Important Dates and Deadlines for 2026",
+        "Frequently Asked Questions",
+        "Related Articles",
+        "Have Medicare questions?",
+        "In This Article"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/blog/nevada-birthday-rule/",
+      "status": 200,
+      "title": "Nevada Birthday Rule: How it Helps You Change Medigap Plans | MedicareFAQ",
+      "headings": [
+        "What Is the Nevada Birthday Rule?",
+        "Key Takeaways",
+        "Why Should I Utilize the Nevada Birthday Rule?",
+        "How Do I Find a Medigap Plan in Nevada?",
+        "Frequently Asked Questions",
+        "Related Articles",
+        "Have Medicare questions?",
+        "In This Article"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/blog/virginia-birthday-rule/",
+      "status": 200,
+      "title": "Virginia Birthday Rule: How it Helps You Change Medigap Plans | MedicareFAQ",
+      "headings": [
+        "What is the Medigap Birthday Rule?",
+        "Key Takeaways",
+        "Eligibility Requirements in Virginia",
+        "Standard Medigap Plans and 2026 Costs",
+        "Your Switching Timeline and Deadlines",
+        "Comparing Medigap Plans before Switching",
+        "How to Enroll in a New Plan",
+        "Frequently Asked Questions",
+        "Related Articles",
+        "Have Medicare questions?",
+        "In This Article"
+      ]
+    }
+  ],
+  "proposedAbsent": true
+}

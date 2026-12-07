@@ -3,6 +3,11 @@
   "slug": "maryland",
   "related": [
     {
+      "title": "Medicare Part D Plans in Maryland: Compare 2027 Coverage",
+      "description": "Compare 2027 Maryland Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
+      "href": "/medicare-part-d/maryland/"
+    },
+    {
       "title": "Medicare Under 65 in Maryland: Eligibility and Coverage",
       "description": "Compare Medicare before 65 in Maryland, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
       "href": "/medicare-by-state/maryland/medicare-under-65/"
@@ -292,6 +297,10 @@
       "level": 2,
       "text": "Compare Part D using your prescriptions",
       "id": "compare-part-d-using-your-prescriptions"
+    },
+    {
+      "type": "paragraph",
+      "content": "See our [Maryland Part D comparison guide](/medicare-part-d/maryland/) for 2027 plan IDs, carrier premiums, deductible differences and a prescription-and-pharmacy checklist."
     },
     {
       "type": "paragraph",
