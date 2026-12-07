@@ -1,0 +1,199 @@
+{
+  "checked": "2026-12-07T18:09:57.039Z",
+  "base": "https://www.medicarefaq.com",
+  "ok": true,
+  "results": [
+    {
+      "key": "minnesota-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/minnesota/",
+      "words": 1596,
+      "ctaFraction": 0.107,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "missouri-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/missouri/",
+      "words": 1604,
+      "ctaFraction": 0.107,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "indiana-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/indiana/",
+      "words": 1590,
+      "ctaFraction": 0.108,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "washington-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/washington/",
+      "words": 1586,
+      "ctaFraction": 0.108,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "rhode-island-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/rhode-island/",
+      "words": 1641,
+      "ctaFraction": 0.107,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/medicare-by-state/minnesota/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/minnesota/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/minnesota/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/missouri/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/missouri/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/missouri/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/indiana/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/indiana/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/indiana/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/washington/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/washington/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/washington/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/rhode-island/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/rhode-island/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/rhode-island/changing-medicare-coverage/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}

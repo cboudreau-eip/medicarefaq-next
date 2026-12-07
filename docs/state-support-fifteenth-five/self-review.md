@@ -11,3 +11,5 @@ Original hub, Supplement and changing-coverage content preserved except reciproc
 RIPAE PDF was readable through web research but returned 403 to direct link checking; recorded as an access exception, not a successful HTTP fetch.
 
 Prepublication QA passed for all five pages: rendered metadata, schema/FAQ parity, reciprocal links, sitemap and CTA placement; desktop/mobile branding, footer, accessible tables and CTA open/close. A transient local Washington script error did not recur on fresh load or the full browser rerun. Preview build 871b513 passed.
+
+Production deployment 8bccf76 reached READY. All five live pages passed HTTP, metadata, schema/FAQ, indexability, internal links, sitemap and reciprocal-link checks. All five live desktop/mobile browser checks passed: CTA opens/closes, proper MedicareFAQ logos/footer, accessible scrollable tables and no page overflow. No live script error reported. Inventory updated to 75 supporting pages across 15 batches.
