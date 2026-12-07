@@ -125,5 +125,7 @@
     }
   ],
   "internal": [],
-  "sitemap": false
+  "sitemap": false,
+  "outcome": "blocked_by_preview_vpn_firewall",
+  "note": "This report contains access-denied responses, not page failures. Local rendered/browser checks and a READY Vercel build replaced protected-preview browsing. See local-checks.json and local-browser-checks.json."
 }
