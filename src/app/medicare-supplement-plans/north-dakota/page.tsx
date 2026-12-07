@@ -48,6 +48,7 @@ export default function Page() {
       />
       <PageContent />
     <p className="container my-6">Need assistance with premiums or medical bills? Read <a className="text-[#0066cc] underline" href="/medicare-by-state/north-dakota/help-paying-medicare-costs/">help paying Medicare costs in North Dakota</a> for state programs and application steps.</p>
+    <p className="container my-6">Medigap does not include prescription drug coverage. Compare <a className="text-[#0066cc] underline" href="/medicare-part-d/north-dakota/">North Dakota Part D plans and carriers</a> separately using your prescriptions and pharmacies.</p>
     <StateHubBacklink slug="north-dakota" name="North Dakota" />
     </SiteLayout>
   );

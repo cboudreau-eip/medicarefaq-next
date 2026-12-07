@@ -1,0 +1,250 @@
+{
+  "ok": true,
+  "checked": "2026-12-07",
+  "totalStatePlanEntries": 48,
+  "sharedRegion": "Iowa and North Dakota share nine entries; totals are per-state entries, not unique regional plans.",
+  "results": [
+    {
+      "state": "iowa",
+      "count": 9,
+      "comparisons": [
+        {
+          "id": "S4802-089",
+          "matched": true
+        },
+        {
+          "id": "S4802-158",
+          "matched": true
+        },
+        {
+          "id": "S5715-043",
+          "matched": true
+        },
+        {
+          "id": "S5743-001",
+          "matched": true
+        },
+        {
+          "id": "S5884-145",
+          "matched": true
+        },
+        {
+          "id": "S5884-171",
+          "matched": true
+        },
+        {
+          "id": "S5884-204",
+          "matched": true
+        },
+        {
+          "id": "S5921-370",
+          "matched": true
+        },
+        {
+          "id": "S5921-406",
+          "matched": true
+        }
+      ],
+      "annualPremiumDifference": "$336.00",
+      "humanaId": "204",
+      "carrierDocument": true,
+      "additionalComparisonArithmetic": true
+    },
+    {
+      "state": "kansas",
+      "count": 12,
+      "comparisons": [
+        {
+          "id": "S4802-088",
+          "matched": true
+        },
+        {
+          "id": "S4802-157",
+          "matched": true
+        },
+        {
+          "id": "S5601-048",
+          "matched": true
+        },
+        {
+          "id": "S5715-042",
+          "matched": true
+        },
+        {
+          "id": "S5726-013",
+          "matched": true
+        },
+        {
+          "id": "S5726-014",
+          "matched": true
+        },
+        {
+          "id": "S5726-020",
+          "matched": true
+        },
+        {
+          "id": "S5884-109",
+          "matched": true
+        },
+        {
+          "id": "S5884-170",
+          "matched": true
+        },
+        {
+          "id": "S5884-203",
+          "matched": true
+        },
+        {
+          "id": "S5921-369",
+          "matched": true
+        },
+        {
+          "id": "S5921-405",
+          "matched": true
+        }
+      ],
+      "annualPremiumDifference": "$816.00",
+      "humanaId": "203",
+      "carrierDocument": true,
+      "additionalComparisonArithmetic": true
+    },
+    {
+      "state": "north-dakota",
+      "count": 9,
+      "comparisons": [
+        {
+          "id": "S4802-089",
+          "matched": true
+        },
+        {
+          "id": "S4802-158",
+          "matched": true
+        },
+        {
+          "id": "S5715-043",
+          "matched": true
+        },
+        {
+          "id": "S5743-001",
+          "matched": true
+        },
+        {
+          "id": "S5884-145",
+          "matched": true
+        },
+        {
+          "id": "S5884-171",
+          "matched": true
+        },
+        {
+          "id": "S5884-204",
+          "matched": true
+        },
+        {
+          "id": "S5921-370",
+          "matched": true
+        },
+        {
+          "id": "S5921-406",
+          "matched": true
+        }
+      ],
+      "annualPremiumDifference": "$336.00",
+      "humanaId": "204",
+      "carrierDocument": true,
+      "additionalComparisonArithmetic": true
+    },
+    {
+      "state": "maine",
+      "count": 8,
+      "comparisons": [
+        {
+          "id": "S4802-075",
+          "matched": true
+        },
+        {
+          "id": "S4802-136",
+          "matched": true
+        },
+        {
+          "id": "S5715-022",
+          "matched": true
+        },
+        {
+          "id": "S5884-101",
+          "matched": true
+        },
+        {
+          "id": "S5884-148",
+          "matched": true
+        },
+        {
+          "id": "S5884-181",
+          "matched": true
+        },
+        {
+          "id": "S5921-378",
+          "matched": true
+        },
+        {
+          "id": "S5921-384",
+          "matched": true
+        }
+      ],
+      "annualPremiumDifference": "$664.80",
+      "humanaId": "181",
+      "carrierDocument": true,
+      "additionalComparisonArithmetic": true
+    },
+    {
+      "state": "vermont",
+      "count": 10,
+      "comparisons": [
+        {
+          "id": "S2893-001",
+          "matched": true
+        },
+        {
+          "id": "S2893-003",
+          "matched": true
+        },
+        {
+          "id": "S4802-076",
+          "matched": true
+        },
+        {
+          "id": "S4802-137",
+          "matched": true
+        },
+        {
+          "id": "S5715-023",
+          "matched": true
+        },
+        {
+          "id": "S5884-102",
+          "matched": true
+        },
+        {
+          "id": "S5884-149",
+          "matched": true
+        },
+        {
+          "id": "S5884-182",
+          "matched": true
+        },
+        {
+          "id": "S5921-348",
+          "matched": true
+        },
+        {
+          "id": "S5921-385",
+          "matched": true
+        }
+      ],
+      "annualPremiumDifference": "$1128.00",
+      "humanaId": "182",
+      "carrierDocument": true,
+      "additionalComparisonArithmetic": true
+    }
+  ]
+}

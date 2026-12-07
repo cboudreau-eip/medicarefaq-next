@@ -1,0 +1,196 @@
+{
+  "ok": true,
+  "checked": "2026-12-07T16:59:24.496Z",
+  "results": [
+    {
+      "url": "https://www.cms.gov/files/document/2027-announcement.pdf",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/files/document/2027-announcement.pdf"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage"
+    },
+    {
+      "url": "https://www.cms.gov/files/zip/cy2027-landscape-202611.zip",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/files/zip/cy2027-landscape-202611.zip"
+    },
+    {
+      "url": "https://www.cms.gov/medicare/coverage/prescription-drug-coverage",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/medicare/coverage/prescription-drug-coverage"
+    },
+    {
+      "url": "https://www.medicare.gov/prescription-payment-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/prescription-payment-plan"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884204000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884204000SB27pdf"
+    },
+    {
+      "url": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods"
+    },
+    {
+      "url": "https://shiip.iowa.gov/",
+      "status": 200,
+      "finalUrl": "https://shiip.iowa.gov/"
+    },
+    {
+      "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+      "status": 200,
+      "finalUrl": "https://www.ssa.gov/medicare/part-d-extra-help"
+    },
+    {
+      "url": "https://shiip.iowa.gov/find-resources/extra-help",
+      "status": 200,
+      "finalUrl": "https://shiip.iowa.gov/find-resources/extra-help"
+    },
+    {
+      "url": "https://www.medicare.gov/plan-compare/",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/plan-compare/"
+    },
+    {
+      "url": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/medicare-savings-programs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/medicare-savings-programs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/iowa/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/iowa/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/iowa/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/iowa/"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884203000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884203000SB27pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/kansas/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/kansas/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/iowa/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/iowa/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/kansas/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/kansas/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/kansas/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/kansas/"
+    },
+    {
+      "url": "https://www.kdads.ks.gov/services-programs/aging/medicare-programs/senior-health-insurance-counseling-for-kansas-shick",
+      "status": 200,
+      "finalUrl": "https://www.kdads.ks.gov/services-programs/aging/medicare-programs/senior-health-insurance-counseling-for-kansas-shick"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/north-dakota/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/north-dakota/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/north-dakota/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/north-dakota/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/north-dakota/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/north-dakota/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884181000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884181000SB27pdf"
+    },
+    {
+      "url": "https://www.insurance.nd.gov/consumers/medicare/medicare-part-d",
+      "status": 200,
+      "finalUrl": "https://www.insurance.nd.gov/consumers/medicare/medicare-part-d"
+    },
+    {
+      "url": "https://www3.maine.gov/dhhs/oads/get-support/older-adults-disabilities/older-adult-services/ship-medicare-assistance",
+      "status": 200,
+      "finalUrl": "https://www3.maine.gov/dhhs/oads/get-support/older-adults-disabilities/older-adult-services/ship-medicare-assistance"
+    },
+    {
+      "url": "https://www.insurance.nd.gov/consumers/medicare",
+      "status": 200,
+      "finalUrl": "https://www.insurance.nd.gov/consumers/medicare"
+    },
+    {
+      "url": "https://www3.maine.gov/dhhs/oms/mainecare-options/covered-services-benefits",
+      "status": 200,
+      "finalUrl": "https://www3.maine.gov/dhhs/oms/mainecare-options/covered-services-benefits"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/maine/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/maine/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/maine/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/maine/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/maine/changing-medicare-coverage/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/maine/changing-medicare-coverage/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/vermont/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/vermont/"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884182000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884182000SB27pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/vermont/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/vermont/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/vermont/changing-medicare-coverage/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/vermont/changing-medicare-coverage/"
+    },
+    {
+      "url": "https://ddsd.vermont.gov/get-help/information-referral-assistance",
+      "status": 200,
+      "finalUrl": "https://ddsd.vermont.gov/get-help/information-referral-assistance"
+    },
+    {
+      "url": "https://dvha.vermont.gov/members/prescription-assistance",
+      "status": 200,
+      "finalUrl": "https://dvha.vermont.gov/members/prescription-assistance"
+    }
+  ]
+}

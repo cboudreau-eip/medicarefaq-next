@@ -1,0 +1,32 @@
+[
+  {
+    "key": "iowa-part-d",
+    "path": "/medicare-part-d/iowa/",
+    "title": "Medicare Part D Plans in Iowa: Compare 2027 Coverage",
+    "slug": "iowa"
+  },
+  {
+    "key": "kansas-part-d",
+    "path": "/medicare-part-d/kansas/",
+    "title": "Medicare Part D Plans in Kansas: Compare 2027 Coverage",
+    "slug": "kansas"
+  },
+  {
+    "key": "north-dakota-part-d",
+    "path": "/medicare-part-d/north-dakota/",
+    "title": "Medicare Part D Plans in North Dakota: Compare 2027 Coverage",
+    "slug": "north-dakota"
+  },
+  {
+    "key": "maine-part-d",
+    "path": "/medicare-part-d/maine/",
+    "title": "Medicare Part D Plans in Maine: Compare 2027 Coverage",
+    "slug": "maine"
+  },
+  {
+    "key": "vermont-part-d",
+    "path": "/medicare-part-d/vermont/",
+    "title": "Medicare Part D Plans in Vermont: Compare 2027 Coverage",
+    "slug": "vermont"
+  }
+]

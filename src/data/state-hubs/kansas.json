@@ -3,6 +3,11 @@
   "slug": "kansas",
   "related": [
     {
+      "title": "Medicare Part D Plans in Kansas: Compare 2027 Coverage",
+      "description": "Compare 2027 Kansas Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
+      "href": "/medicare-part-d/kansas/"
+    },
+    {
       "title": "Help Paying Medicare Costs in Kansas",
       "description": "Find Kansas Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
       "href": "/medicare-by-state/kansas/help-paying-medicare-costs/"
@@ -281,6 +286,10 @@
       "level": 2,
       "text": "Compare Part D using your prescriptions",
       "id": "compare-part-d-using-your-prescriptions"
+    },
+    {
+      "type": "paragraph",
+      "content": "See our [Kansas Part D comparison guide](/medicare-part-d/kansas/) for 2027 plan IDs, carrier premiums, deductible differences and a prescription-and-pharmacy checklist."
     },
     {
       "type": "paragraph",

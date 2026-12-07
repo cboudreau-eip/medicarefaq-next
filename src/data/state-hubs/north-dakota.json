@@ -9,6 +9,11 @@
   "helpUrl": "https://www.insurance.nd.gov/consumers/medicare/medicare-financial-assistance-programs",
   "related": [
     {
+      "title": "Medicare Part D Plans in North Dakota: Compare 2027 Coverage",
+      "description": "Compare 2027 North Dakota Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
+      "href": "/medicare-part-d/north-dakota/"
+    },
+    {
       "title": "Help Paying Medicare Costs in North Dakota",
       "description": "Find North Dakota Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
       "href": "/medicare-by-state/north-dakota/help-paying-medicare-costs/"
@@ -281,6 +286,10 @@
       "level": 2,
       "text": "Compare Part D using your prescriptions",
       "id": "compare-part-d-using-your-prescriptions"
+    },
+    {
+      "type": "paragraph",
+      "content": "See our [North Dakota Part D comparison guide](/medicare-part-d/north-dakota/) for 2027 plan IDs, carrier premiums, deductible differences and a prescription-and-pharmacy checklist."
     },
     {
       "type": "paragraph",

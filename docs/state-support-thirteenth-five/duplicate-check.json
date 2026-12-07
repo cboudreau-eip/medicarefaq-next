@@ -1,0 +1,413 @@
+{
+  "checked": "2026-12-07T16:56:09.948Z",
+  "maps": [
+    {
+      "url": "https://www.medicarefaq.com/sitemap.xml",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/pages/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/plans/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/faqs/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/blog/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/enrollment/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/original-medicare/",
+      "status": 200
+    }
+  ],
+  "total": 836,
+  "pages": [
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/vermont/changing-medicare-coverage/",
+      "status": 200,
+      "title": "Changing Medicare Coverage in Vermont: Switching Guide | MedicareFAQ",
+      "headings": [
+        "In this Vermont guide",
+        "At a glance",
+        "Start with the coverage change you want",
+        "Explore Your Medicare Coverage Options",
+        "Match the change to a Medicare enrollment window",
+        "Vermont: confirm acceptance separately from the premium",
+        "Leaving Medicare Advantage for Original Medicare",
+        "Compare plans and carriers before submitting applications",
+        "What changes nationally, by state and by county",
+        "Moving, losing coverage or receiving a termination notice",
+        "Your coverage-change checklist",
+        "Sources and review date",
+        "Frequently asked questions",
+        "Does Vermont community rating mean every Medigap application must be accepted?",
+        "Can I use an old Vermont Advantage exit announcement to establish a right today?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/iowa/help-paying-medicare-costs/",
+      "status": 200,
+      "title": "Help Paying Medicare Costs in Iowa | MedicareFAQ",
+      "headings": [
+        "In this Iowa guide",
+        "At a glance",
+        "Start with the Medicare cost you need help paying",
+        "Explore Your Medicare Coverage Options",
+        "What Medicare Savings Programs can pay",
+        "Iowa eligibility and state-specific rules",
+        "How to apply in Iowa",
+        "MSP estate recovery and broader Medicaid are separate",
+        "Extra Help, pharmacy costs and QMB billing",
+        "Compare plans and carriers after checking assistance",
+        "What differs nationally, by state and locally",
+        "After applying: notices, renewals and unresolved bills",
+        "Sources and review date",
+        "Frequently asked questions",
+        "Is Expanded SLMB the same as QMB in Iowa?",
+        "Will Iowa recover MSP payments from my estate?",
+        "Can SHIIP-SMP approve my benefits?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/kansas/help-paying-medicare-costs/",
+      "status": 200,
+      "title": "Help Paying Medicare Costs in Kansas | MedicareFAQ",
+      "headings": [
+        "In this Kansas guide",
+        "At a glance",
+        "Start with the Medicare cost you need help paying",
+        "Explore Your Medicare Coverage Options",
+        "What Medicare Savings Programs can pay",
+        "Kansas eligibility and state-specific rules",
+        "How to apply in Kansas",
+        "Choose the assistance application before choosing insurance",
+        "Extra Help, pharmacy costs and QMB billing",
+        "Compare plans and carriers after checking assistance",
+        "What differs nationally, by state and locally",
+        "After applying: notices, renewals and unresolved bills",
+        "Sources and review date",
+        "Frequently asked questions",
+        "What are LMB and ELMB in Kansas?",
+        "Which Kansas fax number should I use?",
+        "Does an MSP application cover all KanCare services?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/north-dakota/help-paying-medicare-costs/",
+      "status": 200,
+      "title": "Help Paying Medicare Costs in North Dakota | MedicareFAQ",
+      "headings": [
+        "In this North Dakota guide",
+        "At a glance",
+        "Start with the Medicare cost you need help paying",
+        "Explore Your Medicare Coverage Options",
+        "What Medicare Savings Programs can pay",
+        "North Dakota eligibility and state-specific rules",
+        "How to apply in North Dakota",
+        "Human service zones, SHIP and Extra Help have different roles",
+        "Extra Help, pharmacy costs and QMB billing",
+        "Compare plans and carriers after checking assistance",
+        "What differs nationally, by state and locally",
+        "After applying: notices, renewals and unresolved bills",
+        "Sources and review date",
+        "Frequently asked questions",
+        "Should I use a national MSP asset limit for North Dakota?",
+        "Can I apply without visiting an office?",
+        "Can I receive QI1 and Medicaid together?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/maine/changing-medicare-coverage/",
+      "status": 200,
+      "title": "Changing Medicare Coverage in Maine: Switching Guide | MedicareFAQ",
+      "headings": [
+        "In this Maine guide",
+        "At a glance",
+        "Start with the coverage change you want",
+        "Explore Your Medicare Coverage Options",
+        "Match the change to a Medicare enrollment window",
+        "Maine’s continuity and Medicare Advantage trial protections",
+        "Leaving Medicare Advantage for Original Medicare",
+        "Compare plans and carriers before submitting applications",
+        "What changes nationally, by state and by county",
+        "Moving, losing coverage or receiving a termination notice",
+        "Your coverage-change checklist",
+        "Sources and review date",
+        "Frequently asked questions",
+        "Does Maine let me replace Medigap with any richer plan?",
+        "Does Maine’s three-year trial rule let me leave Advantage any day?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/north-dakota/",
+      "status": 200,
+      "title": "Medicare in North Dakota: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this North Dakota guide",
+        "North Dakota at a glance",
+        "How Medicare coverage fits together in North Dakota",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "North Dakota Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in North Dakota by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in North Dakota",
+        "Enrollment and changing coverage",
+        "Local Medicare help in North Dakota",
+        "Frequently asked questions",
+        "Can I use a North Dakota Advantage plan in Minnesota?",
+        "Where can I get help with a confusing Medicare bill in North Dakota?",
+        "Sources and review notes",
+        "Explore more North Dakota guides",
+        "Help Paying Medicare Costs in North Dakota",
+        "North Dakota Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/maine/",
+      "status": 200,
+      "title": "Medicare in Maine: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Maine guide",
+        "Maine at a glance",
+        "How Medicare coverage fits together in Maine",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Maine Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Maine by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Maine",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Maine",
+        "Frequently asked questions",
+        "Can I freely change from Plan N to Plan G in Maine?",
+        "Does Maine’s three-year trial rule let me leave Advantage whenever I want?",
+        "Sources and review notes",
+        "Explore more Maine guides",
+        "Changing Medicare Coverage in Maine",
+        "Maine Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/iowa/",
+      "status": 200,
+      "title": "Medicare in Iowa: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Iowa guide",
+        "Iowa at a glance",
+        "How Medicare coverage fits together in Iowa",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Iowa Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Iowa by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Iowa",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Iowa",
+        "Frequently asked questions",
+        "Are Iowa’s age-65 Medigap examples valid for someone younger with a disability?",
+        "Can I use an Iowa Advantage plan for care across the state border?",
+        "Sources and review notes",
+        "Explore more Iowa guides",
+        "Help Paying Medicare Costs in Iowa",
+        "Iowa Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/kansas/",
+      "status": 200,
+      "title": "Medicare in Kansas: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Kansas guide",
+        "Kansas at a glance",
+        "How Medicare coverage fits together in Kansas",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Kansas Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Kansas by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Kansas",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Kansas",
+        "Frequently asked questions",
+        "Does Kansas require Medigap access for qualifying people under 65?",
+        "Is a Kansas Medicare SELECT policy the same as a traditional supplement?",
+        "Sources and review notes",
+        "Explore more Kansas guides",
+        "Help Paying Medicare Costs in Kansas",
+        "Kansas Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/vermont/",
+      "status": 200,
+      "title": "Medicare in Vermont: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Vermont guide",
+        "Vermont at a glance",
+        "How Medicare coverage fits together in Vermont",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Vermont Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Vermont by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Vermont",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Vermont",
+        "Frequently asked questions",
+        "Does Vermont guarantee every Medigap switch year-round?",
+        "Should I use an old Vermont SLMB application guide?",
+        "Sources and review notes",
+        "Explore more Vermont guides",
+        "Changing Medicare Coverage in Vermont",
+        "Vermont Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/iowa/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Iowa 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in Iowa",
+        "MedMutual Protect",
+        "State Farm",
+        "Transamerica",
+        "Wellcare",
+        "Philadelphia American",
+        "Iowa Medigap Premium Comparison",
+        "Plan G vs. Plan N in Iowa",
+        "Iowa Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Compare Iowa Medigap Rates Before Your Open Enrollment Window Closes"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/kansas/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Kansas 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Compare the Best Medicare Supplement Plans in Kansas",
+        "Farm Bureau Insurance",
+        "Wellcare",
+        "Aetna",
+        "New Era Life",
+        "Blue Cross Blue Shield of Kansas",
+        "Kansas Medigap Premium Comparison",
+        "Plan G vs. Plan N in Kansas",
+        "Kansas Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Compare Kansas Medigap Rates Before Your Open Enrollment Window Closes"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/maine/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Maine 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in Maine",
+        "Medco Containment",
+        "State Farm",
+        "Anthem",
+        "United American",
+        "Mutual of Omaha",
+        "Maine Medigap Premium Comparison",
+        "Plan G vs. Plan N in Maine",
+        "Maine Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Check Eligibility Before Switching Maine Medigap Plans"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/north-dakota/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in North Dakota 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Compare the Best Medicare Supplement Plans in North Dakota",
+        "Atlantic Capital",
+        "Cigna",
+        "Blue Cross Blue Shield of North Dakota",
+        "State Farm",
+        "Transamerica",
+        "Medicare Supplement Prices in North Dakota",
+        "Plan G vs. Plan N in North Dakota",
+        "North Dakota Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your North Dakota ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/vermont/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Vermont (2026) | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Compare the Best Medicare Supplement Plans in Vermont",
+        "Medco Containment",
+        "State Farm",
+        "Humana",
+        "AARP / UnitedHealthcare",
+        "AFLAC",
+        "Medicare Supplement Prices in Vermont",
+        "Plan G vs. Plan N in Vermont",
+        "Vermont Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Vermont"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/vermont-medigap-plans/",
+      "status": 200,
+      "title": "Vermont Medigap Plans 2026: Medicare Supplement in VT | MedicareFAQ",
+      "headings": [
+        "Medigap in Vermont",
+        "Vermont Medigap Rules",
+        "Top Carriers in Vermont",
+        "Most Popular Plans in Vermont",
+        "Explore Medigap Plans in Nearby States",
+        "Compare Vermont Medigap Rates"
+      ]
+    }
+  ],
+  "proposedAbsent": true
+}
