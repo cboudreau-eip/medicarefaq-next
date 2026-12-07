@@ -1,0 +1,199 @@
+{
+  "checked": "2026-12-07T20:57:38.471Z",
+  "base": "http://localhost:3026",
+  "ok": true,
+  "results": [
+    {
+      "key": "maine-cost-help",
+      "url": "http://localhost:3026/medicare-by-state/maine/help-paying-medicare-costs/",
+      "words": 1510,
+      "ctaFraction": 0.152,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "oregon-cost-help",
+      "url": "http://localhost:3026/medicare-by-state/oregon/help-paying-medicare-costs/",
+      "words": 1489,
+      "ctaFraction": 0.153,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "washington-cost-help",
+      "url": "http://localhost:3026/medicare-by-state/washington/help-paying-medicare-costs/",
+      "words": 1487,
+      "ctaFraction": 0.15,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "virginia-cost-help",
+      "url": "http://localhost:3026/medicare-by-state/virginia/help-paying-medicare-costs/",
+      "words": 1497,
+      "ctaFraction": 0.148,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "tennessee-cost-help",
+      "url": "http://localhost:3026/medicare-by-state/tennessee/help-paying-medicare-costs/",
+      "words": 1460,
+      "ctaFraction": 0.154,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/medicare-by-state/maine/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/maine/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/maine/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/oregon/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/oregon/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/oregon/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/washington/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/washington/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/washington/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/virginia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/virginia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/virginia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/tennessee/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/tennessee/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/tennessee/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}
