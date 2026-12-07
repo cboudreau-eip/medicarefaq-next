@@ -21,3 +21,7 @@ Illinois shared layout, MedicareFAQ header/footer and tracked Part D CTA reused.
 ## Acceptance and publication
 
 Require successful build, rendered HTTP/meta/canonical/schema/FAQ/sitemap/link checks, desktop/mobile layout, functional CTA open/close without submitting a lead, and final production verification. Save research briefs, full drafts, source rows, arithmetic checks, deployment and updated inventory with this batch. Remaining gaps are not automatic instructions to create every possible page.
+
+Preview build: commit 4dea8e5971cd50bd07cf606f3393a5054db94239 reached READY as dpl_3nxpnMtK1L63fXCpG24YNQsFnvSo. Application files have not changed since that build.
+
+Local checks passed for all five pages, all three reciprocal-link destinations per state, metadata/canonical/schema/FAQ parity, anchors and sitemap. CTAs follow the coverage introduction at about 11 percent of article length. All five browser dialogs open and close without lead submission; 390-pixel layouts have no horizontal page overflow and tables are keyboard-scrollable. Desktop/mobile screenshots reviewed. Local development-only notices are not production page content.
