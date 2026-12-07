@@ -56,6 +56,7 @@ export default function ArizonaMedicareSupplementPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
       <PageContent />
+    <p className="container my-6">Medigap does not include prescription drug coverage. Compare <a className="text-[#0066cc] underline" href="/medicare-part-d/arizona/">Arizona Part D plans and carriers</a> separately using your prescriptions and pharmacies.</p>
     <StateHubBacklink slug="arizona" name="Arizona" />
     </SiteLayout>
   );

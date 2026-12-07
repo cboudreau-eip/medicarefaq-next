@@ -70,6 +70,7 @@ export default function NorthCarolinaMedicareSupplementPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
       <PageContent />
+    <p className="container my-6">Medigap does not include prescription drug coverage. Compare <a className="text-[#0066cc] underline" href="/medicare-part-d/north-carolina/">North Carolina Part D plans and carriers</a> separately using your prescriptions and pharmacies.</p>
     <StateHubBacklink slug="north-carolina" name="North Carolina" />
     </SiteLayout>
   );

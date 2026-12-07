@@ -361,7 +361,12 @@
     "https://www.medicarefaq.com/medicare-by-state/missouri/changing-medicare-coverage/",
     "https://www.medicarefaq.com/medicare-by-state/vermont/changing-medicare-coverage/",
     "https://www.medicarefaq.com/medicare-by-state/washington/changing-medicare-coverage/",
-    "https://www.medicarefaq.com/medicare-by-state/wyoming/changing-medicare-coverage/"
+    "https://www.medicarefaq.com/medicare-by-state/wyoming/changing-medicare-coverage/",
+    "https://www.medicarefaq.com/medicare-part-d/arizona/",
+    "https://www.medicarefaq.com/medicare-part-d/georgia/",
+    "https://www.medicarefaq.com/medicare-part-d/michigan/",
+    "https://www.medicarefaq.com/medicare-part-d/north-carolina/",
+    "https://www.medicarefaq.com/medicare-part-d/ohio/"
   ],
   "automatic": {
     "/blog/medicare-acos-to-waive-part-b-copays-key-changes-in-2027/": {
@@ -1187,6 +1192,26 @@
     "/medicare-by-state/wyoming/changing-medicare-coverage/": {
       "variant": "medicare",
       "description": "Considering a Medicare coverage change? Compare options and confirm your enrollment rights, doctors and prescriptions. This form does not cancel or change your current coverage."
+    },
+    "/medicare-part-d/arizona/": {
+      "variant": "part-d",
+      "description": "Compare prescription coverage options in your area, then verify your medicines, pharmacies and total annual costs. This form does not apply for Extra Help."
+    },
+    "/medicare-part-d/georgia/": {
+      "variant": "part-d",
+      "description": "Compare prescription coverage options in your area, then verify your medicines, pharmacies and total annual costs. This form does not apply for Extra Help."
+    },
+    "/medicare-part-d/michigan/": {
+      "variant": "part-d",
+      "description": "Compare prescription coverage options in your area, then verify your medicines, pharmacies and total annual costs. This form does not apply for Extra Help."
+    },
+    "/medicare-part-d/north-carolina/": {
+      "variant": "part-d",
+      "description": "Compare prescription coverage options in your area, then verify your medicines, pharmacies and total annual costs. This form does not apply for Extra Help."
+    },
+    "/medicare-part-d/ohio/": {
+      "variant": "part-d",
+      "description": "Compare prescription coverage options in your area, then verify your medicines, pharmacies and total annual costs. This form does not apply for Extra Help."
     }
   }
 }

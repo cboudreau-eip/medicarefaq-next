@@ -1,0 +1,161 @@
+{
+  "ok": true,
+  "checked": "2026-12-07T12:54:46.578Z",
+  "results": [
+    {
+      "url": "https://www.cms.gov/medicare/coverage/prescription-drug-coverage",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/medicare/coverage/prescription-drug-coverage"
+    },
+    {
+      "url": "https://www.cms.gov/files/zip/cy2027-landscape-202611.zip",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/files/zip/cy2027-landscape-202611.zip"
+    },
+    {
+      "url": "https://www.cms.gov/files/document/2027-announcement.pdf",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/files/document/2027-announcement.pdf"
+    },
+    {
+      "url": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage"
+    },
+    {
+      "url": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods"
+    },
+    {
+      "url": "https://www.medicare.gov/prescription-payment-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/prescription-payment-plan"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884207000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884207000SB27pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/arizona/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/arizona/"
+    },
+    {
+      "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+      "status": 200,
+      "finalUrl": "https://www.ssa.gov/medicare/part-d-extra-help"
+    },
+    {
+      "url": "https://www.medicare.gov/plan-compare/",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/plan-compare/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/arizona/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/arizona/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/medicare-savings-programs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/medicare-savings-programs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/georgia/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/georgia/"
+    },
+    {
+      "url": "https://azship.org/",
+      "status": 200,
+      "finalUrl": "https://azship.org/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/georgia/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/georgia/"
+    },
+    {
+      "url": "https://aging.georgia.gov/georgia-ship",
+      "status": 200,
+      "finalUrl": "https://aging.georgia.gov/georgia-ship"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884189000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884189000SB27pdf"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884192000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884192000SB27pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/michigan/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/michigan/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/michigan/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/michigan/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/michigan/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/michigan/"
+    },
+    {
+      "url": "https://www.michigan.gov/mdhhs/adult-child-serv/adults-and-seniors/acls/state-health-insurance-assistance-program",
+      "status": 200,
+      "finalUrl": "https://www.michigan.gov/mdhhs/adult-child-serv/adults-and-seniors/acls/state-health-insurance-assistance-program"
+    },
+    {
+      "url": "https://www.ncdoi.gov/consumers/medicare-and-seniors-health-insurance-information-program-shiip",
+      "status": 200,
+      "finalUrl": "https://www.ncdoi.gov/consumers/medicare-and-seniors-health-insurance-information-program-shiip"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884187000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884187000SB27pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/north-carolina/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/north-carolina/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/north-carolina/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/north-carolina/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/ohio/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/ohio/"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884193000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884193000SB27pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/ohio/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/ohio/"
+    },
+    {
+      "url": "https://www.cms.gov/about-cms/contact/directory/ohio-senior-health-insurance-information-program-oshiip/1562171",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/about-cms/contact/directory/ohio-senior-health-insurance-information-program-oshiip/1562171"
+    }
+  ]
+}

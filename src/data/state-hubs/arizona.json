@@ -3,6 +3,11 @@
   "slug": "arizona",
   "related": [
     {
+      "title": "Medicare Part D Plans in Arizona: Compare 2027 Coverage",
+      "description": "Compare 2027 Arizona Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
+      "href": "/medicare-part-d/arizona/"
+    },
+    {
       "title": "Arizona Medicare Supplement",
       "description": "Explore state Medigap coverage and policy choices.",
       "href": "/medicare-supplement-plans/arizona/"
@@ -276,6 +281,10 @@
       "level": 2,
       "text": "Compare Part D using your prescriptions",
       "id": "compare-part-d-using-your-prescriptions"
+    },
+    {
+      "type": "paragraph",
+      "content": "See our [Arizona Part D comparison guide](/medicare-part-d/arizona/) for 2027 plan IDs, carrier premiums, deductible differences and a prescription-and-pharmacy checklist."
     },
     {
       "type": "paragraph",

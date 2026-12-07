@@ -1,0 +1,32 @@
+[
+  {
+    "key": "arizona-part-d",
+    "path": "/medicare-part-d/arizona/",
+    "title": "Medicare Part D Plans in Arizona: Compare 2027 Coverage",
+    "slug": "arizona"
+  },
+  {
+    "key": "georgia-part-d",
+    "path": "/medicare-part-d/georgia/",
+    "title": "Medicare Part D Plans in Georgia: Compare 2027 Coverage",
+    "slug": "georgia"
+  },
+  {
+    "key": "michigan-part-d",
+    "path": "/medicare-part-d/michigan/",
+    "title": "Medicare Part D Plans in Michigan: Compare 2027 Coverage",
+    "slug": "michigan"
+  },
+  {
+    "key": "north-carolina-part-d",
+    "path": "/medicare-part-d/north-carolina/",
+    "title": "Medicare Part D Plans in North Carolina: Compare 2027 Coverage",
+    "slug": "north-carolina"
+  },
+  {
+    "key": "ohio-part-d",
+    "path": "/medicare-part-d/ohio/",
+    "title": "Medicare Part D Plans in Ohio: Compare 2027 Coverage",
+    "slug": "ohio"
+  }
+]
