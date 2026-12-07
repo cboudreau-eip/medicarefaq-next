@@ -1,0 +1,32 @@
+[
+  {
+    "key": "arkansas-part-d",
+    "path": "/medicare-part-d/arkansas/",
+    "title": "Medicare Part D Plans in Arkansas: Compare 2027 Coverage",
+    "slug": "arkansas"
+  },
+  {
+    "key": "mississippi-part-d",
+    "path": "/medicare-part-d/mississippi/",
+    "title": "Medicare Part D Plans in Mississippi: Compare 2027 Coverage",
+    "slug": "mississippi"
+  },
+  {
+    "key": "montana-part-d",
+    "path": "/medicare-part-d/montana/",
+    "title": "Medicare Part D Plans in Montana: Compare 2027 Coverage",
+    "slug": "montana"
+  },
+  {
+    "key": "nebraska-part-d",
+    "path": "/medicare-part-d/nebraska/",
+    "title": "Medicare Part D Plans in Nebraska: Compare 2027 Coverage",
+    "slug": "nebraska"
+  },
+  {
+    "key": "south-dakota-part-d",
+    "path": "/medicare-part-d/south-dakota/",
+    "title": "Medicare Part D Plans in South Dakota: Compare 2027 Coverage",
+    "slug": "south-dakota"
+  }
+]

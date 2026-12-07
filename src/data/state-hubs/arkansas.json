@@ -9,6 +9,11 @@
   "helpUrl": "https://humanservices.arkansas.gov/divisions-shared-services/county-operations/medicaid-quick-reference-chart/",
   "related": [
     {
+      "title": "Medicare Part D Plans in Arkansas: Compare 2027 Coverage",
+      "description": "Compare 2027 Arkansas Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
+      "href": "/medicare-part-d/arkansas/"
+    },
+    {
       "title": "Medicare Under 65 in Arkansas: Eligibility and Coverage",
       "description": "Compare Medicare before 65 in Arkansas, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
       "href": "/medicare-by-state/arkansas/medicare-under-65/"
@@ -285,6 +290,10 @@
       "level": 2,
       "text": "Compare Part D using your prescriptions",
       "id": "compare-part-d-using-your-prescriptions"
+    },
+    {
+      "type": "paragraph",
+      "content": "See our [Arkansas Part D comparison guide](/medicare-part-d/arkansas/) for 2027 plan IDs, carrier premiums, deductible differences and a prescription-and-pharmacy checklist."
     },
     {
       "type": "paragraph",

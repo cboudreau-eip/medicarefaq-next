@@ -9,6 +9,11 @@
   "helpUrl": "https://dss.sd.gov/formsandpubs/docs/MEDELGBLTY/MedicareSavingsProgramBrochureEntire.pdf",
   "related": [
     {
+      "title": "Medicare Part D Plans in South Dakota: Compare 2027 Coverage",
+      "description": "Compare 2027 South Dakota Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
+      "href": "/medicare-part-d/south-dakota/"
+    },
+    {
       "title": "Medicare Under 65 in South Dakota: Eligibility and Coverage",
       "description": "Compare Medicare before 65 in South Dakota, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
       "href": "/medicare-by-state/south-dakota/medicare-under-65/"
@@ -285,6 +290,10 @@
       "level": 2,
       "text": "Compare Part D using your prescriptions",
       "id": "compare-part-d-using-your-prescriptions"
+    },
+    {
+      "type": "paragraph",
+      "content": "See our [South Dakota Part D comparison guide](/medicare-part-d/south-dakota/) for 2027 plan IDs, carrier premiums, deductible differences and a prescription-and-pharmacy checklist."
     },
     {
       "type": "paragraph",

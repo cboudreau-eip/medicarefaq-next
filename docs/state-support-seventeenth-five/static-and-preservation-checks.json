@@ -1,0 +1,90 @@
+{
+  "ok": true,
+  "results": [
+    {
+      "key": "arkansas-part-d",
+      "checks": {
+        "supportContentPreserved": true,
+        "tsxSyntax": true,
+        "sharedStyles": true,
+        "noIllinoisLeak": true,
+        "uniqueIds": true,
+        "cta": true,
+        "hubContentPreserved": true,
+        "hubRelatedPreserved": true,
+        "supplementContentPreserved": true,
+        "sitemap": true,
+        "uniqueTitle": true,
+        "faq": true
+      }
+    },
+    {
+      "key": "mississippi-part-d",
+      "checks": {
+        "supportContentPreserved": true,
+        "tsxSyntax": true,
+        "sharedStyles": true,
+        "noIllinoisLeak": true,
+        "uniqueIds": true,
+        "cta": true,
+        "hubContentPreserved": true,
+        "hubRelatedPreserved": true,
+        "supplementContentPreserved": true,
+        "sitemap": true,
+        "uniqueTitle": true,
+        "faq": true
+      }
+    },
+    {
+      "key": "montana-part-d",
+      "checks": {
+        "supportContentPreserved": true,
+        "tsxSyntax": true,
+        "sharedStyles": true,
+        "noIllinoisLeak": true,
+        "uniqueIds": true,
+        "cta": true,
+        "hubContentPreserved": true,
+        "hubRelatedPreserved": true,
+        "supplementContentPreserved": true,
+        "sitemap": true,
+        "uniqueTitle": true,
+        "faq": true
+      }
+    },
+    {
+      "key": "nebraska-part-d",
+      "checks": {
+        "supportContentPreserved": true,
+        "tsxSyntax": true,
+        "sharedStyles": true,
+        "noIllinoisLeak": true,
+        "uniqueIds": true,
+        "cta": true,
+        "hubContentPreserved": true,
+        "hubRelatedPreserved": true,
+        "supplementContentPreserved": true,
+        "sitemap": true,
+        "uniqueTitle": true,
+        "faq": true
+      }
+    },
+    {
+      "key": "south-dakota-part-d",
+      "checks": {
+        "supportContentPreserved": true,
+        "tsxSyntax": true,
+        "sharedStyles": true,
+        "noIllinoisLeak": true,
+        "uniqueIds": true,
+        "cta": true,
+        "hubContentPreserved": true,
+        "hubRelatedPreserved": true,
+        "supplementContentPreserved": true,
+        "sitemap": true,
+        "uniqueTitle": true,
+        "faq": true
+      }
+    }
+  ]
+}

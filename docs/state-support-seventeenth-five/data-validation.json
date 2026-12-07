@@ -1,0 +1,34 @@
+{
+  "source": "https://www.cms.gov/files/zip/cy2027-landscape-202611.zip",
+  "sha256": "f93171115b666e7ceabeea38ae5b73f6b1d488c2c01add78fc5deccecdff984d",
+  "checked": "2026-12-07",
+  "counts": [
+    {
+      "state": "Arkansas",
+      "count": 11
+    },
+    {
+      "state": "Mississippi",
+      "count": 9
+    },
+    {
+      "state": "Montana",
+      "count": 9
+    },
+    {
+      "state": "Nebraska",
+      "count": 9
+    },
+    {
+      "state": "South Dakota",
+      "count": 9
+    }
+  ],
+  "noSanctions": true,
+  "allCounties": true,
+  "coverageYear": 2027,
+  "uniquePlansWithinEachState": true,
+  "totalStatePlanEntries": 47,
+  "distinctPlanIds": 29,
+  "sharedRegion": "Montana, Nebraska and South Dakota share the Upper Midwest and Northern Plains PDP region."
+}

@@ -1,0 +1,432 @@
+{
+  "checked": "2026-12-07T19:36:21.515Z",
+  "maps": [
+    {
+      "url": "https://www.medicarefaq.com/sitemap.xml",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/pages/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/plans/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/faqs/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/blog/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/enrollment/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/original-medicare/",
+      "status": 200
+    }
+  ],
+  "total": 856,
+  "pages": [
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/nebraska/medicare-under-65/",
+      "status": 200,
+      "title": "Medicare Under 65 in Nebraska: Eligibility and Coverage | MedicareFAQ",
+      "headings": [
+        "In this Nebraska guide",
+        "At a glance",
+        "How Medicare before 65 works in Nebraska",
+        "Explore Your Medicare Coverage Options",
+        "Nebraska’s expanded access has an ESRD distinction",
+        "Compare coverage and carriers using the same facts",
+        "Local treatment and referral checks",
+        "ESRD, treatment access and existing insurance",
+        "Prepare before your enrollment window closes",
+        "Prescription costs and financial help",
+        "What changes at age 65?",
+        "National, Nebraska and county differences",
+        "Sources and review notes",
+        "Frequently asked questions",
+        "Does Nebraska’s expansion guarantee Plan G before age 65?",
+        "Is Medigap Plan A the same as Medicare Part A?",
+        "Will I have another Medigap opportunity at 65?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/south-dakota/medicare-under-65/",
+      "status": 200,
+      "title": "Medicare Under 65 in South Dakota: Eligibility and Coverage | MedicareFAQ",
+      "headings": [
+        "In this South Dakota guide",
+        "At a glance",
+        "How Medicare before 65 works in South Dakota",
+        "Explore Your Medicare Coverage Options",
+        "South Dakota protects a six-month disability enrollment window",
+        "Compare coverage and carriers using the same facts",
+        "Local treatment and referral checks",
+        "ESRD, treatment access and existing insurance",
+        "Prepare before your enrollment window closes",
+        "Prescription costs and financial help",
+        "What changes at age 65?",
+        "National, South Dakota and county differences",
+        "Sources and review notes",
+        "Frequently asked questions",
+        "Should I wait for fall enrollment to buy South Dakota Medigap before 65?",
+        "Is Medigap Plan A the same as Medicare Part A?",
+        "Will I have another Medigap opportunity at 65?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/arkansas/medicare-under-65/",
+      "status": 200,
+      "title": "Medicare Under 65 in Arkansas: Eligibility and Coverage | MedicareFAQ",
+      "headings": [
+        "In this Arkansas guide",
+        "At a glance",
+        "How Medicare before 65 works in Arkansas",
+        "Explore Your Medicare Coverage Options",
+        "Arkansas disability Medigap access: at least one plan",
+        "Compare coverage and carriers using the same facts",
+        "Local treatment and referral checks",
+        "ESRD, treatment access and existing insurance",
+        "Prepare before your enrollment window closes",
+        "Prescription costs and financial help",
+        "What changes at age 65?",
+        "National, Arkansas and county differences",
+        "Sources and review notes",
+        "Frequently asked questions",
+        "Does Arkansas require every Medigap plan before 65?",
+        "Is Medigap Plan A the same as Medicare Part A?",
+        "Will I have another Medigap opportunity at 65?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/mississippi/medicare-under-65/",
+      "status": 200,
+      "title": "Medicare Under 65 in Mississippi: Eligibility and Coverage | MedicareFAQ",
+      "headings": [
+        "In this Mississippi guide",
+        "At a glance",
+        "How Medicare before 65 works in Mississippi",
+        "Explore Your Medicare Coverage Options",
+        "Mississippi’s window includes a retroactive Part B rule",
+        "Compare coverage and carriers using the same facts",
+        "Local treatment and referral checks",
+        "ESRD, treatment access and existing insurance",
+        "Prepare before your enrollment window closes",
+        "Prescription costs and financial help",
+        "What changes at age 65?",
+        "National, Mississippi and county differences",
+        "Sources and review notes",
+        "Frequently asked questions",
+        "What if Mississippi Part B approval is retroactive?",
+        "Is Medigap Plan A the same as Medicare Part A?",
+        "Will I have another Medigap opportunity at 65?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/montana/medicare-under-65/",
+      "status": 200,
+      "title": "Medicare Under 65 in Montana: Eligibility and Coverage | MedicareFAQ",
+      "headings": [
+        "In this Montana guide",
+        "At a glance",
+        "How Medicare before 65 works in Montana",
+        "Explore Your Medicare Coverage Options",
+        "Montana supplemental options need an applicant-specific check",
+        "Compare coverage and carriers using the same facts",
+        "Local treatment and referral checks",
+        "ESRD, treatment access and existing insurance",
+        "Prepare before your enrollment window closes",
+        "Prescription costs and financial help",
+        "What changes at age 65?",
+        "National, Montana and county differences",
+        "Sources and review notes",
+        "Frequently asked questions",
+        "Does Montana’s under-65 availability mean I can switch Medigap any time without underwriting?",
+        "Is Medigap Plan A the same as Medicare Part A?",
+        "Will I have another Medigap opportunity at 65?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/montana/",
+      "status": 200,
+      "title": "Medicare in Montana: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Montana guide",
+        "Montana at a glance",
+        "How Medicare coverage fits together in Montana",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Montana Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Montana by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Montana",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Montana",
+        "Frequently asked questions",
+        "Is Montana Medigap limited to people age 65 and older?",
+        "Can I switch Montana supplements every birthday without underwriting?",
+        "Sources and review notes",
+        "Explore more Montana guides",
+        "Medicare Under 65 in Montana: Eligibility and Coverage",
+        "Montana Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/south-dakota/",
+      "status": 200,
+      "title": "Medicare in South Dakota: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this South Dakota guide",
+        "South Dakota at a glance",
+        "How Medicare coverage fits together in South Dakota",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "South Dakota Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in South Dakota by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in South Dakota",
+        "Enrollment and changing coverage",
+        "Local Medicare help in South Dakota",
+        "Frequently asked questions",
+        "Does South Dakota require Medigap access before age 65?",
+        "Can SHIINE help with an application for Medicare cost assistance?",
+        "Sources and review notes",
+        "Explore more South Dakota guides",
+        "Medicare Under 65 in South Dakota: Eligibility and Coverage",
+        "South Dakota Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/arkansas/",
+      "status": 200,
+      "title": "Medicare in Arkansas: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Arkansas guide",
+        "Arkansas at a glance",
+        "How Medicare coverage fits together in Arkansas",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Arkansas Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Arkansas by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Arkansas",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Arkansas",
+        "Frequently asked questions",
+        "Is Medigap available before 65 in Arkansas?",
+        "Does an Arkansas Advantage plan automatically cover Memphis providers?",
+        "Sources and review notes",
+        "Explore more Arkansas guides",
+        "Medicare Under 65 in Arkansas: Eligibility and Coverage",
+        "Arkansas Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/mississippi/",
+      "status": 200,
+      "title": "Medicare in Mississippi: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Mississippi guide",
+        "Mississippi at a glance",
+        "How Medicare coverage fits together in Mississippi",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Mississippi Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Mississippi by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Mississippi",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Mississippi",
+        "Frequently asked questions",
+        "Can a Mississippi resident with Medicare disability buy Medigap before 65?",
+        "Do savings automatically disqualify me from Mississippi Medicare cost-sharing help?",
+        "Sources and review notes",
+        "Explore more Mississippi guides",
+        "Medicare Under 65 in Mississippi: Eligibility and Coverage",
+        "Mississippi Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/nebraska/",
+      "status": 200,
+      "title": "Medicare in Nebraska: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Nebraska guide",
+        "Nebraska at a glance",
+        "How Medicare coverage fits together in Nebraska",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Nebraska Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Nebraska by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Nebraska",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Nebraska",
+        "Frequently asked questions",
+        "Did Nebraska change under-65 Medigap access?",
+        "Does an issue-age Medigap policy keep the premium fixed?",
+        "Sources and review notes",
+        "Explore more Nebraska guides",
+        "Medicare Under 65 in Nebraska: Eligibility and Coverage",
+        "Nebraska Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/arkansas/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Arkansas 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in Arkansas",
+        "Mutual of Omaha",
+        "Wellcare",
+        "MedMutual Protect",
+        "State Farm",
+        "Aetna",
+        "Medicare Supplement Prices in Arkansas",
+        "Plan G vs. Plan N in Arkansas",
+        "Arkansas Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Arkansas ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/mississippi/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Mississippi 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in Mississippi",
+        "LifeShield National",
+        "MedMutual Protect",
+        "New Era",
+        "Blue Cross Blue Shield of Mississippi",
+        "Transamerica",
+        "Mississippi Medigap Premium Comparison",
+        "Plan G vs. Plan N in Mississippi",
+        "Mississippi Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Mississippi Has No Birthday Rule: Enroll Right During Your Open Enrollment Period"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/montana/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Montana 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Best Medicare Supplement Companies in Montana",
+        "WMI Mutual",
+        "Transamerica",
+        "Nassau",
+        "Mutual of Omaha",
+        "State Farm",
+        "Medicare Supplement Prices in Montana",
+        "Plan G vs. Plan N in Montana",
+        "Montana Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Montana ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/nebraska/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Nebraska 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Best Medicare Supplement Companies in Nebraska",
+        "MedMutual Protect",
+        "USAA",
+        "Transamerica",
+        "Globe Life",
+        "Philadelphia American",
+        "Medicare Supplement Prices in Nebraska",
+        "Plan G vs. Plan N in Nebraska",
+        "Nebraska Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Nebraska ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/south-dakota/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in South Dakota 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Best Medicare Supplement Companies in South Dakota",
+        "Explore Your Medicare Supplement Options",
+        "LifeShield National",
+        "MedMutual Protect",
+        "Farm Bureau Insurance",
+        "Transamerica",
+        "Avera Health Plans",
+        "South Dakota Medigap Premium Comparison",
+        "Plan G vs. Plan N in South Dakota",
+        "South Dakota Medigap Rules and Regulations",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your South Dakota ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/mississippi-medigap-plans/",
+      "status": 200,
+      "title": "Mississippi Medigap Plans 2026: Best Medicare Supplement Plans in MS | MedicareFAQ",
+      "headings": [
+        "Medigap in Mississippi",
+        "Mississippi Medigap Rules",
+        "Top Carriers in Mississippi",
+        "Most Popular Plans in Mississippi",
+        "Explore Medigap Plans in Nearby States",
+        "Compare Mississippi Medigap Rates"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/nebraska-medigap-plans/",
+      "status": 200,
+      "title": "Nebraska Medigap Plans 2026: Medicare Supplement Plans in NE | MedicareFAQ",
+      "headings": [
+        "Medigap in Nebraska",
+        "Nebraska Medigap Rules",
+        "Top Carriers in Nebraska",
+        "Most Popular Plans in Nebraska",
+        "Explore Medigap Plans in Nearby States",
+        "Compare Nebraska Medigap Rates"
+      ]
+    }
+  ],
+  "proposedAbsent": true
+}

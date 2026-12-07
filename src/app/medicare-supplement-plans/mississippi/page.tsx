@@ -57,6 +57,7 @@ export default function MississippiPage() {
       />
       <PageContent />
     <p className="container my-6">Starting Medicare before 65? Read our <a className="text-[#0066cc] underline" href="/medicare-by-state/mississippi/medicare-under-65/">Mississippi Medicare under 65 guide</a> for disability enrollment and coverage comparisons.</p>
+    <p className="container my-6">Medigap does not include prescription drug coverage. Compare <a className="text-[#0066cc] underline" href="/medicare-part-d/mississippi/">Mississippi Part D plans and carriers</a> separately using your prescriptions and pharmacies.</p>
     <StateHubBacklink slug="mississippi" name="Mississippi" />
     </SiteLayout>
   );

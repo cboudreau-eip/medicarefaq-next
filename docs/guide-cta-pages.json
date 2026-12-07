@@ -406,7 +406,12 @@
     "https://www.medicarefaq.com/medicare-part-d/new-mexico/",
     "https://www.medicarefaq.com/medicare-part-d/west-virginia/",
     "https://www.medicarefaq.com/medicare-part-d/wyoming/",
-    "https://www.medicarefaq.com/medicare-part-d/new-hampshire/"
+    "https://www.medicarefaq.com/medicare-part-d/new-hampshire/",
+    "https://www.medicarefaq.com/medicare-part-d/arkansas/",
+    "https://www.medicarefaq.com/medicare-part-d/mississippi/",
+    "https://www.medicarefaq.com/medicare-part-d/montana/",
+    "https://www.medicarefaq.com/medicare-part-d/nebraska/",
+    "https://www.medicarefaq.com/medicare-part-d/south-dakota/"
   ],
   "automatic": {
     "/blog/medicare-acos-to-waive-part-b-copays-key-changes-in-2027/": {
@@ -1410,6 +1415,26 @@
       "description": "Compare prescription coverage options in your area, then verify your medicines, pharmacies and total annual costs. This form does not apply for Extra Help."
     },
     "/medicare-part-d/new-hampshire/": {
+      "variant": "part-d",
+      "description": "Compare prescription coverage options in your area, then verify your medicines, pharmacies and total annual costs. This form does not apply for Extra Help."
+    },
+    "/medicare-part-d/arkansas/": {
+      "variant": "part-d",
+      "description": "Compare prescription coverage options in your area, then verify your medicines, pharmacies and total annual costs. This form does not apply for Extra Help."
+    },
+    "/medicare-part-d/mississippi/": {
+      "variant": "part-d",
+      "description": "Compare prescription coverage options in your area, then verify your medicines, pharmacies and total annual costs. This form does not apply for Extra Help."
+    },
+    "/medicare-part-d/montana/": {
+      "variant": "part-d",
+      "description": "Compare prescription coverage options in your area, then verify your medicines, pharmacies and total annual costs. This form does not apply for Extra Help."
+    },
+    "/medicare-part-d/nebraska/": {
+      "variant": "part-d",
+      "description": "Compare prescription coverage options in your area, then verify your medicines, pharmacies and total annual costs. This form does not apply for Extra Help."
+    },
+    "/medicare-part-d/south-dakota/": {
       "variant": "part-d",
       "description": "Compare prescription coverage options in your area, then verify your medicines, pharmacies and total annual costs. This form does not apply for Extra Help."
     }

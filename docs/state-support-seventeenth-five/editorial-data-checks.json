@@ -1,0 +1,246 @@
+{
+  "ok": true,
+  "checked": "2026-12-07",
+  "totalStatePlanEntries": 47,
+  "sharedRegion": "Montana, Nebraska and South Dakota share nine regional plans. Counts are state-plan entries; 47 entries represent 29 distinct plan IDs.",
+  "results": [
+    {
+      "state": "arkansas",
+      "count": 11,
+      "comparisons": [
+        {
+          "id": "S4802-073",
+          "matched": true
+        },
+        {
+          "id": "S4802-153",
+          "matched": true
+        },
+        {
+          "id": "S5601-038",
+          "matched": true
+        },
+        {
+          "id": "S5715-039",
+          "matched": true
+        },
+        {
+          "id": "S5795-002",
+          "matched": true
+        },
+        {
+          "id": "S5795-003",
+          "matched": true
+        },
+        {
+          "id": "S5884-141",
+          "matched": true
+        },
+        {
+          "id": "S5884-165",
+          "matched": true
+        },
+        {
+          "id": "S5884-198",
+          "matched": true
+        },
+        {
+          "id": "S5921-364",
+          "matched": true
+        },
+        {
+          "id": "S5921-400",
+          "matched": true
+        }
+      ],
+      "annualPremiumDifference": "$168.00",
+      "humanaId": "198",
+      "carrierDocument": true,
+      "premiumArithmetic": true
+    },
+    {
+      "state": "mississippi",
+      "count": 9,
+      "comparisons": [
+        {
+          "id": "S4802-074",
+          "matched": true
+        },
+        {
+          "id": "S4802-154",
+          "matched": true
+        },
+        {
+          "id": "S5601-040",
+          "matched": true
+        },
+        {
+          "id": "S5715-040",
+          "matched": true
+        },
+        {
+          "id": "S5884-142",
+          "matched": true
+        },
+        {
+          "id": "S5884-166",
+          "matched": true
+        },
+        {
+          "id": "S5884-199",
+          "matched": true
+        },
+        {
+          "id": "S5921-365",
+          "matched": true
+        },
+        {
+          "id": "S5921-401",
+          "matched": true
+        }
+      ],
+      "annualPremiumDifference": "$655.20",
+      "humanaId": "199",
+      "carrierDocument": true,
+      "premiumArithmetic": true
+    },
+    {
+      "state": "montana",
+      "count": 9,
+      "comparisons": [
+        {
+          "id": "S4802-089",
+          "matched": true
+        },
+        {
+          "id": "S4802-158",
+          "matched": true
+        },
+        {
+          "id": "S5715-043",
+          "matched": true
+        },
+        {
+          "id": "S5743-001",
+          "matched": true
+        },
+        {
+          "id": "S5884-145",
+          "matched": true
+        },
+        {
+          "id": "S5884-171",
+          "matched": true
+        },
+        {
+          "id": "S5884-204",
+          "matched": true
+        },
+        {
+          "id": "S5921-370",
+          "matched": true
+        },
+        {
+          "id": "S5921-406",
+          "matched": true
+        }
+      ],
+      "annualPremiumDifference": "$336.00",
+      "humanaId": "204",
+      "carrierDocument": true,
+      "premiumArithmetic": true
+    },
+    {
+      "state": "nebraska",
+      "count": 9,
+      "comparisons": [
+        {
+          "id": "S4802-089",
+          "matched": true
+        },
+        {
+          "id": "S4802-158",
+          "matched": true
+        },
+        {
+          "id": "S5715-043",
+          "matched": true
+        },
+        {
+          "id": "S5743-001",
+          "matched": true
+        },
+        {
+          "id": "S5884-145",
+          "matched": true
+        },
+        {
+          "id": "S5884-171",
+          "matched": true
+        },
+        {
+          "id": "S5884-204",
+          "matched": true
+        },
+        {
+          "id": "S5921-370",
+          "matched": true
+        },
+        {
+          "id": "S5921-406",
+          "matched": true
+        }
+      ],
+      "annualPremiumDifference": "$336.00",
+      "humanaId": "204",
+      "carrierDocument": true,
+      "premiumArithmetic": true
+    },
+    {
+      "state": "south-dakota",
+      "count": 9,
+      "comparisons": [
+        {
+          "id": "S4802-089",
+          "matched": true
+        },
+        {
+          "id": "S4802-158",
+          "matched": true
+        },
+        {
+          "id": "S5715-043",
+          "matched": true
+        },
+        {
+          "id": "S5743-001",
+          "matched": true
+        },
+        {
+          "id": "S5884-145",
+          "matched": true
+        },
+        {
+          "id": "S5884-171",
+          "matched": true
+        },
+        {
+          "id": "S5884-204",
+          "matched": true
+        },
+        {
+          "id": "S5921-370",
+          "matched": true
+        },
+        {
+          "id": "S5921-406",
+          "matched": true
+        }
+      ],
+      "annualPremiumDifference": "$336.00",
+      "humanaId": "204",
+      "carrierDocument": true,
+      "premiumArithmetic": true
+    }
+  ]
+}

@@ -3,6 +3,11 @@
   "slug": "nebraska",
   "related": [
     {
+      "title": "Medicare Part D Plans in Nebraska: Compare 2027 Coverage",
+      "description": "Compare 2027 Nebraska Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
+      "href": "/medicare-part-d/nebraska/"
+    },
+    {
       "title": "Medicare Under 65 in Nebraska: Eligibility and Coverage",
       "description": "Compare Medicare before 65 in Nebraska, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
       "href": "/medicare-by-state/nebraska/medicare-under-65/"
@@ -285,6 +290,10 @@
       "level": 2,
       "text": "Compare Part D using your prescriptions",
       "id": "compare-part-d-using-your-prescriptions"
+    },
+    {
+      "type": "paragraph",
+      "content": "See our [Nebraska Part D comparison guide](/medicare-part-d/nebraska/) for 2027 plan IDs, carrier premiums, deductible differences and a prescription-and-pharmacy checklist."
     },
     {
       "type": "paragraph",
