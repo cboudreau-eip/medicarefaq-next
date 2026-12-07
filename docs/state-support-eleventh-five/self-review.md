@@ -25,3 +25,7 @@ Require successful build, rendered HTTP/meta/canonical/schema/FAQ/sitemap/link c
 Preview build: commit 4dea8e5971cd50bd07cf606f3393a5054db94239 reached READY as dpl_3nxpnMtK1L63fXCpG24YNQsFnvSo. Application files have not changed since that build.
 
 Local checks passed for all five pages, all three reciprocal-link destinations per state, metadata/canonical/schema/FAQ parity, anchors and sitemap. CTAs follow the coverage introduction at about 11 percent of article length. All five browser dialogs open and close without lead submission; 390-pixel layouts have no horizontal page overflow and tables are keyboard-scrollable. Desktop/mobile screenshots reviewed. Local development-only notices are not production page content.
+
+## Live verification completed
+
+Production commit 65f2027ec17be7f8eaeec96b2b8ea70e2de9e2d4 reached READY as deployment dpl_43Uf531ukHDBPqMZFheLC5kWseNa. All five live routes returned HTTP 200 and passed metadata, canonical, schema/FAQ, CTA position, sitemap, and internal/reciprocal-link checks. All live CTA dialogs open and close; mobile layouts have no page overflow, tables are accessible, and shared branding/footer are present. No lead was submitted. Updated inventory records 55 supporting pages across eleven batches.
