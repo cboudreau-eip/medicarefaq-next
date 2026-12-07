@@ -1,0 +1,456 @@
+{
+  "checked": "2026-12-07T16:35:28.305Z",
+  "maps": [
+    {
+      "url": "https://www.medicarefaq.com/sitemap.xml",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/pages/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/plans/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/faqs/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/blog/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/enrollment/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/original-medicare/",
+      "status": 200
+    }
+  ],
+  "total": 831,
+  "pages": [
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/alabama/help-paying-medicare-costs/",
+      "status": 200,
+      "title": "Help Paying Medicare Costs in Alabama | MedicareFAQ",
+      "headings": [
+        "In this Alabama guide",
+        "At a glance",
+        "Start with the Medicare cost you need help paying",
+        "Explore Your Medicare Coverage Options",
+        "What Medicare Savings Programs can pay",
+        "Alabama eligibility and state-specific rules",
+        "How to apply in Alabama",
+        "Approval dates and the Part B deduction",
+        "Extra Help, pharmacy costs and QMB billing",
+        "Compare plans and carriers after checking assistance",
+        "What differs nationally, by state and locally",
+        "After applying: notices, renewals and unresolved bills",
+        "Sources and review date",
+        "Frequently asked questions",
+        "Do savings automatically disqualify me from an Alabama MSP?",
+        "Does Alabama QMB start as soon as I apply?",
+        "Why is Part B still deducted after approval?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/south-carolina/help-paying-medicare-costs/",
+      "status": 200,
+      "title": "Help Paying Medicare Costs in South Carolina | MedicareFAQ",
+      "headings": [
+        "In this South Carolina guide",
+        "At a glance",
+        "Start with the Medicare cost you need help paying",
+        "Explore Your Medicare Coverage Options",
+        "What Medicare Savings Programs can pay",
+        "South Carolina eligibility and state-specific rules",
+        "How to apply in South Carolina",
+        "Keep application documents and annual reviews connected",
+        "Extra Help, pharmacy costs and QMB billing",
+        "Compare plans and carriers after checking assistance",
+        "What differs nationally, by state and locally",
+        "After applying: notices, renewals and unresolved bills",
+        "Sources and review date",
+        "Frequently asked questions",
+        "Is I-CARE the agency that approves MSP benefits?",
+        "Can South Carolina ask for additional forms after I apply?",
+        "Does an MSP replace my Medicare insurance plan?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/massachusetts/help-paying-medicare-costs/",
+      "status": 200,
+      "title": "Help Paying Medicare Costs in Massachusetts | MedicareFAQ",
+      "headings": [
+        "In this Massachusetts guide",
+        "At a glance",
+        "Start with the Medicare cost you need help paying",
+        "Explore Your Medicare Coverage Options",
+        "What Medicare Savings Programs can pay",
+        "Massachusetts eligibility and state-specific rules",
+        "How to apply in Massachusetts",
+        "Prescription Advantage: existing members and new applicants",
+        "Extra Help, pharmacy costs and QMB billing",
+        "Compare plans and carriers after checking assistance",
+        "What differs nationally, by state and locally",
+        "After applying: notices, renewals and unresolved bills",
+        "Sources and review date",
+        "Frequently asked questions",
+        "Does Massachusetts count my savings for MSP eligibility?",
+        "Can I apply for Prescription Advantage now?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/connecticut/help-paying-medicare-costs/",
+      "status": 200,
+      "title": "Help Paying Medicare Costs in Connecticut | MedicareFAQ",
+      "headings": [
+        "In this Connecticut guide",
+        "At a glance",
+        "Start with the Medicare cost you need help paying",
+        "Explore Your Medicare Coverage Options",
+        "What Medicare Savings Programs can pay",
+        "Connecticut eligibility and state-specific rules",
+        "How to apply in Connecticut",
+        "Benefit start dates and the January 2027 change",
+        "Extra Help, pharmacy costs and QMB billing",
+        "Compare plans and carriers after checking assistance",
+        "What differs nationally, by state and locally",
+        "After applying: notices, renewals and unresolved bills",
+        "Sources and review date",
+        "Frequently asked questions",
+        "Does Connecticut check my bank balance for MSP eligibility?",
+        "Are SLMB and ALMB the same as QMB?",
+        "Will a 2027 Connecticut application have three months of retroactive MSP help?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/wisconsin/help-paying-medicare-costs/",
+      "status": 200,
+      "title": "Help Paying Medicare Costs in Wisconsin | MedicareFAQ",
+      "headings": [
+        "In this Wisconsin guide",
+        "At a glance",
+        "Start with the Medicare cost you need help paying",
+        "Explore Your Medicare Coverage Options",
+        "What Medicare Savings Programs can pay",
+        "Wisconsin eligibility and state-specific rules",
+        "How to apply in Wisconsin",
+        "Compare SeniorCare with Part D before changing coverage",
+        "Extra Help, pharmacy costs and QMB billing",
+        "Compare plans and carriers after checking assistance",
+        "What differs nationally, by state and locally",
+        "After applying: notices, renewals and unresolved bills",
+        "Sources and review date",
+        "Frequently asked questions",
+        "Is Wisconsin SeniorCare the same as a Medicare Savings Program?",
+        "Can I have SeniorCare and Part D together?",
+        "Does the $30 SeniorCare fee cover all my prescriptions?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/south-carolina/",
+      "status": 200,
+      "title": "Medicare in South Carolina: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this South Carolina guide",
+        "South Carolina at a glance",
+        "How Medicare coverage fits together in South Carolina",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "South Carolina Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in South Carolina by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in South Carolina",
+        "Enrollment and changing coverage",
+        "Local Medicare help in South Carolina",
+        "Frequently asked questions",
+        "Is SCHIP the same as a BlueCross BlueShield Medigap policy?",
+        "What should I compare if I am under 65 on Medicare in South Carolina?",
+        "Sources and review notes",
+        "Explore more South Carolina guides",
+        "Help Paying Medicare Costs in South Carolina",
+        "South Carolina Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/massachusetts/",
+      "status": 200,
+      "title": "Medicare in Massachusetts: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Massachusetts guide",
+        "Massachusetts at a glance",
+        "How Medicare coverage fits together in Massachusetts",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Massachusetts Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Massachusetts by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Massachusetts",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Massachusetts",
+        "Frequently asked questions",
+        "Should I compare Plan G and Plan N when shopping in Massachusetts?",
+        "Can I newly enroll in Prescription Advantage now?",
+        "Sources and review notes",
+        "Explore more Massachusetts guides",
+        "Help Paying Medicare Costs in Massachusetts",
+        "Massachusetts Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/wisconsin/",
+      "status": 200,
+      "title": "Medicare in Wisconsin: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Wisconsin guide",
+        "Wisconsin at a glance",
+        "How Medicare coverage fits together in Wisconsin",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Wisconsin Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Wisconsin by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Wisconsin",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Wisconsin",
+        "Frequently asked questions",
+        "Is Wisconsin’s Basic Plan plus a Part A deductible rider identical to Plan G?",
+        "Can I get protected Medigap enrollment before 65 in Wisconsin?",
+        "Sources and review notes",
+        "Explore more Wisconsin guides",
+        "Help Paying Medicare Costs in Wisconsin",
+        "Wisconsin Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/alabama/",
+      "status": 200,
+      "title": "Medicare in Alabama: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Alabama guide",
+        "Alabama at a glance",
+        "How Medicare coverage fits together in Alabama",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Alabama Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Alabama by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Alabama",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Alabama",
+        "Frequently asked questions",
+        "Does Medicare disability before 65 guarantee Medigap in Alabama?",
+        "How can I compare care in two Alabama counties?",
+        "Sources and review notes",
+        "Explore more Alabama guides",
+        "Help Paying Medicare Costs in Alabama",
+        "Alabama Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/connecticut/",
+      "status": 200,
+      "title": "Medicare in Connecticut: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Connecticut guide",
+        "Connecticut at a glance",
+        "How Medicare coverage fits together in Connecticut",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Connecticut Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Connecticut by local service area",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Connecticut",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Connecticut",
+        "Frequently asked questions",
+        "Does Connecticut’s year-round Medigap access mean I can leave Medicare Advantage at any time?",
+        "Are Connecticut community-rated Medigap premiums fixed forever?",
+        "Sources and review notes",
+        "Explore more Connecticut guides",
+        "Help Paying Medicare Costs in Connecticut",
+        "Connecticut Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/alabama/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Alabama 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in Alabama",
+        "Mutual of Omaha",
+        "USAA",
+        "State Farm",
+        "AARP / UnitedHealthcare",
+        "MedMutual Protect (Medical Mutual of Ohio)",
+        "Medicare Supplement Prices in Alabama",
+        "Plan G vs. Plan N in Alabama",
+        "Alabama Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Alabama ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/connecticut/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Connecticut 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in Connecticut",
+        "First Health Life and Health Insurance",
+        "Transamerica Life Insurance",
+        "United American Insurance",
+        "AARP / UnitedHealthcare",
+        "Omaha Insurance Company",
+        "Connecticut Medigap Rates: Official DOI Rate Chart",
+        "Standard Plan G vs. High-Deductible Plan G in Connecticut",
+        "Connecticut Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Compare Connecticut Medigap Rates and Switch Any Time"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/massachusetts/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Massachusetts 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in Massachusetts",
+        "Blue Cross Blue Shield of Massachusetts",
+        "Harvard Pilgrim Health Care",
+        "AARP / UnitedHealthcare",
+        "Humana",
+        "Health New England",
+        "Medicare Supplement Prices in Massachusetts",
+        "Core Plan vs. Supplement 1A in Massachusetts",
+        "Massachusetts Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Massachusetts ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/south-carolina/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in South Carolina 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Best Medicare Supplement Companies in South Carolina",
+        "Farm Bureau Insurance",
+        "Transamerica",
+        "Mutual of Omaha",
+        "USAA",
+        "Nassau",
+        "South Carolina Medigap Premium Comparison",
+        "Plan G vs. Plan N in South Carolina",
+        "South Carolina Medigap Rules and Regulations",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your South Carolina ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/wisconsin/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Wisconsin 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in Wisconsin",
+        "Wisconsin Physicians Service (WPS)",
+        "AARP / UnitedHealthcare",
+        "Physicians Mutual",
+        "Anthem Blue Cross Blue Shield",
+        "Wellabe",
+        "Medicare Supplement Prices in Wisconsin",
+        "Wisconsin Basic Plan and Optional Benefits",
+        "Wisconsin Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Wisconsin ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/massachusetts-medigap-plans/",
+      "status": 200,
+      "title": "Massachusetts Medigap Plans 2026: Medicare Supplement in MA | MedicareFAQ",
+      "headings": [
+        "Medigap in Massachusetts",
+        "Massachusetts Medigap Rules",
+        "Top Carriers in Massachusetts",
+        "Explore Medigap Plans in Nearby States",
+        "Compare Massachusetts Medigap Rates"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/wisconsin-medigap-plans/",
+      "status": 200,
+      "title": "Wisconsin Medigap Plans 2026: Medicare Supplement in WI | MedicareFAQ",
+      "headings": [
+        "Medigap in Wisconsin",
+        "Wisconsin Medigap Rules",
+        "Top Carriers in Wisconsin",
+        "Explore Medigap Plans in Nearby States",
+        "Compare Wisconsin Medigap Rates"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/connecticut-medigap-plans/",
+      "status": 200,
+      "title": "Connecticut Medigap Plans 2026: Medicare Supplement in CT | MedicareFAQ",
+      "headings": [
+        "Medigap in Connecticut",
+        "Connecticut Medigap Rules",
+        "Top Carriers in Connecticut",
+        "Most Popular Plans in Connecticut",
+        "Explore Medigap Plans in Nearby States",
+        "Compare Connecticut Medigap Rates"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/alabama-medigap-plans/",
+      "status": 200,
+      "title": "Alabama Medigap Plans 2026: Best Medicare Supplement Plans in AL | MedicareFAQ",
+      "headings": [
+        "Medigap in Alabama",
+        "Alabama Medigap Rules",
+        "Top Carriers in Alabama",
+        "Most Popular Plans in Alabama",
+        "Explore Medigap Plans in Nearby States",
+        "Compare Alabama Medigap Rates"
+      ]
+    }
+  ],
+  "proposedAbsent": true
+}

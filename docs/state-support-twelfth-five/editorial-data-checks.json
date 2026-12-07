@@ -1,0 +1,241 @@
+{
+  "ok": true,
+  "checked": "2026-12-07",
+  "totalStatePlanEntries": 47,
+  "sharedRegion": "Connecticut and Massachusetts have the same ten regional plan IDs; counts are per state, not 47 unique regional plans.",
+  "results": [
+    {
+      "state": "massachusetts",
+      "count": 10,
+      "comparisons": [
+        {
+          "id": "S2893-001",
+          "matched": true
+        },
+        {
+          "id": "S2893-003",
+          "matched": true
+        },
+        {
+          "id": "S4802-076",
+          "matched": true
+        },
+        {
+          "id": "S4802-137",
+          "matched": true
+        },
+        {
+          "id": "S5715-023",
+          "matched": true
+        },
+        {
+          "id": "S5884-102",
+          "matched": true
+        },
+        {
+          "id": "S5884-149",
+          "matched": true
+        },
+        {
+          "id": "S5884-182",
+          "matched": true
+        },
+        {
+          "id": "S5921-348",
+          "matched": true
+        },
+        {
+          "id": "S5921-385",
+          "matched": true
+        }
+      ],
+      "annualDifference": "1128.00",
+      "arithmetic": true,
+      "carrierDocumentChecked": true
+    },
+    {
+      "state": "wisconsin",
+      "count": 8,
+      "comparisons": [
+        {
+          "id": "S4802-097",
+          "matched": true
+        },
+        {
+          "id": "S4802-132",
+          "matched": true
+        },
+        {
+          "id": "S5715-037",
+          "matched": true
+        },
+        {
+          "id": "S5884-139",
+          "matched": true
+        },
+        {
+          "id": "S5884-162",
+          "matched": true
+        },
+        {
+          "id": "S5884-195",
+          "matched": true
+        },
+        {
+          "id": "S5921-361",
+          "matched": true
+        },
+        {
+          "id": "S5921-397",
+          "matched": true
+        }
+      ],
+      "annualDifference": "204.00",
+      "arithmetic": true,
+      "carrierDocumentChecked": true
+    },
+    {
+      "state": "connecticut",
+      "count": 10,
+      "comparisons": [
+        {
+          "id": "S2893-001",
+          "matched": true
+        },
+        {
+          "id": "S2893-003",
+          "matched": true
+        },
+        {
+          "id": "S4802-076",
+          "matched": true
+        },
+        {
+          "id": "S4802-137",
+          "matched": true
+        },
+        {
+          "id": "S5715-023",
+          "matched": true
+        },
+        {
+          "id": "S5884-102",
+          "matched": true
+        },
+        {
+          "id": "S5884-149",
+          "matched": true
+        },
+        {
+          "id": "S5884-182",
+          "matched": true
+        },
+        {
+          "id": "S5921-348",
+          "matched": true
+        },
+        {
+          "id": "S5921-385",
+          "matched": true
+        }
+      ],
+      "annualDifference": "1128.00",
+      "arithmetic": true,
+      "carrierDocumentChecked": true
+    },
+    {
+      "state": "south-carolina",
+      "count": 8,
+      "comparisons": [
+        {
+          "id": "S4802-070",
+          "matched": true
+        },
+        {
+          "id": "S4802-144",
+          "matched": true
+        },
+        {
+          "id": "S5715-030",
+          "matched": true
+        },
+        {
+          "id": "S5884-134",
+          "matched": true
+        },
+        {
+          "id": "S5884-155",
+          "matched": true
+        },
+        {
+          "id": "S5884-188",
+          "matched": true
+        },
+        {
+          "id": "S5921-354",
+          "matched": true
+        },
+        {
+          "id": "S5921-391",
+          "matched": true
+        }
+      ],
+      "annualDifference": "955.20",
+      "arithmetic": true,
+      "carrierDocumentChecked": true
+    },
+    {
+      "state": "alabama",
+      "count": 11,
+      "comparisons": [
+        {
+          "id": "S1030-001",
+          "matched": true
+        },
+        {
+          "id": "S1030-006",
+          "matched": true
+        },
+        {
+          "id": "S4802-071",
+          "matched": true
+        },
+        {
+          "id": "S4802-147",
+          "matched": true
+        },
+        {
+          "id": "S5601-024",
+          "matched": true
+        },
+        {
+          "id": "S5715-033",
+          "matched": true
+        },
+        {
+          "id": "S5884-106",
+          "matched": true
+        },
+        {
+          "id": "S5884-158",
+          "matched": true
+        },
+        {
+          "id": "S5884-191",
+          "matched": true
+        },
+        {
+          "id": "S5921-357",
+          "matched": true
+        },
+        {
+          "id": "S5921-393",
+          "matched": true
+        }
+      ],
+      "annualDifference": "656.40",
+      "arithmetic": true,
+      "carrierDocumentChecked": true
+    }
+  ]
+}

@@ -57,6 +57,7 @@ export default function ConnecticutPage() {
       />
       <PageContent />
     <p className="container my-6">Need assistance with premiums or medical bills? Read <a className="text-[#0066cc] underline" href="/medicare-by-state/connecticut/help-paying-medicare-costs/">help paying Medicare costs in Connecticut</a> for state programs and application steps.</p>
+    <p className="container my-6">Medigap does not include prescription drug coverage. Compare <a className="text-[#0066cc] underline" href="/medicare-part-d/connecticut/">Connecticut Part D plans and carriers</a> separately using your prescriptions and pharmacies.</p>
     <StateHubBacklink slug="connecticut" name="Connecticut" />
     </SiteLayout>
   );

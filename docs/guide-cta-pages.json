@@ -381,7 +381,12 @@
     "https://www.medicarefaq.com/medicare-part-d/new-york/",
     "https://www.medicarefaq.com/medicare-part-d/texas/",
     "https://www.medicarefaq.com/medicare-part-d/pennsylvania/",
-    "https://www.medicarefaq.com/medicare-part-d/new-jersey/"
+    "https://www.medicarefaq.com/medicare-part-d/new-jersey/",
+    "https://www.medicarefaq.com/medicare-part-d/massachusetts/",
+    "https://www.medicarefaq.com/medicare-part-d/wisconsin/",
+    "https://www.medicarefaq.com/medicare-part-d/connecticut/",
+    "https://www.medicarefaq.com/medicare-part-d/south-carolina/",
+    "https://www.medicarefaq.com/medicare-part-d/alabama/"
   ],
   "automatic": {
     "/blog/medicare-acos-to-waive-part-b-copays-key-changes-in-2027/": {
@@ -1285,6 +1290,26 @@
       "description": "Compare prescription coverage options in your area, then verify your medicines, pharmacies and total annual costs. This form does not apply for Extra Help."
     },
     "/medicare-part-d/new-jersey/": {
+      "variant": "part-d",
+      "description": "Compare prescription coverage options in your area, then verify your medicines, pharmacies and total annual costs. This form does not apply for Extra Help."
+    },
+    "/medicare-part-d/massachusetts/": {
+      "variant": "part-d",
+      "description": "Compare prescription coverage options in your area, then verify your medicines, pharmacies and total annual costs. This form does not apply for Extra Help."
+    },
+    "/medicare-part-d/wisconsin/": {
+      "variant": "part-d",
+      "description": "Compare prescription coverage options in your area, then verify your medicines, pharmacies and total annual costs. This form does not apply for Extra Help."
+    },
+    "/medicare-part-d/connecticut/": {
+      "variant": "part-d",
+      "description": "Compare prescription coverage options in your area, then verify your medicines, pharmacies and total annual costs. This form does not apply for Extra Help."
+    },
+    "/medicare-part-d/south-carolina/": {
+      "variant": "part-d",
+      "description": "Compare prescription coverage options in your area, then verify your medicines, pharmacies and total annual costs. This form does not apply for Extra Help."
+    },
+    "/medicare-part-d/alabama/": {
       "variant": "part-d",
       "description": "Compare prescription coverage options in your area, then verify your medicines, pharmacies and total annual costs. This form does not apply for Extra Help."
     }
