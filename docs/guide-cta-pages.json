@@ -376,7 +376,12 @@
     "https://www.medicarefaq.com/medicare-part-d/utah/",
     "https://www.medicarefaq.com/medicare-by-state/alaska/medicare-under-65/",
     "https://www.medicarefaq.com/medicare-by-state/virginia/medicare-under-65/",
-    "https://www.medicarefaq.com/medicare-by-state/hawaii/changing-medicare-coverage/"
+    "https://www.medicarefaq.com/medicare-by-state/hawaii/changing-medicare-coverage/",
+    "https://www.medicarefaq.com/medicare-part-d/california/",
+    "https://www.medicarefaq.com/medicare-part-d/new-york/",
+    "https://www.medicarefaq.com/medicare-part-d/texas/",
+    "https://www.medicarefaq.com/medicare-part-d/pennsylvania/",
+    "https://www.medicarefaq.com/medicare-part-d/new-jersey/"
   ],
   "automatic": {
     "/blog/medicare-acos-to-waive-part-b-copays-key-changes-in-2027/": {
@@ -1262,6 +1267,26 @@
     "/medicare-by-state/hawaii/changing-medicare-coverage/": {
       "variant": "medicare",
       "description": "Considering a Medicare coverage change? Compare options and confirm your enrollment rights, doctors and prescriptions. This form does not cancel or change your current coverage."
+    },
+    "/medicare-part-d/california/": {
+      "variant": "part-d",
+      "description": "Compare prescription coverage options in your area, then verify your medicines, pharmacies and total annual costs. This form does not apply for Extra Help."
+    },
+    "/medicare-part-d/new-york/": {
+      "variant": "part-d",
+      "description": "Compare prescription coverage options in your area, then verify your medicines, pharmacies and total annual costs. This form does not apply for Extra Help."
+    },
+    "/medicare-part-d/texas/": {
+      "variant": "part-d",
+      "description": "Compare prescription coverage options in your area, then verify your medicines, pharmacies and total annual costs. This form does not apply for Extra Help."
+    },
+    "/medicare-part-d/pennsylvania/": {
+      "variant": "part-d",
+      "description": "Compare prescription coverage options in your area, then verify your medicines, pharmacies and total annual costs. This form does not apply for Extra Help."
+    },
+    "/medicare-part-d/new-jersey/": {
+      "variant": "part-d",
+      "description": "Compare prescription coverage options in your area, then verify your medicines, pharmacies and total annual costs. This form does not apply for Extra Help."
     }
   }
 }

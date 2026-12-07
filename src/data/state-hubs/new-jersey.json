@@ -3,6 +3,11 @@
   "slug": "new-jersey",
   "related": [
     {
+      "title": "Medicare Part D Plans in New Jersey: Compare 2027 Coverage",
+      "description": "Compare 2027 New Jersey Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
+      "href": "/medicare-part-d/new-jersey/"
+    },
+    {
       "title": "Help Paying Medicare Costs in New Jersey",
       "description": "Compare Medicare premium and prescription assistance in New Jersey, review state programs and find official applications and free counseling.",
       "href": "/medicare-by-state/new-jersey/help-paying-medicare-costs/"
@@ -281,6 +286,10 @@
       "level": 2,
       "text": "Compare Part D using your prescriptions",
       "id": "compare-part-d-using-your-prescriptions"
+    },
+    {
+      "type": "paragraph",
+      "content": "See our [New Jersey Part D comparison guide](/medicare-part-d/new-jersey/) for 2027 plan IDs, carrier premiums, deductible differences and a prescription-and-pharmacy checklist."
     },
     {
       "type": "paragraph",

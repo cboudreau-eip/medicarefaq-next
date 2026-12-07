@@ -1,0 +1,244 @@
+{
+  "ok": true,
+  "checked": "2026-12-07",
+  "totalPlans": 48,
+  "results": [
+    {
+      "state": "california",
+      "count": 10,
+      "comparisons": [
+        {
+          "id": "S2468-003",
+          "matched": true
+        },
+        {
+          "id": "S2468-004",
+          "matched": true
+        },
+        {
+          "id": "S4802-094",
+          "matched": true
+        },
+        {
+          "id": "S4802-163",
+          "matched": true
+        },
+        {
+          "id": "S5715-049",
+          "matched": true
+        },
+        {
+          "id": "S5884-114",
+          "matched": true
+        },
+        {
+          "id": "S5884-178",
+          "matched": true
+        },
+        {
+          "id": "S5884-211",
+          "matched": true
+        },
+        {
+          "id": "S5921-376",
+          "matched": true
+        },
+        {
+          "id": "S5921-413",
+          "matched": true
+        }
+      ],
+      "annualDifference": "1500.00",
+      "arithmetic": true,
+      "carrierDocumentChecked": true
+    },
+    {
+      "state": "new-york",
+      "count": 9,
+      "comparisons": [
+        {
+          "id": "S4802-077",
+          "matched": true
+        },
+        {
+          "id": "S4802-138",
+          "matched": true
+        },
+        {
+          "id": "S5601-006",
+          "matched": true
+        },
+        {
+          "id": "S5715-024",
+          "matched": true
+        },
+        {
+          "id": "S5884-216",
+          "matched": true
+        },
+        {
+          "id": "S5884-217",
+          "matched": true
+        },
+        {
+          "id": "S5884-218",
+          "matched": true
+        },
+        {
+          "id": "S5921-379",
+          "matched": true
+        },
+        {
+          "id": "S5921-382",
+          "matched": true
+        }
+      ],
+      "annualDifference": "1678.80",
+      "arithmetic": true,
+      "carrierDocumentChecked": true
+    },
+    {
+      "state": "texas",
+      "count": 10,
+      "comparisons": [
+        {
+          "id": "S4802-013",
+          "matched": true
+        },
+        {
+          "id": "S4802-155",
+          "matched": true
+        },
+        {
+          "id": "S5601-044",
+          "matched": true
+        },
+        {
+          "id": "S5715-005",
+          "matched": true
+        },
+        {
+          "id": "S5715-014",
+          "matched": true
+        },
+        {
+          "id": "S5884-143",
+          "matched": true
+        },
+        {
+          "id": "S5884-168",
+          "matched": true
+        },
+        {
+          "id": "S5884-201",
+          "matched": true
+        },
+        {
+          "id": "S5921-367",
+          "matched": true
+        },
+        {
+          "id": "S5921-403",
+          "matched": true
+        }
+      ],
+      "annualDifference": "334.80",
+      "arithmetic": true,
+      "carrierDocumentChecked": true
+    },
+    {
+      "state": "pennsylvania",
+      "count": 8,
+      "comparisons": [
+        {
+          "id": "S4802-080",
+          "matched": true
+        },
+        {
+          "id": "S4802-141",
+          "matched": true
+        },
+        {
+          "id": "S5715-027",
+          "matched": true
+        },
+        {
+          "id": "S5884-104",
+          "matched": true
+        },
+        {
+          "id": "S5884-152",
+          "matched": true
+        },
+        {
+          "id": "S5884-185",
+          "matched": true
+        },
+        {
+          "id": "S5921-351",
+          "matched": true
+        },
+        {
+          "id": "S5921-388",
+          "matched": true
+        }
+      ],
+      "annualDifference": "316.80",
+      "arithmetic": true,
+      "carrierDocumentChecked": true
+    },
+    {
+      "state": "new-jersey",
+      "count": 11,
+      "comparisons": [
+        {
+          "id": "S4802-078",
+          "matched": true
+        },
+        {
+          "id": "S4802-139",
+          "matched": true
+        },
+        {
+          "id": "S5601-008",
+          "matched": true
+        },
+        {
+          "id": "S5715-025",
+          "matched": true
+        },
+        {
+          "id": "S5884-131",
+          "matched": true
+        },
+        {
+          "id": "S5884-150",
+          "matched": true
+        },
+        {
+          "id": "S5884-183",
+          "matched": true
+        },
+        {
+          "id": "S5921-349",
+          "matched": true
+        },
+        {
+          "id": "S5921-386",
+          "matched": true
+        },
+        {
+          "id": "S5993-001",
+          "matched": true
+        },
+        {
+          "id": "S5993-003",
+          "matched": true
+        }
+      ],
+      "annualDifference": "720.00",
+      "arithmetic": true,
+      "carrierDocumentChecked": true
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "key": "california-part-d",
+    "path": "/medicare-part-d/california/",
+    "title": "Medicare Part D Plans in California: Compare 2027 Coverage",
+    "slug": "california"
+  },
+  {
+    "key": "new-york-part-d",
+    "path": "/medicare-part-d/new-york/",
+    "title": "Medicare Part D Plans in New York: Compare 2027 Coverage",
+    "slug": "new-york"
+  },
+  {
+    "key": "texas-part-d",
+    "path": "/medicare-part-d/texas/",
+    "title": "Medicare Part D Plans in Texas: Compare 2027 Coverage",
+    "slug": "texas"
+  },
+  {
+    "key": "pennsylvania-part-d",
+    "path": "/medicare-part-d/pennsylvania/",
+    "title": "Medicare Part D Plans in Pennsylvania: Compare 2027 Coverage",
+    "slug": "pennsylvania"
+  },
+  {
+    "key": "new-jersey-part-d",
+    "path": "/medicare-part-d/new-jersey/",
+    "title": "Medicare Part D Plans in New Jersey: Compare 2027 Coverage",
+    "slug": "new-jersey"
+  }
+]

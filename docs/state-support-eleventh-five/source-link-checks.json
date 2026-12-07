@@ -1,0 +1,214 @@
+{
+  "ok": false,
+  "checked": "2026-12-07T15:10:44.950Z",
+  "results": [
+    {
+      "url": "https://www.cms.gov/files/document/2027-announcement.pdf",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/files/document/2027-announcement.pdf"
+    },
+    {
+      "url": "https://www.cms.gov/medicare/coverage/prescription-drug-coverage",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/medicare/coverage/prescription-drug-coverage"
+    },
+    {
+      "url": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage"
+    },
+    {
+      "url": "https://www.cms.gov/files/zip/cy2027-landscape-202611.zip",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/files/zip/cy2027-landscape-202611.zip"
+    },
+    {
+      "url": "https://www.medicare.gov/prescription-payment-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/prescription-payment-plan"
+    },
+    {
+      "url": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884211000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884211000SB27pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/california/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/california/"
+    },
+    {
+      "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+      "status": 200,
+      "finalUrl": "https://www.ssa.gov/medicare/part-d-extra-help"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/california/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/california/"
+    },
+    {
+      "url": "https://www.medicare.gov/plan-compare/",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/plan-compare/"
+    },
+    {
+      "url": "https://www.aging.ca.gov/programs_and_services/Medicare_Counseling/",
+      "status": 200,
+      "finalUrl": "https://www.aging.ca.gov/programs_and_services/Medicare_Counseling/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/california/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/california/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/medicare-savings-programs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/medicare-savings-programs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/blog/california-birthday-rule/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/blog/california-birthday-rule/"
+    },
+    {
+      "url": "https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap",
+      "status": 403,
+      "finalUrl": "https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884218000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884218000SB27pdf"
+    },
+    {
+      "url": "https://www.health.ny.gov/health_care/epic/drug_coverage.htm",
+      "status": 403,
+      "finalUrl": "https://www.health.ny.gov/health_care/epic/drug_coverage.htm"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-york/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/new-york/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/new-york/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/new-york/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-york/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/new-york/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884201000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884201000SB27pdf"
+    },
+    {
+      "url": "https://www.tdi.texas.gov/consumer/hicap/medicarepartd.html",
+      "status": 200,
+      "finalUrl": "https://www.tdi.texas.gov/consumer/hicap/medicarepartd.html"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/texas/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/texas/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/texas/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/texas/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/texas/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/texas/medicare-under-65/"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884185000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884185000SB27pdf"
+    },
+    {
+      "url": "https://www.pa.gov/agencies/aging/aging-programs-and-services/pa-medi-medicare-counseling",
+      "status": 200,
+      "finalUrl": "https://www.pa.gov/agencies/aging/aging-programs-and-services/pa-medi-medicare-counseling"
+    },
+    {
+      "url": "https://www.pa.gov/agencies/aging/aging-programs-and-services/pace-program",
+      "status": 200,
+      "finalUrl": "https://www.pa.gov/agencies/aging/aging-programs-and-services/pace-program"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/pennsylvania/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/pennsylvania/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/pennsylvania/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/pennsylvania/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/pennsylvania/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/pennsylvania/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884183000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884183000SB27pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-jersey/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/new-jersey/"
+    },
+    {
+      "url": "https://www.nj.gov/humanservices/doas/services/l-p/paad/",
+      "status": 200,
+      "finalUrl": "https://www.nj.gov/humanservices/doas/services/l-p/paad/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/new-jersey/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/new-jersey/"
+    },
+    {
+      "url": "https://www.nj.gov/humanservices/doas/services/q-z/ship/",
+      "status": 200,
+      "finalUrl": "https://www.nj.gov/humanservices/doas/services/q-z/ship/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-jersey/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/new-jersey/help-paying-medicare-costs/"
+    }
+  ],
+  "reviewPassed": true,
+  "exceptions": [
+    {
+      "url": "https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap",
+      "status": 403,
+      "assessment": "Network security block, not a missing page. Full official text retrieved through web research on December 7, 2026 confirms 1-800-701-0501 and county routing. Independently corroborated by the SHIP national directory and official HIICAP brochure."
+    },
+    {
+      "url": "https://www.health.ny.gov/health_care/epic/drug_coverage.htm",
+      "status": 403,
+      "assessment": "Network security block. Official indexed page text retrieved through web research confirms Part D primary payer and billing Part D before EPIC. Canonical official citation retained; no unsupported eligibility thresholds or premium subsidies asserted."
+    }
+  ]
+}
