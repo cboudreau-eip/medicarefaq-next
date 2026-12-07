@@ -27,3 +27,5 @@ Require successful preview build and rendered title, description, canonical, sch
 Preview build READY: dpl_D5AuFjdo1jSL2y9pkBjW7iZXaGrJ, application commit 20355e128d5c8f696e2bb262d08c1f2485bfaa21. All 42 final source/internal links returned HTTP 200.
 
 Local HTTP and browser checks passed for all five pages. CTA dialogs open/close, no page overflow at 390px, accessible scrollable tables and correct logos/footer. CTA falls at 10.1–10.5% of article words, after the complete introduction. Representative desktop/mobile screenshots inspected.
+
+Production READY for commit 8e6a7a2449ffe8d08425c267a328f44cfa715ea1, deployment dpl_Cf7dYedLS5Sny9WDMsJD4cekAYU3. All five public pages passed HTTP, metadata, canonicals, schema/FAQ parity, sitemap, reciprocal links, CTA dialogs, mobile overflow and accessible-table checks. Production desktop/mobile screenshots inspected. No lead forms submitted. Inventory updated only after both production reports passed: 70 supporting pages across 14 batches.

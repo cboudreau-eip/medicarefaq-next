@@ -1,0 +1,211 @@
+{
+  "checked": "2026-12-07T17:39:30.653Z",
+  "base": "https://www.medicarefaq.com",
+  "ok": true,
+  "results": [
+    {
+      "key": "maryland-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/maryland/",
+      "words": 1697,
+      "ctaFraction": 0.101,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "virginia-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/virginia/",
+      "words": 1675,
+      "ctaFraction": 0.102,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "colorado-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/colorado/",
+      "words": 1635,
+      "ctaFraction": 0.105,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "nevada-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/nevada/",
+      "words": 1680,
+      "ctaFraction": 0.102,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "oklahoma-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/oklahoma/",
+      "words": 1664,
+      "ctaFraction": 0.103,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/medicare-by-state/maryland/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/maryland/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/maryland/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/virginia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/virginia/",
+      "status": 200
+    },
+    {
+      "path": "/blog/virginia-birthday-rule/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/virginia/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/colorado/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/colorado/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/colorado/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/nevada/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/nevada/",
+      "status": 200
+    },
+    {
+      "path": "/blog/nevada-birthday-rule/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/nevada/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/oklahoma/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/oklahoma/",
+      "status": 200
+    },
+    {
+      "path": "/blog/oklahoma-birthday-rule/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/oklahoma/medicare-under-65/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}
