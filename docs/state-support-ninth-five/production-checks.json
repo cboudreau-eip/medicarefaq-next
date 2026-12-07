@@ -1,0 +1,194 @@
+{
+  "checked": "2026-12-07T13:59:31.765Z",
+  "base": "https://www.medicarefaq.com",
+  "ok": true,
+  "results": [
+    {
+      "key": "delaware-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/delaware/",
+      "words": 1470,
+      "ctaFraction": 0.116,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "idaho-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/idaho/",
+      "words": 1452,
+      "ctaFraction": 0.118,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "kentucky-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/kentucky/",
+      "words": 1458,
+      "ctaFraction": 0.117,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "louisiana-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/louisiana/",
+      "words": 1462,
+      "ctaFraction": 0.117,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "oregon-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/oregon/",
+      "words": 1460,
+      "ctaFraction": 0.117,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/medicare-by-state/delaware/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/delaware/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/blog/delaware-birthday-rule/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/idaho/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/idaho/",
+      "status": 200
+    },
+    {
+      "path": "/blog/idaho-birthday-rule/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/kentucky/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/kentucky/",
+      "status": 200
+    },
+    {
+      "path": "/blog/kentucky-birthday-rule/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/louisiana/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/louisiana/",
+      "status": 200
+    },
+    {
+      "path": "/blog/louisiana-birthday-rule/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/oregon/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/oregon/",
+      "status": 200
+    },
+    {
+      "path": "/blog/oregon-birthday-rule/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}
