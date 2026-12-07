@@ -5,5 +5,5 @@
     "state": "READY",
     "commit": "558005a2a0b86fd0fde958d606e92cb921f78d6e"
   },
-  "production": null
+  "production": {"id":"dpl_HA9EuJweZ2tzcY396b6BbibRRcAA","url":"medicarefaq-next-9nx57dzty-elite-insurance-partners.vercel.app","state":"READY","commit":"be30fcca8a49fce3a5dd4e0dc38bb8a40e75413d"}
 }

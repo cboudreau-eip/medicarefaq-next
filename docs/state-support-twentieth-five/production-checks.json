@@ -1,0 +1,199 @@
+{
+  "checked": "2026-12-07T21:26:41.027Z",
+  "base": "https://www.medicarefaq.com",
+  "ok": true,
+  "results": [
+    {
+      "key": "arizona-cost-help",
+      "url": "https://www.medicarefaq.com/medicare-by-state/arizona/help-paying-medicare-costs/",
+      "words": 1484,
+      "ctaFraction": 0.15,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "colorado-cost-help",
+      "url": "https://www.medicarefaq.com/medicare-by-state/colorado/help-paying-medicare-costs/",
+      "words": 1500,
+      "ctaFraction": 0.151,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "maryland-cost-help",
+      "url": "https://www.medicarefaq.com/medicare-by-state/maryland/help-paying-medicare-costs/",
+      "words": 1492,
+      "ctaFraction": 0.141,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "delaware-cost-help",
+      "url": "https://www.medicarefaq.com/medicare-by-state/delaware/help-paying-medicare-costs/",
+      "words": 1494,
+      "ctaFraction": 0.156,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "vermont-cost-help",
+      "url": "https://www.medicarefaq.com/medicare-by-state/vermont/help-paying-medicare-costs/",
+      "words": 1565,
+      "ctaFraction": 0.146,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/medicare-by-state/arizona/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/arizona/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/arizona/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/colorado/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/colorado/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/colorado/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/maryland/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/maryland/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/maryland/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/delaware/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/delaware/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/delaware/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/vermont/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/vermont/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/vermont/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}
