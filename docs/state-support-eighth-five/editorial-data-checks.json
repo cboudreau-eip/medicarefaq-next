@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "rows": [
+    {
+      "key": "arizona-part-d",
+      "plans": 9,
+      "figuresMatchCMS": true,
+      "annualArithmetic": true,
+      "carrierDocument": "S5884_207",
+      "humanaText": "2027\nSummary of Benefits\nHumana Value Rx Plan (PDP) S5884-207\nState of Arizona\nOur service area includes the following state(s): Arizona.\nSBOSB032\nS5884_SB_PD_PDP_207000_2027_M\nS5884207000SB27 Summary of Benefits 1\n\n-- 1",
+      "uniqueScenario": "Illustrative Arizona check: a Phoenix resident who spends summer in Flagstaff should compare both pharmacy addresses in the same plan search. A plan sold statewide can still price those locations differently. For a rural home address, check refill delivery and a practical backup pharmacy before choosing a low premium. This is an illustrative planning scenario, not a claim that any named location or pharmacy has a particular network status."
+    },
+    {
+      "key": "georgia-part-d",
+      "plans": 9,
+      "figuresMatchCMS": true,
+      "annualArithmetic": true,
+      "carrierDocument": "S5884_189",
+      "humanaText": "2027\nSummary of Benefits\nHumana Value Rx Plan (PDP) S5884-189\nState of Georgia\nOur service area includes the following state(s): Georgia.\nSBOSB032\nS5884_SB_PD_PDP_189000_2027_M\nS5884189000SB27 Summary of Benefits 1\n\n-- 1",
+      "uniqueScenario": "Illustrative Georgia check: someone living outside Albany and using a specialist in Atlanta should enter the pharmacy near home and any pharmacy used after appointments. Compare the annual estimate at both locations, then consider travel and refill pickup. Do not assume an Atlanta preferred pharmacy is practical for every refill. This is an illustrative planning scenario, not a claim that any named location or pharmacy has a particular network status."
+    },
+    {
+      "key": "michigan-part-d",
+      "plans": 11,
+      "figuresMatchCMS": true,
+      "annualArithmetic": true,
+      "carrierDocument": "S5884_192",
+      "humanaText": "2027\nSummary of Benefits\nHumana Value Rx Plan (PDP) S5884-192\nState of Michigan\nOur service area includes the following state(s): Michigan.\nSBOSB032\nS5884_SB_PD_PDP_192000_2027_M\nS5884192000SB27 Summary of Benefits 1\n\n--",
+      "uniqueScenario": "Illustrative Michigan check: an Upper Peninsula resident who visits family in the Lower Peninsula should verify both refill locations and ask about mail delivery before winter travel. Compare the same drugs at each pharmacy rather than assuming the statewide plan has identical local pricing. This is an illustrative planning scenario, not a claim that any named location or pharmacy has a particular network status."
+    },
+    {
+      "key": "north-carolina-part-d",
+      "plans": 11,
+      "figuresMatchCMS": true,
+      "annualArithmetic": true,
+      "carrierDocument": "S5884_187",
+      "humanaText": "2027\nSummary of Benefits\nHumana Value Rx Plan (PDP) S5884-187\nState of North Carolina\nOur service area includes the following state(s): North Carolina.\nSBOSB032\nS5884_SB_PD_PDP_187000_2027_M\nS5884187000SB27 Summary of Be",
+      "uniqueScenario": "Illustrative North Carolina check: a western North Carolina resident who fills medicines at home and during visits to Raleigh should compare both pharmacy locations. Ask how to obtain an early refill or an emergency supply if travel disrupts the usual pickup. Do not assume an exception is automatic; confirm the plan’s rules. This is an illustrative planning scenario, not a claim that any named location or pharmacy has a particular network status."
+    },
+    {
+      "key": "ohio-part-d",
+      "plans": 9,
+      "figuresMatchCMS": true,
+      "annualArithmetic": true,
+      "carrierDocument": "S5884_193",
+      "humanaText": "2027\nSummary of Benefits\nHumana Value Rx Plan (PDP) S5884-193\nState of Ohio\nOur service area includes the following state(s): Ohio.\nSBOSB032\nS5884_SB_PD_PDP_193000_2027_M\nS5884193000SB27 Summary of Benefits 1\n\n-- 1 of 16",
+      "uniqueScenario": "Illustrative Ohio check: a Toledo resident using a pharmacy across the Michigan border should search with the Ohio home address and add that exact pharmacy to the cost comparison. Living near a border does not make a Michigan plan ID the right choice for an Ohio resident. For a permanent move, ask about service-area and enrollment consequences. This is an illustrative planning scenario, not a claim that any named location or pharmacy has a particular network status."
+    }
+  ]
+}
