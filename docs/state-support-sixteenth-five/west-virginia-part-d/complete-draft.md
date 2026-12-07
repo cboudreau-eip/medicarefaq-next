@@ -63,7 +63,7 @@ For free, independent Medicare counseling, contact [West Virginia SHIP](https://
 
 For Medicare premium help, review [Medicare Savings Programs](/faqs/medicare-savings-programs/). The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) can spread covered drug payments, but it is not a discount and does not replace assistance screening.
 
-West Virginia public retirees should review their existing PEIA benefits before shopping for a separate drug plan. The [2026 PEIA Medicare Retiree Benefit Guide](https://peia.wv.gov/media/38476/download?inline=) warns that a separate Part D enrollment disenrolls a member from its Humana plan and cancels that member’s PEIA health and prescription benefits. This is a warning from the dated 2026 guide, not a statement of every 2027 retiree benefit. Confirm your own current coverage with PEIA before acting. WV SHIP can help compare Medicare options; the statewide contact is 1-877-987-4463.
+West Virginia public retirees should review their existing PEIA benefits before shopping for a separate drug plan. [PEIA’s current Medicare coverage page](https://peia.wv.gov/benefits/medicare-advantage-and-prescription-drug-plan), which links its 2027 benefit documents, warns that separate Part D enrollment disenrolls members from PEIA medical and prescription benefits. The retail PDPs above are not an add-on to the PEIA/Humana retiree plan. Confirm your own coverage with PEIA before acting. WV SHIP can help compare Medicare options; the statewide contact is 1-877-987-4463.
 
 If you are also changing medical coverage, use our [West Virginia changing-coverage guide](/medicare-by-state/west-virginia/changing-medicare-coverage/) to coordinate enrollment windows and effective dates. Compare Part D separately using your actual prescriptions and pharmacies.
 
@@ -95,7 +95,7 @@ Reviewed December 7, 2026 for 2027 coverage. Plan figures come from the November
 - [Payment Plan](https://www.medicare.gov/prescription-payment-plan)
 - [Humana Value Rx West Virginia 2027 benefits](https://assets.humana.com/is/content/humana/S5884185000SB27pdf)
 - [West Virginia SHIP](https://www.shiphelp.org/ships/west-virginia/)
-- [PEIA 2026 Medicare retiree guide: separate Part D enrollment warning](https://peia.wv.gov/media/38476/download?inline=)
+- [PEIA Medicare Advantage and prescription coverage: 2027 resources](https://peia.wv.gov/benefits/medicare-advantage-and-prescription-drug-plan)
 
 ## Frequently asked questions
 

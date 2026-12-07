@@ -25,4 +25,4 @@ Sources:
 - [Payment Plan](https://www.medicare.gov/prescription-payment-plan)
 - [Humana Value Rx West Virginia 2027 benefits](https://assets.humana.com/is/content/humana/S5884185000SB27pdf)
 - [West Virginia SHIP](https://www.shiphelp.org/ships/west-virginia/)
-- [PEIA 2026 Medicare retiree guide: separate Part D enrollment warning](https://peia.wv.gov/media/38476/download?inline=)
+- [PEIA Medicare Advantage and prescription coverage: 2027 resources](https://peia.wv.gov/benefits/medicare-advantage-and-prescription-drug-plan)
