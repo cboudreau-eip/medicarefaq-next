@@ -1,0 +1,99 @@
+{
+  "ok": true,
+  "checked": "2026-12-07",
+  "results": [
+    {
+      "state": "tennessee",
+      "comparisons": [
+        {
+          "id": "S1030-001",
+          "matched": true
+        },
+        {
+          "id": "S1030-006",
+          "matched": true
+        },
+        {
+          "id": "S4802-071",
+          "matched": true
+        },
+        {
+          "id": "S4802-147",
+          "matched": true
+        },
+        {
+          "id": "S5601-024",
+          "matched": true
+        },
+        {
+          "id": "S5715-033",
+          "matched": true
+        },
+        {
+          "id": "S5884-106",
+          "matched": true
+        },
+        {
+          "id": "S5884-158",
+          "matched": true
+        },
+        {
+          "id": "S5884-191",
+          "matched": true
+        },
+        {
+          "id": "S5921-357",
+          "matched": true
+        },
+        {
+          "id": "S5921-393",
+          "matched": true
+        }
+      ]
+    },
+    {
+      "state": "utah",
+      "comparisons": [
+        {
+          "id": "S4802-021",
+          "matched": true
+        },
+        {
+          "id": "S4802-162",
+          "matched": true
+        },
+        {
+          "id": "S5715-048",
+          "matched": true
+        },
+        {
+          "id": "S5884-147",
+          "matched": true
+        },
+        {
+          "id": "S5884-177",
+          "matched": true
+        },
+        {
+          "id": "S5884-210",
+          "matched": true
+        },
+        {
+          "id": "S5921-375",
+          "matched": true
+        },
+        {
+          "id": "S5921-412",
+          "matched": true
+        }
+      ]
+    }
+  ],
+  "review": [
+    "Alaska 2026 state guide distinguished from 2027 quotes; CMS landscape contains nine Alaska PDP entries and no individual MA entries. Employer-only coverage is excluded.",
+    "Virginia ongoing six-month and 63-day rights separated from expired 2024 ESRD transition; age-65 premium ceiling checked against statute and Bureau FAQ.",
+    "Hawaii initial Part B protection, SELECT replacement and event-based rights separated from federal election periods; specific HMSA event linked rather than duplicated.",
+    "Tennessee SHIP link replaced with accessible CMS directory; Virginia counseling phone updated to 2027 Medicare handbook number.",
+    "Duplicated Hawaii takeaway replaced; no rankings, invented quotes or personalized recommendations."
+  ]
+}
