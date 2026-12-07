@@ -23,3 +23,7 @@ State/region, county/pharmacy and national differences are explicit. Cross-borde
 Approved Part D layout and Illinois shared styles retained, including MedicareFAQ header/footer and CTA after the full introduction. Reciprocal paragraphs added to five hubs, five Supplement guides and five under-65 guides. Static comparison confirms existing content and CTA hooks preserved. No global template, CMS/chat gate or tracking settings changed.
 
 Require successful preview build and rendered title, description, canonical, schema/FAQ, sitemap, anchor and reciprocal-link checks. Browser checks cover desktop/mobile, scrollable tables and CTA dialogs without submitting leads. Update inventory only after production HTTP and browser checks pass.
+
+Preview build READY: dpl_D5AuFjdo1jSL2y9pkBjW7iZXaGrJ, application commit 20355e128d5c8f696e2bb262d08c1f2485bfaa21. All 42 final source/internal links returned HTTP 200.
+
+Local HTTP and browser checks passed for all five pages. CTA dialogs open/close, no page overflow at 390px, accessible scrollable tables and correct logos/footer. CTA falls at 10.1–10.5% of article words, after the complete introduction. Representative desktop/mobile screenshots inspected.
