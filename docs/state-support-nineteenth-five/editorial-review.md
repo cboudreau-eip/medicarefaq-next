@@ -25,3 +25,5 @@ Require verified sources, preserved existing content, complete research briefs a
 Source repair: Tennessee renewal PDF was readable via the research tool but returned 403 in live checks. Public renewal links now point to the browser-verified TennCare FAQ, which includes renewal procedures. The PDF corroborated MSP renewal applicability during research.
 
 Prepublication: initial concurrent local checks timed out during compilation; server restarted and rendered checks run sequentially, then browser checks rerun. All five passed. Preview app aff82d6 reached READY. Maine desktop/mobile and Washington mobile screenshots visually reviewed. CTA after complete opening section and within first 30%; correct branding/footer and accessible tables verified.
+
+Production commit 302252b reached READY. All five public HTTP, metadata, canonical, schema/FAQ, CTA-placement, internal-link, reciprocal-link and sitemap checks passed. All five live desktop/mobile checks passed with correct branding/footer, accessible tables, no page overflow and working CTA dialogs. Oregon live mobile screenshot visually reviewed. Inventory updated to 95 supporting pages across 19 batches.
