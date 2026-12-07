@@ -351,11 +351,15 @@
     "https://www.medicarefaq.com/medicare-by-state/kansas/help-paying-medicare-costs/",
     "https://www.medicarefaq.com/medicare-by-state/north-dakota/help-paying-medicare-costs/",
     "https://www.medicarefaq.com/medicare-by-state/south-carolina/help-paying-medicare-costs/",
+<<<<<<< HEAD
     "https://www.medicarefaq.com/medicare-by-state/nebraska/medicare-under-65/",
     "https://www.medicarefaq.com/medicare-by-state/nevada/medicare-under-65/",
     "https://www.medicarefaq.com/medicare-by-state/new-hampshire/medicare-under-65/",
     "https://www.medicarefaq.com/medicare-by-state/oklahoma/medicare-under-65/",
     "https://www.medicarefaq.com/medicare-by-state/south-dakota/medicare-under-65/"
+=======
+    "https://www.medicarefaq.com/blog/what-to-do-when-medicare-hospice-caps-affect-your-care/"
+>>>>>>> origin/main
   ],
   "automatic": {
     "/blog/medicare-acos-to-waive-part-b-copays-key-changes-in-2027/": {
@@ -1138,6 +1142,7 @@
       "variant": "medicare",
       "description": "Reviewing Medicare coverage? Compare plan options after checking assistance. This form does not apply for Medicare Savings Programs, Medicaid, Extra Help or state prescription assistance."
     },
+<<<<<<< HEAD
     "/medicare-by-state/nebraska/medicare-under-65/": {
       "variant": "medicare",
       "description": "Compare Medicare coverage options before age 65. Check your doctors, prescriptions and supplement enrollment rights. This form does not apply for Medicare or disability benefits."
@@ -1157,6 +1162,11 @@
     "/medicare-by-state/south-dakota/medicare-under-65/": {
       "variant": "medicare",
       "description": "Compare Medicare coverage options before age 65. Check your doctors, prescriptions and supplement enrollment rights. This form does not apply for Medicare or disability benefits."
+=======
+    "/blog/what-to-do-when-medicare-hospice-caps-affect-your-care/": {
+      "variant": "medicare",
+      "description": "Exploring Medicare coverage options? Enter your ZIP code to compare plans in your area."
+>>>>>>> origin/main
     }
   }
 }
