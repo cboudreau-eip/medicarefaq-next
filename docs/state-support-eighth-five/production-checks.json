@@ -1,0 +1,178 @@
+{
+  "checked": "2026-12-07T13:17:30.859Z",
+  "base": "https://www.medicarefaq.com",
+  "ok": true,
+  "results": [
+    {
+      "key": "arizona-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/arizona/",
+      "words": 1383,
+      "ctaFraction": 0.124,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "georgia-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/georgia/",
+      "words": 1385,
+      "ctaFraction": 0.123,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "michigan-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/michigan/",
+      "words": 1428,
+      "ctaFraction": 0.12,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "north-carolina-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/north-carolina/",
+      "words": 1444,
+      "ctaFraction": 0.122,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "ohio-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/ohio/",
+      "words": 1394,
+      "ctaFraction": 0.123,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/medicare-by-state/arizona/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/arizona/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/georgia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/georgia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/michigan/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/michigan/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/michigan/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/north-carolina/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/north-carolina/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/ohio/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/ohio/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}
