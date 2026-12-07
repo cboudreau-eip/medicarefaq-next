@@ -26,7 +26,7 @@ function Section({ section, index }: { section: BlogSectionContent; index: numbe
     const items = section.items?.map((item, i) => <li key={i}>{inline(item)}</li>);
     return section.ordered ? <ol className="list-decimal pl-6 my-5">{items}</ol> : <ul>{items}</ul>;
   }
-  if (section.type === "table") return <div className={styles.tableWrap} role="region" aria-label={`Indiana assistance comparison table ${index}`} tabIndex={0}>
+  if (section.type === "table") return <div className={styles.tableWrap} role="region" aria-label={`Indiana Part D comparison table ${index}`} tabIndex={0}>
     <table><thead><tr>{section.headers?.map((header, i) => <th scope="col" key={i}>{inline(header)}</th>)}</tr></thead>
       <tbody>{section.rows?.map((row, i) => <tr key={i}>{row.map((cell, j) => j === 0
         ? <th scope="row" key={j}>{inline(cell)}</th> : <td key={j}>{inline(cell)}</td>)}</tr>)}</tbody>
