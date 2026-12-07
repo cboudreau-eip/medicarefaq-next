@@ -1,0 +1,199 @@
+{
+  "checked": "2026-12-07T20:19:37.734Z",
+  "base": "https://www.medicarefaq.com",
+  "ok": true,
+  "results": [
+    {
+      "key": "florida-cost-help",
+      "url": "https://www.medicarefaq.com/medicare-by-state/florida/help-paying-medicare-costs/",
+      "words": 1452,
+      "ctaFraction": 0.149,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "texas-cost-help",
+      "url": "https://www.medicarefaq.com/medicare-by-state/texas/help-paying-medicare-costs/",
+      "words": 1472,
+      "ctaFraction": 0.156,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "ohio-cost-help",
+      "url": "https://www.medicarefaq.com/medicare-by-state/ohio/help-paying-medicare-costs/",
+      "words": 1435,
+      "ctaFraction": 0.156,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "georgia-cost-help",
+      "url": "https://www.medicarefaq.com/medicare-by-state/georgia/help-paying-medicare-costs/",
+      "words": 1468,
+      "ctaFraction": 0.149,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "north-carolina-cost-help",
+      "url": "https://www.medicarefaq.com/medicare-by-state/north-carolina/help-paying-medicare-costs/",
+      "words": 1481,
+      "ctaFraction": 0.154,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/medicare-by-state/florida/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/florida/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/florida/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/texas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/texas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/texas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/ohio/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/ohio/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/ohio/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/georgia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/georgia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/georgia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/north-carolina/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/north-carolina/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/north-carolina/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}

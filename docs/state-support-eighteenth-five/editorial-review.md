@@ -24,3 +24,5 @@ Existing hub, Supplement and Part D content is preserved with one relevant recip
 Require successful source-link and preservation checks, local rendered SEO/link/CTA checks, desktop/mobile browser review, preview production build, current-main reconciliation and public verification before marking inventory complete.
 
 All five local rendered checks and desktop/mobile browser checks passed. CTA placement is after the complete opening section and within the first 30%. Preview app commit 94ac8b6 reached READY. Existing content preservation and 35 source/internal links passed. Representative Florida mobile/desktop and North Carolina desktop screenshots visually reviewed.
+
+Production commit 6c8b90c reached READY. All five live HTTP, metadata, canonical, schema/FAQ, CTA-placement, internal-link, reciprocal-link and sitemap checks passed. Live desktop/mobile browser checks passed for every page: correct branding/footer, accessible tables, no page overflow and working CTA open/close. Texas live mobile screenshot visually reviewed. Inventory updated to 90 supporting pages across 18 batches.
