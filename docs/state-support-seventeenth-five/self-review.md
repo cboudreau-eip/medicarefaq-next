@@ -11,3 +11,5 @@ Self-check improvements: Big Sky Rx linked FAQ retains older income/payment valu
 Approved Illinois layout, tracked Part D CTA after the coverage-introduction section, existing global branding/footer. Reciprocal links to hubs, Supplement and under-65 guides. Preservation check passed. No rankings or invented drug prices. Rendered, browser and production verification reports follow.
 
 All five prepublication rendered checks and desktop/mobile browser checks passed. CTA opens/closes, branding/footer, table accessibility and no page overflow verified. Preview app commit aa126d9 reached READY.
+
+Production commit 9271cee reached READY. All five live pages passed HTTP, metadata, canonical, schema/FAQ, internal-link, reciprocal-link and sitemap checks. All five live desktop/mobile checks passed with proper branding/footer, accessible tables, no page overflow and working CTA open/close. Inventory updated to 85 supporting pages across 17 batches.

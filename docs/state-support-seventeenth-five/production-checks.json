@@ -1,0 +1,199 @@
+{
+  "checked": "2026-12-07T19:52:18.575Z",
+  "base": "https://www.medicarefaq.com",
+  "ok": true,
+  "results": [
+    {
+      "key": "arkansas-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/arkansas/",
+      "words": 1620,
+      "ctaFraction": 0.106,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "mississippi-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/mississippi/",
+      "words": 1591,
+      "ctaFraction": 0.107,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "montana-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/montana/",
+      "words": 1631,
+      "ctaFraction": 0.105,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "nebraska-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/nebraska/",
+      "words": 1629,
+      "ctaFraction": 0.105,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "south-dakota-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/south-dakota/",
+      "words": 1655,
+      "ctaFraction": 0.106,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/medicare-by-state/arkansas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/arkansas/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/arkansas/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/mississippi/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/mississippi/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/mississippi/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/montana/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/montana/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/montana/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/nebraska/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/nebraska/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/nebraska/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/south-dakota/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/south-dakota/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/south-dakota/medicare-under-65/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}
