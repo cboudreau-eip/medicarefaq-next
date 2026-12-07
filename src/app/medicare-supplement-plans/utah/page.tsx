@@ -46,6 +46,7 @@ export default function UtahPageContentPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
       <PageContent />
+    <p className="container my-6">Medigap does not include prescription drug coverage. Compare <a className="text-[#0066cc] underline" href="/medicare-part-d/utah/">Utah Part D plans and carriers</a> separately using your prescriptions and pharmacies.</p>
     <StateHubBacklink slug="utah" name="Utah" />
     </SiteLayout>
   );

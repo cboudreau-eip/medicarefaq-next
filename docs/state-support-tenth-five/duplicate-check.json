@@ -1,0 +1,450 @@
+{
+  "checked": "2026-12-07T14:40:32.341Z",
+  "maps": [
+    {
+      "url": "https://www.medicarefaq.com/sitemap.xml",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/pages/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/plans/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/faqs/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/blog/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/enrollment/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/original-medicare/",
+      "status": 200
+    }
+  ],
+  "total": 821,
+  "pages": [
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/west-virginia/changing-medicare-coverage/",
+      "status": 200,
+      "title": "Changing Medicare Coverage in West Virginia: Switching Guide | MedicareFAQ",
+      "headings": [
+        "In this West Virginia guide",
+        "At a glance",
+        "Start with the coverage change you want",
+        "Explore Your Medicare Coverage Options",
+        "Match the change to a Medicare enrollment window",
+        "West Virginia’s birthday replacement rule",
+        "Leaving Medicare Advantage for Original Medicare",
+        "Compare plans and carriers before submitting applications",
+        "What changes nationally, by state and by county",
+        "Moving, losing coverage or receiving a termination notice",
+        "Your coverage-change checklist",
+        "Sources and review date",
+        "Frequently asked questions",
+        "Can I use West Virginia’s birthday rule to switch to any insurer?",
+        "Does West Virginia’s birthday window start on my birthday?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/alaska/",
+      "status": 200,
+      "title": "Medicare in Alaska: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Alaska guide",
+        "Alaska at a glance",
+        "How Medicare coverage fits together in Alaska",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Alaska Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Medicare Advantage availability and care access in Alaska",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Alaska",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Alaska",
+        "Frequently asked questions",
+        "What if I cannot buy an Alaska supplement before 65?",
+        "Does Medicare automatically pay for my trip to a distant Alaska specialist?",
+        "Sources and review notes",
+        "Explore more Alaska guides",
+        "Alaska Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/west-virginia/",
+      "status": 200,
+      "title": "Medicare in West Virginia: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this West Virginia guide",
+        "West Virginia at a glance",
+        "How Medicare coverage fits together in West Virginia",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "West Virginia Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in West Virginia by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in West Virginia",
+        "Enrollment and changing coverage",
+        "Local Medicare help in West Virginia",
+        "Frequently asked questions",
+        "Can West Virginia’s birthday rule move me to any insurer?",
+        "Can I use the birthday rule immediately after buying Medigap?",
+        "Sources and review notes",
+        "Explore more West Virginia guides",
+        "Changing Medicare Coverage in West Virginia",
+        "West Virginia Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/hawaii/",
+      "status": 200,
+      "title": "Medicare in Hawaii: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Hawaii guide",
+        "Hawaii at a glance",
+        "How Medicare coverage fits together in Hawaii",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Hawaii Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Hawaii by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Hawaii",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Hawaii",
+        "Frequently asked questions",
+        "Does Hawaii’s Medigap enrollment protection apply before age 65?",
+        "Does a Hawaii plan automatically cover care on another island?",
+        "Sources and review notes",
+        "Explore more Hawaii guides",
+        "Hawaii Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/tennessee/",
+      "status": 200,
+      "title": "Medicare in Tennessee: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Tennessee guide",
+        "Tennessee at a glance",
+        "How Medicare coverage fits together in Tennessee",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Tennessee Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Tennessee by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Tennessee",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Tennessee",
+        "Frequently asked questions",
+        "Does Tennessee have a Medigap birthday switching rule?",
+        "Does under-65 Medigap access mean I pay the age-65 premium?",
+        "Sources and review notes",
+        "Explore more Tennessee guides",
+        "Tennessee Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/utah/",
+      "status": 200,
+      "title": "Medicare in Utah: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Utah guide",
+        "Utah at a glance",
+        "How Medicare coverage fits together in Utah",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Utah Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Utah by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Utah",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Utah",
+        "Frequently asked questions",
+        "Can I use Utah’s birthday rule to change Medigap insurers?",
+        "Does Utah require Medigap policies for people under 65?",
+        "Sources and review notes",
+        "Explore more Utah guides",
+        "Utah Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/virginia/",
+      "status": 200,
+      "title": "Medicare in Virginia: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Virginia guide",
+        "Virginia at a glance",
+        "How Medicare coverage fits together in Virginia",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Virginia Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Virginia by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Virginia",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Virginia",
+        "Frequently asked questions",
+        "Can I switch from Plan G to Plan N using Virginia’s birthday rule?",
+        "Does Virginia’s birthday rule let me leave Advantage and buy Medigap?",
+        "Sources and review notes",
+        "Explore more Virginia guides",
+        "Virginia Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/alaska/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Alaska 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Compare the Best Medicare Supplement Plans in Alaska",
+        "State Farm",
+        "USAA",
+        "Premera Blue Cross Blue Shield of Alaska",
+        "Moda Health",
+        "Transamerica",
+        "Medicare Supplement Prices in Alaska",
+        "Plan G vs. Plan N in Alaska",
+        "Alaska Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Alaska ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/hawaii/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Hawaii 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Compare the Best Medicare Supplement Plans in Hawaii",
+        "USAA",
+        "Transamerica",
+        "State Farm",
+        "Globe Life",
+        "Mutual of Omaha",
+        "Hawaii Medigap Premium Comparison",
+        "Plan G vs. Plan N in Hawaii",
+        "Hawaii Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Compare Hawaii Medigap Rates Before You Enroll"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/tennessee/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Tennessee 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in Tennessee",
+        "Mutual of Omaha",
+        "AARP / UnitedHealthcare",
+        "Cigna / Evernorth",
+        "Humana",
+        "Wellabe",
+        "Medicare Supplement Prices in Tennessee",
+        "Plan G vs. Plan N in Tennessee",
+        "Tennessee Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Tennessee ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/utah/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Utah (2026) | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Compare the Best Medicare Supplement Plans in Utah",
+        "LifeShield National",
+        "MedMutual Protect (Medical Mutual of Ohio)",
+        "State Farm",
+        "Transamerica",
+        "USAA",
+        "Medicare Supplement Prices in Utah",
+        "Plan G vs. Plan N in Utah",
+        "Utah Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Utah ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/virginia/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Virginia 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in Virginia",
+        "State Farm",
+        "AARP / UnitedHealthcare",
+        "Mutual of Omaha",
+        "Humana",
+        "Wellabe (formerly Great Western / Medico)",
+        "Medicare Supplement Prices in Virginia",
+        "Plan G vs. Plan N in Virginia",
+        "Virginia Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Virginia ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/west-virginia/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in West Virginia (2026) | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Compare the Best Medicare Supplement Plans in West Virginia",
+        "Government Personnel Mutual (GPM)",
+        "MedMutual Protect (Medical Mutual of Ohio)",
+        "USAA",
+        "The Health Plan (THP Insurance Co.)",
+        "Transamerica",
+        "Medicare Supplement Prices in West Virginia",
+        "Plan G vs. Plan N in West Virginia",
+        "West Virginia Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your West Virginia ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/tennessee-medigap-plans/",
+      "status": 200,
+      "title": "Tennessee Medigap Plans 2026: Best Medicare Supplement Plans in TN | MedicareFAQ",
+      "headings": [
+        "Medigap in Tennessee",
+        "Tennessee Medigap Rules",
+        "Top Carriers in Tennessee",
+        "Most Popular Plans in Tennessee",
+        "Explore Medigap Plans in Nearby States",
+        "Compare Tennessee Medigap Rates"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/virginia-medigap-plans/",
+      "status": 200,
+      "title": "Virginia Medigap Plans 2026: Best Medicare Supplement Plans in VA | MedicareFAQ",
+      "headings": [
+        "Medigap in Virginia",
+        "Virginia Medigap Rules",
+        "Top Carriers in Virginia",
+        "Most Popular Plans in Virginia",
+        "Explore Medigap Plans in Nearby States",
+        "Compare Virginia Medigap Rates"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/blog/hmsa-plan-termination-may-raise-costs-for-hawaii-seniors/",
+      "status": 200,
+      "title": "HMSA Medicare Plan Changes: 2027 Guide for Seniors | MedicareFAQ",
+      "headings": [
+        "Introduction: A Major Medicare Shift for Hawaii Seniors",
+        "Key Takeaways",
+        "What Is Happening With HMSA&#x27;s Medicare Plans",
+        "Why Medicare Terms and Plan Types Can Feel Confusing Right Now",
+        "Understanding the Real Costs Behind This Change",
+        "Will Your Doctors and Prescriptions Still Be Covered",
+        "Avoiding Enrollment Deadlines, Penalties, and Costly Mistakes",
+        "Getting Help You Can Trust Without Feeling Pressured",
+        "Frequently Asked Questions About the HMSA Medicare Plan Changes",
+        "Conclusion: Moving Forward With Confidence",
+        "Related Articles",
+        "Have Medicare questions?",
+        "In This Article"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/blog/virginia-utah-adopt-medigap-birthday-rules-expanding-consumer-choice/",
+      "status": 200,
+      "title": "Virginia and Utah Adopt Medigap Birthday Rules: What it Means for You | MedicareFAQ",
+      "headings": [
+        "What Is the Medigap Birthday Rule?",
+        "Key Takeaways",
+        "How Virginia and Utah Are Implementing the Rule",
+        "Who Benefits Most From This Change?",
+        "2026 Medicare Cost Summary",
+        "How to Enroll During Your Birthday Month",
+        "Important Dates and Deadlines for 2026",
+        "Frequently Asked Questions",
+        "Related Articles",
+        "Have Medicare questions?",
+        "In This Article"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/blog/virginia-birthday-rule/",
+      "status": 200,
+      "title": "Virginia Birthday Rule: How it Helps You Change Medigap Plans | MedicareFAQ",
+      "headings": [
+        "What is the Medigap Birthday Rule?",
+        "Key Takeaways",
+        "Eligibility Requirements in Virginia",
+        "Standard Medigap Plans and 2026 Costs",
+        "Your Switching Timeline and Deadlines",
+        "Comparing Medigap Plans before Switching",
+        "How to Enroll in a New Plan",
+        "Frequently Asked Questions",
+        "Related Articles",
+        "Have Medicare questions?",
+        "In This Article"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/blog/utah-birthday-rule/",
+      "status": 200,
+      "title": "Utah Birthday Rule: How it Helps You Change Medigap Plans | MedicareFAQ",
+      "headings": [
+        "What is the Medigap Birthday Rule?",
+        "Key Takeaways",
+        "Eligibility Requirements in Utah",
+        "Standard Medigap Plans and 2026 Costs",
+        "Your Switching Timeline and Deadlines",
+        "Comparing Medigap Plans before Switching",
+        "How to Enroll in a New Plan",
+        "Frequently Asked Questions",
+        "Related Articles",
+        "Have Medicare questions?",
+        "In This Article"
+      ]
+    }
+  ],
+  "proposedAbsent": true
+}

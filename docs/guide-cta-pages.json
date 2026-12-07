@@ -371,7 +371,12 @@
     "https://www.medicarefaq.com/medicare-part-d/idaho/",
     "https://www.medicarefaq.com/medicare-part-d/kentucky/",
     "https://www.medicarefaq.com/medicare-part-d/louisiana/",
-    "https://www.medicarefaq.com/medicare-part-d/oregon/"
+    "https://www.medicarefaq.com/medicare-part-d/oregon/",
+    "https://www.medicarefaq.com/medicare-part-d/tennessee/",
+    "https://www.medicarefaq.com/medicare-part-d/utah/",
+    "https://www.medicarefaq.com/medicare-by-state/alaska/medicare-under-65/",
+    "https://www.medicarefaq.com/medicare-by-state/virginia/medicare-under-65/",
+    "https://www.medicarefaq.com/medicare-by-state/hawaii/changing-medicare-coverage/"
   ],
   "automatic": {
     "/blog/medicare-acos-to-waive-part-b-copays-key-changes-in-2027/": {
@@ -1237,6 +1242,26 @@
     "/medicare-part-d/oregon/": {
       "variant": "part-d",
       "description": "Compare prescription coverage options in your area, then verify your medicines, pharmacies and total annual costs. This form does not apply for Extra Help."
+    },
+    "/medicare-part-d/tennessee/": {
+      "variant": "part-d",
+      "description": "Compare prescription coverage options in your area, then verify your medicines, pharmacies and total annual costs. This form does not apply for Extra Help."
+    },
+    "/medicare-part-d/utah/": {
+      "variant": "part-d",
+      "description": "Compare prescription coverage options in your area, then verify your medicines, pharmacies and total annual costs. This form does not apply for Extra Help."
+    },
+    "/medicare-by-state/alaska/medicare-under-65/": {
+      "variant": "medicare",
+      "description": "Compare Medicare coverage options before age 65. Check your doctors, prescriptions and supplement enrollment rights. This form does not apply for Medicare or disability benefits."
+    },
+    "/medicare-by-state/virginia/medicare-under-65/": {
+      "variant": "medicare",
+      "description": "Compare Medicare coverage options before age 65. Check your doctors, prescriptions and supplement enrollment rights. This form does not apply for Medicare or disability benefits."
+    },
+    "/medicare-by-state/hawaii/changing-medicare-coverage/": {
+      "variant": "medicare",
+      "description": "Considering a Medicare coverage change? Compare options and confirm your enrollment rights, doctors and prescriptions. This form does not cancel or change your current coverage."
     }
   }
 }

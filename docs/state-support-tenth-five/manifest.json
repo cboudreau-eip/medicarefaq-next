@@ -1,0 +1,32 @@
+[
+  {
+    "key": "tennessee-part-d",
+    "path": "/medicare-part-d/tennessee/",
+    "title": "Medicare Part D Plans in Tennessee: Compare 2027 Coverage",
+    "slug": "tennessee"
+  },
+  {
+    "key": "utah-part-d",
+    "path": "/medicare-part-d/utah/",
+    "title": "Medicare Part D Plans in Utah: Compare 2027 Coverage",
+    "slug": "utah"
+  },
+  {
+    "key": "alaska-under-65",
+    "path": "/medicare-by-state/alaska/medicare-under-65/",
+    "title": "Medicare Under 65 in Alaska: Eligibility and Coverage",
+    "slug": "alaska"
+  },
+  {
+    "key": "virginia-under-65",
+    "path": "/medicare-by-state/virginia/medicare-under-65/",
+    "title": "Medicare Under 65 in Virginia: Eligibility and Coverage",
+    "slug": "virginia"
+  },
+  {
+    "key": "hawaii-changing-coverage",
+    "path": "/medicare-by-state/hawaii/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in Hawaii",
+    "slug": "hawaii"
+  }
+]

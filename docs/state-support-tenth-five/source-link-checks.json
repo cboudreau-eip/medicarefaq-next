@@ -1,0 +1,231 @@
+{
+  "ok": true,
+  "checked": "2026-12-07T14:46:39.121Z",
+  "results": [
+    {
+      "url": "https://www.cms.gov/files/document/2027-announcement.pdf",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/files/document/2027-announcement.pdf"
+    },
+    {
+      "url": "https://www.cms.gov/medicare/coverage/prescription-drug-coverage",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/medicare/coverage/prescription-drug-coverage"
+    },
+    {
+      "url": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan"
+    },
+    {
+      "url": "https://www.cms.gov/files/zip/cy2027-landscape-202611.zip",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/files/zip/cy2027-landscape-202611.zip"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage"
+    },
+    {
+      "url": "https://www.medicare.gov/prescription-payment-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/prescription-payment-plan"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884191000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884191000SB27pdf"
+    },
+    {
+      "url": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/tennessee/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/tennessee/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/tennessee/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/tennessee/"
+    },
+    {
+      "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+      "status": 200,
+      "finalUrl": "https://www.ssa.gov/medicare/part-d-extra-help"
+    },
+    {
+      "url": "https://www.cms.gov/cciio/resources/Consumer-Assistance-Grants/tn",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/cciio/resources/Consumer-Assistance-Grants/tn"
+    },
+    {
+      "url": "https://www.medicare.gov/plan-compare/",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/plan-compare/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/medicare-savings-programs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/medicare-savings-programs/"
+    },
+    {
+      "url": "https://daas.utah.gov/seniors/",
+      "status": 200,
+      "finalUrl": "https://daas.utah.gov/seniors/"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884210000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884210000SB27pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/utah/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/utah/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/utah/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/utah/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/blog/utah-birthday-rule/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/blog/utah-birthday-rule/"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/get-started-with-medicare/before-65",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/get-started-with-medicare/before-65"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/get-started-with-medicare/other-paths",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/get-started-with-medicare/other-paths"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/end-stage-renal-disease",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/end-stage-renal-disease"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/alaska/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/alaska/"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/coordination/who-pays-first",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/coordination/who-pays-first"
+    },
+    {
+      "url": "https://www.commerce.alaska.gov/web/Portals/11/pub/Consumers/medicare-rate-guide.pdf",
+      "status": 200,
+      "finalUrl": "https://www.commerce.alaska.gov/web/Portals/11/pub/Consumers/medicare-rate-guide.pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/alaska/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/alaska/"
+    },
+    {
+      "url": "https://www.scc.virginia.gov/consumers/insurance/health-insurance-consumer/senior-resources/med-premium-finder/",
+      "status": 200,
+      "finalUrl": "https://www.scc.virginia.gov/consumers/insurance/health-insurance-consumer/senior-resources/med-premium-finder/"
+    },
+    {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/life-health-companies/naic-product-checklists/medsupprevclean.pdf",
+      "status": 200,
+      "finalUrl": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/life-health-companies/naic-product-checklists/medsupprevclean.pdf"
+    },
+    {
+      "url": "https://health.alaska.gov/en/education/medicare/",
+      "status": 200,
+      "finalUrl": "https://health.alaska.gov/en/education/medicare/"
+    },
+    {
+      "url": "https://law.lis.virginia.gov/vacode/title38.2/chapter36/section38.2-3610/",
+      "status": 200,
+      "finalUrl": "https://law.lis.virginia.gov/vacode/title38.2/chapter36/section38.2-3610/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/virginia/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/virginia/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/virginia/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/virginia/"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/open-enrollment",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/open-enrollment"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies"
+    },
+    {
+      "url": "https://cca.hawaii.gov/wp-content/uploads/2026/02/HAR-16-12-Standard.pdf",
+      "status": 200,
+      "finalUrl": "https://cca.hawaii.gov/wp-content/uploads/2026/02/HAR-16-12-Standard.pdf"
+    },
+    {
+      "url": "https://dars.virginia.gov/aging/home-community/medicare-counseling/",
+      "status": 200,
+      "finalUrl": "https://dars.virginia.gov/aging/home-community/medicare-counseling/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/hawaii/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/hawaii/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/hawaii/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/hawaii/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/original-medicare/medicare-enrollment-periods/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/original-medicare/medicare-enrollment-periods/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/medicare-guaranteed-issue/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/medicare-guaranteed-issue/"
+    },
+    {
+      "url": "https://www.hawaiiship.org/media/pdf/hawaii-ship-hmsa-plan-changes-2027.pdf",
+      "status": 200,
+      "finalUrl": "https://www.hawaiiship.org/media/pdf/hawaii-ship-hmsa-plan-changes-2027.pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/switch-medicare-advantage-to-medicare-supplement/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/switch-medicare-advantage-to-medicare-supplement/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/blog/hmsa-plan-termination-may-raise-costs-for-hawaii-seniors/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/blog/hmsa-plan-termination-may-raise-costs-for-hawaii-seniors/"
+    },
+    {
+      "url": "https://www.hawaiiship.org/",
+      "status": 200,
+      "finalUrl": "https://www.hawaiiship.org/"
+    }
+  ]
+}

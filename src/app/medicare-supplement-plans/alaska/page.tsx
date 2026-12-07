@@ -56,6 +56,7 @@ export default function AlaskaPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
       <PageContent />
+    <p className="container my-6">Starting Medicare before 65? Read our <a className="text-[#0066cc] underline" href="/medicare-by-state/alaska/medicare-under-65/">Alaska Medicare under 65 guide</a> for disability enrollment and coverage comparisons.</p>
     <StateHubBacklink slug="alaska" name="Alaska" />
     </SiteLayout>
   );

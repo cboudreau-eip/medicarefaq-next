@@ -9,6 +9,11 @@
   "helpUrl": "https://health.alaska.gov/en/services/extra-help-on-medicare-drug-costs/",
   "related": [
     {
+      "title": "Medicare Under 65 in Alaska: Eligibility and Coverage",
+      "description": "Compare Medicare before 65 in Alaska, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
+      "href": "/medicare-by-state/alaska/medicare-under-65/"
+    },
+    {
       "title": "Alaska Medicare Supplement",
       "description": "Explore state Medigap coverage and policy choices.",
       "href": "/medicare-supplement-plans/alaska/"
@@ -123,6 +128,10 @@
       "level": 2,
       "text": "Alaska Medigap rights and differences",
       "id": "state-protections"
+    },
+    {
+      "type": "paragraph",
+      "content": "Starting Medicare before 65? Read [Medicare Under 65 in Alaska: Eligibility and Coverage](/medicare-by-state/alaska/medicare-under-65/) for disability-related supplement access, application timing and coverage comparisons."
     },
     {
       "type": "table",

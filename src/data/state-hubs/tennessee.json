@@ -3,6 +3,11 @@
   "slug": "tennessee",
   "related": [
     {
+      "title": "Medicare Part D Plans in Tennessee: Compare 2027 Coverage",
+      "description": "Compare 2027 Tennessee Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
+      "href": "/medicare-part-d/tennessee/"
+    },
+    {
       "title": "Tennessee Medicare Supplement",
       "description": "Explore state Medigap coverage and policy choices.",
       "href": "/medicare-supplement-plans/tennessee/"
@@ -276,6 +281,10 @@
       "level": 2,
       "text": "Compare Part D using your prescriptions",
       "id": "compare-part-d-using-your-prescriptions"
+    },
+    {
+      "type": "paragraph",
+      "content": "See our [Tennessee Part D comparison guide](/medicare-part-d/tennessee/) for 2027 plan IDs, carrier premiums, deductible differences and a prescription-and-pharmacy checklist."
     },
     {
       "type": "paragraph",

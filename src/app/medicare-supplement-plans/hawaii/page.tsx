@@ -56,6 +56,7 @@ export default function HawaiiPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
       <PageContent />
+    <p className="container my-6">Considering a replacement policy? Read our <a className="text-[#0066cc] underline" href="/medicare-by-state/hawaii/changing-medicare-coverage/">Hawaii Medicare coverage switching guide</a> before changing coverage.</p>
     <StateHubBacklink slug="hawaii" name="Hawaii" />
     </SiteLayout>
   );
