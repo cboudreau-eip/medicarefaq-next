@@ -57,6 +57,7 @@ export default function IndianaPage() {
       />
       <PageContent />
     <p className="container my-6">Considering a replacement policy? Read our <a className="text-[#0066cc] underline" href="/medicare-by-state/indiana/changing-medicare-coverage/">Indiana Medicare coverage switching guide</a> before changing coverage.</p>
+    <p className="container my-6">Medigap does not include prescription drug coverage. Compare <a className="text-[#0066cc] underline" href="/medicare-part-d/indiana/">Indiana Part D plans and carriers</a> separately using your prescriptions and pharmacies.</p>
     <StateHubBacklink slug="indiana" name="Indiana" />
     </SiteLayout>
   );

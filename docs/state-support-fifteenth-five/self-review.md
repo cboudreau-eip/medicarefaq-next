@@ -1,0 +1,11 @@
+# Fifteenth supporting-page batch
+
+Selected Minnesota, Missouri, Indiana, Washington and Rhode Island Part D gaps from the updated inventory. Seven sitemaps / 846 URLs and repository content checked; no dedicated competing pages.
+
+All 44 state-plan entries checked against the November 2026 CMS landscape. Carrier documents confirm the exact Humana Value Rx IDs, premiums and tier deductibles. PDF whitespace is normalized for the Rhode Island state name split across lines. No invented savings or carrier rankings.
+
+State assistance reviewed individually: MORx premium exclusion and spend-down condition; HoosierRx participating-plan warning because the official list retains older carrier names; RIPAE explicitly labeled 2026 without extrapolated 2027 limits. Washington retiree readers are directed to their benefits office before separate enrollment.
+
+Original hub, Supplement and changing-coverage content preserved except reciprocal links. Approved Illinois styles and Part D CTA retained after the introductory coverage section. No URL moves or redirects.
+
+RIPAE PDF was readable through web research but returned 403 to direct link checking; recorded as an access exception, not a successful HTTP fetch.

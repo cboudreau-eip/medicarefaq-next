@@ -1,0 +1,31 @@
+{
+  "source": "https://www.cms.gov/files/zip/cy2027-landscape-202611.zip",
+  "sha256": "f93171115b666e7ceabeea38ae5b73f6b1d488c2c01add78fc5deccecdff984d",
+  "checked": "2026-12-07",
+  "counts": [
+    {
+      "state": "Minnesota",
+      "count": 9
+    },
+    {
+      "state": "Missouri",
+      "count": 9
+    },
+    {
+      "state": "Indiana",
+      "count": 8
+    },
+    {
+      "state": "Washington",
+      "count": 8
+    },
+    {
+      "state": "Rhode Island",
+      "count": 10
+    }
+  ],
+  "uniquePlans": true,
+  "noSanctions": true,
+  "allCounties": true,
+  "coverageYear": 2027
+}

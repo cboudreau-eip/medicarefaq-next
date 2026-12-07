@@ -3,6 +3,11 @@
   "slug": "missouri",
   "related": [
     {
+      "title": "Medicare Part D Plans in Missouri: Compare 2027 Coverage",
+      "description": "Compare 2027 Missouri Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
+      "href": "/medicare-part-d/missouri/"
+    },
+    {
       "title": "Changing Medicare Coverage in Missouri",
       "description": "Review Missouri Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.",
       "href": "/medicare-by-state/missouri/changing-medicare-coverage/"
@@ -281,6 +286,10 @@
       "level": 2,
       "text": "Compare Part D using your prescriptions",
       "id": "compare-part-d-using-your-prescriptions"
+    },
+    {
+      "type": "paragraph",
+      "content": "See our [Missouri Part D comparison guide](/medicare-part-d/missouri/) for 2027 plan IDs, carrier premiums, deductible differences and a prescription-and-pharmacy checklist."
     },
     {
       "type": "paragraph",

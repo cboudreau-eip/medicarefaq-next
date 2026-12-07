@@ -1,0 +1,32 @@
+[
+  {
+    "key": "minnesota-part-d",
+    "path": "/medicare-part-d/minnesota/",
+    "title": "Medicare Part D Plans in Minnesota: Compare 2027 Coverage",
+    "slug": "minnesota"
+  },
+  {
+    "key": "missouri-part-d",
+    "path": "/medicare-part-d/missouri/",
+    "title": "Medicare Part D Plans in Missouri: Compare 2027 Coverage",
+    "slug": "missouri"
+  },
+  {
+    "key": "indiana-part-d",
+    "path": "/medicare-part-d/indiana/",
+    "title": "Medicare Part D Plans in Indiana: Compare 2027 Coverage",
+    "slug": "indiana"
+  },
+  {
+    "key": "washington-part-d",
+    "path": "/medicare-part-d/washington/",
+    "title": "Medicare Part D Plans in Washington: Compare 2027 Coverage",
+    "slug": "washington"
+  },
+  {
+    "key": "rhode-island-part-d",
+    "path": "/medicare-part-d/rhode-island/",
+    "title": "Medicare Part D Plans in Rhode Island: Compare 2027 Coverage",
+    "slug": "rhode-island"
+  }
+]

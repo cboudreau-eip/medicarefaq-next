@@ -1,0 +1,204 @@
+{
+  "ok": true,
+  "checked": "2026-12-07T17:53:51.070Z",
+  "results": [
+    {
+      "url": "https://www.cms.gov/files/document/2027-announcement.pdf",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/files/document/2027-announcement.pdf"
+    },
+    {
+      "url": "https://www.cms.gov/medicare/coverage/prescription-drug-coverage",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/medicare/coverage/prescription-drug-coverage"
+    },
+    {
+      "url": "https://www.cms.gov/files/zip/cy2027-landscape-202611.zip",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/files/zip/cy2027-landscape-202611.zip"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage"
+    },
+    {
+      "url": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan"
+    },
+    {
+      "url": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods"
+    },
+    {
+      "url": "https://www.medicare.gov/prescription-payment-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/prescription-payment-plan"
+    },
+    {
+      "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+      "status": 200,
+      "finalUrl": "https://www.ssa.gov/medicare/part-d-extra-help"
+    },
+    {
+      "url": "https://www.medicare.gov/plan-compare/",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/plan-compare/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/minnesota/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/minnesota/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/minnesota/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/minnesota/"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884204000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884204000SB27pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/minnesota/changing-medicare-coverage/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/minnesota/changing-medicare-coverage/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/medicare-savings-programs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/medicare-savings-programs/"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884197000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884197000SB27pdf"
+    },
+    {
+      "url": "https://mn.gov/board-on-aging/direct-services/aging-pathways/",
+      "status": 200,
+      "finalUrl": "https://mn.gov/board-on-aging/direct-services/aging-pathways/"
+    },
+    {
+      "url": "https://www.missouriship.org/",
+      "status": 200,
+      "finalUrl": "https://www.missouriship.org/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/missouri/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/missouri/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/missouri/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/missouri/"
+    },
+    {
+      "url": "https://dss.mo.gov/mhd/morx-general-faqs",
+      "status": 200,
+      "finalUrl": "https://dss.mo.gov/mhd/morx-general-faqs"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/missouri/changing-medicare-coverage/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/missouri/changing-medicare-coverage/"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884194000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884194000SB27pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/indiana/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/indiana/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/indiana/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/indiana/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/indiana/changing-medicare-coverage/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/indiana/changing-medicare-coverage/"
+    },
+    {
+      "url": "https://www.in.gov/medicaid/members/member-programs/hoosierrx/",
+      "status": 200,
+      "finalUrl": "https://www.in.gov/medicaid/members/member-programs/hoosierrx/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/washington/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/washington/"
+    },
+    {
+      "url": "https://www.insurance.wa.gov/insurance-resources/medicare/get-free-medicare-help-shiba",
+      "status": 200,
+      "finalUrl": "https://www.insurance.wa.gov/insurance-resources/medicare/get-free-medicare-help-shiba"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884209000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884209000SB27pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/washington/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/washington/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/washington/changing-medicare-coverage/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/washington/changing-medicare-coverage/"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884182000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884182000SB27pdf"
+    },
+    {
+      "url": "https://oha.ri.gov/media/2966/download?language=en",
+      "status": 403,
+      "finalUrl": "https://oha.ri.gov/media/2966/download?language=en"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/rhode-island/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/rhode-island/"
+    },
+    {
+      "url": "https://www.shiphelp.org/ships/rhode-island/",
+      "status": 200,
+      "finalUrl": "https://www.shiphelp.org/ships/rhode-island/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/rhode-island/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/rhode-island/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/rhode-island/changing-medicare-coverage/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/rhode-island/changing-medicare-coverage/"
+    },
+    {
+      "url": "https://www.in.gov/ship/",
+      "status": 200,
+      "finalUrl": "https://www.in.gov/ship/"
+    }
+  ],
+  "exceptions": [
+    {
+      "url": "https://oha.ri.gov/media/2966/download?language=en",
+      "status": 403,
+      "finalUrl": "https://oha.ri.gov/media/2966/download?language=en",
+      "verification": "Read the official two-page 2026 RIPAE PDF through web access on December 7, 2026; direct fetch is blocked. Not a broken-link finding."
+    }
+  ]
+}

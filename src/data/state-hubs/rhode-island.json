@@ -9,6 +9,11 @@
   "helpUrl": "https://eohhs.ri.gov/Consumer/ProgramsServices/MedicarePremiumPaymentProgram.aspx?language=en",
   "related": [
     {
+      "title": "Medicare Part D Plans in Rhode Island: Compare 2027 Coverage",
+      "description": "Compare 2027 Rhode Island Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
+      "href": "/medicare-part-d/rhode-island/"
+    },
+    {
       "title": "Changing Medicare Coverage in Rhode Island",
       "description": "Review Rhode Island Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.",
       "href": "/medicare-by-state/rhode-island/changing-medicare-coverage/"
@@ -281,6 +286,10 @@
       "level": 2,
       "text": "Compare Part D using your prescriptions",
       "id": "compare-part-d-using-your-prescriptions"
+    },
+    {
+      "type": "paragraph",
+      "content": "See our [Rhode Island Part D comparison guide](/medicare-part-d/rhode-island/) for 2027 plan IDs, carrier premiums, deductible differences and a prescription-and-pharmacy checklist."
     },
     {
       "type": "paragraph",

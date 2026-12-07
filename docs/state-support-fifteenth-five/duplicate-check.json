@@ -1,0 +1,464 @@
+{
+  "checked": "2026-12-07T17:49:58.075Z",
+  "maps": [
+    {
+      "url": "https://www.medicarefaq.com/sitemap.xml",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/pages/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/plans/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/faqs/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/blog/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/enrollment/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/original-medicare/",
+      "status": 200
+    }
+  ],
+  "total": 846,
+  "pages": [
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/indiana/changing-medicare-coverage/",
+      "status": 200,
+      "title": "Changing Medicare Coverage in Indiana: Switching Guide | MedicareFAQ",
+      "headings": [
+        "In this Indiana guide",
+        "At a glance",
+        "Start with the coverage change you want",
+        "Explore Your Medicare Coverage Options",
+        "Match the change to a Medicare enrollment window",
+        "Indiana’s current birthday rule: keep the same plan letter",
+        "Leaving Medicare Advantage for Original Medicare",
+        "Compare plans and carriers before submitting applications",
+        "What changes nationally, by state and by county",
+        "Moving, losing coverage or receiving a termination notice",
+        "Your coverage-change checklist",
+        "Sources and review date",
+        "Frequently asked questions",
+        "Can Indiana’s birthday rule protect a change from Plan G to Plan N?",
+        "Should I use the old 60-day Indiana birthday wording?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/missouri/changing-medicare-coverage/",
+      "status": 200,
+      "title": "Changing Medicare Coverage in Missouri: Switching Guide | MedicareFAQ",
+      "headings": [
+        "In this Missouri guide",
+        "At a glance",
+        "Start with the coverage change you want",
+        "Explore Your Medicare Coverage Options",
+        "Match the change to a Medicare enrollment window",
+        "Missouri uses the policy anniversary, not your birthday",
+        "Leaving Medicare Advantage for Original Medicare",
+        "Compare plans and carriers before submitting applications",
+        "What changes nationally, by state and by county",
+        "Moving, losing coverage or receiving a termination notice",
+        "Your coverage-change checklist",
+        "Sources and review date",
+        "Frequently asked questions",
+        "Is Missouri’s Medigap switching window based on my birthday?",
+        "Does a less expensive plan with fewer benefits automatically qualify?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/washington/changing-medicare-coverage/",
+      "status": 200,
+      "title": "Changing Medicare Coverage in Washington: Switching Guide | MedicareFAQ",
+      "headings": [
+        "In this Washington guide",
+        "At a glance",
+        "Start with the coverage change you want",
+        "Explore Your Medicare Coverage Options",
+        "Match the change to a Medicare enrollment window",
+        "Washington’s replacement protections operate beyond fall enrollment",
+        "Leaving Medicare Advantage for Original Medicare",
+        "Compare plans and carriers before submitting applications",
+        "What changes nationally, by state and by county",
+        "Moving, losing coverage or receiving a termination notice",
+        "Your coverage-change checklist",
+        "Sources and review date",
+        "Frequently asked questions",
+        "Must I wait until fall to replace Medigap in Washington?",
+        "Does Washington’s Medigap replacement rule create a Medicare Advantage election period?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/rhode-island/changing-medicare-coverage/",
+      "status": 200,
+      "title": "Changing Medicare Coverage in Rhode Island: Switching Guide | MedicareFAQ",
+      "headings": [
+        "In this Rhode Island guide",
+        "At a glance",
+        "Start with the coverage change you want",
+        "Explore Your Medicare Coverage Options",
+        "Match the change to a Medicare enrollment window",
+        "Rhode Island’s annual Medigap opportunity",
+        "Leaving Medicare Advantage for Original Medicare",
+        "Compare plans and carriers before submitting applications",
+        "What changes nationally, by state and by county",
+        "Moving, losing coverage or receiving a termination notice",
+        "Your coverage-change checklist",
+        "Sources and review date",
+        "Frequently asked questions",
+        "Can I change Medigap at any time in Rhode Island?",
+        "Does the annual rule give people under 65 access to every Medigap plan?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/minnesota/changing-medicare-coverage/",
+      "status": 200,
+      "title": "Changing Medicare Coverage in Minnesota: Switching Guide | MedicareFAQ",
+      "headings": [
+        "In this Minnesota guide",
+        "At a glance",
+        "Start with the coverage change you want",
+        "Explore Your Medicare Coverage Options",
+        "Match the change to a Medicare enrollment window",
+        "Minnesota’s first-time Medigap enrollment rule",
+        "Leaving Medicare Advantage for Original Medicare",
+        "Compare plans and carriers before submitting applications",
+        "What changes nationally, by state and by county",
+        "Moving, losing coverage or receiving a termination notice",
+        "Your coverage-change checklist",
+        "Sources and review date",
+        "Frequently asked questions",
+        "Can every Minnesota Medigap policyholder switch without underwriting during fall enrollment?",
+        "Does a January 2027 start date always mean a 20% surcharge?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/rhode-island/",
+      "status": 200,
+      "title": "Medicare in Rhode Island: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Rhode Island guide",
+        "Rhode Island at a glance",
+        "How Medicare coverage fits together in Rhode Island",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Rhode Island Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Rhode Island by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Rhode Island",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Rhode Island",
+        "Frequently asked questions",
+        "Is Rhode Island’s annual Medigap window the same as a birthday rule?",
+        "Does Rhode Island’s under-65 protection guarantee Plan G?",
+        "Sources and review notes",
+        "Explore more Rhode Island guides",
+        "Changing Medicare Coverage in Rhode Island",
+        "Rhode Island Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/indiana/",
+      "status": 200,
+      "title": "Medicare in Indiana: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Indiana guide",
+        "Indiana at a glance",
+        "How Medicare coverage fits together in Indiana",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Indiana Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Indiana by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Indiana",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Indiana",
+        "Frequently asked questions",
+        "Can I use Indiana’s birthday rule to change from Plan G to Plan N?",
+        "Does the birthday rule let me leave Advantage and automatically get Medigap?",
+        "Sources and review notes",
+        "Explore more Indiana guides",
+        "Changing Medicare Coverage in Indiana",
+        "Indiana Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/washington/",
+      "status": 200,
+      "title": "Medicare in Washington: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Washington guide",
+        "Washington at a glance",
+        "How Medicare coverage fits together in Washington",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Washington Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Washington by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Washington",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Washington",
+        "Frequently asked questions",
+        "Can I switch from Washington Medigap Plan A to Plan G without health questions?",
+        "Does Washington’s Medigap rule let me leave Medicare Advantage whenever I want?",
+        "Sources and review notes",
+        "Explore more Washington guides",
+        "Changing Medicare Coverage in Washington",
+        "Washington Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/missouri/",
+      "status": 200,
+      "title": "Medicare in Missouri: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Missouri guide",
+        "Missouri at a glance",
+        "How Medicare coverage fits together in Missouri",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Missouri Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Missouri by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Missouri",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Missouri",
+        "Frequently asked questions",
+        "Is Missouri’s Medigap anniversary rule based on my birthday?",
+        "Can I automatically change from Plan G to Plan N under Missouri’s anniversary rule?",
+        "Sources and review notes",
+        "Explore more Missouri guides",
+        "Changing Medicare Coverage in Missouri",
+        "Missouri Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/minnesota/",
+      "status": 200,
+      "title": "Medicare in Minnesota: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Minnesota guide",
+        "Minnesota at a glance",
+        "How Medicare coverage fits together in Minnesota",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Minnesota Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Minnesota by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Minnesota",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Minnesota",
+        "Frequently asked questions",
+        "Should I use a national Plan G chart to compare Minnesota Medigap?",
+        "Does Minnesota’s new enrollment rule let everyone switch Medigap without underwriting?",
+        "Sources and review notes",
+        "Explore more Minnesota guides",
+        "Changing Medicare Coverage in Minnesota",
+        "Minnesota Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Minnesota Plan N comparisons",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/indiana/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Indiana 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in Indiana",
+        "Mutual of Omaha",
+        "AARP / UnitedHealthcare",
+        "Humana",
+        "Cigna",
+        "Wellabe",
+        "Medicare Supplement Prices in Indiana",
+        "Plan G vs. Plan N in Indiana",
+        "Indiana Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Indiana ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/minnesota/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Minnesota 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "What Do Minnesota Medicare Supplement Plans Cover?",
+        "Explore Your Medicare Supplement Options",
+        "Medicare Supplement Rate Comparison — Minnesota Carriers",
+        "See Medigap Rates in Your ZIP Code",
+        "How to Compare Medicare Supplement Plans in Minnesota",
+        "Pricing Methods in Minnesota",
+        "Discounts That Lower Your Premium",
+        "Basic vs. Extended Basic vs. Plan N in Minnesota",
+        "Minnesota Medigap Rules You Need to Know",
+        "Initial Enrollment Protection",
+        "First-Time Buyer Protection",
+        "Enrollment Surcharges",
+        "Switching an Existing Policy",
+        "How to Enroll in Medigap in Minnesota",
+        "Confirm you have Medicare Part A and Part B",
+        "Compare rates from multiple carriers",
+        "Apply during your open enrollment period",
+        "Coordinate your coverage dates",
+        "Frequently Asked Questions: Medigap in Minnesota",
+        "Compare Medigap Options in Your Area",
+        "Related Pages"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/minnesota/plan-n/",
+      "status": 200,
+      "title": "Medicare Supplement Plan N in Minnesota: Costs &amp; Coverage | MedicareFAQ",
+      "headings": [
+        "What Does Plan N Cover?",
+        "Explore Your Medicare Supplement Options",
+        "Plan N Rates in Minnesota: Published Example",
+        "See Plan N Rates in Your ZIP Code",
+        "How to Find the Cheapest Plan N in Minnesota",
+        "Pricing Methods in Minnesota",
+        "Discounts That Lower Your Premium",
+        "Plan N vs. Basic in Minnesota: Compare Benefits",
+        "Minnesota Medigap Rules You Need to Know",
+        "Initial Enrollment Protection",
+        "First-Time Buyer Protection",
+        "Enrollment Surcharges",
+        "Switching an Existing Policy",
+        "How to Enroll in Plan N in Minnesota",
+        "Confirm you have Medicare Part A and Part B",
+        "Compare rates from multiple carriers",
+        "Apply during your open enrollment period",
+        "Coordinate your coverage dates",
+        "Frequently Asked Questions: Plan N in Minnesota",
+        "Compare Plan N Options in Your Area",
+        "Related Pages"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/missouri/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Missouri 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Missouri Has the Anniversary Rule - Not the Birthday Rule",
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in Missouri",
+        "Mutual of Omaha",
+        "AARP / UnitedHealthcare",
+        "Cigna / HealthSpring",
+        "State Farm",
+        "Wellabe (formerly CUNA Mutual)",
+        "Medicare Supplement Prices in Missouri",
+        "Plan G vs. Plan N in Missouri",
+        "Missouri Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Area"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/rhode-island/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in RhodeIsland 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in Rhode Island",
+        "USAA",
+        "Humana",
+        "AFLAC",
+        "Transamerica",
+        "Mutual of Omaha",
+        "Medicare Supplement Prices in Rhode Island",
+        "Plan G vs. Plan N in Rhode Island",
+        "Rhode Island Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Rhode Island ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/washington/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Washington State 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in Washington",
+        "Premera Blue Cross",
+        "Regence BlueShield",
+        "AARP/UnitedHealthcare",
+        "Mutual of Omaha",
+        "Cigna Healthcare",
+        "Medicare Supplement Prices in Washington State",
+        "Plan G vs. Plan N in Washington",
+        "Washington Medigap Rules You Should Know",
+        "Year-Round Plan Switching",
+        "Open Enrollment Period (OEP)",
+        "Issue-Age Rating Available",
+        "Washington OIC Regulation",
+        "How We Score Washington Medigap Carriers",
+        "Washington Medicare Supplement FAQ",
+        "Ready to Compare Washington Medigap Rates?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/minnesota-medigap-plans/",
+      "status": 200,
+      "title": "Minnesota Medigap Plans 2026: Medicare Supplement in MN | MedicareFAQ",
+      "headings": [
+        "Medigap in Minnesota",
+        "Minnesota Medigap Rules",
+        "Top Carriers in Minnesota",
+        "Explore Medigap Plans in Nearby States",
+        "Compare Minnesota Medigap Rates"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/missouri-medigap-plans/",
+      "status": 200,
+      "title": "Missouri Medigap Plans 2026: Best Medicare Supplement Plans in MO | MedicareFAQ",
+      "headings": [
+        "Medigap in Missouri",
+        "Missouri Medigap Rules",
+        "Top Carriers in Missouri",
+        "Most Popular Plans in Missouri",
+        "Explore Medigap Plans in Nearby States",
+        "Compare Missouri Medigap Rates"
+      ]
+    }
+  ],
+  "proposedAbsent": true
+}

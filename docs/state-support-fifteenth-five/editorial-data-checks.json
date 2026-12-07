@@ -1,0 +1,234 @@
+{
+  "ok": true,
+  "checked": "2026-12-07",
+  "totalStatePlanEntries": 44,
+  "sharedRegion": "The five selected states have distinct plan IDs; Several regions include neighboring states outside this batch.",
+  "results": [
+    {
+      "state": "minnesota",
+      "count": 9,
+      "comparisons": [
+        {
+          "id": "S4802-089",
+          "matched": true
+        },
+        {
+          "id": "S4802-158",
+          "matched": true
+        },
+        {
+          "id": "S5715-043",
+          "matched": true
+        },
+        {
+          "id": "S5743-001",
+          "matched": true
+        },
+        {
+          "id": "S5884-145",
+          "matched": true
+        },
+        {
+          "id": "S5884-171",
+          "matched": true
+        },
+        {
+          "id": "S5884-204",
+          "matched": true
+        },
+        {
+          "id": "S5921-370",
+          "matched": true
+        },
+        {
+          "id": "S5921-406",
+          "matched": true
+        }
+      ],
+      "annualPremiumDifference": "$336.00",
+      "humanaId": "204",
+      "carrierDocument": true,
+      "premiumArithmetic": true
+    },
+    {
+      "state": "missouri",
+      "count": 9,
+      "comparisons": [
+        {
+          "id": "S4802-072",
+          "matched": true
+        },
+        {
+          "id": "S4802-152",
+          "matched": true
+        },
+        {
+          "id": "S5601-036",
+          "matched": true
+        },
+        {
+          "id": "S5715-038",
+          "matched": true
+        },
+        {
+          "id": "S5884-140",
+          "matched": true
+        },
+        {
+          "id": "S5884-164",
+          "matched": true
+        },
+        {
+          "id": "S5884-197",
+          "matched": true
+        },
+        {
+          "id": "S5921-363",
+          "matched": true
+        },
+        {
+          "id": "S5921-399",
+          "matched": true
+        }
+      ],
+      "annualPremiumDifference": "$528.00",
+      "humanaId": "197",
+      "carrierDocument": true,
+      "premiumArithmetic": true
+    },
+    {
+      "state": "indiana",
+      "count": 8,
+      "comparisons": [
+        {
+          "id": "S4802-086",
+          "matched": true
+        },
+        {
+          "id": "S4802-150",
+          "matched": true
+        },
+        {
+          "id": "S5715-036",
+          "matched": true
+        },
+        {
+          "id": "S5884-138",
+          "matched": true
+        },
+        {
+          "id": "S5884-161",
+          "matched": true
+        },
+        {
+          "id": "S5884-194",
+          "matched": true
+        },
+        {
+          "id": "S5921-360",
+          "matched": true
+        },
+        {
+          "id": "S5921-396",
+          "matched": true
+        }
+      ],
+      "annualPremiumDifference": "$252.00",
+      "humanaId": "194",
+      "carrierDocument": true,
+      "premiumArithmetic": true
+    },
+    {
+      "state": "washington",
+      "count": 8,
+      "comparisons": [
+        {
+          "id": "S4802-020",
+          "matched": true
+        },
+        {
+          "id": "S4802-135",
+          "matched": true
+        },
+        {
+          "id": "S5715-047",
+          "matched": true
+        },
+        {
+          "id": "S5884-113",
+          "matched": true
+        },
+        {
+          "id": "S5884-176",
+          "matched": true
+        },
+        {
+          "id": "S5884-209",
+          "matched": true
+        },
+        {
+          "id": "S5921-374",
+          "matched": true
+        },
+        {
+          "id": "S5921-411",
+          "matched": true
+        }
+      ],
+      "annualPremiumDifference": "$385.20",
+      "humanaId": "209",
+      "carrierDocument": true,
+      "premiumArithmetic": true
+    },
+    {
+      "state": "rhode-island",
+      "count": 10,
+      "comparisons": [
+        {
+          "id": "S2893-001",
+          "matched": true
+        },
+        {
+          "id": "S2893-003",
+          "matched": true
+        },
+        {
+          "id": "S4802-076",
+          "matched": true
+        },
+        {
+          "id": "S4802-137",
+          "matched": true
+        },
+        {
+          "id": "S5715-023",
+          "matched": true
+        },
+        {
+          "id": "S5884-102",
+          "matched": true
+        },
+        {
+          "id": "S5884-149",
+          "matched": true
+        },
+        {
+          "id": "S5884-182",
+          "matched": true
+        },
+        {
+          "id": "S5921-348",
+          "matched": true
+        },
+        {
+          "id": "S5921-385",
+          "matched": true
+        }
+      ],
+      "annualPremiumDifference": "$1128.00",
+      "humanaId": "182",
+      "carrierDocument": true,
+      "premiumArithmetic": true
+    }
+  ]
+}
