@@ -15,3 +15,5 @@ Protected previews require company VPN; keep this restriction. Validate locally 
 Status: drafts complete; rendered and build checks pending.
 
 Prepublication complete: local rendered and browser checks all passed; desktop/mobile screenshots inspected. Vercel build dpl_HipiGbqRaYLN1GRr7RCYkGNacToM READY at c58cf7a1e23d15611865184761b5035e0be7423a. All 33 source/internal links passed; original content preserved.
+
+Completed December 7, 2026. Production deployment dpl_4teAgTqwzhC6LxSGeFtTynsZxCYU READY at 3ab7772c2bcee88b7c688f14990b3f9b2d7e55d6. All five live pages passed HTTP, titles/descriptions/canonicals, indexability, WebPage/BreadcrumbList/FAQPage parity, CTA position and dialog open/close, mobile overflow, table access, internal links, reciprocal hub/Supplement links and sitemap. See production-checks.json and browser-checks.json. Inventory updated: C completed for these five; 35 supporting pages across seven batches.
