@@ -1,0 +1,553 @@
+{
+  "checked": "2026-12-07T21:07:59.794Z",
+  "maps": [
+    {
+      "url": "https://www.medicarefaq.com/sitemap.xml",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/pages/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/plans/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/faqs/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/blog/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/enrollment/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/original-medicare/",
+      "status": 200
+    }
+  ],
+  "total": 871,
+  "pages": [
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/maryland/",
+      "status": 200,
+      "title": "Medicare Part D Plans in Maryland: Compare 2027 Coverage | MedicareFAQ",
+      "headings": [
+        "In this Maryland guide",
+        "At a glance",
+        "How Part D fits your Maryland Medicare coverage",
+        "Explore Your Medicare Part D Options",
+        "Compare 2027 Maryland plans and carriers",
+        "Use annual costs, not just monthly premiums",
+        "Check medicines, pharmacies and travel",
+        "Help paying for Maryland prescriptions",
+        "When to enroll or change plans",
+        "National, Maryland and local differences",
+        "Sources and review notes",
+        "Frequently asked questions",
+        "Are Maryland Part D plans the same in every county?",
+        "Does the lowest premium mean the cheapest drug coverage?",
+        "Can I add a separate Part D plan to Medicare Advantage?",
+        "Is Maryland SPDAP the same as the state-retiree HRA?",
+        "Does the listed premium show what I will pay after assistance?",
+        "How do I compare pharmacies in Maryland?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/colorado/",
+      "status": 200,
+      "title": "Medicare Part D Plans in Colorado: Compare 2027 Coverage | MedicareFAQ",
+      "headings": [
+        "In this Colorado guide",
+        "At a glance",
+        "How Part D fits your Colorado Medicare coverage",
+        "Explore Your Medicare Part D Options",
+        "Compare 2027 Colorado plans and carriers",
+        "Use annual costs, not just monthly premiums",
+        "Check medicines, pharmacies and travel",
+        "Help paying for Colorado prescriptions",
+        "When to enroll or change plans",
+        "National, Colorado and local differences",
+        "Sources and review notes",
+        "Frequently asked questions",
+        "Are Colorado Part D plans the same in every county?",
+        "Does the lowest premium mean the cheapest drug coverage?",
+        "Can I add a separate Part D plan to Medicare Advantage?",
+        "Do mountain and Front Range counties have different stand-alone Part D lists?",
+        "Does the listed premium show what I will pay after assistance?",
+        "How do I compare pharmacies in Colorado?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/vermont/",
+      "status": 200,
+      "title": "Medicare Part D Plans in Vermont: Compare 2027 Coverage | MedicareFAQ",
+      "headings": [
+        "In this Vermont guide",
+        "At a glance",
+        "How Part D fits your Vermont Medicare coverage",
+        "Explore Your Medicare Part D Options",
+        "Compare 2027 Vermont plans and carriers",
+        "Use annual costs, not just monthly premiums",
+        "Check medicines, pharmacies and travel",
+        "Help paying for Vermont prescriptions",
+        "When to enroll or change plans",
+        "National, Vermont and local differences",
+        "Sources and review notes",
+        "Frequently asked questions",
+        "Are Vermont Part D plans the same in every county?",
+        "Does the lowest premium mean the cheapest drug coverage?",
+        "Can I add a separate Part D plan to Medicare Advantage?",
+        "Can VPharm replace my Medicare Part D plan?",
+        "Does the listed premium show what I will pay after assistance?",
+        "How do I compare pharmacies in Vermont?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/delaware/",
+      "status": 200,
+      "title": "Medicare Part D Plans in Delaware: Compare 2027 Coverage | MedicareFAQ",
+      "headings": [
+        "In this Delaware guide",
+        "At a glance",
+        "How Part D fits your Delaware Medicare coverage",
+        "Explore Your Medicare Part D Options",
+        "Compare 2027 Delaware plans and carriers",
+        "Use annual costs, not just monthly premiums",
+        "Check medicines, pharmacies and travel",
+        "Help paying for Delaware prescriptions",
+        "When to enroll or change plans",
+        "National, Delaware and local differences",
+        "Sources and review notes",
+        "Frequently asked questions",
+        "Are Delaware Part D plans the same in every county?",
+        "Does the lowest premium mean the cheapest drug coverage?",
+        "Can I add a separate Part D plan to Medicare Advantage?",
+        "How do I compare pharmacies in Delaware?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/arizona/",
+      "status": 200,
+      "title": "Medicare Part D Plans in Arizona: Compare 2027 Coverage | MedicareFAQ",
+      "headings": [
+        "In this Arizona guide",
+        "At a glance",
+        "How Part D fits your Arizona Medicare coverage",
+        "Explore Your Medicare Part D Options",
+        "Compare 2027 Arizona plans and carriers",
+        "Use annual costs, not just monthly premiums",
+        "Check medicines, pharmacies and travel",
+        "Help paying for Arizona prescriptions",
+        "When to enroll or change plans",
+        "National, Arizona and local differences",
+        "Sources and review notes",
+        "Frequently asked questions",
+        "Are Arizona Part D plans the same in every county?",
+        "Does the lowest premium mean the cheapest drug coverage?",
+        "Can I add a separate Part D plan to Medicare Advantage?",
+        "How do I compare pharmacies in Arizona?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/vermont/changing-medicare-coverage/",
+      "status": 200,
+      "title": "Changing Medicare Coverage in Vermont: Switching Guide | MedicareFAQ",
+      "headings": [
+        "In this Vermont guide",
+        "At a glance",
+        "Start with the coverage change you want",
+        "Explore Your Medicare Coverage Options",
+        "Match the change to a Medicare enrollment window",
+        "Vermont: confirm acceptance separately from the premium",
+        "Leaving Medicare Advantage for Original Medicare",
+        "Compare plans and carriers before submitting applications",
+        "What changes nationally, by state and by county",
+        "Moving, losing coverage or receiving a termination notice",
+        "Your coverage-change checklist",
+        "Sources and review date",
+        "Frequently asked questions",
+        "Does Vermont community rating mean every Medigap application must be accepted?",
+        "Can I use an old Vermont Advantage exit announcement to establish a right today?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/colorado/medicare-under-65/",
+      "status": 200,
+      "title": "Medicare Under 65 in Colorado: Eligibility and Coverage | MedicareFAQ",
+      "headings": [
+        "In this Colorado guide",
+        "At a glance",
+        "How Medicare before 65 works in Colorado",
+        "Explore Your Medicare Coverage Options",
+        "Colorado protects a six-month under-65 application period",
+        "Compare coverage and carriers using the same facts",
+        "Local treatment and referral checks",
+        "ESRD, treatment access and existing insurance",
+        "Prepare before your enrollment window closes",
+        "Prescription costs and financial help",
+        "What changes at age 65?",
+        "National, Colorado and county differences",
+        "Sources and review notes",
+        "Frequently asked questions",
+        "Does Colorado guarantee an age-65 premium before 65?",
+        "Is Medigap Plan A the same as Medicare Part A?",
+        "Will I have another Medigap opportunity at 65?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/maryland/medicare-under-65/",
+      "status": 200,
+      "title": "Medicare Under 65 in Maryland: Eligibility and Coverage | MedicareFAQ",
+      "headings": [
+        "In this Maryland guide",
+        "At a glance",
+        "How Medicare before 65 works in Maryland",
+        "Explore Your Medicare Coverage Options",
+        "Maryland’s under-65 rights name specific plan letters",
+        "Compare coverage and carriers using the same facts",
+        "Local treatment and referral checks",
+        "ESRD, treatment access and existing insurance",
+        "Prepare before your enrollment window closes",
+        "Prescription costs and financial help",
+        "What changes at age 65?",
+        "National, Maryland and county differences",
+        "Sources and review notes",
+        "Frequently asked questions",
+        "Can Maryland’s birthday rule move me from Advantage into any Medigap plan?",
+        "Is Medigap Plan A the same as Medicare Part A?",
+        "Will I have another Medigap opportunity at 65?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/colorado/",
+      "status": 200,
+      "title": "Medicare in Colorado: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Colorado guide",
+        "Colorado at a glance",
+        "How Medicare coverage fits together in Colorado",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Colorado Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Colorado by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Colorado",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Colorado",
+        "Frequently asked questions",
+        "Can I buy Medigap before age 65 in Colorado?",
+        "Will a Colorado Advantage plan cover my specialist in Denver?",
+        "Sources and review notes",
+        "Explore more Colorado guides",
+        "Medicare Part D Plans in Colorado: Compare 2027 Coverage",
+        "Medicare Under 65 in Colorado: Eligibility and Coverage",
+        "Colorado Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/vermont/",
+      "status": 200,
+      "title": "Medicare in Vermont: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Vermont guide",
+        "Vermont at a glance",
+        "How Medicare coverage fits together in Vermont",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Vermont Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Vermont by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Vermont",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Vermont",
+        "Frequently asked questions",
+        "Does Vermont guarantee every Medigap switch year-round?",
+        "Should I use an old Vermont SLMB application guide?",
+        "Sources and review notes",
+        "Explore more Vermont guides",
+        "Medicare Part D Plans in Vermont: Compare 2027 Coverage",
+        "Changing Medicare Coverage in Vermont",
+        "Vermont Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/arizona/",
+      "status": 200,
+      "title": "Medicare in Arizona: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Arizona guide",
+        "Arizona at a glance",
+        "How Medicare coverage fits together in Arizona",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Arizona Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Arizona by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Arizona",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Arizona",
+        "Frequently asked questions",
+        "Does an Arizona Medigap enrollment discount keep my premium fixed?",
+        "Can I assume Medigap is available in Arizona before age 65?",
+        "Sources and review notes",
+        "Explore more Arizona guides",
+        "Medicare Part D Plans in Arizona: Compare 2027 Coverage",
+        "Arizona Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/delaware/",
+      "status": 200,
+      "title": "Medicare in Delaware: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Delaware guide",
+        "Delaware at a glance",
+        "How Medicare coverage fits together in Delaware",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Delaware Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Delaware by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Delaware",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Delaware",
+        "Frequently asked questions",
+        "Is Delaware’s birthday rule the same as its Medicare Advantage transition protection?",
+        "Where can I get free Medicare counseling in Delaware?",
+        "Sources and review notes",
+        "Explore more Delaware guides",
+        "Medicare Part D Plans in Delaware: Compare 2027 Coverage",
+        "Delaware Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/maryland/",
+      "status": 200,
+      "title": "Medicare in Maryland: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Maryland guide",
+        "Maryland at a glance",
+        "How Medicare coverage fits together in Maryland",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Maryland Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Maryland by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Maryland",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Maryland",
+        "Frequently asked questions",
+        "How long is Maryland’s Medigap birthday window?",
+        "Is Maryland’s birthday rule the same as Virginia’s?",
+        "Sources and review notes",
+        "Explore more Maryland guides",
+        "Medicare Part D Plans in Maryland: Compare 2027 Coverage",
+        "Medicare Under 65 in Maryland: Eligibility and Coverage",
+        "Maryland Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/arizona/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Arizona 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in Arizona",
+        "Mutual of Omaha",
+        "AARP / UnitedHealthcare",
+        "Cigna",
+        "Humana",
+        "Wellabe",
+        "Medicare Supplement Prices in Arizona",
+        "Plan G vs. Plan N in Arizona",
+        "Arizona Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Arizona ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/colorado/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Colorado 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in Colorado",
+        "Mutual of Omaha",
+        "AARP / UnitedHealthcare",
+        "Cigna / HealthSpring",
+        "Humana",
+        "Wellabe",
+        "Medicare Supplement Prices in Colorado",
+        "Plan G vs. Plan N in Colorado",
+        "Colorado Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Colorado ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/delaware/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Delaware 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Compare the Best Medicare Supplement Plans in Delaware",
+        "Mutual of Omaha",
+        "LifeShield National",
+        "State Farm",
+        "Transamerica",
+        "AARP / UnitedHealthcare",
+        "Delaware Medigap Premium Comparison",
+        "Plan G vs. Plan N in Delaware",
+        "Delaware Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Compare Delaware Medigap Rates and Use Your Birthday Rule"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/maryland/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Maryland 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in Maryland",
+        "Mutual of Omaha",
+        "AARP / UnitedHealthcare",
+        "Humana",
+        "Physicians Life",
+        "Wellabe",
+        "Medicare Supplement Prices in Maryland",
+        "Plan G vs. Plan N in Maryland",
+        "Maryland Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Maryland ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/vermont/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Vermont (2026) | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Compare the Best Medicare Supplement Plans in Vermont",
+        "Medco Containment",
+        "State Farm",
+        "Humana",
+        "AARP / UnitedHealthcare",
+        "AFLAC",
+        "Medicare Supplement Prices in Vermont",
+        "Plan G vs. Plan N in Vermont",
+        "Vermont Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Vermont"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/arizona-medigap-plans/",
+      "status": 200,
+      "title": "Arizona Medigap Plans 2026: Best Medicare Supplement Plans in AZ | MedicareFAQ",
+      "headings": [
+        "Medigap in Arizona",
+        "Arizona Medigap Rules",
+        "Top Carriers in Arizona",
+        "Most Popular Plans in Arizona",
+        "Explore Medigap Plans in Nearby States",
+        "Compare Arizona Medigap Rates"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/vermont-medigap-plans/",
+      "status": 200,
+      "title": "Vermont Medigap Plans 2026: Medicare Supplement in VT | MedicareFAQ",
+      "headings": [
+        "Medigap in Vermont",
+        "Vermont Medigap Rules",
+        "Top Carriers in Vermont",
+        "Most Popular Plans in Vermont",
+        "Explore Medigap Plans in Nearby States",
+        "Compare Vermont Medigap Rates"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/maryland-medigap-plans/",
+      "status": 200,
+      "title": "Maryland Medigap Plans 2026: Medicare Supplement Plans in MD | MedicareFAQ",
+      "headings": [
+        "Medigap in Maryland",
+        "Maryland Medigap Rules",
+        "Top Carriers in Maryland",
+        "Most Popular Plans in Maryland",
+        "Explore Medigap Plans in Nearby States",
+        "Compare Maryland Medigap Rates"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/blog/maryland-medicare-supplement-birthday-rule/",
+      "status": 200,
+      "title": "Maryland Birthday Rule: How it Helps You Change Medigap Plans | MedicareFAQ",
+      "headings": [
+        "What Is the Maryland Medicare Supplement Birthday Rule?",
+        "Key Takeaways",
+        "How Does the Birthday Rule Work?",
+        "Eligibility Requirements",
+        "How to Switch Plans Under Birthday Rule",
+        "Important Deadlines and Timeframes",
+        "Frequently Asked Questions",
+        "Related Articles",
+        "Have Medicare questions?",
+        "In This Article"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/blog/delaware-birthday-rule/",
+      "status": 200,
+      "title": "Delaware Birthday Rule: How it Helps You Change Medigap Plans | MedicareFAQ",
+      "headings": [
+        "What is the Medigap Birthday Rule?",
+        "Key Takeaways",
+        "Eligibility Requirements in Delaware",
+        "Standard Medigap Plans and 2026 Costs",
+        "Your Switching Timeline and Deadlines",
+        "Comparing Medigap Plans before Switching",
+        "How to Enroll in a New Plan",
+        "Frequently Asked Questions",
+        "Related Articles",
+        "Have Medicare questions?",
+        "In This Article"
+      ]
+    }
+  ],
+  "proposedAbsent": true
+}

@@ -1,0 +1,206 @@
+{
+  "ok": true,
+  "checked": "2026-12-07T21:15:00.603Z",
+  "results": [
+    {
+      "url": "https://epm.azahcccs.gov/epmplus/Policy/Chapter_400_AHCCCS_Medical_Assistance_Programs/MA0409.htm",
+      "status": 200,
+      "finalUrl": "https://epm.azahcccs.gov/epmplus/Policy/Chapter_400_AHCCCS_Medical_Assistance_Programs/MA0409.htm"
+    },
+    {
+      "url": "https://azahcccs.gov/Members/GetCovered/Categories/medicare.html",
+      "status": 200,
+      "finalUrl": "https://azahcccs.gov/Members/GetCovered/Categories/medicare.html"
+    },
+    {
+      "url": "https://www.azahcccs.gov/Members/Downloads/Publications/DE-103.pdf",
+      "status": 200,
+      "finalUrl": "https://www.azahcccs.gov/Members/Downloads/Publications/DE-103.pdf"
+    },
+    {
+      "url": "https://www.azahcccs.gov/Members/GetCovered/Apply.html",
+      "status": 200,
+      "finalUrl": "https://www.azahcccs.gov/Members/GetCovered/Apply.html"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/costs/help/medicare-savings-programs",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/costs/help/medicare-savings-programs"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/arizona/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/arizona/"
+    },
+    {
+      "url": "https://www.medicare.gov/prescription-payment-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/prescription-payment-plan"
+    },
+    {
+      "url": "https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program"
+    },
+    {
+      "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+      "status": 200,
+      "finalUrl": "https://www.ssa.gov/medicare/part-d-extra-help"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/medicare-savings-programs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/medicare-savings-programs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/arizona/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/arizona/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/arizona/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/arizona/"
+    },
+    {
+      "url": "https://www.cms.gov/about-cms/contact/directory/senior-health-insurance-assistance-program-ship/1562026",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/about-cms/contact/directory/senior-health-insurance-assistance-program-ship/1562026"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/colorado/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/colorado/"
+    },
+    {
+      "url": "https://apps.colorado.gov/apps/maps/hcpf.map",
+      "status": 200,
+      "finalUrl": "https://apps.colorado.gov/apps/maps/hcpf.map"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/colorado/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/colorado/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/colorado/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/colorado/"
+    },
+    {
+      "url": "https://marylandspdap.com/wp-content/uploads/2026/10/SPDAP-Application-2026-10082026.pdf",
+      "status": 200,
+      "finalUrl": "https://marylandspdap.com/wp-content/uploads/2026/10/SPDAP-Application-2026-10082026.pdf"
+    },
+    {
+      "url": "https://www.douglasco.gov/human-services/assistance/medical-assistance/medicare-savings-program/",
+      "status": 200,
+      "finalUrl": "https://www.douglasco.gov/human-services/assistance/medical-assistance/medicare-savings-program/"
+    },
+    {
+      "url": "https://marylandspdap.com/how-to-apply-2/",
+      "status": 200,
+      "finalUrl": "https://marylandspdap.com/how-to-apply-2/"
+    },
+    {
+      "url": "https://marylandspdap.com/spdap-you-4/spdap-subsidies-2/",
+      "status": 200,
+      "finalUrl": "https://marylandspdap.com/spdap-you-4/spdap-subsidies-2/"
+    },
+    {
+      "url": "https://health.maryland.gov/mmcp/eligibility/Pages/medicare-savings-programs.aspx",
+      "status": 200,
+      "finalUrl": "https://health.maryland.gov/mmcp/eligibility/Pages/medicare-savings-programs.aspx"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/maryland/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/maryland/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/maryland/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/maryland/"
+    },
+    {
+      "url": "https://aging.maryland.gov/programs-and-services/medicare-support/state-health-insurance-assistance-program",
+      "status": 200,
+      "finalUrl": "https://aging.maryland.gov/programs-and-services/medicare-support/state-health-insurance-assistance-program"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/maryland/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/maryland/"
+    },
+    {
+      "url": "https://insurance.delaware.gov/divisions/dmab/",
+      "status": 200,
+      "finalUrl": "https://insurance.delaware.gov/divisions/dmab/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/delaware/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/delaware/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/delaware/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/delaware/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/delaware/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/delaware/"
+    },
+    {
+      "url": "https://www.cms.gov/about-cms/contact/directory/arizona-state-health-insurance-assistance-program-ship/1562011",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/about-cms/contact/directory/arizona-state-health-insurance-assistance-program-ship/1562011"
+    },
+    {
+      "url": "https://dvha.vermont.gov/members/medicare-savings-program",
+      "status": 200,
+      "finalUrl": "https://dvha.vermont.gov/members/medicare-savings-program"
+    },
+    {
+      "url": "https://dvha.vermont.gov/members/prescription-assistance",
+      "status": 200,
+      "finalUrl": "https://dvha.vermont.gov/members/prescription-assistance"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/vermont/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/vermont/"
+    },
+    {
+      "url": "https://ddsd.vermont.gov/get-help/information-referral-assistance",
+      "status": 200,
+      "finalUrl": "https://ddsd.vermont.gov/get-help/information-referral-assistance"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/vermont/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/vermont/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/vermont/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/vermont/"
+    },
+    {
+      "url": "https://dhss.delaware.gov/dss/division-of-social-services/medical-assistance-programs/",
+      "status": 200,
+      "finalUrl": "https://dhss.delaware.gov/dss/division-of-social-services/medical-assistance-programs/"
+    },
+    {
+      "url": "https://dhss.delaware.gov/dmma/home/dpap/",
+      "status": 200,
+      "finalUrl": "https://dhss.delaware.gov/dmma/home/dpap/"
+    },
+    {
+      "url": "https://dhss.delaware.gov/dmma/home/qmb/",
+      "status": 200,
+      "finalUrl": "https://dhss.delaware.gov/dmma/home/qmb/"
+    }
+  ]
+}

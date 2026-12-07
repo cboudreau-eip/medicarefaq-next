@@ -421,7 +421,12 @@
     "https://www.medicarefaq.com/medicare-by-state/oregon/help-paying-medicare-costs/",
     "https://www.medicarefaq.com/medicare-by-state/washington/help-paying-medicare-costs/",
     "https://www.medicarefaq.com/medicare-by-state/virginia/help-paying-medicare-costs/",
-    "https://www.medicarefaq.com/medicare-by-state/tennessee/help-paying-medicare-costs/"
+    "https://www.medicarefaq.com/medicare-by-state/tennessee/help-paying-medicare-costs/",
+    "https://www.medicarefaq.com/medicare-by-state/arizona/help-paying-medicare-costs/",
+    "https://www.medicarefaq.com/medicare-by-state/colorado/help-paying-medicare-costs/",
+    "https://www.medicarefaq.com/medicare-by-state/maryland/help-paying-medicare-costs/",
+    "https://www.medicarefaq.com/medicare-by-state/delaware/help-paying-medicare-costs/",
+    "https://www.medicarefaq.com/medicare-by-state/vermont/help-paying-medicare-costs/"
   ],
   "automatic": {
     "/blog/medicare-acos-to-waive-part-b-copays-key-changes-in-2027/": {
@@ -1485,6 +1490,26 @@
       "description": "Reviewing Medicare coverage? Compare plan options after checking assistance. This form does not apply for Medicare Savings Programs, Medicaid, Extra Help or state prescription assistance."
     },
     "/medicare-by-state/tennessee/help-paying-medicare-costs/": {
+      "variant": "medicare",
+      "description": "Reviewing Medicare coverage? Compare plan options after checking assistance. This form does not apply for Medicare Savings Programs, Medicaid, Extra Help or state prescription assistance."
+    },
+    "/medicare-by-state/arizona/help-paying-medicare-costs/": {
+      "variant": "medicare",
+      "description": "Reviewing Medicare coverage? Compare plan options after checking assistance. This form does not apply for Medicare Savings Programs, Medicaid, Extra Help or state prescription assistance."
+    },
+    "/medicare-by-state/colorado/help-paying-medicare-costs/": {
+      "variant": "medicare",
+      "description": "Reviewing Medicare coverage? Compare plan options after checking assistance. This form does not apply for Medicare Savings Programs, Medicaid, Extra Help or state prescription assistance."
+    },
+    "/medicare-by-state/maryland/help-paying-medicare-costs/": {
+      "variant": "medicare",
+      "description": "Reviewing Medicare coverage? Compare plan options after checking assistance. This form does not apply for Medicare Savings Programs, Medicaid, Extra Help or state prescription assistance."
+    },
+    "/medicare-by-state/delaware/help-paying-medicare-costs/": {
+      "variant": "medicare",
+      "description": "Reviewing Medicare coverage? Compare plan options after checking assistance. This form does not apply for Medicare Savings Programs, Medicaid, Extra Help or state prescription assistance."
+    },
+    "/medicare-by-state/vermont/help-paying-medicare-costs/": {
       "variant": "medicare",
       "description": "Reviewing Medicare coverage? Compare plan options after checking assistance. This form does not apply for Medicare Savings Programs, Medicaid, Extra Help or state prescription assistance."
     }

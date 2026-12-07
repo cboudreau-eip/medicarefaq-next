@@ -1,0 +1,32 @@
+[
+  {
+    "key": "arizona-cost-help",
+    "path": "/medicare-by-state/arizona/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in Arizona",
+    "slug": "arizona"
+  },
+  {
+    "key": "colorado-cost-help",
+    "path": "/medicare-by-state/colorado/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in Colorado",
+    "slug": "colorado"
+  },
+  {
+    "key": "maryland-cost-help",
+    "path": "/medicare-by-state/maryland/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in Maryland",
+    "slug": "maryland"
+  },
+  {
+    "key": "delaware-cost-help",
+    "path": "/medicare-by-state/delaware/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in Delaware",
+    "slug": "delaware"
+  },
+  {
+    "key": "vermont-cost-help",
+    "path": "/medicare-by-state/vermont/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in Vermont",
+    "slug": "vermont"
+  }
+]
