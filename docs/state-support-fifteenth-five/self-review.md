@@ -9,3 +9,5 @@ State assistance reviewed individually: MORx premium exclusion and spend-down co
 Original hub, Supplement and changing-coverage content preserved except reciprocal links. Approved Illinois styles and Part D CTA retained after the introductory coverage section. No URL moves or redirects.
 
 RIPAE PDF was readable through web research but returned 403 to direct link checking; recorded as an access exception, not a successful HTTP fetch.
+
+Prepublication QA passed for all five pages: rendered metadata, schema/FAQ parity, reciprocal links, sitemap and CTA placement; desktop/mobile branding, footer, accessible tables and CTA open/close. A transient local Washington script error did not recur on fresh load or the full browser rerun. Preview build 871b513 passed.
