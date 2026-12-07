@@ -1,0 +1,171 @@
+{
+  "ok": true,
+  "checked": "2026-12-07T12:37:56.857Z",
+  "results": [
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/open-enrollment",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/open-enrollment"
+    },
+    {
+      "url": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods"
+    },
+    {
+      "url": "https://www.in.gov/ship/medicare-supplement-plans/",
+      "status": 200,
+      "finalUrl": "https://www.in.gov/ship/medicare-supplement-plans/"
+    },
+    {
+      "url": "https://secure.in.gov/ship/files/AskSHIP%207-26.pdf",
+      "status": 200,
+      "finalUrl": "https://secure.in.gov/ship/files/AskSHIP%207-26.pdf"
+    },
+    {
+      "url": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/indiana/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/indiana/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/original-medicare/medicare-enrollment-periods/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/original-medicare/medicare-enrollment-periods/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/indiana/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/indiana/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/medicare-guaranteed-issue/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/medicare-guaranteed-issue/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/switch-medicare-advantage-to-medicare-supplement/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/switch-medicare-advantage-to-medicare-supplement/"
+    },
+    {
+      "url": "https://insurance.mo.gov/sites/insurance/files/2026-04/2025-medigap-shopping-guide_AOD.pdf",
+      "status": 200,
+      "finalUrl": "https://insurance.mo.gov/sites/insurance/files/2026-04/2025-medigap-shopping-guide_AOD.pdf"
+    },
+    {
+      "url": "https://insurance.mo.gov/consumer-faqs/accident-and-health-faqs",
+      "status": 200,
+      "finalUrl": "https://insurance.mo.gov/consumer-faqs/accident-and-health-faqs"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/missouri/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/missouri/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/missouri/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/missouri/"
+    },
+    {
+      "url": "https://dfr.vermont.gov/sites/finreg/files/documents/Medicare-Supplement-Guaranteed-Issue-Info-Sheet.pdf",
+      "status": 200,
+      "finalUrl": "https://dfr.vermont.gov/sites/finreg/files/documents/Medicare-Supplement-Guaranteed-Issue-Info-Sheet.pdf"
+    },
+    {
+      "url": "https://www.missouriship.org/",
+      "status": 200,
+      "finalUrl": "https://www.missouriship.org/"
+    },
+    {
+      "url": "https://www.in.gov/ship/",
+      "status": 200,
+      "finalUrl": "https://www.in.gov/ship/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/vermont/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/vermont/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/vermont/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/vermont/"
+    },
+    {
+      "url": "https://legislature.vermont.gov/statutes/section/08/107/04051",
+      "status": 200,
+      "finalUrl": "https://legislature.vermont.gov/statutes/section/08/107/04051"
+    },
+    {
+      "url": "https://www.insurance.wa.gov/insurance-resources/medicare/health-and-drug-plans/medigap-medicare-supplement-plan-coverage-and-costs",
+      "status": 200,
+      "finalUrl": "https://www.insurance.wa.gov/insurance-resources/medicare/health-and-drug-plans/medigap-medicare-supplement-plan-coverage-and-costs"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/washington/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/washington/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/washington/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/washington/"
+    },
+    {
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=48.66.045",
+      "status": 200,
+      "finalUrl": "https://app.leg.wa.gov/RCW/default.aspx?cite=48.66.045"
+    },
+    {
+      "url": "https://doi.wyo.gov/consumers",
+      "status": 200,
+      "finalUrl": "https://doi.wyo.gov/consumers"
+    },
+    {
+      "url": "https://ddsd.vermont.gov/get-help/information-referral-assistance",
+      "status": 200,
+      "finalUrl": "https://ddsd.vermont.gov/get-help/information-referral-assistance"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/wyoming/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/wyoming/"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1PuIzXtBx1LTuwOJzmHM3ykLSCayFATKl/view",
+      "status": 200,
+      "finalUrl": "https://drive.google.com/file/d/1PuIzXtBx1LTuwOJzmHM3ykLSCayFATKl/view"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/wyoming/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/wyoming/"
+    },
+    {
+      "url": "https://rules.wyo.gov/AjaxHandler.ashx?RULE_VERSION_ID=24713&handler=GetRuleVersionHTML",
+      "status": 200,
+      "finalUrl": "https://rules.wyo.gov/AjaxHandler.ashx?RULE_VERSION_ID=24713&handler=GetRuleVersionHTML"
+    },
+    {
+      "url": "https://www.insurance.wa.gov/insurance-resources/medicare/get-free-medicare-help-shiba",
+      "status": 200,
+      "finalUrl": "https://www.insurance.wa.gov/insurance-resources/medicare/get-free-medicare-help-shiba"
+    },
+    {
+      "url": "https://www.wyomingseniors.com/services/wyoming-state-health-insurance-information-program",
+      "status": 200,
+      "finalUrl": "https://www.wyomingseniors.com/services/wyoming-state-health-insurance-information-program"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "ok": true,
+  "results": [
+    {
+      "key": "indiana-changing-coverage",
+      "checks": {
+        "tsxSyntax": true,
+        "sharedStyles": true,
+        "noIllinoisLeak": true,
+        "uniqueIds": true,
+        "cta": true,
+        "hubContentPreserved": true,
+        "hubRelatedPreserved": true,
+        "supplementContentPreserved": true,
+        "sitemap": true,
+        "uniqueTitle": true,
+        "faq": true
+      }
+    },
+    {
+      "key": "missouri-changing-coverage",
+      "checks": {
+        "tsxSyntax": true,
+        "sharedStyles": true,
+        "noIllinoisLeak": true,
+        "uniqueIds": true,
+        "cta": true,
+        "hubContentPreserved": true,
+        "hubRelatedPreserved": true,
+        "supplementContentPreserved": true,
+        "sitemap": true,
+        "uniqueTitle": true,
+        "faq": true
+      }
+    },
+    {
+      "key": "vermont-changing-coverage",
+      "checks": {
+        "tsxSyntax": true,
+        "sharedStyles": true,
+        "noIllinoisLeak": true,
+        "uniqueIds": true,
+        "cta": true,
+        "hubContentPreserved": true,
+        "hubRelatedPreserved": true,
+        "supplementContentPreserved": true,
+        "sitemap": true,
+        "uniqueTitle": true,
+        "faq": true
+      }
+    },
+    {
+      "key": "washington-changing-coverage",
+      "checks": {
+        "tsxSyntax": true,
+        "sharedStyles": true,
+        "noIllinoisLeak": true,
+        "uniqueIds": true,
+        "cta": true,
+        "hubContentPreserved": true,
+        "hubRelatedPreserved": true,
+        "supplementContentPreserved": true,
+        "sitemap": true,
+        "uniqueTitle": true,
+        "faq": true
+      }
+    },
+    {
+      "key": "wyoming-changing-coverage",
+      "checks": {
+        "tsxSyntax": true,
+        "sharedStyles": true,
+        "noIllinoisLeak": true,
+        "uniqueIds": true,
+        "cta": true,
+        "hubContentPreserved": true,
+        "hubRelatedPreserved": true,
+        "supplementContentPreserved": true,
+        "sitemap": true,
+        "uniqueTitle": true,
+        "faq": true
+      }
+    }
+  ]
+}

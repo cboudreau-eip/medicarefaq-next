@@ -56,6 +56,7 @@ export default function WashingtonMedicareSupplementPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
       <PageContent />
+    <p className="container my-6">Considering a replacement policy? Read our <a className="text-[#0066cc] underline" href="/medicare-by-state/washington/changing-medicare-coverage/">Washington Medicare coverage switching guide</a> before changing coverage.</p>
     <StateHubBacklink slug="washington" name="Washington" />
     </SiteLayout>
   );

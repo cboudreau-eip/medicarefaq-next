@@ -1,0 +1,32 @@
+[
+  {
+    "key": "indiana-changing-coverage",
+    "path": "/medicare-by-state/indiana/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in Indiana",
+    "slug": "indiana"
+  },
+  {
+    "key": "missouri-changing-coverage",
+    "path": "/medicare-by-state/missouri/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in Missouri",
+    "slug": "missouri"
+  },
+  {
+    "key": "vermont-changing-coverage",
+    "path": "/medicare-by-state/vermont/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in Vermont",
+    "slug": "vermont"
+  },
+  {
+    "key": "washington-changing-coverage",
+    "path": "/medicare-by-state/washington/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in Washington",
+    "slug": "washington"
+  },
+  {
+    "key": "wyoming-changing-coverage",
+    "path": "/medicare-by-state/wyoming/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in Wyoming",
+    "slug": "wyoming"
+  }
+]

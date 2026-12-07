@@ -356,7 +356,12 @@
     "https://www.medicarefaq.com/medicare-by-state/new-hampshire/medicare-under-65/",
     "https://www.medicarefaq.com/medicare-by-state/oklahoma/medicare-under-65/",
     "https://www.medicarefaq.com/medicare-by-state/south-dakota/medicare-under-65/",
-    "https://www.medicarefaq.com/blog/what-to-do-when-medicare-hospice-caps-affect-your-care/"
+    "https://www.medicarefaq.com/blog/what-to-do-when-medicare-hospice-caps-affect-your-care/",
+    "https://www.medicarefaq.com/medicare-by-state/indiana/changing-medicare-coverage/",
+    "https://www.medicarefaq.com/medicare-by-state/missouri/changing-medicare-coverage/",
+    "https://www.medicarefaq.com/medicare-by-state/vermont/changing-medicare-coverage/",
+    "https://www.medicarefaq.com/medicare-by-state/washington/changing-medicare-coverage/",
+    "https://www.medicarefaq.com/medicare-by-state/wyoming/changing-medicare-coverage/"
   ],
   "automatic": {
     "/blog/medicare-acos-to-waive-part-b-copays-key-changes-in-2027/": {
@@ -1162,6 +1167,26 @@
     "/blog/what-to-do-when-medicare-hospice-caps-affect-your-care/": {
       "variant": "medicare",
       "description": "Exploring Medicare coverage options? Enter your ZIP code to compare plans in your area."
+    },
+    "/medicare-by-state/indiana/changing-medicare-coverage/": {
+      "variant": "medicare",
+      "description": "Considering a Medicare coverage change? Compare options and confirm your enrollment rights, doctors and prescriptions. This form does not cancel or change your current coverage."
+    },
+    "/medicare-by-state/missouri/changing-medicare-coverage/": {
+      "variant": "medicare",
+      "description": "Considering a Medicare coverage change? Compare options and confirm your enrollment rights, doctors and prescriptions. This form does not cancel or change your current coverage."
+    },
+    "/medicare-by-state/vermont/changing-medicare-coverage/": {
+      "variant": "medicare",
+      "description": "Considering a Medicare coverage change? Compare options and confirm your enrollment rights, doctors and prescriptions. This form does not cancel or change your current coverage."
+    },
+    "/medicare-by-state/washington/changing-medicare-coverage/": {
+      "variant": "medicare",
+      "description": "Considering a Medicare coverage change? Compare options and confirm your enrollment rights, doctors and prescriptions. This form does not cancel or change your current coverage."
+    },
+    "/medicare-by-state/wyoming/changing-medicare-coverage/": {
+      "variant": "medicare",
+      "description": "Considering a Medicare coverage change? Compare options and confirm your enrollment rights, doctors and prescriptions. This form does not cancel or change your current coverage."
     }
   }
 }

@@ -3,6 +3,11 @@
   "slug": "wyoming",
   "related": [
     {
+      "title": "Changing Medicare Coverage in Wyoming",
+      "description": "Review Wyoming Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.",
+      "href": "/medicare-by-state/wyoming/changing-medicare-coverage/"
+    },
+    {
       "title": "Wyoming Medicare Supplement",
       "description": "Explore state Medigap coverage and policy choices.",
       "href": "/medicare-supplement-plans/wyoming/"
@@ -329,6 +334,10 @@
       "level": 2,
       "text": "Enrollment and changing coverage",
       "id": "enrollment"
+    },
+    {
+      "type": "paragraph",
+      "content": "Planning a change? Read [Changing Medicare Coverage in Wyoming](/medicare-by-state/wyoming/changing-medicare-coverage/) for state Medigap protections, Medicare election dates and a coverage-transition checklist."
     },
     {
       "type": "list",

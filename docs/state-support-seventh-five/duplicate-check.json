@@ -1,0 +1,324 @@
+{
+  "checked": "2026-12-07T12:38:17.134Z",
+  "maps": [
+    {
+      "url": "https://www.medicarefaq.com/sitemap.xml",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/pages/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/plans/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/faqs/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/blog/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/enrollment/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/original-medicare/",
+      "status": 200
+    }
+  ],
+  "total": 806,
+  "pages": [
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/indiana/",
+      "status": 200,
+      "title": "Medicare in Indiana: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Indiana guide",
+        "Indiana at a glance",
+        "How Medicare coverage fits together in Indiana",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Indiana Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Indiana by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Indiana",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Indiana",
+        "Frequently asked questions",
+        "Can I use Indiana’s birthday rule to change from Plan G to Plan N?",
+        "Does the birthday rule let me leave Advantage and automatically get Medigap?",
+        "Sources and review notes",
+        "Explore more Indiana guides",
+        "Indiana Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/vermont/",
+      "status": 200,
+      "title": "Medicare in Vermont: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Vermont guide",
+        "Vermont at a glance",
+        "How Medicare coverage fits together in Vermont",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Vermont Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Vermont by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Vermont",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Vermont",
+        "Frequently asked questions",
+        "Does Vermont guarantee every Medigap switch year-round?",
+        "Should I use an old Vermont SLMB application guide?",
+        "Sources and review notes",
+        "Explore more Vermont guides",
+        "Vermont Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/washington/",
+      "status": 200,
+      "title": "Medicare in Washington: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Washington guide",
+        "Washington at a glance",
+        "How Medicare coverage fits together in Washington",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Washington Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Washington by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Washington",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Washington",
+        "Frequently asked questions",
+        "Can I switch from Washington Medigap Plan A to Plan G without health questions?",
+        "Does Washington’s Medigap rule let me leave Medicare Advantage whenever I want?",
+        "Sources and review notes",
+        "Explore more Washington guides",
+        "Washington Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/wyoming/",
+      "status": 200,
+      "title": "Medicare in Wyoming: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Wyoming guide",
+        "Wyoming at a glance",
+        "How Medicare coverage fits together in Wyoming",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Wyoming Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Wyoming by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Wyoming",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Wyoming",
+        "Frequently asked questions",
+        "Does Wyoming have a Medigap birthday rule?",
+        "Does Wyoming’s birthday window start on the first of the month?",
+        "Sources and review notes",
+        "Explore more Wyoming guides",
+        "Wyoming Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/missouri/",
+      "status": 200,
+      "title": "Medicare in Missouri: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Missouri guide",
+        "Missouri at a glance",
+        "How Medicare coverage fits together in Missouri",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Missouri Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Missouri by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Missouri",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Missouri",
+        "Frequently asked questions",
+        "Is Missouri’s Medigap anniversary rule based on my birthday?",
+        "Can I automatically change from Plan G to Plan N under Missouri’s anniversary rule?",
+        "Sources and review notes",
+        "Explore more Missouri guides",
+        "Missouri Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/indiana/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Indiana 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in Indiana",
+        "Mutual of Omaha",
+        "AARP / UnitedHealthcare",
+        "Humana",
+        "Cigna",
+        "Wellabe",
+        "Medicare Supplement Prices in Indiana",
+        "Plan G vs. Plan N in Indiana",
+        "Indiana Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Indiana ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/missouri/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Missouri 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Missouri Has the Anniversary Rule - Not the Birthday Rule",
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in Missouri",
+        "Mutual of Omaha",
+        "AARP / UnitedHealthcare",
+        "Cigna / HealthSpring",
+        "State Farm",
+        "Wellabe (formerly CUNA Mutual)",
+        "Medicare Supplement Prices in Missouri",
+        "Plan G vs. Plan N in Missouri",
+        "Missouri Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Area"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/vermont/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Vermont (2026) | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Compare the Best Medicare Supplement Plans in Vermont",
+        "Medco Containment",
+        "State Farm",
+        "Humana",
+        "AARP / UnitedHealthcare",
+        "AFLAC",
+        "Medicare Supplement Prices in Vermont",
+        "Plan G vs. Plan N in Vermont",
+        "Vermont Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Vermont"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/washington/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Washington State 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in Washington",
+        "Premera Blue Cross",
+        "Regence BlueShield",
+        "AARP/UnitedHealthcare",
+        "Mutual of Omaha",
+        "Cigna Healthcare",
+        "Medicare Supplement Prices in Washington State",
+        "Plan G vs. Plan N in Washington",
+        "Washington Medigap Rules You Should Know",
+        "Year-Round Plan Switching",
+        "Open Enrollment Period (OEP)",
+        "Issue-Age Rating Available",
+        "Washington OIC Regulation",
+        "How We Score Washington Medigap Carriers",
+        "Washington Medicare Supplement FAQ",
+        "Ready to Compare Washington Medigap Rates?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/wyoming/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Wyoming (2026) | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Compare the Best Medicare Supplement Plans in Wyoming",
+        "LifeShield National",
+        "MedMutual Protect (Medical Mutual of Ohio)",
+        "Transamerica",
+        "State Farm",
+        "Montana Health Co-Op",
+        "Medicare Supplement Prices in Wyoming",
+        "Plan G vs. Plan N in Wyoming",
+        "Wyoming Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Wyoming ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/vermont-medigap-plans/",
+      "status": 200,
+      "title": "Vermont Medigap Plans 2026: Medicare Supplement in VT | MedicareFAQ",
+      "headings": [
+        "Medigap in Vermont",
+        "Vermont Medigap Rules",
+        "Top Carriers in Vermont",
+        "Most Popular Plans in Vermont",
+        "Explore Medigap Plans in Nearby States",
+        "Compare Vermont Medigap Rates"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/missouri-medigap-plans/",
+      "status": 200,
+      "title": "Missouri Medigap Plans 2026: Best Medicare Supplement Plans in MO | MedicareFAQ",
+      "headings": [
+        "Medigap in Missouri",
+        "Missouri Medigap Rules",
+        "Top Carriers in Missouri",
+        "Most Popular Plans in Missouri",
+        "Explore Medigap Plans in Nearby States",
+        "Compare Missouri Medigap Rates"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/wyoming-medigap-plans/",
+      "status": 200,
+      "title": "Wyoming Medigap Plans 2026: Medicare Supplement Plans in WY | MedicareFAQ",
+      "headings": [
+        "Medigap in Wyoming",
+        "Wyoming Medigap Rules",
+        "Top Carriers in Wyoming",
+        "Most Popular Plans in Wyoming",
+        "Explore Medigap Plans in Nearby States",
+        "Compare Wyoming Medigap Rates"
+      ]
+    }
+  ],
+  "proposedAbsent": true
+}

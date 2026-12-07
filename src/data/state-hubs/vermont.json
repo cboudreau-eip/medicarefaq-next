@@ -3,6 +3,11 @@
   "slug": "vermont",
   "related": [
     {
+      "title": "Changing Medicare Coverage in Vermont",
+      "description": "Review Vermont Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.",
+      "href": "/medicare-by-state/vermont/changing-medicare-coverage/"
+    },
+    {
       "title": "Vermont Medicare Supplement",
       "description": "Explore state Medigap coverage and policy choices.",
       "href": "/medicare-supplement-plans/vermont/"
@@ -329,6 +334,10 @@
       "level": 2,
       "text": "Enrollment and changing coverage",
       "id": "enrollment"
+    },
+    {
+      "type": "paragraph",
+      "content": "Planning a change? Read [Changing Medicare Coverage in Vermont](/medicare-by-state/vermont/changing-medicare-coverage/) for state Medigap protections, Medicare election dates and a coverage-transition checklist."
     },
     {
       "type": "list",

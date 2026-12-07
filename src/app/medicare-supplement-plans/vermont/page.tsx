@@ -46,6 +46,7 @@ export default function VermontPageContentPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
       <PageContent />
+    <p className="container my-6">Considering a replacement policy? Read our <a className="text-[#0066cc] underline" href="/medicare-by-state/vermont/changing-medicare-coverage/">Vermont Medicare coverage switching guide</a> before changing coverage.</p>
     <StateHubBacklink slug="vermont" name="Vermont" />
     </SiteLayout>
   );
