@@ -1,0 +1,32 @@
+[
+  {
+    "key": "florida-cost-help",
+    "path": "/medicare-by-state/florida/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in Florida",
+    "slug": "florida"
+  },
+  {
+    "key": "texas-cost-help",
+    "path": "/medicare-by-state/texas/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in Texas",
+    "slug": "texas"
+  },
+  {
+    "key": "ohio-cost-help",
+    "path": "/medicare-by-state/ohio/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in Ohio",
+    "slug": "ohio"
+  },
+  {
+    "key": "georgia-cost-help",
+    "path": "/medicare-by-state/georgia/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in Georgia",
+    "slug": "georgia"
+  },
+  {
+    "key": "north-carolina-cost-help",
+    "path": "/medicare-by-state/north-carolina/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in North Carolina",
+    "slug": "north-carolina"
+  }
+]

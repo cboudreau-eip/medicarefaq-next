@@ -1,0 +1,181 @@
+{
+  "ok": true,
+  "checked": "2026-12-07T20:06:32.080Z",
+  "results": [
+    {
+      "url": "https://www.myflfamilies.com/medicaid/",
+      "status": 200,
+      "finalUrl": "https://www.myflfamilies.com/medicaid/"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/costs/help/medicare-savings-programs",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/costs/help/medicare-savings-programs"
+    },
+    {
+      "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+      "status": 200,
+      "finalUrl": "https://www.ssa.gov/medicare/part-d-extra-help"
+    },
+    {
+      "url": "https://elderaffairs.org/programs-and-services/health-expenses-help/",
+      "status": 200,
+      "finalUrl": "https://elderaffairs.org/programs-and-services/health-expenses-help/"
+    },
+    {
+      "url": "https://www.medicare.gov/prescription-payment-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/prescription-payment-plan"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/florida/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/florida/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/medicare-savings-programs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/medicare-savings-programs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/florida/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/florida/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/florida/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/florida/"
+    },
+    {
+      "url": "https://elderaffairs.org/contact-us/",
+      "status": 200,
+      "finalUrl": "https://elderaffairs.org/contact-us/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/texas/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/texas/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/texas/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/texas/"
+    },
+    {
+      "url": "https://fhb.hhs.texas.gov/handbooks/medicaid-elderly-people-disabilities-handbook/appendix-ix-medicare-savings-program-information",
+      "status": 200,
+      "finalUrl": "https://fhb.hhs.texas.gov/handbooks/medicaid-elderly-people-disabilities-handbook/appendix-ix-medicare-savings-program-information"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/texas/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/texas/"
+    },
+    {
+      "url": "https://fhb.hhs.texas.gov/forms/1000-1999/form-h1200-application-assistance-your-texas-benefits",
+      "status": 200,
+      "finalUrl": "https://fhb.hhs.texas.gov/forms/1000-1999/form-h1200-application-assistance-your-texas-benefits"
+    },
+    {
+      "url": "https://hhs.texas.gov/Services/Health/Medicare",
+      "status": 200,
+      "finalUrl": "https://www.hhs.texas.gov/services/health/medicare"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/ohio/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/ohio/"
+    },
+    {
+      "url": "https://dam.assets.ohio.gov/image/upload/medicaid.ohio.gov/Resources/Publications/Materials/English/MedicarePremiumAssistanceProgram.pdf",
+      "status": 200,
+      "finalUrl": "https://dam.assets.ohio.gov/image/upload/medicaid.ohio.gov/Resources/Publications/Materials/English/MedicarePremiumAssistanceProgram.pdf"
+    },
+    {
+      "url": "https://www.cms.gov/about-cms/contact/directory/ohio-senior-health-insurance-information-program-oshiip/1562171",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/about-cms/contact/directory/ohio-senior-health-insurance-information-program-oshiip/1562171"
+    },
+    {
+      "url": "https://codes.ohio.gov/ohio-administrative-code/rule-5160:1-3-02.1",
+      "status": 200,
+      "finalUrl": "https://codes.ohio.gov/ohio-administrative-code/rule-5160:1-3-02.1"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/ohio/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/ohio/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/ohio/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/ohio/"
+    },
+    {
+      "url": "https://dfcs.georgia.gov/apply-medicaid",
+      "status": 200,
+      "finalUrl": "https://dfcs.georgia.gov/apply-medicaid"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/georgia/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/georgia/"
+    },
+    {
+      "url": "https://medicaid.georgia.gov/medicare-savings-plans-programs-faqs",
+      "status": 200,
+      "finalUrl": "https://medicaid.georgia.gov/medicare-savings-plans-programs-faqs"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/georgia/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/georgia/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/georgia/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/georgia/"
+    },
+    {
+      "url": "https://aging.georgia.gov/georgia-ship",
+      "status": 200,
+      "finalUrl": "https://aging.georgia.gov/georgia-ship"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/north-carolina/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/north-carolina/"
+    },
+    {
+      "url": "https://www.ncdoi.gov/consumers/medicare-and-seniors-health-insurance-information-program-shiip/get-help-paying-your-medicare-costs",
+      "status": 200,
+      "finalUrl": "https://www.ncdoi.gov/consumers/medicare-and-seniors-health-insurance-information-program-shiip/get-help-paying-your-medicare-costs"
+    },
+    {
+      "url": "https://www.ncdoi.gov/consumers/new-medicare",
+      "status": 200,
+      "finalUrl": "https://www.ncdoi.gov/consumers/new-medicare"
+    },
+    {
+      "url": "https://medicaid.ncdhhs.gov/apply",
+      "status": 200,
+      "finalUrl": "https://medicaid.ncdhhs.gov/apply"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/north-carolina/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/north-carolina/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/north-carolina/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/north-carolina/"
+    },
+    {
+      "url": "https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program"
+    }
+  ]
+}
