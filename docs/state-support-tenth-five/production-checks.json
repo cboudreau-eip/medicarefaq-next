@@ -1,0 +1,194 @@
+{
+  "checked": "2026-12-07T14:57:19.374Z",
+  "base": "https://www.medicarefaq.com",
+  "ok": true,
+  "results": [
+    {
+      "key": "tennessee-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/tennessee/",
+      "words": 1466,
+      "ctaFraction": 0.117,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "utah-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/utah/",
+      "words": 1459,
+      "ctaFraction": 0.117,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "alaska-under-65",
+      "url": "https://www.medicarefaq.com/medicare-by-state/alaska/medicare-under-65/",
+      "words": 1339,
+      "ctaFraction": 0.165,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "virginia-under-65",
+      "url": "https://www.medicarefaq.com/medicare-by-state/virginia/medicare-under-65/",
+      "words": 1355,
+      "ctaFraction": 0.159,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "hawaii-changing-coverage",
+      "url": "https://www.medicarefaq.com/medicare-by-state/hawaii/changing-medicare-coverage/",
+      "words": 1628,
+      "ctaFraction": 0.144,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/medicare-by-state/tennessee/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/tennessee/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/utah/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/utah/",
+      "status": 200
+    },
+    {
+      "path": "/blog/utah-birthday-rule/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/alaska/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/alaska/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/virginia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/virginia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/hawaii/",
+      "status": 200
+    },
+    {
+      "path": "/original-medicare/medicare-enrollment-periods/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/hawaii/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-guaranteed-issue/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/switch-medicare-advantage-to-medicare-supplement/",
+      "status": 200
+    },
+    {
+      "path": "/blog/hmsa-plan-termination-may-raise-costs-for-hawaii-seniors/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}
