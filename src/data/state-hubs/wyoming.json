@@ -3,6 +3,11 @@
   "slug": "wyoming",
   "related": [
     {
+      "title": "Medicare Part D Plans in Wyoming: Compare 2027 Coverage",
+      "description": "Compare 2027 Wyoming Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
+      "href": "/medicare-part-d/wyoming/"
+    },
+    {
       "title": "Changing Medicare Coverage in Wyoming",
       "description": "Review Wyoming Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.",
       "href": "/medicare-by-state/wyoming/changing-medicare-coverage/"
@@ -281,6 +286,10 @@
       "level": 2,
       "text": "Compare Part D using your prescriptions",
       "id": "compare-part-d-using-your-prescriptions"
+    },
+    {
+      "type": "paragraph",
+      "content": "See our [Wyoming Part D comparison guide](/medicare-part-d/wyoming/) for 2027 plan IDs, carrier premiums, deductible differences and a prescription-and-pharmacy checklist."
     },
     {
       "type": "paragraph",

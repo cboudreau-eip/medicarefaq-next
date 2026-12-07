@@ -401,7 +401,12 @@
     "https://www.medicarefaq.com/medicare-part-d/missouri/",
     "https://www.medicarefaq.com/medicare-part-d/indiana/",
     "https://www.medicarefaq.com/medicare-part-d/washington/",
-    "https://www.medicarefaq.com/medicare-part-d/rhode-island/"
+    "https://www.medicarefaq.com/medicare-part-d/rhode-island/",
+    "https://www.medicarefaq.com/medicare-part-d/hawaii/",
+    "https://www.medicarefaq.com/medicare-part-d/new-mexico/",
+    "https://www.medicarefaq.com/medicare-part-d/west-virginia/",
+    "https://www.medicarefaq.com/medicare-part-d/wyoming/",
+    "https://www.medicarefaq.com/medicare-part-d/new-hampshire/"
   ],
   "automatic": {
     "/blog/medicare-acos-to-waive-part-b-copays-key-changes-in-2027/": {
@@ -1385,6 +1390,26 @@
       "description": "Compare prescription coverage options in your area, then verify your medicines, pharmacies and total annual costs. This form does not apply for Extra Help."
     },
     "/medicare-part-d/rhode-island/": {
+      "variant": "part-d",
+      "description": "Compare prescription coverage options in your area, then verify your medicines, pharmacies and total annual costs. This form does not apply for Extra Help."
+    },
+    "/medicare-part-d/hawaii/": {
+      "variant": "part-d",
+      "description": "Compare prescription coverage options in your area, then verify your medicines, pharmacies and total annual costs. This form does not apply for Extra Help."
+    },
+    "/medicare-part-d/new-mexico/": {
+      "variant": "part-d",
+      "description": "Compare prescription coverage options in your area, then verify your medicines, pharmacies and total annual costs. This form does not apply for Extra Help."
+    },
+    "/medicare-part-d/west-virginia/": {
+      "variant": "part-d",
+      "description": "Compare prescription coverage options in your area, then verify your medicines, pharmacies and total annual costs. This form does not apply for Extra Help."
+    },
+    "/medicare-part-d/wyoming/": {
+      "variant": "part-d",
+      "description": "Compare prescription coverage options in your area, then verify your medicines, pharmacies and total annual costs. This form does not apply for Extra Help."
+    },
+    "/medicare-part-d/new-hampshire/": {
       "variant": "part-d",
       "description": "Compare prescription coverage options in your area, then verify your medicines, pharmacies and total annual costs. This form does not apply for Extra Help."
     }

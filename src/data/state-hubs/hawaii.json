@@ -3,6 +3,11 @@
   "slug": "hawaii",
   "related": [
     {
+      "title": "Medicare Part D Plans in Hawaii: Compare 2027 Coverage",
+      "description": "Compare 2027 Hawaii Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
+      "href": "/medicare-part-d/hawaii/"
+    },
+    {
       "title": "Changing Medicare Coverage in Hawaii",
       "description": "Review Hawaii Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.",
       "href": "/medicare-by-state/hawaii/changing-medicare-coverage/"
@@ -281,6 +286,10 @@
       "level": 2,
       "text": "Compare Part D using your prescriptions",
       "id": "compare-part-d-using-your-prescriptions"
+    },
+    {
+      "type": "paragraph",
+      "content": "See our [Hawaii Part D comparison guide](/medicare-part-d/hawaii/) for 2027 plan IDs, carrier premiums, deductible differences and a prescription-and-pharmacy checklist."
     },
     {
       "type": "paragraph",

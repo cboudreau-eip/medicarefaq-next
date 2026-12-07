@@ -1,0 +1,32 @@
+[
+  {
+    "key": "hawaii-part-d",
+    "path": "/medicare-part-d/hawaii/",
+    "title": "Medicare Part D Plans in Hawaii: Compare 2027 Coverage",
+    "slug": "hawaii"
+  },
+  {
+    "key": "new-mexico-part-d",
+    "path": "/medicare-part-d/new-mexico/",
+    "title": "Medicare Part D Plans in New Mexico: Compare 2027 Coverage",
+    "slug": "new-mexico"
+  },
+  {
+    "key": "west-virginia-part-d",
+    "path": "/medicare-part-d/west-virginia/",
+    "title": "Medicare Part D Plans in West Virginia: Compare 2027 Coverage",
+    "slug": "west-virginia"
+  },
+  {
+    "key": "wyoming-part-d",
+    "path": "/medicare-part-d/wyoming/",
+    "title": "Medicare Part D Plans in Wyoming: Compare 2027 Coverage",
+    "slug": "wyoming"
+  },
+  {
+    "key": "new-hampshire-part-d",
+    "path": "/medicare-part-d/new-hampshire/",
+    "title": "Medicare Part D Plans in New Hampshire: Compare 2027 Coverage",
+    "slug": "new-hampshire"
+  }
+]

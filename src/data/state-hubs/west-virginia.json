@@ -9,6 +9,11 @@
   "helpUrl": "https://wvstateu.edu/about/community/metro-aaa/state-health-insurance-program-ship/",
   "related": [
     {
+      "title": "Medicare Part D Plans in West Virginia: Compare 2027 Coverage",
+      "description": "Compare 2027 West Virginia Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
+      "href": "/medicare-part-d/west-virginia/"
+    },
+    {
       "title": "Changing Medicare Coverage in West Virginia",
       "description": "Review West Virginia Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.",
       "href": "/medicare-by-state/west-virginia/changing-medicare-coverage/"
@@ -281,6 +286,10 @@
       "level": 2,
       "text": "Compare Part D using your prescriptions",
       "id": "compare-part-d-using-your-prescriptions"
+    },
+    {
+      "type": "paragraph",
+      "content": "See our [West Virginia Part D comparison guide](/medicare-part-d/west-virginia/) for 2027 plan IDs, carrier premiums, deductible differences and a prescription-and-pharmacy checklist."
     },
     {
       "type": "paragraph",

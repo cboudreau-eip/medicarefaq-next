@@ -1,0 +1,31 @@
+{
+  "source": "https://www.cms.gov/files/zip/cy2027-landscape-202611.zip",
+  "sha256": "f93171115b666e7ceabeea38ae5b73f6b1d488c2c01add78fc5deccecdff984d",
+  "checked": "2026-12-07",
+  "counts": [
+    {
+      "state": "Hawaii",
+      "count": 8
+    },
+    {
+      "state": "New Mexico",
+      "count": 10
+    },
+    {
+      "state": "West Virginia",
+      "count": 8
+    },
+    {
+      "state": "Wyoming",
+      "count": 9
+    },
+    {
+      "state": "New Hampshire",
+      "count": 8
+    }
+  ],
+  "uniquePlans": true,
+  "noSanctions": true,
+  "allCounties": true,
+  "coverageYear": 2027
+}

@@ -1,0 +1,423 @@
+{
+  "checked": "2026-12-07T18:53:46.088Z",
+  "maps": [
+    {
+      "url": "https://www.medicarefaq.com/sitemap.xml",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/pages/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/plans/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/faqs/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/blog/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/enrollment/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/original-medicare/",
+      "status": 200
+    }
+  ],
+  "total": 851,
+  "pages": [
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/hawaii/changing-medicare-coverage/",
+      "status": 200,
+      "title": "Changing Medicare Coverage in Hawaii: Switching Guide | MedicareFAQ",
+      "headings": [
+        "In this Hawaii guide",
+        "At a glance",
+        "Start with the coverage change you want",
+        "Explore Your Medicare Coverage Options",
+        "Match the change to a Medicare enrollment window",
+        "Hawaii Medigap rights: identify the protection before replacing coverage",
+        "Leaving Medicare Advantage for Original Medicare",
+        "Compare plans and carriers before submitting applications",
+        "What changes nationally, by state and by county",
+        "A plan-ending letter: check the exact coverage and deadlines",
+        "Moving, losing coverage or receiving a termination notice",
+        "Your coverage-change checklist",
+        "Sources and review date",
+        "Frequently asked questions",
+        "Does Hawaii’s fall Medicare enrollment period guarantee a Medigap replacement?",
+        "Can I assume a familiar HMSA plan name will renew automatically?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/wyoming/changing-medicare-coverage/",
+      "status": 200,
+      "title": "Changing Medicare Coverage in Wyoming: Switching Guide | MedicareFAQ",
+      "headings": [
+        "In this Wyoming guide",
+        "At a glance",
+        "Start with the coverage change you want",
+        "Explore Your Medicare Coverage Options",
+        "Match the change to a Medicare enrollment window",
+        "Wyoming’s birthday window and replacement-benefit limits",
+        "Leaving Medicare Advantage for Original Medicare",
+        "Compare plans and carriers before submitting applications",
+        "What changes nationally, by state and by county",
+        "Moving, losing coverage or receiving a termination notice",
+        "Your coverage-change checklist",
+        "Sources and review date",
+        "Frequently asked questions",
+        "Does Wyoming’s window start on the first day of my birthday month?",
+        "Can I automatically upgrade high-deductible G to standard G under the birthday rule?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-hampshire/medicare-under-65/",
+      "status": 200,
+      "title": "Medicare Under 65 in New Hampshire: Eligibility and Coverage | MedicareFAQ",
+      "headings": [
+        "In this New Hampshire guide",
+        "At a glance",
+        "How Medicare before 65 works in New Hampshire",
+        "Explore Your Medicare Coverage Options",
+        "New Hampshire links protected enrollment to Part B, regardless of age",
+        "Compare coverage and carriers using the same facts",
+        "Local treatment and referral checks",
+        "ESRD, treatment access and existing insurance",
+        "Prepare before your enrollment window closes",
+        "Prescription costs and financial help",
+        "What changes at age 65?",
+        "National, New Hampshire and county differences",
+        "Sources and review notes",
+        "Frequently asked questions",
+        "Does New Hampshire’s initial Medigap protection apply before age 65?",
+        "Is Medigap Plan A the same as Medicare Part A?",
+        "Will I have another Medigap opportunity at 65?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/west-virginia/changing-medicare-coverage/",
+      "status": 200,
+      "title": "Changing Medicare Coverage in West Virginia: Switching Guide | MedicareFAQ",
+      "headings": [
+        "In this West Virginia guide",
+        "At a glance",
+        "Start with the coverage change you want",
+        "Explore Your Medicare Coverage Options",
+        "Match the change to a Medicare enrollment window",
+        "West Virginia’s birthday replacement rule",
+        "Leaving Medicare Advantage for Original Medicare",
+        "Compare plans and carriers before submitting applications",
+        "What changes nationally, by state and by county",
+        "Moving, losing coverage or receiving a termination notice",
+        "Your coverage-change checklist",
+        "Sources and review date",
+        "Frequently asked questions",
+        "Can I use West Virginia’s birthday rule to switch to any insurer?",
+        "Does West Virginia’s birthday window start on my birthday?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-mexico/changing-medicare-coverage/",
+      "status": 200,
+      "title": "Changing Medicare Coverage in New Mexico: Switching Guide | MedicareFAQ",
+      "headings": [
+        "In this New Mexico guide",
+        "At a glance",
+        "Start with the coverage change you want",
+        "Explore Your Medicare Coverage Options",
+        "Match the change to a Medicare enrollment window",
+        "New Mexico’s birthday rule starts January 1, 2027",
+        "Leaving Medicare Advantage for Original Medicare",
+        "Compare plans and carriers before submitting applications",
+        "What changes nationally, by state and by county",
+        "Moving, losing coverage or receiving a termination notice",
+        "Your coverage-change checklist",
+        "Sources and review date",
+        "Frequently asked questions",
+        "Can I use New Mexico’s new birthday rule in December 2026?",
+        "Does the New Mexico birthday rule let me leave Medicare Advantage and buy Medigap?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-hampshire/",
+      "status": 200,
+      "title": "Medicare in New Hampshire: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this New Hampshire guide",
+        "New Hampshire at a glance",
+        "How Medicare coverage fits together in New Hampshire",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "New Hampshire Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in New Hampshire by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in New Hampshire",
+        "Enrollment and changing coverage",
+        "Local Medicare help in New Hampshire",
+        "Frequently asked questions",
+        "Does New Hampshire protect initial Medigap applications before 65?",
+        "Can a New Hampshire Advantage plan cover my Boston specialist?",
+        "Sources and review notes",
+        "Explore more New Hampshire guides",
+        "Medicare Under 65 in New Hampshire: Eligibility and Coverage",
+        "New Hampshire Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/west-virginia/",
+      "status": 200,
+      "title": "Medicare in West Virginia: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this West Virginia guide",
+        "West Virginia at a glance",
+        "How Medicare coverage fits together in West Virginia",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "West Virginia Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in West Virginia by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in West Virginia",
+        "Enrollment and changing coverage",
+        "Local Medicare help in West Virginia",
+        "Frequently asked questions",
+        "Can West Virginia’s birthday rule move me to any insurer?",
+        "Can I use the birthday rule immediately after buying Medigap?",
+        "Sources and review notes",
+        "Explore more West Virginia guides",
+        "Changing Medicare Coverage in West Virginia",
+        "West Virginia Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/hawaii/",
+      "status": 200,
+      "title": "Medicare in Hawaii: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Hawaii guide",
+        "Hawaii at a glance",
+        "How Medicare coverage fits together in Hawaii",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Hawaii Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Hawaii by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Hawaii",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Hawaii",
+        "Frequently asked questions",
+        "Does Hawaii’s Medigap enrollment protection apply before age 65?",
+        "Does a Hawaii plan automatically cover care on another island?",
+        "Sources and review notes",
+        "Explore more Hawaii guides",
+        "Changing Medicare Coverage in Hawaii",
+        "Hawaii Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-mexico/",
+      "status": 200,
+      "title": "Medicare in New Mexico: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this New Mexico guide",
+        "New Mexico at a glance",
+        "How Medicare coverage fits together in New Mexico",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "New Mexico Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in New Mexico by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in New Mexico",
+        "Enrollment and changing coverage",
+        "Local Medicare help in New Mexico",
+        "Frequently asked questions",
+        "When does New Mexico’s Medigap birthday rule begin?",
+        "Does the New Mexico birthday rule let me leave Medicare Advantage at any time?",
+        "Sources and review notes",
+        "Explore more New Mexico guides",
+        "Changing Medicare Coverage in New Mexico",
+        "New Mexico Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/wyoming/",
+      "status": 200,
+      "title": "Medicare in Wyoming: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Wyoming guide",
+        "Wyoming at a glance",
+        "How Medicare coverage fits together in Wyoming",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Wyoming Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Wyoming by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Wyoming",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Wyoming",
+        "Frequently asked questions",
+        "Does Wyoming have a Medigap birthday rule?",
+        "Does Wyoming’s birthday window start on the first of the month?",
+        "Sources and review notes",
+        "Explore more Wyoming guides",
+        "Changing Medicare Coverage in Wyoming",
+        "Wyoming Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/hawaii/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Hawaii 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Compare the Best Medicare Supplement Plans in Hawaii",
+        "USAA",
+        "Transamerica",
+        "State Farm",
+        "Globe Life",
+        "Mutual of Omaha",
+        "Hawaii Medigap Premium Comparison",
+        "Plan G vs. Plan N in Hawaii",
+        "Hawaii Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Compare Hawaii Medigap Rates Before You Enroll"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/new-hampshire/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in New Hampshire 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in New Hampshire",
+        "Anthem Blue Cross Blue Shield",
+        "State Farm",
+        "First Health Life and Health",
+        "Mutual of Omaha",
+        "Transamerica",
+        "Medicare Supplement Prices in New Hampshire",
+        "Plan G vs. Plan N in New Hampshire",
+        "New Hampshire Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your New Hampshire ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/new-mexico/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in New Mexico 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in New Mexico",
+        "MedMutual Protect",
+        "State Farm",
+        "Government Personnel Mutual (GPM)",
+        "Transamerica",
+        "United American",
+        "Medicare Supplement Prices in New Mexico",
+        "Plan G vs. Plan N in New Mexico",
+        "New Mexico Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your New Mexico ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/west-virginia/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in West Virginia (2026) | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Compare the Best Medicare Supplement Plans in West Virginia",
+        "Government Personnel Mutual (GPM)",
+        "MedMutual Protect (Medical Mutual of Ohio)",
+        "USAA",
+        "The Health Plan (THP Insurance Co.)",
+        "Transamerica",
+        "Medicare Supplement Prices in West Virginia",
+        "Plan G vs. Plan N in West Virginia",
+        "West Virginia Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your West Virginia ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/wyoming/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Wyoming (2026) | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Compare the Best Medicare Supplement Plans in Wyoming",
+        "LifeShield National",
+        "MedMutual Protect (Medical Mutual of Ohio)",
+        "Transamerica",
+        "State Farm",
+        "Montana Health Co-Op",
+        "Medicare Supplement Prices in Wyoming",
+        "Plan G vs. Plan N in Wyoming",
+        "Wyoming Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Wyoming ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/new-mexico-medigap-plans/",
+      "status": 200,
+      "title": "New Mexico Medigap Plans 2026: Medicare Supplement in NM | MedicareFAQ",
+      "headings": [
+        "Medigap in New Mexico",
+        "New Mexico Medigap Rules",
+        "Top Carriers in New Mexico",
+        "Most Popular Plans in New Mexico",
+        "Explore Medigap Plans in Nearby States",
+        "Compare New Mexico Medigap Rates"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/wyoming-medigap-plans/",
+      "status": 200,
+      "title": "Wyoming Medigap Plans 2026: Medicare Supplement Plans in WY | MedicareFAQ",
+      "headings": [
+        "Medigap in Wyoming",
+        "Wyoming Medigap Rules",
+        "Top Carriers in Wyoming",
+        "Most Popular Plans in Wyoming",
+        "Explore Medigap Plans in Nearby States",
+        "Compare Wyoming Medigap Rates"
+      ]
+    }
+  ],
+  "proposedAbsent": true
+}

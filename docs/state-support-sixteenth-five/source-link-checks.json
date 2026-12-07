@@ -1,0 +1,201 @@
+{
+  "ok": true,
+  "checked": "2026-12-07T18:55:48.717Z",
+  "results": [
+    {
+      "url": "https://www.cms.gov/files/document/2027-announcement.pdf",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/files/document/2027-announcement.pdf"
+    },
+    {
+      "url": "https://www.cms.gov/medicare/coverage/prescription-drug-coverage",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/medicare/coverage/prescription-drug-coverage"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage"
+    },
+    {
+      "url": "https://www.cms.gov/files/zip/cy2027-landscape-202611.zip",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/files/zip/cy2027-landscape-202611.zip"
+    },
+    {
+      "url": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan"
+    },
+    {
+      "url": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884212000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884212000SB27pdf"
+    },
+    {
+      "url": "https://www.medicare.gov/prescription-payment-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/prescription-payment-plan"
+    },
+    {
+      "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+      "status": 200,
+      "finalUrl": "https://www.ssa.gov/medicare/part-d-extra-help"
+    },
+    {
+      "url": "https://www.medicare.gov/plan-compare/",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/plan-compare/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/hawaii/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/hawaii/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/hawaii/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/hawaii/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/medicare-savings-programs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/medicare-savings-programs/"
+    },
+    {
+      "url": "https://www.hawaiiship.org/",
+      "status": 200,
+      "finalUrl": "https://www.hawaiiship.org/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/hawaii/changing-medicare-coverage/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/hawaii/changing-medicare-coverage/"
+    },
+    {
+      "url": "https://health.hawaii.gov/eoa/home/hawaiiship/",
+      "status": 200,
+      "finalUrl": "https://health.hawaii.gov/eoa/home/hawaiiship/"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884205000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884205000SB27pdf"
+    },
+    {
+      "url": "https://www.aging.nm.gov/consumer-and-elder-rights/medicare/",
+      "status": 200,
+      "finalUrl": "https://www.aging.nm.gov/consumer-and-elder-rights/medicare/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-mexico/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/new-mexico/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/new-mexico/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/new-mexico/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-mexico/changing-medicare-coverage/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/new-mexico/changing-medicare-coverage/"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884185000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884185000SB27pdf"
+    },
+    {
+      "url": "https://www.aging.nm.gov/consumer-and-elder-rights/prescription-drug-assistance/",
+      "status": 200,
+      "finalUrl": "https://www.aging.nm.gov/consumer-and-elder-rights/prescription-drug-assistance/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/west-virginia/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/west-virginia/"
+    },
+    {
+      "url": "https://www.shiphelp.org/ships/west-virginia/",
+      "status": 200,
+      "finalUrl": "https://www.shiphelp.org/ships/west-virginia/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/west-virginia/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/west-virginia/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/west-virginia/changing-medicare-coverage/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/west-virginia/changing-medicare-coverage/"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884204000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884204000SB27pdf"
+    },
+    {
+      "url": "https://peia.wv.gov/media/38476/download?inline=",
+      "status": 200,
+      "finalUrl": "https://peia.wv.gov/media/38476/download?inline="
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/wyoming/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/wyoming/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/wyoming/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/wyoming/"
+    },
+    {
+      "url": "https://health.wyo.gov/healthcarefin/medicationdonation/",
+      "status": 200,
+      "finalUrl": "https://health.wyo.gov/healthcarefin/medicationdonation/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/wyoming/changing-medicare-coverage/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/wyoming/changing-medicare-coverage/"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884181000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884181000SB27pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-hampshire/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/new-hampshire/"
+    },
+    {
+      "url": "https://www.shiphelp.org/ships/new-hampshire/",
+      "status": 200,
+      "finalUrl": "https://www.shiphelp.org/ships/new-hampshire/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-hampshire/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/new-hampshire/medicare-under-65/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/new-hampshire/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/new-hampshire/"
+    },
+    {
+      "url": "https://www.wyomingseniors.com/services/wyoming-state-health-insurance-information-program",
+      "status": 200,
+      "finalUrl": "https://www.wyomingseniors.com/services/wyoming-state-health-insurance-information-program"
+    }
+  ]
+}
