@@ -25,3 +25,5 @@ Require successful preview build; rendered metadata, canonical, schema and visib
 Preview build READY: dpl_AeFewcNF9eYLLXWbxAd2sZzpca5e, application commit 8d9923e4fff27bb1a5cf9ee33ebdd020b6fdfa56. All 48 state plan entries and annual comparison calculations passed independent data validation.
 
 Local HTTP and browser checks passed for all five pages. CTA dialogs open/close, no page overflow at 390px, accessible scrollable tables, correct logos/footer. CTA falls at 10.2–10.7% of article words, after the complete introduction. Representative desktop/mobile screenshots inspected.
+
+Production READY for commit 3c4f457015d83d0eecac5b6dc64e1b788aa0f7a6, deployment dpl_FByxPLDF1RzFr1Qvpnb2Ku3EuZ7d. All five public pages passed HTTP, metadata, canonicals, schema/FAQ parity, sitemap, reciprocal links, CTA dialogs, mobile overflow and accessible-table checks. Production desktop/mobile screenshots inspected. No lead forms submitted. Inventory updated after both production reports passed: 65 supporting pages across 13 batches.
