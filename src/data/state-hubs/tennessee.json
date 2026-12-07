@@ -3,6 +3,11 @@
   "slug": "tennessee",
   "related": [
     {
+      "title": "Help Paying Medicare Costs in Tennessee",
+      "description": "Find Tennessee Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
+      "href": "/medicare-by-state/tennessee/help-paying-medicare-costs/"
+    },
+    {
       "title": "Medicare Part D Plans in Tennessee: Compare 2027 Coverage",
       "description": "Compare 2027 Tennessee Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
       "href": "/medicare-part-d/tennessee/"
@@ -324,6 +329,10 @@
       "level": 2,
       "text": "Help paying Medicare costs in Tennessee",
       "id": "help-paying-costs"
+    },
+    {
+      "type": "paragraph",
+      "content": "For eligibility guidance, application routes and follow-up steps, read [Help Paying Medicare Costs in Tennessee](/medicare-by-state/tennessee/help-paying-medicare-costs/)."
     },
     {
       "type": "paragraph",

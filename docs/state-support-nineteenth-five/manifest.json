@@ -1,0 +1,32 @@
+[
+  {
+    "key": "maine-cost-help",
+    "path": "/medicare-by-state/maine/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in Maine",
+    "slug": "maine"
+  },
+  {
+    "key": "oregon-cost-help",
+    "path": "/medicare-by-state/oregon/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in Oregon",
+    "slug": "oregon"
+  },
+  {
+    "key": "washington-cost-help",
+    "path": "/medicare-by-state/washington/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in Washington",
+    "slug": "washington"
+  },
+  {
+    "key": "virginia-cost-help",
+    "path": "/medicare-by-state/virginia/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in Virginia",
+    "slug": "virginia"
+  },
+  {
+    "key": "tennessee-cost-help",
+    "path": "/medicare-by-state/tennessee/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in Tennessee",
+    "slug": "tennessee"
+  }
+]

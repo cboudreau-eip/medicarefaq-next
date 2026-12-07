@@ -1,0 +1,187 @@
+{
+  "ok": true,
+  "checked": "2026-12-07T20:44:26.682Z",
+  "results": [
+    {
+      "url": "https://www1.maine.gov/dhhs/oms/mainecare-options/older-adults-and-adults-with-disabilities",
+      "status": 200,
+      "finalUrl": "https://www1.maine.gov/dhhs/oms/mainecare-options/older-adults-and-adults-with-disabilities"
+    },
+    {
+      "url": "https://www5.maine.gov/dhhs/ofi/applications-forms",
+      "status": 200,
+      "finalUrl": "https://www5.maine.gov/dhhs/ofi/applications-forms"
+    },
+    {
+      "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+      "status": 200,
+      "finalUrl": "https://www.ssa.gov/medicare/part-d-extra-help"
+    },
+    {
+      "url": "https://legislature.maine.gov/statutes/22/title22sec3174-LLL.html",
+      "status": 200,
+      "finalUrl": "https://legislature.maine.gov/statutes/22/title22sec3174-LLL.html"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/costs/help/medicare-savings-programs",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/costs/help/medicare-savings-programs"
+    },
+    {
+      "url": "https://www3.maine.gov/dhhs/oads/get-support/older-adults-disabilities/older-adult-services/ship-medicare-assistance",
+      "status": 200,
+      "finalUrl": "https://www3.maine.gov/dhhs/oads/get-support/older-adults-disabilities/older-adult-services/ship-medicare-assistance"
+    },
+    {
+      "url": "https://www.medicare.gov/prescription-payment-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/prescription-payment-plan"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/maine/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/maine/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/medicare-savings-programs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/medicare-savings-programs/"
+    },
+    {
+      "url": "https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program"
+    },
+    {
+      "url": "https://www.oregon.gov/odhs/aging-disability-services/pages/medicare-savings-programs.aspx",
+      "status": 200,
+      "finalUrl": "https://www.oregon.gov/odhs/aging-disability-services/pages/medicare-savings-programs.aspx"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/maine/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/maine/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/maine/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/maine/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/oregon/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/oregon/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/oregon/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/oregon/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/oregon/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/oregon/"
+    },
+    {
+      "url": "https://www.insurance.wa.gov/insurance-resources/medicare/get-free-medicare-help-shiba",
+      "status": 200,
+      "finalUrl": "https://www.insurance.wa.gov/insurance-resources/medicare/get-free-medicare-help-shiba"
+    },
+    {
+      "url": "https://shiba.oregon.gov/get-help/pages/help-near-you.aspx",
+      "status": 200,
+      "finalUrl": "https://shiba.oregon.gov/get-help/pages/help-near-you.aspx"
+    },
+    {
+      "url": "https://www.dshs.wa.gov/family-food-and-housing-services/medicare-savings-program",
+      "status": 200,
+      "finalUrl": "https://www.dshs.wa.gov/family-food-and-housing-services/medicare-savings-program"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/washington/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/washington/"
+    },
+    {
+      "url": "https://shiba.oregon.gov/Pages/index.aspx",
+      "status": 200,
+      "finalUrl": "https://shiba.oregon.gov/Pages/index.aspx"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/washington/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/washington/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/washington/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/washington/"
+    },
+    {
+      "url": "https://www.dss.virginia.gov/relief/medical-assistance-programs/",
+      "status": 200,
+      "finalUrl": "https://www.dss.virginia.gov/relief/medical-assistance-programs/"
+    },
+    {
+      "url": "https://cubrevirginia.dmas.virginia.gov/media/mmpnhy0a/fact-sheet-msps-021226.pdf",
+      "status": 200,
+      "finalUrl": "https://cubrevirginia.dmas.virginia.gov/media/mmpnhy0a/fact-sheet-msps-021226.pdf"
+    },
+    {
+      "url": "https://coverva.dmas.virginia.gov/apply/how-to-apply/",
+      "status": 200,
+      "finalUrl": "https://coverva.dmas.virginia.gov/apply/how-to-apply/"
+    },
+    {
+      "url": "https://www.cms.gov/about-cms/contact/directory/virginia-insurance-counseling-assistance-program-vicap/1562236",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/about-cms/contact/directory/virginia-insurance-counseling-assistance-program-vicap/1562236"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/virginia/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/virginia/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/virginia/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/virginia/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/virginia/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/virginia/"
+    },
+    {
+      "url": "https://www.tn.gov/tenncare/members-applicants/learn-more-apply/tenncare-frequently-asked-questions.html",
+      "status": 403,
+      "finalUrl": "https://www.tn.gov/tenncare/members-applicants/learn-more-apply/tenncare-frequently-asked-questions.html",
+      "browserVerified": true,
+      "browserTitle": "TennCare Frequently Asked Questions (FAQs)",
+      "browserStatus": 200
+    },
+    {
+      "url": "https://www.tn.gov/disability-and-aging/disability-aging-programs/tn-ship.html",
+      "status": 403,
+      "finalUrl": "https://www.tn.gov/disability-and-aging/disability-aging-programs/tn-ship.html",
+      "browserVerified": true,
+      "browserTitle": "(TN SHIP) Tennessee State Health Insurance Assistance Program",
+      "browserStatus": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/tennessee/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/tennessee/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/tennessee/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/tennessee/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/tennessee/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/tennessee/"
+    }
+  ]
+}

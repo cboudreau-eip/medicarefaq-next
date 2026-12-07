@@ -9,6 +9,11 @@
   "helpUrl": "https://www.maine.gov/dhhs/oads/get-support/older-adults-disabilities/older-adult-services/ship-medicare-assistance",
   "related": [
     {
+      "title": "Help Paying Medicare Costs in Maine",
+      "description": "Find Maine Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
+      "href": "/medicare-by-state/maine/help-paying-medicare-costs/"
+    },
+    {
       "title": "Medicare Part D Plans in Maine: Compare 2027 Coverage",
       "description": "Compare 2027 Maine Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
       "href": "/medicare-part-d/maine/"
@@ -329,6 +334,10 @@
       "level": 2,
       "text": "Help paying Medicare costs in Maine",
       "id": "help-paying-costs"
+    },
+    {
+      "type": "paragraph",
+      "content": "For eligibility guidance, application routes and follow-up steps, read [Help Paying Medicare Costs in Maine](/medicare-by-state/maine/help-paying-medicare-costs/)."
     },
     {
       "type": "paragraph",

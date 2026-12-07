@@ -57,6 +57,7 @@ export default function TennesseePage() {
       />
       <PageContent />
     <p className="container my-6">Medigap does not include prescription drug coverage. Compare <a className="text-[#0066cc] underline" href="/medicare-part-d/tennessee/">Tennessee Part D plans and carriers</a> separately using your prescriptions and pharmacies.</p>
+    <p className="container my-6">Need assistance with premiums or medical bills? Read <a className="text-[#0066cc] underline" href="/medicare-by-state/tennessee/help-paying-medicare-costs/">help paying Medicare costs in Tennessee</a> for state programs and application steps.</p>
     <StateHubBacklink slug="tennessee" name="Tennessee" />
     </SiteLayout>
   );

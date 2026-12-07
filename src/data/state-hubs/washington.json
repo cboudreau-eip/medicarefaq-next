@@ -3,6 +3,11 @@
   "slug": "washington",
   "related": [
     {
+      "title": "Help Paying Medicare Costs in Washington",
+      "description": "Find Washington Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
+      "href": "/medicare-by-state/washington/help-paying-medicare-costs/"
+    },
+    {
       "title": "Medicare Part D Plans in Washington: Compare 2027 Coverage",
       "description": "Compare 2027 Washington Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
       "href": "/medicare-part-d/washington/"
@@ -329,6 +334,10 @@
       "level": 2,
       "text": "Help paying Medicare costs in Washington",
       "id": "help-paying-costs"
+    },
+    {
+      "type": "paragraph",
+      "content": "For eligibility guidance, application routes and follow-up steps, read [Help Paying Medicare Costs in Washington](/medicare-by-state/washington/help-paying-medicare-costs/)."
     },
     {
       "type": "paragraph",

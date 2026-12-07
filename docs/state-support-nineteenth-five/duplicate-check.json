@@ -1,0 +1,576 @@
+{
+  "checked": "2026-12-07T20:38:17.158Z",
+  "maps": [
+    {
+      "url": "https://www.medicarefaq.com/sitemap.xml",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/pages/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/plans/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/faqs/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/blog/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/enrollment/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/original-medicare/",
+      "status": 200
+    }
+  ],
+  "total": 866,
+  "pages": [
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/washington/",
+      "status": 200,
+      "title": "Medicare Part D Plans in Washington: Compare 2027 Coverage | MedicareFAQ",
+      "headings": [
+        "In this Washington guide",
+        "At a glance",
+        "How Part D fits your Washington Medicare coverage",
+        "Explore Your Medicare Part D Options",
+        "Compare 2027 Washington plans and carriers",
+        "Use annual costs, not just monthly premiums",
+        "Check medicines, pharmacies and travel",
+        "Help paying for Washington prescriptions",
+        "When to enroll or change plans",
+        "National, Washington and local differences",
+        "Sources and review notes",
+        "Frequently asked questions",
+        "Are Washington Part D plans the same in every county?",
+        "Does the lowest premium mean the cheapest drug coverage?",
+        "Can I add a separate Part D plan to Medicare Advantage?",
+        "Should Washington retirees check existing benefits before enrolling in a stand-alone Part D plan?",
+        "Does the listed premium show what I will pay after assistance?",
+        "How do I compare pharmacies in Washington?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/virginia/",
+      "status": 200,
+      "title": "Medicare Part D Plans in Virginia: Compare 2027 Coverage | MedicareFAQ",
+      "headings": [
+        "In this Virginia guide",
+        "At a glance",
+        "How Part D fits your Virginia Medicare coverage",
+        "Explore Your Medicare Part D Options",
+        "Compare 2027 Virginia plans and carriers",
+        "Use annual costs, not just monthly premiums",
+        "Check medicines, pharmacies and travel",
+        "Help paying for Virginia prescriptions",
+        "When to enroll or change plans",
+        "National, Virginia and local differences",
+        "Sources and review notes",
+        "Frequently asked questions",
+        "Are Virginia Part D plans the same in every county?",
+        "Does the lowest premium mean the cheapest drug coverage?",
+        "Can I add a separate Part D plan to Medicare Advantage?",
+        "Does Virginia’s Medigap birthday rule let me change Part D whenever I change Medigap?",
+        "Does the listed premium show what I will pay after assistance?",
+        "How do I compare pharmacies in Virginia?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/maine/",
+      "status": 200,
+      "title": "Medicare Part D Plans in Maine: Compare 2027 Coverage | MedicareFAQ",
+      "headings": [
+        "In this Maine guide",
+        "At a glance",
+        "How Part D fits your Maine Medicare coverage",
+        "Explore Your Medicare Part D Options",
+        "Compare 2027 Maine plans and carriers",
+        "Use annual costs, not just monthly premiums",
+        "Check medicines, pharmacies and travel",
+        "Help paying for Maine prescriptions",
+        "When to enroll or change plans",
+        "National, Maine and local differences",
+        "Sources and review notes",
+        "Frequently asked questions",
+        "Are Maine Part D plans the same in every county?",
+        "Does the lowest premium mean the cheapest drug coverage?",
+        "Can I add a separate Part D plan to Medicare Advantage?",
+        "Does a Maine Medigap replacement automatically change my Part D plan?",
+        "Does the listed premium show what I will pay after assistance?",
+        "How do I compare pharmacies in Maine?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/virginia/medicare-under-65/",
+      "status": 200,
+      "title": "Medicare Under 65 in Virginia: Eligibility and Coverage | MedicareFAQ",
+      "headings": [
+        "In this Virginia guide",
+        "At a glance",
+        "How Medicare before 65 works in Virginia",
+        "Explore Your Medicare Coverage Options",
+        "Virginia protects access and caps qualifying under-65 premiums",
+        "Compare coverage and carriers using the same facts",
+        "Local treatment and referral checks",
+        "ESRD, treatment access and existing insurance",
+        "Prepare before your enrollment window closes",
+        "Prescription costs and financial help",
+        "What changes at age 65?",
+        "National, Virginia and county differences",
+        "Sources and review notes",
+        "Frequently asked questions",
+        "Must every Virginia insurer sell me Plan G before 65?",
+        "Is Medigap Plan A the same as Medicare Part A?",
+        "Will I have another Medigap opportunity at 65?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/tennessee/",
+      "status": 200,
+      "title": "Medicare Part D Plans in Tennessee: Compare 2027 Coverage | MedicareFAQ",
+      "headings": [
+        "In this Tennessee guide",
+        "At a glance",
+        "How Part D fits your Tennessee Medicare coverage",
+        "Explore Your Medicare Part D Options",
+        "Compare 2027 Tennessee plans and carriers",
+        "Use annual costs, not just monthly premiums",
+        "Check medicines, pharmacies and travel",
+        "Help paying for Tennessee prescriptions",
+        "When to enroll or change plans",
+        "National, Tennessee and local differences",
+        "Sources and review notes",
+        "Frequently asked questions",
+        "Are Tennessee Part D plans the same in every county?",
+        "Does the lowest premium mean the cheapest drug coverage?",
+        "Can I add a separate Part D plan to Medicare Advantage?",
+        "How do I compare pharmacies in Tennessee?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/oregon/",
+      "status": 200,
+      "title": "Medicare Part D Plans in Oregon: Compare 2027 Coverage | MedicareFAQ",
+      "headings": [
+        "In this Oregon guide",
+        "At a glance",
+        "How Part D fits your Oregon Medicare coverage",
+        "Explore Your Medicare Part D Options",
+        "Compare 2027 Oregon plans and carriers",
+        "Use annual costs, not just monthly premiums",
+        "Check medicines, pharmacies and travel",
+        "Help paying for Oregon prescriptions",
+        "When to enroll or change plans",
+        "National, Oregon and local differences",
+        "Sources and review notes",
+        "Frequently asked questions",
+        "Are Oregon Part D plans the same in every county?",
+        "Does the lowest premium mean the cheapest drug coverage?",
+        "Can I add a separate Part D plan to Medicare Advantage?",
+        "How do I compare pharmacies in Oregon?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/washington/changing-medicare-coverage/",
+      "status": 200,
+      "title": "Changing Medicare Coverage in Washington: Switching Guide | MedicareFAQ",
+      "headings": [
+        "In this Washington guide",
+        "At a glance",
+        "Start with the coverage change you want",
+        "Explore Your Medicare Coverage Options",
+        "Match the change to a Medicare enrollment window",
+        "Washington’s replacement protections operate beyond fall enrollment",
+        "Leaving Medicare Advantage for Original Medicare",
+        "Compare plans and carriers before submitting applications",
+        "What changes nationally, by state and by county",
+        "Moving, losing coverage or receiving a termination notice",
+        "Your coverage-change checklist",
+        "Sources and review date",
+        "Frequently asked questions",
+        "Must I wait until fall to replace Medigap in Washington?",
+        "Does Washington’s Medigap replacement rule create a Medicare Advantage election period?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/maine/changing-medicare-coverage/",
+      "status": 200,
+      "title": "Changing Medicare Coverage in Maine: Switching Guide | MedicareFAQ",
+      "headings": [
+        "In this Maine guide",
+        "At a glance",
+        "Start with the coverage change you want",
+        "Explore Your Medicare Coverage Options",
+        "Match the change to a Medicare enrollment window",
+        "Maine’s continuity and Medicare Advantage trial protections",
+        "Leaving Medicare Advantage for Original Medicare",
+        "Compare plans and carriers before submitting applications",
+        "What changes nationally, by state and by county",
+        "Moving, losing coverage or receiving a termination notice",
+        "Your coverage-change checklist",
+        "Sources and review date",
+        "Frequently asked questions",
+        "Does Maine let me replace Medigap with any richer plan?",
+        "Does Maine’s three-year trial rule let me leave Advantage any day?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/maine/",
+      "status": 200,
+      "title": "Medicare in Maine: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Maine guide",
+        "Maine at a glance",
+        "How Medicare coverage fits together in Maine",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Maine Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Maine by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Maine",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Maine",
+        "Frequently asked questions",
+        "Can I freely change from Plan N to Plan G in Maine?",
+        "Does Maine’s three-year trial rule let me leave Advantage whenever I want?",
+        "Sources and review notes",
+        "Explore more Maine guides",
+        "Medicare Part D Plans in Maine: Compare 2027 Coverage",
+        "Changing Medicare Coverage in Maine",
+        "Maine Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/washington/",
+      "status": 200,
+      "title": "Medicare in Washington: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Washington guide",
+        "Washington at a glance",
+        "How Medicare coverage fits together in Washington",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Washington Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Washington by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Washington",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Washington",
+        "Frequently asked questions",
+        "Can I switch from Washington Medigap Plan A to Plan G without health questions?",
+        "Does Washington’s Medigap rule let me leave Medicare Advantage whenever I want?",
+        "Sources and review notes",
+        "Explore more Washington guides",
+        "Medicare Part D Plans in Washington: Compare 2027 Coverage",
+        "Changing Medicare Coverage in Washington",
+        "Washington Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/tennessee/",
+      "status": 200,
+      "title": "Medicare in Tennessee: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Tennessee guide",
+        "Tennessee at a glance",
+        "How Medicare coverage fits together in Tennessee",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Tennessee Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Tennessee by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Tennessee",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Tennessee",
+        "Frequently asked questions",
+        "Does Tennessee have a Medigap birthday switching rule?",
+        "Does under-65 Medigap access mean I pay the age-65 premium?",
+        "Sources and review notes",
+        "Explore more Tennessee guides",
+        "Medicare Part D Plans in Tennessee: Compare 2027 Coverage",
+        "Tennessee Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/oregon/",
+      "status": 200,
+      "title": "Medicare in Oregon: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Oregon guide",
+        "Oregon at a glance",
+        "How Medicare coverage fits together in Oregon",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Oregon Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Oregon by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Oregon",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Oregon",
+        "Frequently asked questions",
+        "Can I change Medigap insurers around my birthday in Oregon?",
+        "Do savings automatically disqualify me from an Oregon Medicare Savings Program?",
+        "Sources and review notes",
+        "Explore more Oregon guides",
+        "Medicare Part D Plans in Oregon: Compare 2027 Coverage",
+        "Oregon Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/virginia/",
+      "status": 200,
+      "title": "Medicare in Virginia: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Virginia guide",
+        "Virginia at a glance",
+        "How Medicare coverage fits together in Virginia",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Virginia Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Virginia by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Virginia",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Virginia",
+        "Frequently asked questions",
+        "Can I switch from Plan G to Plan N using Virginia’s birthday rule?",
+        "Does Virginia’s birthday rule let me leave Advantage and buy Medigap?",
+        "Sources and review notes",
+        "Explore more Virginia guides",
+        "Medicare Part D Plans in Virginia: Compare 2027 Coverage",
+        "Medicare Under 65 in Virginia: Eligibility and Coverage",
+        "Virginia Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/maine/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Maine 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in Maine",
+        "Medco Containment",
+        "State Farm",
+        "Anthem",
+        "United American",
+        "Mutual of Omaha",
+        "Maine Medigap Premium Comparison",
+        "Plan G vs. Plan N in Maine",
+        "Maine Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Check Eligibility Before Switching Maine Medigap Plans"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/oregon/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Oregon 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in Oregon",
+        "Moda Health",
+        "State Farm",
+        "USAA",
+        "Everence Association",
+        "Transamerica",
+        "Medicare Supplement Prices in Oregon",
+        "Plan G vs. Plan N in Oregon",
+        "Oregon Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Oregon ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/tennessee/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Tennessee 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in Tennessee",
+        "Mutual of Omaha",
+        "AARP / UnitedHealthcare",
+        "Cigna / Evernorth",
+        "Humana",
+        "Wellabe",
+        "Medicare Supplement Prices in Tennessee",
+        "Plan G vs. Plan N in Tennessee",
+        "Tennessee Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Tennessee ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/virginia/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Virginia 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in Virginia",
+        "State Farm",
+        "AARP / UnitedHealthcare",
+        "Mutual of Omaha",
+        "Humana",
+        "Wellabe (formerly Great Western / Medico)",
+        "Medicare Supplement Prices in Virginia",
+        "Plan G vs. Plan N in Virginia",
+        "Virginia Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Virginia ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/washington/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Washington State 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in Washington",
+        "Premera Blue Cross",
+        "Regence BlueShield",
+        "AARP/UnitedHealthcare",
+        "Mutual of Omaha",
+        "Cigna Healthcare",
+        "Medicare Supplement Prices in Washington State",
+        "Plan G vs. Plan N in Washington",
+        "Washington Medigap Rules You Should Know",
+        "Year-Round Plan Switching",
+        "Open Enrollment Period (OEP)",
+        "Issue-Age Rating Available",
+        "Washington OIC Regulation",
+        "How We Score Washington Medigap Carriers",
+        "Washington Medicare Supplement FAQ",
+        "Ready to Compare Washington Medigap Rates?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/oregon-medigap-plans/",
+      "status": 200,
+      "title": "Oregon Medigap Plans 2026: Best Medicare Supplement Plans in OR | MedicareFAQ",
+      "headings": [
+        "Medigap in Oregon",
+        "Oregon Medigap Rules",
+        "Top Carriers in Oregon",
+        "Most Popular Plans in Oregon",
+        "Explore Medigap Plans in Nearby States",
+        "Compare Oregon Medigap Rates"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/tennessee-medigap-plans/",
+      "status": 200,
+      "title": "Tennessee Medigap Plans 2026: Best Medicare Supplement Plans in TN | MedicareFAQ",
+      "headings": [
+        "Medigap in Tennessee",
+        "Tennessee Medigap Rules",
+        "Top Carriers in Tennessee",
+        "Most Popular Plans in Tennessee",
+        "Explore Medigap Plans in Nearby States",
+        "Compare Tennessee Medigap Rates"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/virginia-medigap-plans/",
+      "status": 200,
+      "title": "Virginia Medigap Plans 2026: Best Medicare Supplement Plans in VA | MedicareFAQ",
+      "headings": [
+        "Medigap in Virginia",
+        "Virginia Medigap Rules",
+        "Top Carriers in Virginia",
+        "Most Popular Plans in Virginia",
+        "Explore Medigap Plans in Nearby States",
+        "Compare Virginia Medigap Rates"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/blog/virginia-utah-adopt-medigap-birthday-rules-expanding-consumer-choice/",
+      "status": 200,
+      "title": "Virginia and Utah Adopt Medigap Birthday Rules: What it Means for You | MedicareFAQ",
+      "headings": [
+        "What Is the Medigap Birthday Rule?",
+        "Key Takeaways",
+        "How Virginia and Utah Are Implementing the Rule",
+        "Who Benefits Most From This Change?",
+        "2026 Medicare Cost Summary",
+        "How to Enroll During Your Birthday Month",
+        "Important Dates and Deadlines for 2026",
+        "Frequently Asked Questions",
+        "Related Articles",
+        "Have Medicare questions?",
+        "In This Article"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/blog/oregon-birthday-rule/",
+      "status": 200,
+      "title": "Oregon Birthday Rule: How it Helps You Change Medigap Plans | MedicareFAQ",
+      "headings": [
+        "What is the Medigap Birthday Rule?",
+        "Key Takeaways",
+        "Eligibility Requirements in Oregon",
+        "Standard Medigap Plans and 2026 Costs",
+        "Your Switching Timeline and Deadlines",
+        "Comparing Medigap Plans before Switching",
+        "How to Enroll in a New Plan",
+        "Frequently Asked Questions",
+        "Related Articles",
+        "Have Medicare questions?",
+        "In This Article"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/blog/virginia-birthday-rule/",
+      "status": 200,
+      "title": "Virginia Birthday Rule: How it Helps You Change Medigap Plans | MedicareFAQ",
+      "headings": [
+        "What is the Medigap Birthday Rule?",
+        "Key Takeaways",
+        "Eligibility Requirements in Virginia",
+        "Standard Medigap Plans and 2026 Costs",
+        "Your Switching Timeline and Deadlines",
+        "Comparing Medigap Plans before Switching",
+        "How to Enroll in a New Plan",
+        "Frequently Asked Questions",
+        "Related Articles",
+        "Have Medicare questions?",
+        "In This Article"
+      ]
+    }
+  ],
+  "proposedAbsent": true
+}
