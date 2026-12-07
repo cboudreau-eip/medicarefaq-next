@@ -9,3 +9,5 @@ State-specific research: Arkansas SHIIP local partners and both phone contacts; 
 Self-check improvements: Big Sky Rx linked FAQ retains older income/payment values, so none are projected into 2027. Nebraska state PDF uses S5715-043 in its change table but the older S5617-123 in its second-page HealthSpring row; the published page follows current CMS S5715-043 and tells readers to check renewal notices. No blanket assertion that every member must switch.
 
 Approved Illinois layout, tracked Part D CTA after the coverage-introduction section, existing global branding/footer. Reciprocal links to hubs, Supplement and under-65 guides. Preservation check passed. No rankings or invented drug prices. Rendered, browser and production verification reports follow.
+
+All five prepublication rendered checks and desktop/mobile browser checks passed. CTA opens/closes, branding/footer, table accessibility and no page overflow verified. Preview app commit aa126d9 reached READY.
