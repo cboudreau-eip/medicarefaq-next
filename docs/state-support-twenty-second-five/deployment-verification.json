@@ -1,0 +1,14 @@
+{
+  "checked": "2026-12-08",
+  "preview": {
+    "id": "dpl_77n2Mt1YXYYmRreKjHz4hougZ4v4",
+    "state": "READY",
+    "sha": "25c68988126ace927a7919082d08bff7f4ab81a0"
+  },
+  "production": {
+    "id": "dpl_9Jzfu33mwtCxuHAgX3xKhcopNQpm",
+    "state": "READY",
+    "sha": "52176a1a92cfd5cf40c48d53169fa97ccc019253"
+  },
+  "applicationUnchangedBetweenPreviewAndProduction": true
+}
