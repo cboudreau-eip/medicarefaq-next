@@ -18,7 +18,7 @@ Starting Medicare before 65 in California requires checking why you qualify and 
 | ALS | Medicare begins with Social Security disability benefits without the usual 24-month Medicare waiting period |
 | ESRD | Separate eligibility and timing rules tied to dialysis or transplant; contact Social Security |
 
-Review [Medicare’s eligibility pathways](https://www.medicare.gov/basics/get-started-with-medicare/other-paths). For free local counseling, contact [California California HICAP](https://www.aging.ca.gov/programs_and_services/Medicare_Counseling/) at **1-800-434-0222**. The optional coverage-comparison form below does not apply for Social Security benefits or determine Medicare eligibility.
+Review [Medicare’s eligibility pathways](https://www.medicare.gov/basics/get-started-with-medicare/other-paths). For free local counseling, contact [California HICAP](https://www.aging.ca.gov/programs_and_services/Medicare_Counseling/) at **1-800-434-0222**. The optional coverage-comparison form below does not apply for Social Security benefits or determine Medicare eligibility.
 
 ## California disability enrollment rights and the ESRD exception
 
