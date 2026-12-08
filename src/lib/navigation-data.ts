@@ -115,7 +115,7 @@ export const navigationData: NavCategory[] = [
     color: "#3B82F6",
     items: [
       {
-        title: "Original Medicare (Parts a & B)",
+        title: "Original Medicare (Parts A & B)",
         description: "Hospital and medical insurance basics",
         icon: Shield,
         href: "/original-medicare",
