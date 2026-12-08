@@ -17,7 +17,7 @@ const trustItems = [
 const HERO_BG = "/images/hero-bg.webp";
 const AEP_TEST_HERO_BG = "/images/hero-aep-couple.jpg";
 
-export default function HeroSection({ headline, aepPreview = false }: { headline?: string; aepPreview?: boolean } = {}) {
+export default function HeroSection({ headline, aepPreview = false, description, primaryCta }: { headline?: string; aepPreview?: boolean; description?: string; primaryCta?: { label: string; href: string; id: string } } = {}) {
   return (
     <section className="relative overflow-hidden">
       {/* Background image with overlay */}
@@ -62,7 +62,7 @@ export default function HeroSection({ headline, aepPreview = false }: { headline
             transition={{ duration: 0.5, delay: 0.2, ease: "easeOut" }}
             className="text-white/80 text-lg md:text-xl leading-relaxed mb-8 max-w-xl"
           >
-            {aepPreview ? (
+            {description ?? (aepPreview ? (
               <>
                 Review your Medicare Advantage and Part D options for 2027 before Annual
                 Enrollment ends December 7.
@@ -72,7 +72,7 @@ export default function HeroSection({ headline, aepPreview = false }: { headline
                 Whether you&apos;re approaching 65, still working, or already enrolled, we&apos;ll
                 help you understand your options with clear, unbiased guidance.
               </>
-            )}
+            ))}
           </motion.p>
           {aepPreview && (
             <motion.div
@@ -81,13 +81,13 @@ export default function HeroSection({ headline, aepPreview = false }: { headline
               transition={{ duration: 0.5, delay: 0.3, ease: "easeOut" }}
             >
               <Link
-                id="aep-hero-options"
-                data-track-button="aep-hero-options"
-                href="/medicare-open-enrollment/"
-                onClick={() => trackCtaClick({ button_label: "Learn About Your Options", destination: "/medicare-open-enrollment/", page_section: "hero" })}
+                id={primaryCta?.id ?? "aep-hero-options"}
+                data-track-button={primaryCta?.id ?? "aep-hero-options"}
+                href={primaryCta?.href ?? "/medicare-open-enrollment/"}
+                onClick={() => trackCtaClick({ button_label: primaryCta?.label ?? "Learn About Your Options", destination: primaryCta?.href ?? "/medicare-open-enrollment/", page_section: "hero" })}
                 className="inline-flex items-center justify-center rounded-lg bg-[#F97316] px-6 py-3.5 font-bold text-white shadow-lg transition-colors hover:bg-[#EA580C] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
               >
-                Learn About Your Options
+                {primaryCta?.label ?? "Learn About Your Options"}
               </Link>
             </motion.div>
           )}

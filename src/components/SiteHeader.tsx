@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import AEPScrollingBanner from "@/components/AEPScrollingBanner";
 import type { AEPBannerStage } from "@/components/AEPStickyBanner";
 import MenuTestTwoHeader from "@/components/MenuTestTwoHeader";
@@ -8,7 +8,7 @@ import MegaMenu from "@/components/MegaMenu";
 import MobileNav from "@/components/MobileNav";
 import { getAEPHomepageStage } from "@/lib/aep-homepage";
 
-export default function SiteHeader({ stage }: { stage?: AEPBannerStage }) {
+export default function SiteHeader({ stage, announcement }: { stage?: AEPBannerStage; announcement?: ReactNode }) {
   const headerRef = useRef<HTMLDivElement>(null);
   const [scheduledStage, setScheduledStage] = useState<AEPBannerStage | null>(null);
 
@@ -38,7 +38,7 @@ export default function SiteHeader({ stage }: { stage?: AEPBannerStage }) {
 
   return (
     <div ref={headerRef} data-site-header className="sticky top-0 z-50 bg-white shadow-sm">
-      {activeStage && <AEPScrollingBanner stage={activeStage} />}
+      {announcement ?? (activeStage && <AEPScrollingBanner stage={activeStage} />)}
       <header className="hidden lg:block">
         <MenuTestTwoHeader />
         <MegaMenu lightWithCta searchVariant />
