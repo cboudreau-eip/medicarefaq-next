@@ -1,0 +1,9 @@
+{
+  "project": "medicarefaq-next",
+  "team": "elite-insurance-partners",
+  "deployment": "dpl_6dGKpdtjfLcVHUvYdfwMNWnv6G8c",
+  "commit": "acef1594f9cdb6ed8b6dc369d9bbd607e282f3fa",
+  "state": "READY",
+  "environment": "production",
+  "verifiedDomain": "https://www.medicarefaq.com"
+}

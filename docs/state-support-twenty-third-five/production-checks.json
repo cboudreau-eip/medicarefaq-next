@@ -1,0 +1,199 @@
+{
+  "checked": "2026-12-08T15:37:56.553Z",
+  "base": "https://www.medicarefaq.com",
+  "ok": true,
+  "results": [
+    {
+      "key": "kentucky-cost-help",
+      "url": "https://www.medicarefaq.com/medicare-by-state/kentucky/help-paying-medicare-costs/",
+      "words": 1414,
+      "ctaFraction": 0.151,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "oklahoma-cost-help",
+      "url": "https://www.medicarefaq.com/medicare-by-state/oklahoma/help-paying-medicare-costs/",
+      "words": 1441,
+      "ctaFraction": 0.151,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "arkansas-cost-help",
+      "url": "https://www.medicarefaq.com/medicare-by-state/arkansas/help-paying-medicare-costs/",
+      "words": 1393,
+      "ctaFraction": 0.153,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "west-virginia-cost-help",
+      "url": "https://www.medicarefaq.com/medicare-by-state/west-virginia/help-paying-medicare-costs/",
+      "words": 1451,
+      "ctaFraction": 0.15,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "nebraska-cost-help",
+      "url": "https://www.medicarefaq.com/medicare-by-state/nebraska/help-paying-medicare-costs/",
+      "words": 1434,
+      "ctaFraction": 0.146,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/medicare-by-state/kentucky/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/kentucky/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/kentucky/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/oklahoma/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/oklahoma/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/oklahoma/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/arkansas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/arkansas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/arkansas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/west-virginia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/west-virginia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/west-virginia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/nebraska/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/nebraska/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/nebraska/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}
