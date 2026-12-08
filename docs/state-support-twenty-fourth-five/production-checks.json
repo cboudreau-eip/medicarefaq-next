@@ -1,0 +1,199 @@
+{
+  "checked": "2026-12-08T16:00:00.346Z",
+  "base": "https://www.medicarefaq.com",
+  "ok": true,
+  "results": [
+    {
+      "key": "hawaii-cost-help",
+      "url": "https://www.medicarefaq.com/medicare-by-state/hawaii/help-paying-medicare-costs/",
+      "words": 1416,
+      "ctaFraction": 0.154,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "idaho-cost-help",
+      "url": "https://www.medicarefaq.com/medicare-by-state/idaho/help-paying-medicare-costs/",
+      "words": 1416,
+      "ctaFraction": 0.157,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "south-dakota-cost-help",
+      "url": "https://www.medicarefaq.com/medicare-by-state/south-dakota/help-paying-medicare-costs/",
+      "words": 1473,
+      "ctaFraction": 0.151,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "utah-cost-help",
+      "url": "https://www.medicarefaq.com/medicare-by-state/utah/help-paying-medicare-costs/",
+      "words": 1453,
+      "ctaFraction": 0.147,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "wyoming-cost-help",
+      "url": "https://www.medicarefaq.com/medicare-by-state/wyoming/help-paying-medicare-costs/",
+      "words": 1489,
+      "ctaFraction": 0.154,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/medicare-by-state/hawaii/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/hawaii/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/hawaii/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/idaho/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/idaho/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/idaho/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/south-dakota/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/south-dakota/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/south-dakota/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/utah/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/utah/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/utah/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/wyoming/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/wyoming/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/wyoming/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}
