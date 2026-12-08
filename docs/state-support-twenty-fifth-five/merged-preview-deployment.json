@@ -1,0 +1,11 @@
+{
+  "id": "dpl_26ZaWujbvyjAQhsmPGdpbr2DHkuw",
+  "readyState": "READY",
+  "sha": "6341737ccf2b1b6b402e18b4f242187defdb5fd1",
+  "url": "medicarefaq-next-f31rlwxhm-elite-insurance-partners.vercel.app",
+  "preservedProductionCommit": "2c90f777312781b679b8db08db10bb743ac9861d",
+  "trackingRegressionTests": {
+    "passed": 2,
+    "failed": 0
+  }
+}
