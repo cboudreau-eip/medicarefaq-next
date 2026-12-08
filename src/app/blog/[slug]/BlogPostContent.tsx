@@ -663,6 +663,10 @@ export default function BlogPostContent({ article }: { article: BlogArticleData 
                       }
                     }
                   }
+                  const requestedTakeawaysIndex = article.keyTakeawaysBeforeSectionId
+                    ? article.sections.findIndex(section => section.id === article.keyTakeawaysBeforeSectionId)
+                    : -1;
+                  const keyTakeawaysIndex = requestedTakeawaysIndex >= 0 ? requestedTakeawaysIndex : secondH2Index;
                   // Track whether we've inserted key takeaways
                   let keyTakeawaysInserted = false;
                   // Track whether we've auto-injected the mid-article zip-cta
@@ -677,8 +681,8 @@ export default function BlogPostContent({ article }: { article: BlogArticleData 
                       elements.push(<ArticleGuideCta key="tracked-guide-cta" path={`/blog/${article.slug}/`} />);
                       guideCtaInserted = true;
                     }
-                    // Insert key takeaways before the second h2 (after intro paragraphs)
-                    if (!keyTakeawaysInserted && i === secondH2Index && article.keyTakeaways && article.keyTakeaways.length > 0) {
+                    // Use an explicit article placement when provided; preserve the default otherwise.
+                    if (!keyTakeawaysInserted && i === keyTakeawaysIndex && article.keyTakeaways && article.keyTakeaways.length > 0) {
                       elements.push(
                         <div key="key-takeaways" className="bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl p-6 my-8">
                           <h2 className="text-lg font-bold text-[#1B2A4A] mb-4 flex items-center gap-2">

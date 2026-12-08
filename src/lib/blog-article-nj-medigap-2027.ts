@@ -22,6 +22,7 @@ export const njMedigap2027Article: BlogArticleData = {
   "image": "/images/generated/new-jersey-medigap-2027.webp",
   "imageAlt": "Older couple reviewing coverage paperwork together at a coastal home",
   "answerBlock": "For 2027, compare New Jersey Medicare Supplement plans by benefits, current carrier quotes, and enrollment eligibility. New Jersey does not guarantee every applicant year-round access to every plan. Plans G and N leave the $292 Part B deductible to you; high-deductible Plan G has a $3,050 deductible.",
+  "keyTakeawaysBeforeSectionId": "enrollment-rules",
   "keyTakeaways": [
     "Confirm your enrollment protection before applying or switching; New Jersey does not provide universal year-round guaranteed acceptance.",
     "Use confirmed 2027 Medicare costs alongside personalized Medigap quotes, not older carrier prices relabeled for a new year.",

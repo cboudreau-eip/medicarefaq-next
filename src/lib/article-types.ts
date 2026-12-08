@@ -310,6 +310,8 @@ export interface BlogArticleData {
   // Full article content
   answerBlock?: string;  // AI Overview-optimized answer — first 50 words, no preamble
   keyTakeaways?: string[];
+  /** Optional section anchor before which to render the key takeaways. */
+  keyTakeawaysBeforeSectionId?: string;
   tableOfContents: { id: string; title: string }[];
   sections: BlogSectionContent[];
 
