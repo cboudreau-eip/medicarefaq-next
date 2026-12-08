@@ -63,6 +63,7 @@ export default function Page() {
       <NewYorkPageContent />
     <div className="container py-4"><p>Need help with premiums or prescriptions? <a className="text-blue-700 underline" href="/medicare-by-state/new-york/help-paying-medicare-costs/">Help Paying Medicare Costs in New York</a>.</p></div>
     <p className="container my-6">Medigap does not include prescription drug coverage. Compare <a className="text-[#0066cc] underline" href="/medicare-part-d/new-york/">New York Part D plans and carriers</a> separately using your prescriptions and pharmacies.</p>
+    <p className="container my-6">Starting Medicare before 65? Read our <a className="text-[#0066cc] underline" href="/medicare-by-state/new-york/medicare-under-65/">New York Medicare under 65 guide</a> for disability enrollment and coverage comparisons.</p>
     <StateHubBacklink slug="new-york" name="New York" />
     </SiteLayout>
   );

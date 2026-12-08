@@ -1,0 +1,226 @@
+{
+  "ok": false,
+  "checked": "2026-12-08T16:12:54.174Z",
+  "results": [
+    {
+      "url": "https://law.justia.com/codes/california/code-ins/division-2/part-2/chapter-1/article-6/section-10192-11/",
+      "status": 403,
+      "finalUrl": "https://law.justia.com/codes/california/code-ins/division-2/part-2/chapter-1/article-6/section-10192-11/"
+    },
+    {
+      "url": "https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf",
+      "status": 200,
+      "finalUrl": "https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/get-started-with-medicare/other-paths",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/get-started-with-medicare/other-paths"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/get-started-with-medicare/before-65",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/get-started-with-medicare/before-65"
+    },
+    {
+      "url": "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/05-health/03-medsup/list-of-companies.cfm",
+      "status": 200,
+      "finalUrl": "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/05-health/03-medsup/list-of-companies.cfm"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/end-stage-renal-disease",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/end-stage-renal-disease"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/coordination/who-pays-first",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/coordination/who-pays-first"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/california/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/california/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/california/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/california/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/medicare-savings-programs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/medicare-savings-programs/"
+    },
+    {
+      "url": "https://www.aging.ca.gov/programs_and_services/Medicare_Counseling/",
+      "status": 200,
+      "finalUrl": "https://www.aging.ca.gov/programs_and_services/Medicare_Counseling/"
+    },
+    {
+      "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+      "status": 200,
+      "finalUrl": "https://www.ssa.gov/medicare/part-d-extra-help"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/california/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/california/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.dfs.ny.gov/consumers/health_insurance/information_for_medicare_beneficiaries",
+      "status": 403,
+      "finalUrl": "https://www.dfs.ny.gov/consumers/health_insurance/information_for_medicare_beneficiaries"
+    },
+    {
+      "url": "https://www.dfs.ny.gov/consumers/health_insurance/supplement_plans_rates",
+      "status": 403,
+      "finalUrl": "https://www.dfs.ny.gov/consumers/health_insurance/supplement_plans_rates"
+    },
+    {
+      "url": "https://www.dfs.ny.gov/system/files/documents/2026/09/COMMED26-10_1.pdf",
+      "status": 403,
+      "finalUrl": "https://www.dfs.ny.gov/system/files/documents/2026/09/COMMED26-10_1.pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/new-york/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/new-york/"
+    },
+    {
+      "url": "https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap",
+      "status": 403,
+      "finalUrl": "https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-york/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/new-york/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/california/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/california/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-york/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/new-york/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/new-york/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/new-york/"
+    },
+    {
+      "url": "https://www.floir.gov/docs-sf/life-health-libraries/medicare-supplement/medigap-faqs-2026.pdf",
+      "status": 200,
+      "finalUrl": "https://www.floir.gov/docs-sf/life-health-libraries/medicare-supplement/medigap-faqs-2026.pdf"
+    },
+    {
+      "url": "https://www.floir.gov/life-health/medicare-supplement",
+      "status": 200,
+      "finalUrl": "https://www.floir.gov/life-health/medicare-supplement"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/florida/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/florida/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/florida/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/florida/"
+    },
+    {
+      "url": "https://www.myfloridacfo.com/division/consumers/understanding-insurance/medicare-supplement-insurance-overview",
+      "status": 200,
+      "finalUrl": "https://www.myfloridacfo.com/division/consumers/understanding-insurance/medicare-supplement-insurance-overview"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/florida/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/florida/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/florida/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/florida/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/insurance/documents/consumer-help-center/learn-about-insurance/medigap-guide.pdf",
+      "status": 200,
+      "finalUrl": "https://www.pa.gov/content/dam/copapwp-pagov/en/insurance/documents/consumer-help-center/learn-about-insurance/medigap-guide.pdf"
+    },
+    {
+      "url": "https://www.pa.gov/agencies/insurance/consumer-help-center/learn-about-insurance/health-insurance/medicare-supplement",
+      "status": 200,
+      "finalUrl": "https://www.pa.gov/agencies/insurance/consumer-help-center/learn-about-insurance/health-insurance/medicare-supplement"
+    },
+    {
+      "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/031/chapter89/chap89toc.html",
+      "status": 200,
+      "finalUrl": "https://www.pacodeandbulletin.gov/secure/pacode/data/031/chapter89/chap89toc.html"
+    },
+    {
+      "url": "https://elderaffairs.org/contact-us/",
+      "status": 200,
+      "finalUrl": "https://elderaffairs.org/contact-us/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/pennsylvania/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/pennsylvania/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/pennsylvania/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/pennsylvania/"
+    },
+    {
+      "url": "https://www.pa.gov/agencies/aging/aging-programs-and-services/pa-medi-medicare-counseling",
+      "status": 200,
+      "finalUrl": "https://www.pa.gov/agencies/aging/aging-programs-and-services/pa-medi-medicare-counseling"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/pennsylvania/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/pennsylvania/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/pennsylvania/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/pennsylvania/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/ohio/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/ohio/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/ohio/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/ohio/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/ohio/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/ohio/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/ohio/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/ohio/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.cms.gov/about-cms/contact/directory/ohio-senior-health-insurance-information-program-oshiip/1562171",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/about-cms/contact/directory/ohio-senior-health-insurance-information-program-oshiip/1562171"
+    }
+  ]
+}

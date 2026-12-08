@@ -1,0 +1,32 @@
+[
+  {
+    "key": "california-under-65",
+    "path": "/medicare-by-state/california/medicare-under-65/",
+    "title": "Medicare Under 65 in California: Eligibility and Coverage",
+    "slug": "california"
+  },
+  {
+    "key": "new-york-under-65",
+    "path": "/medicare-by-state/new-york/medicare-under-65/",
+    "title": "Medicare Under 65 in New York: Eligibility and Coverage",
+    "slug": "new-york"
+  },
+  {
+    "key": "florida-under-65",
+    "path": "/medicare-by-state/florida/medicare-under-65/",
+    "title": "Medicare Under 65 in Florida: Eligibility and Coverage",
+    "slug": "florida"
+  },
+  {
+    "key": "pennsylvania-under-65",
+    "path": "/medicare-by-state/pennsylvania/medicare-under-65/",
+    "title": "Medicare Under 65 in Pennsylvania: Eligibility and Coverage",
+    "slug": "pennsylvania"
+  },
+  {
+    "key": "ohio-under-65",
+    "path": "/medicare-by-state/ohio/medicare-under-65/",
+    "title": "Medicare Under 65 in Ohio: Eligibility and Coverage",
+    "slug": "ohio"
+  }
+]
