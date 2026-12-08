@@ -20,6 +20,7 @@ interface JourneyLink {
 const journeyPaths = [
   {
     title: "New to Medicare",
+    trackingId: "home-journey-new",
     subtitle: "Turning 65 or Qualifying for the First Time",
     icon: Compass,
     color: "#0D9488",
@@ -36,6 +37,7 @@ const journeyPaths = [
   },
   {
     title: "Working past 65",
+    trackingId: "home-journey-working",
     subtitle: "Balancing Employer Coverage with Medicare",
     icon: Briefcase,
     color: "#D97706",
@@ -52,6 +54,7 @@ const journeyPaths = [
   },
   {
     title: "Already Enrolled",
+    trackingId: "home-journey-compare",
     subtitle: "Reviewing, Switching, or Optimizing Your Plan",
     icon: CheckCircle,
     color: "#4F46E5",
@@ -143,6 +146,7 @@ export default function JourneySection() {
                             buttonLabel="Compare Plans"
                             pageSection="journey_section"
                             triggerId="compare-plans-journey-1"
+                            trackingId="home-journey-compare-link"
                             trigger={
                               <span className="text-sm text-[#4B5563] hover:text-[#1B2A4A] transition-colors cursor-pointer">
                                 {link.label}
@@ -169,6 +173,7 @@ export default function JourneySection() {
                       buttonLabel="Compare Plans"
                       pageSection="journey_section"
                       triggerId="compare-plans-journey-2"
+                      trackingId="home-journey-compare"
                       trigger={
                         <span
                           className="inline-flex items-center gap-1.5 font-semibold text-sm cursor-pointer group-hover:gap-2.5 transition-all duration-150"
@@ -182,6 +187,7 @@ export default function JourneySection() {
                   ) : (
                     <Link
                       href={path.href}
+                      data-track-button={path.trackingId}
                       onClick={() => trackCtaClick({ button_label: "Explore this Path", destination: path.href, page_section: "journey_section" })}
                       className="inline-flex items-center gap-1.5 font-semibold text-sm group-hover:gap-2.5 transition-all duration-150"
                       style={{ color: path.color }}

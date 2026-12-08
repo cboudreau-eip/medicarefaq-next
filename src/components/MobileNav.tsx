@@ -177,7 +177,7 @@ export default function MobileNav() {
                 </div>
                 <div className="px-4 pt-6 pb-4">
                   <a
-                    href="tel:+18883358996"  data-invoca-phone-number="18883358996"
+                    data-track-button="home-header-call" href="tel:+18883358996"  data-invoca-phone-number="18883358996"
                     onClick={() =>
                       trackPhoneClick({
                         phone_number: "(888) 335-8996",

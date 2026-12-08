@@ -237,7 +237,7 @@ export default function ZipFormModal({
   return (
     <>
       {/* Trigger — wraps the provided element */}
-      <span onClick={handleOpen} className="cursor-pointer">
+      <span onClick={handleOpen} data-track-button={trigger != null ? trackingId : undefined} className="cursor-pointer">
         {triggerElement}
       </span>
 

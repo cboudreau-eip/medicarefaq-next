@@ -6,6 +6,7 @@ import { trackCtaClick } from "@/lib/analytics";
 
 const resources = [
   {
+    trackingId: "home-resource-guide",
     type: "Guide",
     typeColor: "#059669",
     title: "Medicare Supplement Plan G: The Complete 2026 Guide",
@@ -15,6 +16,7 @@ const resources = [
     href: "/library/guides/",
   },
   {
+    trackingId: "home-resource-faq",
     type: "FAQ",
     typeColor: "#D97706",
     title: "Does Medicare Cover Life Alert?",
@@ -24,6 +26,7 @@ const resources = [
     href: "/faqs/does-medicare-cover-medical-alert-systems/",
   },
   {
+    trackingId: "home-resource-tool",
     type: "Tool",
     typeColor: "#4F46E5",
     title: "Medicare Enrollment Timeline Calculator",
@@ -64,6 +67,7 @@ export default function ResourcesSection() {
             <motion.a
               key={resource.title}
               href={resource.href}
+              data-track-button={resource.trackingId}
               onClick={() => trackCtaClick({ button_label: resource.title, destination: resource.href, page_section: "resources_section" })}
               initial={{ opacity: 0, y: 15 }}
               whileInView={{ opacity: 1, y: 0 }}

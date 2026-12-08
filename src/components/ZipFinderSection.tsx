@@ -44,6 +44,7 @@ export default function ZipFinderSection() {
               buttonLabel="Find Plans"
               pageSection="zip_finder_section"
               triggerId="compare-plans-zip-finder"
+              trackingId="home-find-plans"
               trigger={
                 <button id="find-plans" className="inline-flex items-center gap-2.5 bg-[#C41230] hover:bg-[#A30F28] text-white font-bold px-8 py-4 rounded-lg transition-all duration-150 shadow-lg shadow-[#C41230]/25 text-base">
                   <MapPin className="w-5 h-5" />
@@ -53,7 +54,7 @@ export default function ZipFinderSection() {
               }
             />
             <a
-              href="tel:+18883358996"  data-invoca-phone-number="18883358996"
+              data-track-button="home-find-plans-call" href="tel:+18883358996"  data-invoca-phone-number="18883358996"
               onClick={() => trackPhoneClick({ phone_number: "(888) 335-8996", page_section: "zip_finder_section" })}
               className="invoca-phone inline-flex items-center gap-2 text-white/70 hover:text-white font-semibold text-sm transition-colors"
             >
