@@ -1,0 +1,240 @@
+{
+  "ok": true,
+  "checked": "2026-12-08T13:04:14.546Z",
+  "results": [
+    {
+      "url": "https://www.medicare.gov/basics/costs/help/medicare-savings-programs",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/costs/help/medicare-savings-programs"
+    },
+    {
+      "url": "https://hcopub.dhs.state.mn.us/epm/4_2_3_1.htm",
+      "status": 200,
+      "finalUrl": "https://hcopub.dhs.state.mn.us/epm/4_2_3_1.htm"
+    },
+    {
+      "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+      "status": 200,
+      "finalUrl": "https://www.ssa.gov/medicare/part-d-extra-help"
+    },
+    {
+      "url": "https://edocs.dhs.state.mn.us/lfserver/Public/DHS-3876-ENG",
+      "status": 200,
+      "finalUrl": "https://edocs.dhs.state.mn.us/lfserver/Public/DHS-3876-ENG"
+    },
+    {
+      "url": "https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/minnesota/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/minnesota/"
+    },
+    {
+      "url": "https://mn.gov/aging-pathways/medicare/help-with-medicare-costs/",
+      "status": 200,
+      "finalUrl": "http://validate.perfdrive.com/d5bd5333eafe8b0ccd6023ba818d1aa6/?ssa=ae2e3a2e-fa32-424b-83aa-714bad53ffff&ssb=26641282058&ssc=https%3A%2F%2Fmn.gov%2Faging-pathways%2Fmedicare%2Fhelp-with-medicare-costs%2F&ssi=1ac770e4-bf56-4554-8a55-2ecece453401&ssk=support@shieldsquare.com&ssm=78466079047805327105630498582198&ssn=54b704f9c13d9edfe4e19110a00dfc7f0ad4d5e98fd5-06de-4a16-a490b3&sso=2c24f3cd-1424637ac62d13b6c614fb34a79e40e5fca19f93aa3d4ed4&ssp=74949055261796768020179671230328121&ssq=39047203497532956081734975702554323134973&ssr=MTcyLjEwOS4xNzIuMjUw&sst=node&ssu=&ssv=&ssw=&ssx=W10="
+    },
+    {
+      "url": "https://www.medicare.gov/prescription-payment-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/prescription-payment-plan"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/minnesota/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/minnesota/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/medicare-savings-programs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/medicare-savings-programs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/minnesota/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/minnesota/"
+    },
+    {
+      "url": "https://www.in.gov/fssa/dfr/forms-documents-and-tools/forms/",
+      "status": 200,
+      "finalUrl": "https://www.in.gov/fssa/dfr/forms-documents-and-tools/forms/"
+    },
+    {
+      "url": "https://www.in.gov/ship/help-paying-for-your-medicare-costs/",
+      "status": 503,
+      "finalUrl": "https://www.in.gov/ship/help-paying-for-your-medicare-costs/",
+      "previousStatus": 503,
+      "title": "503 Service Temporarily Unavailable",
+      "pdf": false,
+      "contentVerifiedViaWeb": true,
+      "accessLimitation": "Direct requests initially returned 200, then 503 on retry and local Chrome. This availability limitation is preserved; it is not an HTTP success. The guide includes official telephone routes."
+    },
+    {
+      "url": "https://www.in.gov/medicaid/members/member-programs/hoosierrx/",
+      "status": 200,
+      "finalUrl": "https://www.in.gov/medicaid/members/member-programs/hoosierrx/"
+    },
+    {
+      "url": "https://www.in.gov/ship/applying-for-lis-and-msp/",
+      "status": 503,
+      "finalUrl": "https://www.in.gov/ship/applying-for-lis-and-msp/",
+      "previousStatus": 503,
+      "title": "503 Service Temporarily Unavailable",
+      "pdf": false,
+      "contentVerifiedViaWeb": true,
+      "accessLimitation": "Direct requests initially returned 200, then 503 on retry and local Chrome. This availability limitation is preserved; it is not an HTTP success. The guide includes official telephone routes."
+    },
+    {
+      "url": "https://secure.in.gov/medicaid/members/files/HRx_Flyer.pdf",
+      "status": 503,
+      "finalUrl": "https://secure.in.gov/medicaid/members/files/HRx_Flyer.pdf",
+      "previousStatus": 503,
+      "title": "503 Service Temporarily Unavailable",
+      "pdf": false,
+      "contentVerifiedViaWeb": true,
+      "accessLimitation": "Direct requests initially returned 200, then 503 on retry and local Chrome. This availability limitation is preserved; it is not an HTTP success. The guide includes official telephone routes."
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/indiana/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/indiana/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/indiana/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/indiana/"
+    },
+    {
+      "url": "https://www.in.gov/ship/",
+      "status": 503,
+      "finalUrl": "https://www.in.gov/ship/",
+      "previousStatus": 503,
+      "title": "503 Service Temporarily Unavailable",
+      "pdf": false,
+      "contentVerifiedViaWeb": true,
+      "accessLimitation": "Direct requests initially returned 200, then 503 on retry and local Chrome. This availability limitation is preserved; it is not an HTTP success. The guide includes official telephone routes."
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/indiana/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/indiana/"
+    },
+    {
+      "url": "https://dss.mo.gov/healthcare/seniors-disabled",
+      "status": 200,
+      "finalUrl": "https://dss.mo.gov/healthcare/seniors-disabled"
+    },
+    {
+      "url": "https://www.missouriship.org/",
+      "status": 200,
+      "finalUrl": "https://www.missouriship.org/"
+    },
+    {
+      "url": "https://dss.mo.gov/mhd/morx-general-faqs",
+      "status": 200,
+      "finalUrl": "https://dss.mo.gov/mhd/morx-general-faqs"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/missouri/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/missouri/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/missouri/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/missouri/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/missouri/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/missouri/"
+    },
+    {
+      "url": "https://www.dss.nv.gov/access-nv/applications--forms/",
+      "status": 200,
+      "finalUrl": "https://www.dss.nv.gov/access-nv/applications--forms/"
+    },
+    {
+      "url": "https://www.dss.nv.gov/access-nv/",
+      "status": 200,
+      "finalUrl": "https://www.dss.nv.gov/access-nv/"
+    },
+    {
+      "url": "https://www.adsd.nv.gov/programs/programs-for-seniors/state-pharmacy-assistance-program-spap-senior-rx/",
+      "status": 200,
+      "finalUrl": "https://www.adsd.nv.gov/programs/programs-for-seniors/state-pharmacy-assistance-program-spap-senior-rx/"
+    },
+    {
+      "url": "https://www.dss.nv.gov/programs/Medicaid/general-medical-information/2-general-information-4mb/",
+      "status": 200,
+      "finalUrl": "https://www.dss.nv.gov/programs/Medicaid/general-medical-information/2-general-information-4mb/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/nevada/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/nevada/"
+    },
+    {
+      "url": "https://eohhs.ri.gov/Consumer/ProgramsServices/MedicarePremiumPaymentProgram.aspx",
+      "status": 403,
+      "finalUrl": "https://eohhs.ri.gov/Consumer/ProgramsServices/MedicarePremiumPaymentProgram.aspx",
+      "contentVerifiedViaWeb": true,
+      "accessLimitation": "Direct HTTP and local Chrome receive Cloudflare Just a moment challenge (403). This is not a successful HTTP link check. Public content independently retrieved through web research."
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/nevada/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/nevada/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/nevada/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/nevada/"
+    },
+    {
+      "url": "https://oha.ri.gov/resources/health-insurance-health-care-cost-assistance/drug-cost-assistance",
+      "status": 403,
+      "finalUrl": "https://oha.ri.gov/resources/health-insurance-health-care-cost-assistance/drug-cost-assistance",
+      "contentVerifiedViaWeb": true,
+      "accessLimitation": "Direct HTTP and local Chrome receive Cloudflare Just a moment challenge (403). Public content independently retrieved through web research; not represented as HTTP 200."
+    },
+    {
+      "url": "https://oha.ri.gov/media/2966/download?language=en",
+      "status": 403,
+      "finalUrl": "https://oha.ri.gov/media/2966/download?language=en",
+      "contentVerifiedViaWeb": true,
+      "accessLimitation": "Direct HTTP/browser-context request receives 403 challenge. PDF text independently retrieved through web research; not represented as direct HTTP success."
+    },
+    {
+      "url": "https://www.shiphelp.org/ships/rhode-island/",
+      "status": 200,
+      "finalUrl": "https://www.shiphelp.org/ships/rhode-island/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/rhode-island/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/rhode-island/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/rhode-island/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/rhode-island/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/rhode-island/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/rhode-island/"
+    },
+    {
+      "url": "https://www.nevadacareconnection.org/medicare-assistance-program-map/",
+      "status": 200,
+      "finalUrl": "https://www.nevadacareconnection.org/medicare-assistance-program-map/"
+    }
+  ],
+  "httpAvailabilityPassed": false,
+  "contentValidationPassed": true,
+  "note": "ok means source content validated; inspect httpAvailabilityPassed and access exceptions for independent government-site availability limitations."
+}

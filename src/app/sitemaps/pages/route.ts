@@ -5,6 +5,11 @@ import { FAQ_CATEGORIES } from "@/lib/faq-categories";
 const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://www.medicarefaq.com";
 
 const pages = [
+    { url: `${BASE_URL}/medicare-by-state/minnesota/help-paying-medicare-costs/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-08" },
+    { url: `${BASE_URL}/medicare-by-state/indiana/help-paying-medicare-costs/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-08" },
+    { url: `${BASE_URL}/medicare-by-state/missouri/help-paying-medicare-costs/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-08" },
+    { url: `${BASE_URL}/medicare-by-state/nevada/help-paying-medicare-costs/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-08" },
+    { url: `${BASE_URL}/medicare-by-state/rhode-island/help-paying-medicare-costs/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-08" },
     { url: `${BASE_URL}/medicare-by-state/arizona/help-paying-medicare-costs/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-07" },
     { url: `${BASE_URL}/medicare-by-state/colorado/help-paying-medicare-costs/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-07" },
     { url: `${BASE_URL}/medicare-by-state/maryland/help-paying-medicare-costs/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-07" },

@@ -9,6 +9,11 @@
   "helpUrl": "https://eohhs.ri.gov/Consumer/ProgramsServices/MedicarePremiumPaymentProgram.aspx?language=en",
   "related": [
     {
+      "title": "Help Paying Medicare Costs in Rhode Island",
+      "description": "Find Rhode Island Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
+      "href": "/medicare-by-state/rhode-island/help-paying-medicare-costs/"
+    },
+    {
       "title": "Medicare Part D Plans in Rhode Island: Compare 2027 Coverage",
       "description": "Compare 2027 Rhode Island Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
       "href": "/medicare-part-d/rhode-island/"
@@ -329,6 +334,10 @@
       "level": 2,
       "text": "Help paying Medicare costs in Rhode Island",
       "id": "help-paying-costs"
+    },
+    {
+      "type": "paragraph",
+      "content": "For eligibility guidance, application routes and follow-up steps, read [Help Paying Medicare Costs in Rhode Island](/medicare-by-state/rhode-island/help-paying-medicare-costs/)."
     },
     {
       "type": "paragraph",

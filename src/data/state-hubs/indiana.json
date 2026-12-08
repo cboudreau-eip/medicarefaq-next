@@ -3,6 +3,11 @@
   "slug": "indiana",
   "related": [
     {
+      "title": "Help Paying Medicare Costs in Indiana",
+      "description": "Find Indiana Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
+      "href": "/medicare-by-state/indiana/help-paying-medicare-costs/"
+    },
+    {
       "title": "Medicare Part D Plans in Indiana: Compare 2027 Coverage",
       "description": "Compare 2027 Indiana Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
       "href": "/medicare-part-d/indiana/"
@@ -329,6 +334,10 @@
       "level": 2,
       "text": "Help paying Medicare costs in Indiana",
       "id": "help-paying-costs"
+    },
+    {
+      "type": "paragraph",
+      "content": "For eligibility guidance, application routes and follow-up steps, read [Help Paying Medicare Costs in Indiana](/medicare-by-state/indiana/help-paying-medicare-costs/)."
     },
     {
       "type": "paragraph",

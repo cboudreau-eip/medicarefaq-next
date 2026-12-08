@@ -1,0 +1,65 @@
+[
+  {
+    "url": "https://eohhs.ri.gov/Consumer/ProgramsServices/MedicarePremiumPaymentProgram.aspx",
+    "checked": "2026-12-08",
+    "method": "web reader opened official primary-source page; full MPP text available",
+    "title": "Medicare Premium Payment Program | Executive Office of Health and Human Services",
+    "contentVerified": true,
+    "findings": "QMB/QI main pathways; expansion February 1, 2026; SLMB and QDWI retained; HealthyRhode, telephone, mail and drop-box application options.",
+    "accessLimitation": "Direct HTTP and local Chrome receive Cloudflare Just a moment challenge (403). This is not a successful HTTP link check. Public content independently retrieved through web research."
+  },
+  {
+    "url": "https://oha.ri.gov/resources/health-insurance-health-care-cost-assistance/drug-cost-assistance",
+    "checked": "2026-12-08",
+    "method": "web reader opened official primary-source page",
+    "title": "Drug Cost Assistance | Office of Healthy Aging",
+    "contentVerified": true,
+    "findings": "RIPAE deductible-stage assistance; levels 1-3 for 65+; level 4 for disabled adults 55-64; links to application and current fact sheet.",
+    "accessLimitation": "Direct HTTP and local Chrome receive Cloudflare Just a moment challenge (403). Public content independently retrieved through web research; not represented as HTTP 200."
+  },
+  {
+    "url": "https://oha.ri.gov/media/2966/download?language=en",
+    "checked": "2026-12-08",
+    "method": "web reader retrieved two-page official PDF, OHA 1/2026",
+    "title": "Rhode Island Pharmaceutical Assistance to the Elderly (RIPAE) Program Fact Sheet",
+    "contentVerified": true,
+    "findings": "Approved generic medicines during deductible stage; Part D or MA drug enrollment; Medicaid/Extra Help exclusion; ADRC application help; approved card used at pharmacy.",
+    "accessLimitation": "Direct HTTP/browser-context request receives 403 challenge. PDF text independently retrieved through web research; not represented as direct HTTP success."
+  },
+  {
+    "url": "https://www.in.gov/ship/",
+    "title": "Indiana SHIP",
+    "findings": "Official counseling program and contact number.",
+    "checked": "2026-12-08",
+    "method": "Official primary-source content independently retrieved and reread through web research",
+    "contentVerified": true,
+    "accessLimitation": "Direct requests initially returned 200, then 503 on retry and local Chrome. This availability limitation is preserved; it is not an HTTP success. The guide includes official telephone routes."
+  },
+  {
+    "url": "https://www.in.gov/ship/help-paying-for-your-medicare-costs/",
+    "title": "Help Paying for your Medicare Costs",
+    "findings": "State MSP categories, income treatment, asset review and DFR processing.",
+    "checked": "2026-12-08",
+    "method": "Official primary-source content independently retrieved and reread through web research",
+    "contentVerified": true,
+    "accessLimitation": "Direct requests initially returned 200, then 503 on retry and local Chrome. This availability limitation is preserved; it is not an HTTP success. The guide includes official telephone routes."
+  },
+  {
+    "url": "https://www.in.gov/ship/applying-for-lis-and-msp/",
+    "title": "Applying for LIS & MSP",
+    "findings": "Links to applications and local enrollment assistance.",
+    "checked": "2026-12-08",
+    "method": "Official primary-source content independently retrieved and reread through web research",
+    "contentVerified": true,
+    "accessLimitation": "Direct requests initially returned 200, then 503 on retry and local Chrome. This availability limitation is preserved; it is not an HTTP success. The guide includes official telephone routes."
+  },
+  {
+    "url": "https://secure.in.gov/medicaid/members/files/HRx_Flyer.pdf",
+    "title": "HoosierRx 2026 flyer",
+    "findings": "Premium assistance up to $70, no deductible/copay help, Medicaid exclusion; one-page 2026 official flyer.",
+    "checked": "2026-12-08",
+    "method": "Official primary-source content independently retrieved and reread through web research",
+    "contentVerified": true,
+    "accessLimitation": "Direct requests initially returned 200, then 503 on retry and local Chrome. This availability limitation is preserved; it is not an HTTP success. The guide includes official telephone routes."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "key": "minnesota-cost-help",
+    "path": "/medicare-by-state/minnesota/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in Minnesota",
+    "slug": "minnesota"
+  },
+  {
+    "key": "indiana-cost-help",
+    "path": "/medicare-by-state/indiana/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in Indiana",
+    "slug": "indiana"
+  },
+  {
+    "key": "missouri-cost-help",
+    "path": "/medicare-by-state/missouri/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in Missouri",
+    "slug": "missouri"
+  },
+  {
+    "key": "nevada-cost-help",
+    "path": "/medicare-by-state/nevada/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in Nevada",
+    "slug": "nevada"
+  },
+  {
+    "key": "rhode-island-cost-help",
+    "path": "/medicare-by-state/rhode-island/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in Rhode Island",
+    "slug": "rhode-island"
+  }
+]

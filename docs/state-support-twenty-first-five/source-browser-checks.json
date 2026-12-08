@@ -1,0 +1,23 @@
+[
+  {
+    "url": "https://oha.ri.gov/resources/health-insurance-health-care-cost-assistance/drug-cost-assistance",
+    "status": 403,
+    "title": "Just a moment...",
+    "hasProgramText": false,
+    "checked": "2026-12-08T13:01:58.273Z"
+  },
+  {
+    "url": "https://eohhs.ri.gov/Consumer/ProgramsServices/MedicarePremiumPaymentProgram.aspx",
+    "status": 403,
+    "title": "Just a moment...",
+    "hasProgramText": false,
+    "checked": "2026-12-08T13:01:59.708Z"
+  },
+  {
+    "url": "https://oha.ri.gov/media/2966/download?language=en",
+    "status": 403,
+    "title": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment",
+    "contentType": "text/html; charset=UTF-8",
+    "checked": "2026-12-08T13:02:00.446Z"
+  }
+]
