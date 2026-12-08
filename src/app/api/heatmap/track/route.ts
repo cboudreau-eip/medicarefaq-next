@@ -190,7 +190,7 @@ export async function POST(request: NextRequest) {
           VALUES (
             ${pv.page_path}, ${sanitizeString(pv.device_type) ?? "unknown"},
             ${sanitizeString(pv.session_id)}, ${sanitizeString(pv.referrer)},
-            ${Array.isArray(pv.tracked_buttons) ? [...new Set(pv.tracked_buttons.filter((id): id is string => typeof id === "string" && /^[a-z0-9-]{1,80}$/.test(id)))].slice(0,20) : []}::text[]
+            ${Array.isArray(pv.tracked_buttons) ? [...new Set(pv.tracked_buttons.filter((id): id is string => typeof id === "string" && /^[a-z0-9-]{1,80}$/.test(id)))].slice(0,64) : []}::text[]
           )
         `;
       }

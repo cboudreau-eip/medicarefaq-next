@@ -27,7 +27,7 @@ export default function CTABanner() {
           </div>
           <div className="flex items-center gap-4">
             <a
-              href="tel:+18883358996"  data-invoca-phone-number="18883358996"
+              data-track-button="home-bottom-call" href="tel:+18883358996"  data-invoca-phone-number="18883358996"
               onClick={() =>
                 trackPhoneClick({
                   phone_number: "(888) 335-8996",
@@ -46,6 +46,7 @@ export default function CTABanner() {
               buttonLabel="Compare Plans"
               pageSection="cta_banner"
               triggerId="compare-plans-cta-banner"
+              trackingId="home-bottom-online"
               trigger={
                 <button id="get-started-online" className="inline-flex items-center gap-2 bg-white/15 hover:bg-white/25 text-white font-bold px-6 py-3.5 rounded-lg transition-all duration-150 border border-white/30">
                   Get Started Online

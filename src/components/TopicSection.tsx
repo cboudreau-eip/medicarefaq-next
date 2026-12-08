@@ -15,6 +15,7 @@ import { trackNavClick } from "@/lib/analytics";
 
 const topics = [
   {
+    trackingId: "home-topic-plans",
     title: "Medicare Plans Compared",
     description:
       "Original Medicare, Advantage, Supplement, Part D. Side by side comparisons.",
@@ -24,6 +25,7 @@ const topics = [
     href: "/medicare-supplement-plans",
   },
   {
+    trackingId: "home-topic-coverage",
     title: "Coverage & Benefits",
     description:
       "What Medicare covers, what it doesn't, and how to fill the gaps.",
@@ -33,6 +35,7 @@ const topics = [
     href: "/faqs",
   },
   {
+    trackingId: "home-topic-enrollment",
     title: "Enrollment & Eligibility",
     description:
       "When to enroll, how to enroll, and what happens if you miss it.",
@@ -42,6 +45,7 @@ const topics = [
     href: "/medicare-enrollment/turning-65",
   },
   {
+    trackingId: "home-topic-costs",
     title: "Costs & Savings",
     description:
       "Premiums, deductibles, out-of-pocket costs, and ways to save.",
@@ -51,6 +55,7 @@ const topics = [
     href: "/medicare-plans/costs/",
   },
   {
+    trackingId: "home-topic-medigap",
     title: "Medigap // Supplement",
     description:
       "Plan F vs G vs N: how to choose, when to switch.",
@@ -60,6 +65,7 @@ const topics = [
     href: "/medicare-supplement-plans",
   },
   {
+    trackingId: "home-topic-advantage",
     title: "Medicare Advantage",
     description:
       "HMO vs PPO, extra benefits, network rules, annual changes.",
@@ -108,6 +114,7 @@ export default function TopicSection() {
               >
                 <Link
                   href={topic.href}
+                  data-track-button={topic.trackingId}
                   onClick={() => trackNavClick({ link_text: topic.title, destination: topic.href, nav_section: "topic_section" })}
                   className="group bg-white rounded-xl p-6 border border-[#E5E7EB] hover:shadow-md hover:shadow-black/5 transition-all duration-200 flex items-start gap-4 h-full"
                 >
