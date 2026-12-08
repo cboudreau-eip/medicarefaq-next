@@ -1,0 +1,165 @@
+{
+  "checked": "2026-12-08T15:55:01.981Z",
+  "base": "http://localhost:3026",
+  "ok": true,
+  "rows": [
+    {
+      "key": "hawaii-cost-help",
+      "ctaOpensAndCloses": true,
+      "tracking": [],
+      "dimensions": {
+        "width": 390,
+        "documentWidth": 390
+      },
+      "noPageOverflow": true,
+      "footerPresent": true,
+      "tablesAccessible": true,
+      "logos": [
+        {
+          "alt": "MedicareFAQ.com - Powered by Elite Insurance Partners",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ.com",
+          "src": "/images/medicarefaq-logo.png"
+        }
+      ]
+    },
+    {
+      "key": "idaho-cost-help",
+      "ctaOpensAndCloses": true,
+      "tracking": [
+        {
+          "status": 401
+        },
+        {
+          "status": 401
+        }
+      ],
+      "dimensions": {
+        "width": 390,
+        "documentWidth": 390
+      },
+      "noPageOverflow": true,
+      "footerPresent": true,
+      "tablesAccessible": true,
+      "logos": [
+        {
+          "alt": "MedicareFAQ.com - Powered by Elite Insurance Partners",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ.com",
+          "src": "/images/medicarefaq-logo.png"
+        }
+      ]
+    },
+    {
+      "key": "south-dakota-cost-help",
+      "ctaOpensAndCloses": true,
+      "tracking": [
+        {
+          "status": 401
+        },
+        {
+          "status": 401
+        }
+      ],
+      "dimensions": {
+        "width": 390,
+        "documentWidth": 390
+      },
+      "noPageOverflow": true,
+      "footerPresent": true,
+      "tablesAccessible": true,
+      "logos": [
+        {
+          "alt": "MedicareFAQ.com - Powered by Elite Insurance Partners",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ.com",
+          "src": "/images/medicarefaq-logo.png"
+        }
+      ]
+    },
+    {
+      "key": "utah-cost-help",
+      "ctaOpensAndCloses": true,
+      "tracking": [
+        {
+          "status": 401
+        },
+        {
+          "status": 401
+        }
+      ],
+      "dimensions": {
+        "width": 390,
+        "documentWidth": 390
+      },
+      "noPageOverflow": true,
+      "footerPresent": true,
+      "tablesAccessible": true,
+      "logos": [
+        {
+          "alt": "MedicareFAQ.com - Powered by Elite Insurance Partners",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ.com",
+          "src": "/images/medicarefaq-logo.png"
+        }
+      ]
+    },
+    {
+      "key": "wyoming-cost-help",
+      "ctaOpensAndCloses": true,
+      "tracking": [
+        {
+          "status": 401
+        },
+        {
+          "status": 401
+        }
+      ],
+      "dimensions": {
+        "width": 390,
+        "documentWidth": 390
+      },
+      "noPageOverflow": true,
+      "footerPresent": true,
+      "tablesAccessible": true,
+      "logos": [
+        {
+          "alt": "MedicareFAQ.com - Powered by Elite Insurance Partners",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ.com",
+          "src": "/images/medicarefaq-logo.png"
+        }
+      ]
+    }
+  ]
+}
