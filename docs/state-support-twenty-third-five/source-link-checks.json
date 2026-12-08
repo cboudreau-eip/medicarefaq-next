@@ -1,0 +1,211 @@
+{
+  "ok": true,
+  "checked": "2026-12-08T15:24:59.816Z",
+  "results": [
+    {
+      "url": "https://www.medicare.gov/basics/costs/help/medicare-savings-programs",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/costs/help/medicare-savings-programs"
+    },
+    {
+      "url": "https://www.chfs.ky.gov/agencies/dms/MAPForms/Map205English.pdf",
+      "status": 200,
+      "finalUrl": "https://www.chfs.ky.gov/agencies/dms/MAPForms/Map205English.pdf"
+    },
+    {
+      "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+      "status": 200,
+      "finalUrl": "https://www.ssa.gov/medicare/part-d-extra-help"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/kentucky/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/kentucky/"
+    },
+    {
+      "url": "https://www.medicare.gov/prescription-payment-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/prescription-payment-plan"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/kentucky/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/kentucky/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/medicare-savings-programs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/medicare-savings-programs/"
+    },
+    {
+      "url": "https://www.chfs.ky.gov/agencies/dms/dhpo/Pages/msp.aspx",
+      "status": 200,
+      "finalUrl": "https://www.chfs.ky.gov/agencies/dms/dhpo/Pages/msp.aspx"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/kentucky/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/kentucky/"
+    },
+    {
+      "url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/c-1.pdf",
+      "status": 200,
+      "finalUrl": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/c-1.pdf"
+    },
+    {
+      "url": "https://oklahoma.gov/okdhs/medicareandmeds/mippa.html",
+      "status": 200,
+      "finalUrl": "https://oklahoma.gov/okdhs/medicareandmeds/mippa.html"
+    },
+    {
+      "url": "https://oklahoma.gov/okdhs/services/health/help.html",
+      "status": 200,
+      "finalUrl": "https://oklahoma.gov/okdhs/services/health/help.html"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/oklahoma/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/oklahoma/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/oklahoma/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/oklahoma/"
+    },
+    {
+      "url": "https://www.oid.ok.gov/consumers/information-for-seniors/",
+      "status": 200,
+      "finalUrl": "https://www.oid.ok.gov/consumers/information-for-seniors/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/oklahoma/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/oklahoma/"
+    },
+    {
+      "url": "https://humanservices.arkansas.gov/divisions-shared-services/county-operations/medicaid-quick-reference-chart/",
+      "status": 200,
+      "finalUrl": "https://humanservices.arkansas.gov/divisions-shared-services/county-operations/medicaid-quick-reference-chart/"
+    },
+    {
+      "url": "https://humanservices.arkansas.gov/divisions-shared-services/county-operations/forms-documents/",
+      "status": 200,
+      "finalUrl": "https://humanservices.arkansas.gov/divisions-shared-services/county-operations/forms-documents/"
+    },
+    {
+      "url": "https://www.chfs.ky.gov/agencies/dail/dql/Pages/ship.aspx",
+      "status": 200,
+      "finalUrl": "https://www.chfs.ky.gov/agencies/dail/dql/Pages/ship.aspx"
+    },
+    {
+      "url": "https://humanservices.arkansas.gov/wp-content/uploads/Medicare_Savings_Application.pdf",
+      "status": 200,
+      "finalUrl": "https://humanservices.arkansas.gov/wp-content/uploads/Medicare_Savings_Application.pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/arkansas/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/arkansas/"
+    },
+    {
+      "url": "https://insurance.arkansas.gov/consumer-assistance/medicare-resources/shiip/",
+      "status": 200,
+      "finalUrl": "https://insurance.arkansas.gov/consumer-assistance/medicare-resources/shiip/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/arkansas/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/arkansas/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/arkansas/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/arkansas/"
+    },
+    {
+      "url": "https://bfa.wv.gov/medicare-premium-assistance",
+      "status": 200,
+      "finalUrl": "https://bfa.wv.gov/medicare-premium-assistance"
+    },
+    {
+      "url": "https://www.wvpath.wv.gov/benefitsfinderWV",
+      "status": 200,
+      "finalUrl": "https://www.wvpath.wv.gov/benefitsfinderWV"
+    },
+    {
+      "url": "https://bms.wv.gov/members/applying-healthcare",
+      "status": 200,
+      "finalUrl": "https://bms.wv.gov/members/applying-healthcare"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/west-virginia/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/west-virginia/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/west-virginia/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/west-virginia/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/west-virginia/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/west-virginia/"
+    },
+    {
+      "url": "https://www.shiphelp.org/ships/west-virginia/",
+      "status": 200,
+      "finalUrl": "https://www.shiphelp.org/ships/west-virginia/"
+    },
+    {
+      "url": "https://bms.wv.gov/media/40623/download?inline=",
+      "status": 200,
+      "finalUrl": "https://bms.wv.gov/media/40623/download?inline="
+    },
+    {
+      "url": "https://doi.nebraska.gov/ship-brochures-and-cms-resources",
+      "status": 200,
+      "finalUrl": "https://doi.nebraska.gov/ship-brochures-and-cms-resources"
+    },
+    {
+      "url": "https://dhhs.ne.gov/Pages/Medicaid-Eligibility.aspx",
+      "status": 200,
+      "finalUrl": "https://dhhs.ne.gov/Pages/Medicaid-Eligibility.aspx"
+    },
+    {
+      "url": "https://dhhs.ne.gov/Pages/Medicaid-Renewals.aspx",
+      "status": 200,
+      "finalUrl": "https://dhhs.ne.gov/Pages/Medicaid-Renewals.aspx"
+    },
+    {
+      "url": "https://iserve.nebraska.gov/",
+      "status": 200,
+      "finalUrl": "https://iserve.nebraska.gov/"
+    },
+    {
+      "url": "https://doi.nebraska.gov/consumer/nebraska-ship-smp",
+      "status": 200,
+      "finalUrl": "https://doi.nebraska.gov/consumer/nebraska-ship-smp"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/nebraska/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/nebraska/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/nebraska/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/nebraska/"
+    },
+    {
+      "url": "https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/nebraska/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/nebraska/"
+    }
+  ]
+}

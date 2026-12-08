@@ -9,6 +9,11 @@
   "helpUrl": "https://wvstateu.edu/about/community/metro-aaa/state-health-insurance-program-ship/",
   "related": [
     {
+      "title": "Help Paying Medicare Costs in West Virginia",
+      "description": "Find West Virginia Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
+      "href": "/medicare-by-state/west-virginia/help-paying-medicare-costs/"
+    },
+    {
       "title": "Medicare Part D Plans in West Virginia: Compare 2027 Coverage",
       "description": "Compare 2027 West Virginia Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
       "href": "/medicare-part-d/west-virginia/"
@@ -329,6 +334,10 @@
       "level": 2,
       "text": "Help paying Medicare costs in West Virginia",
       "id": "help-paying-costs"
+    },
+    {
+      "type": "paragraph",
+      "content": "For eligibility guidance, application routes and follow-up steps, read [Help Paying Medicare Costs in West Virginia](/medicare-by-state/west-virginia/help-paying-medicare-costs/)."
     },
     {
       "type": "paragraph",

@@ -3,6 +3,11 @@
   "slug": "oklahoma",
   "related": [
     {
+      "title": "Help Paying Medicare Costs in Oklahoma",
+      "description": "Find Oklahoma Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
+      "href": "/medicare-by-state/oklahoma/help-paying-medicare-costs/"
+    },
+    {
       "title": "Medicare Part D Plans in Oklahoma: Compare 2027 Coverage",
       "description": "Compare 2027 Oklahoma Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
       "href": "/medicare-part-d/oklahoma/"
@@ -334,6 +339,10 @@
       "level": 2,
       "text": "Help paying Medicare costs in Oklahoma",
       "id": "help-paying-costs"
+    },
+    {
+      "type": "paragraph",
+      "content": "For eligibility guidance, application routes and follow-up steps, read [Help Paying Medicare Costs in Oklahoma](/medicare-by-state/oklahoma/help-paying-medicare-costs/)."
     },
     {
       "type": "paragraph",

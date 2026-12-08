@@ -1,0 +1,32 @@
+[
+  {
+    "key": "kentucky-cost-help",
+    "path": "/medicare-by-state/kentucky/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in Kentucky",
+    "slug": "kentucky"
+  },
+  {
+    "key": "oklahoma-cost-help",
+    "path": "/medicare-by-state/oklahoma/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in Oklahoma",
+    "slug": "oklahoma"
+  },
+  {
+    "key": "arkansas-cost-help",
+    "path": "/medicare-by-state/arkansas/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in Arkansas",
+    "slug": "arkansas"
+  },
+  {
+    "key": "west-virginia-cost-help",
+    "path": "/medicare-by-state/west-virginia/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in West Virginia",
+    "slug": "west-virginia"
+  },
+  {
+    "key": "nebraska-cost-help",
+    "path": "/medicare-by-state/nebraska/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in Nebraska",
+    "slug": "nebraska"
+  }
+]
