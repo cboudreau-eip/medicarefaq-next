@@ -9,6 +9,11 @@
   "helpUrl": "https://www.dphhs.mt.gov/assets/hcsd/mamanual/ABD009.pdf",
   "related": [
     {
+      "title": "Help Paying Medicare Costs in Montana",
+      "description": "Find Montana Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
+      "href": "/medicare-by-state/montana/help-paying-medicare-costs/"
+    },
+    {
       "title": "Medicare Part D Plans in Montana: Compare 2027 Coverage",
       "description": "Compare 2027 Montana Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
       "href": "/medicare-part-d/montana/"
@@ -333,6 +338,10 @@
       "level": 2,
       "text": "Help paying Medicare costs in Montana",
       "id": "help-paying-costs"
+    },
+    {
+      "type": "paragraph",
+      "content": "For eligibility guidance, application routes and follow-up steps, read [Help Paying Medicare Costs in Montana](/medicare-by-state/montana/help-paying-medicare-costs/)."
     },
     {
       "type": "paragraph",

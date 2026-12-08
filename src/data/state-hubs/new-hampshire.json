@@ -9,6 +9,11 @@
   "helpUrl": "https://gc.nh.gov/rules/state_agencies/he-w800.html",
   "related": [
     {
+      "title": "Help Paying Medicare Costs in New Hampshire",
+      "description": "Find New Hampshire Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
+      "href": "/medicare-by-state/new-hampshire/help-paying-medicare-costs/"
+    },
+    {
       "title": "Medicare Part D Plans in New Hampshire: Compare 2027 Coverage",
       "description": "Compare 2027 New Hampshire Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
       "href": "/medicare-part-d/new-hampshire/"
@@ -333,6 +338,10 @@
       "level": 2,
       "text": "Help paying Medicare costs in New Hampshire",
       "id": "help-paying-costs"
+    },
+    {
+      "type": "paragraph",
+      "content": "For eligibility guidance, application routes and follow-up steps, read [Help Paying Medicare Costs in New Hampshire](/medicare-by-state/new-hampshire/help-paying-medicare-costs/)."
     },
     {
       "type": "paragraph",

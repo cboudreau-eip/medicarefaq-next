@@ -49,6 +49,7 @@ export default function Page() {
       <PageContent />
     <p className="container my-6">Considering a replacement policy? Read our <a className="text-[#0066cc] underline" href="/medicare-by-state/new-mexico/changing-medicare-coverage/">New Mexico Medicare coverage switching guide</a> before changing coverage.</p>
     <p className="container my-6">Medigap does not include prescription drug coverage. Compare <a className="text-[#0066cc] underline" href="/medicare-part-d/new-mexico/">New Mexico Part D plans and carriers</a> separately using your prescriptions and pharmacies.</p>
+    <p className="container my-6">Need assistance with premiums or medical bills? Read <a className="text-[#0066cc] underline" href="/medicare-by-state/new-mexico/help-paying-medicare-costs/">help paying Medicare costs in New Mexico</a> for state programs and application steps.</p>
     <StateHubBacklink slug="new-mexico" name="New Mexico" />
     </SiteLayout>
   );

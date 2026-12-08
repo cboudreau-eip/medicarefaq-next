@@ -1,0 +1,565 @@
+{
+  "checked": "2026-12-08T13:50:45.961Z",
+  "maps": [
+    {
+      "url": "https://www.medicarefaq.com/sitemap.xml",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/pages/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/plans/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/faqs/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/blog/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/enrollment/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/original-medicare/",
+      "status": 200
+    }
+  ],
+  "total": 881,
+  "pages": [
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/mississippi/",
+      "status": 200,
+      "title": "Medicare Part D Plans in Mississippi: Compare 2027 Coverage | MedicareFAQ",
+      "headings": [
+        "In this Mississippi guide",
+        "At a glance",
+        "How Part D fits your Mississippi Medicare coverage",
+        "Explore Your Medicare Part D Options",
+        "Compare 2027 Mississippi plans and carriers",
+        "Use annual costs, not just monthly premiums",
+        "Check medicines, pharmacies and travel",
+        "Help paying for Mississippi prescriptions",
+        "When to enroll or change plans",
+        "National, Mississippi and local differences",
+        "Sources and review notes",
+        "Frequently asked questions",
+        "Are Mississippi Part D plans the same in every county?",
+        "Does the lowest premium mean the cheapest drug coverage?",
+        "Can I add a separate Part D plan to Medicare Advantage?",
+        "Must I have a low income to use Mississippi SHIP?",
+        "Does the listed premium show what I will pay after assistance?",
+        "How do I compare pharmacies in Mississippi?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/montana/",
+      "status": 200,
+      "title": "Medicare Part D Plans in Montana: Compare 2027 Coverage | MedicareFAQ",
+      "headings": [
+        "In this Montana guide",
+        "At a glance",
+        "How Part D fits your Montana Medicare coverage",
+        "Explore Your Medicare Part D Options",
+        "Compare 2027 Montana plans and carriers",
+        "Use annual costs, not just monthly premiums",
+        "Check medicines, pharmacies and travel",
+        "Help paying for Montana prescriptions",
+        "When to enroll or change plans",
+        "National, Montana and local differences",
+        "Sources and review notes",
+        "Frequently asked questions",
+        "Are Montana Part D plans the same in every county?",
+        "Does the lowest premium mean the cheapest drug coverage?",
+        "Can I add a separate Part D plan to Medicare Advantage?",
+        "Does the premium table include Montana Big Sky Rx assistance?",
+        "Does the listed premium show what I will pay after assistance?",
+        "How do I compare pharmacies in Montana?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/new-mexico/",
+      "status": 200,
+      "title": "Medicare Part D Plans in New Mexico: Compare 2027 Coverage | MedicareFAQ",
+      "headings": [
+        "In this New Mexico guide",
+        "At a glance",
+        "How Part D fits your New Mexico Medicare coverage",
+        "Explore Your Medicare Part D Options",
+        "Compare 2027 New Mexico plans and carriers",
+        "Use annual costs, not just monthly premiums",
+        "Check medicines, pharmacies and travel",
+        "Help paying for New Mexico prescriptions",
+        "When to enroll or change plans",
+        "National, New Mexico and local differences",
+        "Sources and review notes",
+        "Frequently asked questions",
+        "Are New Mexico Part D plans the same in every county?",
+        "Does the lowest premium mean the cheapest drug coverage?",
+        "Can I add a separate Part D plan to Medicare Advantage?",
+        "Does calling New Mexico’s prescription assistance program enroll me in Part D?",
+        "Does the listed premium show what I will pay after assistance?",
+        "How do I compare pharmacies in New Mexico?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/new-hampshire/",
+      "status": 200,
+      "title": "Medicare Part D Plans in New Hampshire: Compare 2027 Coverage | MedicareFAQ",
+      "headings": [
+        "In this New Hampshire guide",
+        "At a glance",
+        "How Part D fits your New Hampshire Medicare coverage",
+        "Explore Your Medicare Part D Options",
+        "Compare 2027 New Hampshire plans and carriers",
+        "Use annual costs, not just monthly premiums",
+        "Check medicines, pharmacies and travel",
+        "Help paying for New Hampshire prescriptions",
+        "When to enroll or change plans",
+        "National, New Hampshire and local differences",
+        "Sources and review notes",
+        "Frequently asked questions",
+        "Are New Hampshire Part D plans the same in every county?",
+        "Does the lowest premium mean the cheapest drug coverage?",
+        "Can I add a separate Part D plan to Medicare Advantage?",
+        "Does an under-65 Medigap enrollment opportunity in New Hampshire also let me change Part D?",
+        "Does the listed premium show what I will pay after assistance?",
+        "How do I compare pharmacies in New Hampshire?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/louisiana/",
+      "status": 200,
+      "title": "Medicare Part D Plans in Louisiana: Compare 2027 Coverage | MedicareFAQ",
+      "headings": [
+        "In this Louisiana guide",
+        "At a glance",
+        "How Part D fits your Louisiana Medicare coverage",
+        "Explore Your Medicare Part D Options",
+        "Compare 2027 Louisiana plans and carriers",
+        "Use annual costs, not just monthly premiums",
+        "Check medicines, pharmacies and travel",
+        "Help paying for Louisiana prescriptions",
+        "When to enroll or change plans",
+        "National, Louisiana and local differences",
+        "Sources and review notes",
+        "Frequently asked questions",
+        "Are Louisiana Part D plans the same in every county?",
+        "Does the lowest premium mean the cheapest drug coverage?",
+        "Can I add a separate Part D plan to Medicare Advantage?",
+        "How do I compare pharmacies in Louisiana?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-hampshire/medicare-under-65/",
+      "status": 200,
+      "title": "Medicare Under 65 in New Hampshire: Eligibility and Coverage | MedicareFAQ",
+      "headings": [
+        "In this New Hampshire guide",
+        "At a glance",
+        "How Medicare before 65 works in New Hampshire",
+        "Explore Your Medicare Coverage Options",
+        "New Hampshire links protected enrollment to Part B, regardless of age",
+        "Compare coverage and carriers using the same facts",
+        "Local treatment and referral checks",
+        "ESRD, treatment access and existing insurance",
+        "Prepare before your enrollment window closes",
+        "Prescription costs and financial help",
+        "What changes at age 65?",
+        "National, New Hampshire and county differences",
+        "Sources and review notes",
+        "Frequently asked questions",
+        "Does New Hampshire’s initial Medigap protection apply before age 65?",
+        "Is Medigap Plan A the same as Medicare Part A?",
+        "Will I have another Medigap opportunity at 65?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/mississippi/medicare-under-65/",
+      "status": 200,
+      "title": "Medicare Under 65 in Mississippi: Eligibility and Coverage | MedicareFAQ",
+      "headings": [
+        "In this Mississippi guide",
+        "At a glance",
+        "How Medicare before 65 works in Mississippi",
+        "Explore Your Medicare Coverage Options",
+        "Mississippi’s window includes a retroactive Part B rule",
+        "Compare coverage and carriers using the same facts",
+        "Local treatment and referral checks",
+        "ESRD, treatment access and existing insurance",
+        "Prepare before your enrollment window closes",
+        "Prescription costs and financial help",
+        "What changes at age 65?",
+        "National, Mississippi and county differences",
+        "Sources and review notes",
+        "Frequently asked questions",
+        "What if Mississippi Part B approval is retroactive?",
+        "Is Medigap Plan A the same as Medicare Part A?",
+        "Will I have another Medigap opportunity at 65?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/montana/medicare-under-65/",
+      "status": 200,
+      "title": "Medicare Under 65 in Montana: Eligibility and Coverage | MedicareFAQ",
+      "headings": [
+        "In this Montana guide",
+        "At a glance",
+        "How Medicare before 65 works in Montana",
+        "Explore Your Medicare Coverage Options",
+        "Montana supplemental options need an applicant-specific check",
+        "Compare coverage and carriers using the same facts",
+        "Local treatment and referral checks",
+        "ESRD, treatment access and existing insurance",
+        "Prepare before your enrollment window closes",
+        "Prescription costs and financial help",
+        "What changes at age 65?",
+        "National, Montana and county differences",
+        "Sources and review notes",
+        "Frequently asked questions",
+        "Does Montana’s under-65 availability mean I can switch Medigap any time without underwriting?",
+        "Is Medigap Plan A the same as Medicare Part A?",
+        "Will I have another Medigap opportunity at 65?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-mexico/changing-medicare-coverage/",
+      "status": 200,
+      "title": "Changing Medicare Coverage in New Mexico: Switching Guide | MedicareFAQ",
+      "headings": [
+        "In this New Mexico guide",
+        "At a glance",
+        "Start with the coverage change you want",
+        "Explore Your Medicare Coverage Options",
+        "Match the change to a Medicare enrollment window",
+        "New Mexico’s birthday rule starts January 1, 2027",
+        "Leaving Medicare Advantage for Original Medicare",
+        "Compare plans and carriers before submitting applications",
+        "What changes nationally, by state and by county",
+        "Moving, losing coverage or receiving a termination notice",
+        "Your coverage-change checklist",
+        "Sources and review date",
+        "Frequently asked questions",
+        "Can I use New Mexico’s new birthday rule in December 2026?",
+        "Does the New Mexico birthday rule let me leave Medicare Advantage and buy Medigap?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/montana/",
+      "status": 200,
+      "title": "Medicare in Montana: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Montana guide",
+        "Montana at a glance",
+        "How Medicare coverage fits together in Montana",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Montana Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Montana by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Montana",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Montana",
+        "Frequently asked questions",
+        "Is Montana Medigap limited to people age 65 and older?",
+        "Can I switch Montana supplements every birthday without underwriting?",
+        "Sources and review notes",
+        "Explore more Montana guides",
+        "Medicare Part D Plans in Montana: Compare 2027 Coverage",
+        "Medicare Under 65 in Montana: Eligibility and Coverage",
+        "Montana Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-hampshire/",
+      "status": 200,
+      "title": "Medicare in New Hampshire: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this New Hampshire guide",
+        "New Hampshire at a glance",
+        "How Medicare coverage fits together in New Hampshire",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "New Hampshire Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in New Hampshire by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in New Hampshire",
+        "Enrollment and changing coverage",
+        "Local Medicare help in New Hampshire",
+        "Frequently asked questions",
+        "Does New Hampshire protect initial Medigap applications before 65?",
+        "Can a New Hampshire Advantage plan cover my Boston specialist?",
+        "Sources and review notes",
+        "Explore more New Hampshire guides",
+        "Medicare Part D Plans in New Hampshire: Compare 2027 Coverage",
+        "Medicare Under 65 in New Hampshire: Eligibility and Coverage",
+        "New Hampshire Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/mississippi/",
+      "status": 200,
+      "title": "Medicare in Mississippi: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Mississippi guide",
+        "Mississippi at a glance",
+        "How Medicare coverage fits together in Mississippi",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Mississippi Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Mississippi by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Mississippi",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Mississippi",
+        "Frequently asked questions",
+        "Can a Mississippi resident with Medicare disability buy Medigap before 65?",
+        "Do savings automatically disqualify me from Mississippi Medicare cost-sharing help?",
+        "Sources and review notes",
+        "Explore more Mississippi guides",
+        "Medicare Part D Plans in Mississippi: Compare 2027 Coverage",
+        "Medicare Under 65 in Mississippi: Eligibility and Coverage",
+        "Mississippi Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-mexico/",
+      "status": 200,
+      "title": "Medicare in New Mexico: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this New Mexico guide",
+        "New Mexico at a glance",
+        "How Medicare coverage fits together in New Mexico",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "New Mexico Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in New Mexico by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in New Mexico",
+        "Enrollment and changing coverage",
+        "Local Medicare help in New Mexico",
+        "Frequently asked questions",
+        "When does New Mexico’s Medigap birthday rule begin?",
+        "Does the New Mexico birthday rule let me leave Medicare Advantage at any time?",
+        "Sources and review notes",
+        "Explore more New Mexico guides",
+        "Medicare Part D Plans in New Mexico: Compare 2027 Coverage",
+        "Changing Medicare Coverage in New Mexico",
+        "New Mexico Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/louisiana/",
+      "status": 200,
+      "title": "Medicare in Louisiana: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Louisiana guide",
+        "Louisiana at a glance",
+        "How Medicare coverage fits together in Louisiana",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Louisiana Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Louisiana by parish",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Louisiana",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Louisiana",
+        "Frequently asked questions",
+        "Can Louisiana’s birthday rule move me to any Medigap carrier?",
+        "Why does my Louisiana parish matter for Medicare Advantage?",
+        "Sources and review notes",
+        "Explore more Louisiana guides",
+        "Medicare Part D Plans in Louisiana: Compare 2027 Coverage",
+        "Louisiana Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/louisiana/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Louisiana 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Compare the Best Medicare Supplement Plans in Louisiana",
+        "Mutual of Omaha",
+        "AARP / UnitedHealthcare",
+        "State Farm",
+        "Louisiana Health Service",
+        "Humana",
+        "Medicare Supplement Prices in Louisiana",
+        "Plan G vs. Plan N in Louisiana",
+        "Louisiana Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Louisiana ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/mississippi/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Mississippi 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in Mississippi",
+        "LifeShield National",
+        "MedMutual Protect",
+        "New Era",
+        "Blue Cross Blue Shield of Mississippi",
+        "Transamerica",
+        "Mississippi Medigap Premium Comparison",
+        "Plan G vs. Plan N in Mississippi",
+        "Mississippi Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Mississippi Has No Birthday Rule: Enroll Right During Your Open Enrollment Period"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/montana/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Montana 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Best Medicare Supplement Companies in Montana",
+        "WMI Mutual",
+        "Transamerica",
+        "Nassau",
+        "Mutual of Omaha",
+        "State Farm",
+        "Medicare Supplement Prices in Montana",
+        "Plan G vs. Plan N in Montana",
+        "Montana Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Montana ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/new-hampshire/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in New Hampshire 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in New Hampshire",
+        "Anthem Blue Cross Blue Shield",
+        "State Farm",
+        "First Health Life and Health",
+        "Mutual of Omaha",
+        "Transamerica",
+        "Medicare Supplement Prices in New Hampshire",
+        "Plan G vs. Plan N in New Hampshire",
+        "New Hampshire Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your New Hampshire ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/new-mexico/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in New Mexico 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in New Mexico",
+        "MedMutual Protect",
+        "State Farm",
+        "Government Personnel Mutual (GPM)",
+        "Transamerica",
+        "United American",
+        "Medicare Supplement Prices in New Mexico",
+        "Plan G vs. Plan N in New Mexico",
+        "New Mexico Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your New Mexico ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/louisiana-medigap-plans/",
+      "status": 200,
+      "title": "Louisiana Medigap Plans 2026: Best Medicare Supplement Plans in LA | MedicareFAQ",
+      "headings": [
+        "Medigap in Louisiana",
+        "Louisiana Medigap Rules",
+        "Top Carriers in Louisiana",
+        "Most Popular Plans in Louisiana",
+        "Explore Medigap Plans in Nearby States",
+        "Compare Louisiana Medigap Rates"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/mississippi-medigap-plans/",
+      "status": 200,
+      "title": "Mississippi Medigap Plans 2026: Best Medicare Supplement Plans in MS | MedicareFAQ",
+      "headings": [
+        "Medigap in Mississippi",
+        "Mississippi Medigap Rules",
+        "Top Carriers in Mississippi",
+        "Most Popular Plans in Mississippi",
+        "Explore Medigap Plans in Nearby States",
+        "Compare Mississippi Medigap Rates"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/new-mexico-medigap-plans/",
+      "status": 200,
+      "title": "New Mexico Medigap Plans 2026: Medicare Supplement in NM | MedicareFAQ",
+      "headings": [
+        "Medigap in New Mexico",
+        "New Mexico Medigap Rules",
+        "Top Carriers in New Mexico",
+        "Most Popular Plans in New Mexico",
+        "Explore Medigap Plans in Nearby States",
+        "Compare New Mexico Medigap Rates"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/blog/louisiana-birthday-rule/",
+      "status": 200,
+      "title": "Louisiana Birthday Rule: How it Helps You Change Medigap Plans | MedicareFAQ",
+      "headings": [
+        "Louisiana Birthday Rule: How It Helps You Change Medigap Plans",
+        "Key Takeaways",
+        "What Is Louisiana&#x27;s Birthday Rule?",
+        "How Does the Birthday Rule Work?",
+        "Eligibility Requirements",
+        "Comparing Medigap Plans in Louisiana",
+        "Step-by-Step Switching Process and Timeline",
+        "Important Considerations and Limitations",
+        "How to Maximize Your Birthday Rule Benefits",
+        "Frequently Asked Questions",
+        "Related Articles",
+        "Have Medicare questions?",
+        "In This Article"
+      ]
+    }
+  ],
+  "proposedAbsent": true
+}

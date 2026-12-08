@@ -3,6 +3,11 @@
   "slug": "mississippi",
   "related": [
     {
+      "title": "Help Paying Medicare Costs in Mississippi",
+      "description": "Find Mississippi Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
+      "href": "/medicare-by-state/mississippi/help-paying-medicare-costs/"
+    },
+    {
       "title": "Medicare Part D Plans in Mississippi: Compare 2027 Coverage",
       "description": "Compare 2027 Mississippi Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
       "href": "/medicare-part-d/mississippi/"
@@ -333,6 +338,10 @@
       "level": 2,
       "text": "Help paying Medicare costs in Mississippi",
       "id": "help-paying-costs"
+    },
+    {
+      "type": "paragraph",
+      "content": "For eligibility guidance, application routes and follow-up steps, read [Help Paying Medicare Costs in Mississippi](/medicare-by-state/mississippi/help-paying-medicare-costs/)."
     },
     {
       "type": "paragraph",

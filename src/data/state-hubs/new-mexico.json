@@ -3,6 +3,11 @@
   "slug": "new-mexico",
   "related": [
     {
+      "title": "Help Paying Medicare Costs in New Mexico",
+      "description": "Find New Mexico Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
+      "href": "/medicare-by-state/new-mexico/help-paying-medicare-costs/"
+    },
+    {
       "title": "Medicare Part D Plans in New Mexico: Compare 2027 Coverage",
       "description": "Compare 2027 New Mexico Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
       "href": "/medicare-part-d/new-mexico/"
@@ -329,6 +334,10 @@
       "level": 2,
       "text": "Help paying Medicare costs in New Mexico",
       "id": "help-paying-costs"
+    },
+    {
+      "type": "paragraph",
+      "content": "For eligibility guidance, application routes and follow-up steps, read [Help Paying Medicare Costs in New Mexico](/medicare-by-state/new-mexico/help-paying-medicare-costs/)."
     },
     {
       "type": "paragraph",

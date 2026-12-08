@@ -1,0 +1,224 @@
+{
+  "ok": true,
+  "checked": "2026-12-08T14:01:42.754Z",
+  "results": [
+    {
+      "url": "https://ldh.la.gov/medicaid/medicare-savings-program",
+      "status": 403,
+      "finalUrl": "https://ldh.la.gov/medicaid/medicare-savings-program"
+    },
+    {
+      "url": "https://ldh.la.gov/assets/medicaid/msp/docs/1-mb.pdf",
+      "status": 403,
+      "finalUrl": "https://ldh.la.gov/assets/medicaid/msp/docs/1-mb.pdf"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/costs/help/medicare-savings-programs",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/costs/help/medicare-savings-programs"
+    },
+    {
+      "url": "https://ldh.la.gov/assets/medicaid/MedicaidEligibilityPolicy/I-1630.pdf",
+      "status": 403,
+      "finalUrl": "https://ldh.la.gov/assets/medicaid/MedicaidEligibilityPolicy/I-1630.pdf"
+    },
+    {
+      "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+      "status": 200,
+      "finalUrl": "https://www.ssa.gov/medicare/part-d-extra-help"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/louisiana/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/louisiana/"
+    },
+    {
+      "url": "https://www.medicare.gov/prescription-payment-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/prescription-payment-plan"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/medicare-savings-programs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/medicare-savings-programs/"
+    },
+    {
+      "url": "https://www.cms.gov/about-cms/contact/directory/senior-health-insurance-information-program-shiip/1562086",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/about-cms/contact/directory/senior-health-insurance-information-program-shiip/1562086"
+    },
+    {
+      "url": "https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program"
+    },
+    {
+      "url": "https://www.medicaid.ms.gov/sites/dom/files/Eligibility/Medicare%20Cost-Sharing%202026.pdf",
+      "status": 200,
+      "finalUrl": "https://www.medicaid.ms.gov/sites/dom/files/Eligibility/Medicare%20Cost-Sharing%202026.pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/louisiana/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/louisiana/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/louisiana/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/louisiana/"
+    },
+    {
+      "url": "https://www.access.ms.gov/",
+      "status": 200,
+      "finalUrl": "https://www.access.ms.gov/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/mississippi/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/mississippi/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/mississippi/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/mississippi/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/mississippi/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/mississippi/"
+    },
+    {
+      "url": "https://www.gcd.nm.gov/technical-assistance/aging-in-place/",
+      "status": 200,
+      "finalUrl": "https://www.gcd.nm.gov/technical-assistance/aging-in-place/"
+    },
+    {
+      "url": "https://www.aging.nm.gov/consumer-and-elder-rights/medicare/",
+      "status": 200,
+      "finalUrl": "https://www.aging.nm.gov/consumer-and-elder-rights/medicare/"
+    },
+    {
+      "url": "https://www.aging.nm.gov/consumer-and-elder-rights/prescription-drug-assistance/",
+      "status": 200,
+      "finalUrl": "https://www.aging.nm.gov/consumer-and-elder-rights/prescription-drug-assistance/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-mexico/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/new-mexico/"
+    },
+    {
+      "url": "https://www.mdhs.ms.gov/aging/finding-services-for-older-adults/",
+      "status": 200,
+      "finalUrl": "https://www.mdhs.ms.gov/aging/finding-services-for-older-adults/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/new-mexico/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/new-mexico/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/new-mexico/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/new-mexico/"
+    },
+    {
+      "url": "https://yes.nm.gov/nmhr/s/?language=en_US",
+      "status": 200,
+      "finalUrl": "https://yes.nm.gov/nmhr/s/?language=en_US"
+    },
+    {
+      "url": "https://apply.mt.gov/",
+      "status": 0,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/montana/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/montana/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/montana/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/montana/"
+    },
+    {
+      "url": "https://dphhs.mt.gov/SLTC/aging/BigSky",
+      "status": 200,
+      "finalUrl": "https://dphhs.mt.gov/SLTC/aging/BigSky"
+    },
+    {
+      "url": "https://www.dphhs.mt.gov/assets/hcsd/mamanual/ABD009.pdf",
+      "status": 200,
+      "finalUrl": "https://www.dphhs.mt.gov/assets/hcsd/mamanual/ABD009.pdf"
+    },
+    {
+      "url": "https://dphhs.mt.gov/SLTC/aging/SHIP",
+      "status": 200,
+      "finalUrl": "https://dphhs.mt.gov/SLTC/aging/SHIP"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/montana/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/montana/"
+    },
+    {
+      "url": "https://www.dhhs.nh.gov/apply-assistance",
+      "status": 200,
+      "finalUrl": "https://www.dhhs.nh.gov/apply-assistance"
+    },
+    {
+      "url": "https://nheasy.nh.gov/forms/E/800MA.pdf",
+      "status": 200,
+      "finalUrl": "https://nheasy.nh.gov/forms/E/800MA.pdf"
+    },
+    {
+      "url": "https://www.dhhs.nh.gov/sites/g/files/ehbemt476/files/documents2/bfa-progam-fact-sheet.pdf",
+      "status": 200,
+      "finalUrl": "https://www.dhhs.nh.gov/sites/g/files/ehbemt476/files/documents2/bfa-progam-fact-sheet.pdf"
+    },
+    {
+      "url": "https://www.dhhs.nh.gov/dhhs-customer-service-center",
+      "status": 200,
+      "finalUrl": "https://www.dhhs.nh.gov/dhhs-customer-service-center"
+    },
+    {
+      "url": "https://www.shiphelp.org/ships/new-hampshire/",
+      "status": 200,
+      "finalUrl": "https://www.shiphelp.org/ships/new-hampshire/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-hampshire/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/new-hampshire/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/new-hampshire/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/new-hampshire/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/new-hampshire/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/new-hampshire/"
+    }
+  ],
+  "httpAvailabilityPassed": false,
+  "contentValidationPassed": true,
+  "exceptions": [
+    {
+      "prefix": "https://ldh.la.gov/",
+      "method": "Primary-source content independently read through indexed web research; direct HTTP and Chrome return 403.",
+      "sources": [
+        "LDH MSP FAQ: QMB/SLMB/QI resources disregarded; four application routes; 1-888-342-6207.",
+        "I-1630: resource disregard effective October 1, 2019.",
+        "1-MB official application: household/income/Medicare evidence and signed submission instructions."
+      ],
+      "fallback": "Official Medicaid telephone application line included in page."
+    },
+    {
+      "prefix": "https://apply.mt.gov/",
+      "method": "Chrome returned HTTP 200 and rendered Montana benefits application portal without security bypass; Node reported certificate-chain error."
+    }
+  ]
+}

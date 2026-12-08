@@ -1,0 +1,41 @@
+{
+  "checked": "2026-12-08",
+  "failures": [
+    {
+      "url": "https://ldh.la.gov/medicaid/medicare-savings-program",
+      "status": 403,
+      "finalUrl": "https://ldh.la.gov/medicaid/medicare-savings-program"
+    },
+    {
+      "url": "https://ldh.la.gov/assets/medicaid/msp/docs/1-mb.pdf",
+      "status": 403,
+      "finalUrl": "https://ldh.la.gov/assets/medicaid/msp/docs/1-mb.pdf"
+    },
+    {
+      "url": "https://ldh.la.gov/assets/medicaid/MedicaidEligibilityPolicy/I-1630.pdf",
+      "status": 403,
+      "finalUrl": "https://ldh.la.gov/assets/medicaid/MedicaidEligibilityPolicy/I-1630.pdf"
+    },
+    {
+      "url": "https://apply.mt.gov/",
+      "status": 0,
+      "error": "fetch failed"
+    }
+  ],
+  "evidence": [
+    {
+      "prefix": "https://ldh.la.gov/",
+      "method": "Primary-source content independently read through indexed web research; direct HTTP and Chrome return 403.",
+      "sources": [
+        "LDH MSP FAQ: QMB/SLMB/QI resources disregarded; four application routes; 1-888-342-6207.",
+        "I-1630: resource disregard effective October 1, 2019.",
+        "1-MB official application: household/income/Medicare evidence and signed submission instructions."
+      ],
+      "fallback": "Official Medicaid telephone application line included in page."
+    },
+    {
+      "prefix": "https://apply.mt.gov/",
+      "method": "Chrome returned HTTP 200 and rendered Montana benefits application portal without security bypass; Node reported certificate-chain error."
+    }
+  ]
+}
