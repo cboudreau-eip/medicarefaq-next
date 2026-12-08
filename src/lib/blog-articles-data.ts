@@ -1,3 +1,4 @@
+import { njMedigap2027Article } from "./blog-article-nj-medigap-2027";
 import { specialEnrollmentPeriodsArticle } from "./blog-article-special-enrollment-periods";
 import { medicareCosts2027Article } from "./blog-article-medicare-costs-2027";
 import { partB2027Article } from "./blog-article-part-b-2027";
@@ -17,6 +18,7 @@ import { preventiveServicesArticle } from "./blog-article-preventive-services";
 import { medicareScamsArticle } from "./blog-article-medicare-scams";
 import { seniorDeduction2027Article } from "./blog-article-senior-deduction-2027";
 export const blogArticles: BlogArticleData[] = [
+  njMedigap2027Article,
   {
     slug: "what-to-do-when-medicare-hospice-caps-affect-your-care",
     seo: {
