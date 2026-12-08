@@ -1,13 +1,13 @@
 {
-  "checked": "2026-12-08T16:17:00.413Z",
+  "checked": "2026-12-08T16:22:12.939Z",
   "base": "http://localhost:3026",
   "ok": true,
   "results": [
     {
       "key": "california-under-65",
       "url": "http://localhost:3026/medicare-by-state/california/medicare-under-65/",
-      "words": 1359,
-      "ctaFraction": 0.156,
+      "words": 1358,
+      "ctaFraction": 0.155,
       "checks": {
         "http": true,
         "h1": true,
@@ -25,6 +25,7 @@
         "indexable": true,
         "supplementBacklink": true,
         "siblingBacklink": true,
+        "costHelpBacklink": true,
         "hubBacklink": true
       }
     },
@@ -50,6 +51,7 @@
         "indexable": true,
         "supplementBacklink": true,
         "siblingBacklink": true,
+        "costHelpBacklink": true,
         "hubBacklink": true
       }
     },
@@ -75,6 +77,7 @@
         "indexable": true,
         "supplementBacklink": true,
         "siblingBacklink": true,
+        "costHelpBacklink": true,
         "hubBacklink": true
       }
     },
@@ -100,6 +103,7 @@
         "indexable": true,
         "supplementBacklink": true,
         "siblingBacklink": true,
+        "costHelpBacklink": true,
         "hubBacklink": true
       }
     },
@@ -125,6 +129,7 @@
         "indexable": true,
         "supplementBacklink": true,
         "siblingBacklink": true,
+        "costHelpBacklink": true,
         "hubBacklink": true
       }
     }
