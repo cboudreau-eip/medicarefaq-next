@@ -1,0 +1,226 @@
+{
+  "ok": false,
+  "checked": "2026-12-08T15:46:17.631Z",
+  "results": [
+    {
+      "url": "https://medquest.hawaii.gov/api/media/file/DHS%208000H%20Brochure%20%28Rev.%2005.2026%29.pdf",
+      "status": 403,
+      "finalUrl": "https://medquest.hawaii.gov/api/media/file/DHS%208000H%20Brochure%20%28Rev.%2005.2026%29.pdf"
+    },
+    {
+      "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+      "status": 200,
+      "finalUrl": "https://www.ssa.gov/medicare/part-d-extra-help"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/costs/help/medicare-savings-programs",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/costs/help/medicare-savings-programs"
+    },
+    {
+      "url": "https://medquest.hawaii.gov/en/members-applicants/get-started/how-to-apply",
+      "status": 403,
+      "finalUrl": "https://medquest.hawaii.gov/en/members-applicants/get-started/how-to-apply"
+    },
+    {
+      "url": "https://www.hawaiiship.org/services/",
+      "status": 200,
+      "finalUrl": "https://www.hawaiiship.org/services/"
+    },
+    {
+      "url": "https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/hawaii/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/hawaii/"
+    },
+    {
+      "url": "https://www.medicare.gov/prescription-payment-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/prescription-payment-plan"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/medicare-savings-programs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/medicare-savings-programs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/hawaii/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/hawaii/"
+    },
+    {
+      "url": "https://www.hawaiiship.org/",
+      "status": 200,
+      "finalUrl": "https://www.hawaiiship.org/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/hawaii/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/hawaii/"
+    },
+    {
+      "url": "https://healthandwelfare.idaho.gov/medicaid-program-income-limits",
+      "status": 200,
+      "finalUrl": "https://healthandwelfare.idaho.gov/medicaid-program-income-limits"
+    },
+    {
+      "url": "https://healthandwelfare.idaho.gov/services-programs/medicaid-health/medicare-savings-program",
+      "status": 200,
+      "finalUrl": "https://healthandwelfare.idaho.gov/services-programs/medicaid-health/medicare-savings-program"
+    },
+    {
+      "url": "https://idalink.idaho.gov/",
+      "status": 200,
+      "finalUrl": "https://idalink.idaho.gov/"
+    },
+    {
+      "url": "https://doi.idaho.gov/wp-content/uploads/shiba/5.11.2026-FINAL-Shoppers-Guide.pdf",
+      "status": 200,
+      "finalUrl": "https://doi.idaho.gov/wp-content/uploads/shiba/5.11.2026-FINAL-Shoppers-Guide.pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/idaho/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/idaho/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/idaho/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/idaho/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/idaho/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/idaho/"
+    },
+    {
+      "url": "https://dss.sd.gov/economicassistance/medical_programs.aspx",
+      "status": 200,
+      "finalUrl": "https://dss.sd.gov/economicassistance/medical_programs.aspx"
+    },
+    {
+      "url": "https://dss.sd.gov/formsandpubs/docs/MEDELGBLTY/270Medicaresavingsapplication.pdf",
+      "status": 200,
+      "finalUrl": "https://dss.sd.gov/formsandpubs/docs/MEDELGBLTY/270Medicaresavingsapplication.pdf"
+    },
+    {
+      "url": "https://dss.sd.gov/findyourlocaloffice/",
+      "status": 200,
+      "finalUrl": "https://dss.sd.gov/findyourlocaloffice/"
+    },
+    {
+      "url": "https://dss.sd.gov/formsandpubs/docs/MEDELGBLTY/MedicareSavingsProgramBrochureEntire.pdf",
+      "status": 200,
+      "finalUrl": "https://dss.sd.gov/formsandpubs/docs/MEDELGBLTY/MedicareSavingsProgramBrochureEntire.pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/south-dakota/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/south-dakota/"
+    },
+    {
+      "url": "https://www.shiphelp.org/ships/south-dakota/",
+      "status": 200,
+      "finalUrl": "https://www.shiphelp.org/ships/south-dakota/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/south-dakota/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/south-dakota/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/south-dakota/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/south-dakota/"
+    },
+    {
+      "url": "https://medicaid.utah.gov/apply-medicaid/",
+      "status": 200,
+      "finalUrl": "https://medicaid.utah.gov/apply-medicaid/"
+    },
+    {
+      "url": "https://oepmanuals.dhhs.utah.gov/300_Medicaid_Programs/320-1_Eligibility_for_Medicare_Cost-Sharing.htm",
+      "status": 200,
+      "finalUrl": "https://oepmanuals.dhhs.utah.gov/300_Medicaid_Programs/320-1_Eligibility_for_Medicare_Cost-Sharing.htm"
+    },
+    {
+      "url": "https://daas.utah.gov/seniors/",
+      "status": 200,
+      "finalUrl": "https://daas.utah.gov/seniors/"
+    },
+    {
+      "url": "https://medicaid.utah.gov/medicare-cost-sharing-programs/",
+      "status": 200,
+      "finalUrl": "https://medicaid.utah.gov/medicare-cost-sharing-programs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/utah/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/utah/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/utah/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/utah/"
+    },
+    {
+      "url": "https://doi.idaho.gov/shiba/",
+      "status": 200,
+      "finalUrl": "https://doi.idaho.gov/shiba/"
+    },
+    {
+      "url": "https://health.wyo.gov/healthcarefin/medicaid/programs-and-eligibility/",
+      "status": 200,
+      "finalUrl": "https://health.wyo.gov/healthcarefin/medicaid/programs-and-eligibility/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/utah/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/utah/"
+    },
+    {
+      "url": "https://health.wyo.gov/healthcarefin/apply/",
+      "status": 200,
+      "finalUrl": "https://health.wyo.gov/healthcarefin/apply/"
+    },
+    {
+      "url": "https://ecom.wyo.gov/m1100-medicare-savings-programs/m1102-slmb",
+      "status": 200,
+      "finalUrl": "https://ecom.wyo.gov/m1100-medicare-savings-programs/m1102-slmb"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/wyoming/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/wyoming/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/wyoming/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/wyoming/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/wyoming/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/wyoming/"
+    },
+    {
+      "url": "https://health.wyo.gov/wp-content/uploads/2026/03/Application-for-Health-Coverage-Help-Paying-Costs-February-2026.pdf",
+      "status": 200,
+      "finalUrl": "https://health.wyo.gov/wp-content/uploads/2026/03/Application-for-Health-Coverage-Help-Paying-Costs-February-2026.pdf"
+    },
+    {
+      "url": "https://www.wyomingmedicaid.com/portal/Member-FAQs",
+      "status": 200,
+      "finalUrl": "https://www.wyomingmedicaid.com/portal/Member-FAQs"
+    },
+    {
+      "url": "https://www.wyomingseniors.com/services/wyoming-state-health-insurance-information-program",
+      "status": 200,
+      "finalUrl": "https://www.wyomingseniors.com/services/wyoming-state-health-insurance-information-program"
+    }
+  ]
+}

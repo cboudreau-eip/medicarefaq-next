@@ -1,0 +1,32 @@
+[
+  {
+    "key": "hawaii-cost-help",
+    "path": "/medicare-by-state/hawaii/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in Hawaii",
+    "slug": "hawaii"
+  },
+  {
+    "key": "idaho-cost-help",
+    "path": "/medicare-by-state/idaho/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in Idaho",
+    "slug": "idaho"
+  },
+  {
+    "key": "south-dakota-cost-help",
+    "path": "/medicare-by-state/south-dakota/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in South Dakota",
+    "slug": "south-dakota"
+  },
+  {
+    "key": "utah-cost-help",
+    "path": "/medicare-by-state/utah/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in Utah",
+    "slug": "utah"
+  },
+  {
+    "key": "wyoming-cost-help",
+    "path": "/medicare-by-state/wyoming/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in Wyoming",
+    "slug": "wyoming"
+  }
+]

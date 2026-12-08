@@ -9,6 +9,11 @@
   "helpUrl": "https://dss.sd.gov/formsandpubs/docs/MEDELGBLTY/MedicareSavingsProgramBrochureEntire.pdf",
   "related": [
     {
+      "title": "Help Paying Medicare Costs in South Dakota",
+      "description": "Find South Dakota Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
+      "href": "/medicare-by-state/south-dakota/help-paying-medicare-costs/"
+    },
+    {
       "title": "Medicare Part D Plans in South Dakota: Compare 2027 Coverage",
       "description": "Compare 2027 South Dakota Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
       "href": "/medicare-part-d/south-dakota/"
@@ -333,6 +338,10 @@
       "level": 2,
       "text": "Help paying Medicare costs in South Dakota",
       "id": "help-paying-costs"
+    },
+    {
+      "type": "paragraph",
+      "content": "For eligibility guidance, application routes and follow-up steps, read [Help Paying Medicare Costs in South Dakota](/medicare-by-state/south-dakota/help-paying-medicare-costs/)."
     },
     {
       "type": "paragraph",

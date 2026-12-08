@@ -1,0 +1,525 @@
+{
+  "checked": "2026-12-08T15:43:05.452Z",
+  "maps": [
+    {
+      "url": "https://www.medicarefaq.com/sitemap.xml",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/pages/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/plans/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/faqs/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/blog/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/enrollment/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/original-medicare/",
+      "status": 200
+    }
+  ],
+  "total": 891,
+  "pages": [
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/south-dakota/",
+      "status": 200,
+      "title": "Medicare Part D Plans in South Dakota: Compare 2027 Coverage | MedicareFAQ",
+      "headings": [
+        "In this South Dakota guide",
+        "At a glance",
+        "How Part D fits your South Dakota Medicare coverage",
+        "Explore Your Medicare Part D Options",
+        "Compare 2027 South Dakota plans and carriers",
+        "Use annual costs, not just monthly premiums",
+        "Check medicines, pharmacies and travel",
+        "Help paying for South Dakota prescriptions",
+        "When to enroll or change plans",
+        "National, South Dakota and local differences",
+        "Sources and review notes",
+        "Frequently asked questions",
+        "Are South Dakota Part D plans the same in every county?",
+        "Does the lowest premium mean the cheapest drug coverage?",
+        "Can I add a separate Part D plan to Medicare Advantage?",
+        "Does sharing a PDP region mean South Dakota has Montana’s assistance program?",
+        "Does the listed premium show what I will pay after assistance?",
+        "How do I compare pharmacies in South Dakota?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/hawaii/",
+      "status": 200,
+      "title": "Medicare Part D Plans in Hawaii: Compare 2027 Coverage | MedicareFAQ",
+      "headings": [
+        "In this Hawaii guide",
+        "At a glance",
+        "How Part D fits your Hawaii Medicare coverage",
+        "Explore Your Medicare Part D Options",
+        "Compare 2027 Hawaii plans and carriers",
+        "Use annual costs, not just monthly premiums",
+        "Check medicines, pharmacies and travel",
+        "Help paying for Hawaii prescriptions",
+        "When to enroll or change plans",
+        "National, Hawaii and local differences",
+        "Sources and review notes",
+        "Frequently asked questions",
+        "Are Hawaii Part D plans the same in every county?",
+        "Does the lowest premium mean the cheapest drug coverage?",
+        "Can I add a separate Part D plan to Medicare Advantage?",
+        "Does statewide Hawaii Part D availability mean every island pharmacy has the same prices?",
+        "Does the listed premium show what I will pay after assistance?",
+        "How do I compare pharmacies in Hawaii?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/wyoming/",
+      "status": 200,
+      "title": "Medicare Part D Plans in Wyoming: Compare 2027 Coverage | MedicareFAQ",
+      "headings": [
+        "In this Wyoming guide",
+        "At a glance",
+        "How Part D fits your Wyoming Medicare coverage",
+        "Explore Your Medicare Part D Options",
+        "Compare 2027 Wyoming plans and carriers",
+        "Use annual costs, not just monthly premiums",
+        "Check medicines, pharmacies and travel",
+        "Help paying for Wyoming prescriptions",
+        "When to enroll or change plans",
+        "National, Wyoming and local differences",
+        "Sources and review notes",
+        "Frequently asked questions",
+        "Are Wyoming Part D plans the same in every county?",
+        "Does the lowest premium mean the cheapest drug coverage?",
+        "Can I add a separate Part D plan to Medicare Advantage?",
+        "Is Wyoming’s Medication Donation Program a substitute for a Part D plan?",
+        "Does the listed premium show what I will pay after assistance?",
+        "How do I compare pharmacies in Wyoming?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/hawaii/changing-medicare-coverage/",
+      "status": 200,
+      "title": "Changing Medicare Coverage in Hawaii: Switching Guide | MedicareFAQ",
+      "headings": [
+        "In this Hawaii guide",
+        "At a glance",
+        "Start with the coverage change you want",
+        "Explore Your Medicare Coverage Options",
+        "Match the change to a Medicare enrollment window",
+        "Hawaii Medigap rights: identify the protection before replacing coverage",
+        "Leaving Medicare Advantage for Original Medicare",
+        "Compare plans and carriers before submitting applications",
+        "What changes nationally, by state and by county",
+        "A plan-ending letter: check the exact coverage and deadlines",
+        "Moving, losing coverage or receiving a termination notice",
+        "Your coverage-change checklist",
+        "Sources and review date",
+        "Frequently asked questions",
+        "Does Hawaii’s fall Medicare enrollment period guarantee a Medigap replacement?",
+        "Can I assume a familiar HMSA plan name will renew automatically?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/utah/",
+      "status": 200,
+      "title": "Medicare Part D Plans in Utah: Compare 2027 Coverage | MedicareFAQ",
+      "headings": [
+        "In this Utah guide",
+        "At a glance",
+        "How Part D fits your Utah Medicare coverage",
+        "Explore Your Medicare Part D Options",
+        "Compare 2027 Utah plans and carriers",
+        "Use annual costs, not just monthly premiums",
+        "Check medicines, pharmacies and travel",
+        "Help paying for Utah prescriptions",
+        "When to enroll or change plans",
+        "National, Utah and local differences",
+        "Sources and review notes",
+        "Frequently asked questions",
+        "Are Utah Part D plans the same in every county?",
+        "Does the lowest premium mean the cheapest drug coverage?",
+        "Can I add a separate Part D plan to Medicare Advantage?",
+        "How do I compare pharmacies in Utah?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/idaho/",
+      "status": 200,
+      "title": "Medicare Part D Plans in Idaho: Compare 2027 Coverage | MedicareFAQ",
+      "headings": [
+        "In this Idaho guide",
+        "At a glance",
+        "How Part D fits your Idaho Medicare coverage",
+        "Explore Your Medicare Part D Options",
+        "Compare 2027 Idaho plans and carriers",
+        "Use annual costs, not just monthly premiums",
+        "Check medicines, pharmacies and travel",
+        "Help paying for Idaho prescriptions",
+        "When to enroll or change plans",
+        "National, Idaho and local differences",
+        "Sources and review notes",
+        "Frequently asked questions",
+        "Are Idaho Part D plans the same in every county?",
+        "Does the lowest premium mean the cheapest drug coverage?",
+        "Can I add a separate Part D plan to Medicare Advantage?",
+        "How do I compare pharmacies in Idaho?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/wyoming/changing-medicare-coverage/",
+      "status": 200,
+      "title": "Changing Medicare Coverage in Wyoming: Switching Guide | MedicareFAQ",
+      "headings": [
+        "In this Wyoming guide",
+        "At a glance",
+        "Start with the coverage change you want",
+        "Explore Your Medicare Coverage Options",
+        "Match the change to a Medicare enrollment window",
+        "Wyoming’s birthday window and replacement-benefit limits",
+        "Leaving Medicare Advantage for Original Medicare",
+        "Compare plans and carriers before submitting applications",
+        "What changes nationally, by state and by county",
+        "Moving, losing coverage or receiving a termination notice",
+        "Your coverage-change checklist",
+        "Sources and review date",
+        "Frequently asked questions",
+        "Does Wyoming’s window start on the first day of my birthday month?",
+        "Can I automatically upgrade high-deductible G to standard G under the birthday rule?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/south-dakota/medicare-under-65/",
+      "status": 200,
+      "title": "Medicare Under 65 in South Dakota: Eligibility and Coverage | MedicareFAQ",
+      "headings": [
+        "In this South Dakota guide",
+        "At a glance",
+        "How Medicare before 65 works in South Dakota",
+        "Explore Your Medicare Coverage Options",
+        "South Dakota protects a six-month disability enrollment window",
+        "Compare coverage and carriers using the same facts",
+        "Local treatment and referral checks",
+        "ESRD, treatment access and existing insurance",
+        "Prepare before your enrollment window closes",
+        "Prescription costs and financial help",
+        "What changes at age 65?",
+        "National, South Dakota and county differences",
+        "Sources and review notes",
+        "Frequently asked questions",
+        "Should I wait for fall enrollment to buy South Dakota Medigap before 65?",
+        "Is Medigap Plan A the same as Medicare Part A?",
+        "Will I have another Medigap opportunity at 65?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/south-dakota/",
+      "status": 200,
+      "title": "Medicare in South Dakota: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this South Dakota guide",
+        "South Dakota at a glance",
+        "How Medicare coverage fits together in South Dakota",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "South Dakota Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in South Dakota by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in South Dakota",
+        "Enrollment and changing coverage",
+        "Local Medicare help in South Dakota",
+        "Frequently asked questions",
+        "Does South Dakota require Medigap access before age 65?",
+        "Can SHIINE help with an application for Medicare cost assistance?",
+        "Sources and review notes",
+        "Explore more South Dakota guides",
+        "Medicare Part D Plans in South Dakota: Compare 2027 Coverage",
+        "Medicare Under 65 in South Dakota: Eligibility and Coverage",
+        "South Dakota Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/hawaii/",
+      "status": 200,
+      "title": "Medicare in Hawaii: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Hawaii guide",
+        "Hawaii at a glance",
+        "How Medicare coverage fits together in Hawaii",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Hawaii Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Hawaii by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Hawaii",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Hawaii",
+        "Frequently asked questions",
+        "Does Hawaii’s Medigap enrollment protection apply before age 65?",
+        "Does a Hawaii plan automatically cover care on another island?",
+        "Sources and review notes",
+        "Explore more Hawaii guides",
+        "Medicare Part D Plans in Hawaii: Compare 2027 Coverage",
+        "Changing Medicare Coverage in Hawaii",
+        "Hawaii Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/wyoming/",
+      "status": 200,
+      "title": "Medicare in Wyoming: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Wyoming guide",
+        "Wyoming at a glance",
+        "How Medicare coverage fits together in Wyoming",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Wyoming Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Wyoming by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Wyoming",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Wyoming",
+        "Frequently asked questions",
+        "Does Wyoming have a Medigap birthday rule?",
+        "Does Wyoming’s birthday window start on the first of the month?",
+        "Sources and review notes",
+        "Explore more Wyoming guides",
+        "Medicare Part D Plans in Wyoming: Compare 2027 Coverage",
+        "Changing Medicare Coverage in Wyoming",
+        "Wyoming Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/utah/",
+      "status": 200,
+      "title": "Medicare in Utah: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Utah guide",
+        "Utah at a glance",
+        "How Medicare coverage fits together in Utah",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Utah Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Utah by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Utah",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Utah",
+        "Frequently asked questions",
+        "Can I use Utah’s birthday rule to change Medigap insurers?",
+        "Does Utah require Medigap policies for people under 65?",
+        "Sources and review notes",
+        "Explore more Utah guides",
+        "Medicare Part D Plans in Utah: Compare 2027 Coverage",
+        "Utah Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/idaho/",
+      "status": 200,
+      "title": "Medicare in Idaho: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Idaho guide",
+        "Idaho at a glance",
+        "How Medicare coverage fits together in Idaho",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Idaho Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Idaho by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Idaho",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Idaho",
+        "Frequently asked questions",
+        "Can I use Idaho’s Medigap birthday rule to leave Medicare Advantage?",
+        "Does Idaho community rating mean my premium cannot rise?",
+        "Sources and review notes",
+        "Explore more Idaho guides",
+        "Medicare Part D Plans in Idaho: Compare 2027 Coverage",
+        "Idaho Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/hawaii/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Hawaii 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Compare the Best Medicare Supplement Plans in Hawaii",
+        "USAA",
+        "Transamerica",
+        "State Farm",
+        "Globe Life",
+        "Mutual of Omaha",
+        "Hawaii Medigap Premium Comparison",
+        "Plan G vs. Plan N in Hawaii",
+        "Hawaii Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Compare Hawaii Medigap Rates Before You Enroll"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/idaho/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Idaho 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Compare the Best Medicare Supplement Plans in Idaho",
+        "Globe Life",
+        "State Farm",
+        "Mutual of Omaha",
+        "Blue Cross of Idaho",
+        "Transamerica",
+        "Idaho Medigap Premium Comparison",
+        "Plan G vs. Plan N in Idaho",
+        "Idaho Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Compare Idaho Medigap Rates and Use Your Birthday Rule"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/south-dakota/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in South Dakota 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Best Medicare Supplement Companies in South Dakota",
+        "Explore Your Medicare Supplement Options",
+        "LifeShield National",
+        "MedMutual Protect",
+        "Farm Bureau Insurance",
+        "Transamerica",
+        "Avera Health Plans",
+        "South Dakota Medigap Premium Comparison",
+        "Plan G vs. Plan N in South Dakota",
+        "South Dakota Medigap Rules and Regulations",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your South Dakota ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/utah/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Utah (2026) | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Compare the Best Medicare Supplement Plans in Utah",
+        "LifeShield National",
+        "MedMutual Protect (Medical Mutual of Ohio)",
+        "State Farm",
+        "Transamerica",
+        "USAA",
+        "Medicare Supplement Prices in Utah",
+        "Plan G vs. Plan N in Utah",
+        "Utah Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Utah ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/wyoming/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Wyoming (2026) | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Compare the Best Medicare Supplement Plans in Wyoming",
+        "LifeShield National",
+        "MedMutual Protect (Medical Mutual of Ohio)",
+        "Transamerica",
+        "State Farm",
+        "Montana Health Co-Op",
+        "Medicare Supplement Prices in Wyoming",
+        "Plan G vs. Plan N in Wyoming",
+        "Wyoming Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Wyoming ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/wyoming-medigap-plans/",
+      "status": 200,
+      "title": "Wyoming Medigap Plans 2026: Medicare Supplement Plans in WY | MedicareFAQ",
+      "headings": [
+        "Medigap in Wyoming",
+        "Wyoming Medigap Rules",
+        "Top Carriers in Wyoming",
+        "Most Popular Plans in Wyoming",
+        "Explore Medigap Plans in Nearby States",
+        "Compare Wyoming Medigap Rates"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/blog/idaho-birthday-rule/",
+      "status": 200,
+      "title": "Idaho Birthday Rule: How it Helps You Change Medigap Plans | MedicareFAQ",
+      "headings": [
+        "What is the Medigap Birthday Rule?",
+        "Key Takeaways",
+        "Eligibility Requirements in Idaho",
+        "Standard Medigap Plans and 2026 Costs",
+        "Your Switching Timeline and Deadlines",
+        "Comparing Medigap Plans before Switching",
+        "How to Enroll in a New Plan",
+        "Frequently Asked Questions",
+        "Related Articles",
+        "Have Medicare questions?",
+        "In This Article"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/blog/utah-birthday-rule/",
+      "status": 200,
+      "title": "Utah Birthday Rule: How it Helps You Change Medigap Plans | MedicareFAQ",
+      "headings": [
+        "What is the Medigap Birthday Rule?",
+        "Key Takeaways",
+        "Eligibility Requirements in Utah",
+        "Standard Medigap Plans and 2026 Costs",
+        "Your Switching Timeline and Deadlines",
+        "Comparing Medigap Plans before Switching",
+        "How to Enroll in a New Plan",
+        "Frequently Asked Questions",
+        "Related Articles",
+        "Have Medicare questions?",
+        "In This Article"
+      ]
+    }
+  ],
+  "proposedAbsent": true
+}
