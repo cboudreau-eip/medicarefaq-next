@@ -37,7 +37,7 @@ export default function MobileNav() {
         <div className="flex items-center gap-3">
           <ZipFormModal
             coverageType="ms"
-            triggerLabel="Get Started"
+            triggerLabel="Compare Plans"
             triggerClassName="bg-[#F97316] text-white font-bold px-3 py-1.5 rounded-md text-xs"
             pageSection="mobile_nav"
             triggerId="get-started-mobile-nav"
