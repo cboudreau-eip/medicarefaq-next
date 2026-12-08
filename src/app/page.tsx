@@ -1,10 +1,7 @@
 import type { Metadata } from "next";
-import AEPHomePage from "@/components/AEPHomePage";
-import OriginalHomePage from "@/components/OriginalHomePage";
-import SiteHeader from "@/components/SiteHeader";
-import { getAEPHomepageStage } from "@/lib/aep-homepage";
+import Ready2027HomePage from "@/components/Ready2027HomePage";
 
-// Re-evaluate the Eastern-time AEP dates per request, not just at build time.
+// Preserve request-time rendering for the homepage.
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
@@ -23,7 +20,6 @@ export const metadata: Metadata = {
 };
 
 export default function HomePage() {
-  const aepStage = getAEPHomepageStage();
   const organizationSchema = {
     "@context": "https://schema.org",
     "@type": "Organization",
@@ -72,7 +68,7 @@ export default function HomePage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(webSiteSchema) }}
       />
-      {aepStage ? <AEPHomePage stage={aepStage} /> : <OriginalHomePage header={<SiteHeader />} />}
+      <Ready2027HomePage />
     </>
   );
 }
