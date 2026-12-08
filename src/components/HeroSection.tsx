@@ -17,15 +17,15 @@ const trustItems = [
 const HERO_BG = "/images/hero-bg.webp";
 const AEP_TEST_HERO_BG = "/images/hero-aep-couple.jpg";
 
-export default function HeroSection({ headline, aepPreview = false, description, primaryCta }: { headline?: string; aepPreview?: boolean; description?: string; primaryCta?: { label: string; href: string; id: string } } = {}) {
+export default function HeroSection({ headline, aepPreview = false, description, primaryCta, backgroundImage, tallerPreview = false }: { headline?: string; aepPreview?: boolean; description?: string; backgroundImage?: string; tallerPreview?: boolean; primaryCta?: { label: string; href: string; id: string } } = {}) {
   return (
     <section className="relative overflow-hidden">
       {/* Background image with overlay */}
       <div className="absolute inset-0">
         <img
-          src={aepPreview ? AEP_TEST_HERO_BG : HERO_BG}
+          src={backgroundImage ?? (aepPreview ? AEP_TEST_HERO_BG : HERO_BG)}
           alt=""
-          className={`w-full h-full object-cover ${aepPreview ? "object-[35%_center] md:object-center" : ""}`}
+          className={`w-full h-full object-cover ${backgroundImage ? "object-[75%_center] md:object-center" : aepPreview ? "object-[35%_center] md:object-center" : ""}`}
         />
         <div className="absolute inset-0 bg-gradient-to-r from-[#1B2A4A]/95 via-[#1B2A4A]/80 to-[#1B2A4A]/40" />
       </div>
@@ -145,12 +145,12 @@ export default function HeroSection({ headline, aepPreview = false, description,
           )}
         </div>
       </div>
-      {/* Trust bar */}
+      {/* Trust bar: the preview adds 15% of the measured hero height at each breakpoint. */}
       <motion.div
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ duration: 0.5, delay: 0.5 }}
-        className="relative z-10 mt-10 bg-[#0F1C35]/80 backdrop-blur-sm border-t border-white/10"
+        className={`relative z-10 ${tallerPreview ? "mt-[161.2px] sm:mt-[127.4px] md:mt-[136px] lg:mt-[128.8px]" : "mt-10"} bg-[#0F1C35]/80 backdrop-blur-sm border-t border-white/10`}
       >
         <div className="container py-4">
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">

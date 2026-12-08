@@ -37,7 +37,7 @@ export default function Homepage2027Preview() {
       </div>
     </aside>} />
     <main className="flex-1">
-      <HeroSection aepPreview headline="Start 2027 With Confidence in Your Medicare Coverage." description="Review your doctors, prescriptions, pharmacy, and plan documents before January. We’ll help you understand what to check and where to get answers." primaryCta={{ label: "Review My Next Steps", href: "#2027-checklist", id: "ready-2027-hero-next-steps" }} />
+      <HeroSection aepPreview tallerPreview backgroundImage="/images/hero-ready-2027.webp" headline="Start 2027 With Confidence in Your Medicare Coverage." description="Review your doctors, prescriptions, pharmacy, and plan documents before January. We’ll help you understand what to check and where to get answers." primaryCta={{ label: "Review My Next Steps", href: "#2027-checklist", id: "ready-2027-hero-next-steps" }} />
       <section id="2027-checklist" className="bg-[#F8FAFC] py-12 md:py-16 scroll-mt-[220px]">
         <div className="container">
           <p className="text-sm font-bold uppercase tracking-wider text-[#0D9488] mb-3">Get ready for 2027</p>
