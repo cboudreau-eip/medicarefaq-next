@@ -1,0 +1,166 @@
+{
+  "checked": "2026-12-08T15:34:40.846Z",
+  "base": "http://localhost:3026",
+  "ok": true,
+  "rows": [
+    {
+      "key": "kentucky-cost-help",
+      "ctaOpensAndCloses": true,
+      "tracking": [
+        {
+          "status": 401
+        },
+        {
+          "status": 401
+        }
+      ],
+      "dimensions": {
+        "width": 390,
+        "documentWidth": 390
+      },
+      "noPageOverflow": true,
+      "footerPresent": true,
+      "tablesAccessible": true,
+      "logos": [
+        {
+          "alt": "MedicareFAQ.com - Powered by Elite Insurance Partners",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ.com",
+          "src": "/images/medicarefaq-logo.png"
+        }
+      ]
+    },
+    {
+      "key": "oklahoma-cost-help",
+      "ctaOpensAndCloses": true,
+      "tracking": [
+        {
+          "status": 401
+        }
+      ],
+      "dimensions": {
+        "width": 390,
+        "documentWidth": 390
+      },
+      "noPageOverflow": true,
+      "footerPresent": true,
+      "tablesAccessible": true,
+      "logos": [
+        {
+          "alt": "MedicareFAQ.com - Powered by Elite Insurance Partners",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ.com",
+          "src": "/images/medicarefaq-logo.png"
+        }
+      ]
+    },
+    {
+      "key": "arkansas-cost-help",
+      "ctaOpensAndCloses": true,
+      "tracking": [
+        {
+          "status": 401
+        },
+        {
+          "status": 401
+        }
+      ],
+      "dimensions": {
+        "width": 390,
+        "documentWidth": 390
+      },
+      "noPageOverflow": true,
+      "footerPresent": true,
+      "tablesAccessible": true,
+      "logos": [
+        {
+          "alt": "MedicareFAQ.com - Powered by Elite Insurance Partners",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ.com",
+          "src": "/images/medicarefaq-logo.png"
+        }
+      ]
+    },
+    {
+      "key": "west-virginia-cost-help",
+      "ctaOpensAndCloses": true,
+      "tracking": [
+        {
+          "status": 401
+        }
+      ],
+      "dimensions": {
+        "width": 390,
+        "documentWidth": 390
+      },
+      "noPageOverflow": true,
+      "footerPresent": true,
+      "tablesAccessible": true,
+      "logos": [
+        {
+          "alt": "MedicareFAQ.com - Powered by Elite Insurance Partners",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ.com",
+          "src": "/images/medicarefaq-logo.png"
+        }
+      ]
+    },
+    {
+      "key": "nebraska-cost-help",
+      "ctaOpensAndCloses": true,
+      "tracking": [
+        {
+          "status": 401
+        },
+        {
+          "status": 401
+        }
+      ],
+      "dimensions": {
+        "width": 390,
+        "documentWidth": 390
+      },
+      "noPageOverflow": true,
+      "footerPresent": true,
+      "tablesAccessible": true,
+      "logos": [
+        {
+          "alt": "MedicareFAQ.com - Powered by Elite Insurance Partners",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ.com",
+          "src": "/images/medicarefaq-logo.png"
+        }
+      ]
+    }
+  ]
+}
