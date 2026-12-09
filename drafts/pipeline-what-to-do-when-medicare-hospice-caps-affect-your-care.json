@@ -83,7 +83,7 @@
     },
     {
       "type": "paragraph",
-      "content": "That certification is re-evaluated at set intervals through the [benefit period structure](https://www.medicarefaq.com/faqs/hospice-benefit-periods/). Medicare's hospice benefit is organized into two initial 90-day periods, followed by an unlimited number of 60-day periods, as long as a hospice doctor or your attending physician recertifies that you continue to meet the terminal illness criteria, according to [Medicare's [hospice benefit guidelines](/faqs/does-medicare-cover-hospice/)](https://www.medicare.gov/coverage/hospice-care). Recertification happens on this clinical schedule regardless of where a provider stands on its annual cap, so a conversation about recertification should be grounded in your medical condition, not in billing concerns."
+      "content": "That certification is re-evaluated at set intervals through the [benefit period structure](/faqs/does-medicare-cover-hospice/). Medicare's hospice benefit is organized into two initial 90-day periods, followed by an unlimited number of 60-day periods, as long as a hospice doctor or your attending physician recertifies that you continue to meet the terminal illness criteria, according to [Medicare's hospice benefit guidelines](https://www.medicare.gov/coverage/hospice-care). Recertification happens on this clinical schedule regardless of where a provider stands on its annual cap, so a conversation about recertification should be grounded in your medical condition, not in billing concerns."
     },
     {
       "type": "heading",
@@ -117,9 +117,9 @@
       "items": [
         "Ask the hospice in writing for a clear explanation of any proposed discharge or transfer, including the specific clinical reason behind it",
         "Request your doctor's documentation supporting your continued eligibility for hospice care",
-        "Contact your [State Health Insurance Assistance Program (SHIP)](https://www.medicarefaq.com/faqs/state-health-insurance-assistance-program/) for free, unbiased guidance on your situation",
+        "Contact your [State Health Insurance Assistance Program (SHIP)](https://www.shiphelp.org/) for free, unbiased guidance on your situation",
         "File a complaint with your state hospice survey agency if you suspect an improper or retaliatory discharge",
-        "Use your right to [[appeal](/faqs/medicare-appeals/)](https://www.medicarefaq.com/faqs/medicare-appeals/) through your Medicare Administrative Contractor if you disagree with a coverage decision"
+        "Use your right to [appeal](https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/original-medicare) through your Medicare Administrative Contractor if you disagree with a coverage decision"
       ]
     },
     {
@@ -243,7 +243,7 @@
   "linkSuggestions": [
     {
       "phrase": "State Health Insurance Assistance Program (SHIP)",
-      "url": "/faqs/state-health-insurance-assistance-program/",
+      "url": "https://www.shiphelp.org/",
       "title": "State Health Insurance Assistance Program (SHIP)",
       "reason": "Linking to this page offers readers access to resources for unbiased guidance regarding their Medicare options, which is crucial in the context of hospice care."
     },
@@ -262,7 +262,7 @@
     },
     {
       "phrase": "appeal",
-      "url": "/faqs/medicare-appeals/",
+      "url": "https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/original-medicare",
       "title": "Don't Give Up: Your Step-by-Step Guide to Appealing a Medicare Denial in 2026"
     },
     {

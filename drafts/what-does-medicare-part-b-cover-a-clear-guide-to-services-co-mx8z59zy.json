@@ -749,17 +749,17 @@
     },
     {
       "type": "paragraph",
-      "content": "Medicare Part B covers medically necessary doctor visits, outpatient care, [preventive services](/faqs/medicare-preventive-services/), [[durable medical equipment](/faqs/durable-medical-equipment/)](/faqs/does-medicare-cover-durable-medical-equipment/), ambulance transport, [mental health care](/faqs/medicare-coverage-for-mental-health/), and a limited set of [outpatient prescription drugs](/faqs/does-medicare-cover-prescription-drugs/), such as injectable or infused medications given in a clinical setting. Think of Part B as your medical insurance, the part of Medicare that pays for care you receive outside the hospital or when you're not formally admitted. This is different from Part A, which focuses on inpatient hospital stays, skilled nursing facility care, and hospice."
+      "content": "Medicare Part B covers medically necessary doctor visits, outpatient care, [preventive services](/faqs/medicare-preventive-services/), [[durable medical equipment](/faqs/durable-medical-equipment/)](/faqs/does-medicare-cover-durable-medical-equipment/), ambulance transport, [mental health care](/faqs/medicare-coverage-for-mental-health/), and a limited set of [outpatient prescription drugs](https://www.medicare.gov/coverage/prescription-drugs-outpatient), such as injectable or infused medications given in a clinical setting. Think of Part B as your medical insurance, the part of Medicare that pays for care you receive outside the hospital or when you're not formally admitted. This is different from Part A, which focuses on inpatient hospital stays, skilled nursing facility care, and hospice."
     },
     {
       "type": "paragraph",
-      "content": "Once you understand this basic split, the rest of Medicare starts to make more sense. Knowing what falls under Part B helps you anticipate costs and recognize where you might want additional coverage, such as a [[Part D prescription drug plan](/faqs/medicare-part-d-penalty/)](/faqs/medicare-and-prescription-drugs-whats-covered-and-whats-not/) or a [[Medigap policy](/faqs/medicare-supplement-vs-medicare-advantage/faq)](/faqs/medigap-vs-medicare-advantage/), to fill the gaps. The sections below walk through exactly what's included, what's excluded, and what you'll likely pay."
+      "content": "Once you understand this basic split, the rest of Medicare starts to make more sense. Knowing what falls under Part B helps you anticipate costs and recognize where you might want additional coverage, such as a [[Part D prescription drug plan](/faqs/medicare-part-d-penalty/)](/faqs/medicare-and-prescription-drugs-whats-covered-and-whats-not/) or a [Medigap policy](/medicare-supplement-plans/), to fill the gaps. The sections below walk through exactly what's included, what's excluded, and what you'll likely pay."
     },
     {
       "type": "callout",
       "calloutType": "info",
       "calloutTitle": "Key Takeaways",
-      "calloutText": "Medicare Part B covers outpatient medical care, preventive services, [durable medical equipment](/faqs/durable-medical-equipment/), mental health treatment, and ambulance transport, but not routine dental, vision, hearing, or most prescription drugs.\nThe 2026 Part B [[annual deductible](/faqs/medicare-part-b-annual-deductible-explained-what-youll-pay/)](/faqs/medicare-part-b-late-enrollment-penalty/) is $283, and after that's met, you typically pay 20% coinsurance on covered services.\nBefore enrolling or changing coverage, compare your current doctors and prescriptions against what Part B covers so you can spot any gaps that Part D or Medigap might need to fill."
+      "calloutText": "Medicare Part B covers outpatient medical care, preventive services, [durable medical equipment](/faqs/durable-medical-equipment/), mental health treatment, and ambulance transport, but not routine dental, vision, hearing, or most prescription drugs.\nThe 2026 Part B [annual deductible](/blog/medicare-part-b-annual-deductible-explained-what-youll-pay/) is $283, and after that's met, you typically pay 20% coinsurance on covered services.\nBefore enrolling or changing coverage, compare your current doctors and prescriptions against what Part B covers so you can spot any gaps that Part D or Medigap might need to fill."
     },
     {
       "type": "heading",
@@ -782,7 +782,7 @@
         "Ambulance services when other transportation could endanger your health",
         "Durable medical equipment prescribed for use at home",
         "Mental health care and substance use disorder treatment",
-        "Certain [outpatient prescription drugs](/faqs/does-medicare-cover-prescription-drugs/), such as injectable or infused medications administered in a clinical setting",
+        "Certain [outpatient prescription drugs](https://www.medicare.gov/coverage/prescription-drugs-outpatient), such as injectable or infused medications administered in a clinical setting",
         "Telehealth visits with Medicare-enrolled providers"
       ]
     },
@@ -802,7 +802,7 @@
     },
     {
       "type": "paragraph",
-      "content": "Standard Part B cost-sharing applies to DME, meaning you'll pay toward your [annual deductible](/faqs/medicare-part-b-annual-deductible-explained-what-youll-pay/) first, then typically 20% coinsurance on the Medicare-approved amount. This is the same cost structure that applies to most other Part B services, which is covered in more detail below."
+      "content": "Standard Part B cost-sharing applies to DME, meaning you'll pay toward your [annual deductible](/blog/medicare-part-b-annual-deductible-explained-what-youll-pay/) first, then typically 20% coinsurance on the Medicare-approved amount. This is the same cost structure that applies to most other Part B services, which is covered in more detail below."
     },
     {
       "type": "heading",
@@ -837,11 +837,11 @@
     },
     {
       "type": "paragraph",
-      "content": "Part B costs break down into three pieces: a monthly premium, an [annual deductible](/faqs/medicare-part-b-annual-deductible-explained-what-youll-pay/), and coinsurance after that deductible is met. Understanding each piece separately makes it easier to estimate what you'll actually pay over the course of a year."
+      "content": "Part B costs break down into three pieces: a monthly premium, an [annual deductible](/blog/medicare-part-b-annual-deductible-explained-what-youll-pay/), and coinsurance after that deductible is met. Understanding each piece separately makes it easier to estimate what you'll actually pay over the course of a year."
     },
     {
       "type": "paragraph",
-      "content": "The [2026 Part B [annual deductible](/faqs/medicare-part-b-annual-deductible-explained-what-youll-pay/) is $283](https://www.medicare.gov/publications/10116-your-medicare-benefits.pdf#page=6). Once you've paid that amount out of pocket for covered services during the year, you'll typically pay [20% of the Medicare-approved amount](https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/what-does-medicare-cost) for most Part B services, with Medicare covering the remaining 80%."
+      "content": "The [2026 Part B annual deductible is $283](https://www.medicare.gov/publications/10116-your-medicare-benefits.pdf#page=6). Once you've paid that amount out of pocket for covered services during the year, you'll typically pay [20% of the Medicare-approved amount](https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/what-does-medicare-cost) for most Part B services, with Medicare covering the remaining 80%."
     },
     {
       "type": "paragraph",
@@ -859,7 +859,7 @@
     },
     {
       "type": "paragraph",
-      "content": "Costs can be higher if your doctor doesn't accept Medicare assignment, since non-participating providers are allowed to charge up to a limited amount above the Medicare-approved rate. A [Medigap policy](/faqs/medicare-supplement-vs-medicare-advantage/faq) can help cover that remaining 20% coinsurance in many cases, which is a separate option worth exploring once you understand how Part B's base cost-sharing works."
+      "content": "Costs can be higher if your doctor doesn't accept Medicare assignment, since non-participating providers are allowed to charge up to a limited amount above the Medicare-approved rate. A [Medigap policy](/medicare-supplement-plans/) can help cover that remaining 20% coinsurance in many cases, which is a separate option worth exploring once you understand how Part B's base cost-sharing works."
     },
     {
       "type": "eddie-pro-tip",
@@ -873,7 +873,7 @@
     },
     {
       "type": "paragraph",
-      "content": "Part B generally excludes routine dental, vision, and hearing care, most [outpatient prescription drugs](/faqs/does-medicare-cover-prescription-drugs/) you take on your own, and long-term custodial care. These gaps surprise a lot of new beneficiaries, since they assume Medicare works like comprehensive health insurance that covers everything."
+      "content": "Part B generally excludes routine dental, vision, and hearing care, most [outpatient prescription drugs](https://www.medicare.gov/coverage/prescription-drugs-outpatient) you take on your own, and long-term custodial care. These gaps surprise a lot of new beneficiaries, since they assume Medicare works like comprehensive health insurance that covers everything."
     },
     {
       "type": "list",
@@ -892,7 +892,7 @@
     },
     {
       "type": "paragraph",
-      "content": "If you take regular prescriptions, need dental work, or wear glasses or hearing aids, it's worth thinking about how a Part D plan or a [Medigap policy](/faqs/medicare-supplement-vs-medicare-advantage/faq) might fill these specific gaps. That comparison deserves its own close look once you have a clear picture of what Part B does and doesn't include."
+      "content": "If you take regular prescriptions, need dental work, or wear glasses or hearing aids, it's worth thinking about how a Part D plan or a [Medigap policy](/medicare-supplement-plans/) might fill these specific gaps. That comparison deserves its own close look once you have a clear picture of what Part B does and doesn't include."
     },
     {
       "type": "heading",
@@ -910,7 +910,7 @@
     },
     {
       "type": "paragraph",
-      "content": "This distinction matters because outpatient and inpatient services carry different cost-sharing rules. Part A has its own deductible and coinsurance structure tied to benefit periods, while Part B applies its [annual deductible](/faqs/medicare-part-b-annual-deductible-explained-what-youll-pay/) and 20% coinsurance. Knowing which part of Medicare applies to your situation helps you anticipate what you'll owe before a bill arrives."
+      "content": "This distinction matters because outpatient and inpatient services carry different cost-sharing rules. Part A has its own deductible and coinsurance structure tied to benefit periods, while Part B applies its [annual deductible](/blog/medicare-part-b-annual-deductible-explained-what-youll-pay/) and 20% coinsurance. Knowing which part of Medicare applies to your situation helps you anticipate what you'll owe before a bill arrives."
     },
     {
       "type": "heading",
@@ -1094,7 +1094,7 @@
   "acceptedLinks": [
     {
       "phrase": "Medigap policy",
-      "url": "/faqs/medicare-supplement-vs-medicare-advantage/faq",
+      "url": "/medicare-supplement-plans/",
       "title": "Medigap vs Medicare Advantage"
     },
     {
@@ -1104,7 +1104,7 @@
     },
     {
       "phrase": "outpatient prescription drugs",
-      "url": "/faqs/does-medicare-cover-prescription-drugs/",
+      "url": "/faqs/medicare-and-prescription-drugs-whats-covered-and-whats-not/",
       "title": "Does Medicare Cover Prescription Drugs?"
     },
     {
@@ -1114,7 +1114,7 @@
     },
     {
       "phrase": "annual deductible",
-      "url": "/faqs/medicare-part-b-annual-deductible-explained-what-youll-pay/",
+      "url": "/blog/medicare-part-b-annual-deductible-explained-what-youll-pay/",
       "title": "Medicare Part B Annual Deductible Explained"
     }
   ],
