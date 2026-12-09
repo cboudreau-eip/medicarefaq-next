@@ -41369,365 +41369,298 @@ export const coverageArticles: CoverageArticleData[] = [
   youtubeVideoId: "Sc1oNrOSYpQ",
 },
   {
-  slug: "top-5-medicare-prescription-drug-plans",
-  seo: {
-    title: "Best Medicare Part D Prescription Drug Plans for 2026",
-    description: "Compare the best Medicare Part D prescription drug plans for 2026, including low premiums, $0 deductibles, strong formulary coverage, and the new $2,100 out-of-pocket cap.",
-    canonical: "https://www.medicarefaq.com/faqs/top-5-medicare-prescription-drug-plans/",
-    ogImage: "/images/medicarefaq-cover.jpg",
-    focusKeyword: "Best Medicare Part D Prescription Drug Plans",
+  "slug": "top-5-medicare-prescription-drug-plans",
+  "seo": {
+    "title": "Best Medicare Part D Prescription Drug Plans for 2027",
+    "description": "Compare five Medicare Part D options for 2027, with verified carrier benefits, pharmacy considerations, the $700 maximum deductible, and $2,400 drug cost cap.",
+    "canonical": "https://www.medicarefaq.com/faqs/top-5-medicare-prescription-drug-plans/",
+    "ogImage": "/images/medicarefaq-cover.jpg",
+    "focusKeyword": "Best Medicare Part D Prescription Drug Plans"
   },
-  title: "Best Medicare Part D Prescription Drug Plans (2026)",
-  subtitle: "The best Part D plan depends on your medications, pharmacy, and budget. We compared top-rated plans by premium, deductible, formulary size, and CMS star rating to help you find the right fit for 2026.",
-  category: "Medicare Part D",
-  dateUpdated: "August 10, 2026",
-  lastReviewed: "2026-08-10",
-  author: {
-    name: "David Haass",
-    initials: "DH",
-    role: "CTO & Co-Founder",
-    bio: "David Haass is the CTO and Co-Founder of Elite Insurance Partners and MedicareFAQ.com. A Forbes Finance Council member, he leads the technology and editorial strategy behind one of America's most trusted Medicare education resources.",
+  "title": "Best Medicare Part D Prescription Drug Plans (2027)",
+  "subtitle": "Compare 2027 options from Humana, Wellcare, UnitedHealthcare, HealthSpring, and regional Blue MedicareRx plans. The right plan depends on your prescriptions, pharmacy, and ZIP code.",
+  "category": "Medicare Part D",
+  "dateUpdated": "December 9, 2026",
+  "lastReviewed": "2026-12-09",
+  "author": {
+    "name": "David Haass",
+    "initials": "DH",
+    "role": "CTO & Co-Founder",
+    "bio": "David Haass is the CTO and Co-Founder of Elite Insurance Partners and MedicareFAQ.com. A Forbes Finance Council member, he leads the technology and editorial strategy behind one of America's most trusted Medicare education resources."
   },
-  reviewer: {
-    name: "Ashlee Zareczny",
-    initials: "AZ",
-    role: "Reviewer",
-    bio: "Ashlee Zareczny is the Compliance and Editorial Manager at MedicareFAQ, ensuring all Medicare content is accurate, up-to-date, and compliant with CMS guidelines.",
+  "reviewer": {
+    "name": "Ashlee Zareczny",
+    "initials": "AZ",
+    "role": "Reviewer",
+    "bio": "Ashlee Zareczny is the Compliance and Editorial Manager at MedicareFAQ, ensuring all Medicare content is accurate, up-to-date, and compliant with CMS guidelines."
   },
-  readTime: "12 min read",
-  quickAnswer: {
-    text: "The best Medicare Part D plans for 2026 balance low premiums, broad formulary coverage, and convenient pharmacy networks. All Part D plans now cap your annual out-of-pocket drug spending at $2,100, and the average monthly premium is $34.50. Our top picks: Humana Walmart Value Rx (best for low out-of-pocket costs), Wellcare Value Script (best for low premiums), AARP MedicareRx Preferred (best for large formulary and low deductible), and HealthSpring Secure Rx (best for generic drugs). Use Medicare Plan Finder at Medicare.gov to compare plans based on your specific prescriptions.",
-    badges: [
+  "readTime": "10 min read",
+  "quickAnswer": {
+    "text": "There is no single best Medicare Part D plan for everyone in 2027. Start with plans that cover your medications, then compare the full annual cost at your preferred pharmacy. The five options below are a starting point, not a nationwide ranking. In 2027, the maximum Part D deductible is $700 and the out-of-pocket threshold for covered Part D drugs is $2,400. Premiums are separate. Always confirm the specific plan available in your ZIP code before enrolling.",
+    "badges": [
       {
-        plan: "Part D",
-        status: "covered",
+        "plan": "Plan year",
+        "status": "covered",
+        "statusText": "2027"
       },
       {
-        plan: "Medicare Advantage",
-        status: "covered",
-      },
-      {
-        plan: "Part A",
-        status: "not-covered",
-      },
-      {
-        plan: "Part B",
-        status: "not-covered",
-      },
-    ],
+        "plan": "Plan type",
+        "status": "covered",
+        "statusText": "Standalone Part D"
+      }
+    ]
   },
-  comparisonTable: [
+  "comparisonTable": [
     {
-      planType: "Humana Walmart Value Rx",
-      coverage: "Best for low out-of-pocket costs",
-      icon: "shield",
-      notes: "$0-$25/mo premium. $0 copay on Tier 1 and Tier 2 drugs at preferred pharmacies. Available in 27+ states.",
+      "planType": "Humana Value Rx (PDP)",
+      "coverage": "Preferred-pharmacy generics",
+      "icon": "shield",
+      "notes": "$0 Tier 1 and Tier 2 copays at preferred pharmacies; those tiers have no deductible. Check your local premium and higher tiers."
     },
     {
-      planType: "Wellcare Value Script",
-      coverage: "Best for low premiums",
-      icon: "shield",
-      notes: "$0-$30/mo premium. Among the lowest average premiums nationally. Strong CMS quality ratings.",
+      "planType": "Wellcare Value Script (PDP)",
+      "coverage": "Tier-specific savings",
+      "icon": "shield",
+      "notes": "No deductible on Tiers 1 and 6; $0 Tier 1 copay at preferred pharmacies. Other tiers and premiums require a local plan check."
     },
     {
-      planType: "AARP MedicareRx Preferred (UHC)",
-      coverage: "Best for large formulary and low deductible",
-      icon: "shield",
-      notes: "$45-$95/mo premium. $0 deductible. Largest formulary. Available in all 50 states.",
+      "planType": "AARP Medicare Rx Preferred from UHC (PDP)",
+      "coverage": "Tier-specific deductible",
+      "icon": "shield",
+      "notes": "Florida ZIP 33880 example, S5921-383-000: $0 deductible on Tiers 1–2; $300 on Tiers 3–5. This is a local example, not a national quote."
     },
     {
-      planType: "HealthSpring Secure Rx (formerly Cigna)",
-      coverage: "Best for generic drugs",
-      icon: "shield",
-      notes: "$15-$55/mo premium. $0 copay on most generics. $0-premium option in select states.",
+      "planType": "HealthSpring Assurance Rx / Extra Rx (PDP)",
+      "coverage": "Basic vs. enhanced options",
+      "icon": "shield",
+      "notes": "Assurance Rx targets basic coverage and Extra Help needs. Extra Rx is offered in select markets with no deductible on many generics."
     },
     {
-      planType: "Blue Cross MedicareRx Plus (Anthem)",
-      coverage: "Best for pharmacy network breadth",
-      icon: "shield",
-      notes: "$35-$80/mo premium. Broad preferred pharmacy network. Gap coverage on generics.",
-    },
+      "planType": "Blue MedicareRx Value Plus / Premier (PDP)",
+      "coverage": "Regional New England options",
+      "icon": "shield",
+      "notes": "Connecticut, Massachusetts, Rhode Island, and Vermont: published deductibles are $700 for Value Plus and $0 for Premier. Verify your state’s premium."
+    }
   ],
-  planBreakdowns: [
+  "planBreakdowns": [
     {
-      planName: "Best Part D Plans at a Glance",
-      icon: "Award",
-      iconColor: "text-amber-600",
-      coverageLabel: "Our 2026 Picks",
-      coverageType: "covered",
-      paragraphs: [
-      "We evaluated Medicare Part D plans based on five criteria: CMS star rating, formulary breadth, pharmacy network size, total annual cost (premiums plus out-of-pocket), and plan stability. Each plan below serves a different type of beneficiary, from budget-conscious enrollees who primarily take generics to people on expensive specialty medications who benefit from a $0-deductible plan.",
-      "**Best for low out-of-pocket costs:** Humana Walmart Value Rx. **Best for low premiums:** Wellcare Value Script. **Best for large formulary and low deductible:** AARP MedicareRx Preferred. **Best for generic drugs:** HealthSpring Secure Rx. **Best for pharmacy network:** Blue Cross MedicareRx Plus.",
-    ],
-    },
-    {
-      planName: "Humana Walmart Value Rx - Best for Low Out-of-Pocket Costs",
-      icon: "DollarSign",
-      iconColor: "text-green-600",
-      coverageLabel: "Top Pick",
-      coverageType: "covered",
-      paragraphs: [
-      "Humana Walmart Value Rx stands out for offering $0 copays on both Tier 1 and Tier 2 drugs at preferred pharmacies, a benefit no other major national plan matches. The plan is available in 27+ states with $0 monthly premiums in many areas, making it one of the most accessible low-cost options for 2026.",
-      "The trade-off is a higher deductible (up to $615 in some regions) and coinsurance on brand-name and specialty drugs. But for beneficiaries who primarily take generics and use Walmart, Sam's Club, or other preferred pharmacies, total annual costs can be among the lowest available. Humana also offers a Premier plan with a $0 deductible for those willing to pay a higher monthly premium.",
-    ],
-      whatItCovers: [
-      "$0 copay on Tier 1 and Tier 2 drugs at preferred pharmacies",
-      "$0 monthly premium available in 27+ states",
-      "Preferred pharmacy network includes Walmart, Sam's Club, CVS, and Walgreens",
-      "$35/month insulin cap on all covered insulin products",
-      "$2,100 annual out-of-pocket cap on all Part D spending",
-    ],
-      whatItDoesntCover: [
-      "Drugs not on the Humana formulary (request a formulary exception or switch plans)",
-      "$0 copays at non-preferred pharmacies (standard copays apply)",
-      "Brand-name drugs may have significant coinsurance after deductible",
-    ],
-      callout: {
-      type: "tip",
-      title: "Best For",
-      text: "Beneficiaries who primarily take generic medications and have access to a Walmart or preferred pharmacy. If your drugs are on Tier 1 or Tier 2, your annual out-of-pocket costs could be near $0 beyond the premium.",
-    },
-      costNote: "$ Cost: $0-$25/month premium depending on region. Deductible up to $615. $0 copay on generics at preferred pharmacies.",
+      "planName": "How We Selected and Verified These Options",
+      "icon": "search",
+      "iconColor": "#0D9488",
+      "coverageLabel": "Method",
+      "coverageType": "covered",
+      "paragraphs": [
+        "We reviewed official carrier plan pages and 2027 benefits available as of December 9, 2026. This comparison includes four national carrier brands and one regional Blue MedicareRx offering. Inclusion does not mean a plan is available everywhere or is the cheapest for your prescriptions.",
+        "We do not assign a national “best” score or treat one regional premium as a nationwide price. Use [Medicare Plan Finder](https://www.medicare.gov/plan-compare/) to compare all available plans using your ZIP code, exact drugs, and pharmacies. Review the selected plan’s Evidence of Coverage, formulary, and contract-specific CMS star rating before applying. Our [Medicare Part D guide](/original-medicare/medicare-parts/medicare-part-d/) explains how standalone drug coverage works."
+      ]
     },
     {
-      planName: "Wellcare Value Script - Best for Low Premiums",
-      icon: "Wallet",
-      iconColor: "text-blue-600",
-      coverageLabel: "Budget Pick",
-      coverageType: "covered",
-      paragraphs: [
-      "Wellcare Value Script consistently offers some of the lowest monthly premiums of any national Part D plan. For beneficiaries on a tight budget who want basic drug coverage without a large monthly expense, Wellcare is hard to beat on price. The plan also earns strong CMS quality ratings, meaning low cost does not come at the expense of plan performance.",
-      "The main limitation is the full $615 deductible in most areas and coinsurance on brand-name drugs that can add up for beneficiaries with complex medication regimens. Wellcare works best for people who take a small number of generic medications and want to minimize their fixed monthly costs.",
-    ],
-      whatItCovers: [
-      "Among the lowest average premiums nationally ($0-$30/month)",
-      "Strong CMS quality and member satisfaction ratings",
-      "Standard Part D formulary with coverage across all therapeutic categories",
-      "$35/month insulin cap",
-      "$2,100 annual out-of-pocket maximum",
-    ],
-      whatItDoesntCover: [
-      "No $0-deductible option (full $615 deductible applies in most areas)",
-      "Brand-name coinsurance can be expensive for complex regimens",
-      "Smaller preferred pharmacy network than some competitors",
-    ],
-      callout: {
-      type: "tip",
-      title: "Best For",
-      text: "Budget-conscious beneficiaries who want the lowest possible monthly premium and primarily take generic medications. Ideal if you want Part D coverage as a safety net without a large recurring expense.",
-    },
-      costNote: "$ Cost: $0-$30/month premium. $615 maximum deductible. Low copays on generics after deductible.",
+      "planName": "Humana Value Rx: Compare Preferred-Pharmacy Generic Costs",
+      "icon": "shield",
+      "iconColor": "#0D9488",
+      "coverageLabel": "2027",
+      "coverageType": "covered",
+      "paragraphs": [
+        "Humana’s current plan name is **Humana Value Rx**, replacing the older Walmart Value Rx wording in this guide. Its published benefits include $0 copays and no deductible for Tier 1 and Tier 2 medications at preferred pharmacies. Higher-tier prescriptions need a separate cost check.",
+        "Humana lists preferred pharmacy examples including Walmart, Sam’s Club, Publix, H-E-B, Costco, and CenterWell mail order. Confirm your specific location; access to preferred pharmacies can be limited in some areas. [Source: Humana Value Rx benefits](https://www.humana.com/medicare/part-d-drug-plans/value-rx).",
+        "**What to compare:** Your annual premium plus the cost of every medication, especially any drug outside the first two tiers. A convenient pharmacy matters only if its pricing works for your prescription list."
+      ]
     },
     {
-      planName: "AARP MedicareRx Preferred - Best for Large Formulary",
-      icon: "Shield",
-      iconColor: "text-purple-600",
-      coverageLabel: "Comprehensive Pick",
-      coverageType: "covered",
-      paragraphs: [
-      "AARP MedicareRx Preferred from UnitedHealthcare offers the largest formulary among major national Part D plans, a $0 deductible, and availability in all 50 states. For beneficiaries who take multiple medications, including brand-name drugs, the combination of broad coverage and no deductible means you start getting plan benefits from day one without paying $615 out of pocket first.",
-      "The premium is higher than budget options ($45-$95/month depending on region), but for people with expensive or complex medication needs, the total annual cost (premium + copays) is often lower than a cheap plan with a high deductible and limited formulary. The plan also waives the deductible for Tier 1 and Tier 2 drugs, so generics are covered immediately.",
-    ],
-      whatItCovers: [
-      "$0 deductible - coverage starts immediately",
-      "Largest formulary among major national Part D plans",
-      "Available in all 50 states and Washington, D.C.",
-      "Deductible waived for Tier 1 and Tier 2 drugs",
-      "$35/month insulin cap",
-      "$2,100 annual out-of-pocket maximum",
-    ],
-      whatItDoesntCover: [
-      "Higher monthly premium than budget alternatives ($45-$95/month)",
-      "Specialty tier drugs still carry significant coinsurance",
-      "Non-preferred pharmacy copays are substantially higher",
-    ],
-      callout: {
-      type: "tip",
-      title: "Best For",
-      text: "Beneficiaries who take multiple medications (especially brand-name drugs), want the broadest possible formulary, and prefer paying a predictable monthly premium over risking a large deductible. Also ideal if you value nationwide availability.",
-    },
-      costNote: "$ Cost: $45-$95/month premium. $0 deductible. Copays vary by tier; generics typically $0-$10 at preferred pharmacies.",
+      "planName": "Wellcare Value Script: Check the Tier, Not Just the Premium",
+      "icon": "shield",
+      "iconColor": "#0D9488",
+      "coverageLabel": "2027",
+      "coverageType": "covered",
+      "paragraphs": [
+        "Wellcare’s 2027 Value Script overview lists no deductible on Tiers 1 and 6 and a $0 Tier 1 copay at preferred pharmacies. Do not assume all generic drugs are on Tier 1 or that every tier bypasses the deductible.",
+        "Wellcare also offers Classic, which it describes as an option for people receiving Extra Help. Compare the exact plan and subsidy-adjusted costs rather than assuming Value Script always costs less. [Source: Wellcare 2027 prescription drug plans](https://chk.wellcare.com/explore-plans/prescription-drug-plans).",
+        "**What to compare:** The local premium, deductible for your drugs, preferred versus standard pharmacy charges, and any coinsurance. Review the [Part D formulary](/faqs/part-d-formulary/) for your exact medication and dosage."
+      ]
     },
     {
-      planName: "HealthSpring Secure Rx - Best for Generic Drugs",
-      icon: "Pill",
-      iconColor: "text-teal-600",
-      coverageLabel: "Generics Pick",
-      coverageType: "covered",
-      paragraphs: [
-      "HealthSpring (formerly Cigna) Secure Rx plans offer some of the lowest out-of-pocket costs on Tier 1 and Tier 2 generic drugs. If your medication list is primarily generics, HealthSpring can deliver lower total annual costs than competitors even if the premium is not the absolute cheapest. The Extra Rx plan waives the deductible entirely for Tier 1 and Tier 2 drugs.",
-      "HealthSpring offers $0-premium plans in select states, making it a strong contender for beneficiaries in those regions. The main drawback is below-average CMS quality ratings in 2026 and higher costs on brand-name and specialty medications compared to plans like AARP MedicareRx Preferred.",
-    ],
-      whatItCovers: [
-      "$0 copay on most Tier 1 generics at preferred pharmacies",
-      "$0-premium option available in select states",
-      "Deductible waived for Tier 1 and Tier 2 drugs (Extra Rx plan)",
-      "$35/month insulin cap",
-      "$2,100 annual out-of-pocket maximum",
-    ],
-      whatItDoesntCover: [
-      "Below-average CMS quality ratings for 2026",
-      "Brand-name and specialty drug costs are higher than some competitors",
-      "Limited availability of $0-premium option (select states only)",
-    ],
-      callout: {
-      type: "tip",
-      title: "Best For",
-      text: "Beneficiaries whose prescriptions are primarily generic medications. If you take 3-5 generics and want the lowest possible copays on those drugs, HealthSpring's Tier 1 and Tier 2 pricing is hard to beat.",
-    },
-      costNote: "$ Cost: $15-$55/month premium. $0-$615 deductible depending on plan. $0 copay on most generics at preferred pharmacies.",
+      "planName": "AARP Medicare Rx Preferred from UHC: A Local Benefit Example",
+      "icon": "shield",
+      "iconColor": "#0D9488",
+      "coverageLabel": "2027",
+      "coverageType": "covered",
+      "paragraphs": [
+        "The 2027 UHC plan shown for Florida ZIP code **33880**, plan **S5921-383-000**, has a $0 deductible for Tiers 1–2 and a $300 deductible for Tiers 3–5. It is not a zero-deductible plan for every drug.",
+        "For a 30-day retail supply, this example lists Tier 1 at $0 preferred / $5 standard and Tier 2 at $5 preferred / $10 standard. These figures describe this specific plan, not every UHC offering nationwide. [Source: UHC 2027 plan details for ZIP 33880](https://www.uhc.com/medicare/health-plans/details.html/33880/105/S5921383000/2027).",
+        "**What to compare:** Look up your own ZIP code and confirm the premium, plan identifier, deductible by tier, and retail versus mail-order costs. The familiar AARP name does not establish that your drug is covered or that this is your lowest-cost option."
+      ]
     },
     {
-      planName: "How the $2,100 Out-of-Pocket Cap Works in 2026",
-      icon: "CircleDollarSign",
-      iconColor: "text-emerald-600",
-      coverageLabel: "2026 Benefit",
-      coverageType: "covered",
-      paragraphs: [
-      "Starting in 2025, Medicare Part D includes a hard cap on annual out-of-pocket drug spending. The cap started at $2,000 in 2025 and rose to $2,100 for 2026. The threshold is indexed annually and adjusts each plan year. Once your total out-of-pocket spending (deductible + copays + coinsurance) reaches $2,100, you pay $0 for all covered drugs for the remainder of the year.",
-      "This eliminates the old catastrophic coverage phase where beneficiaries still paid 5% of drug costs indefinitely. The cap applies regardless of which Part D plan you choose. The [Medicare Prescription Payment Plan](/blog/medicare-part-d-payment-plan-2026/) also lets you spread your out-of-pocket costs into equal monthly installments rather than paying large amounts when you fill expensive prescriptions.",
-    ],
-      callout: {
-      type: "info",
-      title: "What Counts Toward the $2,100 Cap",
-      text: "Your annual deductible, copays, and coinsurance all count toward the $2,100 cap. Monthly premiums do not count. Once you reach $2,100 in combined out-of-pocket drug spending, all covered prescriptions are $0 for the rest of the calendar year.",
-    },
-      costNote: "$ Cost: Maximum $2,100/year in total out-of-pocket drug spending. After reaching this cap, all covered drugs are $0.",
+      "planName": "HealthSpring: Compare Assurance Rx and Extra Rx",
+      "icon": "shield",
+      "iconColor": "#0D9488",
+      "coverageLabel": "2027",
+      "coverageType": "covered",
+      "paragraphs": [
+        "HealthSpring’s 2027 announcement identifies **Assurance Rx** for basic protection or Extra Help needs and **Extra Rx** in select markets. Extra Rx includes a $0 deductible for many generics; that does not mean every prescription has no deductible.",
+        "HealthSpring says its 2027 standalone PDP offerings span all 50 states, Washington, D.C., and Puerto Rico. Individual plan availability and benefits still vary. [Source: HealthSpring 2027 plan announcement](https://www.healthspring.com/newsroom/healthspring-plans-offer-customers-many-options-for-2027).",
+        "**What to compare:** Use the current plan documents and your Annual Notice of Change if you are already enrolled. Do not carry over an old Secure Rx premium or assume an automatic replacement has identical coverage. Confirm the actual premium, formulary, and pharmacy pricing for your address."
+      ]
     },
     {
-      planName: "How to Choose the Right Part D Plan",
-      icon: "Search",
-      iconColor: "text-indigo-600",
-      coverageLabel: "Shopping Guide",
-      coverageType: "covered",
-      paragraphs: [
-      "Start by listing every prescription you take, including dosage and quantity. Enter your medications into the [Medicare Plan Finder](https://www.medicare.gov/plan-compare/) along with your preferred pharmacies. The tool calculates your estimated total annual cost (premiums + deductible + copays) for every plan available in your ZIP code.",
-      "Compare the top 3-5 plans by total annual cost, not just monthly premium. A $0 premium plan with a $615 deductible and high copays may cost more annually than a $40/month plan with $0 deductible and lower copays. Also check whether your pharmacy is preferred (lower copays) or standard (higher copays), and whether any of your drugs require prior authorization or step therapy.",
-      "If you have a [Medigap plan](/medicare-supplement-plans/), your only option for drug coverage is a stand-alone PDP. You cannot have both a Medigap plan and a Medicare Advantage plan. If you have Medicare Advantage with drug coverage (MA-PD), your medical and drug benefits are bundled together.",
-    ],
+      "planName": "Blue MedicareRx: A Regional New England Comparison",
+      "icon": "shield",
+      "iconColor": "#0D9488",
+      "coverageLabel": "Regional",
+      "coverageType": "covered",
+      "paragraphs": [
+        "Blue MedicareRx’s comparison serves Connecticut, Massachusetts, Rhode Island, and Vermont. Its 2027 Value Plus option lists a $700 deductible and $0 Tier 1 copay; Premier lists a $0 deductible and $1 Tier 1 copay under the published pharmacy terms.",
+        "This is a specific regional Blue offering, not a nationwide benefit promise for every Anthem or Blue Cross Blue Shield company. Select your state and verify the premium and drug pricing. [Source: Blue MedicareRx 2027 comparison](https://rxmedicareplans.com/Plans/Compare).",
+        "**What to compare:** A zero-deductible option can have a much higher premium. Calculate the annual difference before paying more to avoid the deductible. Outside these four states, investigate the Blue-branded plans actually available where you live."
+      ]
     },
     {
-      planName: "When to Change Your Part D Plan",
-      icon: "Calendar",
-      iconColor: "text-red-600",
-      coverageLabel: "Enrollment Windows",
-      coverageType: "covered",
-      paragraphs: [
-      "You can change your Part D plan during [Medicare Open Enrollment](/faqs/medicare-annual-enrollment-period/) (October 15 - December 7) for coverage starting January 1. If you have Medicare Advantage, you get an additional window from January 1 - March 31 to switch to a different MA plan or return to Original Medicare with a stand-alone PDP.",
-      "Review your plan every year because formularies, premiums, and pharmacy networks change annually. Plans can drop drugs, add prior authorization requirements, or move drugs to higher cost tiers from one year to the next. Your Annual Notice of Change (ANOC) arrives each September and details what is changing for the following year.",
-      "If you go 63 or more consecutive days without creditable drug coverage and later enroll in Part D, you will pay a [late enrollment penalty](/faqs/medicare-part-d-late-enrollment-penalty/) of 1% of the $38.99 national base beneficiary premium for every month you were without coverage. This penalty is permanent and added to your monthly premium for as long as you have Part D.",
-    ],
+      "planName": "What Changes for Part D Costs in 2027?",
+      "icon": "dollarsign",
+      "iconColor": "#0D9488",
+      "coverageLabel": "Costs",
+      "coverageType": "covered",
+      "paragraphs": [
+        "The maximum deductible increases from $615 in 2026 to **$700 in 2027**. Plans can charge less or exempt selected tiers. The annual out-of-pocket threshold rises from $2,100 to **$2,400** for covered Part D drugs; after reaching it, you pay $0 for those drugs for the rest of the calendar year. [Source: Medicare drug coverage costs](https://www.medicare.gov/health-drug-plans/part-d/basics/costs).",
+        "The cap is not a ceiling on your entire Medicare budget. Monthly premiums, drugs outside your Part D coverage, and medical expenses need separate budgeting. A plan with a lower premium can still cost more if your prescriptions have higher cost sharing."
+      ]
     },
+    {
+      "planName": "How to Find the Lowest Total Cost for Your Prescriptions",
+      "icon": "search",
+      "iconColor": "#0D9488",
+      "coverageLabel": "Checklist",
+      "coverageType": "covered",
+      "paragraphs": [
+        "Compare the same medications and pharmacies across plans. Start with the drug name, strength, quantity, refill schedule, and whether you use a brand or generic. Include prescriptions you expect to continue in 2027.",
+        "Check each drug’s tier and coverage restrictions, including prior authorization, step therapy, and quantity limits. Confirm that the pharmacy is preferred rather than merely in-network. Ask about a formulary exception or a covered alternative if a needed medication is missing; do not assume approval.",
+        "Compare annual premiums plus estimated drug spending, not just the first refill or monthly premium. For illustration only, Plan A at $15 monthly plus $600 in yearly drug costs totals $780. Plan B at $35 monthly plus $240 in drug costs totals $660. These are hypothetical figures, not carrier quotes."
+      ],
+      "callout": {
+        "type": "tip",
+        "title": "Recheck before enrolling",
+        "text": "Save the exact plan name and contract/plan number, confirm the effective date, and verify your prescriptions against the current formulary. A carrier name alone is not enough to identify benefits."
+      }
+    },
+    {
+      "planName": "Can You Still Enroll in a 2027 Drug Plan?",
+      "icon": "filetext",
+      "iconColor": "#0D9488",
+      "coverageLabel": "Timing",
+      "coverageType": "covered",
+      "paragraphs": [
+        "The fall Annual Enrollment Period for January 1, 2027 coverage ended **December 7, 2026**. If you missed it, you need another valid enrollment opportunity, such as your Initial Enrollment Period or a qualifying Special Enrollment Period. See our [Part D enrollment periods guide](/original-medicare/medicare-parts/medicare-part-d/medicare-part-d-enrollment-periods/).",
+        "The January 1–March 31 Medicare Advantage Open Enrollment Period applies to people already in Medicare Advantage. They can make an allowed Advantage change or return to Original Medicare and join a standalone drug plan. It is not a general opportunity for everyone with Original Medicare to switch PDPs. [Source: Medicare enrollment periods](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan).",
+        "Moving, losing qualifying coverage, or another event may create a [Special Enrollment Period](/blog/medicare-special-enrollment-periods/). Confirm your eligibility and effective date before dropping existing coverage."
+      ]
+    },
+    {
+      "planName": "Extra Help and the Medicare Prescription Payment Plan",
+      "icon": "handhelping",
+      "iconColor": "#0D9488",
+      "coverageLabel": "Assistance",
+      "coverageType": "covered",
+      "paragraphs": [
+        "**Extra Help** can reduce Part D premiums, deductibles, and prescription cost sharing for eligible people with limited income and resources. Check eligibility even if you did not qualify previously. [Medicare’s Extra Help information](https://www.medicare.gov/basics/costs/help/drug-costs) explains how to apply and find free SHIP counseling.",
+        "The **Medicare Prescription Payment Plan** is different: it spreads covered out-of-pocket drug costs across the calendar year but does not reduce what you owe. Participation is voluntary, premiums remain separate, and bills can change during the year. [Source: Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan)."
+      ]
+    }
   ],
-  faqs: [
+  "faqs": [
     {
-      question: "What is the best Medicare Part D plan for 2026?",
-      answer: "The best Part D plan depends on your specific medications, preferred pharmacy, and budget. Use Medicare Plan Finder at Medicare.gov to compare total annual costs. Our top picks for 2026 are Humana Walmart Value Rx (lowest out-of-pocket costs on generics), Wellcare Value Script (lowest premiums), and AARP MedicareRx Preferred (largest formulary with $0 deductible).",
+      "question": "What is the best Medicare Part D plan for 2027?",
+      "answer": "There is no universal winner. Compare plans available in your ZIP code using your exact prescriptions and pharmacy. Choose based on covered drugs, estimated annual cost, pharmacy access, coverage restrictions, and the specific plan’s quality rating—not the carrier name alone."
     },
     {
-      question: "How much does Medicare Part D cost per month in 2026?",
-      answer: "The national average Part D premium is $34.50 per month in 2026. Individual plan premiums range from $0 to over $100 depending on the plan and region. Lower-premium plans typically have higher deductibles or smaller formularies, while higher-premium plans often offer $0 deductibles and broader drug coverage.",
+      "question": "Are these five plans available in every state?",
+      "answer": "No. Availability depends on the plan and service area. The Blue MedicareRx example here is regional to Connecticut, Massachusetts, Rhode Island, and Vermont. Even national carriers can offer different plan benefits and premiums by location."
     },
     {
-      question: "What is the Part D out-of-pocket maximum in 2026?",
-      answer: "The Part D out-of-pocket cap is $2,100 in 2026. Once your total out-of-pocket drug spending (deductible + copays + coinsurance) reaches $2,100, you pay $0 for all covered drugs for the remainder of the calendar year. Monthly premiums do not count toward this cap.",
+      "question": "Does a $0 deductible mean every prescription is free?",
+      "answer": "No. A deductible exemption can apply only to selected drug tiers, and copays or coinsurance may still apply. The UHC Florida example in this guide has no deductible on Tiers 1–2 but a deductible on Tiers 3–5. Read the benefits for your specific plan."
     },
     {
-      question: "Is there a $0 premium Part D plan?",
-      answer: "Yes. Several Part D plans offer $0 monthly premiums in 2026, including options from Wellcare, Humana, and HealthSpring (formerly Cigna) in select states. These plans typically have the full $615 deductible and may have smaller formularies, so compare total annual costs rather than premium alone.",
+      "question": "Should I choose the plan with the lowest monthly premium?",
+      "answer": "Not automatically. A higher-premium plan can cost less overall if your medications have lower cost sharing. Compare the full year of premiums and prescription costs at the same pharmacy, then check the formulary and any authorization requirements."
     },
     {
-      question: "What is the Part D deductible for 2026?",
-      answer: "The maximum Part D deductible is $615 in 2026. Many plans charge less or offer $0 deductibles. After meeting the deductible, you typically pay 25% coinsurance until reaching the $2,100 annual out-of-pocket cap. Some plans waive the deductible for generic drugs.",
+      "question": "Can I change my standalone drug plan between January and March?",
+      "answer": "Having Original Medicare does not by itself give you a January–March PDP switching window. The Medicare Advantage Open Enrollment Period is for existing Medicare Advantage members. Other people need an applicable enrollment period or qualifying special circumstance."
     },
     {
-      question: "Does Medicare Part D cover all prescription drugs?",
-      answer: "No. Each plan has a formulary (list of covered drugs). All plans must cover at least two drugs per therapeutic category and all drugs in six protected classes: anticonvulsants, antidepressants, antineoplastics, antipsychotics, antiretrovirals, and immunosuppressants. If your drug is not on the formulary, you can request an exception or switch plans during Open Enrollment.",
+      "question": "Will my 2026 prescription plan keep the same benefits in 2027?",
+      "answer": "Do not assume so. Review your Annual Notice of Change and 2027 Evidence of Coverage for changes to the premium, deductible, drug tiers, formulary, and pharmacy network. If your plan is ending or changing, read the notice for your options and deadlines."
     },
     {
-      question: "Can I change my Part D plan outside of Open Enrollment?",
-      answer: "Generally no. You can only change during Medicare Open Enrollment (October 15 - December 7) or if you qualify for a Special Enrollment Period due to a qualifying life event such as moving, losing other coverage, or qualifying for Extra Help.",
+      "question": "Can the Medicare Prescription Payment Plan lower my drug costs?",
+      "answer": "No. It changes when you pay covered out-of-pocket prescription costs, not the total cost. Extra Help is a separate assistance program that may reduce costs if you qualify."
     },
     {
-      question: "What is the Medicare Prescription Payment Plan?",
-      answer: "The Medicare Prescription Payment Plan lets you spread your out-of-pocket drug costs into predictable monthly payments rather than paying large amounts when you fill expensive prescriptions. Contact your Part D plan to enroll. This does not change your total costs but makes them more manageable month to month.",
-    },
-    {
-      question: "Is insulin covered under Medicare Part D?",
-      answer: "Yes. All Part D plans must cap insulin costs at $35 per month per covered insulin product, regardless of the coverage phase you are in. This applies to both vials and pens for all covered insulin types.",
-    },
-    {
-      question: "What happens if I do not sign up for Part D when first eligible?",
-      answer: "If you go 63 or more consecutive days without creditable drug coverage and later enroll, you will pay a late enrollment penalty of 1% of the $38.99 national base beneficiary premium for every month you were without coverage. This penalty is permanent and added to your monthly premium for as long as you have Part D coverage.",
-    },
+      "question": "Where can I compare all Medicare Part D plans available to me?",
+      "answer": "Use [Medicare Plan Finder](https://www.medicare.gov/plan-compare/) with your ZIP code, prescriptions, and pharmacies. You can also contact 1-800-MEDICARE or your State Health Insurance Assistance Program for help, or speak with a licensed agent about the plans they represent."
+    }
   ],
-  quickReference: [
+  "quickReference": [
     {
-      icon: "dollar",
-      text: "Average monthly premium: $34.50/mo in 2026",
+      "icon": "info",
+      "text": "Compare 2027 plans using your ZIP code, exact drugs, and pharmacies."
     },
     {
-      icon: "dollar",
-      text: "Maximum deductible: $615 in 2026",
+      "icon": "dollar",
+      "text": "Add yearly premiums and drug costs before choosing."
     },
     {
-      icon: "check",
-      text: "Out-of-pocket cap: $2,100/year - you pay $0 after reaching this",
+      "icon": "check",
+      "text": "Confirm preferred pharmacy status and deductible exceptions by tier."
     },
     {
-      icon: "check",
-      text: "Insulin capped at $35/month for all Part D plans",
-    },
-    {
-      icon: "info",
-      text: "Open Enrollment: October 15 - December 7 each year",
-    },
-    {
-      icon: "alert",
-      text: "Late penalty: 1% of the $38.99 base premium per uncovered month (permanent)",
-    },
+      "icon": "alert",
+      "text": "The fall enrollment deadline for January 2027 coverage has passed; check your enrollment eligibility."
+    }
   ],
-  relatedTopics: [
+  "relatedTopics": [
     {
-      title: "Medicare Part D Payment Plan 2026",
-      description: "Spread your drug costs into monthly payments.",
-      slug: "medicare-part-d-payment-plan-2026",
+      "title": "Part D Formulary",
+      "description": "Check drug tiers and coverage requirements.",
+      "slug": "part-d-formulary"
     },
     {
-      title: "Part D Formulary",
-      description: "How to check if your drugs are covered.",
-      slug: "part-d-formulary",
+      "title": "Medicare Special Enrollment Periods",
+      "description": "Find out when a life event may let you change coverage.",
+      "slug": "medicare-special-enrollment-periods"
     },
     {
-      title: "Part D Subsidy Ending 2027",
-      description: "The premium stabilization program is ending.",
-      slug: "medicare-part-d-subsidy-ending-2027",
-    },
-    {
-      title: "Save on Prescription Drug Costs",
-      description: "Tips to reduce what you pay for medications.",
-      slug: "how-can-seniors-save-on-prescription-drug-costs",
-    },
+      "title": "Save on Prescription Drug Costs",
+      "description": "Explore ways to reduce your prescription expenses.",
+      "slug": "how-can-seniors-save-on-prescription-drug-costs"
+    }
   ],
-  sidebarRelatedLinks: [
+  "sidebarRelatedLinks": [
     "Medicare Part D Costs",
     "Part D Formulary",
     "Medicare Part D Late Enrollment Penalty",
     "Extra Help Low-Income Subsidy",
-    "Medicare Open Enrollment",
+    "Medicare Open Enrollment"
   ],
-  showInlineCta: true,
-  ctaBanner: {
-    title: "Need Help Choosing a Part D Plan?",
-    text: "Our licensed Medicare agents can help you compare Part D plans based on your specific medications and pharmacy preferences - at no cost to you.",
+  "showInlineCta": false,
+  "ctaBanner": {
+    "title": "Explore Your Medicare Part D Options",
+    "text": "Compare prescription coverage using your ZIP code, medications, and pharmacy preferences. Enrollment eligibility applies."
   },
-  relatedSlugs: [
-    "medicare-part-d-payment-plan-2026",
-    "coverage-gap-discount-program",
-    "how-can-seniors-save-on-prescription-drug-costs",
-    "why-some-drugs-are-covered-under-part-b-instead-of-part-d",
+  "relatedSlugs": [
     "part-d-formulary",
+    "medicare-special-enrollment-periods",
+    "how-can-seniors-save-on-prescription-drug-costs"
   ],
-  youtubeVideoId: "SlkboJ4aTCQ",
+  "comparisonTitle": "Five Medicare Part D Options to Compare for 2027",
+  "comparisonTocLabel": "2027 plan comparison",
+  "comparisonHeaders": {
+    "primary": "Carrier / plan",
+    "status": "Comparison focus",
+    "notes": "Verified 2027 details"
+  },
+  "breakdownsTitle": "How These 2027 Part D Options Compare",
+  "breakdownsTocLabel": "Carrier details and shopping tips",
+  "showMidInlineCta": false
 },
 ];

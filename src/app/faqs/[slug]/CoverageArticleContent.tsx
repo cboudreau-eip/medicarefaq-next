@@ -3,6 +3,7 @@ import { getContentImageDimensions } from "@/lib/content-image-dimensions";
 
 import ArticleContentAdditions from "@/components/ArticleContentAdditions";
 import ArticleGuideCta from "@/components/ArticleGuideCta";
+import GuideCta from "@/components/GuideCta";
 import { renderInline } from "@/components/ArticleInline";
 
 /**
@@ -982,6 +983,14 @@ export default function CoverageArticleContent({ article, sidebarLinks }: { arti
       </section>
 
       {/* CTA Banner */}
+      {article.slug === "top-5-medicare-prescription-drug-plans" ? (
+        <section className="py-12 md:py-16">
+          <div className="container max-w-4xl mx-auto">
+            <GuideCta variant="part-d" description={article.ctaBanner.text}
+              triggerId="part-d-plans-closing-cta" pageSection="part_d_plans_closing" />
+          </div>
+        </section>
+      ) : (
       <section className="bg-[#C41230] py-12 md:py-16">
         <div className="container max-w-4xl mx-auto text-center">
           <h2 className="text-2xl md:text-3xl font-extrabold text-white mb-3">{article.ctaBanner.title}</h2>
@@ -1009,6 +1018,7 @@ export default function CoverageArticleContent({ article, sidebarLinks }: { arti
           {article.enrollmentYear && <a href="https://www.medicare.gov/plan-compare/" className="inline-block text-white underline underline-offset-4 mt-6">Compare directly with Medicare Plan Finder</a>}
         </div>
       </section>
+      )}
     </main>
   );
 }
