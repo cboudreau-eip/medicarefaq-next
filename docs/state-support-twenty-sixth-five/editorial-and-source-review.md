@@ -25,3 +25,5 @@ Direct requests returned 200 for 43 of 49 distinct source/internal URLs. Six URL
 ## Publication gates
 
 Preservation checks; metadata/self-canonical/schema/FAQ parity; one H1; anchors and sitemap; reciprocal links from all four existing page types; preview build; desktop/mobile layout; accessible tables; CTA opens/closes. After publication, repeat live checks and require successful tracking responses before closing inventory gaps. Existing site navigation and CMS changes are preserved from current main.
+
+Prepublication results: preview production build READY; all five desktop/mobile browser checks passed (CTA dialog, logo/footer, accessible tables and no horizontal overflow). Static preservation checks passed. The full local HTTP sweep timed out during slow development-route compilation and was not marked passed; the complete rendered metadata, schema, reciprocal-link and sitemap sweep will run on the live deployment. Local tracking was absent or unauthorized and is not accepted as production tracking evidence. Latest concurrent CMS draft/image commits were merged without conflicts before publication.
