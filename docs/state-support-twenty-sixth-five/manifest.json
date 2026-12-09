@@ -1,0 +1,32 @@
+[
+  {
+    "key": "georgia-under-65",
+    "path": "/medicare-by-state/georgia/medicare-under-65/",
+    "title": "Medicare Under 65 in Georgia: Eligibility and Coverage",
+    "slug": "georgia"
+  },
+  {
+    "key": "michigan-under-65",
+    "path": "/medicare-by-state/michigan/medicare-under-65/",
+    "title": "Medicare Under 65 in Michigan: Eligibility and Coverage",
+    "slug": "michigan"
+  },
+  {
+    "key": "north-carolina-under-65",
+    "path": "/medicare-by-state/north-carolina/medicare-under-65/",
+    "title": "Medicare Under 65 in North Carolina: Eligibility and Coverage",
+    "slug": "north-carolina"
+  },
+  {
+    "key": "south-carolina-under-65",
+    "path": "/medicare-by-state/south-carolina/medicare-under-65/",
+    "title": "Medicare Under 65 in South Carolina: Eligibility and Coverage",
+    "slug": "south-carolina"
+  },
+  {
+    "key": "tennessee-under-65",
+    "path": "/medicare-by-state/tennessee/medicare-under-65/",
+    "title": "Medicare Under 65 in Tennessee: Eligibility and Coverage",
+    "slug": "tennessee"
+  }
+]

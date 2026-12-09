@@ -1,0 +1,251 @@
+{
+  "ok": false,
+  "checked": "2026-12-09T13:35:10.625Z",
+  "results": [
+    {
+      "url": "https://law.justia.com/codes/georgia/title-33/chapter-43/section-33-43-3/",
+      "status": 403,
+      "finalUrl": "https://law.justia.com/codes/georgia/title-33/chapter-43/section-33-43-3/"
+    },
+    {
+      "url": "https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf",
+      "status": 200,
+      "finalUrl": "https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/get-started-with-medicare/before-65",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/get-started-with-medicare/before-65"
+    },
+    {
+      "url": "https://gov.georgia.gov/document/signed-legislation/hb-99pdf/download",
+      "status": 200,
+      "finalUrl": "https://gov.georgia.gov/document/signed-legislation/hb-99pdf/download"
+    },
+    {
+      "url": "https://rules.sos.ga.gov/gac/120-2-8",
+      "status": 403,
+      "finalUrl": "https://rules.sos.ga.gov/gac/120-2-8"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/get-started-with-medicare/other-paths",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/get-started-with-medicare/other-paths"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/coordination/who-pays-first",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/coordination/who-pays-first"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/end-stage-renal-disease",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/end-stage-renal-disease"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy"
+    },
+    {
+      "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+      "status": 200,
+      "finalUrl": "https://www.ssa.gov/medicare/part-d-extra-help"
+    },
+    {
+      "url": "https://aging.georgia.gov/georgia-ship",
+      "status": 200,
+      "finalUrl": "https://aging.georgia.gov/georgia-ship"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/georgia/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/georgia/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/medicare-savings-programs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/medicare-savings-programs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/georgia/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/georgia/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/georgia/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/georgia/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/georgia/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/georgia/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/michigan/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/michigan/"
+    },
+    {
+      "url": "https://www.bcbsm.com/content/microsites/medicare/en/plans/supplement/",
+      "status": 200,
+      "finalUrl": "https://www.bcbsm.com/content/microsites/medicare/en/plans/supplement/"
+    },
+    {
+      "url": "https://www.michigan.gov/difs/industry/insurance/regulated-insurance-entities/authorized-medicare-supplement-companies",
+      "status": 200,
+      "finalUrl": "https://www.michigan.gov/difs/industry/insurance/regulated-insurance-entities/authorized-medicare-supplement-companies"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/michigan/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/michigan/"
+    },
+    {
+      "url": "https://www.michigan.gov/difs/consumers/insurance/health-insurance/seniors/medicare-supp",
+      "status": 200,
+      "finalUrl": "https://www.michigan.gov/difs/consumers/insurance/health-insurance/seniors/medicare-supp"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/michigan/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/michigan/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/michigan/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/michigan/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_58/GS_58-54-45.html",
+      "status": 200,
+      "finalUrl": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_58/GS_58-54-45.html"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/north-carolina/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/north-carolina/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/north-carolina/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/north-carolina/"
+    },
+    {
+      "url": "https://www.ncdoi.gov/consumers/new-medicare",
+      "status": 200,
+      "finalUrl": "https://www.ncdoi.gov/consumers/new-medicare"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/north-carolina/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/north-carolina/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/north-carolina/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/north-carolina/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.ncdoi.gov/consumers/medicare-and-seniors-health-insurance-information-program-shiip/medicare-supplement-medigap-plans",
+      "status": 200,
+      "finalUrl": "https://www.ncdoi.gov/consumers/medicare-and-seniors-health-insurance-information-program-shiip/medicare-supplement-medigap-plans"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/north-carolina/plan-g/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/north-carolina/plan-g/"
+    },
+    {
+      "url": "https://www.michigan.gov/mdhhs/adult-child-serv/adults-and-seniors/acls/state-health-insurance-assistance-program",
+      "status": 200,
+      "finalUrl": "https://www.michigan.gov/mdhhs/adult-child-serv/adults-and-seniors/acls/state-health-insurance-assistance-program"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/north-carolina/plan-n/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/north-carolina/plan-n/"
+    },
+    {
+      "url": "https://doi.sc.gov/DocumentCenter/View/14582/2026-Medicare-Supplement-Shoppers-Guide",
+      "status": 200,
+      "finalUrl": "https://doi.sc.gov/DocumentCenter/View/14582/2026-Medicare-Supplement-Shoppers-Guide"
+    },
+    {
+      "url": "https://doi.sc.gov/DocumentCenter/View/15171/Medicare-Supplement-Outline-of-Coverage---Plans-A-C-and-D-Effective-112026",
+      "status": 200,
+      "finalUrl": "https://doi.sc.gov/DocumentCenter/View/15171/Medicare-Supplement-Outline-of-Coverage---Plans-A-C-and-D-Effective-112026"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/south-carolina/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/south-carolina/"
+    },
+    {
+      "url": "https://aging.sc.gov/programs-initiatives/medicare-and-medicare-fraud",
+      "status": 200,
+      "finalUrl": "https://aging.sc.gov/programs-initiatives/medicare-and-medicare-fraud"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/south-carolina/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/south-carolina/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/south-carolina/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/south-carolina/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://law.justia.com/codes/tennessee/title-56/chapter-7/part-15/section-56-7-1503/",
+      "status": 403,
+      "finalUrl": "https://law.justia.com/codes/tennessee/title-56/chapter-7/part-15/section-56-7-1503/"
+    },
+    {
+      "url": "https://doi.sc.gov/703/South-Carolina-Health-Insurance-Pool",
+      "status": 200,
+      "finalUrl": "https://doi.sc.gov/703/South-Carolina-Health-Insurance-Pool"
+    },
+    {
+      "url": "https://www.tn.gov/news/2010/12/14/insurance-division-reminds-consumers-of-medigap-law-change.html",
+      "status": 403,
+      "finalUrl": "https://www.tn.gov/news/2010/12/14/insurance-division-reminds-consumers-of-medigap-law-change.html"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/south-carolina/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/south-carolina/"
+    },
+    {
+      "url": "https://www.tn.gov/disability-and-aging/disability-aging-programs/tn-ship.html",
+      "status": 403,
+      "finalUrl": "https://www.tn.gov/disability-and-aging/disability-aging-programs/tn-ship.html"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/tennessee/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/tennessee/"
+    },
+    {
+      "url": "https://www.tn.gov/content/tn/commerce/insurance/consumer-resources/health-insurance-information/medicare-supp-rates.html",
+      "status": 403,
+      "finalUrl": "https://www.tn.gov/content/tn/commerce/insurance/consumer-resources/health-insurance-information/medicare-supp-rates.html"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/tennessee/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/tennessee/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/tennessee/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/tennessee/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/tennessee/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/tennessee/"
+    }
+  ]
+}

@@ -451,7 +451,12 @@
     "https://www.medicarefaq.com/medicare-by-state/new-york/medicare-under-65/",
     "https://www.medicarefaq.com/medicare-by-state/florida/medicare-under-65/",
     "https://www.medicarefaq.com/medicare-by-state/pennsylvania/medicare-under-65/",
-    "https://www.medicarefaq.com/medicare-by-state/ohio/medicare-under-65/"
+    "https://www.medicarefaq.com/medicare-by-state/ohio/medicare-under-65/",
+    "https://www.medicarefaq.com/medicare-by-state/georgia/medicare-under-65/",
+    "https://www.medicarefaq.com/medicare-by-state/michigan/medicare-under-65/",
+    "https://www.medicarefaq.com/medicare-by-state/north-carolina/medicare-under-65/",
+    "https://www.medicarefaq.com/medicare-by-state/south-carolina/medicare-under-65/",
+    "https://www.medicarefaq.com/medicare-by-state/tennessee/medicare-under-65/"
   ],
   "automatic": {
     "/blog/medicare-acos-to-waive-part-b-copays-key-changes-in-2027/": {
@@ -1635,6 +1640,26 @@
       "description": "Compare Medicare coverage options before age 65. Check your doctors, prescriptions and supplement enrollment rights. This form does not apply for Medicare or disability benefits."
     },
     "/medicare-by-state/ohio/medicare-under-65/": {
+      "variant": "medicare",
+      "description": "Compare Medicare coverage options before age 65. Check your doctors, prescriptions and supplement enrollment rights. This form does not apply for Medicare or disability benefits."
+    },
+    "/medicare-by-state/georgia/medicare-under-65/": {
+      "variant": "medicare",
+      "description": "Compare Medicare coverage options before age 65. Check your doctors, prescriptions and supplement enrollment rights. This form does not apply for Medicare or disability benefits."
+    },
+    "/medicare-by-state/michigan/medicare-under-65/": {
+      "variant": "medicare",
+      "description": "Compare Medicare coverage options before age 65. Check your doctors, prescriptions and supplement enrollment rights. This form does not apply for Medicare or disability benefits."
+    },
+    "/medicare-by-state/north-carolina/medicare-under-65/": {
+      "variant": "medicare",
+      "description": "Compare Medicare coverage options before age 65. Check your doctors, prescriptions and supplement enrollment rights. This form does not apply for Medicare or disability benefits."
+    },
+    "/medicare-by-state/south-carolina/medicare-under-65/": {
+      "variant": "medicare",
+      "description": "Compare Medicare coverage options before age 65. Check your doctors, prescriptions and supplement enrollment rights. This form does not apply for Medicare or disability benefits."
+    },
+    "/medicare-by-state/tennessee/medicare-under-65/": {
       "variant": "medicare",
       "description": "Compare Medicare coverage options before age 65. Check your doctors, prescriptions and supplement enrollment rights. This form does not apply for Medicare or disability benefits."
     }
