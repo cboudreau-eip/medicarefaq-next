@@ -1,0 +1,232 @@
+{
+  "checked": "2026-12-09T13:57:23.089Z",
+  "base": "https://www.medicarefaq.com",
+  "ok": true,
+  "results": [
+    {
+      "key": "georgia-under-65",
+      "url": "https://www.medicarefaq.com/medicare-by-state/georgia/medicare-under-65/",
+      "words": 1368,
+      "ctaFraction": 0.155,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "costHelpBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "michigan-under-65",
+      "url": "https://www.medicarefaq.com/medicare-by-state/michigan/medicare-under-65/",
+      "words": 1391,
+      "ctaFraction": 0.157,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "costHelpBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "north-carolina-under-65",
+      "url": "https://www.medicarefaq.com/medicare-by-state/north-carolina/medicare-under-65/",
+      "words": 1407,
+      "ctaFraction": 0.148,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "costHelpBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "south-carolina-under-65",
+      "url": "https://www.medicarefaq.com/medicare-by-state/south-carolina/medicare-under-65/",
+      "words": 1406,
+      "ctaFraction": 0.161,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "costHelpBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "tennessee-under-65",
+      "url": "https://www.medicarefaq.com/medicare-by-state/tennessee/medicare-under-65/",
+      "words": 1372,
+      "ctaFraction": 0.16,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "costHelpBacklink": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/medicare-supplement-plans/georgia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/georgia/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/georgia/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/georgia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/michigan/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/michigan/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/michigan/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/michigan/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/north-carolina/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/north-carolina/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/north-carolina/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/north-carolina/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/north-carolina/plan-g/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/north-carolina/plan-n/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/south-carolina/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/south-carolina/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/south-carolina/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/south-carolina/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/tennessee/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/tennessee/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/tennessee/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/tennessee/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}
