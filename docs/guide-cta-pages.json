@@ -461,7 +461,8 @@
     "https://www.medicarefaq.com/medicare-by-state/new-jersey/medicare-under-65/",
     "https://www.medicarefaq.com/medicare-by-state/massachusetts/medicare-under-65/",
     "https://www.medicarefaq.com/medicare-by-state/minnesota/medicare-under-65/",
-    "https://www.medicarefaq.com/medicare-by-state/wisconsin/medicare-under-65/"
+    "https://www.medicarefaq.com/medicare-by-state/wisconsin/medicare-under-65/",
+    "https://www.medicarefaq.com/blog/10-ways-to-avoid-irmaa-surcharges-when-selling-your-home/"
   ],
   "automatic": {
     "/blog/medicare-acos-to-waive-part-b-copays-key-changes-in-2027/": {
@@ -1687,6 +1688,10 @@
     "/medicare-by-state/wisconsin/medicare-under-65/": {
       "variant": "medicare",
       "description": "Compare Medicare coverage options before age 65. Check your doctors, prescriptions and supplement enrollment rights. This form does not apply for Medicare or disability benefits."
+    },
+    "/blog/10-ways-to-avoid-irmaa-surcharges-when-selling-your-home/": {
+      "variant": "medicare",
+      "description": "Exploring Medicare coverage options? Enter your ZIP code to compare plans in your area."
     }
   }
 }
