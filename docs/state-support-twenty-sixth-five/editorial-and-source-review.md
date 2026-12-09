@@ -20,7 +20,7 @@ Use eligibility-qualified coverage comparisons; separate national eligibility fr
 
 ## Source access
 
-Direct requests returned 200 for 43 of 49 distinct source/internal URLs. Six URLs returned 403: Georgia and Tennessee Justia statute reproductions, Georgia rules, Tennessee 2010 explanation, Tennessee rate resources and Tennessee SHIP. All were readable through the web research tool. Chrome recheck results are saved separately. Raw failures remain visible; access restrictions are not relabeled successful HTTP checks. No challenge bypass was attempted.
+Direct requests returned 200 for 43 of 49 distinct source/internal URLs. Six URLs returned 403: Georgia and Tennessee Justia statute reproductions, Georgia rules, Tennessee 2010 explanation, Tennessee rate resources and Tennessee SHIP. All were readable through the web research tool. Chrome subsequently returned 200 for Georgia rules, Tennessee SHIP and Tennessee rate resources. The two Justia pages remained 403 challenge pages; the Tennessee historical announcement encountered a connection reset. All three remaining sources were readable in the web research tool. Chrome recheck results are saved separately. Raw failures remain visible; access restrictions are not relabeled successful HTTP checks. No challenge bypass was attempted.
 
 ## Publication gates
 
