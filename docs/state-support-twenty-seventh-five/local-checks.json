@@ -1,0 +1,232 @@
+{
+  "checked": "2026-12-09T16:25:54.866Z",
+  "base": "http://localhost:3027",
+  "ok": true,
+  "results": [
+    {
+      "key": "connecticut-under-65",
+      "url": "http://localhost:3027/medicare-by-state/connecticut/medicare-under-65/",
+      "words": 1452,
+      "ctaFraction": 0.145,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "costHelpBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "new-jersey-under-65",
+      "url": "http://localhost:3027/medicare-by-state/new-jersey/medicare-under-65/",
+      "words": 1500,
+      "ctaFraction": 0.149,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "costHelpBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "massachusetts-under-65",
+      "url": "http://localhost:3027/medicare-by-state/massachusetts/medicare-under-65/",
+      "words": 1492,
+      "ctaFraction": 0.145,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "costHelpBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "minnesota-under-65",
+      "url": "http://localhost:3027/medicare-by-state/minnesota/medicare-under-65/",
+      "words": 1515,
+      "ctaFraction": 0.141,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "costHelpBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "wisconsin-under-65",
+      "url": "http://localhost:3027/medicare-by-state/wisconsin/medicare-under-65/",
+      "words": 1476,
+      "ctaFraction": 0.142,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "costHelpBacklink": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/medicare-supplement-plans/connecticut/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/connecticut/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/connecticut/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/connecticut/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/new-jersey/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-jersey/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-jersey/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/new-jersey/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/massachusetts/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/massachusetts/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/massachusetts/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/massachusetts/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/minnesota/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/minnesota/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/minnesota/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/minnesota/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/minnesota/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/minnesota/plan-n/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/wisconsin/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/wisconsin/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/wisconsin/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/wisconsin/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}
