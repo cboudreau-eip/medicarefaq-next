@@ -1,0 +1,261 @@
+{
+  "ok": false,
+  "checked": "2026-12-09T21:11:18.579Z",
+  "results": [
+    {
+      "url": "https://law.justia.com/codes/indiana/title-27/article-8/chapter-13/section-27-8-13-9-2/",
+      "status": 403,
+      "finalUrl": "https://law.justia.com/codes/indiana/title-27/article-8/chapter-13/section-27-8-13-9-2/"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/get-started-with-medicare/before-65",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/get-started-with-medicare/before-65"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/end-stage-renal-disease",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/end-stage-renal-disease"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/get-started-with-medicare/other-paths",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/get-started-with-medicare/other-paths"
+    },
+    {
+      "url": "https://www.in.gov/ship/files/AskSHIP-11-24.pdf",
+      "status": 200,
+      "finalUrl": "https://www.in.gov/ship/files/AskSHIP-11-24.pdf"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/coordination/who-pays-first",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/coordination/who-pays-first"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy"
+    },
+    {
+      "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+      "status": 200,
+      "finalUrl": "https://www.ssa.gov/medicare/part-d-extra-help"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/indiana/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/indiana/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/indiana/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/indiana/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/indiana/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/indiana/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/medicare-savings-programs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/medicare-savings-programs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/indiana/changing-medicare-coverage/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/indiana/changing-medicare-coverage/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/indiana/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/indiana/"
+    },
+    {
+      "url": "https://www.legislature.maine.gov/statutes/24-A/title24-Asec5010-A.html",
+      "status": 200,
+      "finalUrl": "https://www.legislature.maine.gov/statutes/24-A/title24-Asec5010-A.html"
+    },
+    {
+      "url": "https://www.maine.gov/pfr/insurance/consumers/medicare-supplement-insurance/benefits-rates",
+      "status": 403,
+      "finalUrl": "https://www.maine.gov/pfr/insurance/consumers/medicare-supplement-insurance/benefits-rates"
+    },
+    {
+      "url": "https://www.maine.gov/pfr/insurance/consumers/medicare-supplement-insurance/for-people-with-disabilities",
+      "status": 403,
+      "finalUrl": "https://www.maine.gov/pfr/insurance/consumers/medicare-supplement-insurance/for-people-with-disabilities"
+    },
+    {
+      "url": "https://www.maine.gov/pfr/insurance/sites/maine.gov.pfr.insurance/files/inline-files/consumer-guide-medicare-supplement.pdf",
+      "status": 403,
+      "finalUrl": "https://www.maine.gov/pfr/insurance/sites/maine.gov.pfr.insurance/files/inline-files/consumer-guide-medicare-supplement.pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/maine/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/maine/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/maine/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/maine/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/maine/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/maine/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.maine.gov/dhhs/oads/get-support/older-adults-disabilities/older-adult-services/ship-medicare-assistance",
+      "status": 403,
+      "finalUrl": "https://www.maine.gov/dhhs/oads/get-support/older-adults-disabilities/older-adult-services/ship-medicare-assistance"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/maine/changing-medicare-coverage/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/maine/changing-medicare-coverage/"
+    },
+    {
+      "url": "https://www.in.gov/ship/",
+      "status": 200,
+      "finalUrl": "https://www.in.gov/ship/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/maine/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/maine/"
+    },
+    {
+      "url": "https://s1.sos.mo.gov/cmsimages/adrules/csr/current/20csr/20c400-3a.pdf",
+      "status": 200,
+      "finalUrl": "https://s1.sos.mo.gov/cmsimages/adrules/csr/current/20csr/20c400-3a.pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/missouri/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/missouri/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/missouri/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/missouri/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/missouri/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/missouri/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://insurance.mo.gov/medigap-insurance/medigap-rate-shopper-tool",
+      "status": 200,
+      "finalUrl": "https://insurance.mo.gov/medigap-insurance/medigap-rate-shopper-tool"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/missouri/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/missouri/"
+    },
+    {
+      "url": "https://insurance.mo.gov/sites/insurance/files/2026-04/2025-medigap-shopping-guide_AOD.pdf",
+      "status": 200,
+      "finalUrl": "https://insurance.mo.gov/sites/insurance/files/2026-04/2025-medigap-shopping-guide_AOD.pdf"
+    },
+    {
+      "url": "https://www.missouriship.org/",
+      "status": 200,
+      "finalUrl": "https://www.missouriship.org/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/missouri/changing-medicare-coverage/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/missouri/changing-medicare-coverage/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/oregon/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/oregon/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/oregon/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/oregon/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/oregon/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/oregon/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/oregon/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/oregon/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/blog/oregon-birthday-rule/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/blog/oregon-birthday-rule/"
+    },
+    {
+      "url": "https://www.law.cornell.edu/regulations/louisiana/La-Admin-Code-tit-37-SS-XIII-530",
+      "status": 200,
+      "finalUrl": "https://www.law.cornell.edu/regulations/louisiana/La-Admin-Code-tit-37-SS-XIII-530"
+    },
+    {
+      "url": "https://shiba.oregon.gov/get-help/Pages/medigap.aspx",
+      "status": 200,
+      "finalUrl": "https://shiba.oregon.gov/get-help/Pages/medigap.aspx"
+    },
+    {
+      "url": "https://shiba.oregon.gov/Pages/index.aspx",
+      "status": 200,
+      "finalUrl": "https://shiba.oregon.gov/Pages/index.aspx"
+    },
+    {
+      "url": "https://www.ldi.la.gov/SHIIP/",
+      "status": 403,
+      "finalUrl": "https://www.ldi.la.gov/SHIIP/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/louisiana/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/louisiana/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/louisiana/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/louisiana/"
+    },
+    {
+      "url": "https://www.ldi.la.gov/docs/default-source/documents/shiip/ma-plans-vs-medigap.pdf",
+      "status": 200,
+      "finalUrl": "https://www.ldi.la.gov/docs/default-source/documents/shiip/ma-plans-vs-medigap.pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/louisiana/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/louisiana/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/blog/louisiana-birthday-rule/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/blog/louisiana-birthday-rule/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/louisiana/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/louisiana/"
+    },
+    {
+      "url": "https://legis.la.gov/legis/LawPrint.aspx?d=1296623",
+      "status": 200,
+      "finalUrl": "https://legis.la.gov/legis/LawPrint.aspx?d=1296623"
+    },
+    {
+      "url": "https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=3777",
+      "status": 200,
+      "finalUrl": "https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=3777"
+    }
+  ]
+}

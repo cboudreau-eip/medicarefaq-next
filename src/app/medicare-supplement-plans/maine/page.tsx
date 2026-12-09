@@ -57,6 +57,7 @@ export default function MainePage() {
     <p className="container my-6">Considering a replacement policy? Read our <a className="text-[#0066cc] underline" href="/medicare-by-state/maine/changing-medicare-coverage/">Maine Medicare coverage switching guide</a> before changing coverage.</p>
     <p className="container my-6">Medigap does not include prescription drug coverage. Compare <a className="text-[#0066cc] underline" href="/medicare-part-d/maine/">Maine Part D plans and carriers</a> separately using your prescriptions and pharmacies.</p>
     <p className="container my-6">Need assistance with premiums or medical bills? Read <a className="text-[#0066cc] underline" href="/medicare-by-state/maine/help-paying-medicare-costs/">help paying Medicare costs in Maine</a> for state programs and application steps.</p>
+    <p className="container my-6">Starting Medicare before 65? Read our <a className="text-[#0066cc] underline" href="/medicare-by-state/maine/medicare-under-65/">Maine Medicare under 65 guide</a> for disability enrollment and coverage comparisons.</p>
     <StateHubBacklink slug="maine" name="Maine" />
     </SiteLayout>
   );

@@ -1,0 +1,32 @@
+[
+  {
+    "key": "indiana-under-65",
+    "path": "/medicare-by-state/indiana/medicare-under-65/",
+    "title": "Medicare Under 65 in Indiana: Eligibility and Coverage",
+    "slug": "indiana"
+  },
+  {
+    "key": "maine-under-65",
+    "path": "/medicare-by-state/maine/medicare-under-65/",
+    "title": "Medicare Under 65 in Maine: Eligibility and Coverage",
+    "slug": "maine"
+  },
+  {
+    "key": "missouri-under-65",
+    "path": "/medicare-by-state/missouri/medicare-under-65/",
+    "title": "Medicare Under 65 in Missouri: Eligibility and Coverage",
+    "slug": "missouri"
+  },
+  {
+    "key": "oregon-under-65",
+    "path": "/medicare-by-state/oregon/medicare-under-65/",
+    "title": "Medicare Under 65 in Oregon: Eligibility and Coverage",
+    "slug": "oregon"
+  },
+  {
+    "key": "louisiana-under-65",
+    "path": "/medicare-by-state/louisiana/medicare-under-65/",
+    "title": "Medicare Under 65 in Louisiana: Eligibility and Coverage",
+    "slug": "louisiana"
+  }
+]
