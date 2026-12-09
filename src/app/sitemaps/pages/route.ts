@@ -5,6 +5,11 @@ import { FAQ_CATEGORIES } from "@/lib/faq-categories";
 const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://www.medicarefaq.com";
 
 const pages = [
+    { url: `${BASE_URL}/medicare-by-state/connecticut/medicare-under-65/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-09" },
+    { url: `${BASE_URL}/medicare-by-state/new-jersey/medicare-under-65/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-09" },
+    { url: `${BASE_URL}/medicare-by-state/massachusetts/medicare-under-65/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-09" },
+    { url: `${BASE_URL}/medicare-by-state/minnesota/medicare-under-65/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-09" },
+    { url: `${BASE_URL}/medicare-by-state/wisconsin/medicare-under-65/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-09" },
     { url: `${BASE_URL}/medicare-by-state/georgia/medicare-under-65/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-09" },
     { url: `${BASE_URL}/medicare-by-state/michigan/medicare-under-65/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-09" },
     { url: `${BASE_URL}/medicare-by-state/north-carolina/medicare-under-65/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-09" },

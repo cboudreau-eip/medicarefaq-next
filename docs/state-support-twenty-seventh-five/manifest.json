@@ -1,0 +1,32 @@
+[
+  {
+    "key": "connecticut-under-65",
+    "path": "/medicare-by-state/connecticut/medicare-under-65/",
+    "title": "Medicare Under 65 in Connecticut: Eligibility and Coverage",
+    "slug": "connecticut"
+  },
+  {
+    "key": "new-jersey-under-65",
+    "path": "/medicare-by-state/new-jersey/medicare-under-65/",
+    "title": "Medicare Under 65 in New Jersey: Eligibility and Coverage",
+    "slug": "new-jersey"
+  },
+  {
+    "key": "massachusetts-under-65",
+    "path": "/medicare-by-state/massachusetts/medicare-under-65/",
+    "title": "Medicare Under 65 in Massachusetts: Eligibility and Coverage",
+    "slug": "massachusetts"
+  },
+  {
+    "key": "minnesota-under-65",
+    "path": "/medicare-by-state/minnesota/medicare-under-65/",
+    "title": "Medicare Under 65 in Minnesota: Eligibility and Coverage",
+    "slug": "minnesota"
+  },
+  {
+    "key": "wisconsin-under-65",
+    "path": "/medicare-by-state/wisconsin/medicare-under-65/",
+    "title": "Medicare Under 65 in Wisconsin: Eligibility and Coverage",
+    "slug": "wisconsin"
+  }
+]

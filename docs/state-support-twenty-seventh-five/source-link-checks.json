@@ -1,0 +1,256 @@
+{
+  "ok": true,
+  "checked": "2026-12-09T16:21:15.538Z",
+  "results": [
+    {
+      "url": "https://www.medicare.gov/basics/get-started-with-medicare/before-65",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/get-started-with-medicare/before-65"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/get-started-with-medicare/other-paths",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/get-started-with-medicare/other-paths"
+    },
+    {
+      "url": "https://portal.ct.gov/ads/-/media/ads-beta/choices/ct-medigap-supplement-guide.pdf",
+      "status": 200,
+      "finalUrl": "https://portal.ct.gov/ads/-/media/ads-beta/choices/ct-medigap-supplement-guide.pdf"
+    },
+    {
+      "url": "https://portal.ct.gov/ads/-/media/ads-beta/choices/choices-medigap-rate-and-benefit-chartenglish.pdf",
+      "status": 200,
+      "finalUrl": "https://portal.ct.gov/ads/-/media/ads-beta/choices/choices-medigap-rate-and-benefit-chartenglish.pdf"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/coordination/who-pays-first",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/coordination/who-pays-first"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/end-stage-renal-disease",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/end-stage-renal-disease"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy"
+    },
+    {
+      "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+      "status": 200,
+      "finalUrl": "https://www.ssa.gov/medicare/part-d-extra-help"
+    },
+    {
+      "url": "https://portal.ct.gov/cid/consumer-resource-library/find-an-insurance-company",
+      "status": 200,
+      "finalUrl": "https://portal.ct.gov/cid/consumer-resource-library/find-an-insurance-company"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/connecticut/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/connecticut/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/connecticut/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/connecticut/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/medicare-savings-programs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/medicare-savings-programs/"
+    },
+    {
+      "url": "https://portal.ct.gov/ads/programs-and-services/choices",
+      "status": 200,
+      "finalUrl": "https://portal.ct.gov/ads/programs-and-services/choices"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/connecticut/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/connecticut/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/connecticut/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/connecticut/"
+    },
+    {
+      "url": "https://nj.gov/dobi/division_insurance/medsuppunder50/intro.html",
+      "status": 200,
+      "finalUrl": "https://nj.gov/dobi/division_insurance/medsuppunder50/intro.html"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/new-jersey/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/new-jersey/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-jersey/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/new-jersey/"
+    },
+    {
+      "url": "https://www.nj.gov/humanservices/doas/documents/2026%20Medicare%20Supplement%20Coverage%20Sold%20In%20New%20Jersey%20Under%2050%20Plan%20Information%201.8.26.pdf",
+      "status": 200,
+      "finalUrl": "https://www.nj.gov/humanservices/doas/documents/2026%20Medicare%20Supplement%20Coverage%20Sold%20In%20New%20Jersey%20Under%2050%20Plan%20Information%201.8.26.pdf"
+    },
+    {
+      "url": "https://www.nj.gov/humanservices/doas/services/q-z/ship/",
+      "status": 200,
+      "finalUrl": "https://www.nj.gov/humanservices/doas/services/q-z/ship/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/new-jersey/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/new-jersey/"
+    },
+    {
+      "url": "https://www.law.cornell.edu/regulations/massachusetts/211-CMR-71-03",
+      "status": 200,
+      "finalUrl": "https://www.law.cornell.edu/regulations/massachusetts/211-CMR-71-03"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-jersey/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/new-jersey/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits/massachusetts",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits/massachusetts"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/massachusetts/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/massachusetts/"
+    },
+    {
+      "url": "https://www.mass.gov/shine-program",
+      "status": 200,
+      "finalUrl": "https://www.mass.gov/shine-program"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/massachusetts/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/massachusetts/"
+    },
+    {
+      "url": "https://www.mass.gov/doc/20262027-medicare-supplement-product-listing/download",
+      "status": 200,
+      "finalUrl": "https://www.mass.gov/doc/20262027-medicare-supplement-product-listing/download"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/massachusetts/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/massachusetts/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/massachusetts/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/massachusetts/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.revisor.mn.gov/statutes/cite/62A.31",
+      "status": 200,
+      "finalUrl": "https://www.revisor.mn.gov/statutes/cite/62A.31"
+    },
+    {
+      "url": "https://www.healthnewengland.org/medicare/Health-Education/How-To-Enroll-Medicare-Supplement",
+      "status": 200,
+      "finalUrl": "https://www.healthnewengland.org/medicare/enroll-medicare-supplement"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/minnesota/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/minnesota/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/minnesota/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/minnesota/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/minnesota/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/minnesota/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/minnesota/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/minnesota/"
+    },
+    {
+      "url": "https://mn.gov/commerce-stat/insurance/industry/bulletins/2026/administrative_bulletin_2026-3.pdf",
+      "status": 200,
+      "finalUrl": "https://mn.gov/commerce-stat/insurance/industry/bulletins/2026/administrative_bulletin_2026-3.pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/minnesota/changing-medicare-coverage/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/minnesota/changing-medicare-coverage/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/minnesota/plan-n/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/minnesota/plan-n/"
+    },
+    {
+      "url": "https://mn.gov/board-on-aging/direct-services/aging-pathways/",
+      "status": 200,
+      "finalUrl": "http://validate.perfdrive.com/d5bd5333eafe8b0ccd6023ba818d1aa6/?ssa=d62d0652-7829-4e4d-bf24-85943a1a88ca&ssb=88730238647&ssc=https%3A%2F%2Fmn.gov%2Fboard-on-aging%2Fdirect-services%2Faging-pathways%2F&ssi=e9951d3f-bf56-4f0e-8612-f4503314fcea&ssk=support@shieldsquare.com&ssm=37986894094221607107152696387780&ssn=3755f2840c6ea9a05ffc7d90a9753b0c95f0c666ec75-ee27-4e1b-a99f4d&sso=73e531ab-8a10c483104a4a1db9b1049fc1a346fc0b6ffb6ce7cca13c&ssp=07089967741796845499179680099341938&ssq=70999503327364473049533273588619588302884&ssr=MTcyLjEwOS4xNzIuMjUw&sst=node&ssu=&ssv=&ssw=&ssx=W10="
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits/minnesota",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits/minnesota"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits/wisconsin",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits/wisconsin"
+    },
+    {
+      "url": "https://oci.wi.gov/Documents/Consumers/PI-002.pdf",
+      "status": 200,
+      "finalUrl": "https://oci.wi.gov/Documents/Consumers/PI-002.pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/wisconsin/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/wisconsin/"
+    },
+    {
+      "url": "https://boaltc.wi.gov/Pages/Medigap-Eligibility-.aspx",
+      "status": 200,
+      "finalUrl": "https://boaltc.wi.gov/Pages/Medigap-Eligibility-.aspx"
+    },
+    {
+      "url": "https://boaltc.wi.gov/Pages/Medigap/MedicareSupplements.aspx",
+      "status": 200,
+      "finalUrl": "https://boaltc.wi.gov/Pages/Medigap/MedicareSupplements.aspx"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/wisconsin/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/wisconsin/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/wisconsin/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/wisconsin/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/wisconsin/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/wisconsin/"
+    },
+    {
+      "url": "https://oci.wi.gov/Pages/Consumers/PI-010.aspx",
+      "status": 200,
+      "finalUrl": "https://public.oci.wi.gov/medsupp/public/"
+    }
+  ]
+}

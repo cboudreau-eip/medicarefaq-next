@@ -3,6 +3,11 @@
   "slug": "massachusetts",
   "related": [
     {
+      "title": "Medicare Under 65 in Massachusetts: Eligibility and Coverage",
+      "description": "Compare Medicare before 65 in Massachusetts, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
+      "href": "/medicare-by-state/massachusetts/medicare-under-65/"
+    },
+    {
       "title": "Medicare Part D Plans in Massachusetts: Compare 2027 Coverage",
       "description": "Compare 2027 Massachusetts Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
       "href": "/medicare-part-d/massachusetts/"
@@ -134,6 +139,10 @@
       "level": 2,
       "text": "Massachusetts Medigap rights and differences",
       "id": "state-protections"
+    },
+    {
+      "type": "paragraph",
+      "content": "Starting Medicare before 65? Read [Medicare Under 65 in Massachusetts: Eligibility and Coverage](/medicare-by-state/massachusetts/medicare-under-65/) for disability-related supplement access, application timing and coverage comparisons."
     },
     {
       "type": "table",

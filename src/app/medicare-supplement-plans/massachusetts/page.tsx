@@ -58,6 +58,7 @@ export default function MassachusettsPage() {
       <PageContent />
     <p className="container my-6">Need assistance with premiums or medical bills? Read <a className="text-[#0066cc] underline" href="/medicare-by-state/massachusetts/help-paying-medicare-costs/">help paying Medicare costs in Massachusetts</a> for state programs and application steps.</p>
     <p className="container my-6">Medigap does not include prescription drug coverage. Compare <a className="text-[#0066cc] underline" href="/medicare-part-d/massachusetts/">Massachusetts Part D plans and carriers</a> separately using your prescriptions and pharmacies.</p>
+    <p className="container my-6">Starting Medicare before 65? Read our <a className="text-[#0066cc] underline" href="/medicare-by-state/massachusetts/medicare-under-65/">Massachusetts Medicare under 65 guide</a> for disability enrollment and coverage comparisons.</p>
     <StateHubBacklink slug="massachusetts" name="Massachusetts" />
     </SiteLayout>
   );
