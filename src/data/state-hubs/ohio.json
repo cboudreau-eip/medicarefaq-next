@@ -5,8 +5,8 @@
   "dek": "Compare coverage and carriers, check access across Ohio counties, and understand enrollment timing and cost assistance.",
   "ship": "Ohio OSHIIP",
   "phone": "1-800-686-1578",
-  "shipUrl": "https://insurance.ohio.gov/consumers/medicare/01-oshiip",
-  "helpUrl": "https://medicaid.ohio.gov/families-and-individuals/citizen-programs-and-initiatives/mpap",
+  "shipUrl": "https://www.cms.gov/about-cms/contact/directory/ohio-senior-health-insurance-information-program-oshiip/1562171",
+  "helpUrl": "https://dam.assets.ohio.gov/image/upload/medicaid.ohio.gov/Resources/Publications/Materials/English/MedicarePremiumAssistanceProgram.pdf",
   "title": "Medicare in Ohio: Coverage Options, Plans and Local Help",
   "reviewed": "2026-12-03",
   "sections": [
@@ -177,34 +177,34 @@
     },
     {
       "type": "paragraph",
-      "content": "Ohio’s Medicare 101 resource lists licensed Medigap companies and offers personalized comparisons through OSHIIP. These examples identify whom to ask for quotes; a license listing does not establish today’s plan letters, price or acceptance for an individual."
+      "content": "Use [Medicare’s Medigap policy search](https://www.medicare.gov/medigap-supplemental-insurance-plans/) with your Ohio ZIP code to check companies and policies in your area. OSHIIP can help you compare options. Treat the carrier examples below as starting points for questions; confirm the legal issuer, available plan letters, current price and acceptance for your situation."
     },
     {
       "type": "table",
       "headers": [
         "Carrier example",
-        "Verified comparison point",
+        "Availability check",
         "Questions before choosing",
         "Source"
       ],
       "rows": [
         [
           "Community Insurance (Anthem)",
-          "Listed by Ohio as a licensed Medigap insurer.",
+          "Confirm this issuer and its available policies for your ZIP code using Medicare’s Medigap policy search.",
           "Ask for the exact legal issuer, plan letter, policy form and current rate.",
-          "[Ohio company list](https://insurance.ohio.gov/consumers/medicare/medicare-101)"
+          "[Medicare Medigap company search](https://www.medicare.gov/medigap-supplemental-insurance-plans/)"
         ],
         [
           "AultCare Insurance",
-          "Listed by Ohio as a licensed Medigap insurer.",
+          "Confirm this issuer and its available policies for your ZIP code using Medicare’s Medigap policy search.",
           "Confirm availability at your address and compare any policy restrictions alongside premiums.",
-          "[Ohio company list](https://insurance.ohio.gov/consumers/medicare/medicare-101)"
+          "[Medicare Medigap company search](https://www.medicare.gov/medigap-supplemental-insurance-plans/)"
         ],
         [
           "AARP/UnitedHealthcare",
-          "Listed by Ohio as a licensed Medigap insurer.",
+          "Confirm this issuer and its available policies for your ZIP code using Medicare’s Medigap policy search.",
           "Check association eligibility, discounts and renewal pricing on the same plan letter.",
-          "[Ohio company list](https://insurance.ohio.gov/consumers/medicare/medicare-101)"
+          "[Medicare Medigap company search](https://www.medicare.gov/medigap-supplemental-insurance-plans/)"
         ]
       ]
     },
@@ -318,7 +318,7 @@
     },
     {
       "type": "paragraph",
-      "content": "[State assistance and application information](https://medicaid.ohio.gov/families-and-individuals/citizen-programs-and-initiatives/mpap). [Social Security’s Extra Help program](https://www.ssa.gov/medicare/part-d-extra-help) is a separate source of Part D assistance. You can apply throughout the year; an agency must determine eligibility."
+      "content": "[Ohio premium-assistance information and application instructions (PDF)](https://dam.assets.ohio.gov/image/upload/medicaid.ohio.gov/Resources/Publications/Materials/English/MedicarePremiumAssistanceProgram.pdf). [Social Security’s Extra Help program](https://www.ssa.gov/medicare/part-d-extra-help) is a separate source of Part D assistance. You can apply throughout the year; an agency must determine eligibility."
     },
     {
       "type": "heading",
@@ -347,7 +347,7 @@
     },
     {
       "type": "paragraph",
-      "content": "[Ohio OSHIIP](https://insurance.ohio.gov/consumers/medicare/01-oshiip) provides Medicare counseling. Call **1-800-686-1578**. Bring your Medicare start dates, coverage notices, medication list, provider list and any proposed policy documents. This public counseling resource is separate from MedicareFAQ’s optional plan-comparison form."
+      "content": "[Ohio OSHIIP](https://www.cms.gov/about-cms/contact/directory/ohio-senior-health-insurance-information-program-oshiip/1562171) provides Medicare counseling. Call **1-800-686-1578**. Bring your Medicare start dates, coverage notices, medication list, provider list and any proposed policy documents. This public counseling resource is separate from MedicareFAQ’s optional plan-comparison form."
     },
     {
       "type": "heading",
@@ -389,8 +389,8 @@
       "type": "list",
       "items": [
         "[Ohio rules and guidance](https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf)",
-        "[Ohio OSHIIP](https://insurance.ohio.gov/consumers/medicare/01-oshiip)",
-        "[State financial assistance](https://medicaid.ohio.gov/families-and-individuals/citizen-programs-and-initiatives/mpap)",
+        "[Ohio OSHIIP](https://www.cms.gov/about-cms/contact/directory/ohio-senior-health-insurance-information-program-oshiip/1562171)",
+        "[Ohio premium-assistance information (PDF)](https://dam.assets.ohio.gov/image/upload/medicaid.ohio.gov/Resources/Publications/Materials/English/MedicarePremiumAssistanceProgram.pdf)",
         "[Medicare coverage comparison](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)",
         "[Medigap benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)",
         "[Enrollment periods](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan)",
