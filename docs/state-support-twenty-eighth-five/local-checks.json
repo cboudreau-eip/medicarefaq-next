@@ -1,0 +1,244 @@
+{
+  "checked": "2026-12-09T21:16:59.770Z",
+  "base": "http://localhost:3028",
+  "ok": true,
+  "results": [
+    {
+      "key": "indiana-under-65",
+      "url": "http://localhost:3028/medicare-by-state/indiana/medicare-under-65/",
+      "words": 1424,
+      "ctaFraction": 0.152,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "costHelpBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "maine-under-65",
+      "url": "http://localhost:3028/medicare-by-state/maine/medicare-under-65/",
+      "words": 1463,
+      "ctaFraction": 0.148,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "costHelpBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "missouri-under-65",
+      "url": "http://localhost:3028/medicare-by-state/missouri/medicare-under-65/",
+      "words": 1442,
+      "ctaFraction": 0.15,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "costHelpBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "oregon-under-65",
+      "url": "http://localhost:3028/medicare-by-state/oregon/medicare-under-65/",
+      "words": 1446,
+      "ctaFraction": 0.148,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "costHelpBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "louisiana-under-65",
+      "url": "http://localhost:3028/medicare-by-state/louisiana/medicare-under-65/",
+      "words": 1446,
+      "ctaFraction": 0.151,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "costHelpBacklink": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/medicare-supplement-plans/indiana/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/indiana/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/indiana/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/indiana/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/indiana/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/maine/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/maine/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/maine/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/maine/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/maine/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/missouri/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/missouri/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/missouri/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/missouri/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/missouri/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/oregon/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/oregon/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/oregon/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/oregon/",
+      "status": 200
+    },
+    {
+      "path": "/blog/oregon-birthday-rule/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/louisiana/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/louisiana/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/louisiana/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/louisiana/",
+      "status": 200
+    },
+    {
+      "path": "/blog/louisiana-birthday-rule/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}
