@@ -14,7 +14,7 @@ All five guides distinguish federal eligibility, state supplement access/rating 
 
 ## Source and test notes
 
-Initial source-link results are retained. The November Delaware directory URL returned 404 even though indexed content remained readable; the DMAB page links a current December replacement. Kentucky's statute was readable through web research but one direct request failed; a retry is required and recorded separately. Vermont statute and DFR guidance were directly retrieved when the web reader could not open them. No access challenge was bypassed.
+Initial source-link results are retained. The November Delaware directory URL returned 404 even though indexed content remained readable; the DMAB page links a December replacement. Downloaded and extracted that December PDF, confirmed the three named issuers, and updated the citation and edition. Final source check: 51 of 52 distinct URLs returned 200. Kentucky's official statute was readable in full through web research but direct Node requests failed twice; this transport limitation is recorded, not reported as a successful direct request. Vermont statute and DFR guidance were directly retrieved when the web reader could not open them. No access challenge was bypassed.
 
 The first full local HTTP check timed out while the development server compiled the first route. This is retained as a test limitation, not treated as a pass. Subsequent local checks, preview build and production verification must pass before completion. Existing content preservation checks passed for hubs, Supplement pages, Part D and cost-help pages; edits to those pages are reciprocal links only. Legacy duplicate brand suffixes on broad Supplement titles remain a separate existing cleanup item.
 

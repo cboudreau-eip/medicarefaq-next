@@ -1,0 +1,240 @@
+{
+  "checked": "2026-12-10T14:24:27.355Z",
+  "base": "http://localhost:3029",
+  "ok": true,
+  "results": [
+    {
+      "key": "kansas-under-65",
+      "url": "http://localhost:3029/medicare-by-state/kansas/medicare-under-65/",
+      "words": 1495,
+      "ctaFraction": 0.146,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "costHelpBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "kentucky-under-65",
+      "url": "http://localhost:3029/medicare-by-state/kentucky/medicare-under-65/",
+      "words": 1494,
+      "ctaFraction": 0.144,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "costHelpBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "delaware-under-65",
+      "url": "http://localhost:3029/medicare-by-state/delaware/medicare-under-65/",
+      "words": 1501,
+      "ctaFraction": 0.147,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "costHelpBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "vermont-under-65",
+      "url": "http://localhost:3029/medicare-by-state/vermont/medicare-under-65/",
+      "words": 1552,
+      "ctaFraction": 0.139,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "costHelpBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "rhode-island-under-65",
+      "url": "http://localhost:3029/medicare-by-state/rhode-island/medicare-under-65/",
+      "words": 1556,
+      "ctaFraction": 0.143,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "costHelpBacklink": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/medicare-supplement-plans/kansas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/kansas/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/kansas/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/kansas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/kentucky/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/kentucky/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/kentucky/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/kentucky/",
+      "status": 200
+    },
+    {
+      "path": "/blog/kentucky-birthday-rule/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/delaware/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/delaware/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/delaware/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/delaware/",
+      "status": 200
+    },
+    {
+      "path": "/blog/delaware-birthday-rule/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/vermont/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/vermont/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/vermont/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/vermont/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/vermont/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/rhode-island/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/rhode-island/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/rhode-island/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/rhode-island/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/rhode-island/changing-medicare-coverage/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}
