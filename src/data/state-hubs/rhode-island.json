@@ -9,6 +9,11 @@
   "helpUrl": "https://eohhs.ri.gov/Consumer/ProgramsServices/MedicarePremiumPaymentProgram.aspx?language=en",
   "related": [
     {
+      "title": "Medicare Under 65 in Rhode Island: Eligibility and Coverage",
+      "description": "Compare Medicare before 65 in Rhode Island, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
+      "href": "/medicare-by-state/rhode-island/medicare-under-65/"
+    },
+    {
       "title": "Help Paying Medicare Costs in Rhode Island",
       "description": "Find Rhode Island Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
       "href": "/medicare-by-state/rhode-island/help-paying-medicare-costs/"
@@ -138,6 +143,10 @@
       "level": 2,
       "text": "Rhode Island Medigap rights and differences",
       "id": "state-protections"
+    },
+    {
+      "type": "paragraph",
+      "content": "Starting Medicare before 65? Read [Medicare Under 65 in Rhode Island: Eligibility and Coverage](/medicare-by-state/rhode-island/medicare-under-65/) for disability-related supplement access, application timing and coverage comparisons."
     },
     {
       "type": "table",
