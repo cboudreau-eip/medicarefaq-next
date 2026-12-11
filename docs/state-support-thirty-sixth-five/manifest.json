@@ -1,0 +1,32 @@
+[
+  {
+    "key": "pennsylvania-changing-coverage",
+    "path": "/medicare-by-state/pennsylvania/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in Pennsylvania",
+    "slug": "pennsylvania"
+  },
+  {
+    "key": "north-carolina-changing-coverage",
+    "path": "/medicare-by-state/north-carolina/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in North Carolina",
+    "slug": "north-carolina"
+  },
+  {
+    "key": "michigan-changing-coverage",
+    "path": "/medicare-by-state/michigan/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in Michigan",
+    "slug": "michigan"
+  },
+  {
+    "key": "colorado-changing-coverage",
+    "path": "/medicare-by-state/colorado/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in Colorado",
+    "slug": "colorado"
+  },
+  {
+    "key": "arizona-changing-coverage",
+    "path": "/medicare-by-state/arizona/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in Arizona",
+    "slug": "arizona"
+  }
+]

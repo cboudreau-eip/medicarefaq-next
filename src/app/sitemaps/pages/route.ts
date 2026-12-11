@@ -5,6 +5,11 @@ import { FAQ_CATEGORIES } from "@/lib/faq-categories";
 const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://www.medicarefaq.com";
 
 const pages = [
+    { url: `${BASE_URL}/medicare-by-state/pennsylvania/changing-medicare-coverage/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-11" },
+    { url: `${BASE_URL}/medicare-by-state/north-carolina/changing-medicare-coverage/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-11" },
+    { url: `${BASE_URL}/medicare-by-state/michigan/changing-medicare-coverage/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-11" },
+    { url: `${BASE_URL}/medicare-by-state/colorado/changing-medicare-coverage/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-11" },
+    { url: `${BASE_URL}/medicare-by-state/arizona/changing-medicare-coverage/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-11" },
     { url: `${BASE_URL}/medicare-by-state/florida/changing-medicare-coverage/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-11" },
     { url: `${BASE_URL}/medicare-by-state/texas/changing-medicare-coverage/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-11" },
     { url: `${BASE_URL}/medicare-by-state/ohio/changing-medicare-coverage/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-11" },

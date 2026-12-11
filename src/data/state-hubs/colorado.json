@@ -3,6 +3,11 @@
   "slug": "colorado",
   "related": [
     {
+      "title": "Changing Medicare Coverage in Colorado",
+      "description": "Review Colorado Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.",
+      "href": "/medicare-by-state/colorado/changing-medicare-coverage/"
+    },
+    {
       "title": "Help Paying Medicare Costs in Colorado",
       "description": "Find Colorado Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
       "href": "/medicare-by-state/colorado/help-paying-medicare-costs/"
@@ -356,6 +361,10 @@
       "level": 2,
       "text": "Enrollment and changing coverage",
       "id": "enrollment"
+    },
+    {
+      "type": "paragraph",
+      "content": "Planning a change? Read [Changing Medicare Coverage in Colorado](/medicare-by-state/colorado/changing-medicare-coverage/) for state Medigap protections, Medicare election dates and a coverage-transition checklist."
     },
     {
       "type": "list",

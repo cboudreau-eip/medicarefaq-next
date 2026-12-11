@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "results": [
+    {
+      "path": "src/data/state-supports/pennsylvania-under-65.json",
+      "contentPreserved": true
+    },
+    {
+      "path": "src/data/state-supports/north-carolina-under-65.json",
+      "contentPreserved": true
+    },
+    {
+      "path": "src/data/state-supports/michigan-under-65.json",
+      "contentPreserved": true
+    },
+    {
+      "path": "src/data/state-supports/colorado-under-65.json",
+      "contentPreserved": true
+    },
+    {
+      "path": "src/data/state-supports/arizona-under-65.json",
+      "contentPreserved": true
+    }
+  ]
+}

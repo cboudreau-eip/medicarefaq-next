@@ -1,0 +1,251 @@
+{
+  "ok": true,
+  "checked": "2026-12-11T21:06:38.893Z",
+  "results": [
+    {
+      "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/insurance/documents/consumer-help-center/learn-about-insurance/medigap-guide.pdf",
+      "status": 200,
+      "finalUrl": "https://www.pa.gov/content/dam/copapwp-pagov/en/insurance/documents/consumer-help-center/learn-about-insurance/medigap-guide.pdf"
+    },
+    {
+      "url": "https://www.pa.gov/agencies/insurance/consumer-help-center/learn-about-insurance/health-insurance/medicare-supplement",
+      "status": 200,
+      "finalUrl": "https://www.pa.gov/agencies/insurance/consumer-help-center/learn-about-insurance/health-insurance/medicare-supplement"
+    },
+    {
+      "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/031/chapter89/s89.778.html",
+      "status": 200,
+      "finalUrl": "https://www.pacodeandbulletin.gov/secure/pacode/data/031/chapter89/s89.778.html"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/open-enrollment",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/open-enrollment"
+    },
+    {
+      "url": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan"
+    },
+    {
+      "url": "https://www.pa.gov/agencies/aging/aging-programs-and-services/pa-medi-medicare-counseling",
+      "status": 200,
+      "finalUrl": "https://www.pa.gov/agencies/aging/aging-programs-and-services/pa-medi-medicare-counseling"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies"
+    },
+    {
+      "url": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+    },
+    {
+      "url": "https://www.medicarefaq.com/original-medicare/medicare-enrollment-periods/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/original-medicare/medicare-enrollment-periods/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/pennsylvania/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/pennsylvania/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/medicare-guaranteed-issue/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/medicare-guaranteed-issue/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/switch-medicare-advantage-to-medicare-supplement/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/switch-medicare-advantage-to-medicare-supplement/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/pennsylvania/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/pennsylvania/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/pennsylvania/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/pennsylvania/"
+    },
+    {
+      "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_58/GS_58-54-45.html",
+      "status": 200,
+      "finalUrl": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_58/GS_58-54-45.html"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/pennsylvania/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/pennsylvania/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/pennsylvania/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/pennsylvania/medicare-under-65/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/north-carolina/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/north-carolina/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/north-carolina/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/north-carolina/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/north-carolina/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/north-carolina/"
+    },
+    {
+      "url": "https://www.ncdoi.gov/consumers/medicare-and-seniors-health-insurance-information-program-shiip/medicare-supplement-medigap-plans",
+      "status": 200,
+      "finalUrl": "https://www.ncdoi.gov/consumers/medicare-and-seniors-health-insurance-information-program-shiip/medicare-supplement-medigap-plans"
+    },
+    {
+      "url": "https://www.ncdoi.gov/consumers/new-medicare",
+      "status": 200,
+      "finalUrl": "https://www.ncdoi.gov/consumers/new-medicare"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/north-carolina/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/north-carolina/medicare-under-65/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/north-carolina/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/north-carolina/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/michigan/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/michigan/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/michigan/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/michigan/"
+    },
+    {
+      "url": "https://www.michigan.gov/difs/consumers/insurance/health-insurance/seniors/medicare-supp",
+      "status": 200,
+      "finalUrl": "https://www.michigan.gov/difs/consumers/insurance/health-insurance/seniors/medicare-supp"
+    },
+    {
+      "url": "https://www.michigan.gov/mdhhs/adult-child-serv/adults-and-seniors/acls/state-health-insurance-assistance-program",
+      "status": 200,
+      "finalUrl": "https://www.michigan.gov/mdhhs/adult-child-serv/adults-and-seniors/acls/state-health-insurance-assistance-program"
+    },
+    {
+      "url": "https://www.michigan.gov/difs/industry/insurance/regulated-insurance-entities/authorized-medicare-supplement-companies",
+      "status": 200,
+      "finalUrl": "https://www.michigan.gov/difs/industry/insurance/regulated-insurance-entities/authorized-medicare-supplement-companies"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/michigan/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/michigan/medicare-under-65/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/michigan/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/michigan/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/michigan/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/michigan/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/colorado/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/colorado/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/colorado/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/colorado/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/colorado/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/colorado/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/colorado/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/colorado/medicare-under-65/"
+    },
+    {
+      "url": "https://www.cms.gov/about-cms/contact/directory/senior-health-insurance-assistance-program-ship/1562026",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/about-cms/contact/directory/senior-health-insurance-assistance-program-ship/1562026"
+    },
+    {
+      "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=9384",
+      "status": 200,
+      "finalUrl": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=9384"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/colorado/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/colorado/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/arizona/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/arizona/"
+    },
+    {
+      "url": "https://www.shiphelp.org/ships/arizona/",
+      "status": 200,
+      "finalUrl": "https://www.shiphelp.org/ships/arizona/"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/how",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/how"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies/switch-drop",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies/switch-drop"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/arizona/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/arizona/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/arizona/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/arizona/medicare-under-65/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/arizona/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/arizona/"
+    },
+    {
+      "url": "https://www.azleg.gov/ars/20/01133.htm",
+      "status": 200,
+      "finalUrl": "https://www.azleg.gov/ars/20/01133.htm"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/arizona/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/arizona/help-paying-medicare-costs/"
+    }
+  ]
+}
