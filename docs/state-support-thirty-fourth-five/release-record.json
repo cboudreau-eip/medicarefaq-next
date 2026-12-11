@@ -7,7 +7,16 @@
     "state": "READY",
     "url": "https://medicarefaq-next-gcqw3gcl8-elite-insurance-partners.vercel.app"
   },
-  "production": { "state": "not yet released", "verification": "pending" },
+  "production": {
+    "deploymentId": "dpl_67VjQ8kWmkqTPyVNRToTneeahJPH",
+    "commit": "6547b9ee76fb47ed01024122239a80587373a295",
+    "url": "https://medicarefaq-next-irqbowo9f-elite-insurance-partners.vercel.app",
+    "state": "READY",
+    "verification": "All five live rendered and browser checks passed. Two HTTP 200 CTA tracking responses per page; no lead forms submitted.",
+    "liveVerifiedDate": "2026-12-11"
+  },
+  "mainRefresh": "No intervening CMS commits. Fast-forward merge and non-force production push succeeded. Production differs from preview application commit only by saved QA documentation.",
+  "localVerification": "All five rendered-page checks passed after restarting with a bounded Node heap. All 28 internal article destinations returned HTTP 200. CTA appears 12.0–12.7% into article text, after the complete introduction. All hub, Supplement and under-65 reciprocal links passed.",
   "sourceRetrieval": "49 of 50 URLs returned 200. LaSHIP returned 403 to direct fetching; its official content and phone were read via web retrieval. See editorial-review.md.",
   "visualReview": "Local screenshots inspected for all five states, across desktop and mobile. Shared Illinois layout, official logo, navigation and footer preserved. Local development badges are not production UI.",
   "browserVerification": "All five local desktop/mobile dialog checks passed. Tracking responses must be confirmed in production; no lead forms submitted."
