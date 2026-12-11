@@ -1,0 +1,236 @@
+{
+  "checked": "2026-12-11T13:02:53.537Z",
+  "base": "https://www.medicarefaq.com",
+  "ok": true,
+  "results": [
+    {
+      "key": "arizona-under-65",
+      "url": "https://www.medicarefaq.com/medicare-by-state/arizona/medicare-under-65/",
+      "words": 1494,
+      "ctaFraction": 0.143,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "costHelpBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "hawaii-under-65",
+      "url": "https://www.medicarefaq.com/medicare-by-state/hawaii/medicare-under-65/",
+      "words": 1480,
+      "ctaFraction": 0.145,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "costHelpBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "new-mexico-under-65",
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-mexico/medicare-under-65/",
+      "words": 1612,
+      "ctaFraction": 0.141,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "costHelpBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "north-dakota-under-65",
+      "url": "https://www.medicarefaq.com/medicare-by-state/north-dakota/medicare-under-65/",
+      "words": 1521,
+      "ctaFraction": 0.143,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "costHelpBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "west-virginia-under-65",
+      "url": "https://www.medicarefaq.com/medicare-by-state/west-virginia/medicare-under-65/",
+      "words": 1552,
+      "ctaFraction": 0.139,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "costHelpBacklink": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/medicare-supplement-plans/arizona/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/arizona/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/arizona/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/arizona/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/hawaii/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/hawaii/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/hawaii/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/hawaii/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/hawaii/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/new-mexico/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-mexico/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-mexico/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/new-mexico/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-mexico/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/north-dakota/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/north-dakota/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/north-dakota/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/north-dakota/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/west-virginia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/west-virginia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/west-virginia/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/west-virginia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/west-virginia/changing-medicare-coverage/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}
