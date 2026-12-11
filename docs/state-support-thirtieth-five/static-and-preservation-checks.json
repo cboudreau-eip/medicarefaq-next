@@ -1,0 +1,95 @@
+{
+  "ok": true,
+  "results": [
+    {
+      "key": "idaho-under-65",
+      "checks": {
+        "costHelpPreserved": true,
+        "supportContentPreserved": true,
+        "tsxSyntax": true,
+        "sharedStyles": true,
+        "noIllinoisLeak": true,
+        "uniqueIds": true,
+        "cta": true,
+        "hubContentPreserved": true,
+        "hubRelatedPreserved": true,
+        "supplementContentPreserved": true,
+        "sitemap": true,
+        "uniqueTitle": true,
+        "faq": true
+      }
+    },
+    {
+      "key": "iowa-under-65",
+      "checks": {
+        "costHelpPreserved": true,
+        "supportContentPreserved": true,
+        "tsxSyntax": true,
+        "sharedStyles": true,
+        "noIllinoisLeak": true,
+        "uniqueIds": true,
+        "cta": true,
+        "hubContentPreserved": true,
+        "hubRelatedPreserved": true,
+        "supplementContentPreserved": true,
+        "sitemap": true,
+        "uniqueTitle": true,
+        "faq": true
+      }
+    },
+    {
+      "key": "washington-under-65",
+      "checks": {
+        "costHelpPreserved": true,
+        "supportContentPreserved": true,
+        "tsxSyntax": true,
+        "sharedStyles": true,
+        "noIllinoisLeak": true,
+        "uniqueIds": true,
+        "cta": true,
+        "hubContentPreserved": true,
+        "hubRelatedPreserved": true,
+        "supplementContentPreserved": true,
+        "sitemap": true,
+        "uniqueTitle": true,
+        "faq": true
+      }
+    },
+    {
+      "key": "utah-under-65",
+      "checks": {
+        "costHelpPreserved": true,
+        "supportContentPreserved": true,
+        "tsxSyntax": true,
+        "sharedStyles": true,
+        "noIllinoisLeak": true,
+        "uniqueIds": true,
+        "cta": true,
+        "hubContentPreserved": true,
+        "hubRelatedPreserved": true,
+        "supplementContentPreserved": true,
+        "sitemap": true,
+        "uniqueTitle": true,
+        "faq": true
+      }
+    },
+    {
+      "key": "wyoming-under-65",
+      "checks": {
+        "costHelpPreserved": true,
+        "supportContentPreserved": true,
+        "tsxSyntax": true,
+        "sharedStyles": true,
+        "noIllinoisLeak": true,
+        "uniqueIds": true,
+        "cta": true,
+        "hubContentPreserved": true,
+        "hubRelatedPreserved": true,
+        "supplementContentPreserved": true,
+        "sitemap": true,
+        "uniqueTitle": true,
+        "faq": true
+      }
+    }
+  ]
+}

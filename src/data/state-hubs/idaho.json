@@ -3,6 +3,11 @@
   "slug": "idaho",
   "related": [
     {
+      "title": "Medicare Under 65 in Idaho: Eligibility and Coverage",
+      "description": "Compare Medicare before 65 in Idaho, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
+      "href": "/medicare-by-state/idaho/medicare-under-65/"
+    },
+    {
       "title": "Help Paying Medicare Costs in Idaho",
       "description": "Find Idaho Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
       "href": "/medicare-by-state/idaho/help-paying-medicare-costs/"
@@ -133,6 +138,10 @@
       "level": 2,
       "text": "Idaho Medigap rights and differences",
       "id": "state-protections"
+    },
+    {
+      "type": "paragraph",
+      "content": "Starting Medicare before 65? Read [Medicare Under 65 in Idaho: Eligibility and Coverage](/medicare-by-state/idaho/medicare-under-65/) for disability-related supplement access, application timing and coverage comparisons."
     },
     {
       "type": "table",

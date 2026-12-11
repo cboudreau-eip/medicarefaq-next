@@ -1,0 +1,271 @@
+{
+  "ok": true,
+  "checked": "2026-12-11T12:31:24.792Z",
+  "results": [
+    {
+      "url": "https://www.medicare.gov/basics/get-started-with-medicare/before-65",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/get-started-with-medicare/before-65"
+    },
+    {
+      "url": "https://doi.idaho.gov/wp-content/uploads/2023/12/UNDER65NON.pdf",
+      "status": 200,
+      "finalUrl": "https://doi.idaho.gov/wp-content/uploads/2023/12/UNDER65NON.pdf"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/get-started-with-medicare/other-paths",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/get-started-with-medicare/other-paths"
+    },
+    {
+      "url": "https://doi.idaho.gov/wp-content/uploads/shiba/5.11.2026-FINAL-Shoppers-Guide.pdf",
+      "status": 200,
+      "finalUrl": "https://doi.idaho.gov/wp-content/uploads/shiba/5.11.2026-FINAL-Shoppers-Guide.pdf"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/end-stage-renal-disease",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/end-stage-renal-disease"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/coordination/who-pays-first",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/coordination/who-pays-first"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/idaho/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/idaho/"
+    },
+    {
+      "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+      "status": 200,
+      "finalUrl": "https://www.ssa.gov/medicare/part-d-extra-help"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/idaho/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/idaho/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/medicare-savings-programs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/medicare-savings-programs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/idaho/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/idaho/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/idaho/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/idaho/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/blog/idaho-birthday-rule/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/blog/idaho-birthday-rule/"
+    },
+    {
+      "url": "https://doi.idaho.gov/shiba/new-to-medicare/medicare-supplement-medigap/recent-changes-to-medicare-supplement-law-and-rules/",
+      "status": 200,
+      "finalUrl": "https://doi.idaho.gov/shiba/new-to-medicare/medicare-supplement-medigap/recent-changes-to-medicare-supplement-law-and-rules/"
+    },
+    {
+      "url": "https://shiip.iowa.gov/understand-coverage/supplemental-insurance",
+      "status": 200,
+      "finalUrl": "https://shiip.iowa.gov/understand-coverage/supplemental-insurance"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/iowa/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/iowa/"
+    },
+    {
+      "url": "https://shiip.iowa.gov/",
+      "status": 200,
+      "finalUrl": "https://shiip.iowa.gov/"
+    },
+    {
+      "url": "https://doi.idaho.gov/shiba/new-to-medicare/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://doi.idaho.gov/shiba/new-to-medicare/medicare-under-65/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/iowa/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/iowa/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/iowa/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/iowa/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/iowa/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/iowa/"
+    },
+    {
+      "url": "https://shiip.iowa.gov/media/76/download",
+      "status": 200,
+      "finalUrl": "https://shiip.iowa.gov/media/76/download"
+    },
+    {
+      "url": "https://www.insurance.wa.gov/sites/default/files/2025-04/medicare-supp-plans.pdf",
+      "status": 200,
+      "finalUrl": "https://www.insurance.wa.gov/sites/default/files/2025-04/medicare-supp-plans.pdf"
+    },
+    {
+      "url": "https://www.insurance.wa.gov/insurance-resources/medicare/health-and-drug-plans/medigap-medicare-supplement-plan-coverage-and-costs",
+      "status": 200,
+      "finalUrl": "https://www.insurance.wa.gov/insurance-resources/medicare/health-and-drug-plans/medigap-medicare-supplement-plan-coverage-and-costs"
+    },
+    {
+      "url": "https://www.insurance.wa.gov/sites/default/files/2025-03/options-disability-booklet.pdf",
+      "status": 200,
+      "finalUrl": "https://www.insurance.wa.gov/sites/default/files/2025-03/options-disability-booklet.pdf"
+    },
+    {
+      "url": "https://wship.org/coverage/summary-of-benefits/",
+      "status": 200,
+      "finalUrl": "https://wship.org/coverage/summary-of-benefits/"
+    },
+    {
+      "url": "https://wship.org/coverage/who-is-eligible/",
+      "status": 200,
+      "finalUrl": "https://wship.org/coverage/who-is-eligible/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/washington/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/washington/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/washington/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/washington/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/washington/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/washington/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/washington/changing-medicare-coverage/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/washington/changing-medicare-coverage/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/washington/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/washington/"
+    },
+    {
+      "url": "https://insurance.utah.gov/wp-content/uploads/146-11Amend8-1-2025.pdf",
+      "status": 200,
+      "finalUrl": "https://insurance.utah.gov/wp-content/uploads/146-11Amend8-1-2025.pdf"
+    },
+    {
+      "url": "https://insurance.utah.gov/wp-content/uploads/2025HealthMarketReport.pdf",
+      "status": 200,
+      "finalUrl": "https://insurance.utah.gov/wp-content/uploads/2025HealthMarketReport.pdf"
+    },
+    {
+      "url": "https://insurance.utah.gov/consumers/health-insurance/medicare/",
+      "status": 200,
+      "finalUrl": "https://insurance.utah.gov/consumers/health-insurance/medicare/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/utah/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/utah/"
+    },
+    {
+      "url": "https://daas.utah.gov/seniors/",
+      "status": 200,
+      "finalUrl": "https://daas.utah.gov/seniors/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/utah/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/utah/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/utah/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/utah/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/utah/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/utah/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/blog/utah-birthday-rule/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/blog/utah-birthday-rule/"
+    },
+    {
+      "url": "https://doi.idaho.gov/shiba/",
+      "status": 200,
+      "finalUrl": "https://doi.idaho.gov/shiba/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/wyoming/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/wyoming/"
+    },
+    {
+      "url": "https://doi.wyo.gov/consumers/whip",
+      "status": 200,
+      "finalUrl": "https://doi.wyo.gov/consumers/whip"
+    },
+    {
+      "url": "https://doi.wyo.gov/consumers/information",
+      "status": 200,
+      "finalUrl": "https://doi.wyo.gov/consumers/information"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/wyoming/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/wyoming/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/wyoming/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/wyoming/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/wyoming/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/wyoming/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/wyoming/changing-medicare-coverage/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/wyoming/changing-medicare-coverage/"
+    },
+    {
+      "url": "https://www.insurance.wa.gov/insurance-resources/medicare/get-free-medicare-help-shiba",
+      "status": 200,
+      "finalUrl": "https://www.insurance.wa.gov/insurance-resources/medicare/get-free-medicare-help-shiba"
+    },
+    {
+      "url": "https://www.wyomingseniors.com/services/wyoming-state-health-insurance-information-program",
+      "status": 200,
+      "finalUrl": "https://www.wyomingseniors.com/services/wyoming-state-health-insurance-information-program"
+    }
+  ]
+}

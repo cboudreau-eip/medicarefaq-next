@@ -1,0 +1,32 @@
+[
+  {
+    "key": "idaho-under-65",
+    "path": "/medicare-by-state/idaho/medicare-under-65/",
+    "title": "Medicare Under 65 in Idaho: Eligibility and Coverage",
+    "slug": "idaho"
+  },
+  {
+    "key": "iowa-under-65",
+    "path": "/medicare-by-state/iowa/medicare-under-65/",
+    "title": "Medicare Under 65 in Iowa: Eligibility and Coverage",
+    "slug": "iowa"
+  },
+  {
+    "key": "washington-under-65",
+    "path": "/medicare-by-state/washington/medicare-under-65/",
+    "title": "Medicare Under 65 in Washington: Eligibility and Coverage",
+    "slug": "washington"
+  },
+  {
+    "key": "utah-under-65",
+    "path": "/medicare-by-state/utah/medicare-under-65/",
+    "title": "Medicare Under 65 in Utah: Eligibility and Coverage",
+    "slug": "utah"
+  },
+  {
+    "key": "wyoming-under-65",
+    "path": "/medicare-by-state/wyoming/medicare-under-65/",
+    "title": "Medicare Under 65 in Wyoming: Eligibility and Coverage",
+    "slug": "wyoming"
+  }
+]

@@ -472,7 +472,12 @@
     "https://www.medicarefaq.com/medicare-by-state/kentucky/medicare-under-65/",
     "https://www.medicarefaq.com/medicare-by-state/delaware/medicare-under-65/",
     "https://www.medicarefaq.com/medicare-by-state/vermont/medicare-under-65/",
-    "https://www.medicarefaq.com/medicare-by-state/rhode-island/medicare-under-65/"
+    "https://www.medicarefaq.com/medicare-by-state/rhode-island/medicare-under-65/",
+    "https://www.medicarefaq.com/medicare-by-state/idaho/medicare-under-65/",
+    "https://www.medicarefaq.com/medicare-by-state/iowa/medicare-under-65/",
+    "https://www.medicarefaq.com/medicare-by-state/washington/medicare-under-65/",
+    "https://www.medicarefaq.com/medicare-by-state/utah/medicare-under-65/",
+    "https://www.medicarefaq.com/medicare-by-state/wyoming/medicare-under-65/"
   ],
   "automatic": {
     "/blog/medicare-acos-to-waive-part-b-copays-key-changes-in-2027/": {
@@ -1740,6 +1745,26 @@
       "description": "Compare Medicare coverage options before age 65. Check your doctors, prescriptions and supplement enrollment rights. This form does not apply for Medicare or disability benefits."
     },
     "/medicare-by-state/rhode-island/medicare-under-65/": {
+      "variant": "medicare",
+      "description": "Compare Medicare coverage options before age 65. Check your doctors, prescriptions and supplement enrollment rights. This form does not apply for Medicare or disability benefits."
+    },
+    "/medicare-by-state/idaho/medicare-under-65/": {
+      "variant": "medicare",
+      "description": "Compare Medicare coverage options before age 65. Check your doctors, prescriptions and supplement enrollment rights. This form does not apply for Medicare or disability benefits."
+    },
+    "/medicare-by-state/iowa/medicare-under-65/": {
+      "variant": "medicare",
+      "description": "Compare Medicare coverage options before age 65. Check your doctors, prescriptions and supplement enrollment rights. This form does not apply for Medicare or disability benefits."
+    },
+    "/medicare-by-state/washington/medicare-under-65/": {
+      "variant": "medicare",
+      "description": "Compare Medicare coverage options before age 65. Check your doctors, prescriptions and supplement enrollment rights. This form does not apply for Medicare or disability benefits."
+    },
+    "/medicare-by-state/utah/medicare-under-65/": {
+      "variant": "medicare",
+      "description": "Compare Medicare coverage options before age 65. Check your doctors, prescriptions and supplement enrollment rights. This form does not apply for Medicare or disability benefits."
+    },
+    "/medicare-by-state/wyoming/medicare-under-65/": {
       "variant": "medicare",
       "description": "Compare Medicare coverage options before age 65. Check your doctors, prescriptions and supplement enrollment rights. This form does not apply for Medicare or disability benefits."
     }
