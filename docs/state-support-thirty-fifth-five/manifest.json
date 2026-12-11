@@ -1,0 +1,32 @@
+[
+  {
+    "key": "florida-changing-coverage",
+    "path": "/medicare-by-state/florida/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in Florida",
+    "slug": "florida"
+  },
+  {
+    "key": "texas-changing-coverage",
+    "path": "/medicare-by-state/texas/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in Texas",
+    "slug": "texas"
+  },
+  {
+    "key": "ohio-changing-coverage",
+    "path": "/medicare-by-state/ohio/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in Ohio",
+    "slug": "ohio"
+  },
+  {
+    "key": "new-jersey-changing-coverage",
+    "path": "/medicare-by-state/new-jersey/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in New Jersey",
+    "slug": "new-jersey"
+  },
+  {
+    "key": "new-hampshire-changing-coverage",
+    "path": "/medicare-by-state/new-hampshire/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in New Hampshire",
+    "slug": "new-hampshire"
+  }
+]

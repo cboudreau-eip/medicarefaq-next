@@ -59,6 +59,7 @@ export default function NewJerseyPage() {
     <div className="container py-4"><p>Need help with premiums or prescriptions? <a className="text-blue-700 underline" href="/medicare-by-state/new-jersey/help-paying-medicare-costs/">Help Paying Medicare Costs in New Jersey</a>.</p></div>
     <p className="container my-6">Medigap does not include prescription drug coverage. Compare <a className="text-[#0066cc] underline" href="/medicare-part-d/new-jersey/">New Jersey Part D plans and carriers</a> separately using your prescriptions and pharmacies.</p>
     <p className="container my-6">Starting Medicare before 65? Read our <a className="text-[#0066cc] underline" href="/medicare-by-state/new-jersey/medicare-under-65/">New Jersey Medicare under 65 guide</a> for disability enrollment and coverage comparisons.</p>
+    <p className="container my-6">Considering a replacement policy? Read our <a className="text-[#0066cc] underline" href="/medicare-by-state/new-jersey/changing-medicare-coverage/">New Jersey Medicare coverage switching guide</a> before changing coverage.</p>
     <StateHubBacklink slug="new-jersey" name="New Jersey" />
     </SiteLayout>
   );

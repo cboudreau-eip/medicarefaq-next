@@ -64,6 +64,7 @@ export default function Page() {
     <div className="container py-4"><p>Comparing coverage before age 65? <a className="text-blue-700 underline" href="/medicare-by-state/texas/medicare-under-65/">Medicare Under 65 in Texas: Eligibility and Coverage</a>.</p></div>
     <p className="container my-6">Medigap does not include prescription drug coverage. Compare <a className="text-[#0066cc] underline" href="/medicare-part-d/texas/">Texas Part D plans and carriers</a> separately using your prescriptions and pharmacies.</p>
     <p className="container my-6">Need assistance with premiums or medical bills? Read <a className="text-[#0066cc] underline" href="/medicare-by-state/texas/help-paying-medicare-costs/">help paying Medicare costs in Texas</a> for state programs and application steps.</p>
+    <p className="container my-6">Considering a replacement policy? Read our <a className="text-[#0066cc] underline" href="/medicare-by-state/texas/changing-medicare-coverage/">Texas Medicare coverage switching guide</a> before changing coverage.</p>
     <StateHubBacklink slug="texas" name="Texas" />
     </SiteLayout>
   );

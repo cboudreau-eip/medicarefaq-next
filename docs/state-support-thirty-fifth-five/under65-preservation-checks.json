@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "results": [
+    {
+      "path": "src/data/state-supports/florida-under-65.json",
+      "contentPreserved": true
+    },
+    {
+      "path": "src/data/state-supports/texas-under-65.json",
+      "contentPreserved": true
+    },
+    {
+      "path": "src/data/state-supports/ohio-under-65.json",
+      "contentPreserved": true
+    },
+    {
+      "path": "src/data/state-supports/new-jersey-under-65.json",
+      "contentPreserved": true
+    },
+    {
+      "path": "src/data/state-supports/new-hampshire-under-65.json",
+      "contentPreserved": true
+    }
+  ]
+}
