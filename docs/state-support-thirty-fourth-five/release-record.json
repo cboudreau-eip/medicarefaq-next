@@ -1,0 +1,14 @@
+{
+  "batch": 34,
+  "checkedDate": "2026-12-11",
+  "applicationCommit": "fca374252fe4ed6005eeb2aeab90f3b7e6ab8d13",
+  "preview": {
+    "deploymentId": "dpl_47bdqr2ZvnRszFR9k6NcTivFr884",
+    "state": "READY",
+    "url": "https://medicarefaq-next-gcqw3gcl8-elite-insurance-partners.vercel.app"
+  },
+  "production": { "state": "not yet released", "verification": "pending" },
+  "sourceRetrieval": "49 of 50 URLs returned 200. LaSHIP returned 403 to direct fetching; its official content and phone were read via web retrieval. See editorial-review.md.",
+  "visualReview": "Local screenshots inspected for all five states, across desktop and mobile. Shared Illinois layout, official logo, navigation and footer preserved. Local development badges are not production UI.",
+  "browserVerification": "All five local desktop/mobile dialog checks passed. Tracking responses must be confirmed in production; no lead forms submitted."
+}

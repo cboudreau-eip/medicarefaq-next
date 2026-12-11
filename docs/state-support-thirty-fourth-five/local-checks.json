@@ -1,0 +1,247 @@
+{
+  "checked": "2026-12-11T20:24:27.222Z",
+  "base": "http://localhost:3034",
+  "ok": true,
+  "results": [
+    {
+      "key": "maryland-changing-coverage",
+      "url": "http://localhost:3034/medicare-by-state/maryland/changing-medicare-coverage/",
+      "words": 1872,
+      "ctaFraction": 0.12,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "under65Backlink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "louisiana-changing-coverage",
+      "url": "http://localhost:3034/medicare-by-state/louisiana/changing-medicare-coverage/",
+      "words": 1845,
+      "ctaFraction": 0.122,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "under65Backlink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "oklahoma-changing-coverage",
+      "url": "http://localhost:3034/medicare-by-state/oklahoma/changing-medicare-coverage/",
+      "words": 1789,
+      "ctaFraction": 0.126,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "under65Backlink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "virginia-changing-coverage",
+      "url": "http://localhost:3034/medicare-by-state/virginia/changing-medicare-coverage/",
+      "words": 1815,
+      "ctaFraction": 0.127,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "under65Backlink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "wisconsin-changing-coverage",
+      "url": "http://localhost:3034/medicare-by-state/wisconsin/changing-medicare-coverage/",
+      "words": 1860,
+      "ctaFraction": 0.122,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "under65Backlink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/medicare-by-state/maryland/",
+      "status": 200
+    },
+    {
+      "path": "/original-medicare/medicare-enrollment-periods/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/maryland/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-guaranteed-issue/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/switch-medicare-advantage-to-medicare-supplement/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/maryland/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/maryland/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/maryland/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/louisiana/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/louisiana/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/louisiana/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/louisiana/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/louisiana/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/oklahoma/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/oklahoma/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/oklahoma/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/oklahoma/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/oklahoma/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/virginia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/virginia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/virginia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/virginia/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/virginia/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/wisconsin/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/wisconsin/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/wisconsin/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/wisconsin/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/wisconsin/help-paying-medicare-costs/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}
