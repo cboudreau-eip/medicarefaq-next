@@ -1,0 +1,39 @@
+{
+  "id": "dpl_256xFaVN3X9T51ibVz5RfpX8eYrs",
+  "name": "medicarefaq-next",
+  "url": "medicarefaq-next-9xja0lfcl-elite-insurance-partners.vercel.app",
+  "type": "LAMBDAS",
+  "state": "READY",
+  "createdAt": 1797022540737,
+  "creator": {
+    "uid": "7Y8jX5fgGtD6GkWte3o2U4jV",
+    "username": "marketing-4862"
+  },
+  "project": {
+    "id": "prj_9bubWg5zAqT7kzEUXmLIvoDqbbA5",
+    "name": "medicarefaq-next",
+    "framework": "nextjs"
+  },
+  "meta": {
+    "githubCommitRef": "main",
+    "githubCommitSha": "a8fa8df1f78f9617b6eeb2a2ef074a4befb73448",
+    "githubCommitMessage": "Normalize saved editorial review text",
+    "githubRepo": "medicarefaq-next",
+    "githubOrg": "cboudreau-eip"
+  },
+  "alias": [
+    "www.medicarefaq.com",
+    "medicarefaq-next-nine.vercel.app",
+    "medicarefaq-next-elite-insurance-partners.vercel.app",
+    "medicarefaq-next-git-main-elite-insurance-partners.vercel.app"
+  ],
+  "target": "production",
+  "regions": [
+    "iad1"
+  ],
+  "buildingAt": 1797022541576,
+  "ready": 1797022680986,
+  "readyState": "READY",
+  "source": "git",
+  "aliasError": null
+}

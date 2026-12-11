@@ -1,0 +1,2427 @@
+{
+  "checked": "2026-12-04",
+  "rows": [
+    {
+      "name": "Alabama",
+      "slug": "alabama",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/alabama/",
+          "title": "Best Medicare Supplement Plans in Alabama 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/alabama-medigap-plans/",
+          "title": "Alabama Medigap Plans",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/alabama/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in Alabama",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/alabama/",
+          "title": "Medicare Part D Plans in Alabama: Compare 2027 Coverage",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A",
+        "U",
+        "C"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "Local application routes and counseling; keep general eligibility in national guide.",
+      "completedTopics": [
+        "H",
+        "D"
+      ],
+      "nextReview": "Part D comparison completed in batch twelve; prioritize the next distinct need using current sources and existing coverage."
+    },
+    {
+      "name": "Alaska",
+      "slug": "alaska",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/alaska/",
+          "title": "Best Medicare Supplement Plans in Alaska 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/alaska/medicare-under-65/",
+          "title": "Medicare Under 65 in Alaska: Eligibility and Coverage",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A",
+        "D",
+        "H",
+        "C"
+      ],
+      "advantageException": true,
+      "next": null,
+      "rationale": "Voluntary Medigap and ACHIA alternatives; no generic county Advantage comparison page.",
+      "completedTopics": [
+        "U"
+      ],
+      "nextReview": "Original recommended addition completed; assess the next distinct need."
+    },
+    {
+      "name": "Arizona",
+      "slug": "arizona",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/arizona/",
+          "title": "Best Medicare Supplement Plans in Arizona 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/arizona-medigap-plans/",
+          "title": "Arizona Medigap Plans",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/arizona/",
+          "title": "Medicare Part D Plans in Arizona: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/arizona/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in Arizona",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/arizona/medicare-under-65/",
+          "title": "Medicare Under 65 in Arizona: Eligibility and Coverage",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A",
+        "C"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "Compare effective-year drug plans and practical pharmacy choices.",
+      "completedTopics": [
+        "D",
+        "H",
+        "U"
+      ],
+      "nextReview": "Under-65 guide completed in batch thirty-one; prioritize the next distinct need using current sources and existing coverage."
+    },
+    {
+      "name": "Arkansas",
+      "slug": "arkansas",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/arkansas/",
+          "title": "Best Medicare Supplement Plans in Arkansas 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/arkansas/medicare-under-65/",
+          "title": "Medicare Under 65 in Arkansas: Eligibility and Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/arkansas/",
+          "title": "Medicare Part D Plans in Arkansas: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/arkansas/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in Arkansas",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A",
+        "C"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "Explain under-65 access and application evidence.",
+      "completedTopics": [
+        "U",
+        "D",
+        "H"
+      ],
+      "nextReview": "Cost-help guide completed in batch twenty-three; prioritize the next distinct need using current sources and existing coverage."
+    },
+    {
+      "name": "California",
+      "slug": "california",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/california/",
+          "title": "Best Medicare Supplement Plans in California 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/california-medigap-plans/",
+          "title": "California Medigap Plans",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/california/plan-g/",
+          "title": "Best Medicare Supplement Plan G Rates in California (2026)",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/california/plan-n/",
+          "title": "Best Medicare Supplement Plan N Rates in California (2026)",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/blog/california-birthday-rule/",
+          "title": "California Birthday Rule: How it Helps You Change Medigap Plans",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/california/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in California",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/california/",
+          "title": "Medicare Part D Plans in California: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/california/medicare-under-65/",
+          "title": "Medicare Under 65 in California: Eligibility and Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/california/changing-medicare-coverage/",
+          "title": "Changing Medicare Coverage in California",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "Medi-Cal/MSP application steps; link existing birthday-rule article.",
+      "completedTopics": [
+        "H",
+        "D",
+        "U",
+        "C"
+      ],
+      "nextReview": "Changing-coverage guide completed in batch 32. Prioritize remaining distinct needs; birthday-blog corrections recorded in batch 32 editorial review."
+    },
+    {
+      "name": "Colorado",
+      "slug": "colorado",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/colorado/",
+          "title": "Best Medicare Supplement Plans in Colorado 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/colorado/medicare-under-65/",
+          "title": "Medicare Under 65 in Colorado: Eligibility and Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/colorado/",
+          "title": "Medicare Part D Plans in Colorado: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/colorado/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in Colorado",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A",
+        "C"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "Explain state under-65 enrollment and pricing protections.",
+      "completedTopics": [
+        "U",
+        "D",
+        "H"
+      ],
+      "nextReview": "Cost-help guide completed in batch twenty; prioritize the next distinct need using current sources and existing coverage."
+    },
+    {
+      "name": "Connecticut",
+      "slug": "connecticut",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/connecticut/",
+          "title": "Best Medicare Supplement Plans in Connecticut 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/connecticut-medigap-plans/",
+          "title": "Connecticut Medigap Plans",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/connecticut/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in Connecticut",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/connecticut/",
+          "title": "Medicare Part D Plans in Connecticut: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/connecticut/medicare-under-65/",
+          "title": "Medicare Under 65 in Connecticut: Eligibility and Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/connecticut/changing-medicare-coverage/",
+          "title": "Changing Medicare Coverage in Connecticut",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "State cost assistance and application criteria; Medigap switching remains in existing guide initially.",
+      "completedTopics": [
+        "H",
+        "D",
+        "U",
+        "C"
+      ],
+      "nextReview": "Changing-coverage guide completed in batch 33. Prioritize remaining distinct needs; birthday-blog corrections recorded in batch 33 editorial review."
+    },
+    {
+      "name": "Delaware",
+      "slug": "delaware",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/delaware/",
+          "title": "Best Medicare Supplement Plans in Delaware 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/blog/delaware-birthday-rule/",
+          "title": "Delaware Birthday Rule: How it Helps You Change Medigap Plans",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/delaware/",
+          "title": "Medicare Part D Plans in Delaware: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/delaware/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in Delaware",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/delaware/medicare-under-65/",
+          "title": "Medicare Under 65 in Delaware: Eligibility and Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/delaware/changing-medicare-coverage/",
+          "title": "Changing Medicare Coverage in Delaware",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "Build drug comparison depth; reuse birthday-rule article for switching.",
+      "completedTopics": [
+        "D",
+        "H",
+        "U",
+        "C"
+      ],
+      "nextReview": "Changing-coverage guide completed in batch 32. Prioritize remaining distinct needs; birthday-blog corrections recorded in batch 32 editorial review."
+    },
+    {
+      "name": "Florida",
+      "slug": "florida",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/florida/",
+          "title": "Best Medicare Supplement Plans in Florida 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/florida-medigap-plans/",
+          "title": "Florida Medigap Plans",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/florida/plan-g/",
+          "title": "Best Medicare Supplement Plan G Rates in Florida (2026)",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/florida/plan-n/",
+          "title": "Best Medicare Supplement Plan N Rates in Florida (2026)",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/florida/",
+          "title": "Medicare Part D Plans in Florida: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/florida/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in Florida",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/florida/medicare-under-65/",
+          "title": "Medicare Under 65 in Florida: Eligibility and Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/florida/changing-medicare-coverage/",
+          "title": "Changing Medicare Coverage in Florida",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "Next batch: matched-year plan/carrier examples and pharmacy comparisons.",
+      "completedTopics": [
+        "D",
+        "H",
+        "U",
+        "C"
+      ],
+      "nextReview": "Changing-coverage guide completed in batch 35. Review Texas time-limited protection after March 31, 2027; see batch editorial review for maintenance."
+    },
+    {
+      "name": "Georgia",
+      "slug": "georgia",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/georgia/",
+          "title": "Best Medicare Supplement Plans in Georgia 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/georgia-medigap-plans/",
+          "title": "Georgia Medigap Plans",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/georgia/plan-g/",
+          "title": "Best Medicare Supplement Plan G Rates in Georgia (2026)",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/georgia/plan-n/",
+          "title": "Best Medicare Supplement Plan N Rates in Georgia (2026)",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/blog/medicare-options-georgia/",
+          "title": "Best Medicare Options in Georgia: A Clear 2026 Guide to Choosing the Right Plan",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/georgia/",
+          "title": "Medicare Part D Plans in Georgia: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/georgia/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in Georgia",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/georgia/medicare-under-65/",
+          "title": "Medicare Under 65 in Georgia: Eligibility and Coverage",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A",
+        "C"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "Add drug comparison depth; reuse existing Georgia options blog.",
+      "completedTopics": [
+        "D",
+        "H",
+        "U"
+      ],
+      "nextReview": "Under-65 guide completed in batch twenty-six; prioritize the next distinct need using current sources and existing coverage."
+    },
+    {
+      "name": "Hawaii",
+      "slug": "hawaii",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/hawaii/",
+          "title": "Best Medicare Supplement Plans in Hawaii 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/blog/hmsa-plan-termination-may-raise-costs-for-hawaii-seniors/",
+          "title": "HMSA Medicare Plan Changes: 2027 Guide for Seniors",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/hawaii/changing-medicare-coverage/",
+          "title": "Changing Medicare Coverage in Hawaii",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/hawaii/",
+          "title": "Medicare Part D Plans in Hawaii: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/hawaii/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in Hawaii",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/hawaii/medicare-under-65/",
+          "title": "Medicare Under 65 in Hawaii: Eligibility and Coverage",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "Coordinate coverage changes and local access; review existing HMSA termination article first.",
+      "completedTopics": [
+        "C",
+        "D",
+        "H",
+        "U"
+      ],
+      "nextReview": "Under-65 guide completed in batch thirty-one; prioritize the next distinct need using current sources and existing coverage."
+    },
+    {
+      "name": "Idaho",
+      "slug": "idaho",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/idaho/",
+          "title": "Best Medicare Supplement Plans in Idaho 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/blog/idaho-birthday-rule/",
+          "title": "Idaho Birthday Rule: How it Helps You Change Medigap Plans",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/idaho/",
+          "title": "Medicare Part D Plans in Idaho: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/idaho/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in Idaho",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/idaho/medicare-under-65/",
+          "title": "Medicare Under 65 in Idaho: Eligibility and Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/idaho/changing-medicare-coverage/",
+          "title": "Changing Medicare Coverage in Idaho",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "Drug comparisons; reuse existing birthday-rule article.",
+      "completedTopics": [
+        "D",
+        "H",
+        "U",
+        "C"
+      ],
+      "nextReview": "Changing-coverage guide completed in batch 32. Prioritize remaining distinct needs; birthday-blog corrections recorded in batch 32 editorial review."
+    },
+    {
+      "name": "Illinois",
+      "slug": "illinois",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/illinois/changing-medicare-coverage/",
+          "title": "Changing Medicare Coverage in Illinois: Switching Plans and Coordinating Dates",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/illinois/medicare-under-65/",
+          "title": "Medicare Under 65 in Illinois: Coverage Options and Medigap Rights",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/illinois/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in Illinois",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/illinois/",
+          "title": "Medicare Part D Plans in Illinois: Compare Prescription Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-c/medicare-advantage-plans/illinois/",
+          "title": "How to Compare Medicare Advantage Plans in Illinois by County",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/illinois/",
+          "title": "Medicare Supplement Plans in Illinois: Coverage and Costs",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/illinois/plan-g/",
+          "title": "Compare Medicare Supplement Plan G Coverage and Costs in Illinois (2026)",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/illinois/plan-n/",
+          "title": "Compare Medicare Supplement Plan N Coverage and Costs in Illinois (2026)",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/blog/illinois-birthday-rule/",
+          "title": "Illinois Birthday Rule: How it Helps You Change Medigap Plans",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [],
+      "advantageException": false,
+      "next": "—",
+      "rationale": "Core cluster exists. Maintain and strengthen existing pages rather than add a duplicate."
+    },
+    {
+      "name": "Indiana",
+      "slug": "indiana",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/indiana/",
+          "title": "Best Medicare Supplement Plans in Indiana 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/indiana/changing-medicare-coverage/",
+          "title": "Changing Medicare Coverage in Indiana",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/indiana/",
+          "title": "Medicare Part D Plans in Indiana: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/indiana/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in Indiana",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/indiana/medicare-under-65/",
+          "title": "Medicare Under 65 in Indiana: Eligibility and Coverage",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "Detailed state switching protections and practical replacement checklist.",
+      "completedTopics": [
+        "C",
+        "D",
+        "H",
+        "U"
+      ],
+      "nextReview": "Under-65 guide completed in batch twenty-eight; prioritize the next distinct need using current sources and existing coverage."
+    },
+    {
+      "name": "Iowa",
+      "slug": "iowa",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/iowa/",
+          "title": "Best Medicare Supplement Plans in Iowa 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/iowa/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in Iowa",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/iowa/",
+          "title": "Medicare Part D Plans in Iowa: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/iowa/medicare-under-65/",
+          "title": "Medicare Under 65 in Iowa: Eligibility and Coverage",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A",
+        "C"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "Application help and state assistance navigation.",
+      "completedTopics": [
+        "H",
+        "D",
+        "U"
+      ],
+      "nextReview": "Under-65 guide completed in batch thirty; prioritize the next distinct need using current sources and existing coverage."
+    },
+    {
+      "name": "Kansas",
+      "slug": "kansas",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/kansas/",
+          "title": "Best Medicare Supplement Plans in Kansas 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/kansas/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in Kansas",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/kansas/",
+          "title": "Medicare Part D Plans in Kansas: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/kansas/medicare-under-65/",
+          "title": "Medicare Under 65 in Kansas: Eligibility and Coverage",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A",
+        "C"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "Application help and state assistance navigation.",
+      "completedTopics": [
+        "H",
+        "D",
+        "U"
+      ],
+      "nextReview": "Under-65 guide completed in batch twenty-nine; prioritize the next distinct need using current sources and existing coverage."
+    },
+    {
+      "name": "Kentucky",
+      "slug": "kentucky",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/kentucky/",
+          "title": "Best Medicare Supplement Plans in Kentucky 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/kentucky-medigap-plans/",
+          "title": "Kentucky Medigap Plans",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/blog/kentucky-birthday-rule/",
+          "title": "Kentucky Birthday Rule: How it Helps You Change Medigap Plans",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/kentucky/",
+          "title": "Medicare Part D Plans in Kentucky: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/kentucky/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in Kentucky",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/kentucky/medicare-under-65/",
+          "title": "Medicare Under 65 in Kentucky: Eligibility and Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/kentucky/changing-medicare-coverage/",
+          "title": "Changing Medicare Coverage in Kentucky",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "Drug comparisons; reuse birthday-rule article.",
+      "completedTopics": [
+        "D",
+        "H",
+        "U",
+        "C"
+      ],
+      "nextReview": "Changing-coverage guide completed in batch 32. Prioritize remaining distinct needs; birthday-blog corrections recorded in batch 32 editorial review."
+    },
+    {
+      "name": "Louisiana",
+      "slug": "louisiana",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/louisiana/",
+          "title": "Best Medicare Supplement Plans in Louisiana 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/louisiana-medigap-plans/",
+          "title": "Louisiana Medigap Plans",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/blog/louisiana-birthday-rule/",
+          "title": "Louisiana Birthday Rule: How it Helps You Change Medigap Plans",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/louisiana/",
+          "title": "Medicare Part D Plans in Louisiana: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/louisiana/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in Louisiana",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/louisiana/medicare-under-65/",
+          "title": "Medicare Under 65 in Louisiana: Eligibility and Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/louisiana/changing-medicare-coverage/",
+          "title": "Changing Medicare Coverage in Louisiana",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "Drug comparisons; reuse birthday-rule article.",
+      "completedTopics": [
+        "D",
+        "H",
+        "U",
+        "C"
+      ],
+      "nextReview": "Changing-coverage guide completed in batch 34. Prioritize remaining distinct needs; see batch editorial review for separate existing-blog maintenance."
+    },
+    {
+      "name": "Maine",
+      "slug": "maine",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/maine/",
+          "title": "Best Medicare Supplement Plans in Maine 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/maine/changing-medicare-coverage/",
+          "title": "Changing Medicare Coverage in Maine",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/maine/",
+          "title": "Medicare Part D Plans in Maine: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/maine/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in Maine",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/maine/medicare-under-65/",
+          "title": "Medicare Under 65 in Maine: Eligibility and Coverage",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "Conditional replacement and trial rights need worked examples.",
+      "completedTopics": [
+        "C",
+        "D",
+        "H",
+        "U"
+      ],
+      "nextReview": "Under-65 guide completed in batch twenty-eight; prioritize the next distinct need using current sources and existing coverage."
+    },
+    {
+      "name": "Maryland",
+      "slug": "maryland",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/maryland/",
+          "title": "Best Medicare Supplement Plans in Maryland 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/maryland-medigap-plans/",
+          "title": "Maryland Medigap Plans",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/blog/maryland-medicare-supplement-birthday-rule/",
+          "title": "Maryland Birthday Rule: How it Helps You Change Medigap Plans",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/maryland/medicare-under-65/",
+          "title": "Medicare Under 65 in Maryland: Eligibility and Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/maryland/",
+          "title": "Medicare Part D Plans in Maryland: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/maryland/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in Maryland",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/maryland/changing-medicare-coverage/",
+          "title": "Changing Medicare Coverage in Maryland",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "State under-65 eligibility and policy choices; reuse birthday-rule blog.",
+      "completedTopics": [
+        "U",
+        "D",
+        "H",
+        "C"
+      ],
+      "nextReview": "Changing-coverage guide completed in batch 34. Prioritize remaining distinct needs; see batch editorial review for separate existing-blog maintenance."
+    },
+    {
+      "name": "Massachusetts",
+      "slug": "massachusetts",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/massachusetts/",
+          "title": "Best Medicare Supplement Plans in Massachusetts 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/massachusetts-medigap-plans/",
+          "title": "Massachusetts Medigap Plans",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/massachusetts/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in Massachusetts",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/massachusetts/",
+          "title": "Medicare Part D Plans in Massachusetts: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/massachusetts/medicare-under-65/",
+          "title": "Medicare Under 65 in Massachusetts: Eligibility and Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/massachusetts/changing-medicare-coverage/",
+          "title": "Changing Medicare Coverage in Massachusetts",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "State assistance navigation; Core/Supplement designs belong in Medigap guide.",
+      "completedTopics": [
+        "H",
+        "D",
+        "U",
+        "C"
+      ],
+      "nextReview": "Changing-coverage guide completed in batch 33. Prioritize remaining distinct needs; birthday-blog corrections recorded in batch 33 editorial review."
+    },
+    {
+      "name": "Michigan",
+      "slug": "michigan",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/michigan/",
+          "title": "Best Medicare Supplement Plans in Michigan 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/michigan-medigap-plans/",
+          "title": "Michigan Medigap Plans",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/michigan/plan-g/",
+          "title": "Best Medicare Supplement Plan G Rates in Michigan (2026)",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/michigan/plan-n/",
+          "title": "Best Medicare Supplement Plan N Rates in Michigan (2026)",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/michigan/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in Michigan",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/michigan/",
+          "title": "Medicare Part D Plans in Michigan: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/michigan/medicare-under-65/",
+          "title": "Medicare Under 65 in Michigan: Eligibility and Coverage",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A",
+        "C"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "Build drug comparisons alongside existing G/N guides.",
+      "completedTopics": [
+        "H",
+        "D",
+        "U"
+      ],
+      "nextReview": "Under-65 guide completed in batch twenty-six; prioritize the next distinct need using current sources and existing coverage."
+    },
+    {
+      "name": "Minnesota",
+      "slug": "minnesota",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/minnesota/",
+          "title": "Compare Medicare Supplement Plans in Minnesota (2026–2027)",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/minnesota/plan-n/",
+          "title": "Compare Medicare Supplement Plan N Rates in Minnesota (2026–2027)",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/minnesota-medigap-plans/",
+          "title": "Minnesota Medigap Plans",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/minnesota/changing-medicare-coverage/",
+          "title": "Changing Medicare Coverage in Minnesota",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/minnesota/",
+          "title": "Medicare Part D Plans in Minnesota: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/minnesota/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in Minnesota",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/minnesota/medicare-under-65/",
+          "title": "Medicare Under 65 in Minnesota: Eligibility and Coverage",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "State-specific coverage changes and plan designs; retain existing Minnesota Plan N page.",
+      "completedTopics": [
+        "C",
+        "D",
+        "H",
+        "U"
+      ],
+      "nextReview": "Under-65 guide completed in batch twenty-seven; prioritize the next distinct need using current sources and existing coverage."
+    },
+    {
+      "name": "Mississippi",
+      "slug": "mississippi",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/mississippi/",
+          "title": "Best Medicare Supplement Plans in Mississippi 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/mississippi-medigap-plans/",
+          "title": "Mississippi Medigap Plans",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/mississippi/medicare-under-65/",
+          "title": "Medicare Under 65 in Mississippi: Eligibility and Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/mississippi/",
+          "title": "Medicare Part D Plans in Mississippi: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/mississippi/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in Mississippi",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A",
+        "C"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "State access and application protections deserve distinct treatment.",
+      "completedTopics": [
+        "U",
+        "D",
+        "H"
+      ],
+      "nextReview": "Cost-help guide completed in batch twenty-two; prioritize the next distinct need using current sources and existing coverage."
+    },
+    {
+      "name": "Missouri",
+      "slug": "missouri",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/missouri/",
+          "title": "Best Medicare Supplement Plans in Missouri 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/missouri-medigap-plans/",
+          "title": "Missouri Medigap Plans",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/missouri/changing-medicare-coverage/",
+          "title": "Changing Medicare Coverage in Missouri",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/missouri/",
+          "title": "Medicare Part D Plans in Missouri: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/missouri/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in Missouri",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/missouri/medicare-under-65/",
+          "title": "Medicare Under 65 in Missouri: Eligibility and Coverage",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "Anniversary-based replacement process; expand existing guide first if sufficient.",
+      "completedTopics": [
+        "C",
+        "D",
+        "H",
+        "U"
+      ],
+      "nextReview": "Under-65 guide completed in batch twenty-eight; prioritize the next distinct need using current sources and existing coverage."
+    },
+    {
+      "name": "Montana",
+      "slug": "montana",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/montana/",
+          "title": "Best Medicare Supplement Plans in Montana 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/montana/medicare-under-65/",
+          "title": "Medicare Under 65 in Montana: Eligibility and Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/montana/",
+          "title": "Medicare Part D Plans in Montana: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/montana/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in Montana",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A",
+        "C"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "Resolve under-65 application questions beyond the hub summary.",
+      "completedTopics": [
+        "U",
+        "D",
+        "H"
+      ],
+      "nextReview": "Cost-help guide completed in batch twenty-two; prioritize the next distinct need using current sources and existing coverage."
+    },
+    {
+      "name": "Nebraska",
+      "slug": "nebraska",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/nebraska/",
+          "title": "Best Medicare Supplement Plans in Nebraska 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/nebraska-medigap-plans/",
+          "title": "Nebraska Medigap Plans",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/nebraska/medicare-under-65/",
+          "title": "Medicare Under 65 in Nebraska: Eligibility and Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/nebraska/",
+          "title": "Medicare Part D Plans in Nebraska: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/nebraska/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in Nebraska",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A",
+        "C"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "State under-65 access and policy conditions.",
+      "completedTopics": [
+        "U",
+        "D",
+        "H"
+      ],
+      "nextReview": "Cost-help guide completed in batch twenty-three; prioritize the next distinct need using current sources and existing coverage."
+    },
+    {
+      "name": "Nevada",
+      "slug": "nevada",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/nevada/",
+          "title": "Best Medicare Supplement Plans in Nevada 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/blog/nevada-birthday-rule/",
+          "title": "Nevada Birthday Rule: How it Helps You Change Medigap Plans",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/nevada/medicare-under-65/",
+          "title": "Medicare Under 65 in Nevada: Eligibility and Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/nevada/",
+          "title": "Medicare Part D Plans in Nevada: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/nevada/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in Nevada",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/nevada/changing-medicare-coverage/",
+          "title": "Changing Medicare Coverage in Nevada",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "Under-65 eligibility and policy choices; reuse birthday-rule blog.",
+      "completedTopics": [
+        "U",
+        "D",
+        "H",
+        "C"
+      ],
+      "nextReview": "Changing-coverage guide completed in batch 33. Prioritize remaining distinct needs; birthday-blog corrections recorded in batch 33 editorial review."
+    },
+    {
+      "name": "New Hampshire",
+      "slug": "new-hampshire",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/new-hampshire/",
+          "title": "Best Medicare Supplement Plans in New Hampshire 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/new-hampshire/medicare-under-65/",
+          "title": "Medicare Under 65 in New Hampshire: Eligibility and Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/new-hampshire/",
+          "title": "Medicare Part D Plans in New Hampshire: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/new-hampshire/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in New Hampshire",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/new-hampshire/changing-medicare-coverage/",
+          "title": "Changing Medicare Coverage in New Hampshire",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "Part B-linked under-65 enrollment and prior-coverage questions.",
+      "completedTopics": [
+        "U",
+        "D",
+        "H",
+        "C"
+      ],
+      "nextReview": "Changing-coverage guide completed in batch 35. Review Texas time-limited protection after March 31, 2027; see batch editorial review for maintenance."
+    },
+    {
+      "name": "New Jersey",
+      "slug": "new-jersey",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/new-jersey/",
+          "title": "Medicare Supplement (Medigap) Plans in New Jersey",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/new-jersey-medigap-plans/",
+          "title": "New Jersey Medigap Plans",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/new-jersey/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in New Jersey",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/new-jersey/",
+          "title": "Medicare Part D Plans in New Jersey: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/new-jersey/medicare-under-65/",
+          "title": "Medicare Under 65 in New Jersey: Eligibility and Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/new-jersey/changing-medicare-coverage/",
+          "title": "Changing Medicare Coverage in New Jersey",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "Next batch: PAAD, Senior Gold, NJSave and federal assistance coordination.",
+      "completedTopics": [
+        "H",
+        "D",
+        "U",
+        "C"
+      ],
+      "nextReview": "Changing-coverage guide completed in batch 35. Review Texas time-limited protection after March 31, 2027; see batch editorial review for maintenance."
+    },
+    {
+      "name": "New Mexico",
+      "slug": "new-mexico",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/new-mexico/",
+          "title": "Best Medicare Supplement Plans in New Mexico 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/new-mexico-medigap-plans/",
+          "title": "New Mexico Medigap Plans",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/new-mexico/changing-medicare-coverage/",
+          "title": "Changing Medicare Coverage in New Mexico",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/new-mexico/",
+          "title": "Medicare Part D Plans in New Mexico: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/new-mexico/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in New Mexico",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/new-mexico/medicare-under-65/",
+          "title": "Medicare Under 65 in New Mexico: Eligibility and Coverage",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "Explain effective dates and state replacement protections without implying early applicability.",
+      "completedTopics": [
+        "C",
+        "D",
+        "H",
+        "U"
+      ],
+      "nextReview": "Under-65 guide completed in batch thirty-one; prioritize the next distinct need using current sources and existing coverage."
+    },
+    {
+      "name": "New York",
+      "slug": "new-york",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/new-york/",
+          "title": "Best Medicare Supplement Plans in New York 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/new-york-medigap-plans/",
+          "title": "New York Medigap Plans",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/new-york/plan-g/",
+          "title": "Best Medicare Supplement Plan G Rates in New York (2026)",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/new-york/plan-n/",
+          "title": "Best Medicare Supplement Plan N Rates in New York (2026)",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/new-york/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in New York",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/new-york/",
+          "title": "Medicare Part D Plans in New York: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/new-york/medicare-under-65/",
+          "title": "Medicare Under 65 in New York: Eligibility and Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/new-york/changing-medicare-coverage/",
+          "title": "Changing Medicare Coverage in New York",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "Next batch: EPIC, MSP, Extra Help and enrollment/application coordination.",
+      "completedTopics": [
+        "H",
+        "D",
+        "U",
+        "C"
+      ],
+      "nextReview": "Changing-coverage guide completed in batch 33. Prioritize remaining distinct needs; birthday-blog corrections recorded in batch 33 editorial review."
+    },
+    {
+      "name": "North Carolina",
+      "slug": "north-carolina",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/north-carolina/",
+          "title": "Best Medicare Supplement Plans in North Carolina 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/north-carolina/plan-g/",
+          "title": "Best Medicare Supplement Plan G Rates in North Carolina (2026)",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/north-carolina/plan-n/",
+          "title": "Best Medicare Supplement Plan N Rates in North Carolina (2026)",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/north-carolina/",
+          "title": "Medicare Part D Plans in North Carolina: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/north-carolina/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in North Carolina",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/north-carolina/medicare-under-65/",
+          "title": "Medicare Under 65 in North Carolina: Eligibility and Coverage",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A",
+        "C"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "Drug comparisons alongside existing G/N guides.",
+      "completedTopics": [
+        "D",
+        "H",
+        "U"
+      ],
+      "nextReview": "Under-65 guide completed in batch twenty-six; prioritize the next distinct need using current sources and existing coverage."
+    },
+    {
+      "name": "North Dakota",
+      "slug": "north-dakota",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/north-dakota/",
+          "title": "Best Medicare Supplement Plans in North Dakota 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/north-dakota/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in North Dakota",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/north-dakota/",
+          "title": "Medicare Part D Plans in North Dakota: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/north-dakota/medicare-under-65/",
+          "title": "Medicare Under 65 in North Dakota: Eligibility and Coverage",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A",
+        "C"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "SHIP and application pathways; under-65 alternatives can initially remain in hub.",
+      "completedTopics": [
+        "H",
+        "D",
+        "U"
+      ],
+      "nextReview": "Under-65 guide completed in batch thirty-one; prioritize the next distinct need using current sources and existing coverage."
+    },
+    {
+      "name": "Ohio",
+      "slug": "ohio",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/ohio/",
+          "title": "Best Medicare Supplement Plans in Ohio 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/ohio-medigap-plans/",
+          "title": "Ohio Medigap Plans",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/ohio/plan-g/",
+          "title": "Best Medicare Supplement Plan G Rates in Ohio (2026)",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/ohio/plan-n/",
+          "title": "Best Medicare Supplement Plan N Rates in Ohio (2026)",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/ohio/",
+          "title": "Medicare Part D Plans in Ohio: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/ohio/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in Ohio",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/ohio/medicare-under-65/",
+          "title": "Medicare Under 65 in Ohio: Eligibility and Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/ohio/changing-medicare-coverage/",
+          "title": "Changing Medicare Coverage in Ohio",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "Drug comparisons alongside existing G/N guides.",
+      "completedTopics": [
+        "D",
+        "H",
+        "U",
+        "C"
+      ],
+      "nextReview": "Changing-coverage guide completed in batch 35. Review Texas time-limited protection after March 31, 2027; see batch editorial review for maintenance."
+    },
+    {
+      "name": "Oklahoma",
+      "slug": "oklahoma",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/oklahoma/",
+          "title": "Best Medicare Supplement Plans in Oklahoma 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/oklahoma-medigap-plans/",
+          "title": "Oklahoma Medigap Plans",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/blog/oklahoma-birthday-rule/",
+          "title": "Oklahoma Birthday Rule: How it Helps You Change Medigap Plans",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/oklahoma/medicare-under-65/",
+          "title": "Medicare Under 65 in Oklahoma: Eligibility and Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/oklahoma/",
+          "title": "Medicare Part D Plans in Oklahoma: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/oklahoma/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in Oklahoma",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/oklahoma/changing-medicare-coverage/",
+          "title": "Changing Medicare Coverage in Oklahoma",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "Under-65 application protections; reuse birthday/switching article.",
+      "completedTopics": [
+        "U",
+        "D",
+        "H",
+        "C"
+      ],
+      "nextReview": "Changing-coverage guide completed in batch 34. Prioritize remaining distinct needs; see batch editorial review for separate existing-blog maintenance."
+    },
+    {
+      "name": "Oregon",
+      "slug": "oregon",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/oregon/",
+          "title": "Best Medicare Supplement Plans in Oregon 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/oregon-medigap-plans/",
+          "title": "Oregon Medigap Plans",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/blog/oregon-birthday-rule/",
+          "title": "Oregon Birthday Rule: How it Helps You Change Medigap Plans",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/oregon/",
+          "title": "Medicare Part D Plans in Oregon: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/oregon/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in Oregon",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/oregon/medicare-under-65/",
+          "title": "Medicare Under 65 in Oregon: Eligibility and Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/oregon/changing-medicare-coverage/",
+          "title": "Changing Medicare Coverage in Oregon",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "Drug comparisons; reuse birthday-rule article.",
+      "completedTopics": [
+        "D",
+        "H",
+        "U",
+        "C"
+      ],
+      "nextReview": "Changing-coverage guide completed in batch 33. Prioritize remaining distinct needs; birthday-blog corrections recorded in batch 33 editorial review."
+    },
+    {
+      "name": "Pennsylvania",
+      "slug": "pennsylvania",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/pennsylvania/",
+          "title": "Best Medicare Supplement Plans in Pennsylvania 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/pennsylvania-medigap-plans/",
+          "title": "Pennsylvania Medigap Plans",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/pennsylvania/plan-g/",
+          "title": "Best Medicare Supplement Plan G Rates in Pennsylvania (2026)",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/pennsylvania/plan-n/",
+          "title": "Best Medicare Supplement Plan N Rates in Pennsylvania (2026)",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/pennsylvania/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in Pennsylvania",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/pennsylvania/",
+          "title": "Medicare Part D Plans in Pennsylvania: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/pennsylvania/medicare-under-65/",
+          "title": "Medicare Under 65 in Pennsylvania: Eligibility and Coverage",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A",
+        "C"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "Next batch: pharmaceutical PACE/PACENET, MSP and Extra Help coordination.",
+      "completedTopics": [
+        "H",
+        "D",
+        "U"
+      ],
+      "nextReview": "Under-65 guide completed in batch twenty-five; prioritize the next distinct need using current sources and existing coverage."
+    },
+    {
+      "name": "Rhode Island",
+      "slug": "rhode-island",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/rhode-island/",
+          "title": "Best Medicare Supplement Plans in Rhode Island 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/rhode-island/changing-medicare-coverage/",
+          "title": "Changing Medicare Coverage in Rhode Island",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/rhode-island/",
+          "title": "Medicare Part D Plans in Rhode Island: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/rhode-island/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in Rhode Island",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/rhode-island/medicare-under-65/",
+          "title": "Medicare Under 65 in Rhode Island: Eligibility and Coverage",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "Coverage-history conditions and annual Medigap changes require a practical decision guide.",
+      "completedTopics": [
+        "C",
+        "D",
+        "H",
+        "U"
+      ],
+      "nextReview": "Under-65 guide completed in batch twenty-nine; prioritize the next distinct need using current sources and existing coverage."
+    },
+    {
+      "name": "South Carolina",
+      "slug": "south-carolina",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/south-carolina/",
+          "title": "Best Medicare Supplement Plans in South Carolina 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/south-carolina/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in South Carolina",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/south-carolina/",
+          "title": "Medicare Part D Plans in South Carolina: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/south-carolina/medicare-under-65/",
+          "title": "Medicare Under 65 in South Carolina: Eligibility and Coverage",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A",
+        "C"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "State assistance applications and counseling.",
+      "completedTopics": [
+        "H",
+        "D",
+        "U"
+      ],
+      "nextReview": "Under-65 guide completed in batch twenty-six; prioritize the next distinct need using current sources and existing coverage."
+    },
+    {
+      "name": "South Dakota",
+      "slug": "south-dakota",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/south-dakota/",
+          "title": "Best Medicare Supplement Plans in South Dakota 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/south-dakota/medicare-under-65/",
+          "title": "Medicare Under 65 in South Dakota: Eligibility and Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/south-dakota/",
+          "title": "Medicare Part D Plans in South Dakota: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/south-dakota/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in South Dakota",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A",
+        "C"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "Protected under-65 access and application steps.",
+      "completedTopics": [
+        "U",
+        "D",
+        "H"
+      ],
+      "nextReview": "Cost-help guide completed in batch twenty-four; prioritize the next distinct need using current sources and existing coverage."
+    },
+    {
+      "name": "Tennessee",
+      "slug": "tennessee",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/tennessee/",
+          "title": "Best Medicare Supplement Plans in Tennessee 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/tennessee-medigap-plans/",
+          "title": "Tennessee Medigap Plans",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/tennessee/",
+          "title": "Medicare Part D Plans in Tennessee: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/tennessee/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in Tennessee",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/tennessee/medicare-under-65/",
+          "title": "Medicare Under 65 in Tennessee: Eligibility and Coverage",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A",
+        "C"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "Drug-plan comparisons and accessible pharmacy choices.",
+      "completedTopics": [
+        "D",
+        "H",
+        "U"
+      ],
+      "nextReview": "Under-65 guide completed in batch twenty-six; prioritize the next distinct need using current sources and existing coverage."
+    },
+    {
+      "name": "Texas",
+      "slug": "texas",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/texas/",
+          "title": "Best Medicare Supplement Plans in Texas 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/texas-medigap-plans/",
+          "title": "Texas Medigap Plans",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/texas/plan-g/",
+          "title": "Best Medicare Supplement Plan G Rates in Texas (2026)",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/texas/plan-n/",
+          "title": "Best Medicare Supplement Plan N Rates in Texas (2026)",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/blog/bcbs-texas-ending-medicare-advantage-plans-steps-for-2027/",
+          "title": "BCBS Texas Medicare Advantage Exit: What To Do",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/texas/medicare-under-65/",
+          "title": "Medicare Under 65 in Texas: Eligibility and Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/texas/",
+          "title": "Medicare Part D Plans in Texas: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/texas/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in Texas",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/texas/changing-medicare-coverage/",
+          "title": "Changing Medicare Coverage in Texas",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "Next batch: distinguish disability, ESRD and ALS eligibility and protections.",
+      "completedTopics": [
+        "U",
+        "D",
+        "H",
+        "C"
+      ],
+      "nextReview": "Changing-coverage guide completed in batch 35. Review Texas time-limited protection after March 31, 2027; see batch editorial review for maintenance."
+    },
+    {
+      "name": "Utah",
+      "slug": "utah",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/utah/",
+          "title": "Best Medicare Supplement Plans in Utah (2026)",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/blog/virginia-utah-adopt-medigap-birthday-rules-expanding-consumer-choice/",
+          "title": "Virginia and Utah Adopt Medigap Birthday Rules: What it Means for You",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/blog/utah-birthday-rule/",
+          "title": "Utah Birthday Rule: How it Helps You Change Medigap Plans",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/utah/",
+          "title": "Medicare Part D Plans in Utah: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/utah/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in Utah",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/utah/medicare-under-65/",
+          "title": "Medicare Under 65 in Utah: Eligibility and Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/utah/changing-medicare-coverage/",
+          "title": "Changing Medicare Coverage in Utah",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "Drug comparisons; reuse birthday-rule article.",
+      "completedTopics": [
+        "D",
+        "H",
+        "U",
+        "C"
+      ],
+      "nextReview": "Changing-coverage guide completed in batch 32. Prioritize remaining distinct needs; birthday-blog corrections recorded in batch 32 editorial review."
+    },
+    {
+      "name": "Vermont",
+      "slug": "vermont",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/vermont/",
+          "title": "Best Medicare Supplement Plans in Vermont (2026)",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/vermont-medigap-plans/",
+          "title": "Vermont Medigap Plans",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/vermont/changing-medicare-coverage/",
+          "title": "Changing Medicare Coverage in Vermont",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/vermont/",
+          "title": "Medicare Part D Plans in Vermont: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/vermont/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in Vermont",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/vermont/medicare-under-65/",
+          "title": "Medicare Under 65 in Vermont: Eligibility and Coverage",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "State Medigap application and pricing rules; avoid generic switching copy.",
+      "completedTopics": [
+        "C",
+        "D",
+        "H",
+        "U"
+      ],
+      "nextReview": "Under-65 guide completed in batch twenty-nine; prioritize the next distinct need using current sources and existing coverage."
+    },
+    {
+      "name": "Virginia",
+      "slug": "virginia",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/virginia/",
+          "title": "Best Medicare Supplement Plans in Virginia 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/virginia-medigap-plans/",
+          "title": "Virginia Medigap Plans",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/blog/virginia-utah-adopt-medigap-birthday-rules-expanding-consumer-choice/",
+          "title": "Virginia and Utah Adopt Medigap Birthday Rules: What it Means for You",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/blog/virginia-birthday-rule/",
+          "title": "Virginia Birthday Rule: How it Helps You Change Medigap Plans",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/virginia/medicare-under-65/",
+          "title": "Medicare Under 65 in Virginia: Eligibility and Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/virginia/",
+          "title": "Medicare Part D Plans in Virginia: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/virginia/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in Virginia",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/virginia/changing-medicare-coverage/",
+          "title": "Changing Medicare Coverage in Virginia",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "Under-65 access; reuse existing birthday-rule articles.",
+      "completedTopics": [
+        "U",
+        "D",
+        "H",
+        "C"
+      ],
+      "nextReview": "Changing-coverage guide completed in batch 34. Prioritize remaining distinct needs; see batch editorial review for separate existing-blog maintenance."
+    },
+    {
+      "name": "Washington",
+      "slug": "washington",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/washington/",
+          "title": "Best Medicare Supplement Plans in Washington State 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/washington/changing-medicare-coverage/",
+          "title": "Changing Medicare Coverage in Washington",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/washington/",
+          "title": "Medicare Part D Plans in Washington: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/washington/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in Washington",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/washington/medicare-under-65/",
+          "title": "Medicare Under 65 in Washington: Eligibility and Coverage",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "Replacement rights and benefit-level decisions.",
+      "completedTopics": [
+        "C",
+        "D",
+        "H",
+        "U"
+      ],
+      "nextReview": "Under-65 guide completed in batch thirty; prioritize the next distinct need using current sources and existing coverage."
+    },
+    {
+      "name": "West Virginia",
+      "slug": "west-virginia",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/west-virginia/",
+          "title": "Best Medicare Supplement Plans in West Virginia (2026)",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/west-virginia/changing-medicare-coverage/",
+          "title": "Changing Medicare Coverage in West Virginia",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/west-virginia/",
+          "title": "Medicare Part D Plans in West Virginia: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/west-virginia/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in West Virginia",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/west-virginia/medicare-under-65/",
+          "title": "Medicare Under 65 in West Virginia: Eligibility and Coverage",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "Conditional birthday replacement rights and issuer restrictions.",
+      "completedTopics": [
+        "C",
+        "D",
+        "H",
+        "U"
+      ],
+      "nextReview": "Under-65 guide completed in batch thirty-one; prioritize the next distinct need using current sources and existing coverage."
+    },
+    {
+      "name": "Wisconsin",
+      "slug": "wisconsin",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/wisconsin/",
+          "title": "Best Medicare Supplement Plans in Wisconsin 2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/wisconsin-medigap-plans/",
+          "title": "Wisconsin Medigap Plans",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/wisconsin/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in Wisconsin",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/wisconsin/",
+          "title": "Medicare Part D Plans in Wisconsin: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/wisconsin/medicare-under-65/",
+          "title": "Medicare Under 65 in Wisconsin: Eligibility and Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/wisconsin/changing-medicare-coverage/",
+          "title": "Changing Medicare Coverage in Wisconsin",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "Assistance navigation; Basic/riders belong in the existing Medigap guide.",
+      "completedTopics": [
+        "H",
+        "D",
+        "U",
+        "C"
+      ],
+      "nextReview": "Changing-coverage guide completed in batch 34. Prioritize remaining distinct needs; see batch editorial review for separate existing-blog maintenance."
+    },
+    {
+      "name": "Wyoming",
+      "slug": "wyoming",
+      "existing": [
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/wyoming/",
+          "title": "Best Medicare Supplement Plans in Wyoming (2026)",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/wyoming-medigap-plans/",
+          "title": "Wyoming Medigap Plans",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/wyoming/changing-medicare-coverage/",
+          "title": "Changing Medicare Coverage in Wyoming",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-part-d/wyoming/",
+          "title": "Medicare Part D Plans in Wyoming: Compare 2027 Coverage",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/wyoming/help-paying-medicare-costs/",
+          "title": "Help Paying Medicare Costs in Wyoming",
+          "status": 200
+        },
+        {
+          "url": "https://www.medicarefaq.com/medicare-by-state/wyoming/medicare-under-65/",
+          "title": "Medicare Under 65 in Wyoming: Eligibility and Coverage",
+          "status": 200
+        }
+      ],
+      "missingDedicated": [
+        "A"
+      ],
+      "advantageException": false,
+      "next": null,
+      "rationale": "Detailed replacement windows and policy conditions.",
+      "completedTopics": [
+        "C",
+        "D",
+        "H",
+        "U"
+      ],
+      "nextReview": "Under-65 guide completed in batch thirty; prioritize the next distinct need using current sources and existing coverage."
+    }
+  ],
+  "updatedAfterPublication": "2026-12-11"
+}

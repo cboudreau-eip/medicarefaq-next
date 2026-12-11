@@ -1,0 +1,247 @@
+{
+  "checked": "2026-12-11T20:58:30.054Z",
+  "base": "https://www.medicarefaq.com",
+  "ok": true,
+  "results": [
+    {
+      "key": "florida-changing-coverage",
+      "url": "https://www.medicarefaq.com/medicare-by-state/florida/changing-medicare-coverage/",
+      "words": 1818,
+      "ctaFraction": 0.125,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "under65Backlink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "texas-changing-coverage",
+      "url": "https://www.medicarefaq.com/medicare-by-state/texas/changing-medicare-coverage/",
+      "words": 1943,
+      "ctaFraction": 0.121,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "under65Backlink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "ohio-changing-coverage",
+      "url": "https://www.medicarefaq.com/medicare-by-state/ohio/changing-medicare-coverage/",
+      "words": 1823,
+      "ctaFraction": 0.123,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "under65Backlink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "new-jersey-changing-coverage",
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-jersey/changing-medicare-coverage/",
+      "words": 1892,
+      "ctaFraction": 0.118,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "under65Backlink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "new-hampshire-changing-coverage",
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-hampshire/changing-medicare-coverage/",
+      "words": 1866,
+      "ctaFraction": 0.121,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "under65Backlink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/medicare-by-state/florida/",
+      "status": 200
+    },
+    {
+      "path": "/original-medicare/medicare-enrollment-periods/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/florida/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-guaranteed-issue/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/switch-medicare-advantage-to-medicare-supplement/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/florida/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/florida/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/florida/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/texas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/texas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/texas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/texas/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/texas/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/ohio/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/ohio/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/ohio/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/ohio/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/ohio/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-jersey/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/new-jersey/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/new-jersey/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-jersey/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-jersey/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-hampshire/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/new-hampshire/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/new-hampshire/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-hampshire/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-hampshire/help-paying-medicare-costs/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}

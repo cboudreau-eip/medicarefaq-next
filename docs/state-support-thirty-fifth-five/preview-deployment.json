@@ -1,0 +1,36 @@
+{
+  "id": "dpl_2Qfj2uWEiCgK6Fojg1JnTRPrUEiP",
+  "name": "medicarefaq-next",
+  "url": "medicarefaq-next-lodnlwmy0-elite-insurance-partners.vercel.app",
+  "type": "LAMBDAS",
+  "state": "READY",
+  "createdAt": 1797022321054,
+  "creator": {
+    "uid": "7Y8jX5fgGtD6GkWte3o2U4jV",
+    "username": "marketing-4862"
+  },
+  "project": {
+    "id": "prj_9bubWg5zAqT7kzEUXmLIvoDqbbA5",
+    "name": "medicarefaq-next",
+    "framework": "nextjs"
+  },
+  "meta": {
+    "githubCommitRef": "codex/state-support-thirty-fifth-five",
+    "githubCommitSha": "1db021424eafba131dd4d449c99c3c9983e48674",
+    "githubCommitMessage": "Add five state Medicare coverage switching guides",
+    "githubRepo": "medicarefaq-next",
+    "githubOrg": "cboudreau-eip"
+  },
+  "alias": [
+    "medicarefaq-next-git-codex-stat-d9bf88-elite-insurance-partners.vercel.app"
+  ],
+  "target": null,
+  "regions": [
+    "iad1"
+  ],
+  "buildingAt": 1797022322320,
+  "ready": 1797022516871,
+  "readyState": "READY",
+  "source": "git",
+  "aliasError": null
+}
