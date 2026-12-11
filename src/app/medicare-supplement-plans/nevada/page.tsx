@@ -60,6 +60,7 @@ export default function NevadaPage() {
     <p className="container my-6">Starting Medicare before 65? Read our <a className="text-[#0066cc] underline" href="/medicare-by-state/nevada/medicare-under-65/">Nevada Medicare under 65 guide</a> for disability enrollment and coverage comparisons.</p>
     <p className="container my-6">Medigap does not include prescription drug coverage. Compare <a className="text-[#0066cc] underline" href="/medicare-part-d/nevada/">Nevada Part D plans and carriers</a> separately using your prescriptions and pharmacies.</p>
     <p className="container my-6">Need assistance with premiums or medical bills? Read <a className="text-[#0066cc] underline" href="/medicare-by-state/nevada/help-paying-medicare-costs/">help paying Medicare costs in Nevada</a> for state programs and application steps.</p>
+    <p className="container my-6">Considering a replacement policy? Read our <a className="text-[#0066cc] underline" href="/medicare-by-state/nevada/changing-medicare-coverage/">Nevada Medicare coverage switching guide</a> before changing coverage.</p>
     <StateHubBacklink slug="nevada" name="Nevada" />
     </SiteLayout>
   );

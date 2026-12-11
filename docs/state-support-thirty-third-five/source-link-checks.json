@@ -1,0 +1,251 @@
+{
+  "ok": false,
+  "checked": "2026-12-11T19:38:19.195Z",
+  "results": [
+    {
+      "url": "https://www.dfs.ny.gov/consumers/health_insurance/information_for_medicare_beneficiaries",
+      "status": 403,
+      "finalUrl": "https://www.dfs.ny.gov/consumers/health_insurance/information_for_medicare_beneficiaries"
+    },
+    {
+      "url": "https://www.dfs.ny.gov/consumers/health_insurance/supplement_plans_rates",
+      "status": 403,
+      "finalUrl": "https://www.dfs.ny.gov/consumers/health_insurance/supplement_plans_rates"
+    },
+    {
+      "url": "https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap",
+      "status": 403,
+      "finalUrl": "https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap"
+    },
+    {
+      "url": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/open-enrollment",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/open-enrollment"
+    },
+    {
+      "url": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-york/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/new-york/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/new-york/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/new-york/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/original-medicare/medicare-enrollment-periods/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/original-medicare/medicare-enrollment-periods/"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/new-york/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/new-york/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/switch-medicare-advantage-to-medicare-supplement/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/switch-medicare-advantage-to-medicare-supplement/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-york/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/new-york/medicare-under-65/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/medicare-guaranteed-issue/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/medicare-guaranteed-issue/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-york/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/new-york/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/connecticut/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/connecticut/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/connecticut/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/connecticut/"
+    },
+    {
+      "url": "https://portal.ct.gov/ads/-/media/ads-beta/choices/ct-medigap-supplement-guide.pdf",
+      "status": 200,
+      "finalUrl": "https://portal.ct.gov/ads/-/media/ads-beta/choices/ct-medigap-supplement-guide.pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/connecticut/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/connecticut/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/connecticut/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/connecticut/"
+    },
+    {
+      "url": "https://portal.ct.gov/cid/consumer-resource-library/health-insurance/medicare-supplement",
+      "status": 200,
+      "finalUrl": "https://portal.ct.gov/cid/consumer-resource-library/health-insurance/medicare-supplement"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/connecticut/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/connecticut/medicare-under-65/"
+    },
+    {
+      "url": "https://portal.ct.gov/ads/programs-and-services/choices",
+      "status": 200,
+      "finalUrl": "https://portal.ct.gov/ads/programs-and-services/choices"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits/massachusetts",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits/massachusetts"
+    },
+    {
+      "url": "https://www.law.cornell.edu/regulations/massachusetts/211-CMR-71-03",
+      "status": 200,
+      "finalUrl": "https://www.law.cornell.edu/regulations/massachusetts/211-CMR-71-03"
+    },
+    {
+      "url": "https://www.mass.gov/doc/20262027-medicare-supplement-product-listing/download",
+      "status": 200,
+      "finalUrl": "https://www.mass.gov/doc/20262027-medicare-supplement-product-listing/download"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/massachusetts/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/massachusetts/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/massachusetts/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/massachusetts/"
+    },
+    {
+      "url": "https://www.mass.gov/shine-program",
+      "status": 200,
+      "finalUrl": "https://www.mass.gov/shine-program"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/massachusetts/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/massachusetts/medicare-under-65/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/massachusetts/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/massachusetts/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/massachusetts/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/massachusetts/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/oregon/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/oregon/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/oregon/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/oregon/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/oregon/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/oregon/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/oregon/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/oregon/medicare-under-65/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/oregon/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/oregon/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.portland.gov/bhr/benefit-offerings/retiree-healthcare/documents/medicare-guide/download",
+      "status": 200,
+      "finalUrl": "https://www.portland.gov/bhr/benefit-offerings/retiree-healthcare/documents/medicare-guide/download"
+    },
+    {
+      "url": "https://shiba.oregon.gov/Pages/index.aspx",
+      "status": 200,
+      "finalUrl": "https://shiba.oregon.gov/Pages/index.aspx"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/nevada/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/nevada/"
+    },
+    {
+      "url": "https://www.leg.state.nv.us/Division/Legal/LawLibrary/nrs/NRS-687B.html",
+      "status": 200,
+      "finalUrl": "https://www.leg.state.nv.us/Division/Legal/LawLibrary/nrs/NRS-687B.html"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/nevada/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/nevada/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/blog/nevada-birthday-rule/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/blog/nevada-birthday-rule/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/nevada/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/nevada/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/nevada/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/nevada/medicare-under-65/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/nevada/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/nevada/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.nevadacareconnection.org/medicare-assistance-program-map/",
+      "status": 200,
+      "finalUrl": "https://www.nevadacareconnection.org/medicare-assistance-program-map/"
+    },
+    {
+      "url": "https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=3777",
+      "status": 200,
+      "finalUrl": "https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=3777"
+    }
+  ]
+}

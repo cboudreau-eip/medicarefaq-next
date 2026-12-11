@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "results": [
+    {
+      "path": "src/data/state-supports/new-york-under-65.json",
+      "contentPreserved": true
+    },
+    {
+      "path": "src/data/state-supports/connecticut-under-65.json",
+      "contentPreserved": true
+    },
+    {
+      "path": "src/data/state-supports/massachusetts-under-65.json",
+      "contentPreserved": true
+    },
+    {
+      "path": "src/data/state-supports/oregon-under-65.json",
+      "contentPreserved": true
+    },
+    {
+      "path": "src/data/state-supports/nevada-under-65.json",
+      "contentPreserved": true
+    }
+  ]
+}

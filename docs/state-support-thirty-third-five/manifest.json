@@ -1,0 +1,32 @@
+[
+  {
+    "key": "new-york-changing-coverage",
+    "path": "/medicare-by-state/new-york/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in New York",
+    "slug": "new-york"
+  },
+  {
+    "key": "connecticut-changing-coverage",
+    "path": "/medicare-by-state/connecticut/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in Connecticut",
+    "slug": "connecticut"
+  },
+  {
+    "key": "massachusetts-changing-coverage",
+    "path": "/medicare-by-state/massachusetts/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in Massachusetts",
+    "slug": "massachusetts"
+  },
+  {
+    "key": "oregon-changing-coverage",
+    "path": "/medicare-by-state/oregon/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in Oregon",
+    "slug": "oregon"
+  },
+  {
+    "key": "nevada-changing-coverage",
+    "path": "/medicare-by-state/nevada/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in Nevada",
+    "slug": "nevada"
+  }
+]
