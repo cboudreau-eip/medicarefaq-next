@@ -27,3 +27,11 @@ Static syntax/preservation, source-link checks, rendered metadata/canonical/sche
 ## Source-link repair
 
 Two Ohio consumer URLs returned 404 in direct requests despite indexed text. Replaced them with the department’s official GovDelivery bulletin and current administrative-code page, both HTTP 200. Checked the code’s Medicaid-loss deadline: later of specified notice or coverage loss, plus 63 days. Final source checker passed all 50 URLs.
+
+## Existing New Jersey blog inspection
+
+Fetched and read the current article body (HTTP 200). It addresses 2027 Medigap product selection, costs and carrier shopping, with a shorter Medigap replacement checklist. The new non-blog page covers transitions among Advantage, Original Medicare, Medigap and Part D, moving, separate election windows and document coordination. Both have some enrollment context; do not expand the new page into another priced Medigap buying guide. Existing blog remains unchanged.
+
+## Visual review
+
+Reviewed Florida mobile, Texas desktop, Ohio mobile, New Jersey desktop and New Hampshire mobile screenshots. Official logo, navigation, Illinois shared layout, title wrapping and readable tables passed. Local development overlays are not part of production. Browser interaction checks passed all five; production tracking remains a release check.
