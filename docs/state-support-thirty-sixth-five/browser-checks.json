@@ -1,12 +1,19 @@
 {
-  "checked": "2026-12-11T21:10:31.132Z",
-  "base": "http://localhost:3036",
+  "checked": "2026-12-11T21:14:32.393Z",
+  "base": "https://www.medicarefaq.com",
   "ok": true,
   "rows": [
     {
       "key": "pennsylvania-changing-coverage",
       "ctaOpensAndCloses": true,
-      "tracking": [],
+      "tracking": [
+        {
+          "status": 200
+        },
+        {
+          "status": 200
+        }
+      ],
       "dimensions": {
         "width": 390,
         "documentWidth": 390
@@ -34,10 +41,10 @@
       "ctaOpensAndCloses": true,
       "tracking": [
         {
-          "status": 401
+          "status": 200
         },
         {
-          "status": 401
+          "status": 200
         }
       ],
       "dimensions": {
@@ -67,10 +74,10 @@
       "ctaOpensAndCloses": true,
       "tracking": [
         {
-          "status": 401
+          "status": 200
         },
         {
-          "status": 401
+          "status": 200
         }
       ],
       "dimensions": {
@@ -100,10 +107,10 @@
       "ctaOpensAndCloses": true,
       "tracking": [
         {
-          "status": 401
+          "status": 200
         },
         {
-          "status": 401
+          "status": 200
         }
       ],
       "dimensions": {
@@ -133,10 +140,10 @@
       "ctaOpensAndCloses": true,
       "tracking": [
         {
-          "status": 401
+          "status": 200
         },
         {
-          "status": 401
+          "status": 200
         }
       ],
       "dimensions": {

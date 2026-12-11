@@ -1,0 +1,247 @@
+{
+  "checked": "2026-12-11T21:14:20.840Z",
+  "base": "https://www.medicarefaq.com",
+  "ok": true,
+  "results": [
+    {
+      "key": "pennsylvania-changing-coverage",
+      "url": "https://www.medicarefaq.com/medicare-by-state/pennsylvania/changing-medicare-coverage/",
+      "words": 1805,
+      "ctaFraction": 0.131,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "under65Backlink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "north-carolina-changing-coverage",
+      "url": "https://www.medicarefaq.com/medicare-by-state/north-carolina/changing-medicare-coverage/",
+      "words": 1828,
+      "ctaFraction": 0.124,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "under65Backlink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "michigan-changing-coverage",
+      "url": "https://www.medicarefaq.com/medicare-by-state/michigan/changing-medicare-coverage/",
+      "words": 1785,
+      "ctaFraction": 0.127,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "under65Backlink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "colorado-changing-coverage",
+      "url": "https://www.medicarefaq.com/medicare-by-state/colorado/changing-medicare-coverage/",
+      "words": 1816,
+      "ctaFraction": 0.129,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "under65Backlink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "arizona-changing-coverage",
+      "url": "https://www.medicarefaq.com/medicare-by-state/arizona/changing-medicare-coverage/",
+      "words": 1797,
+      "ctaFraction": 0.126,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "under65Backlink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/medicare-by-state/pennsylvania/",
+      "status": 200
+    },
+    {
+      "path": "/original-medicare/medicare-enrollment-periods/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/pennsylvania/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-guaranteed-issue/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/switch-medicare-advantage-to-medicare-supplement/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/pennsylvania/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/pennsylvania/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/pennsylvania/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/north-carolina/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/north-carolina/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/north-carolina/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/north-carolina/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/north-carolina/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/michigan/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/michigan/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/michigan/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/michigan/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/michigan/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/colorado/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/colorado/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/colorado/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/colorado/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/colorado/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/arizona/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/arizona/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/arizona/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/arizona/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/arizona/help-paying-medicare-costs/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}

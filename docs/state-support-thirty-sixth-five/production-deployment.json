@@ -1,0 +1,39 @@
+{
+  "id": "dpl_9Vwk6hpw8mrDy7kbLgmkNCg8eBaZ",
+  "name": "medicarefaq-next",
+  "url": "medicarefaq-next-cxcxe86ob-elite-insurance-partners.vercel.app",
+  "type": "LAMBDAS",
+  "state": "READY",
+  "createdAt": 1797023475210,
+  "creator": {
+    "uid": "7Y8jX5fgGtD6GkWte3o2U4jV",
+    "username": "marketing-4862"
+  },
+  "project": {
+    "id": "prj_9bubWg5zAqT7kzEUXmLIvoDqbbA5",
+    "name": "medicarefaq-next",
+    "framework": "nextjs"
+  },
+  "meta": {
+    "githubCommitRef": "main",
+    "githubCommitSha": "a761c40a059d5bfb09bdab4d6c853dcca1f65c57",
+    "githubCommitMessage": "Record batch36 local validation and preview build",
+    "githubRepo": "medicarefaq-next",
+    "githubOrg": "cboudreau-eip"
+  },
+  "alias": [
+    "www.medicarefaq.com",
+    "medicarefaq-next-nine.vercel.app",
+    "medicarefaq-next-elite-insurance-partners.vercel.app",
+    "medicarefaq-next-git-main-elite-insurance-partners.vercel.app"
+  ],
+  "target": "production",
+  "regions": [
+    "iad1"
+  ],
+  "buildingAt": 1797023476054,
+  "ready": 1797023612894,
+  "readyState": "READY",
+  "source": "git",
+  "aliasError": null
+}
