@@ -1,0 +1,32 @@
+[
+  {
+    "key": "california-changing-coverage",
+    "path": "/medicare-by-state/california/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in California",
+    "slug": "california"
+  },
+  {
+    "key": "idaho-changing-coverage",
+    "path": "/medicare-by-state/idaho/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in Idaho",
+    "slug": "idaho"
+  },
+  {
+    "key": "utah-changing-coverage",
+    "path": "/medicare-by-state/utah/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in Utah",
+    "slug": "utah"
+  },
+  {
+    "key": "kentucky-changing-coverage",
+    "path": "/medicare-by-state/kentucky/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in Kentucky",
+    "slug": "kentucky"
+  },
+  {
+    "key": "delaware-changing-coverage",
+    "path": "/medicare-by-state/delaware/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in Delaware",
+    "slug": "delaware"
+  }
+]

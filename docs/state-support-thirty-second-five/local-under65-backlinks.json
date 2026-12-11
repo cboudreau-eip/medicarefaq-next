@@ -1,0 +1,27 @@
+[
+  {
+    "state": "california",
+    "status": 200,
+    "backlink": true
+  },
+  {
+    "state": "idaho",
+    "status": 200,
+    "backlink": true
+  },
+  {
+    "state": "utah",
+    "status": 200,
+    "backlink": true
+  },
+  {
+    "state": "kentucky",
+    "status": 200,
+    "backlink": true
+  },
+  {
+    "state": "delaware",
+    "status": 200,
+    "backlink": true
+  }
+]

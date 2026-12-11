@@ -1,0 +1,241 @@
+{
+  "ok": true,
+  "checked": "2026-12-11T13:19:31.806Z",
+  "results": [
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/open-enrollment",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/open-enrollment"
+    },
+    {
+      "url": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies"
+    },
+    {
+      "url": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan"
+    },
+    {
+      "url": "https://www.insurance.ca.gov/0150-seniors/0100alerts/SA-01-10B.cfm",
+      "status": 200,
+      "finalUrl": "https://www.insurance.ca.gov/0150-seniors/0100alerts/SA-01-10B.cfm"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/california/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/california/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/original-medicare/medicare-enrollment-periods/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/original-medicare/medicare-enrollment-periods/"
+    },
+    {
+      "url": "https://www.aging.ca.gov/programs_and_services/Medicare_Counseling/",
+      "status": 200,
+      "finalUrl": "https://www.aging.ca.gov/programs_and_services/Medicare_Counseling/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/california/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/california/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/medicare-guaranteed-issue/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/medicare-guaranteed-issue/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/switch-medicare-advantage-to-medicare-supplement/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/switch-medicare-advantage-to-medicare-supplement/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/california/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/california/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/california/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/california/medicare-under-65/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/california/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/california/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/idaho/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/idaho/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/idaho/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/idaho/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/idaho/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/idaho/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/idaho/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/idaho/medicare-under-65/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/idaho/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/idaho/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://daas.utah.gov/seniors/",
+      "status": 200,
+      "finalUrl": "https://daas.utah.gov/seniors/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/utah/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/utah/"
+    },
+    {
+      "url": "https://insurance.utah.gov/wp-content/uploads/146-11Amend8-1-2025.pdf",
+      "status": 200,
+      "finalUrl": "https://insurance.utah.gov/wp-content/uploads/146-11Amend8-1-2025.pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/utah/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/utah/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/utah/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/utah/medicare-under-65/"
+    },
+    {
+      "url": "https://le.utah.gov/xcode/Title31A/Chapter22/C31A-22_1800010118000101.pdf",
+      "status": 200,
+      "finalUrl": "https://le.utah.gov/xcode/Title31A/Chapter22/C31A-22_1800010118000101.pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/utah/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/utah/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/utah/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/utah/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://insurance.ky.gov/PPC/Documents/MSGuide.5.2026.pdf",
+      "status": 200,
+      "finalUrl": "https://insurance.ky.gov/PPC/Documents/MSGuide.5.2026.pdf"
+    },
+    {
+      "url": "https://apps.legislature.ky.gov/Law/statutes/statute.aspx?id=54225",
+      "status": 200,
+      "finalUrl": "https://apps.legislature.ky.gov/Law/statutes/statute.aspx?id=54225"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/kentucky/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/kentucky/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/kentucky/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/kentucky/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/kentucky/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/kentucky/medicare-under-65/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/kentucky/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/kentucky/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/kentucky/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/kentucky/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.chfs.ky.gov/agencies/dail/dql/Pages/ship.aspx",
+      "status": 200,
+      "finalUrl": "https://www.chfs.ky.gov/agencies/dail/dql/Pages/ship.aspx"
+    },
+    {
+      "url": "https://insurance.delaware.gov/wp-content/uploads/sites/15/2026/09/DF-No-164-and-PA-No-40.pdf",
+      "status": 200,
+      "finalUrl": "https://insurance.delaware.gov/wp-content/uploads/sites/15/2026/09/DF-No-164-and-PA-No-40.pdf"
+    },
+    {
+      "url": "https://delcode.delaware.gov/title18/c034/index.html",
+      "status": 200,
+      "finalUrl": "https://delcode.delaware.gov/title18/c034/index.html"
+    },
+    {
+      "url": "https://insurance.delaware.gov/wp-content/uploads/sites/15/2026/04/SB-71-Fact-Sheet.pdf",
+      "status": 200,
+      "finalUrl": "https://insurance.delaware.gov/wp-content/uploads/sites/15/2026/04/SB-71-Fact-Sheet.pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/delaware/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/delaware/"
+    },
+    {
+      "url": "https://insurance.delaware.gov/divisions/dmab/",
+      "status": 200,
+      "finalUrl": "https://insurance.delaware.gov/divisions/dmab/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/delaware/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/delaware/"
+    },
+    {
+      "url": "https://doi.idaho.gov/shiba/new-to-medicare/medicare-supplement-medigap/recent-changes-to-medicare-supplement-law-and-rules/",
+      "status": 200,
+      "finalUrl": "https://doi.idaho.gov/shiba/new-to-medicare/medicare-supplement-medigap/recent-changes-to-medicare-supplement-law-and-rules/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/delaware/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/delaware/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/delaware/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/delaware/medicare-under-65/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/delaware/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/delaware/"
+    },
+    {
+      "url": "https://doi.idaho.gov/shiba/",
+      "status": 200,
+      "finalUrl": "https://doi.idaho.gov/shiba/"
+    }
+  ]
+}

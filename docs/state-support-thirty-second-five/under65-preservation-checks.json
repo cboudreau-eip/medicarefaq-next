@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "results": [
+    {
+      "path": "src/data/state-supports/california-under-65.json",
+      "contentPreserved": true
+    },
+    {
+      "path": "src/data/state-supports/idaho-under-65.json",
+      "contentPreserved": true
+    },
+    {
+      "path": "src/data/state-supports/utah-under-65.json",
+      "contentPreserved": true
+    },
+    {
+      "path": "src/data/state-supports/kentucky-under-65.json",
+      "contentPreserved": true
+    },
+    {
+      "path": "src/data/state-supports/delaware-under-65.json",
+      "contentPreserved": true
+    }
+  ]
+}

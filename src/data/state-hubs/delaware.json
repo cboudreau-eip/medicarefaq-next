@@ -3,6 +3,11 @@
   "slug": "delaware",
   "related": [
     {
+      "title": "Changing Medicare Coverage in Delaware",
+      "description": "Review Delaware Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.",
+      "href": "/medicare-by-state/delaware/changing-medicare-coverage/"
+    },
+    {
       "title": "Medicare Under 65 in Delaware: Eligibility and Coverage",
       "description": "Compare Medicare before 65 in Delaware, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
       "href": "/medicare-by-state/delaware/medicare-under-65/"
@@ -356,6 +361,10 @@
       "level": 2,
       "text": "Enrollment and changing coverage",
       "id": "enrollment"
+    },
+    {
+      "type": "paragraph",
+      "content": "Planning a change? Read [Changing Medicare Coverage in Delaware](/medicare-by-state/delaware/changing-medicare-coverage/) for state Medigap protections, Medicare election dates and a coverage-transition checklist."
     },
     {
       "type": "list",
