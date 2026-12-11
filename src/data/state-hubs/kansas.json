@@ -3,6 +3,11 @@
   "slug": "kansas",
   "related": [
     {
+      "title": "Medicare Under 65 in Kansas: Eligibility and Coverage",
+      "description": "Compare Medicare before 65 in Kansas, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
+      "href": "/medicare-by-state/kansas/medicare-under-65/"
+    },
+    {
       "title": "Medicare Part D Plans in Kansas: Compare 2027 Coverage",
       "description": "Compare 2027 Kansas Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
       "href": "/medicare-part-d/kansas/"
@@ -133,6 +138,10 @@
       "level": 2,
       "text": "Kansas Medigap rights and differences",
       "id": "state-protections"
+    },
+    {
+      "type": "paragraph",
+      "content": "Starting Medicare before 65? Read [Medicare Under 65 in Kansas: Eligibility and Coverage](/medicare-by-state/kansas/medicare-under-65/) for disability-related supplement access, application timing and coverage comparisons."
     },
     {
       "type": "table",

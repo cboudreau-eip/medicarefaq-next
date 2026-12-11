@@ -5,6 +5,11 @@ import { FAQ_CATEGORIES } from "@/lib/faq-categories";
 const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://www.medicarefaq.com";
 
 const pages = [
+    { url: `${BASE_URL}/medicare-by-state/kansas/medicare-under-65/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-10" },
+    { url: `${BASE_URL}/medicare-by-state/kentucky/medicare-under-65/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-10" },
+    { url: `${BASE_URL}/medicare-by-state/delaware/medicare-under-65/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-10" },
+    { url: `${BASE_URL}/medicare-by-state/vermont/medicare-under-65/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-10" },
+    { url: `${BASE_URL}/medicare-by-state/rhode-island/medicare-under-65/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-10" },
     { url: `${BASE_URL}/medicare-by-state/indiana/medicare-under-65/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-09" },
     { url: `${BASE_URL}/medicare-by-state/maine/medicare-under-65/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-09" },
     { url: `${BASE_URL}/medicare-by-state/missouri/medicare-under-65/`, priority: "0.7", changefreq: "monthly", lastmod: "2026-12-09" },

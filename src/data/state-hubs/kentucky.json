@@ -3,6 +3,11 @@
   "slug": "kentucky",
   "related": [
     {
+      "title": "Medicare Under 65 in Kentucky: Eligibility and Coverage",
+      "description": "Compare Medicare before 65 in Kentucky, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
+      "href": "/medicare-by-state/kentucky/medicare-under-65/"
+    },
+    {
       "title": "Help Paying Medicare Costs in Kentucky",
       "description": "Find Kentucky Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
       "href": "/medicare-by-state/kentucky/help-paying-medicare-costs/"
@@ -133,6 +138,10 @@
       "level": 2,
       "text": "Kentucky Medigap rights and differences",
       "id": "state-protections"
+    },
+    {
+      "type": "paragraph",
+      "content": "Starting Medicare before 65? Read [Medicare Under 65 in Kentucky: Eligibility and Coverage](/medicare-by-state/kentucky/medicare-under-65/) for disability-related supplement access, application timing and coverage comparisons."
     },
     {
       "type": "table",

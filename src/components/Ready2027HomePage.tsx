@@ -1,4 +1,4 @@
-import Link from "next/link";
+import ZipFormModal from "@/components/ZipFormModal";
 import { Stethoscope, Pill, Store, FileText, Info, ArrowRight } from "lucide-react";
 import SiteHeader from "@/components/SiteHeader";
 import HeroSection from "@/components/HeroSection";
@@ -49,9 +49,11 @@ export default function Ready2027HomePage() {
                 <p className="mt-1 text-slate-600">Check whether a Special Enrollment Period applies to your situation.</p>
               </div>
             </div>
-            <Link id="ready-2027-special-enrollment" data-track-button="ready-2027-special-enrollment" href="/blog/medicare-special-enrollment-periods/" className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#0B7C72] px-5 py-3 text-center text-sm font-bold text-white transition-colors hover:bg-[#09675F] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0B7C72] sm:w-auto lg:shrink-0">
-              Check Special Enrollment Options <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
-            </Link>
+            <ZipFormModal coverageType="ms" trackingId="ready-2027-special-enrollment" pageSection="ready_2027_special_enrollment" triggerLabel="Check Special Enrollment Options"
+              trigger={<button type="button" id="ready-2027-special-enrollment" className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#0B7C72] px-5 py-3 text-center text-sm font-bold text-white transition-colors hover:bg-[#09675F] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0B7C72] sm:w-auto lg:shrink-0">
+                Check Special Enrollment Options <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
+              </button>}
+            />
           </aside>
         </div>
       </section>

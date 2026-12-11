@@ -1,0 +1,266 @@
+{
+  "ok": false,
+  "checked": "2026-12-10T14:18:21.221Z",
+  "results": [
+    {
+      "url": "https://insurance.ks.gov/documents/department/publications/medicare-supplement-ins-shoppers-guide.pdf",
+      "status": 200,
+      "finalUrl": "https://insurance.ks.gov/documents/department/publications/medicare-supplement-ins-shoppers-guide.pdf"
+    },
+    {
+      "url": "https://insurance.ks.gov/healthlife/medicare/medsupp-list.php",
+      "status": 200,
+      "finalUrl": "https://insurance.ks.gov/healthlife/medicare/medsupp-list.php"
+    },
+    {
+      "url": "https://www.bcbsks.com/medicare/faqs/supplements",
+      "status": 200,
+      "finalUrl": "https://www.bcbsks.com/medicare/faqs/supplements"
+    },
+    {
+      "url": "https://kslegislature.gov/b2025_26/laws///040_000_0000_chapter/040_022_0000_article/040_022_0021_section/040_022_0021_k/",
+      "status": 200,
+      "finalUrl": "https://kslegislature.gov/b2025_26/laws///040_000_0000_chapter/040_022_0000_article/040_022_0021_section/040_022_0021_k/"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/get-started-with-medicare/before-65",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/get-started-with-medicare/before-65"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/end-stage-renal-disease",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/end-stage-renal-disease"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/get-started-with-medicare/other-paths",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/get-started-with-medicare/other-paths"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/coordination/who-pays-first",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/coordination/who-pays-first"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy"
+    },
+    {
+      "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+      "status": 200,
+      "finalUrl": "https://www.ssa.gov/medicare/part-d-extra-help"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+    },
+    {
+      "url": "https://www.kdads.ks.gov/services-programs/aging/medicare-programs/senior-health-insurance-counseling-for-kansas-shick",
+      "status": 200,
+      "finalUrl": "https://www.kdads.ks.gov/services-programs/aging/medicare-programs/senior-health-insurance-counseling-for-kansas-shick"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/kansas/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/kansas/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/kansas/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/kansas/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/kansas/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/kansas/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/medicare-savings-programs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/medicare-savings-programs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/kansas/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/kansas/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/kentucky/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/kentucky/"
+    },
+    {
+      "url": "https://insurance.ky.gov/PPC/Documents/MSGuide.5.2026.pdf",
+      "status": 200,
+      "finalUrl": "https://insurance.ky.gov/PPC/Documents/MSGuide.5.2026.pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/kentucky/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/kentucky/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/kentucky/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/kentucky/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/kentucky/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/kentucky/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/blog/kentucky-birthday-rule/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/blog/kentucky-birthday-rule/"
+    },
+    {
+      "url": "https://delcode.delaware.gov/title18/c034/index.html",
+      "status": 200,
+      "finalUrl": "https://delcode.delaware.gov/title18/c034/index.html"
+    },
+    {
+      "url": "https://insurance.delaware.gov/divisions/dmab/",
+      "status": 200,
+      "finalUrl": "https://insurance.delaware.gov/divisions/dmab/"
+    },
+    {
+      "url": "https://insurance.delaware.gov/wp-content/uploads/sites/15/2026/12/medsupco.pdf",
+      "status": 200,
+      "finalUrl": "https://insurance.delaware.gov/wp-content/uploads/sites/15/2026/12/medsupco.pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/delaware/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/delaware/"
+    },
+    {
+      "url": "https://www.chfs.ky.gov/agencies/dail/dql/Pages/ship.aspx",
+      "status": 200,
+      "finalUrl": "https://www.chfs.ky.gov/agencies/dail/dql/Pages/ship.aspx"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/delaware/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/delaware/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/delaware/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/delaware/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/blog/delaware-birthday-rule/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/blog/delaware-birthday-rule/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/delaware/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/delaware/"
+    },
+    {
+      "url": "https://www.bluecrossvt.org/our-plans/medicare/vermont-medigap-blue-medicare-supplement-plans",
+      "status": 200,
+      "finalUrl": "https://www.bluecrossvt.org/our-plans/medicare/vermont-medigap-blue-medicare-supplement-plans"
+    },
+    {
+      "url": "https://dfr.vermont.gov/medicare-supplement-101",
+      "status": 200,
+      "finalUrl": "https://dfr.vermont.gov/medicare-supplement-101"
+    },
+    {
+      "url": "https://legislature.vermont.gov/statutes/section/08/107/04051",
+      "status": 200,
+      "finalUrl": "https://legislature.vermont.gov/statutes/section/08/107/04051"
+    },
+    {
+      "url": "https://dfr.vermont.gov/sites/finreg/files/regbul/dfr-bulletin-insurance-208-rev.pdf",
+      "status": 200,
+      "finalUrl": "https://dfr.vermont.gov/sites/finreg/files/regbul/dfr-bulletin-insurance-208-rev.pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/vermont/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/vermont/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/vermont/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/vermont/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/vermont/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/vermont/"
+    },
+    {
+      "url": "https://ddsd.vermont.gov/get-help/information-referral-assistance",
+      "status": 200,
+      "finalUrl": "https://ddsd.vermont.gov/get-help/information-referral-assistance"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/vermont/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/vermont/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/vermont/changing-medicare-coverage/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/vermont/changing-medicare-coverage/"
+    },
+    {
+      "url": "https://ohic.ri.gov/sites/g/files/xkgbur736/files/2023-06/OHIC%20Bulletin%202023-01_0.pdf",
+      "status": 200,
+      "finalUrl": "https://ohic.ri.gov/sites/g/files/xkgbur736/files/2023-06/OHIC%20Bulletin%202023-01_0.pdf"
+    },
+    {
+      "url": "https://webserver.rilegislature.gov/Statutes/TITLE27/27-18.2/27-18.2-3.htm",
+      "status": 200,
+      "finalUrl": "https://webserver.rilegislature.gov/Statutes/TITLE27/27-18.2/27-18.2-3.htm"
+    },
+    {
+      "url": "https://ohic.ri.gov/sites/g/files/xkgbur736/files/2026-02/BCBS-134833744.pdf",
+      "status": 200,
+      "finalUrl": "https://ohic.ri.gov/sites/g/files/xkgbur736/files/2026-02/BCBS-134833744.pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/rhode-island/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/rhode-island/"
+    },
+    {
+      "url": "https://www.shiphelp.org/ships/rhode-island/",
+      "status": 200,
+      "finalUrl": "https://www.shiphelp.org/ships/rhode-island/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/rhode-island/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/rhode-island/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/rhode-island/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/rhode-island/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/rhode-island/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/rhode-island/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/rhode-island/changing-medicare-coverage/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/rhode-island/changing-medicare-coverage/"
+    },
+    {
+      "url": "https://apps.legislature.ky.gov/Law/statutes/statute.aspx?id=54225",
+      "status": 0,
+      "error": "fetch failed"
+    }
+  ]
+}

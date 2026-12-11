@@ -1,0 +1,68 @@
+{
+  "checked": "2026-12-10T14:23:18.195Z",
+  "base": "http://localhost:3029",
+  "ok": true,
+  "provenance": "All five per-page results observed in browser-check console output; runner interrupted after final results while closing browser. No local tracking claim.",
+  "rows": [
+    {
+      "key": "kansas-under-65",
+      "ctaOpensAndCloses": true,
+      "dimensions": {
+        "width": 390,
+        "documentWidth": 390
+      },
+      "noPageOverflow": true,
+      "footerPresent": true,
+      "tablesAccessible": true,
+      "logo": "/images/medicarefaq-logo.png"
+    },
+    {
+      "key": "kentucky-under-65",
+      "ctaOpensAndCloses": true,
+      "dimensions": {
+        "width": 390,
+        "documentWidth": 390
+      },
+      "noPageOverflow": true,
+      "footerPresent": true,
+      "tablesAccessible": true,
+      "logo": "/images/medicarefaq-logo.png"
+    },
+    {
+      "key": "delaware-under-65",
+      "ctaOpensAndCloses": true,
+      "dimensions": {
+        "width": 390,
+        "documentWidth": 390
+      },
+      "noPageOverflow": true,
+      "footerPresent": true,
+      "tablesAccessible": true,
+      "logo": "/images/medicarefaq-logo.png"
+    },
+    {
+      "key": "vermont-under-65",
+      "ctaOpensAndCloses": true,
+      "dimensions": {
+        "width": 390,
+        "documentWidth": 390
+      },
+      "noPageOverflow": true,
+      "footerPresent": true,
+      "tablesAccessible": true,
+      "logo": "/images/medicarefaq-logo.png"
+    },
+    {
+      "key": "rhode-island-under-65",
+      "ctaOpensAndCloses": true,
+      "dimensions": {
+        "width": 390,
+        "documentWidth": 390
+      },
+      "noPageOverflow": true,
+      "footerPresent": true,
+      "tablesAccessible": true,
+      "logo": "/images/medicarefaq-logo.png"
+    }
+  ]
+}

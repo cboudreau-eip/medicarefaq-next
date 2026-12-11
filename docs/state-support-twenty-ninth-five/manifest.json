@@ -1,0 +1,32 @@
+[
+  {
+    "key": "kansas-under-65",
+    "path": "/medicare-by-state/kansas/medicare-under-65/",
+    "title": "Medicare Under 65 in Kansas: Eligibility and Coverage",
+    "slug": "kansas"
+  },
+  {
+    "key": "kentucky-under-65",
+    "path": "/medicare-by-state/kentucky/medicare-under-65/",
+    "title": "Medicare Under 65 in Kentucky: Eligibility and Coverage",
+    "slug": "kentucky"
+  },
+  {
+    "key": "delaware-under-65",
+    "path": "/medicare-by-state/delaware/medicare-under-65/",
+    "title": "Medicare Under 65 in Delaware: Eligibility and Coverage",
+    "slug": "delaware"
+  },
+  {
+    "key": "vermont-under-65",
+    "path": "/medicare-by-state/vermont/medicare-under-65/",
+    "title": "Medicare Under 65 in Vermont: Eligibility and Coverage",
+    "slug": "vermont"
+  },
+  {
+    "key": "rhode-island-under-65",
+    "path": "/medicare-by-state/rhode-island/medicare-under-65/",
+    "title": "Medicare Under 65 in Rhode Island: Eligibility and Coverage",
+    "slug": "rhode-island"
+  }
+]

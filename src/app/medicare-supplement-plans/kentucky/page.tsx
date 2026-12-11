@@ -58,6 +58,7 @@ export default function KentuckyPage() {
       <PageContent />
     <p className="container my-6">Medigap does not include prescription drug coverage. Compare <a className="text-[#0066cc] underline" href="/medicare-part-d/kentucky/">Kentucky Part D plans and carriers</a> separately using your prescriptions and pharmacies.</p>
     <p className="container my-6">Need assistance with premiums or medical bills? Read <a className="text-[#0066cc] underline" href="/medicare-by-state/kentucky/help-paying-medicare-costs/">help paying Medicare costs in Kentucky</a> for state programs and application steps.</p>
+    <p className="container my-6">Starting Medicare before 65? Read our <a className="text-[#0066cc] underline" href="/medicare-by-state/kentucky/medicare-under-65/">Kentucky Medicare under 65 guide</a> for disability enrollment and coverage comparisons.</p>
     <StateHubBacklink slug="kentucky" name="Kentucky" />
     </SiteLayout>
   );
