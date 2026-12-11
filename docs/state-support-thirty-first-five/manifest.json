@@ -1,0 +1,32 @@
+[
+  {
+    "key": "arizona-under-65",
+    "path": "/medicare-by-state/arizona/medicare-under-65/",
+    "title": "Medicare Under 65 in Arizona: Eligibility and Coverage",
+    "slug": "arizona"
+  },
+  {
+    "key": "hawaii-under-65",
+    "path": "/medicare-by-state/hawaii/medicare-under-65/",
+    "title": "Medicare Under 65 in Hawaii: Eligibility and Coverage",
+    "slug": "hawaii"
+  },
+  {
+    "key": "new-mexico-under-65",
+    "path": "/medicare-by-state/new-mexico/medicare-under-65/",
+    "title": "Medicare Under 65 in New Mexico: Eligibility and Coverage",
+    "slug": "new-mexico"
+  },
+  {
+    "key": "north-dakota-under-65",
+    "path": "/medicare-by-state/north-dakota/medicare-under-65/",
+    "title": "Medicare Under 65 in North Dakota: Eligibility and Coverage",
+    "slug": "north-dakota"
+  },
+  {
+    "key": "west-virginia-under-65",
+    "path": "/medicare-by-state/west-virginia/medicare-under-65/",
+    "title": "Medicare Under 65 in West Virginia: Eligibility and Coverage",
+    "slug": "west-virginia"
+  }
+]

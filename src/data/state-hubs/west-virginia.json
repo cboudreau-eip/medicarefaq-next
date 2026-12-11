@@ -9,6 +9,11 @@
   "helpUrl": "https://wvstateu.edu/about/community/metro-aaa/state-health-insurance-program-ship/",
   "related": [
     {
+      "title": "Medicare Under 65 in West Virginia: Eligibility and Coverage",
+      "description": "Compare Medicare before 65 in West Virginia, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
+      "href": "/medicare-by-state/west-virginia/medicare-under-65/"
+    },
+    {
       "title": "Help Paying Medicare Costs in West Virginia",
       "description": "Find West Virginia Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
       "href": "/medicare-by-state/west-virginia/help-paying-medicare-costs/"
@@ -138,6 +143,10 @@
       "level": 2,
       "text": "West Virginia Medigap rights and differences",
       "id": "state-protections"
+    },
+    {
+      "type": "paragraph",
+      "content": "Starting Medicare before 65? Read [Medicare Under 65 in West Virginia: Eligibility and Coverage](/medicare-by-state/west-virginia/medicare-under-65/) for disability-related supplement access, application timing and coverage comparisons."
     },
     {
       "type": "table",

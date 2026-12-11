@@ -9,6 +9,11 @@
   "helpUrl": "https://www.insurance.nd.gov/consumers/medicare/medicare-financial-assistance-programs",
   "related": [
     {
+      "title": "Medicare Under 65 in North Dakota: Eligibility and Coverage",
+      "description": "Compare Medicare before 65 in North Dakota, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
+      "href": "/medicare-by-state/north-dakota/medicare-under-65/"
+    },
+    {
       "title": "Medicare Part D Plans in North Dakota: Compare 2027 Coverage",
       "description": "Compare 2027 North Dakota Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
       "href": "/medicare-part-d/north-dakota/"
@@ -133,6 +138,10 @@
       "level": 2,
       "text": "North Dakota Medigap rights and differences",
       "id": "state-protections"
+    },
+    {
+      "type": "paragraph",
+      "content": "Starting Medicare before 65? Read [Medicare Under 65 in North Dakota: Eligibility and Coverage](/medicare-by-state/north-dakota/medicare-under-65/) for disability-related supplement access, application timing and coverage comparisons."
     },
     {
       "type": "table",

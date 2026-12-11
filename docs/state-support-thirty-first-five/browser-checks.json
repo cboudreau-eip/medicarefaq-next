@@ -1,0 +1,148 @@
+{
+  "checked": "2026-12-11T12:54:35.443Z",
+  "base": "http://localhost:3031",
+  "ok": true,
+  "rows": [
+    {
+      "key": "arizona-under-65",
+      "ctaOpensAndCloses": true,
+      "tracking": [],
+      "dimensions": {
+        "width": 390,
+        "documentWidth": 390
+      },
+      "noPageOverflow": true,
+      "footerPresent": true,
+      "tablesAccessible": true,
+      "logos": [
+        {
+          "alt": "MedicareFAQ.com - Powered by Elite Insurance Partners",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ.com",
+          "src": "/images/medicarefaq-logo.png"
+        }
+      ]
+    },
+    {
+      "key": "hawaii-under-65",
+      "ctaOpensAndCloses": true,
+      "tracking": [],
+      "dimensions": {
+        "width": 390,
+        "documentWidth": 390
+      },
+      "noPageOverflow": true,
+      "footerPresent": true,
+      "tablesAccessible": true,
+      "logos": [
+        {
+          "alt": "MedicareFAQ.com - Powered by Elite Insurance Partners",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ.com",
+          "src": "/images/medicarefaq-logo.png"
+        }
+      ]
+    },
+    {
+      "key": "new-mexico-under-65",
+      "ctaOpensAndCloses": true,
+      "tracking": [
+        {
+          "status": 401
+        }
+      ],
+      "dimensions": {
+        "width": 390,
+        "documentWidth": 390
+      },
+      "noPageOverflow": true,
+      "footerPresent": true,
+      "tablesAccessible": true,
+      "logos": [
+        {
+          "alt": "MedicareFAQ.com - Powered by Elite Insurance Partners",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ.com",
+          "src": "/images/medicarefaq-logo.png"
+        }
+      ]
+    },
+    {
+      "key": "north-dakota-under-65",
+      "ctaOpensAndCloses": true,
+      "tracking": [
+        {
+          "status": 401
+        },
+        {
+          "status": 401
+        }
+      ],
+      "dimensions": {
+        "width": 390,
+        "documentWidth": 390
+      },
+      "noPageOverflow": true,
+      "footerPresent": true,
+      "tablesAccessible": true,
+      "logos": [
+        {
+          "alt": "MedicareFAQ.com - Powered by Elite Insurance Partners",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ.com",
+          "src": "/images/medicarefaq-logo.png"
+        }
+      ]
+    },
+    {
+      "key": "west-virginia-under-65",
+      "ctaOpensAndCloses": true,
+      "tracking": [],
+      "dimensions": {
+        "width": 390,
+        "documentWidth": 390
+      },
+      "noPageOverflow": true,
+      "footerPresent": true,
+      "tablesAccessible": true,
+      "logos": [
+        {
+          "alt": "MedicareFAQ.com - Powered by Elite Insurance Partners",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ.com",
+          "src": "/images/medicarefaq-logo.png"
+        }
+      ]
+    }
+  ]
+}
