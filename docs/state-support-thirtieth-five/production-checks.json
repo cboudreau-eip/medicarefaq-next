@@ -1,0 +1,240 @@
+{
+  "checked": "2026-12-11T12:42:34.981Z",
+  "base": "https://www.medicarefaq.com",
+  "ok": true,
+  "results": [
+    {
+      "key": "idaho-under-65",
+      "url": "https://www.medicarefaq.com/medicare-by-state/idaho/medicare-under-65/",
+      "words": 1474,
+      "ctaFraction": 0.145,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "costHelpBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "iowa-under-65",
+      "url": "https://www.medicarefaq.com/medicare-by-state/iowa/medicare-under-65/",
+      "words": 1422,
+      "ctaFraction": 0.149,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "costHelpBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "washington-under-65",
+      "url": "https://www.medicarefaq.com/medicare-by-state/washington/medicare-under-65/",
+      "words": 1485,
+      "ctaFraction": 0.14,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "costHelpBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "utah-under-65",
+      "url": "https://www.medicarefaq.com/medicare-by-state/utah/medicare-under-65/",
+      "words": 1469,
+      "ctaFraction": 0.143,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "costHelpBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "wyoming-under-65",
+      "url": "https://www.medicarefaq.com/medicare-by-state/wyoming/medicare-under-65/",
+      "words": 1469,
+      "ctaFraction": 0.151,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "supplementBacklink": true,
+        "siblingBacklink": true,
+        "costHelpBacklink": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/medicare-supplement-plans/idaho/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/idaho/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/idaho/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/idaho/",
+      "status": 200
+    },
+    {
+      "path": "/blog/idaho-birthday-rule/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/iowa/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/iowa/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/iowa/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/iowa/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/washington/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/washington/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/washington/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/washington/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/washington/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/utah/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/utah/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/utah/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/utah/",
+      "status": 200
+    },
+    {
+      "path": "/blog/utah-birthday-rule/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/wyoming/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/wyoming/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/wyoming/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/wyoming/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/wyoming/changing-medicare-coverage/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}

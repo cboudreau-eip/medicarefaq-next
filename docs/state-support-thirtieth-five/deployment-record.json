@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-11",
+  "commit": "164f913bbfa2f11b5fd2c191a0643159d3141794",
+  "preview": {
+    "id": "dpl_8tu49yoR4P2omYccqsk4Wm2GJ3xw",
+    "state": "READY"
+  },
+  "production": {
+    "id": "dpl_AFncw2FLQ7dZ58WfQDCpeg2YBx6Y",
+    "state": "READY"
+  },
+  "liveHttp": true,
+  "liveBrowser": true,
+  "liveTracking": true
+}

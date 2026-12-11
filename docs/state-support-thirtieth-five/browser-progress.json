@@ -1,10 +1,17 @@
 {
-  "base": "http://localhost:3030",
+  "base": "https://www.medicarefaq.com",
   "rows": [
     {
       "key": "idaho-under-65",
       "ctaOpensAndCloses": true,
-      "tracking": [],
+      "tracking": [
+        {
+          "status": 200
+        },
+        {
+          "status": 200
+        }
+      ],
       "dimensions": {
         "width": 390,
         "documentWidth": 390
@@ -30,7 +37,14 @@
     {
       "key": "iowa-under-65",
       "ctaOpensAndCloses": true,
-      "tracking": [],
+      "tracking": [
+        {
+          "status": 200
+        },
+        {
+          "status": 200
+        }
+      ],
       "dimensions": {
         "width": 390,
         "documentWidth": 390
@@ -58,10 +72,10 @@
       "ctaOpensAndCloses": true,
       "tracking": [
         {
-          "status": 401
+          "status": 200
         },
         {
-          "status": 401
+          "status": 200
         }
       ],
       "dimensions": {
@@ -89,7 +103,14 @@
     {
       "key": "utah-under-65",
       "ctaOpensAndCloses": true,
-      "tracking": [],
+      "tracking": [
+        {
+          "status": 200
+        },
+        {
+          "status": 200
+        }
+      ],
       "dimensions": {
         "width": 390,
         "documentWidth": 390
@@ -115,7 +136,14 @@
     {
       "key": "wyoming-under-65",
       "ctaOpensAndCloses": true,
-      "tracking": [],
+      "tracking": [
+        {
+          "status": 200
+        },
+        {
+          "status": 200
+        }
+      ],
       "dimensions": {
         "width": 390,
         "documentWidth": 390
