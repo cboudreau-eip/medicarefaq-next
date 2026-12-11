@@ -1,0 +1,256 @@
+{
+  "ok": false,
+  "checked": "2026-12-11T20:13:19.238Z",
+  "results": [
+    {
+      "url": "https://mgaleg.maryland.gov/mgawebsite/laws/StatuteText?article=gin&section=15-909",
+      "status": 200,
+      "finalUrl": "https://mgaleg.maryland.gov/mgawebsite/laws/StatuteText?article=gin&section=15-909"
+    },
+    {
+      "url": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods"
+    },
+    {
+      "url": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/open-enrollment",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/open-enrollment"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies"
+    },
+    {
+      "url": "https://insurance.maryland.gov/Consumer/Pages/medicare-birthday-rule.aspx",
+      "status": 200,
+      "finalUrl": "https://insurance.maryland.gov/Consumer/Pages/medicare-birthday-rule.aspx"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/maryland/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/maryland/"
+    },
+    {
+      "url": "https://aging.maryland.gov/programs-and-services/medicare-support/state-health-insurance-assistance-program",
+      "status": 200,
+      "finalUrl": "https://aging.maryland.gov/programs-and-services/medicare-support/state-health-insurance-assistance-program"
+    },
+    {
+      "url": "https://www.medicarefaq.com/original-medicare/medicare-enrollment-periods/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/original-medicare/medicare-enrollment-periods/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/maryland/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/maryland/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/maryland/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/maryland/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/switch-medicare-advantage-to-medicare-supplement/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/switch-medicare-advantage-to-medicare-supplement/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/maryland/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/maryland/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/maryland/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/maryland/medicare-under-65/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/louisiana/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/louisiana/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/medicare-guaranteed-issue/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/medicare-guaranteed-issue/"
+    },
+    {
+      "url": "https://www.ldi.la.gov/SHIIP/",
+      "status": 403,
+      "finalUrl": "https://www.ldi.la.gov/SHIIP/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/louisiana/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/louisiana/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/louisiana/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/louisiana/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/louisiana/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/louisiana/medicare-under-65/"
+    },
+    {
+      "url": "https://www.legis.la.gov/legis/LawPrint.aspx?d=1296623",
+      "status": 200,
+      "finalUrl": "https://www.legis.la.gov/legis/LawPrint.aspx?d=1296623"
+    },
+    {
+      "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1331582",
+      "status": 200,
+      "finalUrl": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1331582"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/louisiana/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/louisiana/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/oklahoma/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/oklahoma/"
+    },
+    {
+      "url": "https://www.oid.ok.gov/wp-content/uploads/2022/11/Chapter-10-Permanent-Rule-Text_Final.pdf",
+      "status": 200,
+      "finalUrl": "https://www.oid.ok.gov/wp-content/uploads/2022/11/Chapter-10-Permanent-Rule-Text_Final.pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/oklahoma/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/oklahoma/"
+    },
+    {
+      "url": "https://www.oid.ok.gov/consumers/information-for-seniors/",
+      "status": 200,
+      "finalUrl": "https://www.oid.ok.gov/consumers/information-for-seniors/"
+    },
+    {
+      "url": "https://www.oid.ok.gov/medicare-supplement-open-enrollment-faqs/",
+      "status": 200,
+      "finalUrl": "https://www.oid.ok.gov/medicare-supplement-open-enrollment-faqs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/oklahoma/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/oklahoma/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/oklahoma/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/oklahoma/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/oklahoma/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/oklahoma/medicare-under-65/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/virginia/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/virginia/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/virginia/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/virginia/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/virginia/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/virginia/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/virginia/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/virginia/medicare-under-65/"
+    },
+    {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/consumer-home/insurance/life--health/senior-resources/medigap-birthday-rule.pdf",
+      "status": 200,
+      "finalUrl": "https://www.scc.virginia.gov/media/sccvirginiagov-home/consumer-home/insurance/life--health/senior-resources/medigap-birthday-rule.pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/virginia/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/virginia/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://oci.wi.gov/documents/consumers/pi-002.pdf",
+      "status": 200,
+      "finalUrl": "https://oci.wi.gov/documents/consumers/pi-002.pdf"
+    },
+    {
+      "url": "https://boaltc.wi.gov/Pages/Medigap-Eligibility-.aspx",
+      "status": 200,
+      "finalUrl": "https://boaltc.wi.gov/Pages/Medigap-Eligibility-.aspx"
+    },
+    {
+      "url": "https://dars.virginia.gov/aging/home-community/medicare-counseling/",
+      "status": 200,
+      "finalUrl": "https://dars.virginia.gov/aging/home-community/medicare-counseling/"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits/wisconsin",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits/wisconsin"
+    },
+    {
+      "url": "https://law.lis.virginia.gov/vacode/title38.2/chapter36/section38.2-3611/",
+      "status": 200,
+      "finalUrl": "https://law.lis.virginia.gov/vacode/title38.2/chapter36/section38.2-3611/"
+    },
+    {
+      "url": "https://oci.wi.gov/Pages/Consumers/AnnualMedicareOpenEnrollmentPeriod.aspx",
+      "status": 200,
+      "finalUrl": "https://oci.wi.gov/Pages/Consumers/AnnualMedicareOpenEnrollmentPeriod.aspx"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/wisconsin/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/wisconsin/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/wisconsin/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/wisconsin/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/wisconsin/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/wisconsin/medicare-under-65/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/wisconsin/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/wisconsin/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/wisconsin/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/wisconsin/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://oci.wi.gov/Pages/Consumers/PI-010.aspx",
+      "status": 200,
+      "finalUrl": "https://public.oci.wi.gov/medsupp/public/"
+    }
+  ]
+}

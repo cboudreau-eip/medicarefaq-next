@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "results": [
+    {
+      "path": "src/data/state-supports/maryland-under-65.json",
+      "contentPreserved": true
+    },
+    {
+      "path": "src/data/state-supports/louisiana-under-65.json",
+      "contentPreserved": true
+    },
+    {
+      "path": "src/data/state-supports/oklahoma-under-65.json",
+      "contentPreserved": true
+    },
+    {
+      "path": "src/data/state-supports/virginia-under-65.json",
+      "contentPreserved": true
+    },
+    {
+      "path": "src/data/state-supports/wisconsin-under-65.json",
+      "contentPreserved": true
+    }
+  ]
+}

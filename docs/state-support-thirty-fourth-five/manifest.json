@@ -1,0 +1,32 @@
+[
+  {
+    "key": "maryland-changing-coverage",
+    "path": "/medicare-by-state/maryland/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in Maryland",
+    "slug": "maryland"
+  },
+  {
+    "key": "louisiana-changing-coverage",
+    "path": "/medicare-by-state/louisiana/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in Louisiana",
+    "slug": "louisiana"
+  },
+  {
+    "key": "oklahoma-changing-coverage",
+    "path": "/medicare-by-state/oklahoma/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in Oklahoma",
+    "slug": "oklahoma"
+  },
+  {
+    "key": "virginia-changing-coverage",
+    "path": "/medicare-by-state/virginia/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in Virginia",
+    "slug": "virginia"
+  },
+  {
+    "key": "wisconsin-changing-coverage",
+    "path": "/medicare-by-state/wisconsin/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in Wisconsin",
+    "slug": "wisconsin"
+  }
+]

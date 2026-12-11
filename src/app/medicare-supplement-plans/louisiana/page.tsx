@@ -59,6 +59,7 @@ export default function LouisianaPage() {
     <p className="container my-6">Medigap does not include prescription drug coverage. Compare <a className="text-[#0066cc] underline" href="/medicare-part-d/louisiana/">Louisiana Part D plans and carriers</a> separately using your prescriptions and pharmacies.</p>
     <p className="container my-6">Need assistance with premiums or medical bills? Read <a className="text-[#0066cc] underline" href="/medicare-by-state/louisiana/help-paying-medicare-costs/">help paying Medicare costs in Louisiana</a> for state programs and application steps.</p>
     <p className="container my-6">Starting Medicare before 65? Read our <a className="text-[#0066cc] underline" href="/medicare-by-state/louisiana/medicare-under-65/">Louisiana Medicare under 65 guide</a> for disability enrollment and coverage comparisons.</p>
+    <p className="container my-6">Considering a replacement policy? Read our <a className="text-[#0066cc] underline" href="/medicare-by-state/louisiana/changing-medicare-coverage/">Louisiana Medicare coverage switching guide</a> before changing coverage.</p>
     <StateHubBacklink slug="louisiana" name="Louisiana" />
     </SiteLayout>
   );

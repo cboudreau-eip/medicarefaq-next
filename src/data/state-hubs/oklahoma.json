@@ -3,6 +3,11 @@
   "slug": "oklahoma",
   "related": [
     {
+      "title": "Changing Medicare Coverage in Oklahoma",
+      "description": "Review Oklahoma Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.",
+      "href": "/medicare-by-state/oklahoma/changing-medicare-coverage/"
+    },
+    {
       "title": "Help Paying Medicare Costs in Oklahoma",
       "description": "Find Oklahoma Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
       "href": "/medicare-by-state/oklahoma/help-paying-medicare-costs/"
@@ -357,6 +362,10 @@
       "level": 2,
       "text": "Enrollment and changing coverage",
       "id": "enrollment"
+    },
+    {
+      "type": "paragraph",
+      "content": "Planning a change? Read [Changing Medicare Coverage in Oklahoma](/medicare-by-state/oklahoma/changing-medicare-coverage/) for state Medigap protections, Medicare election dates and a coverage-transition checklist."
     },
     {
       "type": "list",
