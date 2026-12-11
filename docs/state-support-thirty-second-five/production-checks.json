@@ -1,0 +1,247 @@
+{
+  "checked": "2026-12-11T13:30:54.829Z",
+  "base": "https://www.medicarefaq.com",
+  "ok": true,
+  "results": [
+    {
+      "key": "california-changing-coverage",
+      "url": "https://www.medicarefaq.com/medicare-by-state/california/changing-medicare-coverage/",
+      "words": 1751,
+      "ctaFraction": 0.137,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "under65Backlink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "idaho-changing-coverage",
+      "url": "https://www.medicarefaq.com/medicare-by-state/idaho/changing-medicare-coverage/",
+      "words": 1730,
+      "ctaFraction": 0.132,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "under65Backlink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "utah-changing-coverage",
+      "url": "https://www.medicarefaq.com/medicare-by-state/utah/changing-medicare-coverage/",
+      "words": 1723,
+      "ctaFraction": 0.137,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "under65Backlink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "kentucky-changing-coverage",
+      "url": "https://www.medicarefaq.com/medicare-by-state/kentucky/changing-medicare-coverage/",
+      "words": 1706,
+      "ctaFraction": 0.14,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "under65Backlink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "delaware-changing-coverage",
+      "url": "https://www.medicarefaq.com/medicare-by-state/delaware/changing-medicare-coverage/",
+      "words": 1806,
+      "ctaFraction": 0.122,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "under65Backlink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/medicare-by-state/california/",
+      "status": 200
+    },
+    {
+      "path": "/original-medicare/medicare-enrollment-periods/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/california/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-guaranteed-issue/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/switch-medicare-advantage-to-medicare-supplement/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/california/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/california/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/california/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/idaho/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/idaho/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/idaho/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/idaho/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/idaho/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/utah/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/utah/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/utah/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/utah/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/utah/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/kentucky/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/kentucky/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/kentucky/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/kentucky/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/kentucky/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/delaware/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/delaware/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/delaware/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/delaware/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/delaware/help-paying-medicare-costs/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}

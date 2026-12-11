@@ -1,0 +1,20 @@
+{
+  "batch": 32,
+  "checkedDate": "2026-12-11",
+  "applicationCommit": "e3352c8058532c558dee1f7b5cbe83dedf5329bb",
+  "preview": {
+    "deploymentId": "dpl_dU5qLs5zDVzD2i73oLjY5nd3Zf44",
+    "state": "READY",
+    "url": "https://medicarefaq-next-lxzy38b5b-elite-insurance-partners.vercel.app"
+  },
+  "production": {
+    "deploymentId": "dpl_Gph4U7Zz5o8dMZ1tDvQtm7DeNAQG",
+    "state": "READY",
+    "verification": "All five live pages and internal destinations passed; all five CTA dialogs opened and closed and each recorded two HTTP 200 tracking responses. Desktop/mobile layout checks passed."
+  },
+  "mainRefresh": "No intervening CMS commits; fast-forward merge and non-force push succeeded.",
+  "localVerification": "All five pages passed rendered-page and browser checks; five under-65 backlinks separately returned 200. Live tracking still requires production verification.",
+  "sourceLinks": "47 of 47 cited-source and article-destination URLs returned 200.",
+  "visualReview": "Desktop/mobile screenshots inspected across all five states; approved logo/navigation/layout preserved, no page overflow. Local development issue badge is not a production UI element.",
+  "liveVerifiedAt": "2026-12-11T13:31:26.869Z"
+}

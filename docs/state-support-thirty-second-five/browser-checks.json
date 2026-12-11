@@ -1,12 +1,19 @@
 {
-  "checked": "2026-12-11T13:21:51.470Z",
-  "base": "http://localhost:3032",
+  "checked": "2026-12-11T13:31:07.236Z",
+  "base": "https://www.medicarefaq.com",
   "ok": true,
   "rows": [
     {
       "key": "california-changing-coverage",
       "ctaOpensAndCloses": true,
-      "tracking": [],
+      "tracking": [
+        {
+          "status": 200
+        },
+        {
+          "status": 200
+        }
+      ],
       "dimensions": {
         "width": 390,
         "documentWidth": 390
@@ -32,7 +39,14 @@
     {
       "key": "idaho-changing-coverage",
       "ctaOpensAndCloses": true,
-      "tracking": [],
+      "tracking": [
+        {
+          "status": 200
+        },
+        {
+          "status": 200
+        }
+      ],
       "dimensions": {
         "width": 390,
         "documentWidth": 390
@@ -58,7 +72,14 @@
     {
       "key": "utah-changing-coverage",
       "ctaOpensAndCloses": true,
-      "tracking": [],
+      "tracking": [
+        {
+          "status": 200
+        },
+        {
+          "status": 200
+        }
+      ],
       "dimensions": {
         "width": 390,
         "documentWidth": 390
@@ -84,7 +105,14 @@
     {
       "key": "kentucky-changing-coverage",
       "ctaOpensAndCloses": true,
-      "tracking": [],
+      "tracking": [
+        {
+          "status": 200
+        },
+        {
+          "status": 200
+        }
+      ],
       "dimensions": {
         "width": 390,
         "documentWidth": 390
@@ -110,7 +138,14 @@
     {
       "key": "delaware-changing-coverage",
       "ctaOpensAndCloses": true,
-      "tracking": [],
+      "tracking": [
+        {
+          "status": 200
+        },
+        {
+          "status": 200
+        }
+      ],
       "dimensions": {
         "width": 390,
         "documentWidth": 390
