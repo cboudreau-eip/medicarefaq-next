@@ -111,13 +111,13 @@ export default function RootLayout({
         </noscript>
         <PostHogProvider>
           {children}
+          <HeatmapTracker />
+          <InvocaRefresh />
+          <SlideInCTA />
+          {/* Chat widget is fail-closed: only render when ENABLE_CHAT === "true".
+              Unset / any other value (prod default) keeps the chat system off. */}
+          {process.env.ENABLE_CHAT === "true" && <ChatWidget />}
         </PostHogProvider>
-        <HeatmapTracker />
-        <InvocaRefresh />
-        <SlideInCTA />
-        {/* Chat widget is fail-closed: only render when ENABLE_CHAT === "true".
-            Unset / any other value (prod default) keeps the chat system off. */}
-        {process.env.ENABLE_CHAT === "true" && <ChatWidget />}
       </body>
     </html>
   );

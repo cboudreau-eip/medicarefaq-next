@@ -38,6 +38,7 @@ import {
   trackZipSubmitted,
   trackPhoneClick,
 } from "@/lib/analytics";
+import { captureEvent } from "@/lib/posthog/client";
 
 interface ZipFormModalProps {
   /** Coverage type: 'ma' | 'ms' | 'pdp' | 'me' | 'fe' */
@@ -75,6 +76,8 @@ interface ZipFormModalProps {
    * Passed as `page_section` in all dataLayer events fired by this component.
    */
   pageSection?: string;
+  /** PostHog `organic_cta_clicked` cta_name sent when this trigger opens the modal. */
+  ctaName?: string;
 }
 
 type ZipStatus = "idle" | "validating" | "valid" | "invalid";
@@ -91,6 +94,7 @@ export default function ZipFormModal({
   buttonLabel = "Compare Plans",
   phoneNumber = "(888) 335-8996",
   pageSection,
+  ctaName,
 }: ZipFormModalProps) {
   const [open, setOpen] = useState(false);
   const [zip, setZip] = useState("");
@@ -175,13 +179,19 @@ export default function ZipFormModal({
     debounceRef.current = setTimeout(() => lookupZip(digits), 400);
   }
 
-  function handleOpen() {
+  function handleOpen(e: React.MouseEvent<HTMLSpanElement>) {
     setOpen(true);
     trackZipModalOpen({
       coverage_type: coverageType,
       button_label: resolvedTriggerLabel,
       page_section: pageSection,
     });
+    if (ctaName) {
+      captureEvent("organic_cta_clicked", {
+        cta_name: ctaName,
+        click_id: e.currentTarget.firstElementChild?.id ?? "",
+      });
+    }
   }
 
   function handleSubmit(e: FormEvent<HTMLFormElement>) {
@@ -204,6 +214,12 @@ export default function ZipFormModal({
       coverage_type: coverageType,
       zip_code: zip,
       page_section: pageSection,
+    });
+    captureEvent("zip_code_submitted", { funnel_name: "organic_site", form_name: "zipcode-form" });
+    captureEvent("form_submitted", {
+      funnel_name: "medicare_lead_funnel",
+      funnel_step: "step_1_zip",
+      form_name: "zipcode-form",
     });
     redirectToDemographics(zip, coverageType);
   }

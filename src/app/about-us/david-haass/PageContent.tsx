@@ -218,7 +218,7 @@ export default function PageContent() {
                 triggerLabel="Compare Plans"
                 triggerClassName="inline-flex items-center gap-2 bg-teal-500 hover:bg-teal-600 text-white font-semibold px-6 py-3 rounded-lg transition-colors"
                 pageSection="david_haass"
-                triggerId="compare-plans-david-haass"
+                triggerId="compare-plans-david-haass" ctaName="compare_plans_footer"
               />
               <Link
                 href="/contact"

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Phone } from "lucide-react";
 import { utilityLinks } from "@/lib/navigation-data";
 import { trackNavClick, trackPhoneClick } from "@/lib/analytics";
+import { captureEvent } from "@/lib/posthog/client";
 
 export default function MenuTestTwoHeader() {
   return (
@@ -21,7 +22,7 @@ export default function MenuTestTwoHeader() {
               </Link>
             ))}
           </nav>
-          <a id="callInNum" data-track-button="home-header-call" href="tel:+18883358996" data-invoca-phone-number="18883358996" className="invoca-phone flex items-center gap-2 whitespace-nowrap text-xl xl:text-2xl font-bold text-[#1B2A4A] hover:text-[#0D9488]" onClick={() => trackPhoneClick({phone_number: "(888) 335-8996", page_section: "header"})}>
+          <a id="callInNum" data-track-button="home-header-call" href="tel:+18883358996" data-invoca-phone-number="18883358996" className="invoca-phone flex items-center gap-2 whitespace-nowrap text-xl xl:text-2xl font-bold text-[#1B2A4A] hover:text-[#0D9488]" onClick={(e) => { trackPhoneClick({phone_number: "(888) 335-8996", page_section: "header"}); captureEvent("phone_number_clicked", {phone_location: "header", phone_number: e.currentTarget.textContent?.trim() ?? "", click_url: e.currentTarget.href}); }}>
             <Phone aria-hidden="true" className="h-5 w-5" />(888) 335-8996
           </a>
         </div>

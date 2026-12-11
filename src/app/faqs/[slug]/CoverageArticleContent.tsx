@@ -1005,7 +1005,7 @@ export default function CoverageArticleContent({ article, sidebarLinks }: { arti
               triggerLabel={article.enrollmentYear ? `Compare ${article.enrollmentYear + 1} Advantage Plans` : "Compare Plans"}
               triggerClassName="flex items-center gap-2 border-2 border-white text-white font-bold px-6 py-3 rounded-lg hover:bg-white/10 transition-colors"
               pageSection="faq_coverage_article"
-                triggerId="compare-plans-faq-coverage"
+                triggerId="compare-plans-faq-coverage" ctaName="compare_plans_footer"
             />
             {article.enrollmentYear && <ZipFormModal
               coverageType="pdp"

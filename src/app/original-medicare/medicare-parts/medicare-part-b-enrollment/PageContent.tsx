@@ -511,7 +511,7 @@ export default function PageContent() {
               triggerLabel="Compare Plans"
               triggerClassName="inline-flex items-center gap-2 border border-white text-white hover:bg-white hover:text-[#1B3A6B] font-semibold px-6 py-3 rounded-lg transition-colors"
               pageSection="medicare_part_b_enrollment"
-              triggerId="compare-plans-part-b-enrollment"
+              triggerId="compare-plans-part-b-enrollment" ctaName="compare_plans_footer"
             />
           </div>
         </div>

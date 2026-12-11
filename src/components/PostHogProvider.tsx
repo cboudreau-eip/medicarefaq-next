@@ -1,65 +1,77 @@
 "use client";
 /**
- * PostHogProvider
- * Initializes PostHog with:
- *  - capture_pageview: false  (manual pageview tracking for Next.js App Router)
- *  - bootstrap: pre-seeds distinctID and sessionID when available to avoid
- *    anonymous-ID thrash on first event
+ * PostHog for MedicareFAQ — modelled on unified-lead-app's AnalyticsProvider.
+ *
+ * Replaces both the old hand-rolled init and the PostHog tags in GTM
+ * container GTM-M64G2VVG. Every event those tags sent is now captured here or
+ * in src/lib/analytics.ts; see docs/ANALYTICS_EVENTS.md.
+ *
+ * - Requests go through /ingest (next.config.ts rewrites) so ad blockers that
+ *   block *.posthog.com don't drop them.
+ * - `$pageview` is automatic on every navigation (capture_pageview:
+ *   "history_change"); `page_viewed` fires once per full page load, as the GTM
+ *   tag did.
+ * - No identify: visitors stay anonymous here. Their distinct_id is handed to
+ *   the demographics app in the URL hash (appendPostHogParams), which
+ *   identifies them.
  */
-import posthog from "posthog-js";
+import type { PostHogConfig } from "posthog-js";
 import { PostHogProvider as PHProvider } from "posthog-js/react";
-import { usePathname, useSearchParams } from "next/navigation";
-import { useEffect, Suspense } from "react";
+import { useEffect, useMemo, type ReactNode } from "react";
 
-function PostHogPageview() {
-  const pathname = usePathname();
-  const searchParams = useSearchParams();
+import { captureEvent, markPostHogReady, usePostHogReady } from "@/lib/posthog/client";
+import { POSTHOG_DEFAULTS, POSTHOG_UI_HOST_DEFAULT } from "@/lib/posthog/config";
 
+const POSTHOG_KEY = process.env.NEXT_PUBLIC_POSTHOG_KEY;
+const POSTHOG_UI_HOST = process.env.NEXT_PUBLIC_POSTHOG_UI_HOST || POSTHOG_UI_HOST_DEFAULT;
+
+/** Identity handed over by the previous app: `#distinct_id=…&session_id=…`. */
+function readBootstrapFromHash(): PostHogConfig["bootstrap"] | undefined {
+  if (typeof window === "undefined") return undefined;
+  const params = new URLSearchParams(window.location.hash.replace(/^#/, ""));
+  const distinctID = params.get("distinct_id");
+  const sessionID = params.get("session_id");
+  return distinctID && sessionID ? { distinctID, sessionID } : undefined;
+}
+
+function buildOptions(): Partial<PostHogConfig> {
+  const bootstrap = readBootstrapFromHash();
+  return {
+    api_host: "/ingest",
+    ui_host: POSTHOG_UI_HOST,
+    defaults: POSTHOG_DEFAULTS,
+    capture_pageview: "history_change",
+    capture_pageleave: true,
+    rageclick: true,
+    capture_dead_clicks: true,
+    capture_exceptions: true,
+    // Anonymous visitors don't create person profiles (cost); identified ones do downstream.
+    person_profiles: "identified_only",
+    loaded: () => markPostHogReady(),
+    ...(bootstrap ? { bootstrap } : {}),
+  };
+}
+
+/** `page_viewed` once per full page load (GTM "All Pages" fired only on hard loads). */
+function PageViewedOnce() {
+  const ready = usePostHogReady();
   useEffect(() => {
-    if (pathname) {
-      let url = window.origin + pathname;
-      if (searchParams && searchParams.toString()) {
-        url = url + `?${searchParams.toString()}`;
-      }
-      posthog.capture("$pageview", { $current_url: url });
-    }
-  }, [pathname, searchParams]);
-
+    if (ready) captureEvent("page_viewed", {});
+  }, [ready]);
   return null;
 }
 
-if (typeof window !== "undefined") {
-  const distinctId =
-    (typeof window !== "undefined" &&
-      (window as Window & { _posthog_distinct_id?: string })
-        ._posthog_distinct_id) ||
-    undefined;
-  const sessionId =
-    (typeof window !== "undefined" &&
-      (window as Window & { _posthog_session_id?: string })
-        ._posthog_session_id) ||
-    undefined;
+export default function PostHogProvider({ children }: { children: ReactNode }) {
+  // Read once: the hash is a one-time hand-off token, and a changed options
+  // object would make the provider re-initialise.
+  const options = useMemo(buildOptions, []);
 
-  posthog.init(process.env.NEXT_PUBLIC_POSTHOG_KEY!, {
-    api_host: process.env.NEXT_PUBLIC_POSTHOG_HOST,
-    capture_pageview: false,
-    bootstrap: {
-      ...(distinctId && { distinctID: distinctId }),
-      ...(sessionId && { sessionID: sessionId }),
-    },
-  });
-}
+  // No key (local dev without .env.local): render without analytics.
+  if (!POSTHOG_KEY) return <>{children}</>;
 
-export default function PostHogProvider({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
   return (
-    <PHProvider client={posthog}>
-      <Suspense fallback={null}>
-        <PostHogPageview />
-      </Suspense>
+    <PHProvider apiKey={POSTHOG_KEY} options={options}>
+      <PageViewedOnce />
       {children}
     </PHProvider>
   );
