@@ -1,12 +1,19 @@
 {
-  "checked": "2026-12-11T19:41:04.930Z",
-  "base": "http://localhost:3033",
+  "checked": "2026-12-11T19:49:25.166Z",
+  "base": "https://www.medicarefaq.com",
   "ok": true,
   "rows": [
     {
       "key": "new-york-changing-coverage",
       "ctaOpensAndCloses": true,
-      "tracking": [],
+      "tracking": [
+        {
+          "status": 200
+        },
+        {
+          "status": 200
+        }
+      ],
       "dimensions": {
         "width": 390,
         "documentWidth": 390
@@ -32,7 +39,14 @@
     {
       "key": "connecticut-changing-coverage",
       "ctaOpensAndCloses": true,
-      "tracking": [],
+      "tracking": [
+        {
+          "status": 200
+        },
+        {
+          "status": 200
+        }
+      ],
       "dimensions": {
         "width": 390,
         "documentWidth": 390
@@ -58,7 +72,14 @@
     {
       "key": "massachusetts-changing-coverage",
       "ctaOpensAndCloses": true,
-      "tracking": [],
+      "tracking": [
+        {
+          "status": 200
+        },
+        {
+          "status": 200
+        }
+      ],
       "dimensions": {
         "width": 390,
         "documentWidth": 390
@@ -84,7 +105,14 @@
     {
       "key": "oregon-changing-coverage",
       "ctaOpensAndCloses": true,
-      "tracking": [],
+      "tracking": [
+        {
+          "status": 200
+        },
+        {
+          "status": 200
+        }
+      ],
       "dimensions": {
         "width": 390,
         "documentWidth": 390
@@ -110,7 +138,14 @@
     {
       "key": "nevada-changing-coverage",
       "ctaOpensAndCloses": true,
-      "tracking": [],
+      "tracking": [
+        {
+          "status": 200
+        },
+        {
+          "status": 200
+        }
+      ],
       "dimensions": {
         "width": 390,
         "documentWidth": 390

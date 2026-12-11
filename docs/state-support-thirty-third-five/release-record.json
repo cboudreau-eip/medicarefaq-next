@@ -1,0 +1,20 @@
+{
+  "batch": 33,
+  "checkedDate": "2026-12-11",
+  "applicationCommit": "d7cc58828dc442c15f3f9fe3aa757f85319c7708",
+  "preview": {
+    "deploymentId": "dpl_2HotCsr2nMHa42eCLLGi7o3zPL8b",
+    "state": "READY",
+    "url": "https://medicarefaq-next-p8338f1n7-elite-insurance-partners.vercel.app"
+  },
+  "production": {
+    "deploymentId": "dpl_5SGBtevXmLXFRg3KcvxHfk3peC9i",
+    "state": "READY",
+    "verification": "All five live pages passed HTTP, metadata, schema, CTA placement, sitemap and reciprocal-link checks. Desktop/mobile browser checks passed, with two successful tracking responses per page.",
+    "liveVerifiedDate": "2026-12-11"
+  },
+  "mainRefresh": "No intervening CMS commits; fast-forward merge and non-force push succeeded.",
+  "localVerification": "All five pages passed rendered checks and desktop/mobile CTA dialog checks. All 29 internal article destinations returned 200; all hub, Supplement and under-65 reciprocal links passed.",
+  "sourceRetrieval": "46 of 49 URLs returned 200. Three New York government URLs returned 403 to direct fetching; their official content was read via web retrieval. See editorial-review.md.",
+  "visualReview": "Screenshots inspected across all five states; approved shared Illinois layout and global branding preserved. Local development badges are not production UI."
+}
