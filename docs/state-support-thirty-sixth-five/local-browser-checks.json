@@ -1,0 +1,165 @@
+{
+  "checked": "2026-12-11T21:10:31.132Z",
+  "base": "http://localhost:3036",
+  "ok": true,
+  "rows": [
+    {
+      "key": "pennsylvania-changing-coverage",
+      "ctaOpensAndCloses": true,
+      "tracking": [],
+      "dimensions": {
+        "width": 390,
+        "documentWidth": 390
+      },
+      "noPageOverflow": true,
+      "footerPresent": true,
+      "tablesAccessible": true,
+      "logos": [
+        {
+          "alt": "MedicareFAQ.com - Powered by Elite Insurance Partners",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ.com",
+          "src": "/images/medicarefaq-logo.png"
+        }
+      ]
+    },
+    {
+      "key": "north-carolina-changing-coverage",
+      "ctaOpensAndCloses": true,
+      "tracking": [
+        {
+          "status": 401
+        },
+        {
+          "status": 401
+        }
+      ],
+      "dimensions": {
+        "width": 390,
+        "documentWidth": 390
+      },
+      "noPageOverflow": true,
+      "footerPresent": true,
+      "tablesAccessible": true,
+      "logos": [
+        {
+          "alt": "MedicareFAQ.com - Powered by Elite Insurance Partners",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ.com",
+          "src": "/images/medicarefaq-logo.png"
+        }
+      ]
+    },
+    {
+      "key": "michigan-changing-coverage",
+      "ctaOpensAndCloses": true,
+      "tracking": [
+        {
+          "status": 401
+        },
+        {
+          "status": 401
+        }
+      ],
+      "dimensions": {
+        "width": 390,
+        "documentWidth": 390
+      },
+      "noPageOverflow": true,
+      "footerPresent": true,
+      "tablesAccessible": true,
+      "logos": [
+        {
+          "alt": "MedicareFAQ.com - Powered by Elite Insurance Partners",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ.com",
+          "src": "/images/medicarefaq-logo.png"
+        }
+      ]
+    },
+    {
+      "key": "colorado-changing-coverage",
+      "ctaOpensAndCloses": true,
+      "tracking": [
+        {
+          "status": 401
+        },
+        {
+          "status": 401
+        }
+      ],
+      "dimensions": {
+        "width": 390,
+        "documentWidth": 390
+      },
+      "noPageOverflow": true,
+      "footerPresent": true,
+      "tablesAccessible": true,
+      "logos": [
+        {
+          "alt": "MedicareFAQ.com - Powered by Elite Insurance Partners",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ.com",
+          "src": "/images/medicarefaq-logo.png"
+        }
+      ]
+    },
+    {
+      "key": "arizona-changing-coverage",
+      "ctaOpensAndCloses": true,
+      "tracking": [
+        {
+          "status": 401
+        },
+        {
+          "status": 401
+        }
+      ],
+      "dimensions": {
+        "width": 390,
+        "documentWidth": 390
+      },
+      "noPageOverflow": true,
+      "footerPresent": true,
+      "tablesAccessible": true,
+      "logos": [
+        {
+          "alt": "MedicareFAQ.com - Powered by Elite Insurance Partners",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ.com",
+          "src": "/images/medicarefaq-logo.png"
+        }
+      ]
+    }
+  ]
+}

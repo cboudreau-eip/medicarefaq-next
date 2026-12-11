@@ -23,3 +23,7 @@ Some existing G/N titles repeat the MedicareFAQ suffix. This is outside the five
 ## Arizona source-link repair
 
 Arizona agency pages returned 403 to direct requests. State law remains directly accessible and supports the discount discussion. Replaced the directory paragraph with Medicare’s current buying workflow and linked the verified SHIP national locator for counseling. The DES counseling phone was independently confirmed via web retrieval. No blocked URL is required to follow the new guide; existing hub links remain unchanged.
+
+## Local validation
+
+Static preservation and rendered page checks passed all five. First browser run stalled during compilation; complete rerun passed all five dialogs, logos, mobile dimensions and accessible tables. Local tracking was absent or HTTP 401 because local service authorization differs; production HTTP 200 is required before completion. Reviewed Pennsylvania mobile, North Carolina desktop, Michigan mobile, Colorado desktop and Arizona mobile screenshots. No layout defects found. Preview build READY at 05bc770808029a1108eb1d1b8bbdd5f45a9485f0.

@@ -1,0 +1,36 @@
+{
+  "id": "dpl_5AkbRoJSQqaQc7cMTgwbUADWuxot",
+  "name": "medicarefaq-next",
+  "url": "medicarefaq-next-e0wc9557v-elite-insurance-partners.vercel.app",
+  "type": "LAMBDAS",
+  "state": "READY",
+  "createdAt": 1797023247570,
+  "creator": {
+    "uid": "7Y8jX5fgGtD6GkWte3o2U4jV",
+    "username": "marketing-4862"
+  },
+  "project": {
+    "id": "prj_9bubWg5zAqT7kzEUXmLIvoDqbbA5",
+    "name": "medicarefaq-next",
+    "framework": "nextjs"
+  },
+  "meta": {
+    "githubCommitRef": "codex/state-support-thirty-sixth-five",
+    "githubCommitSha": "05bc770808029a1108eb1d1b8bbdd5f45a9485f0",
+    "githubCommitMessage": "Add five state Medicare switching guides for batch36",
+    "githubRepo": "medicarefaq-next",
+    "githubOrg": "cboudreau-eip"
+  },
+  "alias": [
+    "medicarefaq-next-git-codex-stat-f6452d-elite-insurance-partners.vercel.app"
+  ],
+  "target": null,
+  "regions": [
+    "iad1"
+  ],
+  "buildingAt": 1797023248719,
+  "ready": 1797023390161,
+  "readyState": "READY",
+  "source": "git",
+  "aliasError": null
+}
