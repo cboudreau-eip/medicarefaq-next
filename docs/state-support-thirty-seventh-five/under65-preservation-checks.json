@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "results": [
+    {
+      "path": "src/data/state-supports/georgia-under-65.json",
+      "contentPreserved": true
+    },
+    {
+      "path": "src/data/state-supports/tennessee-under-65.json",
+      "contentPreserved": true
+    },
+    {
+      "path": "src/data/state-supports/south-carolina-under-65.json",
+      "contentPreserved": true
+    },
+    {
+      "path": "src/data/state-supports/iowa-under-65.json",
+      "contentPreserved": true
+    },
+    {
+      "path": "src/data/state-supports/kansas-under-65.json",
+      "contentPreserved": true
+    }
+  ]
+}

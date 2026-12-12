@@ -3,6 +3,11 @@
   "slug": "south-carolina",
   "related": [
     {
+      "title": "Changing Medicare Coverage in South Carolina",
+      "description": "Review South Carolina Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.",
+      "href": "/medicare-by-state/south-carolina/changing-medicare-coverage/"
+    },
+    {
       "title": "Medicare Under 65 in South Carolina: Eligibility and Coverage",
       "description": "Compare Medicare before 65 in South Carolina, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
       "href": "/medicare-by-state/south-carolina/medicare-under-65/"
@@ -356,6 +361,10 @@
       "level": 2,
       "text": "Enrollment and changing coverage",
       "id": "enrollment"
+    },
+    {
+      "type": "paragraph",
+      "content": "Planning a change? Read [Changing Medicare Coverage in South Carolina](/medicare-by-state/south-carolina/changing-medicare-coverage/) for state Medigap protections, Medicare election dates and a coverage-transition checklist."
     },
     {
       "type": "list",

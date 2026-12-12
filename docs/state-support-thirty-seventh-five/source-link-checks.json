@@ -1,0 +1,256 @@
+{
+  "ok": false,
+  "checked": "2026-12-12T12:21:16.904Z",
+  "results": [
+    {
+      "url": "https://law.justia.com/codes/georgia/title-33/chapter-43/section-33-43-3/",
+      "status": 403,
+      "finalUrl": "https://law.justia.com/codes/georgia/title-33/chapter-43/section-33-43-3/"
+    },
+    {
+      "url": "https://rules.sos.ga.gov/gac/120-2-8",
+      "status": 403,
+      "finalUrl": "https://rules.sos.ga.gov/gac/120-2-8"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy"
+    },
+    {
+      "url": "https://gov.georgia.gov/document/signed-legislation/hb-99pdf/download",
+      "status": 200,
+      "finalUrl": "https://gov.georgia.gov/document/signed-legislation/hb-99pdf/download"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/open-enrollment",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/open-enrollment"
+    },
+    {
+      "url": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies"
+    },
+    {
+      "url": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/georgia/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/georgia/"
+    },
+    {
+      "url": "https://aging.georgia.gov/georgia-ship",
+      "status": 200,
+      "finalUrl": "https://aging.georgia.gov/georgia-ship"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/switch-medicare-advantage-to-medicare-supplement/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/switch-medicare-advantage-to-medicare-supplement/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/medicare-guaranteed-issue/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/medicare-guaranteed-issue/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/original-medicare/medicare-enrollment-periods/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/original-medicare/medicare-enrollment-periods/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/georgia/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/georgia/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/georgia/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/georgia/"
+    },
+    {
+      "url": "https://law.justia.com/codes/tennessee/title-56/chapter-7/part-15/section-56-7-1503/",
+      "status": 403,
+      "finalUrl": "https://law.justia.com/codes/tennessee/title-56/chapter-7/part-15/section-56-7-1503/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/georgia/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/georgia/medicare-under-65/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/georgia/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/georgia/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.tn.gov/news/2010/12/14/insurance-division-reminds-consumers-of-medigap-law-change.html",
+      "status": 403,
+      "finalUrl": "https://www.tn.gov/news/2010/12/14/insurance-division-reminds-consumers-of-medigap-law-change.html"
+    },
+    {
+      "url": "https://www.tn.gov/disability-and-aging/disability-aging-programs/tn-ship.html",
+      "status": 403,
+      "finalUrl": "https://www.tn.gov/disability-and-aging/disability-aging-programs/tn-ship.html"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/tennessee/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/tennessee/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/tennessee/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/tennessee/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/tennessee/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/tennessee/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/tennessee/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/tennessee/medicare-under-65/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/tennessee/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/tennessee/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/south-carolina/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/south-carolina/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/south-carolina/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/south-carolina/"
+    },
+    {
+      "url": "https://aging.sc.gov/programs-initiatives/medicare-and-medicare-fraud",
+      "status": 200,
+      "finalUrl": "https://aging.sc.gov/programs-initiatives/medicare-and-medicare-fraud"
+    },
+    {
+      "url": "https://doi.sc.gov/DocumentCenter/View/14582/2026-Medicare-Supplement-Shoppers-Guide",
+      "status": 200,
+      "finalUrl": "https://doi.sc.gov/DocumentCenter/View/14582/2026-Medicare-Supplement-Shoppers-Guide"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/south-carolina/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/south-carolina/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/south-carolina/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/south-carolina/medicare-under-65/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/south-carolina/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/south-carolina/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://doi.sc.gov/703/South-Carolina-Health-Insurance-Pool",
+      "status": 200,
+      "finalUrl": "https://doi.sc.gov/703/South-Carolina-Health-Insurance-Pool"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/iowa/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/iowa/"
+    },
+    {
+      "url": "https://shiip.iowa.gov/find-resources/whats-new-medicare",
+      "status": 200,
+      "finalUrl": "https://shiip.iowa.gov/find-resources/whats-new-medicare"
+    },
+    {
+      "url": "https://shiip.iowa.gov/",
+      "status": 200,
+      "finalUrl": "https://shiip.iowa.gov/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/iowa/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/iowa/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/iowa/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/iowa/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/iowa/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/iowa/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/iowa/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/iowa/medicare-under-65/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/kansas/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/kansas/"
+    },
+    {
+      "url": "https://insurance.ks.gov/documents/department/publications/medicare-supplement-ins-shoppers-guide.pdf",
+      "status": 200,
+      "finalUrl": "https://insurance.ks.gov/documents/department/publications/medicare-supplement-ins-shoppers-guide.pdf"
+    },
+    {
+      "url": "https://shiip.iowa.gov/media/76/download",
+      "status": 200,
+      "finalUrl": "https://shiip.iowa.gov/media/76/download"
+    },
+    {
+      "url": "https://kslegislature.gov/b2025_26/laws///040_000_0000_chapter/040_022_0000_article/040_022_0021_section/040_022_0021_k/",
+      "status": 200,
+      "finalUrl": "https://kslegislature.gov/b2025_26/laws///040_000_0000_chapter/040_022_0000_article/040_022_0021_section/040_022_0021_k/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/kansas/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/kansas/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/kansas/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/kansas/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/kansas/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/kansas/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.kdads.ks.gov/services-programs/aging/medicare-programs/senior-health-insurance-counseling-for-kansas-shick",
+      "status": 200,
+      "finalUrl": "https://www.kdads.ks.gov/services-programs/aging/medicare-programs/senior-health-insurance-counseling-for-kansas-shick"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/kansas/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/kansas/medicare-under-65/"
+    }
+  ]
+}

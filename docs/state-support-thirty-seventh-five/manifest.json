@@ -1,0 +1,32 @@
+[
+  {
+    "key": "georgia-changing-coverage",
+    "path": "/medicare-by-state/georgia/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in Georgia",
+    "slug": "georgia"
+  },
+  {
+    "key": "tennessee-changing-coverage",
+    "path": "/medicare-by-state/tennessee/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in Tennessee",
+    "slug": "tennessee"
+  },
+  {
+    "key": "south-carolina-changing-coverage",
+    "path": "/medicare-by-state/south-carolina/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in South Carolina",
+    "slug": "south-carolina"
+  },
+  {
+    "key": "iowa-changing-coverage",
+    "path": "/medicare-by-state/iowa/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in Iowa",
+    "slug": "iowa"
+  },
+  {
+    "key": "kansas-changing-coverage",
+    "path": "/medicare-by-state/kansas/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in Kansas",
+    "slug": "kansas"
+  }
+]

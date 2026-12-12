@@ -322,6 +322,10 @@
       "id": "enrollment"
     },
     {
+      "type": "paragraph",
+      "content": "Planning a change? Read [Changing Medicare Coverage in Georgia](/medicare-by-state/georgia/changing-medicare-coverage/) for state Medigap protections, Medicare election dates and a coverage-transition checklist."
+    },
+    {
       "type": "list",
       "items": [
         "Turning 65: review your initial Medicare enrollment timing, current employer coverage and when Part B should start. Ask the employer benefits administrator before delaying enrollment.",
