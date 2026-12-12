@@ -3,6 +3,16 @@
   "slug": "alabama",
   "related": [
     {
+      "title": "Changing Medicare Coverage in Alabama",
+      "description": "Review Alabama Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.",
+      "href": "/medicare-by-state/alabama/changing-medicare-coverage/"
+    },
+    {
+      "title": "Medicare Under 65 in Alabama: Eligibility and Coverage",
+      "description": "Compare Medicare before 65 in Alabama, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
+      "href": "/medicare-by-state/alabama/medicare-under-65/"
+    },
+    {
       "title": "Medicare Part D Plans in Alabama: Compare 2027 Coverage",
       "description": "Compare 2027 Alabama Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
       "href": "/medicare-part-d/alabama/"
@@ -133,6 +143,10 @@
       "level": 2,
       "text": "Alabama Medigap rights and differences",
       "id": "state-protections"
+    },
+    {
+      "type": "paragraph",
+      "content": "Starting Medicare before 65? Read [Medicare Under 65 in Alabama: Eligibility and Coverage](/medicare-by-state/alabama/medicare-under-65/) for disability-related supplement access, application timing and coverage comparisons."
     },
     {
       "type": "table",
@@ -347,6 +361,10 @@
       "level": 2,
       "text": "Enrollment and changing coverage",
       "id": "enrollment"
+    },
+    {
+      "type": "paragraph",
+      "content": "Planning a change? Read [Changing Medicare Coverage in Alabama](/medicare-by-state/alabama/changing-medicare-coverage/) for state Medigap protections, Medicare election dates and a coverage-transition checklist."
     },
     {
       "type": "list",

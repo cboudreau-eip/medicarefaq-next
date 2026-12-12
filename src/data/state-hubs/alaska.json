@@ -9,6 +9,16 @@
   "helpUrl": "https://health.alaska.gov/en/services/extra-help-on-medicare-drug-costs/",
   "related": [
     {
+      "title": "Changing Medicare Coverage in Alaska",
+      "description": "Review Alaska Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.",
+      "href": "/medicare-by-state/alaska/changing-medicare-coverage/"
+    },
+    {
+      "title": "Help Paying Medicare Costs in Alaska",
+      "description": "Find Alaska Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
+      "href": "/medicare-by-state/alaska/help-paying-medicare-costs/"
+    },
+    {
       "title": "Medicare Under 65 in Alaska: Eligibility and Coverage",
       "description": "Compare Medicare before 65 in Alaska, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
       "href": "/medicare-by-state/alaska/medicare-under-65/"
@@ -327,6 +337,10 @@
     },
     {
       "type": "paragraph",
+      "content": "For eligibility guidance, application routes and follow-up steps, read [Help Paying Medicare Costs in Alaska](/medicare-by-state/alaska/help-paying-medicare-costs/)."
+    },
+    {
+      "type": "paragraph",
       "content": "Alaska’s Department of Health explains both Medicare Savings Programs and prescription Extra Help, with Alaska-specific financial criteria. It directs residents to a Public Assistance Office or Alaska Connect for the state application and to Social Security for Extra Help. The Medicare Information Office can help you understand which application fits. Bring current income, resource and coverage information rather than deciding eligibility from a national income table or an old brochure."
     },
     {
@@ -338,6 +352,10 @@
       "level": 2,
       "text": "Enrollment and changing coverage",
       "id": "enrollment"
+    },
+    {
+      "type": "paragraph",
+      "content": "Planning a change? Read [Changing Medicare Coverage in Alaska](/medicare-by-state/alaska/changing-medicare-coverage/) for state Medigap protections, Medicare election dates and a coverage-transition checklist."
     },
     {
       "type": "list",

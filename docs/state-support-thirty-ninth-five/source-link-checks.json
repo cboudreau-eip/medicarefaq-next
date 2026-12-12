@@ -1,0 +1,206 @@
+{
+  "ok": true,
+  "checked": "2026-12-12T13:06:42.565Z",
+  "results": [
+    {
+      "url": "https://aldoi.gov/Consumers/MedDisabilityInfo.aspx",
+      "status": 200,
+      "finalUrl": "https://aldoi.gov/Consumers/MedDisabilityInfo.aspx"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/coordination/who-pays-first",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/coordination/who-pays-first"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/end-stage-renal-disease",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/end-stage-renal-disease"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/get-started-with-medicare/before-65",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/get-started-with-medicare/before-65"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/get-started-with-medicare/other-paths",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/get-started-with-medicare/other-paths"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/alabama/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/alabama/"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/alabama/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/alabama/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/medicare-savings-programs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/medicare-savings-programs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/alabama/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/alabama/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://alabamaageline.gov/ship/",
+      "status": 200,
+      "finalUrl": "https://alabamaageline.gov/ship/"
+    },
+    {
+      "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+      "status": 200,
+      "finalUrl": "https://www.ssa.gov/medicare/part-d-extra-help"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/alabama/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/alabama/"
+    },
+    {
+      "url": "https://www.medicare.gov/basics/costs/help/medicare-savings-programs",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/basics/costs/help/medicare-savings-programs"
+    },
+    {
+      "url": "https://www.medicare.gov/prescription-payment-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/prescription-payment-plan"
+    },
+    {
+      "url": "https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program"
+    },
+    {
+      "url": "https://health.alaska.gov/en/services/division-of-public-assistance-dpa-services/",
+      "status": 200,
+      "finalUrl": "https://health.alaska.gov/en/services/division-of-public-assistance-dpa-services/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/alaska/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/alaska/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/alaska/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/alaska/"
+    },
+    {
+      "url": "https://aldoi.gov/Consumers/MedicareFAQ.aspx",
+      "status": 200,
+      "finalUrl": "https://aldoi.gov/Consumers/MedicareFAQ.aspx"
+    },
+    {
+      "url": "https://health.alaska.gov/en/services/extra-help-on-medicare-drug-costs/",
+      "status": 200,
+      "finalUrl": "https://health.alaska.gov/en/services/extra-help-on-medicare-drug-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/alaska/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/alaska/medicare-under-65/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/original-medicare/medicare-parts/medicare-part-d/"
+    },
+    {
+      "url": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan"
+    },
+    {
+      "url": "https://health.alaska.gov/en/education/medicare/",
+      "status": 200,
+      "finalUrl": "https://health.alaska.gov/en/education/medicare/"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/open-enrollment",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/open-enrollment"
+    },
+    {
+      "url": "https://www.medicarefaq.com/original-medicare/medicare-enrollment-periods/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/original-medicare/medicare-enrollment-periods/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/medicare-guaranteed-issue/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/medicare-guaranteed-issue/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/switch-medicare-advantage-to-medicare-supplement/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/switch-medicare-advantage-to-medicare-supplement/"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies"
+    },
+    {
+      "url": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/north-dakota/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/north-dakota/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/north-dakota/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/north-dakota/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/north-dakota/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/north-dakota/medicare-under-65/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/north-dakota/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/north-dakota/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/north-dakota/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/north-dakota/"
+    },
+    {
+      "url": "https://www.insurance.nd.gov/consumers/medicare/medicare-supplement",
+      "status": 200,
+      "finalUrl": "https://www.insurance.nd.gov/consumers/medicare/medicare-supplement"
+    },
+    {
+      "url": "https://www.commerce.alaska.gov/web/Portals/11/pub/Consumers/medicare-rate-guide.pdf",
+      "status": 200,
+      "finalUrl": "https://www.commerce.alaska.gov/web/Portals/11/pub/Consumers/medicare-rate-guide.pdf"
+    },
+    {
+      "url": "https://www.insurance.nd.gov/consumers/medicare",
+      "status": 200,
+      "finalUrl": "https://www.insurance.nd.gov/consumers/medicare"
+    }
+  ]
+}

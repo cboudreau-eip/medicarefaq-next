@@ -1,0 +1,132 @@
+{
+  "ok": true,
+  "results": [
+    {
+      "path": "/medicare-by-state/alabama/medicare-under-65/",
+      "checks": {
+        "syntax": true,
+        "styles": true,
+        "ids": true,
+        "cta": true,
+        "sitemap": true,
+        "faq": true
+      }
+    },
+    {
+      "path": "/medicare-by-state/alaska/help-paying-medicare-costs/",
+      "checks": {
+        "syntax": true,
+        "styles": true,
+        "ids": true,
+        "cta": true,
+        "sitemap": true,
+        "faq": true
+      }
+    },
+    {
+      "path": "/medicare-by-state/alabama/changing-medicare-coverage/",
+      "checks": {
+        "syntax": true,
+        "styles": true,
+        "ids": true,
+        "cta": true,
+        "sitemap": true,
+        "faq": true
+      }
+    },
+    {
+      "path": "/medicare-by-state/alaska/changing-medicare-coverage/",
+      "checks": {
+        "syntax": true,
+        "styles": true,
+        "ids": true,
+        "cta": true,
+        "sitemap": true,
+        "faq": true
+      }
+    },
+    {
+      "path": "/medicare-by-state/north-dakota/changing-medicare-coverage/",
+      "checks": {
+        "syntax": true,
+        "styles": true,
+        "ids": true,
+        "cta": true,
+        "sitemap": true,
+        "faq": true
+      }
+    },
+    {
+      "path": "src/data/state-hubs/alabama.json",
+      "checks": {
+        "preserved": true
+      }
+    },
+    {
+      "path": "src/data/state-hubs/alaska.json",
+      "checks": {
+        "preserved": true
+      }
+    },
+    {
+      "path": "src/data/state-hubs/north-dakota.json",
+      "checks": {
+        "preserved": true
+      }
+    },
+    {
+      "path": "src/data/state-supports/alabama-cost-help.json",
+      "checks": {
+        "preserved": true
+      }
+    },
+    {
+      "path": "src/data/state-supports/alabama-part-d.json",
+      "checks": {
+        "preserved": true
+      }
+    },
+    {
+      "path": "src/data/state-supports/alaska-under-65.json",
+      "checks": {
+        "preserved": true
+      }
+    },
+    {
+      "path": "src/data/state-supports/north-dakota-cost-help.json",
+      "checks": {
+        "preserved": true
+      }
+    },
+    {
+      "path": "src/data/state-supports/north-dakota-part-d.json",
+      "checks": {
+        "preserved": true
+      }
+    },
+    {
+      "path": "src/data/state-supports/north-dakota-under-65.json",
+      "checks": {
+        "preserved": true
+      }
+    },
+    {
+      "path": "src/app/medicare-supplement-plans/alabama/page.tsx",
+      "checks": {
+        "preserved": true
+      }
+    },
+    {
+      "path": "src/app/medicare-supplement-plans/alaska/page.tsx",
+      "checks": {
+        "preserved": true
+      }
+    },
+    {
+      "path": "src/app/medicare-supplement-plans/north-dakota/page.tsx",
+      "checks": {
+        "preserved": true
+      }
+    }
+  ]
+}

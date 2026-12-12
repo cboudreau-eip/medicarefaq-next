@@ -1,0 +1,347 @@
+{
+  "checked": "2026-12-12T13:02:51.672Z",
+  "maps": [
+    {
+      "url": "https://www.medicarefaq.com/sitemap.xml",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/pages/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/plans/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/faqs/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/blog/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/enrollment/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicarefaq.com/sitemaps/original-medicare/",
+      "status": 200
+    }
+  ],
+  "total": 968,
+  "pages": [
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/north-dakota/medicare-under-65/",
+      "status": 200,
+      "title": "Medicare Under 65 in North Dakota: Eligibility and Coverage | MedicareFAQ",
+      "headings": [
+        "In this North Dakota guide",
+        "At a glance",
+        "How Medicare before 65 works in North Dakota",
+        "Explore Your Medicare Coverage Options",
+        "North Dakota separates age-65 rights from under-65 issuer offers",
+        "Compare coverage and carriers using the same facts",
+        "Local treatment and referral checks",
+        "ESRD, treatment access and existing insurance",
+        "Prepare before changing your coverage",
+        "Prescription costs and financial help",
+        "What changes at age 65?",
+        "National, North Dakota and county differences",
+        "Sources and review notes",
+        "Frequently asked questions",
+        "Can I use a North Dakota carrier’s age-65 premium as my under-65 quote?",
+        "Is Medigap Plan A the same as Medicare Part A?",
+        "Will I have another Medigap opportunity at 65?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/north-dakota/",
+      "status": 200,
+      "title": "Medicare Part D Plans in North Dakota: Compare 2027 Coverage | MedicareFAQ",
+      "headings": [
+        "In this North Dakota guide",
+        "At a glance",
+        "How Part D fits your North Dakota Medicare coverage",
+        "Explore Your Medicare Part D Options",
+        "Compare 2027 North Dakota plans and carriers",
+        "Use annual costs, not just monthly premiums",
+        "Check medicines, pharmacies and travel",
+        "Help paying for North Dakota prescriptions",
+        "When to enroll or change plans",
+        "National, North Dakota and local differences",
+        "Sources and review notes",
+        "Frequently asked questions",
+        "Are North Dakota Part D plans the same in every county?",
+        "Does the lowest premium mean the cheapest drug coverage?",
+        "Can I add a separate Part D plan to Medicare Advantage?",
+        "Does a shared North Dakota–Minnesota PDP region guarantee preferred pharmacy prices across the border?",
+        "Does the listed premium show what I will pay after assistance?",
+        "How do I compare pharmacies in North Dakota?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/alabama/",
+      "status": 200,
+      "title": "Medicare Part D Plans in Alabama: Compare 2027 Coverage | MedicareFAQ",
+      "headings": [
+        "In this Alabama guide",
+        "At a glance",
+        "How Part D fits your Alabama Medicare coverage",
+        "Explore Your Medicare Part D Options",
+        "Compare 2027 Alabama plans and carriers",
+        "Use annual costs, not just monthly premiums",
+        "Check medicines, pharmacies and travel",
+        "Help paying for Alabama prescriptions",
+        "When to enroll or change plans",
+        "National, Alabama and local differences",
+        "Sources and review notes",
+        "Frequently asked questions",
+        "Are Alabama Part D plans the same in every county?",
+        "Does the lowest premium mean the cheapest drug coverage?",
+        "Can I add a separate Part D plan to Medicare Advantage?",
+        "Does sharing a PDP region with Tennessee make every pharmacy preferred?",
+        "Does the listed premium show what I will pay after assistance?",
+        "How do I compare pharmacies in Alabama?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/alaska/medicare-under-65/",
+      "status": 200,
+      "title": "Medicare Under 65 in Alaska: Eligibility and Coverage | MedicareFAQ",
+      "headings": [
+        "In this Alaska guide",
+        "At a glance",
+        "How Medicare before 65 works in Alaska",
+        "Explore Your Medicare Coverage Options",
+        "Alaska under-65 supplement access is limited",
+        "Compare coverage and carriers using the same facts",
+        "Local treatment and referral checks",
+        "ESRD, treatment access and existing insurance",
+        "Prepare before your enrollment window closes",
+        "Prescription costs and financial help",
+        "What changes at age 65?",
+        "National, Alaska and county differences",
+        "Sources and review notes",
+        "Frequently asked questions",
+        "Does starting Part B before 65 guarantee a Medigap policy in Alaska?",
+        "Is Medigap Plan A the same as Medicare Part A?",
+        "Will I have another Medigap opportunity at 65?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/alabama/help-paying-medicare-costs/",
+      "status": 200,
+      "title": "Help Paying Medicare Costs in Alabama | MedicareFAQ",
+      "headings": [
+        "In this Alabama guide",
+        "At a glance",
+        "Start with the Medicare cost you need help paying",
+        "Explore Your Medicare Coverage Options",
+        "What Medicare Savings Programs can pay",
+        "Alabama eligibility and state-specific rules",
+        "How to apply in Alabama",
+        "Approval dates and the Part B deduction",
+        "Extra Help, pharmacy costs and QMB billing",
+        "Compare plans and carriers after checking assistance",
+        "What differs nationally, by state and locally",
+        "After applying: notices, renewals and unresolved bills",
+        "Sources and review date",
+        "Frequently asked questions",
+        "Do savings automatically disqualify me from an Alabama MSP?",
+        "Does Alabama QMB start as soon as I apply?",
+        "Why is Part B still deducted after approval?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/north-dakota/help-paying-medicare-costs/",
+      "status": 200,
+      "title": "Help Paying Medicare Costs in North Dakota | MedicareFAQ",
+      "headings": [
+        "In this North Dakota guide",
+        "At a glance",
+        "Start with the Medicare cost you need help paying",
+        "Explore Your Medicare Coverage Options",
+        "What Medicare Savings Programs can pay",
+        "North Dakota eligibility and state-specific rules",
+        "How to apply in North Dakota",
+        "Human service zones, SHIP and Extra Help have different roles",
+        "Extra Help, pharmacy costs and QMB billing",
+        "Compare plans and carriers after checking assistance",
+        "What differs nationally, by state and locally",
+        "After applying: notices, renewals and unresolved bills",
+        "Sources and review date",
+        "Frequently asked questions",
+        "Should I use a national MSP asset limit for North Dakota?",
+        "Can I apply without visiting an office?",
+        "Can I receive QI1 and Medicaid together?"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/alaska/",
+      "status": 200,
+      "title": "Medicare in Alaska: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Alaska guide",
+        "Alaska at a glance",
+        "How Medicare coverage fits together in Alaska",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Alaska Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Medicare Advantage availability and care access in Alaska",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Alaska",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Alaska",
+        "Frequently asked questions",
+        "What if I cannot buy an Alaska supplement before 65?",
+        "Does Medicare automatically pay for my trip to a distant Alaska specialist?",
+        "Sources and review notes",
+        "Explore more Alaska guides",
+        "Medicare Under 65 in Alaska: Eligibility and Coverage",
+        "Alaska Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/north-dakota/",
+      "status": 200,
+      "title": "Medicare in North Dakota: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this North Dakota guide",
+        "North Dakota at a glance",
+        "How Medicare coverage fits together in North Dakota",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "North Dakota Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in North Dakota by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in North Dakota",
+        "Enrollment and changing coverage",
+        "Local Medicare help in North Dakota",
+        "Frequently asked questions",
+        "Can I use a North Dakota Advantage plan in Minnesota?",
+        "Where can I get help with a confusing Medicare bill in North Dakota?",
+        "Sources and review notes",
+        "Explore more North Dakota guides",
+        "Medicare Under 65 in North Dakota: Eligibility and Coverage",
+        "Medicare Part D Plans in North Dakota: Compare 2027 Coverage",
+        "Help Paying Medicare Costs in North Dakota",
+        "North Dakota Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/alabama/",
+      "status": 200,
+      "title": "Medicare in Alabama: Coverage Options, Plans and Local Help | MedicareFAQ",
+      "headings": [
+        "In this Alabama guide",
+        "Alabama at a glance",
+        "How Medicare coverage fits together in Alabama",
+        "Explore Your Medicare Coverage Options",
+        "What is national, state-specific or local?",
+        "Alabama Medigap rights and differences",
+        "Compare Medigap plans and carriers",
+        "Compare Medicare Advantage in Alabama by county",
+        "Compare Part D using your prescriptions",
+        "Help paying Medicare costs in Alabama",
+        "Enrollment and changing coverage",
+        "Local Medicare help in Alabama",
+        "Frequently asked questions",
+        "Does Medicare disability before 65 guarantee Medigap in Alabama?",
+        "How can I compare care in two Alabama counties?",
+        "Sources and review notes",
+        "Explore more Alabama guides",
+        "Medicare Part D Plans in Alabama: Compare 2027 Coverage",
+        "Help Paying Medicare Costs in Alabama",
+        "Alabama Medicare Supplement",
+        "Medicare Advantage",
+        "Medicare Part D",
+        "Medicare enrollment periods",
+        "Explore Your Medicare Coverage Options"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/alabama/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Alabama 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Explore Your Medicare Supplement Options",
+        "Compare the Best Medicare Supplement Plans in Alabama",
+        "Mutual of Omaha",
+        "USAA",
+        "State Farm",
+        "AARP / UnitedHealthcare",
+        "MedMutual Protect (Medical Mutual of Ohio)",
+        "Medicare Supplement Prices in Alabama",
+        "Plan G vs. Plan N in Alabama",
+        "Alabama Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Alabama ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/alaska/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in Alaska 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Compare the Best Medicare Supplement Plans in Alaska",
+        "State Farm",
+        "USAA",
+        "Premera Blue Cross Blue Shield of Alaska",
+        "Moda Health",
+        "Transamerica",
+        "Medicare Supplement Prices in Alaska",
+        "Plan G vs. Plan N in Alaska",
+        "Alaska Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your Alaska ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/north-dakota/",
+      "status": 200,
+      "title": "Best Medicare Supplement Plans in North Dakota 2026 | MedicareFAQ | MedicareFAQ",
+      "headings": [
+        "Compare the Best Medicare Supplement Plans in North Dakota",
+        "Atlantic Capital",
+        "Cigna",
+        "Blue Cross Blue Shield of North Dakota",
+        "State Farm",
+        "Transamerica",
+        "Medicare Supplement Prices in North Dakota",
+        "Plan G vs. Plan N in North Dakota",
+        "North Dakota Medigap Rules You Should Know",
+        "MedicareFAQ Scoring Methodology",
+        "Frequently Asked Questions",
+        "Find the Best Medigap Rate in Your North Dakota ZIP Code"
+      ]
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-state/alabama-medigap-plans/",
+      "status": 200,
+      "title": "Alabama Medigap Plans 2026: Best Medicare Supplement Plans in AL | MedicareFAQ",
+      "headings": [
+        "Medigap in Alabama",
+        "Alabama Medigap Rules",
+        "Top Carriers in Alabama",
+        "Most Popular Plans in Alabama",
+        "Explore Medigap Plans in Nearby States",
+        "Compare Alabama Medigap Rates"
+      ]
+    }
+  ],
+  "proposedAbsent": true
+}

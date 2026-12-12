@@ -1,0 +1,32 @@
+[
+  {
+    "key": "alabama-under-65",
+    "path": "/medicare-by-state/alabama/medicare-under-65/",
+    "title": "Medicare Under 65 in Alabama: Eligibility and Coverage",
+    "slug": "alabama"
+  },
+  {
+    "key": "alaska-cost-help",
+    "path": "/medicare-by-state/alaska/help-paying-medicare-costs/",
+    "title": "Help Paying Medicare Costs in Alaska",
+    "slug": "alaska"
+  },
+  {
+    "key": "alabama-changing-coverage",
+    "path": "/medicare-by-state/alabama/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in Alabama",
+    "slug": "alabama"
+  },
+  {
+    "key": "alaska-changing-coverage",
+    "path": "/medicare-by-state/alaska/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in Alaska",
+    "slug": "alaska"
+  },
+  {
+    "key": "north-dakota-changing-coverage",
+    "path": "/medicare-by-state/north-dakota/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in North Dakota",
+    "slug": "north-dakota"
+  }
+]
