@@ -1,0 +1,247 @@
+{
+  "checked": "2026-12-12T12:30:09.750Z",
+  "base": "https://www.medicarefaq.com",
+  "ok": true,
+  "results": [
+    {
+      "key": "georgia-changing-coverage",
+      "url": "https://www.medicarefaq.com/medicare-by-state/georgia/changing-medicare-coverage/",
+      "words": 1719,
+      "ctaFraction": 0.123,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "under65Backlink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "tennessee-changing-coverage",
+      "url": "https://www.medicarefaq.com/medicare-by-state/tennessee/changing-medicare-coverage/",
+      "words": 1712,
+      "ctaFraction": 0.123,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "under65Backlink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "south-carolina-changing-coverage",
+      "url": "https://www.medicarefaq.com/medicare-by-state/south-carolina/changing-medicare-coverage/",
+      "words": 1754,
+      "ctaFraction": 0.125,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "under65Backlink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "iowa-changing-coverage",
+      "url": "https://www.medicarefaq.com/medicare-by-state/iowa/changing-medicare-coverage/",
+      "words": 1752,
+      "ctaFraction": 0.124,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "under65Backlink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "kansas-changing-coverage",
+      "url": "https://www.medicarefaq.com/medicare-by-state/kansas/changing-medicare-coverage/",
+      "words": 1719,
+      "ctaFraction": 0.126,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "under65Backlink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/medicare-by-state/georgia/",
+      "status": 200
+    },
+    {
+      "path": "/original-medicare/medicare-enrollment-periods/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/georgia/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-guaranteed-issue/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/switch-medicare-advantage-to-medicare-supplement/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/georgia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/georgia/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/georgia/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/tennessee/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/tennessee/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/tennessee/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/tennessee/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/tennessee/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/south-carolina/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/south-carolina/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/south-carolina/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/south-carolina/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/south-carolina/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/iowa/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/iowa/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/iowa/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/iowa/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/iowa/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/kansas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/kansas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/kansas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/kansas/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/kansas/help-paying-medicare-costs/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}
