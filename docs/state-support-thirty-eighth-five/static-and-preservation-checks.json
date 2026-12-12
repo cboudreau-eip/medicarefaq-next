@@ -1,0 +1,85 @@
+{
+  "ok": true,
+  "results": [
+    {
+      "key": "arkansas-changing-coverage",
+      "checks": {
+        "tsxSyntax": true,
+        "sharedStyles": true,
+        "noIllinoisLeak": true,
+        "uniqueIds": true,
+        "cta": true,
+        "hubContentPreserved": true,
+        "hubRelatedPreserved": true,
+        "supplementContentPreserved": true,
+        "sitemap": true,
+        "uniqueTitle": true,
+        "faq": true
+      }
+    },
+    {
+      "key": "mississippi-changing-coverage",
+      "checks": {
+        "tsxSyntax": true,
+        "sharedStyles": true,
+        "noIllinoisLeak": true,
+        "uniqueIds": true,
+        "cta": true,
+        "hubContentPreserved": true,
+        "hubRelatedPreserved": true,
+        "supplementContentPreserved": true,
+        "sitemap": true,
+        "uniqueTitle": true,
+        "faq": true
+      }
+    },
+    {
+      "key": "montana-changing-coverage",
+      "checks": {
+        "tsxSyntax": true,
+        "sharedStyles": true,
+        "noIllinoisLeak": true,
+        "uniqueIds": true,
+        "cta": true,
+        "hubContentPreserved": true,
+        "hubRelatedPreserved": true,
+        "supplementContentPreserved": true,
+        "sitemap": true,
+        "uniqueTitle": true,
+        "faq": true
+      }
+    },
+    {
+      "key": "nebraska-changing-coverage",
+      "checks": {
+        "tsxSyntax": true,
+        "sharedStyles": true,
+        "noIllinoisLeak": true,
+        "uniqueIds": true,
+        "cta": true,
+        "hubContentPreserved": true,
+        "hubRelatedPreserved": true,
+        "supplementContentPreserved": true,
+        "sitemap": true,
+        "uniqueTitle": true,
+        "faq": true
+      }
+    },
+    {
+      "key": "south-dakota-changing-coverage",
+      "checks": {
+        "tsxSyntax": true,
+        "sharedStyles": true,
+        "noIllinoisLeak": true,
+        "uniqueIds": true,
+        "cta": true,
+        "hubContentPreserved": true,
+        "hubRelatedPreserved": true,
+        "supplementContentPreserved": true,
+        "sitemap": true,
+        "uniqueTitle": true,
+        "faq": true
+      }
+    }
+  ]
+}

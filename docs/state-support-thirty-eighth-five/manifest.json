@@ -1,0 +1,32 @@
+[
+  {
+    "key": "arkansas-changing-coverage",
+    "path": "/medicare-by-state/arkansas/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in Arkansas",
+    "slug": "arkansas"
+  },
+  {
+    "key": "mississippi-changing-coverage",
+    "path": "/medicare-by-state/mississippi/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in Mississippi",
+    "slug": "mississippi"
+  },
+  {
+    "key": "montana-changing-coverage",
+    "path": "/medicare-by-state/montana/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in Montana",
+    "slug": "montana"
+  },
+  {
+    "key": "nebraska-changing-coverage",
+    "path": "/medicare-by-state/nebraska/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in Nebraska",
+    "slug": "nebraska"
+  },
+  {
+    "key": "south-dakota-changing-coverage",
+    "path": "/medicare-by-state/south-dakota/changing-medicare-coverage/",
+    "title": "Changing Medicare Coverage in South Dakota",
+    "slug": "south-dakota"
+  }
+]

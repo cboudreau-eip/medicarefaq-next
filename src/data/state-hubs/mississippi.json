@@ -3,6 +3,11 @@
   "slug": "mississippi",
   "related": [
     {
+      "title": "Changing Medicare Coverage in Mississippi",
+      "description": "Review Mississippi Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.",
+      "href": "/medicare-by-state/mississippi/changing-medicare-coverage/"
+    },
+    {
       "title": "Help Paying Medicare Costs in Mississippi",
       "description": "Find Mississippi Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
       "href": "/medicare-by-state/mississippi/help-paying-medicare-costs/"
@@ -356,6 +361,10 @@
       "level": 2,
       "text": "Enrollment and changing coverage",
       "id": "enrollment"
+    },
+    {
+      "type": "paragraph",
+      "content": "Planning a change? Read [Changing Medicare Coverage in Mississippi](/medicare-by-state/mississippi/changing-medicare-coverage/) for state Medigap protections, Medicare election dates and a coverage-transition checklist."
     },
     {
       "type": "list",

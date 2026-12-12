@@ -9,6 +9,11 @@
   "helpUrl": "https://dss.sd.gov/formsandpubs/docs/MEDELGBLTY/MedicareSavingsProgramBrochureEntire.pdf",
   "related": [
     {
+      "title": "Changing Medicare Coverage in South Dakota",
+      "description": "Review South Dakota Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.",
+      "href": "/medicare-by-state/south-dakota/changing-medicare-coverage/"
+    },
+    {
       "title": "Help Paying Medicare Costs in South Dakota",
       "description": "Find South Dakota Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
       "href": "/medicare-by-state/south-dakota/help-paying-medicare-costs/"
@@ -356,6 +361,10 @@
       "level": 2,
       "text": "Enrollment and changing coverage",
       "id": "enrollment"
+    },
+    {
+      "type": "paragraph",
+      "content": "Planning a change? Read [Changing Medicare Coverage in South Dakota](/medicare-by-state/south-dakota/changing-medicare-coverage/) for state Medigap protections, Medicare election dates and a coverage-transition checklist."
     },
     {
       "type": "list",

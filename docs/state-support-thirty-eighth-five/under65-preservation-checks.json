@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "results": [
+    {
+      "path": "src/data/state-supports/arkansas-under-65.json",
+      "contentPreserved": true
+    },
+    {
+      "path": "src/data/state-supports/mississippi-under-65.json",
+      "contentPreserved": true
+    },
+    {
+      "path": "src/data/state-supports/montana-under-65.json",
+      "contentPreserved": true
+    },
+    {
+      "path": "src/data/state-supports/nebraska-under-65.json",
+      "contentPreserved": true
+    },
+    {
+      "path": "src/data/state-supports/south-dakota-under-65.json",
+      "contentPreserved": true
+    }
+  ]
+}
