@@ -1,0 +1,247 @@
+{
+  "checked": "2026-12-12T12:50:01.409Z",
+  "base": "http://localhost:3038",
+  "ok": true,
+  "results": [
+    {
+      "key": "arkansas-changing-coverage",
+      "url": "http://localhost:3038/medicare-by-state/arkansas/changing-medicare-coverage/",
+      "words": 1750,
+      "ctaFraction": 0.123,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "under65Backlink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "mississippi-changing-coverage",
+      "url": "http://localhost:3038/medicare-by-state/mississippi/changing-medicare-coverage/",
+      "words": 1757,
+      "ctaFraction": 0.127,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "under65Backlink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "montana-changing-coverage",
+      "url": "http://localhost:3038/medicare-by-state/montana/changing-medicare-coverage/",
+      "words": 1740,
+      "ctaFraction": 0.125,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "under65Backlink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "nebraska-changing-coverage",
+      "url": "http://localhost:3038/medicare-by-state/nebraska/changing-medicare-coverage/",
+      "words": 1743,
+      "ctaFraction": 0.124,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "under65Backlink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "south-dakota-changing-coverage",
+      "url": "http://localhost:3038/medicare-by-state/south-dakota/changing-medicare-coverage/",
+      "words": 1729,
+      "ctaFraction": 0.124,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "under65Backlink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/medicare-by-state/arkansas/",
+      "status": 200
+    },
+    {
+      "path": "/original-medicare/medicare-enrollment-periods/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/arkansas/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-guaranteed-issue/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/switch-medicare-advantage-to-medicare-supplement/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/arkansas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/arkansas/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/arkansas/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/mississippi/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/mississippi/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/mississippi/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/mississippi/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/mississippi/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/montana/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/montana/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/montana/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/montana/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/montana/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/nebraska/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/nebraska/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/nebraska/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/nebraska/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/nebraska/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/south-dakota/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/south-dakota/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/south-dakota/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/south-dakota/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/south-dakota/help-paying-medicare-costs/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}
