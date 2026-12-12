@@ -4,7 +4,7 @@ New target: /medicare-by-state/alabama/medicare-under-65/
 
 Purpose and unique reader need: Starting Medicare before 65 in Alabama creates two different questions: when federal Medicare begins and which additional coverage you can actually obtain. Disability, ALS and kidney-failure pathways can have different timing. Alabama’s supplement guidance makes acceptance especially important before choosing Original Medicare plus a private supplement.
 
-Selection: The updated inventory shows U missing in these five states, each with existing Part D, cost-help and Supplement guides. This creates a useful next step in each cluster. Refreshed all six available sitemap children (see current duplicate-check.json for count), inspected relevant pages and searched repository routes and article bodies. No dedicated under-65 guide. Keep existing broad Supplement content; no redirects or consolidation. No traffic or ranking metrics assumed. See ../duplicate-check.json.
+Selection: Alabama is the remaining under-65 gap in the updated inventory, with existing Part D, cost-help and Supplement guides. This mixed batch also closes three changing-coverage gaps and Alaska cost help. Refreshed the sitemap index and six children: 968 URLs, with all five proposed routes absent. Relevant existing state pages retain their broader scope; no redirects or consolidation. No traffic or ranking metrics assumed. See ../duplicate-check.json.
 
 Scope: federal eligibility; state supplement rights; plan and carrier comparison; local treatment access; ESRD coordination; prescription help; age-65 review. Existing hub, Supplement, Part D and cost-help guides receive reciprocal links only. Preserve URLs, tracked CTAs and existing content.
 
