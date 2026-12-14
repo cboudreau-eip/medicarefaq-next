@@ -4,42 +4,42 @@
   "name": "North Carolina",
   "title": "Medicare Part D Plans in North Carolina: Compare 2027 Coverage",
   "seoTitle": "Medicare Part D Plans in North Carolina: Compare 2027 Coverage",
-  "description": "Compare 2027 North Carolina Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
-  "checked": "December 7, 2026",
+  "description": "Compare 11 North Carolina Part D plans for 2027, including Blue Medicare Rx Standard and Enhanced. Estimate first-fill costs and annual premiums.",
+  "checked": "December 14, 2026",
   "date": "2026-12-07",
   "ship": "North Carolina SHIIP",
   "phone": "1-855-408-1212",
   "shipUrl": "https://www.ncdoi.gov/consumers/medicare-and-seniors-health-insurance-information-program-shiip",
   "path": "/medicare-part-d/north-carolina/",
   "keyTakeaways": [
-    "Compare the exact plan and medication list, not the carrier name or premium alone.",
-    "Stand-alone Part D plans serve North Carolina statewide; pharmacy access and costs still vary.",
-    "The examples use 2027 coverage and were checked December 7, 2026."
+    "The two Blue Medicare Rx options differ by $147.10 a month.",
+    "A zero deductible can still leave prescription copays.",
+    "Compare pharmacy estimates over twelve months."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Part D fits your North Carolina Medicare coverage",
+      "text": "What would you pay to skip a deductible?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "With Original Medicare, you can add a stand-alone prescription drug plan, including when you have a Medigap policy. Most Medicare Advantage plans include Part D. Do not add a separate drug plan to an HMO or PPO without checking the consequences: it can disenroll you from that Medicare Advantage coverage. [Medicare explains the two drug-coverage routes](https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage)."
+      "content": "North Carolina has two Blue Medicare Rx options with very different ways of collecting costs. Standard charges less each month, while Enhanced has no annual drug deductible. If January expenses are your main concern, compare the first pharmacy bill and the full year side by side."
     },
     {
       "type": "paragraph",
-      "content": "This guide compares **stand-alone 2027 North Carolina PDPs**, not county Medicare Advantage drug plans. Return to the [North Carolina Medicare hub](/medicare-by-state/north-carolina/) for the overall choice or the [North Carolina Medigap guide](/medicare-supplement-plans/north-carolina/) for supplemental medical coverage."
+      "content": "These are individual drug policies that can accompany Original Medicare and Medigap. If your current card says Medicare Advantage HMO or PPO, check the drug benefit there first. Signing up for a separate policy could end your medical plan. Use [Medicare Plan Finder](https://www.medicare.gov/plan-compare/) for a personalized 2027 estimate."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare 2027 North Carolina plans and carriers",
+      "text": "Eleven North Carolina options, including two Blue Medicare Rx designs",
       "id": "plan-comparison"
     },
     {
       "type": "paragraph",
-      "content": "The [CMS November 2026 landscape for 2027](https://www.cms.gov/medicare/coverage/prescription-drug-coverage) lists **11 stand-alone PDPs in North Carolina**. The table includes all of those non-employer PDP entries, in CMS file order, rather than a ranking. Monthly figures are total Part D premiums before Extra Help, income-related surcharges or late penalties. These are 2027 figures, checked December 7, 2026; confirm current availability and your final costs in Medicare Plan Finder."
+      "content": "Blue Medicare Rx and nine other listings make up the North Carolina market shown in the [November CMS file](https://www.cms.gov/medicare/coverage/prescription-drug-coverage). For a fair comparison, enter the prescription exactly as it appears on the label. Use the same store for Standard and Enhanced before testing a different pharmacy. The table excludes employer-only plans and shows monthly premiums before assistance, income adjustments or penalties."
     },
     {
       "type": "table",
@@ -120,75 +120,74 @@
     },
     {
       "type": "paragraph",
-      "content": "Deductibles do not necessarily apply to every drug tier. The [2027 Humana Value Rx North Carolina summary](https://assets.humana.com/is/content/humana/S5884187000SB27pdf) identifies **$0 deductible for tiers 1–2 and $687 for tiers 3–5**. For each other plan, check its own Summary of Benefits and formulary before applying the listed annual deductible to your medicines. A lower deductible alone does not establish a lower annual cost."
+      "content": "Blue Medicare Rx Standard (S5540-002) costs $92.10 monthly. Enhanced (S5540-004) costs $239.20. Over twelve months, Enhanced collects $1,765.20 more in premiums. Eliminating a $700 deductible by itself cannot account for that difference. Look for savings on the medicines you will actually fill."
     },
     {
       "type": "paragraph",
-      "content": "North Carolina includes Blue Medicare Rx Standard and Enhanced. Enhanced has a $0 annual drug deductible in this snapshot but a $239.20 monthly premium. Compare its full-year premium and covered-drug costs with lower-premium plans before treating no deductible as a better value. Compare the exact plan, not just the insurer. Use the table to identify options and then check covered drugs, restrictions, pharmacy pricing and service preferences."
+      "content": "The Humana Value Rx entry illustrates a third approach. On S5884-187, the first two tiers have a $0 deductible. Drugs in tiers 3 through 5 are subject to a $687 deductible. Find your drug’s tier before estimating how much you would owe at pickup. [Read the 2027 Humana benefit summary](https://assets.humana.com/is/content/humana/S5884187000SB27pdf)."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Use annual costs, not just monthly premiums",
+      "text": "Price a January fill and a full year separately",
       "id": "annual-costs"
     },
     {
       "type": "paragraph",
-      "content": "For a full year, calculate **12 monthly premiums + expected covered-drug out-of-pocket costs**, then account separately for any surcharge, penalty or noncovered drugs. Medicare Plan Finder can estimate spending after you enter the exact prescriptions and pharmacies. A deductible is part of drug spending, so do not add it twice to an estimate that already includes it."
+      "content": "Imagine that your pharmacy estimates $1,100 for the year under Standard and $400 under Enhanced, including any deductible. Add $1,105.20 in Standard premiums or $2,870.40 in Enhanced premiums. The combined totals are $2,205.20 and $3,270.40 respectively. In this example the smaller pharmacy bill still leaves Enhanced $1,065.20 more expensive."
     },
     {
       "type": "table",
       "headers": [
         "2027 example",
         "Premium-only cost for 12 months",
-        "What is still missing"
+        "What to check next"
       ],
       "rows": [
         [
           "Wellcare Value Script: $5.30 × 12",
           "$63.60",
-          "Your medication and pharmacy costs"
+          "First fill in January"
         ],
         [
           "Wellcare Classic: $7.30 × 12",
           "$87.60",
-          "Your medication and pharmacy costs"
+          "Repeat prescriptions"
         ],
         [
           "Humana Value Rx: $51.30 × 12",
           "$615.60",
-          "Your medication and pharmacy costs"
+          "Deductible by tier"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "The premium difference between the Value Script and Humana examples is **$552.00 per year**. Higher prescription spending under the lower-premium plan could erase that difference. This calculation uses published premiums and assumes 12 months of coverage; it is not an estimate of your savings."
+      "content": "For comparison, the three options below all cost less in premiums than either Blue plan. If a prescription needs prior approval on one of them, find out what your prescriber would have to submit before relying on that price. If your estimate already includes the deductible, adding it again would overstate your cost."
     },
     {
       "type": "paragraph",
-      "content": "CMS sets the [2027 standard Part D deductible at $700 and covered-drug out-of-pocket threshold at $2,400](https://www.cms.gov/files/document/2027-announcement.pdf). Plans can use lower deductibles. Premiums and noncovered drugs are outside the covered-drug spending cap; it is not a ceiling on every pharmacy-related expense."
+      "content": "For 2027, [CMS sets a $700 standard deductible and a $2,400 out-of-pocket threshold](https://www.cms.gov/files/document/2027-announcement.pdf) for covered Part D drugs. Premiums and uncovered purchases fall outside that threshold."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Check medicines, pharmacies and travel",
+      "text": "Which North Carolina pharmacy should you price?",
       "id": "drug-pharmacy-check"
     },
     {
       "type": "list",
       "items": [
-        "Enter each drug’s exact name, strength, quantity and refill frequency in [Medicare Plan Finder](https://www.medicare.gov/plan-compare/).",
-        "Check formulary inclusion, tier, prior authorization, step therapy and quantity limits. Ask the prescriber about alternatives or an exception if needed.",
-        "Compare the pharmacies you actually use. In-network does not always mean preferred pricing; compare retail and mail order and the permitted days’ supply.",
-        "If you spend part of the year outside North Carolina, check the specific out-of-state pharmacies and refill rules. Statewide PDP availability does not make every pharmacy preferred.",
-        "Save the year, plan ID, drug list and date of your comparison; verify the final premium and effective date before enrolling."
+        "List the drugs you expect to refill throughout the year separately from one-time prescriptions.",
+        "For routine refills, select the pharmacy you can reach from home. A person living near Asheville may use a different store during a specialist visit in Raleigh.",
+        "Ask for the price of one fill before the deductible and one afterward. Specify the exact dosage, form and quantity.",
+        "Look for a tier exemption in the Summary of Benefits. If the medicine is exempt, the headline deductible tells you little about that fill."
       ],
       "ordered": true
     },
     {
       "type": "paragraph",
-      "content": "Illustrative North Carolina check: a western North Carolina resident who fills medicines at home and during visits to Raleigh should compare both pharmacy locations. Ask how to obtain an early refill or an emergency supply if travel disrupts the usual pickup. Do not assume an exception is automatic; confirm the plan’s rules. This is an illustrative planning scenario, not a claim that any named location or pharmacy has a particular network status."
+      "content": "If the first fill looks unusually expensive, ask whether the price reflects the deductible, a percentage of the drug cost or a coverage problem. Each calls for a different response. Keep the pharmacy estimate alongside the insurer’s written terms. [Medicare explains pharmacy networks](https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/pharmacies)."
     },
     {
       "type": "heading",
@@ -198,11 +197,11 @@
     },
     {
       "type": "paragraph",
-      "content": "For free, independent Medicare counseling, contact [North Carolina SHIIP](https://www.ncdoi.gov/consumers/medicare-and-seniors-health-insurance-information-program-shiip) at **1-855-408-1212**. Bring your Medicare coverage information, current medicines and preferred pharmacy addresses. [Extra Help](https://www.ssa.gov/medicare/part-d-extra-help) can reduce eligible applicants’ drug costs; you can apply before or after Part D enrollment. The optional comparison form on this page is not an Extra Help application."
+      "content": "Bring the two Blue plan numbers and the pharmacy’s estimates to a [North Carolina SHIIP drug plan review](https://www.ncdoi.gov/consumers/medicare-and-seniors-health-insurance-information-program-shiip/medicare-prescription-drug-plan-part-d). [North Carolina SHIIP](https://www.ncdoi.gov/consumers/medicare-and-seniors-health-insurance-information-program-shiip) offers free counseling at **1-855-408-1212**."
     },
     {
       "type": "paragraph",
-      "content": "For Medicare premium help, review [Medicare Savings Programs](/faqs/medicare-savings-programs/). The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) can spread covered drug payments, but it is not a discount and does not replace assistance screening."
+      "content": "If a January bill is hard to manage, ask about the [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) to spread payments across the year. To reduce eligible costs, check [Extra Help](https://www.ssa.gov/medicare/part-d-extra-help) and [Medicare Savings Programs](/faqs/medicare-savings-programs/)."
     },
     {
       "type": "heading",
@@ -212,11 +211,11 @@
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s annual enrollment period runs **October 15–December 7**, generally for coverage starting January 1 of the following year. Initial eligibility and qualifying special events can provide other opportunities. Confirm the permitted change and effective date before enrolling; see [Medicare enrollment rules](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan). Going without creditable drug coverage can lead to a late enrollment penalty, even if you currently take no medicines."
+      "content": "Before dropping a retiree plan, ask the benefits office whether your family can rejoin. If coverage is ending involuntarily, check which [special enrollment period](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods) applies and when new coverage can start."
     },
     {
       "type": "paragraph",
-      "content": "The January–March Medicare Advantage Open Enrollment Period is not a general stand-alone PDP switching window for people already in Original Medicare. A move or a change in assistance may create a [Special Enrollment Period](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods), but its allowed changes and deadline depend on the situation. Confirm employer or retiree coverage consequences before joining a new drug plan."
+      "content": "The [October 15–December 7 enrollment window](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan) for January 2027 has closed. The January 1–March 31 Medicare Advantage window does not give Original Medicare members a general right to change drug plans. New beneficiaries should check their initial enrollment dates."
     },
     {
       "type": "heading",
@@ -247,11 +246,15 @@
     },
     {
       "type": "paragraph",
-      "content": "Need help with premiums or prescription costs? See [Help Paying Medicare Costs in North Carolina](/medicare-by-state/north-carolina/help-paying-medicare-costs/) for assistance screening and official application routes."
+      "content": "For local applications, see [help paying Medicare costs in North Carolina](/medicare-by-state/north-carolina/help-paying-medicare-costs/). If you qualify through disability, see [Medicare under 65 in North Carolina](/medicare-by-state/north-carolina/medicare-under-65/)."
     },
     {
       "type": "paragraph",
-      "content": "Starting Medicare before 65? Read [Medicare Under 65 in North Carolina: Eligibility and Coverage](/medicare-by-state/north-carolina/medicare-under-65/) for state supplement access, enrollment timing and coverage comparisons."
+      "content": "Review the [North Carolina Medicare hub](/medicare-by-state/north-carolina/) and [Medigap guide](/medicare-supplement-plans/north-carolina/). Check retiree benefits before applying. [Medicare explains the coverage choices](https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage)."
+    },
+    {
+      "type": "paragraph",
+      "content": "Review [changing Medicare coverage in North Carolina](/medicare-by-state/north-carolina/changing-medicare-coverage/) before ending existing benefits. A gap in creditable prescription coverage can lead to a late enrollment penalty."
     },
     {
       "type": "heading",
@@ -261,7 +264,7 @@
     },
     {
       "type": "paragraph",
-      "content": "Reviewed December 7, 2026 for 2027 coverage. Plan figures come from the November 2026 CMS landscape, which excludes employer-only plans. Confirm the exact plan ID, formulary and pharmacy directory before enrolling. Counseling contacts and enrollment rules were checked against official sources. This educational comparison does not rank plans or recommend one plan for everyone."
+      "content": "Reviewed December 14, 2026. Plan prices and IDs reflect the November 1 CMS release for 2027. Examples use hypothetical pharmacy costs. Confirm your formulary, tier, authorization requirements, quantity limits and final costs directly with your insurer."
     },
     {
       "type": "list",
@@ -275,26 +278,25 @@
         "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
         "[Payment Plan](https://www.medicare.gov/prescription-payment-plan)",
         "[Humana Value Rx North Carolina 2027 benefits](https://assets.humana.com/is/content/humana/S5884187000SB27pdf)",
-        "[North Carolina SHIIP](https://www.ncdoi.gov/consumers/medicare-and-seniors-health-insurance-information-program-shiip)"
+        "[North Carolina SHIIP](https://www.ncdoi.gov/consumers/medicare-and-seniors-health-insurance-information-program-shiip)",
+        "[Medicare pharmacy networks](https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/pharmacies)",
+        "[Plan Finder](https://www.medicare.gov/plan-compare/)",
+        "[North Carolina SHIIP drug plan review](https://www.ncdoi.gov/consumers/medicare-and-seniors-health-insurance-information-program-shiip/medicare-prescription-drug-plan-part-d)"
       ]
     }
   ],
   "faqs": [
     {
-      "q": "Are North Carolina Part D plans the same in every county?",
-      "a": "The stand-alone PDP examples in this guide serve North Carolina statewide. Pharmacy access, preferred pricing and your medications still affect cost. Medicare Advantage drug plans have their own service areas."
+      "q": "Is Blue Medicare Rx Enhanced free at the pharmacy?",
+      "a": "A zero deductible removes one expense. You can still owe a copay or a percentage of the cost for a covered medicine."
     },
     {
-      "q": "Does the lowest premium mean the cheapest drug coverage?",
-      "a": "No. Compare annual premiums plus the expected cost of your covered prescriptions at your pharmacies. Formulary restrictions and assistance eligibility also matter."
+      "q": "How much would Enhanced need to save me each month?",
+      "a": "Compared with Standard, the additional premium averages $147.10 per month. For a full year, compare your total drug savings with $1,765.20."
     },
     {
-      "q": "Can I add a separate Part D plan to Medicare Advantage?",
-      "a": "Most Medicare Advantage plans include drug coverage. Adding a separate drug plan to an HMO or PPO can disenroll you from that coverage. Confirm your plan type and the Medicare rules first."
-    },
-    {
-      "q": "How do I compare pharmacies in North Carolina?",
-      "a": "Enter your home address and exact medicines in Medicare Plan Finder, then add the pharmacies you actually use. Compare annual premiums plus expected drug spending and confirm whether each pharmacy has preferred or standard pricing. Repeat the check for travel locations."
+      "q": "Should I apply a $700 deductible to every North Carolina drug plan?",
+      "a": "No. Use the amount for the plan you are pricing and check whether it applies to your medication’s tier."
     }
   ],
   "sources": [
@@ -337,6 +339,19 @@
     [
       "North Carolina SHIIP",
       "https://www.ncdoi.gov/consumers/medicare-and-seniors-health-insurance-information-program-shiip"
+    ],
+    [
+      "Medicare pharmacy networks",
+      "https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/pharmacies"
+    ],
+    [
+      "Plan Finder",
+      "https://www.medicare.gov/plan-compare/"
+    ],
+    [
+      "North Carolina SHIIP drug plan review",
+      "https://www.ncdoi.gov/consumers/medicare-and-seniors-health-insurance-information-program-shiip/medicare-prescription-drug-plan-part-d"
     ]
-  ]
+  ],
+  "modified": "2026-12-14"
 }

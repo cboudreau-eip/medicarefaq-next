@@ -1,0 +1,142 @@
+{
+  "base": "http://localhost:3042",
+  "rows": [
+    {
+      "key": "north-carolina-part-d",
+      "ctaOpensAndCloses": true,
+      "tracking": [],
+      "dimensions": {
+        "width": 390,
+        "documentWidth": 390
+      },
+      "noPageOverflow": true,
+      "footerPresent": true,
+      "tablesAccessible": true,
+      "logos": [
+        {
+          "alt": "MedicareFAQ.com - Powered by Elite Insurance Partners",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ.com",
+          "src": "/images/medicarefaq-logo.png"
+        }
+      ]
+    },
+    {
+      "key": "ohio-part-d",
+      "ctaOpensAndCloses": true,
+      "tracking": [],
+      "dimensions": {
+        "width": 390,
+        "documentWidth": 390
+      },
+      "noPageOverflow": true,
+      "footerPresent": true,
+      "tablesAccessible": true,
+      "logos": [
+        {
+          "alt": "MedicareFAQ.com - Powered by Elite Insurance Partners",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ.com",
+          "src": "/images/medicarefaq-logo.png"
+        }
+      ]
+    },
+    {
+      "key": "louisiana-part-d",
+      "ctaOpensAndCloses": true,
+      "tracking": [],
+      "dimensions": {
+        "width": 390,
+        "documentWidth": 390
+      },
+      "noPageOverflow": true,
+      "footerPresent": true,
+      "tablesAccessible": true,
+      "logos": [
+        {
+          "alt": "MedicareFAQ.com - Powered by Elite Insurance Partners",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ.com",
+          "src": "/images/medicarefaq-logo.png"
+        }
+      ]
+    },
+    {
+      "key": "kentucky-part-d",
+      "ctaOpensAndCloses": true,
+      "tracking": [],
+      "dimensions": {
+        "width": 390,
+        "documentWidth": 390
+      },
+      "noPageOverflow": true,
+      "footerPresent": true,
+      "tablesAccessible": true,
+      "logos": [
+        {
+          "alt": "MedicareFAQ.com - Powered by Elite Insurance Partners",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ.com",
+          "src": "/images/medicarefaq-logo.png"
+        }
+      ]
+    },
+    {
+      "key": "delaware-part-d",
+      "ctaOpensAndCloses": true,
+      "tracking": [
+        {
+          "status": 401
+        },
+        {
+          "status": 401
+        }
+      ],
+      "dimensions": {
+        "width": 390,
+        "documentWidth": 390
+      },
+      "noPageOverflow": true,
+      "footerPresent": true,
+      "tablesAccessible": true,
+      "logos": [
+        {
+          "alt": "MedicareFAQ.com - Powered by Elite Insurance Partners",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ",
+          "src": "/images/medicarefaq-logo.png"
+        },
+        {
+          "alt": "MedicareFAQ.com",
+          "src": "/images/medicarefaq-logo.png"
+        }
+      ]
+    }
+  ]
+}

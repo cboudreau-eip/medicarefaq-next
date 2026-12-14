@@ -4,42 +4,42 @@
   "name": "Ohio",
   "title": "Medicare Part D Plans in Ohio: Compare 2027 Coverage",
   "seoTitle": "Medicare Part D Plans in Ohio: Compare 2027 Coverage",
-  "description": "Compare 2027 Ohio Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
-  "checked": "December 7, 2026",
+  "description": "Compare Ohio’s 2027 Part D premiums and drug rules. Find out what to do when a pharmacy rejects a refill or your insurer requests approval.",
+  "checked": "December 14, 2026",
   "date": "2026-12-07",
   "ship": "Ohio OSHIIP",
   "phone": "1-800-686-1578",
   "shipUrl": "https://www.cms.gov/about-cms/contact/directory/ohio-senior-health-insurance-information-program-oshiip/1562171",
   "path": "/medicare-part-d/ohio/",
   "keyTakeaways": [
-    "Compare the exact plan and medication list, not the carrier name or premium alone.",
-    "Stand-alone Part D plans serve Ohio statewide; pharmacy access and costs still vary.",
-    "The examples use 2027 coverage and were checked December 7, 2026."
+    "Four Ohio plans have monthly premiums below $16.",
+    "Check coverage rules for the exact formulation on your label.",
+    "A temporary supply may give you time to request an exception."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Part D fits your Ohio Medicare coverage",
+      "text": "What if your Ohio plan changes how it covers a medicine?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "With Original Medicare, you can add a stand-alone prescription drug plan, including when you have a Medigap policy. Most Medicare Advantage plans include Part D. Do not add a separate drug plan to an HMO or PPO without checking the consequences: it can disenroll you from that Medicare Advantage coverage. [Medicare explains the two drug-coverage routes](https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage)."
+      "content": "A refill that went through in December may need approval in January. Before switching pharmacies or paying the full price, compare the drug name on the bottle with the 2027 formulary, the plan’s list of covered medicines. Check whether the strength or release form has changed."
     },
     {
       "type": "paragraph",
-      "content": "This guide compares **stand-alone 2027 Ohio PDPs**, not county Medicare Advantage drug plans. Return to the [Ohio Medicare hub](/medicare-by-state/ohio/) for the overall choice or the [Ohio Medigap guide](/medicare-supplement-plans/ohio/) for supplemental medical coverage."
+      "content": "Start with your current insurance. A stand-alone Ohio drug plan can supplement Original Medicare. If an Advantage HMO or PPO covers your prescriptions, work through that plan first. Joining a separate drug plan can cause you to lose your Advantage coverage. Use [Medicare Plan Finder](https://www.medicare.gov/plan-compare/) for a personalized 2027 estimate."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare 2027 Ohio plans and carriers",
+      "text": "Four Ohio premiums below $16 a month",
       "id": "plan-comparison"
     },
     {
       "type": "paragraph",
-      "content": "The [CMS November 2026 landscape for 2027](https://www.cms.gov/medicare/coverage/prescription-drug-coverage) lists **9 stand-alone PDPs in Ohio**. The table includes all of those non-employer PDP entries, in CMS file order, rather than a ranking. Monthly figures are total Part D premiums before Extra Help, income-related surcharges or late penalties. These are 2027 figures, checked December 7, 2026; confirm current availability and your final costs in Medicare Plan Finder."
+      "content": "Use the nine Ohio entries in the [November CMS file](https://www.cms.gov/medicare/coverage/prescription-drug-coverage) to locate the correct formulary. If the insurer gives you a new formulary link, make sure the plan number at the top matches the notice you received. Compare the same release form and tablet strength across carriers. The table excludes employer-only plans and shows monthly premiums before assistance, income adjustments or penalties."
     },
     {
       "type": "table",
@@ -108,75 +108,74 @@
     },
     {
       "type": "paragraph",
-      "content": "Deductibles do not necessarily apply to every drug tier. The [2027 Humana Value Rx Ohio summary](https://assets.humana.com/is/content/humana/S5884193000SB27pdf) identifies **$0 deductible for tiers 1–2 and $687 for tiers 3–5**. For each other plan, check its own Summary of Benefits and formulary before applying the listed annual deductible to your medicines. A lower deductible alone does not establish a lower annual cost."
+      "content": "Value Script, Classic, Humana Basic and HealthSpring Assurance all show a $700 deductible. Their monthly premiums range from $5.30 to $15.70. To narrow the four, search for the prescription that has been hardest to fill and compare the rules next to its name."
     },
     {
       "type": "paragraph",
-      "content": "Ohio has nine stand-alone options in this snapshot. HealthSpring Assurance Rx, Humana Value Rx and the two UHC designs have different premiums from similarly named plans in neighboring states. Use the Ohio contract/plan ID and coverage year when requesting documents. Compare the exact plan, not just the insurer. Use the table to identify options and then check covered drugs, restrictions, pharmacy pricing and service preferences."
+      "content": "Humana Value Rx S5884-193 charges $42 a month. Its deductible skips tiers 1 and 2 and applies up to $687 to tiers 3–5. A tier exemption can change the price of a covered fill, but the prescriber may still need to obtain authorization. [Read the 2027 Humana benefit summary](https://assets.humana.com/is/content/humana/S5884193000SB27pdf)."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Use annual costs, not just monthly premiums",
+      "text": "How much does one recurring prescription change the result?",
       "id": "annual-costs"
     },
     {
       "type": "paragraph",
-      "content": "For a full year, calculate **12 monthly premiums + expected covered-drug out-of-pocket costs**, then account separately for any surcharge, penalty or noncovered drugs. Medicare Plan Finder can estimate spending after you enter the exact prescriptions and pharmacies. A deductible is part of drug spending, so do not add it twice to an estimate that already includes it."
+      "content": "HealthSpring Assurance costs $188.40 for a year in Ohio, compared with $63.60 for Wellcare Value Script. Divide the $124.80 difference by twelve monthly fills. A $10.40 reduction per fill would offset the entire premium difference if your other costs matched."
     },
     {
       "type": "table",
       "headers": [
         "2027 example",
         "Premium-only cost for 12 months",
-        "What is still missing"
+        "What to check next"
       ],
       "rows": [
         [
           "Wellcare Value Script: $5.30 × 12",
           "$63.60",
-          "Your medication and pharmacy costs"
+          "Rules for current drugs"
         ],
         [
           "Wellcare Classic: $7.30 × 12",
           "$87.60",
-          "Your medication and pharmacy costs"
+          "Cost of later fills"
         ],
         [
           "Humana Value Rx: $42.00 × 12",
           "$504.00",
-          "Your medication and pharmacy costs"
+          "Formulary exceptions"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "The premium difference between the Value Script and Humana examples is **$440.40 per year**. Higher prescription spending under the lower-premium plan could erase that difference. This calculation uses published premiums and assumes 12 months of coverage; it is not an estimate of your savings."
+      "content": "For instance, a $12 monthly reduction saves $144 over the year, putting Assurance ahead by $19.20 under that assumption. A single $12 discount would leave Value Script ahead by $112.80. Check how many times the lower price would actually apply. If your estimate already includes the deductible, adding it again would overstate your cost."
     },
     {
       "type": "paragraph",
-      "content": "CMS sets the [2027 standard Part D deductible at $700 and covered-drug out-of-pocket threshold at $2,400](https://www.cms.gov/files/document/2027-announcement.pdf). Plans can use lower deductibles. Premiums and noncovered drugs are outside the covered-drug spending cap; it is not a ceiling on every pharmacy-related expense."
+      "content": "For 2027, [CMS sets a $700 standard deductible and a $2,400 out-of-pocket threshold](https://www.cms.gov/files/document/2027-announcement.pdf) for covered Part D drugs. Premiums and uncovered purchases fall outside that threshold."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Check medicines, pharmacies and travel",
+      "text": "How to respond when a refill will not go through",
       "id": "drug-pharmacy-check"
     },
     {
       "type": "list",
       "items": [
-        "Enter each drug’s exact name, strength, quantity and refill frequency in [Medicare Plan Finder](https://www.medicare.gov/plan-compare/).",
-        "Check formulary inclusion, tier, prior authorization, step therapy and quantity limits. Ask the prescriber about alternatives or an exception if needed.",
-        "Compare the pharmacies you actually use. In-network does not always mean preferred pricing; compare retail and mail order and the permitted days’ supply.",
-        "If you spend part of the year outside Ohio, check the specific out-of-state pharmacies and refill rules. Statewide PDP availability does not make every pharmacy preferred.",
-        "Save the year, plan ID, drug list and date of your comparison; verify the final premium and effective date before enrolling."
+        "Enter the same dose and refill frequency for every carrier so the prices reflect the same treatment.",
+        "Ask the pharmacy for the reason the claim was rejected. Confirm it has the right 2027 insurance details before calling your doctor.",
+        "If the plan requires prior authorization, ask who will send the clinical information. For step therapy, tell your prescriber which alternatives you have already tried.",
+        "If you are new to the plan, ask whether you qualify for a temporary transition supply and when it will run out. Start the coverage review promptly."
       ],
       "ordered": true
     },
     {
       "type": "paragraph",
-      "content": "Illustrative Ohio check: a Toledo resident using a pharmacy across the Michigan border should search with the Ohio home address and add that exact pharmacy to the cost comparison. Living near a border does not make a Michigan plan ID the right choice for an Ohio resident. For a permanent move, ask about service-area and enrollment consequences. This is an illustrative planning scenario, not a claim that any named location or pharmacy has a particular network status."
+      "content": "[Medicare’s drug rules](https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/plan-rules) explain how a temporary fill or an exception may help. For a Toledo resident picking up medicine in Michigan, also verify that the branch participates in the Ohio policy. A network issue can look like a drug denial at the register. [Medicare explains pharmacy networks](https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/pharmacies)."
     },
     {
       "type": "heading",
@@ -186,11 +185,11 @@
     },
     {
       "type": "paragraph",
-      "content": "For free, independent Medicare counseling, contact [Ohio OSHIIP](https://www.cms.gov/about-cms/contact/directory/ohio-senior-health-insurance-information-program-oshiip/1562171) at **1-800-686-1578**. Bring your Medicare coverage information, current medicines and preferred pharmacy addresses. [Extra Help](https://www.ssa.gov/medicare/part-d-extra-help) can reduce eligible applicants’ drug costs; you can apply before or after Part D enrollment. The optional comparison form on this page is not an Extra Help application."
+      "content": "Have your denial notice and your prescription label nearby when you call. [Ohio OSHIIP](https://www.cms.gov/about-cms/contact/directory/ohio-senior-health-insurance-information-program-oshiip/1562171) offers free counseling at **1-800-686-1578**."
     },
     {
       "type": "paragraph",
-      "content": "For Medicare premium help, review [Medicare Savings Programs](/faqs/medicare-savings-programs/). The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) can spread covered drug payments, but it is not a discount and does not replace assistance screening."
+      "content": "If a covered medicine still costs too much, screen for [Extra Help](https://www.ssa.gov/medicare/part-d-extra-help) and [Medicare Savings Programs](/faqs/medicare-savings-programs/). The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) changes the timing of bills without reducing your total expense."
     },
     {
       "type": "heading",
@@ -200,11 +199,11 @@
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s annual enrollment period runs **October 15–December 7**, generally for coverage starting January 1 of the following year. Initial eligibility and qualifying special events can provide other opportunities. Confirm the permitted change and effective date before enrolling; see [Medicare enrollment rules](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan). Going without creditable drug coverage can lead to a late enrollment penalty, even if you currently take no medicines."
+      "content": "A rejected refill does not itself open a switching window. Follow the appeal instructions on the plan notice and check whether another event gives you a [special enrollment period](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods)."
     },
     {
       "type": "paragraph",
-      "content": "The January–March Medicare Advantage Open Enrollment Period is not a general stand-alone PDP switching window for people already in Original Medicare. A move or a change in assistance may create a [Special Enrollment Period](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods), but its allowed changes and deadline depend on the situation. Confirm employer or retiree coverage consequences before joining a new drug plan."
+      "content": "The [October 15–December 7 enrollment window](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan) for January 2027 has closed. The January 1–March 31 Medicare Advantage window does not give Original Medicare members a general right to change drug plans. New beneficiaries should check their initial enrollment dates."
     },
     {
       "type": "heading",
@@ -235,11 +234,15 @@
     },
     {
       "type": "paragraph",
-      "content": "Need help with premiums or prescription costs? See [Help Paying Medicare Costs in Ohio](/medicare-by-state/ohio/help-paying-medicare-costs/) for assistance screening and official application routes."
+      "content": "For local applications, see [help paying Medicare costs in Ohio](/medicare-by-state/ohio/help-paying-medicare-costs/). If you qualify through disability, see [Medicare under 65 in Ohio](/medicare-by-state/ohio/medicare-under-65/)."
     },
     {
       "type": "paragraph",
-      "content": "Starting Medicare before 65? Read [Medicare Under 65 in Ohio: Eligibility and Coverage](/medicare-by-state/ohio/medicare-under-65/) for state supplement access, enrollment timing and coverage comparisons."
+      "content": "Review the [Ohio Medicare hub](/medicare-by-state/ohio/) and [Medigap guide](/medicare-supplement-plans/ohio/). Check retiree benefits before applying. [Medicare explains the coverage choices](https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage)."
+    },
+    {
+      "type": "paragraph",
+      "content": "Review [changing Medicare coverage in Ohio](/medicare-by-state/ohio/changing-medicare-coverage/) before ending existing benefits. A gap in creditable prescription coverage can lead to a late enrollment penalty."
     },
     {
       "type": "heading",
@@ -249,7 +252,7 @@
     },
     {
       "type": "paragraph",
-      "content": "Reviewed December 7, 2026 for 2027 coverage. Plan figures come from the November 2026 CMS landscape, which excludes employer-only plans. Confirm the exact plan ID, formulary and pharmacy directory before enrolling. Counseling contacts and enrollment rules were checked against official sources. This educational comparison does not rank plans or recommend one plan for everyone."
+      "content": "Reviewed December 14, 2026. Plan prices and IDs reflect the November 1 CMS release for 2027. Examples use hypothetical pharmacy costs. Confirm your formulary, tier, authorization requirements, quantity limits and final costs directly with your insurer."
     },
     {
       "type": "list",
@@ -263,26 +266,25 @@
         "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
         "[Payment Plan](https://www.medicare.gov/prescription-payment-plan)",
         "[Humana Value Rx Ohio 2027 benefits](https://assets.humana.com/is/content/humana/S5884193000SB27pdf)",
-        "[Ohio OSHIIP](https://www.cms.gov/about-cms/contact/directory/ohio-senior-health-insurance-information-program-oshiip/1562171)"
+        "[Ohio OSHIIP](https://www.cms.gov/about-cms/contact/directory/ohio-senior-health-insurance-information-program-oshiip/1562171)",
+        "[Medicare pharmacy networks](https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/pharmacies)",
+        "[Plan Finder](https://www.medicare.gov/plan-compare/)",
+        "[Medicare’s drug rules](https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/plan-rules)"
       ]
     }
   ],
   "faqs": [
     {
-      "q": "Are Ohio Part D plans the same in every county?",
-      "a": "The stand-alone PDP examples in this guide serve Ohio statewide. Pharmacy access, preferred pricing and your medications still affect cost. Medicare Advantage drug plans have their own service areas."
+      "q": "Does a temporary fill mean my medicine is approved for the year?",
+      "a": "A transition supply gives you time to work with the plan and prescriber. Ask what must happen before the next refill."
     },
     {
-      "q": "Does the lowest premium mean the cheapest drug coverage?",
-      "a": "No. Compare annual premiums plus the expected cost of your covered prescriptions at your pharmacies. Formulary restrictions and assistance eligibility also matter."
+      "q": "What should I record after calling the plan?",
+      "a": "Write down the representative’s name, reference number, requested documents, where to send them and any deadline shown in the written notice."
     },
     {
-      "q": "Can I add a separate Part D plan to Medicare Advantage?",
-      "a": "Most Medicare Advantage plans include drug coverage. Adding a separate drug plan to an HMO or PPO can disenroll you from that coverage. Confirm your plan type and the Medicare rules first."
-    },
-    {
-      "q": "How do I compare pharmacies in Ohio?",
-      "a": "Enter your home address and exact medicines in Medicare Plan Finder, then add the pharmacies you actually use. Compare annual premiums plus expected drug spending and confirm whether each pharmacy has preferred or standard pricing. Repeat the check for travel locations."
+      "q": "Can I fix a prior authorization problem by changing Ohio pharmacies?",
+      "a": "A different store generally cannot remove a plan’s authorization rule. Ask the insurer to confirm whether the problem involves the drug or the pharmacy."
     }
   ],
   "sources": [
@@ -325,6 +327,19 @@
     [
       "Ohio OSHIIP",
       "https://www.cms.gov/about-cms/contact/directory/ohio-senior-health-insurance-information-program-oshiip/1562171"
+    ],
+    [
+      "Medicare pharmacy networks",
+      "https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/pharmacies"
+    ],
+    [
+      "Plan Finder",
+      "https://www.medicare.gov/plan-compare/"
+    ],
+    [
+      "Medicare’s drug rules",
+      "https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/plan-rules"
     ]
-  ]
+  ],
+  "modified": "2026-12-14"
 }

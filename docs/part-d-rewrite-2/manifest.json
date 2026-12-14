@@ -1,0 +1,32 @@
+[
+  {
+    "key": "north-carolina-part-d",
+    "path": "/medicare-part-d/north-carolina/",
+    "slug": "north-carolina",
+    "title": "Medicare Part D Plans in North Carolina: Compare 2027 Coverage"
+  },
+  {
+    "key": "ohio-part-d",
+    "path": "/medicare-part-d/ohio/",
+    "slug": "ohio",
+    "title": "Medicare Part D Plans in Ohio: Compare 2027 Coverage"
+  },
+  {
+    "key": "louisiana-part-d",
+    "path": "/medicare-part-d/louisiana/",
+    "slug": "louisiana",
+    "title": "Medicare Part D Plans in Louisiana: Compare 2027 Coverage"
+  },
+  {
+    "key": "kentucky-part-d",
+    "path": "/medicare-part-d/kentucky/",
+    "slug": "kentucky",
+    "title": "Medicare Part D Plans in Kentucky: Compare 2027 Coverage"
+  },
+  {
+    "key": "delaware-part-d",
+    "path": "/medicare-part-d/delaware/",
+    "slug": "delaware",
+    "title": "Medicare Part D Plans in Delaware: Compare 2027 Coverage"
+  }
+]

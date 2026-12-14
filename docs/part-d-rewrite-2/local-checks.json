@@ -1,0 +1,256 @@
+{
+  "checked": "2026-12-14T21:25:25.150Z",
+  "base": "http://localhost:3042",
+  "ok": true,
+  "results": [
+    {
+      "key": "north-carolina-part-d",
+      "url": "http://localhost:3042/medicare-part-d/north-carolina/",
+      "words": 1246,
+      "ctaFraction": 0.13,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "ohio-part-d",
+      "url": "http://localhost:3042/medicare-part-d/ohio/",
+      "words": 1206,
+      "ctaFraction": 0.142,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "louisiana-part-d",
+      "url": "http://localhost:3042/medicare-part-d/louisiana/",
+      "words": 1244,
+      "ctaFraction": 0.133,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "kentucky-part-d",
+      "url": "http://localhost:3042/medicare-part-d/kentucky/",
+      "words": 1234,
+      "ctaFraction": 0.13,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "delaware-part-d",
+      "url": "http://localhost:3042/medicare-part-d/delaware/",
+      "words": 1262,
+      "ctaFraction": 0.127,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/north-carolina/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/north-carolina/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/north-carolina/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/north-carolina/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/north-carolina/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/ohio/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/ohio/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/ohio/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/ohio/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/ohio/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/blog/louisiana-birthday-rule/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/louisiana/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/louisiana/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/louisiana/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/louisiana/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/louisiana/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/blog/kentucky-birthday-rule/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/kentucky/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/kentucky/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/kentucky/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/kentucky/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/kentucky/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/blog/delaware-birthday-rule/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/delaware/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/delaware/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/delaware/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/delaware/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/delaware/changing-medicare-coverage/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}
