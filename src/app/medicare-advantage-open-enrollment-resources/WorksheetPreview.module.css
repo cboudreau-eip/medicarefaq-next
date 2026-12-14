@@ -1,0 +1,34 @@
+.start {margin-top:auto;padding-top:18px;scroll-margin-top:340px}
+.start button {cursor:pointer;font:inherit;font-weight:700;color:#183354;background:none;border:0;padding:8px}
+.start .action,.start .secondary {display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#f87013;color:white;border-radius:9px;padding:13px 19px;line-height:1.35}
+.start .action:hover {background:#cb5104}
+.action svg {flex-shrink:0}
+.panel {width:min(530px,94vw);max-height:90dvh;margin:auto;border:0;border-radius:20px;padding:clamp(18px,4vw,32px);color:#183354;background:white;text-align:left;line-height:1.45;overscroll-behavior:contain;box-shadow:0 20px 80px #081c3966}
+.panel::backdrop {background:#102544ad}
+body:has(.panel[open]) {overflow:hidden}
+.top,.row {display:flex;align-items:center;justify-content:space-between;gap:8px}
+.top strong,.email strong {font-size:13px;letter-spacing:1px;color:#007970;display:flex;align-items:center;gap:8px}
+.top button {display:flex;background:#eff5f7;border-radius:50%}
+.panel h2 {font:inherit;font-size:clamp(22px,4vw,28px);font-weight:800;line-height:1.2;margin:10px 0;outline:none}
+.notice {font-size:14px;color:#445d73;margin-bottom:18px}
+.panel fieldset {padding:0;margin:0;border:none;min-width:0}
+.panel [hidden] {display:none}
+.panel label,.panel legend {display:block;font-weight:700;margin:0 0 12px}
+.panel input:not([type=checkbox]),.panel select {display:block;width:100%;margin-top:6px;border:1px solid #92aabe;border-radius:8px;padding:11px;background:white;color:inherit;font-family:inherit;font-size:16px;font-weight:400}
+.panel .choice {display:flex;align-items:center;gap:10px;border:1px solid #d4e1eb;border-radius:8px;padding:10px 12px;font-weight:500;margin-bottom:7px;cursor:pointer}
+.choice:has(:checked) {background:#ebfaf7;border-color:#00847d}
+.choice input {width:20px;height:20px;flex:none;accent-color:#007970}
+.panel fieldset fieldset {margin:6px 0 12px}
+.row {margin-top:12px}
+.panel .action {flex:1}
+.panel .secondary {background:#007970;width:100%}
+.email {background:#f2f8fa;padding:18px;border-radius:12px;margin:20px 0;overflow-wrap:anywhere}
+.panel .email p,.panel form p,.panel p {margin:12px 0;color:#183354;font-size:16px}
+.email a {font-weight:bold;text-decoration:underline;color:#006760}
+.email .bundle {display:block;padding:12px;text-align:center;border-radius:9px;background:#007970;color:white;text-decoration:none}
+.email .bundle:hover {background:#006760}
+.kitLinks {list-style:none;margin:12px 0 0;padding:0}
+.kitLinks li {padding:10px 0;border-bottom:1px solid #d4e1eb}
+.kitLinks li:last-child {border:0;padding-bottom:0}
+.kitLinks span {display:block;font-size:15px;margin-top:4px}
+.panel .done {display:block;margin:10px auto 0}

@@ -1,4 +1,5 @@
 import { buildXml, latestContentDate, type SitemapEntry } from "@/lib/sitemap";
+import { oepPosts } from "@/lib/blog-data";
 import { NextResponse } from "next/server";
 import { blogArticles } from "@/lib/blog-articles-data";
 
@@ -15,6 +16,7 @@ export function GET() {
       changefreq: "weekly",
       lastmod: latestContentDate(...blogArticles.filter(a => !a.draft).map(a => latestContentDate(a.dateUpdated, a.date))),
     },
+    ...oepPosts.map(post => ({ url: `${BASE_URL}/blog/${post.slug}/`, priority: "0.7", changefreq: "monthly", lastmod: latestContentDate(post.date) })),
     // Individual blog posts (exclude drafts)
     ...blogArticles.filter((a) => !a.draft).map((article) => ({
       url: `${BASE_URL}/blog/${article.slug}/`,

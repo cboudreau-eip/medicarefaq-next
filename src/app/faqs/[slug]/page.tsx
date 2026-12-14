@@ -1,3 +1,5 @@
+import OepSupportingPreview, { oepSupportPages, oepSupportEnabled } from "@/components/oep/OepSupportingPreview";
+import OepMedigapPreview, { OEP_MEDIGAP_SLUG, oepMedigapTitle, oepMedigapDescription } from "@/components/oep/OepMedigapPreview";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import SiteLayout from "@/components/SiteLayout";
@@ -38,6 +40,12 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
   const { slug } = await params;
+  if (oepSupportEnabled(slug)) return { ...oepSupportPages[slug], alternates: { canonical: `${BASE_URL}/faqs/${slug}/` } };
+  if (slug === OEP_MEDIGAP_SLUG) return {
+    title: oepMedigapTitle, description: oepMedigapDescription,
+    alternates: { canonical: `${BASE_URL}/faqs/${slug}/` },
+    openGraph: { title: oepMedigapTitle, description: oepMedigapDescription, type: "article" },
+  };
   if (slug === OEP_RULES_SLUG) {
     return {
       title: oepRulesTitle,
@@ -314,6 +322,8 @@ export default async function FAQArticlePage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
+  if (oepSupportEnabled(slug)) return <SiteLayout><OepSupportingPreview slug={slug} /></SiteLayout>;
+  if (slug === OEP_MEDIGAP_SLUG) return <SiteLayout><OepMedigapPreview /></SiteLayout>;
   if (slug === OEP_RULES_SLUG) {
     return <SiteLayout><OepRulesArticle /></SiteLayout>;
   }

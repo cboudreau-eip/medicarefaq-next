@@ -1,0 +1,15 @@
+.card {
+  margin-top: 25px;
+  padding: 28px;
+  border: 1px solid #b9e1d9;
+  border-radius: 12px;
+  background: #f0faf8;
+  color: #183354;
+}
+.kitIcon { color: #087c78 }
+.intro { max-width: 760px }
+.card .intro h3 { font-size: 22px; margin: 10px 0 }
+.card .intro p { font-size: 15px; line-height: 1.65; margin: 0; color: #53667d }
+@media (max-width: 650px) {
+  .card { padding: 20px }
+}

@@ -134,7 +134,7 @@ export const specialEnrollmentPeriodsArticle: BlogArticleData = {
     },
     {
       "type": "paragraph",
-      "content": "Open Enrollment follows a recurring calendar. A Special Enrollment Period depends on your circumstances. The fall Medicare Open Enrollment Period and the Medicare Advantage Open Enrollment Period are also different windows."
+      "content": "Open Enrollment follows a recurring calendar. A Special Enrollment Period depends on your circumstances. The fall Medicare Open Enrollment Period and the [Medicare Advantage Open Enrollment Period](/medicare-advantage-open-enrollment-resources/) are also different windows."
     },
     {
       "type": "table",

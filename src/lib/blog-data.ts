@@ -18,7 +18,71 @@ export interface ArticleSection {
   level: number;
 }
 
+export const oepPosts: BlogPost[] = [
+  {
+    "slug": "compare-medicare-advantage-prescriptions-pharmacies",
+    "title": "Compare Medicare Advantage Drugs and Pharmacies",
+    "excerpt": "Compare medications, formulary restrictions, pharmacy networks, and drug-cost estimates before changing Medicare Advantage plans. Use the free prescription workbook.",
+    "category": "Medicare Advantage",
+    "categoryColor": "#007970",
+    "date": "December 14, 2026",
+    "author": "MedicareFAQ",
+    "reviewer": "",
+    "readTime": "9 min read",
+    "image": "/images/generated/medicare-part-d-plan.png"
+  },
+  {
+    "slug": "how-to-switch-medicare-advantage-plans",
+    "title": "How to Switch Medicare Advantage Plans and Confirm Coverage",
+    "excerpt": "A before, during, and after enrollment checklist: verify your plan, submit your request, confirm the effective date, and prepare prescriptions and appointments.",
+    "category": "Medicare Advantage",
+    "categoryColor": "#007970",
+    "date": "December 14, 2026",
+    "author": "MedicareFAQ",
+    "reviewer": "",
+    "readTime": "8 min read",
+    "image": "/images/uploaded/compare-medicare-advantage.jpg"
+  },
+  {
+    "slug": "medicare-advantage-denied-care-what-to-do",
+    "title": "Medicare Advantage Denied Your Care? What to Do Next",
+    "excerpt": "Find the right next step for a Medicare Advantage care denial: coverage decisions, appeals, complaints, urgent reviews, and records to gather.",
+    "category": "Medicare Advantage",
+    "categoryColor": "#007970",
+    "date": "December 14, 2026",
+    "author": "MedicareFAQ",
+    "reviewer": "",
+    "readTime": "7 min read",
+    "image": "/images/generated/how-to-appeal-a.png"
+  },
+  {
+    "slug": "missed-medicare-advantage-open-enrollment-deadline",
+    "title": "Missed Medicare Advantage Open Enrollment? Your Next Steps",
+    "excerpt": "What to check after March 31: possible Special Enrollment Periods, unresolved applications, coverage problems, and preparation for the next enrollment window.",
+    "category": "Medicare Advantage",
+    "categoryColor": "#007970",
+    "date": "December 14, 2026",
+    "author": "MedicareFAQ",
+    "reviewer": "",
+    "readTime": "7 min read",
+    "image": "/images/generated/medicare-special-enrollment-periods.webp"
+  },
+  {
+    "slug": "should-i-keep-or-switch-medicare-advantage-plan",
+    "title": "Should I Keep or Switch My Medicare Advantage Plan?",
+    "excerpt": "Decide what to investigate before keeping or switching Medicare Advantage coverage. Compare priorities, unresolved questions, and tradeoffs during OEP.",
+    "category": "Medicare Advantage",
+    "categoryColor": "#007970",
+    "date": "December 14, 2026",
+    "author": "MedicareFAQ",
+    "reviewer": "",
+    "readTime": "6 min read",
+    "image": "/images/generated/evaluating-your-medicare-advantage.png"
+  }
+];
+
 export const blogPosts: BlogPost[] = [
+  ...oepPosts,
   {
     slug: "going-back-to-work-on-medicare",
     title: "What Happens to Your Medicare When You Go Back to Work?",

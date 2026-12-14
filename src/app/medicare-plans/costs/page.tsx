@@ -1,29 +1,21 @@
 import type { Metadata } from "next";
 import SiteLayout from "@/components/SiteLayout";
-import PageContent from "./PageContent";
+import OepCostsPreview from "@/components/oep/OepCostsPreview";
 
 export const metadata: Metadata = {
-  title: "Medicare Costs by Plan Type: 2026 Premiums, Deductibles & Out-of-Pocket",
-  description: "Understand Medicare costs for 2026 including Part A and Part B premiums, deductibles, and out-of-pocket expenses for Supplement and Advantage plans.",
-  openGraph: {
-    title: "Medicare Costs by Plan Type: 2026 Premiums, Deductibles & Out-of-Pocket",
-    description: "Understand Medicare costs for 2026 including Part A and Part B premiums, deductibles, and out-of-pocket expenses for Supplement and Advantage plans.",
-    url: "https://www.medicarefaq.com/medicare-plans/costs/",
-    type: "website",
-  },
-  alternates: {
-    canonical: "https://www.medicarefaq.com/medicare-plans/costs/",
-  },
+  title: "Medicare Costs by Plan Type: Compare Your Total Spending",
+  description: "Compare premiums, medical cost sharing, prescription costs, and spending limits with a worked example and the OEP Plan Comparison Worksheet.",
+  alternates: { canonical: "https://www.medicarefaq.com/medicare-plans/costs/" },
 };
 
 export default function Page() {
   const schema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "Medicare Costs by Plan Type: 2026 Premiums, Deductibles & Out-of-Pocket",
-    "description": "Understand Medicare costs for 2026 including Part A and Part B premiums, deductibles, and out-of-pocket expenses for Supplement and Advantage plans.",
+    "headline": metadata.title,
+    "description": metadata.description,
     "url": "https://www.medicarefaq.com/medicare-plans/costs/",
-    "dateModified": "2026-06-15",
+    "dateModified": "2026-12-14",
     "author": { "@type": "Organization", "name": "MedicareFAQ" },
     "publisher": {
       "@type": "Organization",
@@ -43,7 +35,7 @@ export default function Page() {
   return (
     <SiteLayout>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
-      <PageContent />
+      <OepCostsPreview />
     </SiteLayout>
   );
 }
