@@ -522,7 +522,8 @@
     "https://www.medicarefaq.com/medicare-by-state/alaska/help-paying-medicare-costs/",
     "https://www.medicarefaq.com/medicare-by-state/alabama/changing-medicare-coverage/",
     "https://www.medicarefaq.com/medicare-by-state/alaska/changing-medicare-coverage/",
-    "https://www.medicarefaq.com/medicare-by-state/north-dakota/changing-medicare-coverage/"
+    "https://www.medicarefaq.com/medicare-by-state/north-dakota/changing-medicare-coverage/",
+    "https://www.medicarefaq.com/blog/should-you-rethink-auto-renewing-your-medicare-plan/"
   ],
   "automatic": {
     "/blog/medicare-acos-to-waive-part-b-copays-key-changes-in-2027/": {
@@ -1992,6 +1993,10 @@
     "/medicare-by-state/north-dakota/changing-medicare-coverage/": {
       "variant": "medicare",
       "description": "Considering a Medicare coverage change? Compare options and confirm your enrollment rights, doctors and prescriptions. This form does not cancel or change your current coverage."
+    },
+    "/blog/should-you-rethink-auto-renewing-your-medicare-plan/": {
+      "variant": "medicare",
+      "description": "Exploring Medicare coverage options? Enter your ZIP code to compare plans in your area."
     }
   }
 }
