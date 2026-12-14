@@ -1,0 +1,256 @@
+{
+  "checked": "2026-12-14T21:05:04.248Z",
+  "base": "http://localhost:3041",
+  "ok": true,
+  "results": [
+    {
+      "key": "arizona-part-d",
+      "url": "http://localhost:3041/medicare-part-d/arizona/",
+      "words": 1225,
+      "ctaFraction": 0.141,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "georgia-part-d",
+      "url": "http://localhost:3041/medicare-part-d/georgia/",
+      "words": 1261,
+      "ctaFraction": 0.139,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "idaho-part-d",
+      "url": "http://localhost:3041/medicare-part-d/idaho/",
+      "words": 1282,
+      "ctaFraction": 0.132,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "oregon-part-d",
+      "url": "http://localhost:3041/medicare-part-d/oregon/",
+      "words": 1295,
+      "ctaFraction": 0.131,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "utah-part-d",
+      "url": "http://localhost:3041/medicare-part-d/utah/",
+      "words": 1305,
+      "ctaFraction": 0.128,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/arizona/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/arizona/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/arizona/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/arizona/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/arizona/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/georgia/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/georgia/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/georgia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/georgia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/georgia/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/idaho/",
+      "status": 200
+    },
+    {
+      "path": "/blog/idaho-birthday-rule/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/idaho/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/idaho/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/idaho/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/idaho/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/oregon/",
+      "status": 200
+    },
+    {
+      "path": "/blog/oregon-birthday-rule/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/oregon/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/oregon/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/oregon/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/oregon/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/utah/",
+      "status": 200
+    },
+    {
+      "path": "/blog/utah-birthday-rule/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/utah/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/utah/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/utah/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/utah/changing-medicare-coverage/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}
