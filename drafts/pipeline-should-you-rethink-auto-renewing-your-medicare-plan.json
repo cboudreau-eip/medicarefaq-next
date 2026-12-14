@@ -1,7 +1,22 @@
 {
   "title": "Switching Medicare Plans in 2026: What to Know",
+  "rawContent": "",
   "slug": "should-you-rethink-auto-renewing-your-medicare-plan",
+  "excerpt": "Auto-renewal keeps your Medicare plan name the same, but costs, networks, and drug coverage can still change. Here's what to check before 2026.",
   "category": "enrollment",
+  "author": "David Haass",
+  "reviewer": "Ashlee Zareczny",
+  "image": "/images/generated/should-you-rethink-auto-renewing-your-medicare-plan-cb7261fcb1f5.png",
+  "imageAlt": "",
+  "keyTakeaways": [
+    "Auto-renewal keeps the same plan name but coverage, costs, and networks can change year to year",
+    "Your plan's Annual Notice of Change lists specific 2026 updates and should be read closely",
+    "Medicare Advantage plans can change premiums, formularies, and networks annually, requiring yearly review",
+    "Medigap plans are more stable since benefits are standardized, though premiums may still rise",
+    "Compare total costs, not just premiums, based on your doctors, medications, and expected care needs"
+  ],
+  "seoTitle": "Switching Medicare Plans in 2026: What to Know",
+  "seoDescription": "Thinking about switching Medicare plans for 2026? Learn why auto-renewal can be risky and how to compare your options before deciding.",
   "sections": [
     {
       "type": "heading",
@@ -32,7 +47,7 @@
       "ordered": false,
       "items": [
         "Formulary changes: A drug you depend on may be moved to a higher pricing tier, require prior authorization, or be dropped from the formulary entirely, leading to unexpected costs at the pharmacy counter.",
-        "Network changes: Provider networks for Medicare Advantage plans are revisited yearly, so a doctor or specialist you trust may no longer be in-network for the coming year.",
+        "Network changes: Provider networks for [Medicare Advantage plans](/faqs/medicare-advantage-vs-medicare-supplement/) are revisited yearly, so a doctor or specialist you trust may no longer be in-network for the coming year.",
         "Cost increases: Premiums, deductibles, and out-of-pocket maximums often rise year over year, even when you keep the exact same plan.",
         "Reduced extra benefits: Added perks like dental, vision, or hearing coverage can shrink or disappear, even if the core medical coverage stays similar."
       ]
@@ -65,7 +80,7 @@
     },
     {
       "type": "paragraph",
-      "content": "Medicare Advantage plans can change their premiums, cost-sharing structure, drug formulary, and provider network annually, which is why reviewing these plans every year matters more than it might for other coverage. Medicare Supplement plans tend to be more stable from year to year since the standardized benefits do not change, though premiums can still increase based on your age, location, or the insurer's rate adjustments."
+      "content": "[Medicare Advantage plans](/faqs/medicare-advantage-vs-medicare-supplement/) can change their premiums, cost-sharing structure, drug formulary, and provider network annually, which is why reviewing these plans every year matters more than it might for other coverage. [Medicare Supplement plans](/faqs/medicare-supplement-vs-medicare-advantage/) tend to be more stable from year to year since the standardized benefits do not change, though premiums can still increase based on your age, location, or the insurer's rate adjustments."
     },
     {
       "type": "heading",
@@ -103,12 +118,12 @@
     },
     {
       "type": "paragraph",
-      "content": "If you miss both windows without a qualifying life event, you may need to wait almost a full year before you can make another change. Gaps in prescription drug coverage can also trigger a [Part D late enrollment penalty](https://www.medicare.gov/), which is added permanently to your monthly premium for as long as you have Part D coverage."
+      "content": "If you miss both windows without a qualifying life event, you may need to wait almost a full year before you can make another change. Gaps in prescription drug coverage can also trigger a [[Part D late enrollment penalty](/faqs/medicare-part-d-late-enrollment-penalty/)](https://www.medicare.gov/), which is added permanently to your monthly premium for as long as you have Part D coverage."
     },
     {
       "type": "callout",
       "calloutType": "warning",
-      "calloutText": "Going 63 days or more without creditable prescription drug coverage after your initial enrollment window can lead to a lasting Part D late enrollment penalty, based on the national base beneficiary premium.",
+      "calloutText": "Going 63 days or more without creditable prescription drug coverage after your initial enrollment window can lead to a lasting [Part D late enrollment penalty](/faqs/medicare-part-d-late-enrollment-penalty/), based on the national base beneficiary premium.",
       "calloutTitle": "Watch for Coverage Gaps"
     },
     {
@@ -167,21 +182,66 @@
       "content": "If you want a second set of eyes on the comparison, [connecting with a licensed Medicare agent](/medicare-supplement-plans/plan-g/) can help you weigh your options against your doctors, prescriptions, and budget, with no pressure to decide before you are ready."
     }
   ],
-  "seoTitle": "Switching Medicare Plans in 2026: What to Know",
-  "seoDescription": "Thinking about switching Medicare plans for 2026? Learn why auto-renewal can be risky and how to compare your options before deciding.",
-  "excerpt": "Auto-renewal keeps your Medicare plan name the same, but costs, networks, and drug coverage can still change. Here's what to check before 2026.",
-  "keyTakeaways": [
-    "Auto-renewal keeps the same plan name but coverage, costs, and networks can change year to year",
-    "Your plan's Annual Notice of Change lists specific 2026 updates and should be read closely",
-    "Medicare Advantage plans can change premiums, formularies, and networks annually, requiring yearly review",
-    "Medigap plans are more stable since benefits are standardized, though premiums may still rise",
-    "Compare total costs, not just premiums, based on your doctors, medications, and expected care needs"
+  "relatedSlugs": [
+    "medicare-annual-enrollment-period",
+    "medicare-special-enrollment-periods",
+    "10-medicare-cost-saving-hacks"
   ],
-  "image": "/images/generated/should-you-rethink-auto-renewing-your-medicare-plan-cb7261fcb1f5.png",
-  "relatedSlugs": [],
-  "sourceUrl": "https://crr.bc.edu/dont-leave-health-insurance-on-autopilot-with-medicare-or-an-aca-plan-it-might-pay-to-switch/",
-  "pipelineId": "disc-f25993cc9e21b9ee2c077f256bebd992246cc55d25b9a26ebbb73352c5b52ac9",
+  "linkSuggestions": [
+    {
+      "phrase": "Annual Enrollment Period",
+      "url": "/faqs/medicare-annual-enrollment-period/",
+      "title": "Medicare Annual Enrollment Period (AEP)",
+      "reason": "Linking to the AEP FAQ provides readers with detailed information about the enrollment period, which is crucial for understanding when they can make changes to their Medicare plans."
+    },
+    {
+      "phrase": "Annual Notice of Change",
+      "url": "/faqs/medicare-annual-notice-of-change-letter/",
+      "title": "Medicare Annual Notice of Change (ANOC) Letter",
+      "reason": "Linking to the ANOC FAQ will help readers understand the importance of this document and what information it contains regarding their plan changes."
+    },
+    {
+      "phrase": "cost increases",
+      "url": "/faqs/medicare-costs-in-2026-premiums-deductibles-and-key-changes/",
+      "title": "Medicare Costs in 2026: Premiums, Deductibles, and Key Changes",
+      "reason": "Linking to this page provides readers with specific information about expected cost changes in Medicare for the upcoming year."
+    },
+    {
+      "phrase": "provider networks",
+      "url": "/faqs/understanding-how-medicare-works-with-employer-health-plans/",
+      "title": "Understanding How Medicare Works with Employer Health Plans",
+      "reason": "This link offers insights into how provider networks function within Medicare, which is crucial for readers concerned about their healthcare providers."
+    },
+    {
+      "phrase": "Medicare Advantage Open Enrollment Period",
+      "url": "/faqs/medicare-advantage-open-enrollment-period/",
+      "title": "Medicare Advantage Open Enrollment Period",
+      "reason": "Linking to this FAQ helps readers understand the specific enrollment period for Medicare Advantage, which is important for making timely decisions."
+    }
+  ],
+  "acceptedLinks": [
+    {
+      "phrase": "Medicare Advantage plans",
+      "url": "/faqs/medicare-advantage-vs-medicare-supplement/",
+      "title": "Medicare Advantage vs Medicare Supplement"
+    },
+    {
+      "phrase": "Part D late enrollment penalty",
+      "url": "/faqs/medicare-part-d-late-enrollment-penalty/",
+      "title": "Medicare Part D Late Enrollment Penalty"
+    },
+    {
+      "phrase": "Medicare Supplement plans",
+      "url": "/faqs/medicare-supplement-vs-medicare-advantage/",
+      "title": "Medicare Supplement vs Medicare Advantage"
+    },
+    {
+      "phrase": "Medicare Advantage plans can change",
+      "url": "/faqs/medicare-advantage-benefits-explained-whats-really-included/",
+      "title": "Medicare Advantage Extra Benefits Explained: What's Really Included"
+    }
+  ],
   "id": "pipeline-should-you-rethink-auto-renewing-your-medicare-plan",
-  "updatedAt": "2026-12-09T13:43:10.430Z",
-  "createdAt": "2026-12-09T13:43:10.430Z"
+  "updatedAt": "2026-12-14T13:15:09.268Z",
+  "createdAt": "2026-12-14T13:15:09.268Z"
 }
