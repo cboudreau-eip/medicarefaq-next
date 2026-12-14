@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import SiteLayout from "@/components/SiteLayout";
 import OepCostsPreview from "@/components/oep/OepCostsPreview";
-import CostsCta from "./CostsCta";
+import { OepClosingCta } from "@/components/oep/OepPlanCtas";
 
 export const metadata: Metadata = {
   title: "Medicare Costs by Plan Type: Compare Your Total Spending",
@@ -37,9 +37,7 @@ export default function Page() {
     <SiteLayout>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <OepCostsPreview />
-      <section className="mx-auto max-w-[920px] px-5 min-[601px]:px-6 pb-10">
-        <CostsCta />
-      </section>
+      <OepClosingCta pageSection="costs" />
     </SiteLayout>
   );
 }

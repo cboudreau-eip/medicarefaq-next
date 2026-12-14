@@ -3,6 +3,7 @@ import OepProviderPreview, { OEP_PROVIDER_SLUG, oepProviderTitle, oepProviderDes
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import SiteLayout from "@/components/SiteLayout";
+import { OepClosingCta } from "@/components/oep/OepPlanCtas";
 import OepComparisonArticle, { OEP_COMPARISON_SLUG, oepComparisonTitle, oepComparisonDescription } from "@/components/oep/OepComparisonArticle";
 import BlogPostContent from "./BlogPostContent";
 import { blogArticles } from "@/lib/blog-articles-data";
@@ -242,8 +243,14 @@ export default async function BlogPostPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  if (slug === OEP_LEAVING_SLUG) return <SiteLayout><OepLeavingPreview /></SiteLayout>;
-  if (slug === OEP_PROVIDER_SLUG) return <SiteLayout><OepProviderPreview /></SiteLayout>;
+  if (slug === OEP_LEAVING_SLUG || slug === OEP_PROVIDER_SLUG) {
+    return (
+      <SiteLayout>
+        {slug === OEP_LEAVING_SLUG ? <OepLeavingPreview /> : <OepProviderPreview />}
+        <OepClosingCta pageSection="blog_post" />
+      </SiteLayout>
+    );
+  }
   if (slug === OEP_COMPARISON_SLUG) {
     return <SiteLayout><OepComparisonArticle /></SiteLayout>;
   }

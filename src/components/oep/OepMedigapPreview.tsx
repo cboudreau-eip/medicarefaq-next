@@ -1,4 +1,7 @@
 import Link from "next/link";
+import { OepAgentHelp } from "./OepPlanCtas";
+import ArticleGuideCta from "@/components/ArticleGuideCta";
+import OepRecommendations from "./OepRecommendations";
 import styles from "./OepRulesArticle.module.css";
 import articleStyles from "./OepLeavingPreview.module.css";
 
@@ -25,12 +28,15 @@ export default function OepMedigapPreview() {
       <p className={styles.byline}>Original article by David Haass</p>
     </div></header>
     <div className={styles.container}>
-      <aside className={styles.answer}><h2>Two decisions, two sets of rules</h2><p>Your ability to leave Medicare Advantage does not automatically establish your ability to buy Medigap. Before submitting a change, answer both questions: <strong>When can my MA coverage end, and will the Medigap insurer accept me?</strong></p></aside>
+      <aside className={styles.answer}><h2>Two decisions, two sets of rules</h2><p>Your ability to leave Medicare Advantage does not automatically establish your ability to buy Medigap. Before submitting a change, answer both questions: <strong>When can my MA coverage end, and will the Medigap insurer accept me?</strong></p>
+        <OepAgentHelp pageSection="faq_simple" />
+      </aside>
       <nav className={styles.contents} aria-label="In this guide"><strong>In this guide</strong><a href="#enrollment">Enrollment periods</a><a href="#trial-rights">Trial rights</a><a href="#other-rights">Other protections</a><a href="#state-rules">State rules</a><a href="#underwriting">Underwriting</a><a href="#next-steps">Next steps</a><a href="#faqs">FAQs</a></nav>
       <section id="enrollment"><h2>Medigap Open Enrollment is a different window</h2><p>Your federal Medigap Open Enrollment Period lasts six months, beginning with the first month you are at least 65 and enrolled in Part B. It does not restart each January. Later acceptance may depend on another protection or medical underwriting. <a href={when}>Check Medicare’s eligibility guidance.</a></p>
         <div className={styles.tableWrap}><table><caption>Keep these enrollment questions separate</caption><thead><tr><th scope="col">Question</th><th scope="col">What to establish</th></tr></thead><tbody><tr><td>Can I leave Medicare Advantage?</td><td>Your MA enrollment opportunity and effective date. See our <Link href="/faqs/medicare-advantage-open-enrollment-period/">2027 MA Open Enrollment guide</Link>.</td></tr><tr><td>Can I buy Medigap?</td><td>Your initial window, trial right, other guaranteed-issue right, state protection, or underwriting decision.</td></tr></tbody></table></div>
         <p>Medigap supplements Original Medicare, not MA cost sharing. You can apply while preparing to leave MA, but coordinate the new policy’s start date. <a href={works}>Medicare explains how these coverages interact.</a></p>
       </section>
+      <ArticleGuideCta path={`/faqs/${OEP_MEDIGAP_SLUG}/`} />
       <section id="trial-rights"><h2>The two federal trial rights are different</h2><p>One involves choosing MA when first eligible for Part A at 65. The other involves dropping Medigap to try MA for the first time. <a href={works}>Read Medicare’s trial-right explanation.</a></p>
         <div className={styles.tableWrap}><table><caption>Trial rights when returning to Original Medicare</caption><thead><tr><th scope="col">Situation</th><th scope="col">Policy protection</th><th scope="col">Records to gather</th></tr></thead><tbody>
           <tr><td>You joined MA when first eligible for Part A at 65 and leave within the first year.</td><td>Any Medigap policy sold in your state for which you are eligible, subject to the post-2020 restrictions below.</td><td>Part A eligibility date and MA start/end dates.</td></tr>
@@ -46,6 +52,7 @@ export default function OepMedigapPreview() {
       <section id="underwriting"><h2>Get an application decision before relying on coverage</h2><p>Without an applicable protection, medical underwriting can affect acceptance and price. A quote is not an approval. Ask what information the insurer needs and when it can provide a decision. Do not treat a general list of health conditions as a prediction of your outcome.</p><p>Guaranteed-issue protections prohibit pre-existing-condition exclusions. Initial Medigap Open Enrollment has separate waiting-period and prior-creditable-coverage rules; it is not identical to guaranteed issue. <a href={law}>Section 1882(s) distinguishes these protections.</a> Ask how your prior coverage affects your policy.</p>
         <aside className={styles.answer}><h3>Fictional example: verify before assuming</h3><p>Jordan remembers having Medigap before MA but cannot locate the dates. Jordan requests the old records and enrollment confirmation before assuming a trial right applies. The next step is to establish eligibility and policy availability—not cancel current coverage based on an estimate.</p></aside>
       </section>
+      <OepRecommendations placement="medigap" />
       <section id="next-steps"><h2>Coordinate the switch with a written checklist</h2><ol><li><strong>Establish your protection or underwriting status.</strong> Save the evidence, deadline, and insurer response.</li><li><strong>Compare the full arrangement.</strong> Obtain the Medigap premium and benefits in writing and account for your other coverage costs.</li><li><strong>Resolve prescriptions separately.</strong> Newly sold Medigap policies do not include Part D. <a href={works}>Medicare explains the separate drug-coverage decision.</a></li><li><strong>Confirm acceptance and dates.</strong> Coordinate the Medigap start date, MA end date, and replacement drug coverage.</li><li><strong>Verify the transition.</strong> Follow our <Link href="/blog/switching-from-medicare-advantage-to-original-medicare-what-you-need-to-know/">guide to returning to Original Medicare</Link> and check each written confirmation.</li></ol>
         <aside className={styles.kit}><h3>Keep the decisions together</h3><p>Record confirmed answers and unresolved questions before submitting a change.</p><div><a href="/medicarefaq-ma-oep-plan-review-checklist.pdf" target="_blank" rel="noopener noreferrer">Open Plan Review Checklist (PDF)</a><Link href="/medicare-advantage-open-enrollment-resources/#plan-review-kit">View the OEP Resource Center →</Link></div></aside>
       </section>

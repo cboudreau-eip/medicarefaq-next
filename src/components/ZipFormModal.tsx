@@ -239,7 +239,7 @@ export default function ZipFormModal({
     trigger != null ? (
       trigger
     ) : (
-      <button type="button" id={triggerId} data-track-button={trackingId} className={triggerClassName ?? ""}>
+      <button type="button" id={triggerId} data-track-button={trackingId} data-cta-name={ctaName} className={triggerClassName ?? ""}>
         {triggerLabel}
       </button>
     );

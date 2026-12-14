@@ -17,7 +17,7 @@ import {
   Heart,
   TrendingDown,
 } from "lucide-react";
-import CostsCta from "./CostsCta";
+import { OepClosingCta } from "@/components/oep/OepPlanCtas";
 
 const costScenarios = [
   {
@@ -255,7 +255,7 @@ export default function PageContent() {
             ))}
           </div>
 
-          <CostsCta />
+          <OepClosingCta pageSection="costs" />
         </div>
       </section>
 

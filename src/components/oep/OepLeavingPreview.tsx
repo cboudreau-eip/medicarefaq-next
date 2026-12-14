@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { OepAgentHelp } from "./OepPlanCtas";
 import styles from "./OepRulesArticle.module.css";
 import leavingStyles from "./OepLeavingPreview.module.css";
 
@@ -24,7 +25,9 @@ export default function OepLeavingPreview() {
       <p className={styles.byline}>Original article by David Haass</p>
     </div></header>
     <div className={styles.container}>
-      <aside className={styles.answer} aria-label="Quick answer"><h2>Start with a coverage plan, not a cancellation</h2><p>Returning to Original Medicare involves separate decisions about medical costs, prescriptions, and any supplemental coverage. Resolve those decisions and coordinate start dates before submitting your change. <strong>Permission to leave Medicare Advantage does not automatically mean an insurer must accept you for Medigap.</strong></p></aside>
+      <aside className={styles.answer} aria-label="Quick answer"><h2>Start with a coverage plan, not a cancellation</h2><p>Returning to Original Medicare involves separate decisions about medical costs, prescriptions, and any supplemental coverage. Resolve those decisions and coordinate start dates before submitting your change. <strong>Permission to leave Medicare Advantage does not automatically mean an insurer must accept you for Medigap.</strong></p>
+        <OepAgentHelp pageSection="blog_post" />
+      </aside>
       <nav className={styles.contents} aria-label="In this guide"><strong>In this guide</strong><a href="#what-changes">What changes</a><a href="#when-to-switch">When you can switch</a><a href="#medigap-first">Medigap access</a><a href="#drug-coverage">Prescriptions</a><a href="#readiness">Readiness checklist</a><a href="#submit-change">Submitting your change</a><a href="#faqs">FAQs</a></nav>
 
       <section id="what-changes"><h2>What changes—and what stays the same?</h2><p>You already have Medicare Part A and Part B while enrolled in Medicare Advantage. Returning to Original Medicare changes how you receive those benefits; it is not a new application for Medicare. Once your disenrollment takes effect, Original Medicare covers you if you have not elected another Medicare Advantage plan. <a href="https://secure.ssa.gov/poms.nsf/lnx/0600208069">Social Security’s disenrollment guidance explains this transition.</a></p>

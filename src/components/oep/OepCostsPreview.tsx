@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import GuideCta from "@/components/GuideCta";
 import styles from './OepRulesArticle.module.css';
 import extra from './OepLeavingPreview.module.css';
 
@@ -49,6 +50,8 @@ export default function OepCostsPreview(){
         <p>Check the current year’s <a href="https://www.medicare.gov/basics/costs/medicare-costs">Medicare cost information</a> and <a href="https://www.medicare.gov/health-drug-plans/part-d/basics/costs">Part D cost rules</a>. Use your own Medicare premium notice and the plan’s Summary of Benefits and Evidence of Coverage. Do not relabel a 2026 Part A or Part B amount as a 2027 figure.</p>
         <aside className={styles.warning}><h3>Also consider a higher-use year</h3><p>Alongside expected spending, ask what a hospital stay or additional treatment could cost under each plan. Compare the relevant medical limits and keep drug exposure and premiums separate. Do not add a plan’s maximum to medical costs already counted toward that same maximum.</p></aside>
       </section>
+
+      <GuideCta variant="medicare" />
 
       <section id="example"><h2>A hypothetical 12-month comparison</h2><p>Jordan compares a current MA plan with two alternatives. These invented figures match the OEP worksheets. They are teaching examples—not plan quotes, average premiums, or promised savings. Each medical and drug subtotal already includes any deductible spending assumed in that subtotal.</p>
         <div className={styles.tableWrap} role="region" aria-label="Hypothetical annual cost comparison" tabIndex={0}><table><caption>Comparison subtotal—not the complete household budget</caption><thead><tr><th scope="col">Cost category</th>{options.map(o=><th scope="col" key={o.name}>{o.name}</th>)}</tr></thead><tbody>

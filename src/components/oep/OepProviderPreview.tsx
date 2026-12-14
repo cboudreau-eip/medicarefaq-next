@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { OepAgentHelp } from "./OepPlanCtas";
+import OepRecommendations from "./OepRecommendations";
 import styles from "./OepRulesArticle.module.css";
 import extra from "./OepLeavingPreview.module.css";
 
@@ -24,7 +26,9 @@ export default function OepProviderPreview() {
       <p className={styles.byline}>Original article by David Haass</p>
     </div></header>
     <div className={styles.container}>
-      <aside className={styles.answer}><h2>Start with one question: which coverage?</h2><p>“We no longer take Medicare” needs clarification. It may refer to Original Medicare, a particular Medicare Advantage contract, or an office’s availability for new patients. <strong>An insurer’s name alone is not enough to establish a network match.</strong> Get the exact plan and location into the conversation before deciding to change coverage.</p></aside>
+      <aside className={styles.answer}><h2>Start with one question: which coverage?</h2><p>“We no longer take Medicare” needs clarification. It may refer to Original Medicare, a particular Medicare Advantage contract, or an office’s availability for new patients. <strong>An insurer’s name alone is not enough to establish a network match.</strong> Get the exact plan and location into the conversation before deciding to change coverage.</p>
+        <OepAgentHelp pageSection="blog_post" />
+      </aside>
       <nav className={styles.contents} aria-label="In this guide"><strong>In this guide</strong><a href="#what-changed">What changed?</a><a href="#verify">What to verify</a><a href="#call-script">Call script</a><a href="#conflicts">Conflicting answers</a><a href="#example">Worked example</a><a href="#next-steps">If a provider leaves</a><a href="#faqs">FAQs</a></nav>
       <section id="what-changed"><h2>Why might a doctor stop accepting your coverage?</h2><p>There is no single explanation that applies to every office. Ask whether the change concerns an insurance contract, Medicare participation, or appointment availability. If you received a letter, keep it and check the affected plan, location, and effective date.</p>
         <div className={styles.tableWrap} role="region" aria-label="Provider status distinctions" tabIndex={0}><table><caption>Similar phrases can describe different situations</caption><thead><tr><th scope="col">What you hear</th><th scope="col">What to clarify</th></tr></thead><tbody>
@@ -53,6 +57,7 @@ export default function OepProviderPreview() {
           <li>“If the office disagrees with your directory, who will investigate, and when should I follow up?”</li>
         </ol><p>For hospital care, ask separately about the facility and the clinicians involved. Ask the plan to explain the applicable billing protections and cost sharing; a network listing is not a complete coverage determination.</p>
       </section>
+      <OepRecommendations placement="provider" />
       <section id="conflicts"><h2>If answers conflict, mark the result unresolved</h2><p>Do not choose whichever answer is more reassuring. Give the plan the provider’s exact details and the office’s response. Request clarification, a reference number, and a follow-up date. Ask the office’s insurance or billing team to check the exact product as well.</p><p>On the sheet, record the discrepancy, next action, person responsible, and due date. Only change the status to verified when the issue has been resolved and you have recorded the source and date. “Verified” records the information obtained at that time; it is not a guarantee of future participation, authorization, or payment.</p><p>If care is already scheduled or treatment is ongoing, tell the plan promptly. Ask about continuity-of-care arrangements and available network alternatives rather than assuming an existing appointment remains covered.</p></section>
       <section id="example"><h2>Worked example: a directory listing is not the final answer</h2><p><strong>Fictional example:</strong> A shopper checks Dr. Avery Chen at Example Clinic North for Alternative B, a 2027 MA plan. All names are illustrative; this is not a provider or plan recommendation.</p>
         <div className={styles.tableWrap} role="region" aria-label="Completed verification example" tabIndex={0}><table><caption>How to complete the Provider Verification Sheet</caption><thead><tr><th scope="col">Sheet field</th><th scope="col">Example entry</th></tr></thead><tbody>

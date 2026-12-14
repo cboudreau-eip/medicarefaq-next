@@ -3,6 +3,7 @@ import OepMedigapPreview, { OEP_MEDIGAP_SLUG, oepMedigapTitle, oepMedigapDescrip
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import SiteLayout from "@/components/SiteLayout";
+import { OepClosingCta } from "@/components/oep/OepPlanCtas";
 import OepRulesArticle, { OEP_RULES_SLUG, oepRulesTitle } from "@/components/oep/OepRulesArticle";
 import CoverageArticleContent from "./CoverageArticleContent";
 import SimpleFAQContent from "./SimpleFAQContent";
@@ -322,8 +323,14 @@ export default async function FAQArticlePage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  if (oepSupportEnabled(slug)) return <SiteLayout><OepSupportingPreview slug={slug} /></SiteLayout>;
-  if (slug === OEP_MEDIGAP_SLUG) return <SiteLayout><OepMedigapPreview /></SiteLayout>;
+  if (oepSupportEnabled(slug) || slug === OEP_MEDIGAP_SLUG) {
+    return (
+      <SiteLayout>
+        {slug === OEP_MEDIGAP_SLUG ? <OepMedigapPreview /> : <OepSupportingPreview slug={slug} />}
+        <OepClosingCta pageSection="faq_simple" />
+      </SiteLayout>
+    );
+  }
   if (slug === OEP_RULES_SLUG) {
     return <SiteLayout><OepRulesArticle /></SiteLayout>;
   }
