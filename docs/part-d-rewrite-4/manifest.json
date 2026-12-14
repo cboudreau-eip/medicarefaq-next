@@ -1,0 +1,32 @@
+[
+  {
+    "key": "new-york-part-d",
+    "path": "/medicare-part-d/new-york/",
+    "slug": "new-york",
+    "title": "Medicare Part D Plans in New York: Compare 2027 Coverage"
+  },
+  {
+    "key": "new-mexico-part-d",
+    "path": "/medicare-part-d/new-mexico/",
+    "slug": "new-mexico",
+    "title": "Medicare Part D Plans in New Mexico: Compare 2027 Coverage"
+  },
+  {
+    "key": "texas-part-d",
+    "path": "/medicare-part-d/texas/",
+    "slug": "texas",
+    "title": "Medicare Part D Plans in Texas: Compare 2027 Coverage"
+  },
+  {
+    "key": "missouri-part-d",
+    "path": "/medicare-part-d/missouri/",
+    "slug": "missouri",
+    "title": "Medicare Part D Plans in Missouri: Compare 2027 Coverage"
+  },
+  {
+    "key": "new-jersey-part-d",
+    "path": "/medicare-part-d/new-jersey/",
+    "slug": "new-jersey",
+    "title": "Medicare Part D Plans in New Jersey: Compare 2027 Coverage"
+  }
+]

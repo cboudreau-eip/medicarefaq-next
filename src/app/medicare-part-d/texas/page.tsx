@@ -42,7 +42,7 @@ export default function StateSupportPage() {
     "@context": "https://schema.org",
     "@graph": [
       { "@type": "WebPage", "@id": canonical + "#webpage", url: canonical, name: data.title,
-        description: data.description, datePublished: data.date, dateModified: data.date,
+        description: data.description, datePublished: data.date, dateModified: data.modified,
         isPartOf: { "@id": "https://www.medicarefaq.com/#website" },
         publisher: { "@type": "Organization", name: "MedicareFAQ", url: "https://www.medicarefaq.com/" },
         breadcrumb: { "@id": canonical + "#breadcrumb" }, inLanguage: "en-US" },

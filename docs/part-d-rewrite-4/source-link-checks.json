@@ -1,0 +1,261 @@
+{
+  "ok": false,
+  "checked": "2026-12-14T21:56:12.678Z",
+  "results": [
+    {
+      "url": "https://www.cms.gov/medicare/coverage/prescription-drug-coverage",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/medicare/coverage/prescription-drug-coverage"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage"
+    },
+    {
+      "url": "https://www.cms.gov/files/document/2027-announcement.pdf",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/files/document/2027-announcement.pdf"
+    },
+    {
+      "url": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan"
+    },
+    {
+      "url": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods"
+    },
+    {
+      "url": "https://www.cms.gov/files/zip/cy2027-landscape-202611.zip",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/files/zip/cy2027-landscape-202611.zip"
+    },
+    {
+      "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+      "status": 200,
+      "finalUrl": "https://www.ssa.gov/medicare/part-d-extra-help"
+    },
+    {
+      "url": "https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap",
+      "status": 403,
+      "finalUrl": "https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap"
+    },
+    {
+      "url": "https://www.medicare.gov/prescription-payment-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/prescription-payment-plan"
+    },
+    {
+      "url": "https://www.health.ny.gov/health_care/epic/drug_coverage.htm",
+      "status": 403,
+      "finalUrl": "https://www.health.ny.gov/health_care/epic/drug_coverage.htm"
+    },
+    {
+      "url": "https://www.medicare.gov/plan-compare/",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/plan-compare/"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/pharmacies",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/pharmacies"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884218000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884218000SB27pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/medicare-savings-programs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/medicare-savings-programs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-york/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/new-york/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/new-york/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/new-york/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-york/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/new-york/medicare-under-65/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-york/changing-medicare-coverage/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/new-york/changing-medicare-coverage/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-york/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/new-york/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-mexico/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/new-mexico/medicare-under-65/"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884205000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884205000SB27pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-mexico/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/new-mexico/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.aging.nm.gov/consumer-and-elder-rights/medicare/",
+      "status": 200,
+      "finalUrl": "https://www.aging.nm.gov/consumer-and-elder-rights/medicare/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-mexico/changing-medicare-coverage/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/new-mexico/changing-medicare-coverage/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/new-mexico/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/new-mexico/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-mexico/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/new-mexico/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/texas/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/texas/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.tdi.texas.gov/consumer/hicap/medicarepartd.html",
+      "status": 200,
+      "finalUrl": "https://www.tdi.texas.gov/consumer/hicap/medicarepartd.html"
+    },
+    {
+      "url": "https://www.medicare.gov/supplements-other-insurance/retiree-insurance",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/supplements-other-insurance/retiree-insurance"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/texas/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/texas/medicare-under-65/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/texas/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/texas/"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884201000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884201000SB27pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/texas/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/texas/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/texas/changing-medicare-coverage/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/texas/changing-medicare-coverage/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/missouri/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/missouri/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/missouri/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/missouri/medicare-under-65/"
+    },
+    {
+      "url": "https://dss.mo.gov/mhd/morx-general-faqs",
+      "status": 200,
+      "finalUrl": "https://dss.mo.gov/mhd/morx-general-faqs"
+    },
+    {
+      "url": "https://www.missouriship.org/",
+      "status": 200,
+      "finalUrl": "https://www.missouriship.org/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/missouri/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/missouri/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/missouri/changing-medicare-coverage/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/missouri/changing-medicare-coverage/"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884197000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884197000SB27pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/missouri/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/missouri/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-jersey/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/new-jersey/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-jersey/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/new-jersey/medicare-under-65/"
+    },
+    {
+      "url": "https://www.nj.gov/humanservices/doas/services/q-z/ship/",
+      "status": 200,
+      "finalUrl": "https://www.nj.gov/humanservices/doas/services/q-z/ship/"
+    },
+    {
+      "url": "https://www.nj.gov/humanservices/doas/services/l-p/paad/",
+      "status": 200,
+      "finalUrl": "https://www.nj.gov/humanservices/doas/services/l-p/paad/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-jersey/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/new-jersey/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-jersey/changing-medicare-coverage/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/new-jersey/changing-medicare-coverage/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/new-jersey/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/new-jersey/"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884183000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884183000SB27pdf"
+    },
+    {
+      "url": "https://www.aging.nm.gov/consumer-and-elder-rights/prescription-drug-assistance/",
+      "status": 200,
+      "finalUrl": "https://www.aging.nm.gov/consumer-and-elder-rights/prescription-drug-assistance/"
+    }
+  ]
+}
