@@ -26,6 +26,33 @@ Every custom event also carries `page_url`, `page_path`, `page_hostname`.
 
 To track another CTA as `organic_cta_clicked`, give its `ZipFormModal` a `ctaName`.
 
+### Sitewide build checks
+
+Run `pnpm build` to include the safeguards. Running `next build` directly skips the
+post-build checks. The build compares the rendered pages with
+[`tracking-baseline.json`](tracking-baseline.json). It scans generated HTML outside
+admin/API paths and renders the homepage, blog listing, search and two dynamic
+test pages locally from the new build. It makes no requests to the live site.
+
+Each line lists a route's required markers. `@site` represents the standard mobile
+and desktop buttons, header and footer phone markers and two Invoca links.
+Repeated entries protect separate placements. Extra markers are allowed, but a
+duplicate PostHog click ID fails. New standard CMS posts and FAQs must have the
+expected article comparison button and site markers. Registered automatic guide
+CTAs are checked independently.
+
+The build also verifies the PostHog proxy, production key presence, provider,
+GTM and Invoca setup. Tests simulate navigation, phone clicks, ZIP submissions,
+tracking events and the cross-domain identity handoff using local test doubles.
+These checks cannot verify third-party delivery or configuration in the vendor dashboards.
+
+**When a check fails**, compare the reported path and ID with the last working
+deployment. Restore unintended losses in the active template. For intentional
+removals, URL changes or new custom placements, run `node scripts/check-site-tracking.cjs --write-baseline`
+locally after a fresh Next build. Review `git diff -- docs/tracking-baseline.json`
+and keep only the intended changes. Commit the reviewed inventory with the
+change, then rerun the build. CI never refreshes the inventory.
+
 ### OEP guide safeguards
 
 The build runs `node scripts/check-oep-ctas.cjs` against the five generated pages.

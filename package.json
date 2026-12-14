@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build && node scripts/check-oep-ctas.cjs",
+    "build": "next build && node scripts/check-oep-ctas.cjs && node scripts/check-site-tracking.cjs && node --test tests/tracking-events.test.cjs tests/tracking-inventory.test.cjs tests/homepage-tracking.test.mjs tests/tracked-buttons.test.mjs",
     "start": "next start",
     "lint": "next lint"
   },
