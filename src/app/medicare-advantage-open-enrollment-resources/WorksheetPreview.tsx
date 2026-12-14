@@ -18,6 +18,19 @@ const comparisonTips = {
   "Extra benefits": "List the benefits you would use. Compare each plan’s limits and which providers you can visit.",
 };
 
+const providerTips = {
+  "Primary care doctors": "Call the office at the address you use. Ask about your exact coverage and whether the doctor is accepting patients under it.",
+  "Specialists": "Confirm the specialist’s office location. Ask your plan whether you need a referral or prior authorization for the visit.",
+  "Hospitals": "Check the exact hospital campus with your plan. Ask separately about the doctors who would treat you there.",
+  "Other clinics and facilities": "Check the location where you’ll receive care, even if you’ve already checked another branch of the same clinic.",
+};
+
+const providerScenarios = {
+  "Checking my current coverage": "Use the coverage details on your current card. Record the date and who confirmed each answer.",
+  "Considering a different plan": "Use a separate sheet for each plan. Give the office and the plan the same plan name, ID, year and provider address.",
+  "I’ve received conflicting answers": "Write down both answers. Ask your plan for written confirmation or a reference number and mark the question unresolved until you hear back.",
+};
+
 const resources = {
   checklist: {
     id: "plan-review-checklist",
@@ -35,11 +48,21 @@ const resources = {
     title: "Worksheet",
     tips: comparisonTips,
   },
+  provider: {
+    id: "provider-verification-sheet",
+    label: "OEP PROVIDER CHECK",
+    action: "Start My Provider Check",
+    question: "What would you like to verify?",
+    title: "Provider Sheet",
+    tips: providerTips,
+  },
 };
 
 export default function WorksheetPreview({ resource }: { resource: keyof typeof resources }) {
   const { id, label, action, question, title, tips } = resources[resource];
   const isComparison = resource === "comparison";
+  const isProvider = resource === "provider";
+  const [providerTip, setProviderTip] = useState("");
   const noun = title.toLowerCase();
   const [satisfaction, setSatisfaction] = useState("");
   const dialog = useRef<HTMLDialogElement>(null);
@@ -62,6 +85,7 @@ export default function WorksheetPreview({ resource }: { resource: keyof typeof 
     setStep(1);
     setTopics([]);
     setSatisfaction("");
+    setProviderTip("");
     setName("");
     setCallback(false);
     setRequested(false);
@@ -100,8 +124,15 @@ export default function WorksheetPreview({ resource }: { resource: keyof typeof 
                 <option value="unsure">Not sure yet</option>
               </select>
             </label>}
+            {isProvider && <label>Why are you checking your providers?
+              <select required value={providerTip} onChange={e => setProviderTip(e.target.value)}>
+                <option value="" disabled>Choose an answer</option>
+                {Object.entries(providerScenarios).map(([reason, tip]) =>
+                  <option key={reason} value={tip}>{reason}</option>)}
+              </select>
+            </label>}
             <fieldset>
-              <legend>What matters most? Select all that apply.</legend>
+              <legend>{isProvider ? "Which providers?" : "What matters most?"} Select all that apply.</legend>
               {Object.keys(tips).map((topic, index) => <label className={s.choice} key={topic}>
                 <input type="checkbox" name="topic" value={topic} required={!topics.length && index === 0}
                   onChange={e => setTopics(e.target.checked ? [...topics, topic] : topics.filter(t => t !== topic))} />{topic}
@@ -123,9 +154,12 @@ export default function WorksheetPreview({ resource }: { resource: keyof typeof 
         {step === 3 && <>
           <div className={s.email}>
             <strong><Mail size={18} aria-hidden /> Sample email</strong>
-            <p>Hi {name.trim()}, {isComparison
+            <p>Hi {name.trim()}, {isProvider
+              ? "use one sheet for each provider and location you want to check."
+              : isComparison
               ? "put your current coverage in column A and up to two alternatives in columns B and C."
               : "here’s where to start your plan review."}</p>
+            {isProvider && <p>{providerTip}</p>}
             {isComparison && <p>{satisfaction === "happy"
               ? "Start with what works well today. Check whether each alternative keeps those features."
               : satisfaction === "unsure"
