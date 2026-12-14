@@ -1,5 +1,6 @@
 import { BROKEN_LINK_REPAIRS } from "./src/lib/broken-link-repairs";
 import { FAQ_CATEGORIES } from "./src/lib/faq-categories";
+import { POSTHOG_API_HOST, POSTHOG_ASSETS_HOST } from "./src/lib/posthog/config";
 import { generateSitemapDates } from "./scripts/generate-sitemap-dates.mjs";
 import type { NextConfig } from "next";
 
@@ -58,6 +59,16 @@ const nextConfig: NextConfig = {
     unoptimized: true,
   },
   trailingSlash: true,
+  // PostHog reverse proxy (same as unified-lead-app): the browser sends events
+  // to /ingest on this domain, so ad blockers that block *.posthog.com don't
+  // drop them. Order matters: the catch-all must stay last.
+  async rewrites() {
+    return [
+      { source: "/ingest/static/:path*", destination: `${POSTHOG_ASSETS_HOST}/static/:path*` },
+      { source: "/ingest/flags", destination: `${POSTHOG_API_HOST}/flags` },
+      { source: "/ingest/:path*", destination: `${POSTHOG_API_HOST}/:path*` },
+    ];
+  },
   async redirects() {
     return [
       { source: "/blog/medicare-costs-2027", destination: "/blog/medicare-part-d-costs/", permanent: true },

@@ -533,7 +533,7 @@ export default function HowToEnroll() {
                       triggerLabel="Compare Plans First"
                       triggerClassName="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 text-white font-semibold px-6 py-3 rounded-lg transition-colors border border-white/30"
                       pageSection="how_to_enroll"
-                      triggerId="compare-plans-how-to-enroll" />
+                      triggerId="compare-plans-how-to-enroll" ctaName="compare_plans_footer" />
                   </div>
                 </div>
               </section>

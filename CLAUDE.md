@@ -1,5 +1,7 @@
 # Project rules
 
+Codebase orientation (where content, routes, CMS, tests live): see `docs/PROJECT_MAP.md`.
+
 ## Content and code workflow
 
 The CMS and coding assistants have separate responsibilities:

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Phone } from "lucide-react";
 import { utilityLinks } from "@/lib/navigation-data";
 import { trackNavClick, trackPhoneClick } from "@/lib/analytics";
+import { captureEvent } from "@/lib/posthog/client";
 import ZipFormModal from "@/components/ZipFormModal";
 
 export default function MenuTestThreeHeader() {
@@ -21,7 +22,7 @@ export default function MenuTestThreeHeader() {
               </Link>
             ))}
           </nav>
-          <a id="callInNum" href="tel:+18883358996" data-invoca-phone-number="18883358996" className="invoca-phone flex items-center gap-[6.4px] whitespace-nowrap text-[14.4px] xl:text-base leading-[22.4px] font-bold text-[#1B2A4A] hover:text-[#0D9488]" onClick={() => trackPhoneClick({phone_number: "(888) 335-8996", page_section: "header"})}>
+          <a id="callInNum" href="tel:+18883358996" data-invoca-phone-number="18883358996" className="invoca-phone flex items-center gap-[6.4px] whitespace-nowrap text-[14.4px] xl:text-base leading-[22.4px] font-bold text-[#1B2A4A] hover:text-[#0D9488]" onClick={(e) => { trackPhoneClick({phone_number: "(888) 335-8996", page_section: "header"}); captureEvent("phone_number_clicked", {phone_location: "header", phone_number: e.currentTarget.textContent?.trim() ?? "", click_url: e.currentTarget.href}); }}>
             <Phone aria-hidden="true" className="h-[19.2px] w-[19.2px]" />(888) 335-8996
           </a>
           <ZipFormModal coverageType="ms" triggerLabel="Get Started Free" triggerClassName="shrink-0 whitespace-nowrap rounded-[9.6px] bg-[#F97316] hover:bg-[#EA580C] px-[12.8px] xl:px-4 py-[12.8px] text-[11.2px] leading-4 xl:text-[14.4px] xl:leading-[22.4px] font-bold text-white" triggerId="get-started-menu-test-3" pageSection="header" />

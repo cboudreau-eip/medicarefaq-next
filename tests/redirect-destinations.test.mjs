@@ -21,6 +21,7 @@ const repairs = load('../src/lib/broken-link-repairs.ts');
 const config = load('../next.config.ts', {
   './src/lib/broken-link-repairs': repairs,
   './src/lib/faq-categories': load('../src/lib/faq-categories.ts'),
+  './src/lib/posthog/config': load('../src/lib/posthog/config.ts'),
   './scripts/generate-sitemap-dates.mjs': { generateSitemapDates() {} },
 }).default;
 

@@ -6,6 +6,7 @@ import Link from "next/link";
 import ZipFormModal from "@/components/ZipFormModal";
 import { trackPhoneClick } from "@/lib/analytics";
 import { appendPostHogParams } from "@/lib/posthog-params";
+import { captureEvent } from "@/lib/posthog/client";
 import { searchContent, type SearchResult } from "@/lib/search-index";
 
 const LOGO_URL = "/images/medicarefaq-logo.png";
@@ -229,9 +230,14 @@ export default function HeaderBar({ centeredLogo = false }: { centeredLogo?: boo
           <a
             id="callInNum"
             href="tel:+18883358996"  data-invoca-phone-number="18883358996"
-            onClick={() =>
-              trackPhoneClick({ phone_number: "(888) 335-8996", page_section: "header" })
-            }
+            onClick={(e) => {
+              trackPhoneClick({ phone_number: "(888) 335-8996", page_section: "header" });
+              captureEvent("phone_number_clicked", {
+                phone_location: "header",
+                phone_number: e.currentTarget.textContent?.trim() ?? "",
+                click_url: e.currentTarget.href,
+              });
+            }}
             className={`invoca-phone hidden lg:flex items-center gap-2 text-[#1B2A4A] font-bold hover:text-[#0D9488] transition-colors duration-150 whitespace-nowrap ${centeredLogo ? "text-xl xl:text-2xl" : "text-lg"}`}
           >
             <Phone className="w-5 h-5" />
@@ -241,7 +247,7 @@ export default function HeaderBar({ centeredLogo = false }: { centeredLogo?: boo
             coverageType="ms"
             triggerLabel="Compare Plans"
             triggerClassName="bg-[#F97316] hover:bg-[#EA580C] text-white font-bold px-5 py-2.5 rounded-lg text-sm transition-all duration-150 shadow-sm hover:shadow-md whitespace-nowrap"
-            triggerId="get-started-free-header"
+            triggerId="get-started-free-header" ctaName="get_started_header"
             trackingId="header-get-started"
             pageSection="header"
           />}
