@@ -1,0 +1,244 @@
+{
+  "checked": "2026-12-14T22:05:04.365Z",
+  "base": "https://www.medicarefaq.com",
+  "ok": true,
+  "results": [
+    {
+      "key": "new-york-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/new-york/",
+      "words": 1148,
+      "ctaFraction": 0.145,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "new-mexico-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/new-mexico/",
+      "words": 1158,
+      "ctaFraction": 0.139,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "texas-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/texas/",
+      "words": 1152,
+      "ctaFraction": 0.133,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "missouri-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/missouri/",
+      "words": 1133,
+      "ctaFraction": 0.132,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "new-jersey-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/new-jersey/",
+      "words": 1187,
+      "ctaFraction": 0.133,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-york/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-york/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-york/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/new-york/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-york/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-mexico/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-mexico/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-mexico/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/new-mexico/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-mexico/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/texas/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/texas/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/texas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/texas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/texas/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/missouri/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/missouri/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/missouri/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/missouri/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/missouri/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-jersey/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-jersey/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-jersey/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/new-jersey/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-jersey/changing-medicare-coverage/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}

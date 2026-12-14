@@ -1,0 +1,14 @@
+{
+  "preview": {
+    "id": "dpl_Eb9Hcb7UEnccYHFQbihgD52jwQcv",
+    "sha": "948fbe48b4a63325ce43b8fd1c71594536aaba5e",
+    "state": "READY",
+    "url": "medicarefaq-next-hp0e1avum-elite-insurance-partners.vercel.app"
+  },
+  "production": {
+    "id": "dpl_HD5E9E4wWeTHx21sHTt2qdrz342A",
+    "sha": "948fbe48b4a63325ce43b8fd1c71594536aaba5e",
+    "state": "READY",
+    "url": "medicarefaq-next-gv96bxxet-elite-insurance-partners.vercel.app"
+  }
+}
