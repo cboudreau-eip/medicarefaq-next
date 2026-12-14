@@ -1,0 +1,244 @@
+{
+  "checked": "2026-12-14T21:49:02.350Z",
+  "base": "https://www.medicarefaq.com",
+  "ok": true,
+  "results": [
+    {
+      "key": "michigan-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/michigan/",
+      "words": 1119,
+      "ctaFraction": 0.134,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "tennessee-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/tennessee/",
+      "words": 1107,
+      "ctaFraction": 0.138,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "indiana-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/indiana/",
+      "words": 1092,
+      "ctaFraction": 0.128,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "west-virginia-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/west-virginia/",
+      "words": 1154,
+      "ctaFraction": 0.136,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "minnesota-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/minnesota/",
+      "words": 1127,
+      "ctaFraction": 0.134,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/michigan/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/michigan/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/michigan/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/michigan/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/michigan/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/tennessee/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/tennessee/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/tennessee/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/tennessee/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/tennessee/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/indiana/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/indiana/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/indiana/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/indiana/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/indiana/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/west-virginia/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/west-virginia/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/west-virginia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/west-virginia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/west-virginia/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/minnesota/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/minnesota/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/minnesota/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/minnesota/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/minnesota/changing-medicare-coverage/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}
