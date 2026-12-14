@@ -1,12 +1,12 @@
 # Medicare Advantage prose review, December 14, 2026
 
-Each score measures the share of eight-word sequences in a page that appear in a second guide. Both directions are measured for each pair. The release check removes link destinations and normalizes state names and numeric values. It includes paragraphs, list items and FAQ answers and excludes headings, tables, takeaways and source notes. The earlier shell command left numbers intact, so the original scores are also shown for comparison. The median uses the upper middle observation as in the original audit.
+Each score measures the share of eight-word sequences in a page that appear in a second guide. Both directions are measured for each pair. The release check removes link destinations and normalizes state names and numeric values. It includes paragraphs, list items and FAQ answers and excludes headings, tables, takeaways and source notes. The earlier shell command left numbers intact, so the original scores are also shown for comparison. The median averages the two middle observations.
 
 Minimum / median / maximum across 20 directions
 
-Original method before and after — 75.8 / 81.0 / 82.7 → 20.0 / 20.8 / 21.7
+Original method before and after — 75.8 / 80.8 / 82.7 → 20.0 / 20.8 / 21.7
 
-Corrected method before and after — 78.9 / 87.3 / 89.1 → 20.8 / 21.6 / 23.0
+Corrected method before and after — 78.9 / 87.1 / 89.1 → 20.8 / 21.6 / 23.0
 
 | State | Original before, highest | Original after, highest | Corrected before, highest | Corrected after, highest |
 |---|---:|---:|---:|---:|

@@ -1,13 +1,13 @@
 {
-  "checked": "2026-12-14T18:39:49.714Z",
+  "checked": "2026-12-14T19:18:16.668Z",
   "base": "https://www.medicarefaq.com",
   "ok": true,
   "results": [
     {
       "key": "california-advantage",
       "url": "https://www.medicarefaq.com/medicare-part-c/medicare-advantage-plans/california/",
-      "words": 1205,
-      "ctaFraction": 0.169,
+      "words": 1255,
+      "ctaFraction": 0.176,
       "checks": {
         "http": true,
         "h1": true,
@@ -31,8 +31,8 @@
     {
       "key": "florida-advantage",
       "url": "https://www.medicarefaq.com/medicare-part-c/medicare-advantage-plans/florida/",
-      "words": 1193,
-      "ctaFraction": 0.166,
+      "words": 1253,
+      "ctaFraction": 0.171,
       "checks": {
         "http": true,
         "h1": true,
@@ -56,8 +56,8 @@
     {
       "key": "new-york-advantage",
       "url": "https://www.medicarefaq.com/medicare-part-c/medicare-advantage-plans/new-york/",
-      "words": 1224,
-      "ctaFraction": 0.165,
+      "words": 1280,
+      "ctaFraction": 0.167,
       "checks": {
         "http": true,
         "h1": true,
@@ -81,8 +81,8 @@
     {
       "key": "ohio-advantage",
       "url": "https://www.medicarefaq.com/medicare-part-c/medicare-advantage-plans/ohio/",
-      "words": 1205,
-      "ctaFraction": 0.16,
+      "words": 1259,
+      "ctaFraction": 0.169,
       "checks": {
         "http": true,
         "h1": true,
@@ -106,8 +106,8 @@
     {
       "key": "texas-advantage",
       "url": "https://www.medicarefaq.com/medicare-part-c/medicare-advantage-plans/texas/",
-      "words": 1193,
-      "ctaFraction": 0.162,
+      "words": 1283,
+      "ctaFraction": 0.166,
       "checks": {
         "http": true,
         "h1": true,
