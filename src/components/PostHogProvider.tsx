@@ -9,14 +9,15 @@
  * - Requests go through /ingest (next.config.ts rewrites) so ad blockers that
  *   block *.posthog.com don't drop them.
  * - `$pageview` is automatic on every navigation (capture_pageview:
- *   "history_change"); `page_viewed` fires once per full page load, as the GTM
- *   tag did.
+ *   "history_change"); `page_viewed` fires on every page too (full load and
+ *   client-side route change), so per-page reports work on either event.
  * - No identify: visitors stay anonymous here. Their distinct_id is handed to
  *   the demographics app in the URL hash (appendPostHogParams), which
  *   identifies them.
  */
 import type { PostHogConfig } from "posthog-js";
 import { PostHogProvider as PHProvider } from "posthog-js/react";
+import { usePathname } from "next/navigation";
 import { useEffect, useMemo, type ReactNode } from "react";
 
 import { captureEvent, markPostHogReady, usePostHogReady } from "@/lib/posthog/client";
@@ -52,12 +53,13 @@ function buildOptions(): Partial<PostHogConfig> {
   };
 }
 
-/** `page_viewed` once per full page load (GTM "All Pages" fired only on hard loads). */
-function PageViewedOnce() {
+/** `page_viewed` on every page: the first load and each client-side route change. */
+function PageViewed() {
   const ready = usePostHogReady();
+  const pathname = usePathname();
   useEffect(() => {
     if (ready) captureEvent("page_viewed", {});
-  }, [ready]);
+  }, [ready, pathname]);
   return null;
 }
 
@@ -71,7 +73,7 @@ export default function PostHogProvider({ children }: { children: ReactNode }) {
 
   return (
     <PHProvider apiKey={POSTHOG_KEY} options={options}>
-      <PageViewedOnce />
+      <PageViewed />
       {children}
     </PHProvider>
   );
