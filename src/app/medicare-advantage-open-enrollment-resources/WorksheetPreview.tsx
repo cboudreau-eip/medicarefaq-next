@@ -45,7 +45,23 @@ const pharmacyOptions = {
   "Local and mail order": "Compare a local pharmacy and mail order over the same number of days, including any shipping costs.",
 };
 
+const kitItems = [
+  { key: "checklist", title: "Plan Review Checklist", topic: "Reviewing my current coverage", tip: "Mark each item you still need to confirm and who you’ll call." },
+  { key: "comparison", title: "Plan Comparison Worksheet", topic: "Comparing plans and costs", tip: "Put your current plan in column A and compare the same services across plans." },
+  { key: "provider", title: "Provider Verification Sheet", topic: "Keeping my doctors and hospitals", tip: "Check the exact location with both the provider’s office and your plan." },
+  { key: "prescription", title: "Prescription Cost Workbook", topic: "Checking prescription costs", tip: "Compare the same quantity and days supplied at each pharmacy." },
+] as const;
+
 const resources = {
+  kit: {
+    id: "plan-review-kit",
+    label: "OEP PLAN REVIEW KIT",
+    action: "Get My Complete Kit",
+    question: "Where would you like to start?",
+    title: "Complete Kit",
+    intro: "here are all four worksheets. We’ve put your priorities first.",
+    tips: Object.fromEntries(kitItems.map(item => [item.topic, item.tip])),
+  },
   checklist: {
     id: "plan-review-checklist",
     label: "OEP PLAN REVIEW",
@@ -92,6 +108,7 @@ export default function WorksheetPreview({ resource }: { resource: keyof typeof 
   const followUp = "followUp" in config ? config.followUp : null;
   const isComparison = resource === "comparison";
   const isProvider = resource === "provider";
+  const isKit = resource === "kit";
   const [followUpTip, setFollowUpTip] = useState("");
   const noun = title.toLowerCase();
   const [satisfaction, setSatisfaction] = useState("");
@@ -121,7 +138,7 @@ export default function WorksheetPreview({ resource }: { resource: keyof typeof 
     setRequested(false);
   }
 
-  return <div id={id} className={s.start}>
+  return <div id={isKit ? "complete-kit" : id} className={s.start}>
     <button className={s.action} onClick={() => dialog.current?.showModal()}>
       {action} <ArrowRight size={18} aria-hidden />
     </button>
@@ -162,7 +179,7 @@ export default function WorksheetPreview({ resource }: { resource: keyof typeof 
               </select>
             </label>}
             <fieldset>
-              <legend>{isProvider ? "Which providers?" : "What matters most?"} Select all that apply.</legend>
+              <legend>{isKit ? "Select your priorities. You’ll get all four worksheets." : (isProvider ? "Which providers?" : "What matters most?") + " Select all that apply."}</legend>
               {Object.keys(tips).map((topic, index) => <label className={s.choice} key={topic}>
                 <input type="checkbox" name="topic" value={topic} required={!topics.length && index === 0}
                   onChange={e => setTopics(e.target.checked ? [...topics, topic] : topics.filter(t => t !== topic))} />{topic}
@@ -171,7 +188,7 @@ export default function WorksheetPreview({ resource }: { resource: keyof typeof 
             <label>ZIP code<input required inputMode="numeric" pattern="[0-9]{5}" maxLength={5} placeholder="5 digits" /></label>
           </fieldset>
           <fieldset hidden={step !== 2} disabled={step !== 2}>
-            <p>We’ll include tips about {topics.join(", ").toLowerCase()} in your email.</p>
+            <p>{isKit ? "One email includes the complete kit and separate links to all four worksheets." : `We’ll include tips about ${topics.join(", ").toLowerCase()} in your email.`}</p>
             <label>First name<input required pattern=".*\S.*" maxLength={50} value={name} onChange={e => setName(e.target.value)} placeholder="Alex" /></label>
             <label>Email address<input type="email" required placeholder="alex@example.com" /></label>
             <label className={s.choice}><input type="checkbox" />I’d also like Medicare tips and reminders by email. (Optional)</label>
@@ -191,8 +208,20 @@ export default function WorksheetPreview({ resource }: { resource: keyof typeof 
               : satisfaction === "unsure"
                 ? "Mark anything you haven’t confirmed as “Not checked” and list the questions you still have."
                 : "Write down what you’d like to improve first. Check that each alternative addresses it before comparing the rest."}</p>}
-            {Object.entries(tips).filter(([topic]) => topics.includes(topic)).map(([topic, tip]) => <p key={topic}>{tip}</p>)}
-            <a href={`/medicarefaq-ma-oep-${id}.pdf`} target="_blank" rel="noopener noreferrer">Open my {noun} (PDF)</a>
+            {isKit ? <>
+              <a className={s.bundle} href={`/medicarefaq-ma-oep-${id}.pdf`} target="_blank" rel="noopener noreferrer">Open the complete kit (PDF)</a>
+              <ul className={s.kitLinks}>
+                {[...kitItems].sort((a, b) => Number(topics.includes(b.topic)) - Number(topics.includes(a.topic))).map(item => (
+                  <li key={item.key}>
+                    <a href={`/medicarefaq-ma-oep-${resources[item.key].id}.pdf`} target="_blank" rel="noopener noreferrer">{item.title}</a>
+                    {topics.includes(item.topic) && <span>{item.tip}</span>}
+                  </li>
+                ))}
+              </ul>
+            </> : <>
+              {Object.entries(tips).filter(([topic]) => topics.includes(topic)).map(([topic, tip]) => <p key={topic}>{tip}</p>)}
+              <a href={`/medicarefaq-ma-oep-${id}.pdf`} target="_blank" rel="noopener noreferrer">Open my {noun} (PDF)</a>
+            </>}
           </div>
           {requested ? <p role="status">Sample callback request complete. No call was scheduled.</p> :
             callback ? <form onSubmit={e => { e.preventDefault(); setRequested(true); }}>

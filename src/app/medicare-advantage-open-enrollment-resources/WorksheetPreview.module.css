@@ -25,4 +25,10 @@ body:has(.panel[open]) {overflow:hidden}
 .email {background:#f2f8fa;padding:18px;border-radius:12px;margin:20px 0;overflow-wrap:anywhere}
 .panel .email p,.panel form p,.panel p {margin:12px 0;color:#183354;font-size:16px}
 .email a {font-weight:bold;text-decoration:underline;color:#006760}
+.email .bundle {display:block;padding:12px;text-align:center;border-radius:9px;background:#007970;color:white;text-decoration:none}
+.email .bundle:hover {background:#006760}
+.kitLinks {list-style:none;margin:12px 0 0;padding:0}
+.kitLinks li {padding:10px 0;border-bottom:1px solid #d4e1eb}
+.kitLinks li:last-child {border:0;padding-bottom:0}
+.kitLinks span {display:block;font-size:15px;margin-top:4px}
 .panel .done {display:block;margin:10px auto 0}
