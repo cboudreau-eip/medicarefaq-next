@@ -209,7 +209,7 @@ export default function NewJerseyPageContent() {
             Compare Medicare Supplement Carriers in New Jersey
           </h2>
           <p className="text-slate-600 mb-8">
-            Use these carriers as a starting point for comparing policies. Availability and underwriting vary. Request a current quote rather than relying on a statewide starting price.
+            Use these carriers as a starting point for comparing policies. Availability and underwriting vary. Request a current quote rather than relying on a statewide starting price. See <Link className="text-teal-800 underline font-semibold" href="/medicare-supplement-plans/medigap-by-carrier/bankers-fidelity-medigap-plans/#costs">Bankers Fidelity’s New Jersey premium comparison</Link> for an example using one age and rate category.
           </p>
 
           <div className="space-y-4">

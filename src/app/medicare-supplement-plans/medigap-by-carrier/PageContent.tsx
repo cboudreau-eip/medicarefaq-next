@@ -93,7 +93,7 @@ export default function PageContent() {
                   >
                     <div className="flex items-start justify-between mb-3">
                       <div>
-                        <h3 className="font-bold text-slate-900 group-hover:text-teal-700 transition-colors">{carrier.shortName}</h3>
+                        <h3 className="font-bold text-slate-900 group-hover:text-teal-700 transition-colors">{carrier.slug === "bankers-fidelity-medigap-plans" ? "Bankers Fidelity review" : carrier.shortName}</h3>
                         <p className="text-xs text-slate-500 mt-0.5">Est. {carrier.founded} · {carrier.hq}</p>
                       </div>
                       <span className={`text-xs font-semibold px-2 py-0.5 rounded-full border ${badge.color}`}>{badge.label}</span>
@@ -127,7 +127,7 @@ export default function PageContent() {
                     className="block p-4 border border-slate-200 rounded-xl hover:border-teal-400 hover:shadow-sm transition-all group"
                   >
                     <div className="flex items-center justify-between mb-2">
-                      <h3 className="font-semibold text-slate-800 group-hover:text-teal-700 transition-colors text-sm">{carrier.shortName}</h3>
+                      <h3 className="font-semibold text-slate-800 group-hover:text-teal-700 transition-colors text-sm">{carrier.slug === "bankers-fidelity-medigap-plans" ? "Bankers Fidelity review" : carrier.shortName}</h3>
                       <span className={`text-[10px] font-semibold px-1.5 py-0.5 rounded-full border ${badge.color}`}>{badge.label}</span>
                     </div>
                     <div className="flex items-center gap-3 text-xs text-slate-500 mb-2">

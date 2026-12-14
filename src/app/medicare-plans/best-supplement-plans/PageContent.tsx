@@ -267,6 +267,10 @@ export default function PageContent() {
             ))}
           </div>
 
+          <p className="mb-8 text-lg text-slate-700">
+            Comparing insurers for the same plan? Our <Link className="text-teal-800 underline font-semibold" href="/medicare-supplement-plans/medigap-by-carrier/bankers-fidelity-medigap-plans/">Bankers Fidelity review</Link> shows how to check the issuing company and compare Plan G and Plan N premiums.
+          </p>
+
           {/* CTA */}
           <div className="bg-gradient-to-br from-blue-700 to-blue-900 rounded-2xl p-8 md:p-10 text-white text-center">
             <h2 className="text-2xl md:text-3xl font-bold mb-3" style={{ fontFamily: "'Merriweather', serif" }}>

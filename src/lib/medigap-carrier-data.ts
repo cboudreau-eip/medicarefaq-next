@@ -131,38 +131,41 @@ export const CARRIER_DATA: CarrierData[] = [
     statesAvailable: "Confirm availability",
     popularPlans: ["G", "N"],
     plans: plans(["A", "F", "G", "HD-G", "N"]),
-    overview: "Bankers Fidelity markets Medicare Supplement insurance through Bankers Fidelity Life Insurance Company, Bankers Fidelity Assurance Company, and Atlantic Capital Life Assurance Company. Identify the insurer on your quote before comparing its financial rating, complaints, policy form, and premium. This review uses official product disclosures and dated rating evidence, not customer-star scores or a national price ranking.",
+    overview: "Bankers Fidelity is worth comparing if you have a competitive written quote. Start with the name on your application. Three different insurers issue policies under this brand, and each has its own complaint history.",
     strengths: [
-      "Official product disclosures identify the issuing companies and policy-form series",
-      "Plan G and Plan N options can be compared where offered",
-      "Published product materials provide a starting point for checking policy terms"],
+      "The published form numbers let you check exactly which insurer stands behind your policy.",
+      "In the New Jersey example below, Bankers Fidelity Assurance had the lowest Plan G and Plan N premiums of the three insurers shown."
+    ],
     considerations: [
-      "The June 17, 2026 AM Best action placed the group ratings under review with negative implications; check for subsequent actions",
-      "New-policy availability and plan options require confirmation",
-      "No matched premium study or product-specific complaint score is supplied in this review"],
-    bestFor: "Worth comparing when the exact issuer offers your chosen plan and a documented quote fits your budget after reviewing the rating update.",
-    notIdealFor: "Do not select it based only on an advertised starting price or an older rating summary. Resolve availability, underwriting, and rating questions first.",
+      "A review of one issuer may tell you little about the company on your application.",
+      "AM Best flagged the group for further review in June 2026. Check for a later rating decision before applying."
+    ],
+    bestFor: "It can be a good fit if the insurer offers the plan you want at a price you can afford over time.",
+    notIdealFor: "If a low first-year premium is the main attraction, ask how the price changes when discounts end before choosing it over another carrier.",
     pricingTier: "quote",
-    pricingNote: "Request a written quote with the same plan letter, deductible option, effective date, age, tobacco status, and discount assumptions as competing offers. Ask which discounts apply and how premiums can change; this review does not establish that Bankers Fidelity is cheaper than other insurers.",
+    pricingNote: "Ask each agent for a written quote using the same effective date and applicant details. Request the rate history for your exact policy form and ask how premiums change with age. A low starting price alone cannot tell you what you will pay in later years.",
     phone: "(888) 335-8996",
     website: "bankersfidelity.com",
     canonical: "https://www.medicarefaq.com/medicare-supplement-plans/medigap-by-carrier/bankers-fidelity-medigap-plans/",
     ogImage: "/images/medicarefaq-cover.jpg",
-    metaTitle: "Bankers Fidelity Medicare Supplement Review 2026",
-    metaDescription: "Review Bankers Fidelity Medigap insurers, dated AM Best rating information, policy availability, and questions to ask before comparing a written premium quote.",
+    metaTitle: "Bankers Fidelity Medicare Supplement Reviews & Costs",
+    metaDescription: "Check Bankers Fidelity Medicare Supplement reviews, complaints and financial ratings. Compare sample Plan G and Plan N premiums with Mutual of Omaha and Aetna.",
     review: {
-      date: "2026-09-18",
-      availability: "Confirm current new-policy availability with the insurer. The official product page lists exclusions and says plan availability varies; an insurance license alone does not establish that a particular Medigap plan is sold to you.",
-      ratingNote: "The dated action below is not a live rating feed. Financial strength is not a customer-service score, price ranking, or guarantee of future performance.",
+      date: "2026-12-14",
+      availability: "Your state and eligibility determine which policies you can buy. Confirm the plan letter and deductible option with the insurer.",
+      ratingNote: "On June 17, 2026, AM Best placed the A- (Excellent) financial strength ratings of all three insurers under review with negative implications. The notice kept the letter rating in place. It addresses financial strength, a separate question from customer service or claims handling. Check for newer actions before relying on it.",
       facts: [
         { label: "Legal insurer", text: "Product notes identify three issuers: Bankers Fidelity Life, Bankers Fidelity Assurance, and Atlantic Capital Life Assurance. Match your policy-form series to the company on the application.", source: "https://bankersfidelity.com/productnotes/", sourceLabel: "Official product notes" },
         { label: "Rating action: June 17, 2026", text: "AM Best placed the A- (Excellent) financial-strength ratings of all three group members under review with negative implications. This later action supersedes the April stable-outlook summary; it is not itself a downgrade of the letter rating.", source: "https://news.ambest.com/newscontent.aspx?refnum=275148", sourceLabel: "AM Best rating action" },
         { label: "Policy availability", text: "The product disclosures limit where new Medicare Supplement coverage is offered. Confirm the plan letter, deductible option, issuer, and current application requirements before relying on a quote.", source: "https://bankersfidelity.com/medicare-supplement/", sourceLabel: "Official Medicare Supplement disclosures" }
       ],
       faqs: [
-        { question: "Which company issues Bankers Fidelity Medicare Supplement policies?", answer: "The brand's disclosures list Bankers Fidelity Life Insurance Company, Bankers Fidelity Assurance Company, and Atlantic Capital Life Assurance Company. Your application and policy identify the legal issuer. Use that exact name for complaint research and rating checks rather than assuming every record about the brand applies to your policy." },
-        { question: "What does the Bankers Fidelity rating review mean?", answer: "AM Best's June 17, 2026 action placed the group's A- financial-strength ratings under review with negative implications. That status signals further rating review, not an automatic downgrade or a claim denial. Check AM Best for newer actions before applying; the dated notice here is not a live rating feed." },
-        { question: "Is Bankers Fidelity the cheapest Medigap option?", answer: "This review does not establish a lowest-price winner. Compare written quotes for identical plan letters and deductible options using the same applicant details and effective date. Confirm discounts and the exact insurer, then ask for the applicable rating method and available policy-form rate history." }
+        { question: "Is Bankers Fidelity a reputable Medicare Supplement insurer?", answer: "Look at the company issuing your policy. Check its license with your state insurance department, its latest financial strength rating and its complaint history for Medicare Supplement coverage. A brand-wide score can combine unrelated products." },
+        { question: "Does Bankers Fidelity have many complaints?", answer: "We could not verify a national Medigap complaint rate for the brand. Search the issuing company in the NAIC database and compare the same coverage type and year. Consider the size of each company when comparing counts." },
+        { question: "How much does Bankers Fidelity Plan G cost?", answer: "New Jersey’s September 2026 preferred rate for a 65-year-old man was $172.82 per month for standard Plan G from Bankers Fidelity Assurance. Request a current quote for your location and circumstances." },
+        { question: "Does Bankers Fidelity raise premiums every year?", answer: "Premiums can change. Timing and amounts depend on the policy and its pricing method. Ask for the renewal history of your policy form in your state and check the date any introductory discount expires." },
+        { question: "What is Bankers Fidelity’s financial strength rating?", answer: "AM Best’s June 17, 2026 announcement placed the group’s A- (Excellent) ratings under review with negative implications. Check AM Best for the latest decision on your insurer before you apply." },
+        { question: "Which company issues my Bankers Fidelity policy?", answer: "Look for Bankers Fidelity Life Insurance Company, Bankers Fidelity Assurance Company or Atlantic Capital Life Assurance Company on the application. Use that legal name when checking complaints or requesting rate history." }
       ]
     },
   relatedCarriers: ["medico-medigap-plans", "gpm-medigap-plans", "national-general"],

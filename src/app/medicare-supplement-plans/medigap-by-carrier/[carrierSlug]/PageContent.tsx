@@ -7,6 +7,7 @@
  */
 
 import Link from "next/link";
+import BankersFidelityReview from "./BankersFidelityReview";
 import ArticleGuideCta from "@/components/ArticleGuideCta";
 import {
   Shield, ChevronDown, Phone, ArrowRight, CheckCircle2, XCircle,
@@ -28,6 +29,9 @@ export default function PageContent({ carrierSlug }: { carrierSlug: string }) {
   const carrier = getCarrierBySlug(carrierSlug);
 
   if (!carrier) return null;
+  if (carrierSlug === "bankers-fidelity-medigap-plans" && carrier.review) {
+    return <BankersFidelityReview carrier={carrier} />;
+  }
 
   const pricingBadge = PRICING_BADGE[carrier.pricingTier];
 
@@ -103,9 +107,6 @@ export default function PageContent({ carrierSlug }: { carrierSlug: string }) {
             {carrierSlug === "blue-cross-blue-shield-medigap-plans" && (<Link href="/medicare-supplement-plans/medigap-by-carrier/anthem-medigap-plans/plan-g/" className="inline-flex items-center gap-2 mt-5 text-teal-700 font-semibold underline underline-offset-4">Explore Anthem Plan G coverage, costs, and SELECT options</Link>)}
             {carrierSlug === "united-american-medigap-plans" && (
               <Link href="/medicare-supplement-plans/medigap-by-carrier/united-american-medigap-plans/plan-g/" className="inline-flex items-center gap-2 mt-5 text-teal-700 font-semibold underline underline-offset-4">Explore United American Plan G coverage, costs, and enrollment</Link>
-            )}
-            {carrierSlug === "bankers-fidelity-medigap-plans" && (
-              <Link href="/medicare-supplement-plans/medigap-by-carrier/bankers-fidelity-medigap-plans/plan-g/" className="inline-flex items-center gap-2 mt-5 text-teal-700 font-semibold underline underline-offset-4">Explore Bankers Fidelity Plan G coverage, costs, and enrollment</Link>
             )}
             {carrierSlug === "medico-medigap-plans" && (
               <Link href="/medicare-supplement-plans/medigap-by-carrier/medico-medigap-plans/plan-g/" className="inline-flex items-center gap-2 mt-5 text-teal-700 font-semibold underline underline-offset-4">Explore Wellabe Plan G coverage, costs, and enrollment</Link>
