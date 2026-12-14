@@ -1,0 +1,102 @@
+[
+  {
+    "from": "california",
+    "to": "florida",
+    "percent": 81.92161820480405
+  },
+  {
+    "from": "california",
+    "to": "new-york",
+    "percent": 78.00252844500632
+  },
+  {
+    "from": "california",
+    "to": "ohio",
+    "percent": 81.92161820480405
+  },
+  {
+    "from": "california",
+    "to": "texas",
+    "percent": 82.42730720606826
+  },
+  {
+    "from": "florida",
+    "to": "california",
+    "percent": 81.02372034956305
+  },
+  {
+    "from": "florida",
+    "to": "new-york",
+    "percent": 77.02871410736579
+  },
+  {
+    "from": "florida",
+    "to": "ohio",
+    "percent": 80.39950062421973
+  },
+  {
+    "from": "florida",
+    "to": "texas",
+    "percent": 80.52434456928839
+  },
+  {
+    "from": "new-york",
+    "to": "california",
+    "percent": 76.91358024691358
+  },
+  {
+    "from": "new-york",
+    "to": "florida",
+    "percent": 76.79012345679013
+  },
+  {
+    "from": "new-york",
+    "to": "ohio",
+    "percent": 75.92592592592592
+  },
+  {
+    "from": "new-york",
+    "to": "texas",
+    "percent": 75.80246913580247
+  },
+  {
+    "from": "ohio",
+    "to": "california",
+    "percent": 82.7455919395466
+  },
+  {
+    "from": "ohio",
+    "to": "florida",
+    "percent": 82.11586901763224
+  },
+  {
+    "from": "ohio",
+    "to": "new-york",
+    "percent": 77.455919395466
+  },
+  {
+    "from": "ohio",
+    "to": "texas",
+    "percent": 82.36775818639798
+  },
+  {
+    "from": "texas",
+    "to": "california",
+    "percent": 82.60325406758449
+  },
+  {
+    "from": "texas",
+    "to": "florida",
+    "percent": 81.60200250312892
+  },
+  {
+    "from": "texas",
+    "to": "new-york",
+    "percent": 76.72090112640801
+  },
+  {
+    "from": "texas",
+    "to": "ohio",
+    "percent": 81.72715894868585
+  }
+]

@@ -4,6 +4,8 @@ Codebase orientation (where content, routes, CMS, tests live): see `docs/PROJECT
 
 ## Content and code workflow
 
+For each state supporting-page batch, call `require('./check-state-prose.cjs')(manifest)` in the batch verifier before the rendering checks. Run `node scripts/check-state-prose.cjs <manifest.json> <report.json>` before release. Compare every target with all same-topic state peers in both directions. If any score reaches 40%, revise the prose and rerun before publishing. Save the report with the batch. Preserve accurate benefit data and enrollment rules during revisions.
+
 The CMS and Codex have separate responsibilities:
 
 - **CMS** creates, edits, schedules, and publishes site content directly to `main`.

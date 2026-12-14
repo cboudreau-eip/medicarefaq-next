@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "checked": "2026-12-14T18:31:39.478Z",
+  "checked": "2026-12-14T19:08:20.323Z",
   "results": [
     {
       "url": "https://www.medicare.gov/plan-compare/",
@@ -8,19 +8,14 @@
       "finalUrl": "https://www.medicare.gov/plan-compare/"
     },
     {
-      "url": "https://www.cms.gov/medicare/coverage/prescription-drug-coverage",
-      "status": 200,
-      "finalUrl": "https://www.cms.gov/medicare/coverage/prescription-drug-coverage"
-    },
-    {
-      "url": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan",
-      "status": 200,
-      "finalUrl": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan"
-    },
-    {
       "url": "https://www.medicare.gov/health-drug-plans/health-plans/your-health-plan-options/compare",
       "status": 200,
       "finalUrl": "https://www.medicare.gov/health-drug-plans/health-plans/your-health-plan-options/compare"
+    },
+    {
+      "url": "https://www.cms.gov/medicare/coverage/prescription-drug-coverage",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/medicare/coverage/prescription-drug-coverage"
     },
     {
       "url": "https://www.aging.ca.gov/programs_and_services/Medicare_Counseling/",
@@ -28,19 +23,14 @@
       "finalUrl": "https://www.aging.ca.gov/programs_and_services/Medicare_Counseling/"
     },
     {
-      "url": "https://www.medicarefaq.com/medicare-part-d/california/",
+      "url": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan",
       "status": 200,
-      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/california/"
+      "finalUrl": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan"
     },
     {
       "url": "https://www.medicarefaq.com/medicare-supplement-plans/california/",
       "status": 200,
       "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/california/"
-    },
-    {
-      "url": "https://www.medicarefaq.com/medicare-by-state/california/help-paying-medicare-costs/",
-      "status": 200,
-      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/california/help-paying-medicare-costs/"
     },
     {
       "url": "https://www.medicarefaq.com/medicare-by-state/california/changing-medicare-coverage/",
@@ -53,9 +43,19 @@
       "finalUrl": "https://www.medicarefaq.com/medicare-by-state/california/medicare-under-65/"
     },
     {
-      "url": "https://www.medicarefaq.com/medicare-part-c/medicare-advantage-plans/",
+      "url": "https://www.medicarefaq.com/medicare-part-d/california/",
       "status": 200,
-      "finalUrl": "https://www.medicarefaq.com/medicare-part-c/medicare-advantage-plans/"
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/california/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/california/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/california/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/florida/changing-medicare-coverage/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/florida/changing-medicare-coverage/"
     },
     {
       "url": "https://www.medicarefaq.com/medicare-part-d/florida/",
@@ -68,24 +68,19 @@
       "finalUrl": "https://www.medicarefaq.com/medicare-by-state/florida/help-paying-medicare-costs/"
     },
     {
-      "url": "https://www.medicarefaq.com/medicare-by-state/florida/changing-medicare-coverage/",
-      "status": 200,
-      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/florida/changing-medicare-coverage/"
-    },
-    {
       "url": "https://www.medicarefaq.com/medicare-supplement-plans/florida/",
       "status": 200,
       "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/florida/"
     },
     {
+      "url": "https://www.medicarefaq.com/medicare-part-c/medicare-advantage-plans/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-c/medicare-advantage-plans/"
+    },
+    {
       "url": "https://www.medicarefaq.com/medicare-by-state/florida/medicare-under-65/",
       "status": 200,
       "finalUrl": "https://www.medicarefaq.com/medicare-by-state/florida/medicare-under-65/"
-    },
-    {
-      "url": "https://www.medicarefaq.com/medicare-supplement-plans/new-york/",
-      "status": 200,
-      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/new-york/"
     },
     {
       "url": "https://www.medicarefaq.com/medicare-by-state/new-york/changing-medicare-coverage/",
@@ -98,24 +93,9 @@
       "finalUrl": "https://www.medicarefaq.com/medicare-part-d/new-york/"
     },
     {
-      "url": "https://www.medicarefaq.com/medicare-by-state/new-york/medicare-under-65/",
-      "status": 200,
-      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/new-york/medicare-under-65/"
-    },
-    {
       "url": "https://www.medicarefaq.com/medicare-by-state/new-york/help-paying-medicare-costs/",
       "status": 200,
       "finalUrl": "https://www.medicarefaq.com/medicare-by-state/new-york/help-paying-medicare-costs/"
-    },
-    {
-      "url": "https://www.medicarefaq.com/medicare-part-d/ohio/",
-      "status": 200,
-      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/ohio/"
-    },
-    {
-      "url": "https://www.cms.gov/about-cms/contact/directory/ohio-senior-health-insurance-information-program-oshiip/1562171",
-      "status": 200,
-      "finalUrl": "https://www.cms.gov/about-cms/contact/directory/ohio-senior-health-insurance-information-program-oshiip/1562171"
     },
     {
       "url": "https://elderaffairs.org/contact-us/",
@@ -123,9 +103,9 @@
       "finalUrl": "https://elderaffairs.org/contact-us/"
     },
     {
-      "url": "https://www.medicarefaq.com/medicare-supplement-plans/ohio/",
+      "url": "https://www.medicarefaq.com/medicare-by-state/new-york/medicare-under-65/",
       "status": 200,
-      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/ohio/"
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/new-york/medicare-under-65/"
     },
     {
       "url": "https://www.cms.gov/about-cms/contact/directory/health-insurance-information-counseling-assistance-program-hiicap/1562156",
@@ -133,14 +113,24 @@
       "finalUrl": "https://www.cms.gov/about-cms/contact/directory/health-insurance-information-counseling-assistance-program-hiicap/1562156"
     },
     {
+      "url": "https://www.medicarefaq.com/medicare-part-d/ohio/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/ohio/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/new-york/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/new-york/"
+    },
+    {
+      "url": "https://www.cms.gov/about-cms/contact/directory/ohio-senior-health-insurance-information-program-oshiip/1562171",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/about-cms/contact/directory/ohio-senior-health-insurance-information-program-oshiip/1562171"
+    },
+    {
       "url": "https://www.medicarefaq.com/medicare-by-state/ohio/changing-medicare-coverage/",
       "status": 200,
       "finalUrl": "https://www.medicarefaq.com/medicare-by-state/ohio/changing-medicare-coverage/"
-    },
-    {
-      "url": "https://www.medicarefaq.com/medicare-by-state/ohio/medicare-under-65/",
-      "status": 200,
-      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/ohio/medicare-under-65/"
     },
     {
       "url": "https://www.medicarefaq.com/medicare-by-state/ohio/help-paying-medicare-costs/",
@@ -148,14 +138,19 @@
       "finalUrl": "https://www.medicarefaq.com/medicare-by-state/ohio/help-paying-medicare-costs/"
     },
     {
-      "url": "https://www.medicarefaq.com/medicare-by-state/texas/changing-medicare-coverage/",
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/ohio/",
       "status": 200,
-      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/texas/changing-medicare-coverage/"
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/ohio/"
     },
     {
-      "url": "https://www.medicarefaq.com/medicare-by-state/texas/help-paying-medicare-costs/",
+      "url": "https://www.medicarefaq.com/medicare-by-state/ohio/medicare-under-65/",
       "status": 200,
-      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/texas/help-paying-medicare-costs/"
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/ohio/medicare-under-65/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-part-d/texas/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/texas/"
     },
     {
       "url": "https://www.medicarefaq.com/medicare-supplement-plans/texas/",
@@ -163,19 +158,24 @@
       "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/texas/"
     },
     {
+      "url": "https://www.medicarefaq.com/medicare-by-state/texas/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/texas/help-paying-medicare-costs/"
+    },
+    {
       "url": "https://www.medicarefaq.com/medicare-by-state/texas/medicare-under-65/",
       "status": 200,
       "finalUrl": "https://www.medicarefaq.com/medicare-by-state/texas/medicare-under-65/"
     },
     {
+      "url": "https://www.medicarefaq.com/medicare-by-state/texas/changing-medicare-coverage/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/texas/changing-medicare-coverage/"
+    },
+    {
       "url": "https://hhs.texas.gov/Services/Health/Medicare",
       "status": 200,
       "finalUrl": "https://www.hhs.texas.gov/services/health/medicare"
-    },
-    {
-      "url": "https://www.medicarefaq.com/medicare-part-d/texas/",
-      "status": 200,
-      "finalUrl": "https://www.medicarefaq.com/medicare-part-d/texas/"
     }
   ]
 }

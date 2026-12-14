@@ -17,29 +17,29 @@
       "type": "heading",
       "level": 2,
       "id": "start-here",
-      "text": "Start with your home county in New York"
+      "text": "What breaks a tie between six plans with the same medical limit?"
     },
     {
       "type": "paragraph",
-      "content": "A useful shortlist starts with where you live and where you receive care. The comparisons below cover Albany, Erie, and Kings counties. Start with the county table that applies to you, then check your doctors and prescriptions."
+      "content": "Every New York example below shows $9,850 for covered in-network medical expenses and a $700 drug deductible. Those two figures alone cannot distinguish these plans. Start instead with the hospital you use most and the price of a typical visit."
     },
     {
       "type": "paragraph",
-      "content": "Enter your permanent address in [Medicare Plan Finder](https://www.medicare.gov/plan-compare/) and choose 2027. If your ZIP code crosses county lines, select the county where you live. Save the full plan number before checking your doctors."
+      "content": "For Brooklyn addresses, find Kings County in [Medicare Plan Finder](https://www.medicare.gov/plan-compare/). For Buffalo, look for Erie. Use the address where you live even when most of your appointments take place in another county."
     },
     {
       "type": "paragraph",
-      "content": "These examples come from the November 1, 2026 CMS file for 2027. They illustrate how to compare two carriers in each county. Confirm current enrollment availability for your address. The optional form below lets you request a comparison."
+      "content": "Albany offers a useful counterexample to the assumption that a PPO always costs more. Here the zero-premium option is the PPO, while the HMO charges $109 a month. The tables use the November 1 CMS release for 2027. Check current availability before applying."
     },
     {
       "type": "heading",
       "level": 2,
       "id": "plans",
-      "text": "2027 plans and carriers by county"
+      "text": "How premiums vary from Albany to Buffalo and Brooklyn"
     },
     {
       "type": "paragraph",
-      "content": "Each pair includes an HMO and a PPO with prescription coverage. The monthly amount combines the Part C and Part D plan premiums. You generally still owe the Part B premium. The medical limit applies to covered in-network Part A and B services. Premiums and Part D drug expenses are separate."
+      "content": "The plan premium includes medical and prescription benefits. Keep paying any required Part B premium. The $9,850 figure applies to qualifying Part A and B cost sharing inside the network. Pharmacy purchases do not bring you closer to that medical limit."
     },
     {
       "type": "heading",
@@ -75,7 +75,7 @@
     },
     {
       "type": "paragraph",
-      "content": "In Albany, the HMO costs $1,308.00 more in premiums over 12 months. The medical limits match. Check hospital copays and specialist charges to see how quickly costs could accumulate. Matching deductibles can still result in different pharmacy bills."
+      "content": "An Albany resident would pay $1,308 a year in Aetna plan premiums. To evaluate that expense, look up outpatient surgery and physical therapy charges under both policies. Wellcare’s zero premium says little about what you pay on the day of treatment."
     },
     {
       "type": "heading",
@@ -111,7 +111,7 @@
     },
     {
       "type": "paragraph",
-      "content": "In Erie, the PPO costs $972.00 more in premiums over 12 months. The medical limits match. Check hospital copays and specialist charges to see how quickly costs could accumulate. Matching deductibles can still result in different pharmacy bills."
+      "content": "In Erie, the Univera plan name appears under Excellus in the CMS listing. Give the Buffalo office H3351-017-0 to identify the HMO. Independent Health costs $972 more in annual premiums, so ask which additional providers you could actually see."
     },
     {
       "type": "heading",
@@ -147,13 +147,13 @@
     },
     {
       "type": "paragraph",
-      "content": "In Kings, the PPO costs $948.00 more in premiums over 12 months. The medical limits match. Check hospital copays and specialist charges to see how quickly costs could accumulate. Matching deductibles can still result in different pharmacy bills."
+      "content": "For Kings County, Aetna’s PPO costs $948 a year before care. If your Brooklyn primary care doctor already coordinates with a Manhattan hospital, ask whether MetroPlus covers that referral and whether the receiving department participates."
     },
     {
       "type": "heading",
       "level": 2,
       "id": "providers",
-      "text": "Will your doctors and hospitals be covered?"
+      "text": "Follow the appointment from the office to the hospital"
     },
     {
       "type": "paragraph",
@@ -161,21 +161,21 @@
     },
     {
       "type": "paragraph",
-      "content": "An HMO generally requires network care and specialist referrals, with exceptions such as emergency care, urgent care and out-of-area dialysis. A PPO generally allows covered care outside the network at a potentially higher cost. Confirm the provider will see you under those terms. Ask the insurer about prior authorization for each planned service."
+      "content": "For a procedure, obtain the names of the practice, hospital outpatient department and anesthesia group. A single hospital system can bill through several entities. Verify each against the 2027 directory and ask the insurer about any required approvals."
     },
     {
       "type": "paragraph",
-      "content": "Call both the plan and the office. Give the contract and plan number, coverage year, doctor’s name and street address. Ask whether the practice is taking new patients. Keep a dated record and resolve conflicting answers before enrolling."
+      "content": "An HMO will typically require you to stay in its network and may require a referral. PPO members generally have more choice, though outside providers can cost more. Ask for an estimate at the actual site of care."
     },
     {
       "type": "heading",
       "level": 2,
       "id": "costs",
-      "text": "A one-year cost example for Albany County"
+      "text": "Albany example — comparing a $109 premium with a $0 premium"
     },
     {
       "type": "paragraph",
-      "content": "Suppose your own estimates for covered medical visits and prescriptions total $900 under the HMO and $600 under the PPO. These hypothetical amounts include any applicable deductibles. Only the premiums below come from the CMS plan data."
+      "content": "Suppose the Aetna member spends $850 on visits and prescriptions during the year. Assume the same person would spend $1,050 under Wellcare, including any drug deductible owed. These figures illustrate the calculation and are separate from the listed premiums."
     },
     {
       "type": "table",
@@ -189,58 +189,58 @@
         [
           "Aetna Medicare HMO",
           "$1,308.00",
-          "$900.00",
-          "$2,208.00"
+          "$850.00",
+          "$2,158.00"
         ],
         [
           "Wellcare PPO",
           "$0.00",
-          "$600.00",
-          "$600.00"
+          "$1,050.00",
+          "$1,050.00"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "These subtotals exclude Part B premiums, noncovered care and travel. Replace both assumptions with costs from the Summary of Benefits and a personalized drug estimate. For a high-use year, check the hospital cost per day and the medical limit. Avoid adding the full limit to copays already counted toward it."
+      "content": "Wellcare’s subtotal is $1,108 lower under these assumptions. Reverse the exercise if your preferred hospital has lower copays under Aetna. Aetna would need to save you $1,308 in other expenses to offset its premium. Add your own Part B and uncovered costs separately."
     },
     {
       "type": "heading",
       "level": 2,
       "id": "drugs",
-      "text": "Check prescriptions before choosing a plan"
+      "text": "Why identical drug deductibles can produce different bills"
     },
     {
       "type": "paragraph",
-      "content": "Enter each medicine’s name, strength, quantity and refill frequency. Compare annual spending at your usual pharmacy and another preferred pharmacy. Check the formulary for prior authorization, step therapy or quantity limits. A zero deductible still leaves possible copays."
+      "content": "Price the first fill in January and a later refill after meeting any applicable deductible. A generic on an exempt tier might cost the same both times. A brand-name drug may have coinsurance that varies with the pharmacy price. Check authorization rules before relying on an estimate."
     },
     {
       "type": "paragraph",
-      "content": "All six examples include Part D. A separate drug plan generally cannot be paired with these HMOs or PPOs. If you are considering Original Medicare, compare [stand-alone Part D plans in New York](/medicare-part-d/new-york/) and review [Medicare Supplement coverage](/medicare-supplement-plans/new-york/). Medigap cannot pay Medicare Advantage copays."
+      "content": "To compare a different way of covering prescriptions, calculate the cost of Original Medicare with separate coverage. These six plans already include Part D. You generally cannot add a separate drug plan to them. Compare [stand-alone Part D plans in New York](/medicare-part-d/new-york/) and review [Medicare Supplement coverage](/medicare-supplement-plans/new-york/). Medigap cannot pay Medicare Advantage copays."
     },
     {
       "type": "heading",
       "level": 2,
       "id": "enroll",
-      "text": "When can you enroll or switch?"
+      "text": "When can I change my New York plan?"
     },
     {
       "type": "paragraph",
-      "content": "Federal rules generally require both Part A and Part B and residence in the service area. Fall enrollment runs October 15 through December 7 for January 1 coverage. If you already have Medicare Advantage, January 1 through March 31 generally allows one switch to another Advantage plan or a return to Original Medicare with the option to add Part D. An eligible move can open a separate window."
+      "content": "Federal rules generally require both Part A and Part B and residence in the service area. The October 15 through December 7 enrollment period for January 2027 has ended. If you already have Medicare Advantage, January 1 through March 31 generally allows one switch to another Advantage plan or a return to Original Medicare with the option to add Part D. An eligible move can open a separate window."
     },
     {
       "type": "paragraph",
-      "content": "Before leaving a plan, check [changing Medicare coverage in New York](/medicare-by-state/new-york/changing-medicare-coverage/). A Medicare election period alone does not guarantee a Medigap policy. Check any employer or retiree benefits before enrolling."
+      "content": "If an appointment falls in January, find out which policy will pay for it. Before leaving a plan, check [changing Medicare coverage in New York](/medicare-by-state/new-york/changing-medicare-coverage/). A Medicare election period alone does not guarantee a Medigap policy. Check any employer or retiree benefits before enrolling."
     },
     {
       "type": "heading",
       "level": 2,
       "id": "help",
-      "text": "Where to get help in New York"
+      "text": "How to prepare for a HIICAP conversation"
     },
     {
       "type": "paragraph",
-      "content": "Medicare sets the national enrollment rules. New York residents can call [New York HIICAP](https://www.cms.gov/about-cms/contact/directory/health-insurance-information-counseling-assistance-program-hiicap/1562156) at **1-800-701-0501** for free counseling. The county determines which local offers to investigate, and each contract specifies its own provider and pharmacy terms. Bring your plan numbers, medications and upcoming appointments."
+      "content": "Ask a counselor to review the hospital and pharmacy differences you found, especially if all the plans on your list have the same medical limit. Medicare sets the national enrollment rules. New York residents can call [New York HIICAP](https://www.cms.gov/about-cms/contact/directory/health-insurance-information-counseling-assistance-program-hiicap/1562156) at **1-800-701-0501** for free counseling. The county determines which local offers to investigate, and each contract specifies its own provider and pharmacy terms. Bring your plan numbers, medications and upcoming appointments."
     },
     {
       "type": "paragraph",
@@ -254,7 +254,7 @@
     },
     {
       "type": "paragraph",
-      "content": "Reviewed December 14, 2026. Within each selected county we sorted eligible examples by contract, plan and segment ID. We paired the first HMO with the first PPO from a different parent company with a different premium. We excluded Special Needs Plans, sanctioned plans and plans flagged with an accepted enrollment cap. The examples cover only a subset of the market. CMS listings do not establish provider participation or individual drug prices."
+      "content": "Reviewed December 14, 2026. Within each selected county we sorted HMO and PPO listings with drug coverage by contract, plan and segment ID. We paired the first HMO with the first PPO from a different parent company with a different premium. We excluded Special Needs Plans, sanctioned plans and plans flagged with an accepted enrollment cap. The examples cover only a subset of the market. CMS listings do not establish provider participation or individual drug prices."
     },
     {
       "type": "list",
@@ -270,16 +270,16 @@
   ],
   "faqs": [
     {
-      "q": "How do I tell two New York plans with similar names apart?",
-      "a": "Match the county, year, contract number, plan number and segment. Use those details when checking the provider directory and drug list."
+      "q": "Which county should I search if I live in Brooklyn and see a doctor in Manhattan?",
+      "a": "Start with Kings County for your home address. Check the Manhattan office separately in each plan’s provider directory."
     },
     {
-      "q": "What does the premium difference in Albany County mean?",
-      "a": "The two examples differ by $1,308.00 in annual plan premiums. Your medical and pharmacy expenses can change which option costs less overall."
+      "q": "Why is the Erie HMO listed under two names?",
+      "a": "CMS lists Excellus Health Plan as the marketing organization and Univera SeniorChoice Basic as the plan. The contract and plan number connect the two."
     },
     {
-      "q": "Can I enroll in any plan shown here?",
-      "a": "You need to verify the service area, eligibility and enrollment window. Check current availability for your home address with Medicare or the plan."
+      "q": "Does the $9,850 figure include my Albany plan premium?",
+      "a": "Monthly premiums are separate. Only qualifying in-network medical cost sharing counts toward the limit shown here."
     }
   ],
   "sources": [

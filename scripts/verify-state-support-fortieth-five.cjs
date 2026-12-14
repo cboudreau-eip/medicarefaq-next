@@ -1,6 +1,7 @@
 const fs=require('fs'),path=require('path');
 const base=process.argv[2]||'http://localhost:3040',report=process.argv[3]||'docs/state-support-fortieth-five/local-checks.json';
 const manifest=require('../docs/state-support-fortieth-five/manifest.json');
+require('./check-state-prose.cjs')(manifest);
 const plain=s=>s.replace(/<script\b[^>]*>[\s\S]*?<\/script>/g,'').replace(/<[^>]*>/g,' ').replace(/&amp;/g,'&').replace(/&#x27;/g,"'").replace(/&quot;/g,'"').replace(/\s+/g,' ').trim();
 async function get(p){const r=await fetch(base+p,{signal:AbortSignal.timeout(180000)});return {status:r.status,url:r.url,html:await r.text()};}
 (async()=>{const results=[],links=new Set();for(const r of manifest){const d=require('../src/data/state-supports/'+r.key+'.json'),x=await get(r.path),html=x.html,a=html.match(/<article\b[^>]*>([\s\S]*?)<\/article>/)?.[1]||'';const graph=[...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].flatMap(m=>{const v=JSON.parse(m[1]);return v['@graph']||[v]});const faq=graph.find(g=>g['@type']==='FAQPage'),cta=a.indexOf('id="'+(r.key==='florida-part-d'?'part-d-enrollment-inline-cta':'guide-inline-cta')+'"'),words=plain(a).split(/\s+/).length,fraction=plain(a.slice(0,cta)).split(/\s+/).length/words;const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);const title=plain(html.match(/<title>([\s\S]*?)<\/title>/)?.[1]||'');

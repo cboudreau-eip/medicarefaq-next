@@ -17,29 +17,29 @@
       "type": "heading",
       "level": 2,
       "id": "start-here",
-      "text": "Start with your home county in Florida"
+      "text": "Will your Florida coverage work when you travel?"
     },
     {
       "type": "paragraph",
-      "content": "A useful shortlist starts with where you live and where you receive care. The comparisons below cover Marion, Miami-Dade, and Orange counties. Start with the county table that applies to you, then check your doctors and prescriptions."
+      "content": "Start with a calendar. Mark where you expect to spend each month, where you pick up medicines and where you need routine follow-up. A Marion County resident who spends summers away may have different priorities from someone receiving all their care in Ocala."
     },
     {
       "type": "paragraph",
-      "content": "Enter your permanent address in [Medicare Plan Finder](https://www.medicare.gov/plan-compare/) and choose 2027. If your ZIP code crosses county lines, select the county where you live. Save the full plan number before checking your doctors."
+      "content": "Search [Medicare Plan Finder](https://www.medicare.gov/plan-compare/) with your permanent Florida address. Choose the right county when a ZIP code covers more than one. For travel, ask how the plan handles scheduled care at your second address."
     },
     {
       "type": "paragraph",
-      "content": "These examples come from the November 1, 2026 CMS file for 2027. They illustrate how to compare two carriers in each county. Confirm current enrollment availability for your address. The optional form below lets you request a comparison."
+      "content": "In these three counties, the same Florida Blue PPO appears alongside different local HMO options. That makes it possible to hold one plan constant while examining what changes across county lines. The tables use the November 1 CMS release for 2027. Check current availability before applying."
     },
     {
       "type": "heading",
       "level": 2,
       "id": "plans",
-      "text": "2027 plans and carriers by county"
+      "text": "One Florida Blue PPO and three local HMO comparisons"
     },
     {
       "type": "paragraph",
-      "content": "Each pair includes an HMO and a PPO with prescription coverage. The monthly amount combines the Part C and Part D plan premiums. You generally still owe the Part B premium. The medical limit applies to covered in-network Part A and B services. Premiums and Part D drug expenses are separate."
+      "content": "BlueMedicare Select costs $173 a month in these entries. The annual premium alone is $2,076, on top of any Part B premium you owe. Each HMO shows $0 in plan premiums. All include drug coverage. The medical column caps covered in-network Part A and B cost sharing and excludes prescriptions."
     },
     {
       "type": "heading",
@@ -75,7 +75,7 @@
     },
     {
       "type": "paragraph",
-      "content": "In Marion, the PPO costs $2,076.00 more in premiums over 12 months. The HMO has a medical limit $4,200.00 lower. Matching deductibles can still result in different pharmacy bills."
+      "content": "In Marion, both plans list a $700 drug deductible. If you are weighing CarePlus against Florida Blue, compare the cost of a 90-day supply and the rules for filling it while away. The HMO medical limit is $4,200 lower."
     },
     {
       "type": "heading",
@@ -111,7 +111,7 @@
     },
     {
       "type": "paragraph",
-      "content": "In Miami-Dade, the PPO costs $2,076.00 more in premiums over 12 months. The HMO has a medical limit $5,000.00 lower. Check whether your drugs are subject to the deductible in each plan."
+      "content": "Miami-Dade’s Solis HMO has a $2,500 in-network limit and no drug deductible. Florida Blue lists $7,500 and $700 respectively. Before paying extra for the PPO, identify the out-of-network care you expect to use and price it."
     },
     {
       "type": "heading",
@@ -147,13 +147,13 @@
     },
     {
       "type": "paragraph",
-      "content": "In Orange, the PPO costs $2,076.00 more in premiums over 12 months. The HMO has a medical limit $4,600.00 lower. Check whether your drugs are subject to the deductible in each plan."
+      "content": "Orange County’s Solis entry ends in 024-0. Miami-Dade’s ends in 022-0. Even though the plan names match, the Orange medical limit is $400 higher. Use the Orange number when checking an Orlando clinic."
     },
     {
       "type": "heading",
       "level": 2,
       "id": "providers",
-      "text": "Will your doctors and hospitals be covered?"
+      "text": "What happens if you need care away from home?"
     },
     {
       "type": "paragraph",
@@ -161,21 +161,21 @@
     },
     {
       "type": "paragraph",
-      "content": "An HMO generally requires network care and specialist referrals, with exceptions such as emergency care, urgent care and out-of-area dialysis. A PPO generally allows covered care outside the network at a potentially higher cost. Confirm the provider will see you under those terms. Ask the insurer about prior authorization for each planned service."
+      "content": "HMOs generally cover network care, with exceptions including emergencies, urgent care and out-of-area dialysis. Ask specifically about a planned return visit after an urgent episode. The rules for that appointment can differ from the initial visit."
     },
     {
       "type": "paragraph",
-      "content": "Call both the plan and the office. Give the contract and plan number, coverage year, doctor’s name and street address. Ask whether the practice is taking new patients. Keep a dated record and resolve conflicting answers before enrolling."
+      "content": "With a PPO, ask an out-of-state office whether it will treat you under your plan. Get the plan’s estimate of your share and find out which spending limit applies outside Florida."
     },
     {
       "type": "heading",
       "level": 2,
       "id": "costs",
-      "text": "A one-year cost example for Miami-Dade County"
+      "text": "Miami-Dade travel scenario — how much would flexibility cost?"
     },
     {
       "type": "paragraph",
-      "content": "Suppose your own estimates for covered medical visits and prescriptions total $900 under the HMO and $600 under the PPO. These hypothetical amounts include any applicable deductibles. Only the premiums below come from the CMS plan data."
+      "content": "Imagine you expect $1,800 in medical and prescription bills under Solis versus $950 under Florida Blue. These are sample expenses after counting the applicable deductible, independent of the actual premiums shown here."
     },
     {
       "type": "table",
@@ -189,58 +189,58 @@
         [
           "Solis Health Plans HMO",
           "$0.00",
-          "$900.00",
-          "$900.00"
+          "$1,800.00",
+          "$1,800.00"
         ],
         [
           "Florida Blue PPO",
           "$2,076.00",
-          "$600.00",
-          "$2,676.00"
+          "$950.00",
+          "$3,026.00"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "These subtotals exclude Part B premiums, noncovered care and travel. Replace both assumptions with costs from the Summary of Benefits and a personalized drug estimate. For a high-use year, check the hospital cost per day and the medical limit. Avoid adding the full limit to copays already counted toward it."
+      "content": "In this scenario the PPO saves $850 on care but adds $2,076 in premiums, leaving a $1,226 difference. Include any trips home for treatment when doing your own comparison. The illustration leaves out travel, uncovered services and Part B."
     },
     {
       "type": "heading",
       "level": 2,
       "id": "drugs",
-      "text": "Check prescriptions before choosing a plan"
+      "text": "Plan your refills before leaving Florida"
     },
     {
       "type": "paragraph",
-      "content": "Enter each medicine’s name, strength, quantity and refill frequency. Compare annual spending at your usual pharmacy and another preferred pharmacy. Check the formulary for prior authorization, step therapy or quantity limits. A zero deductible still leaves possible copays."
+      "content": "Check the plan’s pharmacy locator at both addresses. A chain may participate without offering preferred prices at every location. Ask about vacation overrides, mail delivery and the earliest refill date for each medication before arranging travel."
     },
     {
       "type": "paragraph",
-      "content": "All six examples include Part D. A separate drug plan generally cannot be paired with these HMOs or PPOs. If you are considering Original Medicare, compare [stand-alone Part D plans in Florida](/medicare-part-d/florida/) and review [Medicare Supplement coverage](/medicare-supplement-plans/florida/). Medigap cannot pay Medicare Advantage copays."
+      "content": "Considering a switch because you spend part of the year away? Price a separate drug policy and supplemental coverage before making a decision. These six plans already include Part D. You generally cannot add a separate drug plan to them. Compare [stand-alone Part D plans in Florida](/medicare-part-d/florida/) and review [Medicare Supplement coverage](/medicare-supplement-plans/florida/). Medigap cannot pay Medicare Advantage copays."
     },
     {
       "type": "heading",
       "level": 2,
       "id": "enroll",
-      "text": "When can you enroll or switch?"
+      "text": "Enrollment dates for a Florida plan"
     },
     {
       "type": "paragraph",
-      "content": "Federal rules generally require both Part A and Part B and residence in the service area. Fall enrollment runs October 15 through December 7 for January 1 coverage. If you already have Medicare Advantage, January 1 through March 31 generally allows one switch to another Advantage plan or a return to Original Medicare with the option to add Part D. An eligible move can open a separate window."
+      "content": "Federal rules generally require both Part A and Part B and residence in the service area. The October 15 through December 7 enrollment period for January 2027 has ended. If you already have Medicare Advantage, January 1 through March 31 generally allows one switch to another Advantage plan or a return to Original Medicare with the option to add Part D. An eligible move can open a separate window."
     },
     {
       "type": "paragraph",
-      "content": "Before leaving a plan, check [changing Medicare coverage in Florida](/medicare-by-state/florida/changing-medicare-coverage/). A Medicare election period alone does not guarantee a Medigap policy. Check any employer or retiree benefits before enrolling."
+      "content": "Keep any notice about a service area change and confirm your last day of coverage. Before leaving a plan, check [changing Medicare coverage in Florida](/medicare-by-state/florida/changing-medicare-coverage/). A Medicare election period alone does not guarantee a Medigap policy. Check any employer or retiree benefits before enrolling."
     },
     {
       "type": "heading",
       "level": 2,
       "id": "help",
-      "text": "Where to get help in Florida"
+      "text": "Florida residents who are planning a move"
     },
     {
       "type": "paragraph",
-      "content": "Medicare sets the national enrollment rules. Florida residents can call [SHINE](https://elderaffairs.org/contact-us/) at **1-800-963-5337** for free counseling. The county determines which local offers to investigate, and each contract specifies its own provider and pharmacy terms. Bring your plan numbers, medications and upcoming appointments."
+      "content": "Tell SHINE whether you are relocating permanently or making a seasonal trip. The dates and reason for a move matter when checking enrollment rights. Medicare sets the national enrollment rules. Florida residents can call [SHINE](https://elderaffairs.org/contact-us/) at **1-800-963-5337** for free counseling. The county determines which local offers to investigate, and each contract specifies its own provider and pharmacy terms. Bring your plan numbers, medications and upcoming appointments."
     },
     {
       "type": "paragraph",
@@ -254,7 +254,7 @@
     },
     {
       "type": "paragraph",
-      "content": "Reviewed December 14, 2026. Within each selected county we sorted eligible examples by contract, plan and segment ID. We paired the first HMO with the first PPO from a different parent company with a different premium. We excluded Special Needs Plans, sanctioned plans and plans flagged with an accepted enrollment cap. The examples cover only a subset of the market. CMS listings do not establish provider participation or individual drug prices."
+      "content": "Reviewed December 14, 2026. Within each selected county we sorted HMO and PPO listings with drug coverage by contract, plan and segment ID. We paired the first HMO with the first PPO from a different parent company with a different premium. We excluded Special Needs Plans, sanctioned plans and plans flagged with an accepted enrollment cap. The examples cover only a subset of the market. CMS listings do not establish provider participation or individual drug prices."
     },
     {
       "type": "list",
@@ -270,16 +270,16 @@
   ],
   "faqs": [
     {
-      "q": "How do I tell two Florida plans with similar names apart?",
-      "a": "Match the county, year, contract number, plan number and segment. Use those details when checking the provider directory and drug list."
+      "q": "Does Florida Blue have the same number in all three tables?",
+      "a": "Yes. H5434-002-0 appears in all three. You still need to confirm eligibility at your address and participation at each provider location."
     },
     {
-      "q": "What does the premium difference in Miami-Dade County mean?",
-      "a": "The two examples differ by $2,076.00 in annual plan premiums. Your medical and pharmacy expenses can change which option costs less overall."
+      "q": "Can a visitor to Orange County enroll using a winter rental?",
+      "a": "A temporary stay alone does not establish residence in a plan’s service area. Ask Medicare which permanent address applies to your situation."
     },
     {
-      "q": "Can I enroll in any plan shown here?",
-      "a": "You need to verify the service area, eligibility and enrollment window. Check current availability for your home address with Medicare or the plan."
+      "q": "Why compare pharmacies when both Marion deductibles match?",
+      "a": "A plan may exempt some tiers from the deductible or charge different amounts for the same prescription. Use your full medication list for the year."
     }
   ],
   "sources": [

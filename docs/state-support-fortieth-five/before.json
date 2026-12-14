@@ -1,0 +1,166 @@
+{
+  "limitExclusive": 40,
+  "pass": false,
+  "rows": [
+    {
+      "from": "california-advantage",
+      "to": "florida-advantage",
+      "matched": 689,
+      "total": 781,
+      "percent": 88.2202304737516,
+      "pass": false
+    },
+    {
+      "from": "florida-advantage",
+      "to": "california-advantage",
+      "matched": 691,
+      "total": 787,
+      "percent": 87.80177890724269,
+      "pass": false
+    },
+    {
+      "from": "california-advantage",
+      "to": "new-york-advantage",
+      "matched": 639,
+      "total": 781,
+      "percent": 81.81818181818181,
+      "pass": false
+    },
+    {
+      "from": "new-york-advantage",
+      "to": "california-advantage",
+      "matched": 644,
+      "total": 804,
+      "percent": 80.09950248756219,
+      "pass": false
+    },
+    {
+      "from": "california-advantage",
+      "to": "ohio-advantage",
+      "matched": 682,
+      "total": 781,
+      "percent": 87.32394366197182,
+      "pass": false
+    },
+    {
+      "from": "ohio-advantage",
+      "to": "california-advantage",
+      "matched": 697,
+      "total": 785,
+      "percent": 88.78980891719745,
+      "pass": false
+    },
+    {
+      "from": "california-advantage",
+      "to": "texas-advantage",
+      "matched": 688,
+      "total": 781,
+      "percent": 88.0921895006402,
+      "pass": false
+    },
+    {
+      "from": "texas-advantage",
+      "to": "california-advantage",
+      "matched": 703,
+      "total": 789,
+      "percent": 89.10012674271229,
+      "pass": false
+    },
+    {
+      "from": "florida-advantage",
+      "to": "new-york-advantage",
+      "matched": 638,
+      "total": 787,
+      "percent": 81.06734434561626,
+      "pass": false
+    },
+    {
+      "from": "new-york-advantage",
+      "to": "florida-advantage",
+      "matched": 641,
+      "total": 804,
+      "percent": 79.72636815920399,
+      "pass": false
+    },
+    {
+      "from": "florida-advantage",
+      "to": "ohio-advantage",
+      "matched": 681,
+      "total": 787,
+      "percent": 86.53113087674714,
+      "pass": false
+    },
+    {
+      "from": "ohio-advantage",
+      "to": "florida-advantage",
+      "matched": 694,
+      "total": 785,
+      "percent": 88.40764331210191,
+      "pass": false
+    },
+    {
+      "from": "florida-advantage",
+      "to": "texas-advantage",
+      "matched": 683,
+      "total": 787,
+      "percent": 86.78526048284625,
+      "pass": false
+    },
+    {
+      "from": "texas-advantage",
+      "to": "florida-advantage",
+      "matched": 696,
+      "total": 789,
+      "percent": 88.212927756654,
+      "pass": false
+    },
+    {
+      "from": "new-york-advantage",
+      "to": "ohio-advantage",
+      "matched": 634,
+      "total": 804,
+      "percent": 78.85572139303483,
+      "pass": false
+    },
+    {
+      "from": "ohio-advantage",
+      "to": "new-york-advantage",
+      "matched": 636,
+      "total": 785,
+      "percent": 81.01910828025478,
+      "pass": false
+    },
+    {
+      "from": "new-york-advantage",
+      "to": "texas-advantage",
+      "matched": 634,
+      "total": 804,
+      "percent": 78.85572139303483,
+      "pass": false
+    },
+    {
+      "from": "texas-advantage",
+      "to": "new-york-advantage",
+      "matched": 636,
+      "total": 789,
+      "percent": 80.6083650190114,
+      "pass": false
+    },
+    {
+      "from": "ohio-advantage",
+      "to": "texas-advantage",
+      "matched": 695,
+      "total": 785,
+      "percent": 88.53503184713375,
+      "pass": false
+    },
+    {
+      "from": "texas-advantage",
+      "to": "ohio-advantage",
+      "matched": 695,
+      "total": 789,
+      "percent": 88.08618504435995,
+      "pass": false
+    }
+  ]
+}

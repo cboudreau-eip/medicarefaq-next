@@ -8,17 +8,17 @@ The three Humana Gold Plus examples have zero plan premiums and three different 
 
 Check scheduled care and pharmacy costs alongside the monthly premium.
 
-## Start with your home county in Texas
+## Which Humana Gold Plus offer serves your Texas address?
 
-A useful shortlist starts with where you live and where you receive care. The comparisons below cover Harris, Smith, and Travis counties. Start with the county table that applies to you, then check your doctors and prescriptions.
+Write down the three digits after H0028. In these examples, 042 identifies the Harris plan, 041 the Smith plan and 037 the Travis plan. Getting those digits right matters when you search for an oncologist or check a prescription.
 
-Enter your permanent address in [Medicare Plan Finder](https://www.medicare.gov/plan-compare/) and choose 2027. If your ZIP code crosses county lines, select the county where you live. Save the full plan number before checking your doctors.
+Run your home address through [Medicare Plan Finder](https://www.medicare.gov/plan-compare/). A Houston referral for someone who lives near Tyler does not change the county used for the search. Save the participating providers for the options that appear at home.
 
-These examples come from the November 1, 2026 CMS file for 2027. They illustrate how to compare two carriers in each county. Confirm current enrollment availability for your address. The optional form below lets you request a comparison.
+All three Humana HMOs show $0 monthly premiums. The gap between the lowest and highest in-network medical limits is $1,400. The second carrier in each county provides a different way to evaluate that exposure. The tables use the November 1 CMS release for 2027. Check current availability before applying.
 
-## 2027 plans and carriers by county
+## Houston, Tyler and Austin area plan comparisons
 
-Each pair includes an HMO and a PPO with prescription coverage. The monthly amount combines the Part C and Part D plan premiums. You generally still owe the Part B premium. The medical limit applies to covered in-network Part A and B services. Premiums and Part D drug expenses are separate.
+The combined premium pays for the plan’s medical and drug coverage. You typically owe Part B separately. The medical limit below applies to covered in-network care under Parts A and B. Use the drug deductible only when estimating prescription costs under Part D.
 
 ## Harris County
 
@@ -27,7 +27,7 @@ Each pair includes an HMO and a PPO with prescription coverage. The monthly amou
 | Humana — Humana Gold Plus H0028-042 (HMO) | H0028-042-0 | $0.00 | $3,950.00 | $440.00 |
 | Aetna Medicare — Aetna Medicare Value Plus (PPO) | H3288-003-0 | $6.30 | $7,150.00 | $700.00 |
 
-In Harris, the PPO costs $75.60 more in premiums over 12 months. The HMO has a medical limit $3,200.00 lower. Check whether your drugs are subject to the deductible in each plan.
+In Harris County, Aetna’s premium adds $75.60 per year. That small amount could be outweighed by a single difference in outpatient cost sharing. Check the charges for care you already have scheduled, especially if you anticipate reaching Humana’s $3,950 medical limit.
 
 ## Smith County
 
@@ -36,7 +36,7 @@ In Harris, the PPO costs $75.60 more in premiums over 12 months. The HMO has a m
 | Humana — Humana Gold Plus H0028-041 (HMO) | H0028-041-0 | $0.00 | $4,250.00 | $700.00 |
 | UnitedHealthcare — AARP Medicare Advantage from UHC TX-0007 (PPO) | H1278-015-0 | $10.00 | $7,150.00 | $685.00 |
 
-In Smith, the PPO costs $120.00 more in premiums over 12 months. The HMO has a medical limit $2,900.00 lower. Check whether your drugs are subject to the deductible in each plan.
+The Smith County UnitedHealthcare PPO has a $685 drug deductible, just $15 below Humana’s. Its premiums add up to $120 a year. For patients traveling to Dallas, the larger financial question may be how each contract treats the receiving facility.
 
 ## Travis County
 
@@ -45,48 +45,48 @@ In Smith, the PPO costs $120.00 more in premiums over 12 months. The HMO has a m
 | Humana — Humana Gold Plus H0028-037 (HMO) | H0028-037-0 | $0.00 | $5,350.00 | $440.00 |
 | Aetna Medicare — Aetna Medicare Signature Extra (PPO) | H2293-026-0 | $25.00 | $7,150.00 | $700.00 |
 
-In Travis, the PPO costs $300.00 more in premiums over 12 months. The HMO has a medical limit $1,800.00 lower. Check whether your drugs are subject to the deductible in each plan.
+The Travis County Aetna plan costs $300 per year in premiums. Its $7,150 medical ceiling is $1,800 above the Humana figure. Look up the cost of outpatient imaging in Austin under each offer before using the ceiling as a measure of expected spending.
 
-## Will your doctors and hospitals be covered?
+## What to check before a long-distance treatment visit
 
 If you live in Smith County and travel from Tyler to Dallas for treatment, ask about the specialist, infusion center and lab separately. Check whether a drug is billed by the clinic under the medical benefit or filled at a pharmacy under Part D.
 
-An HMO generally requires network care and specialist referrals, with exceptions such as emergency care, urgent care and out-of-area dialysis. A PPO generally allows covered care outside the network at a potentially higher cost. Confirm the provider will see you under those terms. Ask the insurer about prior authorization for each planned service.
+Ask the clinic for the billing location and the name of the group providing treatment. If the doctor rotates among offices, verify the site you will actually visit. Check whether approval covers one appointment or an entire course of therapy.
 
-Call both the plan and the office. Give the contract and plan number, coverage year, doctor’s name and street address. Ask whether the practice is taking new patients. Keep a dated record and resolve conflicting answers before enrolling.
+For the HMO, confirm that your primary care doctor can arrange any required referral within the network. For the PPO, ask what an outside provider would charge you and whether the plan must authorize treatment first.
 
-## A one-year cost example for Harris County
+## Harris County example — when $6.30 a month matters
 
-Suppose your own estimates for covered medical visits and prescriptions total $900 under the HMO and $600 under the PPO. These hypothetical amounts include any applicable deductibles. Only the premiums below come from the CMS plan data.
+Take a Houston resident whose estimated visits and prescriptions total $1,250 with Humana or $980 with Aetna for the year. Assume these amounts include applicable deductibles. The medical and pharmacy figures are illustrative, while the premium calculation uses the Harris listings.
 
 | Example | 12 months of plan premiums | Assumed care and drugs | Illustrative subtotal |
 | --- | --- | --- | --- |
-| Humana HMO | $0.00 | $900.00 | $900.00 |
-| Aetna Medicare PPO | $75.60 | $600.00 | $675.60 |
+| Humana HMO | $0.00 | $1,250.00 | $1,250.00 |
+| Aetna Medicare PPO | $75.60 | $980.00 | $1,055.60 |
 
-These subtotals exclude Part B premiums, noncovered care and travel. Replace both assumptions with costs from the Summary of Benefits and a personalized drug estimate. For a high-use year, check the hospital cost per day and the medical limit. Avoid adding the full limit to copays already counted toward it.
+Aetna’s subtotal falls $194.40 below Humana’s in this example. If the two plans charged exactly the same for care and drugs, Humana would instead cost $75.60 less. Neither calculation includes Part B, uncovered services or trips to a distant clinic.
 
-## Check prescriptions before choosing a plan
+## Where will you receive your medication?
 
-Enter each medicine’s name, strength, quantity and refill frequency. Compare annual spending at your usual pharmacy and another preferred pharmacy. Check the formulary for prior authorization, step therapy or quantity limits. A zero deductible still leaves possible copays.
+A drug given at an infusion center may appear on a medical claim, while a prescription you pick up may fall under the plan’s pharmacy benefit. Ask the prescriber how the drug will be supplied. For a pharmacy fill, compare quantities, restrictions and annual costs at two convenient Texas locations.
 
-All six examples include Part D. A separate drug plan generally cannot be paired with these HMOs or PPOs. If you are considering Original Medicare, compare [stand-alone Part D plans in Texas](/medicare-part-d/texas/) and review [Medicare Supplement coverage](/medicare-supplement-plans/texas/). Medigap cannot pay Medicare Advantage copays.
+If you are comparing these plans with Original Medicare, build a separate budget for prescriptions and supplemental benefits. These six plans already include Part D. You generally cannot add a separate drug plan to them. Compare [stand-alone Part D plans in Texas](/medicare-part-d/texas/) and review [Medicare Supplement coverage](/medicare-supplement-plans/texas/). Medigap cannot pay Medicare Advantage copays.
 
-## When can you enroll or switch?
+## Choosing an effective date in Texas
 
-Federal rules generally require both Part A and Part B and residence in the service area. Fall enrollment runs October 15 through December 7 for January 1 coverage. If you already have Medicare Advantage, January 1 through March 31 generally allows one switch to another Advantage plan or a return to Original Medicare with the option to add Part D. An eligible move can open a separate window.
+Federal rules generally require both Part A and Part B and residence in the service area. The October 15 through December 7 enrollment period for January 2027 has ended. If you already have Medicare Advantage, January 1 through March 31 generally allows one switch to another Advantage plan or a return to Original Medicare with the option to add Part D. An eligible move can open a separate window.
 
-Before leaving a plan, check [changing Medicare coverage in Texas](/medicare-by-state/texas/changing-medicare-coverage/). A Medicare election period alone does not guarantee a Medigap policy. Check any employer or retiree benefits before enrolling.
+Confirm which plan will process your next infusion or refill. Before leaving a plan, check [changing Medicare coverage in Texas](/medicare-by-state/texas/changing-medicare-coverage/). A Medicare election period alone does not guarantee a Medigap policy. Check any employer or retiree benefits before enrolling.
 
-## Where to get help in Texas
+## Who can help you compare Texas plans?
 
-Medicare sets the national enrollment rules. Texas residents can call [Texas HICAP](https://hhs.texas.gov/Services/Health/Medicare) at **1-800-252-9240** for free counseling. The county determines which local offers to investigate, and each contract specifies its own provider and pharmacy terms. Bring your plan numbers, medications and upcoming appointments.
+Give your counselor the complete H0028 plan number and your treatment locations so the conversation starts with the right county. Medicare sets the national enrollment rules. Texas residents can call [Texas HICAP](https://hhs.texas.gov/Services/Health/Medicare) at **1-800-252-9240** for free counseling. The county determines which local offers to investigate, and each contract specifies its own provider and pharmacy terms. Bring your plan numbers, medications and upcoming appointments.
 
 See [help paying Medicare costs](/medicare-by-state/texas/help-paying-medicare-costs/) or [Medicare before age 65](/medicare-by-state/texas/medicare-under-65/) for eligibility questions. The [national Medicare Advantage guide](/medicare-part-c/medicare-advantage-plans/) explains how coverage works.
 
 ## Sources and selection method
 
-Reviewed December 14, 2026. Within each selected county we sorted eligible examples by contract, plan and segment ID. We paired the first HMO with the first PPO from a different parent company with a different premium. We excluded Special Needs Plans, sanctioned plans and plans flagged with an accepted enrollment cap. The examples cover only a subset of the market. CMS listings do not establish provider participation or individual drug prices.
+Reviewed December 14, 2026. Within each selected county we sorted HMO and PPO listings with drug coverage by contract, plan and segment ID. We paired the first HMO with the first PPO from a different parent company with a different premium. We excluded Special Needs Plans, sanctioned plans and plans flagged with an accepted enrollment cap. The examples cover only a subset of the market. CMS listings do not establish provider participation or individual drug prices.
 
 [CMS 2027 Landscape, November release](https://www.cms.gov/medicare/coverage/prescription-drug-coverage)
 [Medicare plan comparison](https://www.medicare.gov/plan-compare/)
@@ -94,14 +94,14 @@ Reviewed December 14, 2026. Within each selected county we sorted eligible examp
 [Medicare enrollment periods](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan)
 [Texas HICAP](https://hhs.texas.gov/Services/Health/Medicare)
 
-### How do I tell two Texas plans with similar names apart?
+### Is the Houston HMO the same as the Austin HMO?
 
-Match the county, year, contract number, plan number and segment. Use those details when checking the provider directory and drug list.
+The examples share a brand and plan name. The Harris and Travis plan numbers differ, and the Travis in-network medical limit is $1,400 higher.
 
-### What does the premium difference in Harris County mean?
+### Can I choose a Dallas plan because I get treatment there?
 
-The two examples differ by $75.60 in annual plan premiums. Your medical and pharmacy expenses can change which option costs less overall.
+Plan eligibility depends on your residence. If you live in Smith County, check which locally available plans cover your Dallas treatment team.
 
-### Can I enroll in any plan shown here?
+### Does the drug deductible apply to every medication given at a clinic?
 
-You need to verify the service area, eligibility and enrollment window. Check current availability for your home address with Medicare or the plan.
+First confirm how Medicare covers the medication. A drug billed under Part B follows medical cost-sharing rules instead of the Part D deductible.
