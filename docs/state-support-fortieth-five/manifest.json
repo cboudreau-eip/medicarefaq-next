@@ -1,0 +1,32 @@
+[
+  {
+    "key": "california-advantage",
+    "slug": "california",
+    "path": "/medicare-part-c/medicare-advantage-plans/california/",
+    "title": "How to Compare Medicare Advantage Plans in California by County"
+  },
+  {
+    "key": "florida-advantage",
+    "slug": "florida",
+    "path": "/medicare-part-c/medicare-advantage-plans/florida/",
+    "title": "How to Compare Medicare Advantage Plans in Florida by County"
+  },
+  {
+    "key": "new-york-advantage",
+    "slug": "new-york",
+    "path": "/medicare-part-c/medicare-advantage-plans/new-york/",
+    "title": "How to Compare Medicare Advantage Plans in New York by County"
+  },
+  {
+    "key": "ohio-advantage",
+    "slug": "ohio",
+    "path": "/medicare-part-c/medicare-advantage-plans/ohio/",
+    "title": "How to Compare Medicare Advantage Plans in Ohio by County"
+  },
+  {
+    "key": "texas-advantage",
+    "slug": "texas",
+    "path": "/medicare-part-c/medicare-advantage-plans/texas/",
+    "title": "How to Compare Medicare Advantage Plans in Texas by County"
+  }
+]

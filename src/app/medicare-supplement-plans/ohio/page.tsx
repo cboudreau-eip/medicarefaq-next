@@ -65,6 +65,7 @@ export default function Page() {
     <p className="container my-6">Need assistance with premiums or medical bills? Read <a className="text-[#0066cc] underline" href="/medicare-by-state/ohio/help-paying-medicare-costs/">help paying Medicare costs in Ohio</a> for state programs and application steps.</p>
     <p className="container my-6">Starting Medicare before 65? Read our <a className="text-[#0066cc] underline" href="/medicare-by-state/ohio/medicare-under-65/">Ohio Medicare under 65 guide</a> for disability enrollment and coverage comparisons.</p>
     <p className="container my-6">Considering a replacement policy? Read our <a className="text-[#0066cc] underline" href="/medicare-by-state/ohio/changing-medicare-coverage/">Ohio Medicare coverage switching guide</a> before changing coverage.</p>
+    <p className="container my-6">Considering another coverage option? <a className="text-[#0066cc] underline" href="/medicare-part-c/medicare-advantage-plans/ohio/">Compare Ohio Medicare Advantage plans by county</a>.</p>
     <StateHubBacklink slug="ohio" name="Ohio" />
     </SiteLayout>
   );

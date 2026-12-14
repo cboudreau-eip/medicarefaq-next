@@ -65,6 +65,7 @@ export default function Page() {
     <p className="container my-6">Need assistance with premiums or medical bills? Read <a className="text-[#0066cc] underline" href="/medicare-by-state/florida/help-paying-medicare-costs/">help paying Medicare costs in Florida</a> for state programs and application steps.</p>
     <p className="container my-6">Starting Medicare before 65? Read our <a className="text-[#0066cc] underline" href="/medicare-by-state/florida/medicare-under-65/">Florida Medicare under 65 guide</a> for disability enrollment and coverage comparisons.</p>
     <p className="container my-6">Considering a replacement policy? Read our <a className="text-[#0066cc] underline" href="/medicare-by-state/florida/changing-medicare-coverage/">Florida Medicare coverage switching guide</a> before changing coverage.</p>
+    <p className="container my-6">Considering another coverage option? <a className="text-[#0066cc] underline" href="/medicare-part-c/medicare-advantage-plans/florida/">Compare Florida Medicare Advantage plans by county</a>.</p>
     <StateHubBacklink slug="florida" name="Florida" />
     </SiteLayout>
   );

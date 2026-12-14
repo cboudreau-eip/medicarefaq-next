@@ -1,0 +1,68 @@
+{
+  "Marion": [
+    [
+      "H1019_138_0",
+      "CarePlus Health Plans, Inc.",
+      "CareFree Platinum Giveback (HMO)",
+      "HMO",
+      "$0.00",
+      "$3,300.00",
+      "$700.00",
+      "Humana Inc."
+    ],
+    [
+      "H5434_002_0",
+      "Florida Blue",
+      "BlueMedicare Select (PPO)",
+      "PPO",
+      "$173.00",
+      "$7,500.00",
+      "$700.00",
+      "Guidewell Mutual Holding Corporation"
+    ]
+  ],
+  "Miami-Dade": [
+    [
+      "H0982_022_0",
+      "Solis Health Plans",
+      "Solis Healthy Living Plan (HMO)",
+      "HMO",
+      "$0.00",
+      "$2,500.00",
+      "$0.00",
+      "Athena Healthcare Holdings, LLC"
+    ],
+    [
+      "H5434_002_0",
+      "Florida Blue",
+      "BlueMedicare Select (PPO)",
+      "PPO",
+      "$173.00",
+      "$7,500.00",
+      "$700.00",
+      "Guidewell Mutual Holding Corporation"
+    ]
+  ],
+  "Orange": [
+    [
+      "H0982_024_0",
+      "Solis Health Plans",
+      "Solis Healthy Living Plan (HMO)",
+      "HMO",
+      "$0.00",
+      "$2,900.00",
+      "$597.00",
+      "Athena Healthcare Holdings, LLC"
+    ],
+    [
+      "H5434_002_0",
+      "Florida Blue",
+      "BlueMedicare Select (PPO)",
+      "PPO",
+      "$173.00",
+      "$7,500.00",
+      "$700.00",
+      "Guidewell Mutual Holding Corporation"
+    ]
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "Fresno": [
+    [
+      "H0524_038_0",
+      "Kaiser Permanente",
+      "Kaiser Permanente Senior Advantage Enhanced Fresno (HMO)",
+      "HMO",
+      "$95.00",
+      "$2,900.00",
+      "$0.00",
+      "Kaiser Foundation Health Plan, Inc."
+    ],
+    [
+      "H8832_001_0",
+      "Alignment Health Plan",
+      "Alignment Health Advantage 001 (PPO)",
+      "PPO",
+      "$70.00",
+      "$4,451.00",
+      "$0.00",
+      "Alignment Healthcare USA, LLC"
+    ]
+  ],
+  "Los Angeles": [
+    [
+      "H0504_015_0",
+      "Blue Shield of California",
+      "Blue Shield 65 Plus (HMO)",
+      "HMO",
+      "$0.00",
+      "$1,300.00",
+      "$390.00",
+      "California Physicians' Service"
+    ],
+    [
+      "H5525_074_0",
+      "Humana",
+      "HumanaChoice H5525-074 (PPO)",
+      "PPO",
+      "$49.00",
+      "$3,650.00",
+      "$700.00",
+      "Humana Inc."
+    ]
+  ],
+  "San Diego": [
+    [
+      "H0504_028_0",
+      "Blue Shield of California",
+      "Blue Shield 65 Plus (HMO)",
+      "HMO",
+      "$0.00",
+      "$1,800.00",
+      "$300.00",
+      "California Physicians' Service"
+    ],
+    [
+      "H8832_004_0",
+      "Alignment Health Plan",
+      "Alignment Health Balance Plus 004 (PPO)",
+      "PPO",
+      "$7.30",
+      "$9,850.00",
+      "$700.00",
+      "Alignment Healthcare USA, LLC"
+    ]
+  ]
+}

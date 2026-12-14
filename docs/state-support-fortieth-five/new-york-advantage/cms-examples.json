@@ -1,0 +1,68 @@
+{
+  "Albany": [
+    [
+      "H3312_108_0",
+      "Aetna Medicare",
+      "Aetna Medicare Signature (HMO)",
+      "HMO",
+      "$109.00",
+      "$9,850.00",
+      "$700.00",
+      "CVS Health Corporation"
+    ],
+    [
+      "H2775_106_0",
+      "Wellcare",
+      "Wellcare Simple Open (PPO)",
+      "PPO",
+      "$0.00",
+      "$9,850.00",
+      "$700.00",
+      "Centene Corporation"
+    ]
+  ],
+  "Erie": [
+    [
+      "H3351_017_0",
+      "Excellus Health Plan, Inc",
+      "Univera SeniorChoice Basic (HMO)",
+      "HMO",
+      "$0.00",
+      "$9,850.00",
+      "$700.00",
+      "Lifetime Healthcare, Inc."
+    ],
+    [
+      "H3344_013_0",
+      "Independent Health",
+      "Independent Health's Medicare Passport Connect (PPO)",
+      "PPO",
+      "$81.00",
+      "$9,850.00",
+      "$700.00",
+      "Independent Health Association, Inc."
+    ]
+  ],
+  "Kings": [
+    [
+      "H0423_004_0",
+      "MetroPlus Health Plan",
+      "MetroPlus Platinum Plan (HMO)",
+      "HMO",
+      "$0.00",
+      "$9,850.00",
+      "$700.00",
+      "New York City Health and Hospitals Corporation"
+    ],
+    [
+      "H5521_661_0",
+      "Aetna Medicare",
+      "Aetna Medicare Enhanced (PPO)",
+      "PPO",
+      "$79.00",
+      "$9,850.00",
+      "$700.00",
+      "CVS Health Corporation"
+    ]
+  ]
+}

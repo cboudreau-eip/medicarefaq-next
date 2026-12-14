@@ -65,6 +65,7 @@ export default function Page() {
     <p className="container my-6">Medigap does not include prescription drug coverage. Compare <a className="text-[#0066cc] underline" href="/medicare-part-d/california/">California Part D plans and carriers</a> separately using your prescriptions and pharmacies.</p>
     <p className="container my-6">Starting Medicare before 65? Read our <a className="text-[#0066cc] underline" href="/medicare-by-state/california/medicare-under-65/">California Medicare under 65 guide</a> for disability enrollment and coverage comparisons.</p>
     <p className="container my-6">Considering a replacement policy? Read our <a className="text-[#0066cc] underline" href="/medicare-by-state/california/changing-medicare-coverage/">California Medicare coverage switching guide</a> before changing coverage.</p>
+    <p className="container my-6">Considering another coverage option? <a className="text-[#0066cc] underline" href="/medicare-part-c/medicare-advantage-plans/california/">Compare California Medicare Advantage plans by county</a>.</p>
     <StateHubBacklink slug="california" name="California" />
     </SiteLayout>
   );

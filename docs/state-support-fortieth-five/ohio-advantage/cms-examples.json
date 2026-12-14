@@ -1,0 +1,68 @@
+{
+  "Cuyahoga": [
+    [
+      "H0672_006_0",
+      "HealthSpring",
+      "HealthSpring Preferred (HMO)",
+      "HMO",
+      "$0.00",
+      "$6,750.00",
+      "$400.00",
+      "Health Care Service Corporation"
+    ],
+    [
+      "H4036_017_0",
+      "Anthem Blue Cross and Blue Shield",
+      "Anthem Medicare Advantage 4 (PPO)",
+      "PPO",
+      "$65.00",
+      "$7,150.00",
+      "$495.00",
+      "Elevance Health, Inc."
+    ]
+  ],
+  "Franklin": [
+    [
+      "H2697_007_0",
+      "Devoted Health",
+      "DEVOTED CORE 007 OH (HMO)",
+      "HMO",
+      "$0.00",
+      "$5,500.00",
+      "$650.00",
+      "Devoted Health, Inc."
+    ],
+    [
+      "H4036_025_0",
+      "Anthem Blue Cross and Blue Shield",
+      "Anthem Medicare Advantage 3 (PPO)",
+      "PPO",
+      "$59.00",
+      "$7,150.00",
+      "$495.00",
+      "Elevance Health, Inc."
+    ]
+  ],
+  "Lucas": [
+    [
+      "H2697_001_0",
+      "Devoted Health",
+      "DEVOTED CORE 001 OH (HMO)",
+      "HMO",
+      "$0.00",
+      "$4,900.00",
+      "$650.00",
+      "Devoted Health, Inc."
+    ],
+    [
+      "H4036_025_0",
+      "Anthem Blue Cross and Blue Shield",
+      "Anthem Medicare Advantage 3 (PPO)",
+      "PPO",
+      "$59.00",
+      "$7,150.00",
+      "$495.00",
+      "Elevance Health, Inc."
+    ]
+  ]
+}
