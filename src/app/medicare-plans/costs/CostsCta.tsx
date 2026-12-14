@@ -6,30 +6,30 @@ import { trackPhoneClick } from "@/lib/analytics";
 
 export default function CostsCta() {
   return (
-    <div className="bg-gradient-to-br from-green-700 to-green-900 rounded-2xl p-8 md:p-10 text-white text-center">
-      <h2 className="text-2xl md:text-3xl font-bold mb-3" style={{ fontFamily: "'Merriweather', serif" }}>
+    <div className="rounded-xl border-l-4 border-[#0D9488] bg-[#1B2A4A] p-6 sm:p-8 shadow-sm">
+      <h2 className="text-2xl font-bold text-white mb-3">
         Get a Personalized Cost Estimate
       </h2>
-      <p className="text-green-100 mb-6 max-w-xl mx-auto">
+      <p className="text-white/90 leading-relaxed mb-5">
         Your actual Medicare costs depend on your location, health, medications, and income. Our licensed agents can give you a personalized cost breakdown at no charge.
       </p>
-      <div className="flex flex-wrap justify-center gap-4">
-        <a
-          href="tel:+18883358996"
-          data-invoca-phone-number="18883358996"
-          onClick={() => trackPhoneClick({ phone_number: "(888) 335-8996", page_section: "costs" })}
-          className="invoca-phone inline-flex items-center gap-2 bg-white text-green-700 font-semibold px-6 py-3 rounded-lg hover:bg-green-50 transition-colors"
-        >
-          <Phone className="w-4 h-4" aria-hidden="true" /> Call (888) 335-8996
-        </a>
+      <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
         <ZipFormModal
           coverageType="ms"
           triggerLabel="Compare All Plans"
-          triggerClassName="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 text-white font-semibold px-6 py-3 rounded-lg transition-colors border border-white/30"
+          triggerClassName="w-full sm:w-auto rounded-lg bg-[#F97316] hover:bg-[#EA580C] px-6 py-3 font-bold text-white transition-colors"
           pageSection="costs"
           triggerId="compare-all-plans-costs"
           ctaName="compare_all_plans_footer"
         />
+        <a
+          href="tel:+18883358996"
+          data-invoca-phone-number="18883358996"
+          onClick={() => trackPhoneClick({ phone_number: "(888) 335-8996", page_section: "costs" })}
+          className="invoca-phone inline-flex items-center justify-center gap-2 rounded-lg border border-white/40 px-4 py-2.5 font-semibold text-white hover:bg-white/10 transition-colors"
+        >
+          <Phone className="w-4 h-4" aria-hidden="true" /> Call (888) 335-8996
+        </a>
       </div>
     </div>
   );
