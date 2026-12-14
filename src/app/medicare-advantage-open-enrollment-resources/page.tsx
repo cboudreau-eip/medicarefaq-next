@@ -22,11 +22,11 @@ const guides = [
 ];
 
 const worksheets = [
-  { number: "01", icon: ClipboardCheck, title: "Plan Review Checklist", description: "A clear order for reviewing your coverage and keeping track of next steps.", items: ["Confirm your enrollment window", "Gather plan documents and coverage questions", "Record what you still need to verify"] },
-  { number: "02", icon: Scale, title: "Plan Comparison Worksheet", description: "Put your current plan and two alternatives side by side.", items: ["Compare premiums and expected costs", "Record provider and prescription checks", "Keep unresolved questions visible"] },
-  { number: "03", icon: HeartPulse, title: "Provider Verification Sheet", description: "Keep a record of what your doctor’s office and the plan tell you.", items: ["Identify the exact plan and location", "Record who you contacted and when", "Track conflicting answers and follow-up"] },
-  { number: "04", icon: Pill, title: "Prescription Cost Workbook", description: "Organize medication details and compare pharmacy assumptions consistently.", items: ["List medication, strength, and supply", "Note coverage rules and pharmacy status", "Separate drug costs from plan premiums"] },
-];
+  { resource: "checklist", number: "01", icon: ClipboardCheck, title: "Plan Review Checklist", description: "A clear order for reviewing your coverage and keeping track of next steps.", items: ["Confirm your enrollment window", "Gather plan documents and coverage questions", "Record what you still need to verify"] },
+  { resource: "comparison", number: "02", icon: Scale, title: "Plan Comparison Worksheet", description: "Put your current plan and two alternatives side by side.", items: ["Compare premiums and expected costs", "Record provider and prescription checks", "Keep unresolved questions visible"] },
+  { resource: "provider", number: "03", icon: HeartPulse, title: "Provider Verification Sheet", description: "Keep a record of what your doctor’s office and the plan tell you.", items: ["Identify the exact plan and location", "Record who you contacted and when", "Track conflicting answers and follow-up"] },
+  { resource: "prescription", number: "04", icon: Pill, title: "Prescription Cost Workbook", description: "Organize medication details and compare pharmacy assumptions consistently.", items: ["List medication, strength, and supply", "Note coverage rules and pharmacy status", "Separate drug costs from plan premiums"] },
+] as const;
 
 export default function OepResourcesPage() {
   // Review-only route: explicit release work is required before production use.
@@ -101,7 +101,20 @@ export default function OepResourcesPage() {
           <div className={styles.kitHeading}><div><p className={styles.kicker}>ONE REVIEW. FOUR USEFUL WORKSHEETS.</p><h2 id="kit-heading">Your OEP Plan Review Kit</h2><p className={styles.lead}>A place for your comparisons, confirmations, and questions—so you can see what still needs an answer.</p></div><span className={styles.status}>Ready for review · Publication pending</span></div>
           <EmailKitPreview />
           <h3 className={styles.individualHeading}>Need just one worksheet?</h3>
-          <div className={styles.worksheetGrid}>{worksheets.map(({ number, icon: Icon, title, description, items }) => <article className={styles.worksheet} key={number}><div className={styles.sheetTop}><span>{number}</span><Icon size={23} aria-hidden="true" /></div><h3>{title}</h3><p>{description}</p><details><summary>{"What this worksheet includes"}</summary><ul>{items.map(item => <li key={item}><Check size={16} aria-hidden="true" /><span>{item}</span></li>)}</ul></details>{number === "01" && <WorksheetPreview resource="checklist" />}{number === "02" && <WorksheetPreview resource="comparison" />}{number === "03" && <WorksheetPreview resource="provider" />}{number === "04" && <div className={styles.downloadLinks}><a href="/medicarefaq-ma-oep-prescription-workbook.pdf" target="_blank" rel="noopener noreferrer">Open prescription workbook PDF <span>(new tab)</span></a><a href="/medicarefaq-ma-oep-prescription-workbook.pdf?download=1" download>Download prescription workbook</a><small>3 pages · PDF · 7.5 KB · Review draft</small></div>}</article>)}</div>
+          <div className={styles.worksheetGrid}>
+            {worksheets.map(({ resource, number, icon: Icon, title, description, items }) => (
+              <article className={styles.worksheet} key={resource}>
+                <div className={styles.sheetTop}><span>{number}</span><Icon size={23} aria-hidden="true" /></div>
+                <h3>{title}</h3>
+                <p>{description}</p>
+                <details>
+                  <summary>What this worksheet includes</summary>
+                  <ul>{items.map(item => <li key={item}><Check size={16} aria-hidden="true" /><span>{item}</span></li>)}</ul>
+                </details>
+                <WorksheetPreview resource={resource} />
+              </article>
+            ))}
+          </div>
         <details className={styles.checklistHelp}>
             <summary>How to use the checklist + a fictional example</summary>
             <p>Ready to act on your comparison? Follow the <Link href="/blog/how-to-switch-medicare-advantage-plans/">before, during, and after switching guide</Link>, including its after-switch confirmation checklist.</p>
@@ -130,7 +143,7 @@ export default function OepResourcesPage() {
           <ol><li>Repeat page two for each medicine and pharmacy comparison. Use the same supply for each option. Record exact plan identifiers, year, pharmacy location and type, preferred or standard network status, coverage, tier, price source, and date.</li><li>Check prior authorization, step therapy, and quantity limits separately using Yes, No, or Unknown. Unknown is different from not covered. Ask the plan or prescriber about restrictions and record unresolved questions.</li><li>Use estimated totals for all medicines over the same comparison period. Costs can vary during the year; do not multiply a single fill price by twelve without verifying the assumptions. Record whether premiums and deductibles are already included.</li><li>Transfer the covered-drug subtotal without premiums to the Plan Comparison Worksheet once. Record noncovered expenses separately. Keep premiums in the premium fields, and do not add an included deductible again. If the subtotal cannot be separated, mark it unresolved.</li></ol>
           <p><strong>Fictional example:</strong> Medication X is an invented 10 mg tablet taken once daily, with 30 tablets per fill. Only for this simplified example, assume twelve fills at a fixed $30, $20, or $50 under plans A, B, or C with no additional drug charges. The drug subtotals are $360, $240, and $600. These are not real prices or a model for costs that change during the year.</p>
           <p>In the fictional scenario, option B’s pharmacy status is verified, but its hospital access remains unresolved. Its $35 monthly plan premium belongs in the comparison worksheet’s premium fields, not the $240 drug subtotal. A and C premiums are $20 and $0; the same separation applies.</p>
-          <p>Keep completed medication lists private; no upload or email signup is needed. Official guidance: <a href="https://www.medicare.gov/health-drug-plans/part-d/basics/costs">Medicare drug costs</a> and <a href="https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/plan-rules">drug plan coverage rules</a>.</p>
+          <p>Keep your medication list private. Enter medication details only in your own copy of the workbook. Official guidance: <a href="https://www.medicare.gov/health-drug-plans/part-d/basics/costs">Medicare drug costs</a> and <a href="https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/plan-rules">drug plan coverage rules</a>.</p>
         </details></section>
 
         <section className={styles.optionsSection} aria-labelledby="options-heading"><div className={styles.container}>

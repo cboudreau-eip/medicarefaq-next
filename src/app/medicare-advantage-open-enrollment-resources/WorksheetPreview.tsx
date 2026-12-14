@@ -31,6 +31,20 @@ const providerScenarios = {
   "I’ve received conflicting answers": "Write down both answers. Ask your plan for written confirmation or a reference number and mark the question unresolved until you hear back.",
 };
 
+const prescriptionTips = {
+  "Cost per refill": "Write down the price, quantity and days supplied for each refill. Compare the same supply across plans.",
+  "Total yearly costs": "Ask for a full-year estimate for all your prescriptions. Check whether it includes the deductible and premiums before adding them separately.",
+  "Pharmacy prices": "Use page two to compare the same prescription at two pharmacies. Note the price, pharmacy location and date of each estimate.",
+  "Drug coverage and restrictions": "Check the exact medication and strength on the plan’s drug list. Ask about prior authorization, step therapy and quantity limits.",
+};
+
+const pharmacyOptions = {
+  "My current pharmacy": "Ask the plan whether your exact pharmacy location is in its network and whether it offers preferred pricing.",
+  "Other local pharmacies": "Choose two nearby pharmacies and ask your plan for a price at each location.",
+  "Mail order": "Ask about mail-order availability, shipping costs and the number of days each shipment covers.",
+  "Local and mail order": "Compare a local pharmacy and mail order over the same number of days, including any shipping costs.",
+};
+
 const resources = {
   checklist: {
     id: "plan-review-checklist",
@@ -38,6 +52,7 @@ const resources = {
     action: "Start My Plan Review",
     question: "What would you like to review?",
     title: "Checklist",
+    intro: "here’s where to start your plan review.",
     tips: reviewTips,
   },
   comparison: {
@@ -46,6 +61,7 @@ const resources = {
     action: "Start My Plan Comparison",
     question: "What would you like to compare?",
     title: "Worksheet",
+    intro: "put your current coverage in column A and up to two alternatives in columns B and C.",
     tips: comparisonTips,
   },
   provider: {
@@ -54,15 +70,29 @@ const resources = {
     action: "Start My Provider Check",
     question: "What would you like to verify?",
     title: "Provider Sheet",
+    intro: "use one sheet for each provider and location you want to check.",
+    followUp: { question: "Why are you checking your providers?", options: providerScenarios },
     tips: providerTips,
+  },
+  prescription: {
+    id: "prescription-workbook",
+    label: "OEP PRESCRIPTION COSTS",
+    action: "Start My Prescription Review",
+    question: "What affects your prescription costs?",
+    title: "Workbook",
+    intro: "start with your medication list on page one of your workbook. Keep the completed workbook private.",
+    followUp: { question: "Which pharmacy option interests you?", options: pharmacyOptions },
+    tips: prescriptionTips,
   },
 };
 
 export default function WorksheetPreview({ resource }: { resource: keyof typeof resources }) {
-  const { id, label, action, question, title, tips } = resources[resource];
+  const config = resources[resource];
+  const { id, label, action, question, title, tips, intro } = config;
+  const followUp = "followUp" in config ? config.followUp : null;
   const isComparison = resource === "comparison";
   const isProvider = resource === "provider";
-  const [providerTip, setProviderTip] = useState("");
+  const [followUpTip, setFollowUpTip] = useState("");
   const noun = title.toLowerCase();
   const [satisfaction, setSatisfaction] = useState("");
   const dialog = useRef<HTMLDialogElement>(null);
@@ -85,7 +115,7 @@ export default function WorksheetPreview({ resource }: { resource: keyof typeof 
     setStep(1);
     setTopics([]);
     setSatisfaction("");
-    setProviderTip("");
+    setFollowUpTip("");
     setName("");
     setCallback(false);
     setRequested(false);
@@ -124,10 +154,10 @@ export default function WorksheetPreview({ resource }: { resource: keyof typeof 
                 <option value="unsure">Not sure yet</option>
               </select>
             </label>}
-            {isProvider && <label>Why are you checking your providers?
-              <select required value={providerTip} onChange={e => setProviderTip(e.target.value)}>
+            {followUp && <label>{followUp.question}
+              <select required value={followUpTip} onChange={e => setFollowUpTip(e.target.value)}>
                 <option value="" disabled>Choose an answer</option>
-                {Object.entries(providerScenarios).map(([reason, tip]) =>
+                {Object.entries(followUp.options).map(([reason, tip]) =>
                   <option key={reason} value={tip}>{reason}</option>)}
               </select>
             </label>}
@@ -154,12 +184,8 @@ export default function WorksheetPreview({ resource }: { resource: keyof typeof 
         {step === 3 && <>
           <div className={s.email}>
             <strong><Mail size={18} aria-hidden /> Sample email</strong>
-            <p>Hi {name.trim()}, {isProvider
-              ? "use one sheet for each provider and location you want to check."
-              : isComparison
-              ? "put your current coverage in column A and up to two alternatives in columns B and C."
-              : "here’s where to start your plan review."}</p>
-            {isProvider && <p>{providerTip}</p>}
+            <p>Hi {name.trim()}, {intro}</p>
+            {followUp && <p>{followUpTip}</p>}
             {isComparison && <p>{satisfaction === "happy"
               ? "Start with what works well today. Check whether each alternative keeps those features."
               : satisfaction === "unsure"
