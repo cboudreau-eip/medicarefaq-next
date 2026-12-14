@@ -126,7 +126,6 @@ export default function WorksheetPreview({ resource }: { resource: keyof typeof 
   }
 
   function reset() {
-    dialog.current?.querySelectorAll("form").forEach(form => form.reset());
     setCoverage("");
     setStep(1);
     setTopics([]);
@@ -177,7 +176,7 @@ export default function WorksheetPreview({ resource }: { resource: keyof typeof 
             <fieldset>
               <legend>{isKit ? "Select your priorities. You’ll get all four worksheets." : (isProvider ? "Which providers?" : "What matters most?") + " Select all that apply."}</legend>
               {Object.keys(tips).map((topic, index) => <label className={s.choice} key={topic}>
-                <input type="checkbox" name="topic" value={topic} required={!topics.length && index === 0}
+                <input type="checkbox" name="topic" value={topic} checked={topics.includes(topic)} required={!topics.length && index === 0}
                   onChange={e => setTopics(e.target.checked ? [...topics, topic] : topics.filter(t => t !== topic))} />{topic}
               </label>)}
             </fieldset>
