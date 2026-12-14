@@ -1,0 +1,259 @@
+{
+  "checked": "2026-12-14T18:34:06.719Z",
+  "base": "http://localhost:3040",
+  "ok": true,
+  "results": [
+    {
+      "key": "california-advantage",
+      "url": "http://localhost:3040/medicare-part-c/medicare-advantage-plans/california/",
+      "words": 1205,
+      "ctaFraction": 0.169,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "florida-advantage",
+      "url": "http://localhost:3040/medicare-part-c/medicare-advantage-plans/florida/",
+      "words": 1193,
+      "ctaFraction": 0.166,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "new-york-advantage",
+      "url": "http://localhost:3040/medicare-part-c/medicare-advantage-plans/new-york/",
+      "words": 1224,
+      "ctaFraction": 0.165,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "ohio-advantage",
+      "url": "http://localhost:3040/medicare-part-c/medicare-advantage-plans/ohio/",
+      "words": 1205,
+      "ctaFraction": 0.16,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "texas-advantage",
+      "url": "http://localhost:3040/medicare-part-c/medicare-advantage-plans/texas/",
+      "words": 1193,
+      "ctaFraction": 0.162,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/medicare-part-d/california/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/california/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/california/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/california/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/california/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-c/medicare-advantage-plans/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/california/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/florida/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/florida/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/florida/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/florida/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/florida/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/florida/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/new-york/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/new-york/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-york/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-york/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-york/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-york/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/ohio/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/ohio/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/ohio/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/ohio/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/ohio/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/ohio/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/texas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/texas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/texas/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/texas/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/texas/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/texas/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}
