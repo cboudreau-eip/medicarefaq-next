@@ -4,42 +4,42 @@
   "name": "Georgia",
   "title": "Medicare Part D Plans in Georgia: Compare 2027 Coverage",
   "seoTitle": "Medicare Part D Plans in Georgia: Compare 2027 Coverage",
-  "description": "Compare 2027 Georgia Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
-  "checked": "December 7, 2026",
+  "description": "Compare nine Georgia Part D plans for 2027 and price the first prescription near your specialist alongside later refills closer to home.",
+  "checked": "December 14, 2026",
   "date": "2026-12-07",
   "ship": "Georgia SHIP",
   "phone": "1-866-552-4464",
   "shipUrl": "https://aging.georgia.gov/georgia-ship",
   "path": "/medicare-part-d/georgia/",
   "keyTakeaways": [
-    "Compare the exact plan and medication list, not the carrier name or premium alone.",
-    "Stand-alone Part D plans serve Georgia statewide; pharmacy access and costs still vary.",
-    "The examples use 2027 coverage and were checked December 7, 2026."
+    "A specialist visit can leave you with two different pharmacy decisions.",
+    "Three Georgia plan premiums fall below $8 per month.",
+    "Check how to arrange the next fill before you leave the office."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Part D fits your Georgia Medicare coverage",
+      "text": "Start with the prescription you need after an appointment",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "With Original Medicare, you can add a stand-alone prescription drug plan, including when you have a Medigap policy. Most Medicare Advantage plans include Part D. Do not add a separate drug plan to an HMO or PPO without checking the consequences: it can disenroll you from that Medicare Advantage coverage. [Medicare explains the two drug-coverage routes](https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage)."
+      "content": "Imagine leaving an Atlanta specialist’s office with a new prescription and driving home to Albany. You may need the first dose near the office and the next eleven fills near home. Compare those two transactions separately before deciding which Georgia drug plan fits."
     },
     {
       "type": "paragraph",
-      "content": "This guide compares **stand-alone 2027 Georgia PDPs**, not county Medicare Advantage drug plans. Return to the [Georgia Medicare hub](/medicare-by-state/georgia/) for the overall choice or the [Georgia Medigap guide](/medicare-supplement-plans/georgia/) for supplemental medical coverage."
+      "content": "The plans below provide stand-alone pharmacy coverage for people using Original Medicare, with or without supplemental insurance. If the specialist is in your Medicare Advantage network, first ask that plan about its own drug benefit. A separate enrollment can remove you from an Advantage HMO or PPO. Use [Medicare Plan Finder](https://www.medicare.gov/plan-compare/) for a personalized 2027 estimate."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare 2027 Georgia plans and carriers",
+      "text": "What the Georgia carrier names tell you",
       "id": "plan-comparison"
     },
     {
       "type": "paragraph",
-      "content": "The [CMS November 2026 landscape for 2027](https://www.cms.gov/medicare/coverage/prescription-drug-coverage) lists **9 stand-alone PDPs in Georgia**. The table includes all of those non-employer PDP entries, in CMS file order, rather than a ranking. Monthly figures are total Part D premiums before Extra Help, income-related surcharges or late penalties. These are 2027 figures, checked December 7, 2026; confirm current availability and your final costs in Medicare Plan Finder."
+      "content": "The [November CMS file](https://www.cms.gov/medicare/coverage/prescription-drug-coverage) lists 9 individual stand-alone prescription drug plans (PDPs) for Georgia. These monthly premiums exclude personal adjustments for Extra Help, income or late enrollment. Employer-only plans are excluded."
     },
     {
       "type": "table",
@@ -108,75 +108,74 @@
     },
     {
       "type": "paragraph",
-      "content": "Deductibles do not necessarily apply to every drug tier. The [2027 Humana Value Rx Georgia summary](https://assets.humana.com/is/content/humana/S5884189000SB27pdf) identifies **$0 deductible for tiers 1–2 and $687 for tiers 3–5**. For each other plan, check its own Summary of Benefits and formulary before applying the listed annual deductible to your medicines. A lower deductible alone does not establish a lower annual cost."
+      "content": "Three Georgia choices cost less than $8 a month in the federal file. The other six start at $55.70. That price gap makes the list of covered drugs a useful first filter. Ask whether your new medicine is covered in the exact strength and form the doctor ordered."
     },
     {
       "type": "paragraph",
-      "content": "Georgia has nine stand-alone options in this snapshot. The Humana Value Rx premium is $55.70 per month, compared with $5.30 for Wellcare Value Script; that premium gap alone cannot show which covers a particular medicine list for less. Compare the exact plan, not just the insurer. Use the table to identify options and then check covered drugs, restrictions, pharmacy pricing and service preferences."
+      "content": "Humana’s Georgia Basic and Value options differ by $49.40 a month. For Value Rx S5884-189, the $687 deductible applies to tiers 3 through 5. Tiers 1 and 2 have no deductible. Look for the medicine’s actual tier on each plan before paying extra for that feature. [Read the 2027 Humana benefit summary](https://assets.humana.com/is/content/humana/S5884189000SB27pdf)."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Use annual costs, not just monthly premiums",
+      "text": "How large a refill discount would justify the premium?",
       "id": "annual-costs"
     },
     {
       "type": "paragraph",
-      "content": "For a full year, calculate **12 monthly premiums + expected covered-drug out-of-pocket costs**, then account separately for any surcharge, penalty or noncovered drugs. Medicare Plan Finder can estimate spending after you enter the exact prescriptions and pharmacies. A deductible is part of drug spending, so do not add it twice to an estimate that already includes it."
+      "content": "Moving from Wellcare Value Script to Humana Value Rx adds $604.80 for twelve months. Suppose the first Atlanta fill costs the same on both plans and eleven later fills cost $50 less each with Humana. Even then, the $550 in hypothetical savings would leave Humana $54.80 more expensive overall."
     },
     {
       "type": "table",
       "headers": [
         "2027 example",
         "Premium-only cost for 12 months",
-        "What is still missing"
+        "What to check next"
       ],
       "rows": [
         [
           "Wellcare Value Script: $5.30 × 12",
           "$63.60",
-          "Your medication and pharmacy costs"
+          "First fill near the specialist"
         ],
         [
           "Wellcare Classic: $7.30 × 12",
           "$87.60",
-          "Your medication and pharmacy costs"
+          "Repeated fills near home"
         ],
         [
           "Humana Value Rx: $55.70 × 12",
           "$668.40",
-          "Your medication and pharmacy costs"
+          "Prior approval and refill costs"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "The premium difference between the Value Script and Humana examples is **$604.80 per year**. Higher prescription spending under the lower-premium plan could erase that difference. This calculation uses published premiums and assumes 12 months of coverage; it is not an estimate of your savings."
+      "content": "A smaller difference can also change your choice. Classic costs $24 more each year than Value Script. If one covered drug is $3 cheaper per month on Classic, a full year of that difference saves $36 and offsets the extra premium by $12. If your estimate already includes the deductible, adding it again would overstate your cost."
     },
     {
       "type": "paragraph",
-      "content": "CMS sets the [2027 standard Part D deductible at $700 and covered-drug out-of-pocket threshold at $2,400](https://www.cms.gov/files/document/2027-announcement.pdf). Plans can use lower deductibles. Premiums and noncovered drugs are outside the covered-drug spending cap; it is not a ceiling on every pharmacy-related expense."
+      "content": "For 2027, [CMS sets a $700 standard deductible and a $2,400 out-of-pocket threshold](https://www.cms.gov/files/document/2027-announcement.pdf) for covered Part D drugs. Premiums and uncovered purchases fall outside that threshold. Count the deductible only once in an annual estimate."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Check medicines, pharmacies and travel",
+      "text": "Before you leave the Atlanta office",
       "id": "drug-pharmacy-check"
     },
     {
       "type": "list",
       "items": [
-        "Enter each drug’s exact name, strength, quantity and refill frequency in [Medicare Plan Finder](https://www.medicare.gov/plan-compare/).",
-        "Check formulary inclusion, tier, prior authorization, step therapy and quantity limits. Ask the prescriber about alternatives or an exception if needed.",
-        "Compare the pharmacies you actually use. In-network does not always mean preferred pricing; compare retail and mail order and the permitted days’ supply.",
-        "If you spend part of the year outside Georgia, check the specific out-of-state pharmacies and refill rules. Statewide PDP availability does not make every pharmacy preferred.",
-        "Save the year, plan ID, drug list and date of your comparison; verify the final premium and effective date before enrolling."
+        "Check the plan’s formulary for the exact drug and dose. A quantity limit may affect the first prescription, even when later monthly fills are covered.",
+        "Ask the prescriber which medicine you need immediately and whether a prior approval is required. Find out who will send supporting documents to the plan.",
+        "Check the price for the first quantity near the appointment. Then ask the pharmacy in Albany to confirm its network status and whether it can obtain the next supply.",
+        "If the drug requires a specialty pharmacy, ask about ordering, delivery and the time needed to arrange the second fill."
       ],
       "ordered": true
     },
     {
       "type": "paragraph",
-      "content": "Illustrative Georgia check: someone living outside Albany and using a specialist in Atlanta should enter the pharmacy near home and any pharmacy used after appointments. Compare the annual estimate at both locations, then consider travel and refill pickup. Do not assume an Atlanta preferred pharmacy is practical for every refill. This is an illustrative planning scenario, not a claim that any named location or pharmacy has a particular network status."
+      "content": "If the prescription changes at the next visit, update the annual estimate using the new dose and remaining fills. Keep your earlier receipts so the plan can explain what has already counted toward your deductible. [Medicare explains pharmacy networks](https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/pharmacies)."
     },
     {
       "type": "heading",
@@ -186,11 +185,11 @@
     },
     {
       "type": "paragraph",
-      "content": "For free, independent Medicare counseling, contact [Georgia SHIP](https://aging.georgia.gov/georgia-ship) at **1-866-552-4464**. Bring your Medicare coverage information, current medicines and preferred pharmacy addresses. [Extra Help](https://www.ssa.gov/medicare/part-d-extra-help) can reduce eligible applicants’ drug costs; you can apply before or after Part D enrollment. The optional comparison form on this page is not an Extra Help application."
+      "content": "Call Georgia SHIP and select option 4. A caregiver helping with a new prescription can bring the specialist’s written order and the names of both pharmacies to the conversation. [Georgia SHIP](https://aging.georgia.gov/georgia-ship) offers free counseling at **1-866-552-4464**."
     },
     {
       "type": "paragraph",
-      "content": "For Medicare premium help, review [Medicare Savings Programs](/faqs/medicare-savings-programs/). The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) can spread covered drug payments, but it is not a discount and does not replace assistance screening."
+      "content": "A new specialty prescription can put pressure on your budget. Apply through Social Security for [Extra Help](https://www.ssa.gov/medicare/part-d-extra-help) and check [Medicare Savings Programs](/faqs/medicare-savings-programs/) for premium assistance. The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) spreads charges over time without reducing the amount due."
     },
     {
       "type": "heading",
@@ -200,11 +199,11 @@
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s annual enrollment period runs **October 15–December 7**, generally for coverage starting January 1 of the following year. Initial eligibility and qualifying special events can provide other opportunities. Confirm the permitted change and effective date before enrolling; see [Medicare enrollment rules](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan). Going without creditable drug coverage can lead to a late enrollment penalty, even if you currently take no medicines."
+      "content": "A new prescription alone generally does not let you switch plans midyear. If coverage is denied, ask the plan for a coverage decision and discuss an exception with the prescriber. A separate qualifying event may allow a [special enrollment period](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods)."
     },
     {
       "type": "paragraph",
-      "content": "The January–March Medicare Advantage Open Enrollment Period is not a general stand-alone PDP switching window for people already in Original Medicare. A move or a change in assistance may create a [Special Enrollment Period](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods), but its allowed changes and deadline depend on the situation. Confirm employer or retiree coverage consequences before joining a new drug plan."
+      "content": "The [October 15–December 7 enrollment window](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan) for January 2027 has closed. The January 1–March 31 Medicare Advantage window does not give Original Medicare members a general right to change drug plans. Check initial eligibility or a qualifying event and avoid gaps in creditable drug coverage."
     },
     {
       "type": "heading",
@@ -235,11 +234,15 @@
     },
     {
       "type": "paragraph",
-      "content": "Need help with premiums or prescription costs? See [Help Paying Medicare Costs in Georgia](/medicare-by-state/georgia/help-paying-medicare-costs/) for assistance screening and official application routes."
+      "content": "For local applications, see [help paying Medicare costs in Georgia](/medicare-by-state/georgia/help-paying-medicare-costs/). If you qualify through disability, see [Medicare under 65 in Georgia](/medicare-by-state/georgia/medicare-under-65/)."
     },
     {
       "type": "paragraph",
-      "content": "Starting Medicare before 65? Read [Medicare Under 65 in Georgia: Eligibility and Coverage](/medicare-by-state/georgia/medicare-under-65/) for state supplement access, enrollment timing and coverage comparisons."
+      "content": "Review the [Georgia Medicare hub](/medicare-by-state/georgia/) and [Medigap guide](/medicare-supplement-plans/georgia/). Check retiree benefits before applying. [Medicare explains the coverage choices](https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage)."
+    },
+    {
+      "type": "paragraph",
+      "content": "Review [changing Medicare coverage in Georgia](/medicare-by-state/georgia/changing-medicare-coverage/) before ending existing benefits. A gap in creditable prescription coverage can lead to a late enrollment penalty."
     },
     {
       "type": "heading",
@@ -249,7 +252,7 @@
     },
     {
       "type": "paragraph",
-      "content": "Reviewed December 7, 2026 for 2027 coverage. Plan figures come from the November 2026 CMS landscape, which excludes employer-only plans. Confirm the exact plan ID, formulary and pharmacy directory before enrolling. Counseling contacts and enrollment rules were checked against official sources. This educational comparison does not rank plans or recommend one plan for everyone."
+      "content": "Reviewed December 14, 2026. Plan prices and IDs reflect the November 1 CMS release for 2027. Examples use hypothetical pharmacy costs. Confirm your formulary, tier, authorization requirements, quantity limits and final costs directly with your insurer."
     },
     {
       "type": "list",
@@ -263,26 +266,24 @@
         "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
         "[Payment Plan](https://www.medicare.gov/prescription-payment-plan)",
         "[Humana Value Rx Georgia 2027 benefits](https://assets.humana.com/is/content/humana/S5884189000SB27pdf)",
-        "[Georgia SHIP](https://aging.georgia.gov/georgia-ship)"
+        "[Georgia SHIP](https://aging.georgia.gov/georgia-ship)",
+        "[Medicare pharmacy networks](https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/pharmacies)",
+        "[Plan Finder](https://www.medicare.gov/plan-compare/)"
       ]
     }
   ],
   "faqs": [
     {
-      "q": "Are Georgia Part D plans the same in every county?",
-      "a": "The stand-alone PDP examples in this guide serve Georgia statewide. Pharmacy access, preferred pricing and your medications still affect cost. Medicare Advantage drug plans have their own service areas."
+      "q": "Does a prescription from an Atlanta doctor have to be filled in Atlanta?",
+      "a": "Ask which network pharmacies can dispense it. A specialty distribution requirement or a stock shortage may affect where you can pick it up."
     },
     {
-      "q": "Does the lowest premium mean the cheapest drug coverage?",
-      "a": "No. Compare annual premiums plus the expected cost of your covered prescriptions at your pharmacies. Formulary restrictions and assistance eligibility also matter."
+      "q": "Which Georgia plans have premiums between $5 and $8 in this comparison?",
+      "a": "Wellcare Value Script, Humana Basic Rx and Wellcare Classic fall in that range. Check the annual drug estimate for each before narrowing your list."
     },
     {
-      "q": "Can I add a separate Part D plan to Medicare Advantage?",
-      "a": "Most Medicare Advantage plans include drug coverage. Adding a separate drug plan to an HMO or PPO can disenroll you from that coverage. Confirm your plan type and the Medicare rules first."
-    },
-    {
-      "q": "How do I compare pharmacies in Georgia?",
-      "a": "Enter your home address and exact medicines in Medicare Plan Finder, then add the pharmacies you actually use. Compare annual premiums plus expected drug spending and confirm whether each pharmacy has preferred or standard pricing. Repeat the check for travel locations."
+      "q": "Is an infusion at the doctor’s office included in these estimates?",
+      "a": "A medicine administered at a medical visit may be billed under Part B. Ask the office how it will submit the claim before adding it to your Part D estimate."
     }
   ],
   "sources": [
@@ -325,6 +326,15 @@
     [
       "Georgia SHIP",
       "https://aging.georgia.gov/georgia-ship"
+    ],
+    [
+      "Medicare pharmacy networks",
+      "https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/pharmacies"
+    ],
+    [
+      "Plan Finder",
+      "https://www.medicare.gov/plan-compare/"
     ]
-  ]
+  ],
+  "modified": "2026-12-14"
 }

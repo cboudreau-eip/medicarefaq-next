@@ -25,6 +25,9 @@ function check(manifest, output) {
   if (!targets.size || targets.size !== manifest.length) throw Error('Empty or duplicate targets');
   const docs = fs.readdirSync(folder).filter(x => x.endsWith('.json'))
     .map(x => JSON.parse(fs.readFileSync(path.join(folder,x))));
+  if ([...targets].some(key => key.endsWith('-part-d'))) {
+    docs.push({...JSON.parse(fs.readFileSync('src/data/illinois-part-d.json')),slug:'illinois',key:'illinois-part-d'});
+  }
   const topics = new Set(docs.filter(x => targets.has(x.key)).map(x => x.key.slice(x.slug.length+1)));
   const peers = docs.filter(x => topics.has(x.key.slice(x.slug.length+1))).map(profile);
   const rows = [];
@@ -48,4 +51,5 @@ function check(manifest, output) {
   console.log('Prose check passed for',rows.length,'directed comparisons');
 }
 module.exports = check;
+module.exports.profile = profile;
 if (require.main === module) check(JSON.parse(fs.readFileSync(process.argv[2])),process.argv[3]);

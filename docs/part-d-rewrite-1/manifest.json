@@ -1,0 +1,32 @@
+[
+  {
+    "key": "arizona-part-d",
+    "path": "/medicare-part-d/arizona/",
+    "slug": "arizona",
+    "title": "Medicare Part D Plans in Arizona: Compare 2027 Coverage"
+  },
+  {
+    "key": "georgia-part-d",
+    "path": "/medicare-part-d/georgia/",
+    "slug": "georgia",
+    "title": "Medicare Part D Plans in Georgia: Compare 2027 Coverage"
+  },
+  {
+    "key": "idaho-part-d",
+    "path": "/medicare-part-d/idaho/",
+    "slug": "idaho",
+    "title": "Medicare Part D Plans in Idaho: Compare 2027 Coverage"
+  },
+  {
+    "key": "oregon-part-d",
+    "path": "/medicare-part-d/oregon/",
+    "slug": "oregon",
+    "title": "Medicare Part D Plans in Oregon: Compare 2027 Coverage"
+  },
+  {
+    "key": "utah-part-d",
+    "path": "/medicare-part-d/utah/",
+    "slug": "utah",
+    "title": "Medicare Part D Plans in Utah: Compare 2027 Coverage"
+  }
+]
