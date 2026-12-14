@@ -1,0 +1,32 @@
+[
+  {
+    "key": "michigan-part-d",
+    "path": "/medicare-part-d/michigan/",
+    "slug": "michigan",
+    "title": "Medicare Part D Plans in Michigan: Compare 2027 Coverage"
+  },
+  {
+    "key": "tennessee-part-d",
+    "path": "/medicare-part-d/tennessee/",
+    "slug": "tennessee",
+    "title": "Medicare Part D Plans in Tennessee: Compare 2027 Coverage"
+  },
+  {
+    "key": "indiana-part-d",
+    "path": "/medicare-part-d/indiana/",
+    "slug": "indiana",
+    "title": "Medicare Part D Plans in Indiana: Compare 2027 Coverage"
+  },
+  {
+    "key": "west-virginia-part-d",
+    "path": "/medicare-part-d/west-virginia/",
+    "slug": "west-virginia",
+    "title": "Medicare Part D Plans in West Virginia: Compare 2027 Coverage"
+  },
+  {
+    "key": "minnesota-part-d",
+    "path": "/medicare-part-d/minnesota/",
+    "slug": "minnesota",
+    "title": "Medicare Part D Plans in Minnesota: Compare 2027 Coverage"
+  }
+]

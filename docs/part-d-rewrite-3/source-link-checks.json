@@ -1,0 +1,246 @@
+{
+  "ok": true,
+  "checked": "2026-12-14T21:40:25.811Z",
+  "results": [
+    {
+      "url": "https://www.cms.gov/files/document/2027-announcement.pdf",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/files/document/2027-announcement.pdf"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage"
+    },
+    {
+      "url": "https://www.cms.gov/files/zip/cy2027-landscape-202611.zip",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/files/zip/cy2027-landscape-202611.zip"
+    },
+    {
+      "url": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods"
+    },
+    {
+      "url": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan"
+    },
+    {
+      "url": "https://www.cms.gov/medicare/coverage/prescription-drug-coverage",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/medicare/coverage/prescription-drug-coverage"
+    },
+    {
+      "url": "https://www.medicare.gov/prescription-payment-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/prescription-payment-plan"
+    },
+    {
+      "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+      "status": 200,
+      "finalUrl": "https://www.ssa.gov/medicare/part-d-extra-help"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884192000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884192000SB27pdf"
+    },
+    {
+      "url": "https://www.medicare.gov/plan-compare/",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/plan-compare/"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/pharmacies",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/pharmacies"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/medicare-savings-programs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/medicare-savings-programs/"
+    },
+    {
+      "url": "https://www.michigan.gov/mdhhs/adult-child-serv/adults-and-seniors/acls/state-health-insurance-assistance-program",
+      "status": 200,
+      "finalUrl": "https://www.michigan.gov/mdhhs/adult-child-serv/adults-and-seniors/acls/state-health-insurance-assistance-program"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/michigan/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/michigan/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/michigan/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/michigan/medicare-under-65/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/michigan/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/michigan/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/michigan/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/michigan/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/michigan/changing-medicare-coverage/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/michigan/changing-medicare-coverage/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/tennessee/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/tennessee/medicare-under-65/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/tennessee/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/tennessee/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/tennessee/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/tennessee/"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884191000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884191000SB27pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/tennessee/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/tennessee/"
+    },
+    {
+      "url": "https://www.cms.gov/cciio/resources/Consumer-Assistance-Grants/tn",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/cciio/resources/consumer-assistance-grants/tn"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/tennessee/changing-medicare-coverage/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/tennessee/changing-medicare-coverage/"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884194000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884194000SB27pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/indiana/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/indiana/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/indiana/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/indiana/medicare-under-65/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/indiana/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/indiana/"
+    },
+    {
+      "url": "https://www.in.gov/ship/",
+      "status": 200,
+      "finalUrl": "https://www.in.gov/ship/"
+    },
+    {
+      "url": "https://www.in.gov/medicaid/members/member-programs/hoosierrx/",
+      "status": 200,
+      "finalUrl": "https://www.in.gov/medicaid/members/member-programs/hoosierrx/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/indiana/changing-medicare-coverage/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/indiana/changing-medicare-coverage/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/indiana/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/indiana/"
+    },
+    {
+      "url": "https://www.shiphelp.org/ships/west-virginia/",
+      "status": 200,
+      "finalUrl": "https://www.shiphelp.org/ships/west-virginia/"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884185000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884185000SB27pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/west-virginia/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/west-virginia/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://peia.wv.gov/benefits/medicare-advantage-and-prescription-drug-plan",
+      "status": 200,
+      "finalUrl": "https://peia.wv.gov/benefits/medicare-advantage-and-prescription-drug-plan"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/west-virginia/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/west-virginia/medicare-under-65/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/west-virginia/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/west-virginia/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/west-virginia/changing-medicare-coverage/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/west-virginia/changing-medicare-coverage/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/west-virginia/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/west-virginia/"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884204000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884204000SB27pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/minnesota/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/minnesota/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/minnesota/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/minnesota/medicare-under-65/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/minnesota/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/minnesota/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/minnesota/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/minnesota/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/minnesota/changing-medicare-coverage/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/minnesota/changing-medicare-coverage/"
+    },
+    {
+      "url": "https://mn.gov/board-on-aging/direct-services/aging-pathways/",
+      "status": 200,
+      "finalUrl": "http://validate.perfdrive.com/d5bd5333eafe8b0ccd6023ba818d1aa6/?ssa=329ed696-a594-4e7a-92b3-fae1d54237ef&ssb=88319283777&ssc=https%3A%2F%2Fmn.gov%2Fboard-on-aging%2Fdirect-services%2Faging-pathways%2F&ssi=cc46cabd-bf56-4a63-85fb-a2eb1247a245&ssk=support@shieldsquare.com&ssm=12570974500382509101535798211645&ssn=3698ae9239ce4e04ab213e7e3fe3a56505197093ddcc-cd96-4bd9-a0ea7f&sso=84fef9c6-037dd25d00af877f8dd938629ffa3195847faa4fbd0eab32&ssp=09404723761797284622179720299898062&ssq=96409898442588717090984425624420200472725&ssr=MTcyLjEwOS4xNzIuMjUw&sst=node&ssu=&ssv=&ssw=&ssx=W10="
+    }
+  ]
+}

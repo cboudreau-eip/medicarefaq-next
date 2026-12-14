@@ -4,42 +4,42 @@
   "name": "Minnesota",
   "title": "Medicare Part D Plans in Minnesota: Compare 2027 Coverage",
   "seoTitle": "Medicare Part D Plans in Minnesota: Compare 2027 Coverage",
-  "description": "Compare 2027 Minnesota Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
-  "checked": "December 7, 2026",
+  "description": "Compare 2027 Minnesota Part D plans using Twin Cities and Brainerd pharmacy prices, seasonal refill schedules and 90-day supply options.",
+  "checked": "December 14, 2026",
   "date": "2026-12-07",
   "ship": "Minnesota Aging Pathways",
   "phone": "1-800-333-2433",
   "shipUrl": "https://mn.gov/board-on-aging/direct-services/aging-pathways/",
   "path": "/medicare-part-d/minnesota/",
   "keyTakeaways": [
-    "Compare the exact plan and medication list, not the carrier name or premium alone.",
-    "Stand-alone Part D plans serve Minnesota statewide; pharmacy access and costs still vary.",
-    "The examples use 2027 coverage and were checked December 7, 2026."
+    "Model both home and summer refills.",
+    "Confirm temporary delivery arrangements.",
+    "Compare longer supplies with monthly pickup."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Part D fits your Minnesota Medicare coverage",
+      "text": "How should you price prescriptions for two Minnesota addresses?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "With Original Medicare, you can add a stand-alone prescription drug plan, including when you have a Medigap policy. Most Medicare Advantage plans include Part D. Do not add a separate drug plan to an HMO or PPO without checking the consequences: it can disenroll you from that Medicare Advantage coverage. [Medicare explains the two drug-coverage routes](https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage)."
+      "content": "Suppose you live in the Twin Cities and spend June through August near Brainerd. An annual estimate based on your neighborhood pharmacy assumes you can use it all year. Check how much three summer refills would cost closer to the lake."
     },
     {
       "type": "paragraph",
-      "content": "This guide compares **stand-alone 2027 Minnesota PDPs**, not county Medicare Advantage drug plans. Return to the [Minnesota Medicare hub](/medicare-by-state/minnesota/) for the overall choice or the [Minnesota Medigap guide](/medicare-supplement-plans/minnesota/) for supplemental medical coverage."
+      "content": "Enter your permanent Minnesota address when shopping for a stand-alone policy with Original Medicare. Then compare the stores you can reach in each season. If you have a Medicare Advantage plan with drug coverage, use its own directory for this exercise. Use [Medicare Plan Finder](https://www.medicare.gov/plan-compare/) for a personalized 2027 estimate."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare 2027 Minnesota plans and carriers",
+      "text": "Nine Minnesota options and three ways to fill a prescription",
       "id": "plan-comparison"
     },
     {
       "type": "paragraph",
-      "content": "The [CMS November 2026 landscape for 2027](https://www.cms.gov/medicare/coverage/prescription-drug-coverage) lists **9 stand-alone PDPs in Minnesota**. The table includes all of those non-employer PDP entries, in CMS file order, rather than a ranking. Monthly figures are total Part D premiums before Extra Help, income-related surcharges or late penalties. These are 2027 figures, checked December 7, 2026; confirm current availability and your final costs in Medicare Plan Finder. CMS places Minnesota in the **Upper Midwest and Northern Plains (Iowa, Minnesota, Montana, Nebraska, North Dakota, South Dakota, and Wyoming)** PDP region. Regional plan availability is separate from county-based Medicare Advantage choices."
+      "content": "The nine Minnesota entries in the [November CMS file](https://www.cms.gov/medicare/coverage/prescription-drug-coverage) include one MedicareBlue Rx Standard policy. Employer plans are excluded. Rates shown precede Extra Help, income adjustments and late penalties."
     },
     {
       "type": "table",
@@ -108,75 +108,74 @@
     },
     {
       "type": "paragraph",
-      "content": "Deductibles do not necessarily apply to every drug tier. The [2027 Humana Value Rx Minnesota summary](https://assets.humana.com/is/content/humana/S5884204000SB27pdf) identifies **$0 deductible for tiers 1–2 and $687 for tiers 3–5**. For each other plan, check its own Summary of Benefits and formulary before applying the listed annual deductible to your medicines. A lower deductible alone does not establish a lower annual cost."
+      "content": "UnitedHealthcare’s AARP Medicare Rx Saver lists a $10.30 monthly premium. MedicareBlue Rx Standard costs $179.10 per month. Both show a $700 deductible. That shared figure tells you little about the price of your next refill at a particular store."
     },
     {
       "type": "paragraph",
-      "content": "Minnesota includes MedicareBlue Rx Standard alongside Wellcare, HealthSpring, Humana and UnitedHealthcare options. MedicareBlue Rx Standard lists a $179.10 monthly premium and $700 deductible; Humana Premier lists $123.00 and $350. Compare formulary and pharmacy costs before drawing a conclusion from either figure. Compare the exact plan, not just the insurer. Use the table to identify options and then check covered drugs, restrictions, pharmacy pricing and service preferences."
+      "content": "Include Humana Value Rx in your search if you want to compare a third network. Its monthly charge is $33.30. Look up the terms for local pickup, extended supplies and delivery before planning around a single pharmacy. [Read the 2027 Humana benefit summary](https://assets.humana.com/is/content/humana/S5884204000SB27pdf)."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Use annual costs, not just monthly premiums",
+      "text": "Compare nine home fills and three summer fills",
       "id": "annual-costs"
     },
     {
       "type": "paragraph",
-      "content": "For a full year, calculate **12 monthly premiums + expected covered-drug out-of-pocket costs**, then account separately for any surcharge, penalty or noncovered drugs. Medicare Plan Finder can estimate spending after you enter the exact prescriptions and pharmacies. A deductible is part of drug spending, so do not add it twice to an estimate that already includes it."
+      "content": "For illustration, take Saver’s $123.60 annual premium. Nine fills at $9 and three at $26 would bring the total to $282.60. Using $9 for all twelve fills would understate your spending by $51."
     },
     {
       "type": "table",
       "headers": [
         "2027 example",
         "Premium-only cost for 12 months",
-        "What is still missing"
+        "What to check next"
       ],
       "rows": [
         [
           "Wellcare Value Script: $5.30 × 12",
           "$63.60",
-          "Your medication and pharmacy costs"
+          "Home price"
         ],
         [
           "Wellcare Classic: $16.30 × 12",
           "$195.60",
-          "Your medication and pharmacy costs"
+          "Summer price"
         ],
         [
           "Humana Value Rx: $33.30 × 12",
           "$399.60",
-          "Your medication and pharmacy costs"
+          "Delivery terms"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "The premium difference between the Value Script and Humana examples is **$336.00 per year**. Higher prescription spending under the lower-premium plan could erase that difference. This calculation uses published premiums and assumes 12 months of coverage; it is not an estimate of your savings."
+      "content": "Now suppose Wellcare Classic offers the same medicine for $6 per month at both locations. Its $195.60 in premiums plus $72 in prescription costs would total $267.60. In this example the higher premium still leaves you $15 ahead."
     },
     {
       "type": "paragraph",
-      "content": "CMS sets the [2027 standard Part D deductible at $700 and covered-drug out-of-pocket threshold at $2,400](https://www.cms.gov/files/document/2027-announcement.pdf). Plans can use lower deductibles. Premiums and noncovered drugs are outside the covered-drug spending cap; it is not a ceiling on every pharmacy-related expense."
+      "content": "For 2027, [CMS sets a $700 standard deductible and a $2,400 out-of-pocket threshold](https://www.cms.gov/files/document/2027-announcement.pdf) for covered Part D drugs. Premiums and uncovered purchases fall outside that threshold."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Check medicines, pharmacies and travel",
+      "text": "Would one longer supply cover the summer?",
       "id": "drug-pharmacy-check"
     },
     {
       "type": "list",
       "items": [
-        "Enter each drug’s exact name, strength, quantity and refill frequency in [Medicare Plan Finder](https://www.medicare.gov/plan-compare/).",
-        "Check formulary inclusion, tier, prior authorization, step therapy and quantity limits. Ask the prescriber about alternatives or an exception if needed.",
-        "Compare the pharmacies you actually use. In-network does not always mean preferred pricing; compare retail and mail order and the permitted days’ supply.",
-        "If you spend part of the year outside Minnesota, check the specific out-of-state pharmacies and refill rules. Statewide PDP availability does not make every pharmacy preferred.",
-        "Save the year, plan ID, drug list and date of your comparison; verify the final premium and effective date before enrolling."
+        "Map out your expected pickup dates for the year.",
+        "Compare the cost of three monthly fills with a single 90-day supply and confirm the next eligible refill date.",
+        "For delivery, ask whether the service accepts a temporary shipping address and how far ahead you must update it.",
+        "Before leaving, identify a nearby network pharmacy you could use if the prescription changes."
       ],
       "ordered": true
     },
     {
       "type": "paragraph",
-      "content": "A Duluth resident who fills prescriptions near home and during visits to the Twin Cities should compare both pharmacy addresses. Someone spending time across the Wisconsin border should also check the out-of-state pharmacy in the same plan directory. This is an illustrative planning scenario, not a claim that any named location or pharmacy has a particular network status."
+      "content": "A 90-day fill may be convenient for a stable prescription. If your clinician expects to adjust the dose during the summer, discuss the quantity before ordering. Verify any mail-order price directly with the plan. [Medicare explains pharmacy networks](https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/pharmacies)."
     },
     {
       "type": "heading",
@@ -186,19 +185,11 @@
     },
     {
       "type": "paragraph",
-      "content": "For free, independent Medicare counseling, contact [Minnesota Aging Pathways](https://mn.gov/board-on-aging/direct-services/aging-pathways/) at **1-800-333-2433**. Bring your Medicare coverage information, current medicines and preferred pharmacy addresses. [Extra Help](https://www.ssa.gov/medicare/part-d-extra-help) can reduce eligible applicants’ drug costs; you can apply before or after Part D enrollment. The optional comparison form on this page is not an Extra Help application."
+      "content": "Bring the dates you expect to be away and the ZIP codes of both pharmacies. [Minnesota Aging Pathways](https://mn.gov/board-on-aging/direct-services/aging-pathways/) offers free counseling at **1-800-333-2433**."
     },
     {
       "type": "paragraph",
-      "content": "For Medicare premium help, review [Medicare Savings Programs](/faqs/medicare-savings-programs/). The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) can spread covered drug payments, but it is not a discount and does not replace assistance screening."
-    },
-    {
-      "type": "paragraph",
-      "content": "Minnesota Aging Pathways provides Medicare counseling through the Minnesota Board on Aging. Bring both your prescription list and any proposed medical-coverage change to the appointment. Minnesota’s Medigap policy designs are a separate decision from the regional Part D choices above; use our [Minnesota Supplement guide](/medicare-supplement-plans/minnesota/) for that comparison. If you change from Medicare Advantage to Original Medicare, confirm your drug coverage and medical coverage effective dates together."
-    },
-    {
-      "type": "paragraph",
-      "content": "If you are also changing medical coverage, use our [Minnesota changing-coverage guide](/medicare-by-state/minnesota/changing-medicare-coverage/) to coordinate enrollment windows and effective dates. Compare Part D separately using your actual prescriptions and pharmacies."
+      "content": "For limited income, check [Extra Help](https://www.ssa.gov/medicare/part-d-extra-help) for drug expenses and [Medicare Savings Programs](/faqs/medicare-savings-programs/) for medical premiums. Ask about the [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) if filling several prescriptions before a trip puts pressure on one month’s budget. The total remains the same."
     },
     {
       "type": "heading",
@@ -208,11 +199,11 @@
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s annual enrollment period runs **October 15–December 7**, generally for coverage starting January 1 of the following year. Initial eligibility and qualifying special events can provide other opportunities. Confirm the permitted change and effective date before enrolling; see [Medicare enrollment rules](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan). Going without creditable drug coverage can lead to a late enrollment penalty, even if you currently take no medicines."
+      "content": "If the lake address becomes your permanent home, report the move and check your service area. Medicare can tell you if the move qualifies for a [special enrollment period](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods). A seasonal pharmacy change alone generally does not."
     },
     {
       "type": "paragraph",
-      "content": "The January–March Medicare Advantage Open Enrollment Period is not a general stand-alone PDP switching window for people already in Original Medicare. A move or a change in assistance may create a [Special Enrollment Period](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods), but its allowed changes and deadline depend on the situation. Confirm employer or retiree coverage consequences before joining a new drug plan."
+      "content": "The [October 15–December 7 enrollment window](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan) for January 2027 has closed. The January 1–March 31 Medicare Advantage window does not give Original Medicare members a general right to change drug plans. If you are new to Medicare, check your initial enrollment dates."
     },
     {
       "type": "heading",
@@ -233,21 +224,25 @@
         ],
         [
           "Minnesota / PDP region",
-          "Regional plan choices and IDs; state counseling and assistance programs. Premiums are plan-specific, not a state enrollment rule"
+          "Minnesota’s nine stand-alone plans have separate networks from medical supplement policies."
         ],
         [
           "County / pharmacy / individual",
-          "Medicare Advantage service areas, reachable pharmacies and preferred pricing; your drugs and assistance eligibility determine your comparison"
+          "Weight each pharmacy quote by the months you expect to use that store. Medicare Advantage availability varies by county."
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "Need help with premiums or prescription costs? See [Help Paying Medicare Costs in Minnesota](/medicare-by-state/minnesota/help-paying-medicare-costs/) for assistance screening and official application routes."
+      "content": "For local applications, see [help paying Medicare costs in Minnesota](/medicare-by-state/minnesota/help-paying-medicare-costs/). If you qualify through disability, see [Medicare under 65 in Minnesota](/medicare-by-state/minnesota/medicare-under-65/)."
     },
     {
       "type": "paragraph",
-      "content": "Starting Medicare before 65? Read [Medicare Under 65 in Minnesota: Eligibility and Coverage](/medicare-by-state/minnesota/medicare-under-65/) for state supplement access, enrollment timing and coverage comparisons."
+      "content": "Review the [Minnesota Medicare hub](/medicare-by-state/minnesota/) and [Medigap guide](/medicare-supplement-plans/minnesota/). Original Medicare can be paired with a stand-alone plan. Adding one to an Advantage HMO or PPO can end that medical coverage. Check retiree benefits first. [Medicare explains the coverage choices](https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage)."
+    },
+    {
+      "type": "paragraph",
+      "content": "If moving from Medicare Advantage to Original Medicare, coordinate your prescription start date when [changing Medicare coverage in Minnesota](/medicare-by-state/minnesota/changing-medicare-coverage/). A gap in creditable prescription coverage can lead to a late enrollment penalty."
     },
     {
       "type": "heading",
@@ -257,7 +252,7 @@
     },
     {
       "type": "paragraph",
-      "content": "Reviewed December 7, 2026 for 2027 coverage. Plan figures come from the November 2026 CMS landscape, which excludes employer-only plans. Confirm the exact plan ID, formulary and pharmacy directory before enrolling. Counseling contacts and enrollment rules were checked against official sources. This educational comparison does not rank plans or recommend one plan for everyone."
+      "content": "Reviewed December 14, 2026. Plan prices and IDs reflect the November 1 CMS release for 2027. Examples use hypothetical pharmacy costs. Confirm your formulary, tier, authorization requirements, quantity limits and final costs directly with your insurer."
     },
     {
       "type": "list",
@@ -271,34 +266,24 @@
         "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
         "[Payment Plan](https://www.medicare.gov/prescription-payment-plan)",
         "[Humana Value Rx Minnesota 2027 benefits](https://assets.humana.com/is/content/humana/S5884204000SB27pdf)",
-        "[Minnesota Aging Pathways](https://mn.gov/board-on-aging/direct-services/aging-pathways/)"
+        "[Minnesota Aging Pathways](https://mn.gov/board-on-aging/direct-services/aging-pathways/)",
+        "[Medicare pharmacy networks](https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/pharmacies)",
+        "[Plan Finder](https://www.medicare.gov/plan-compare/)"
       ]
     }
   ],
   "faqs": [
     {
-      "q": "Are Minnesota Part D plans the same in every county?",
-      "a": "The stand-alone PDP examples in this guide serve Minnesota statewide. Pharmacy access, preferred pricing and your medications still affect cost. Medicare Advantage drug plans have their own service areas."
+      "q": "Does Minnesota Medigap determine my pharmacy network?",
+      "a": "Your stand-alone Part D insurer sets its pharmacy network. Look up the drug policy separately when comparing Minnesota supplement options."
     },
     {
-      "q": "Does the lowest premium mean the cheapest drug coverage?",
-      "a": "No. Compare annual premiums plus the expected cost of your covered prescriptions at your pharmacies. Formulary restrictions and assistance eligibility also matter."
+      "q": "What if my stay lasts longer than expected?",
+      "a": "Before running low, ask the plan which nearby pharmacy can fill the next prescription and contact your prescriber if a new order is needed."
     },
     {
-      "q": "Can I add a separate Part D plan to Medicare Advantage?",
-      "a": "Most Medicare Advantage plans include drug coverage. Adding a separate drug plan to an HMO or PPO can disenroll you from that coverage. Confirm your plan type and the Medicare rules first."
-    },
-    {
-      "q": "Do Minnesota Medigap policy names determine which Part D plan I need?",
-      "a": "No. Medigap and Part D serve different needs. Compare the medical policy separately, then check the prescription formulary, pharmacy prices and annual costs of the exact drug plan."
-    },
-    {
-      "q": "Does the listed premium show what I will pay after assistance?",
-      "a": "No. The table shows the published Part D premium before Extra Help or other assistance, income-related surcharges and penalties. Ask the counseling program and your plan to confirm your personal premium and prescription costs."
-    },
-    {
-      "q": "How do I compare pharmacies in Minnesota?",
-      "a": "Enter your home address and exact medicines in Medicare Plan Finder, then add the pharmacies you actually use. Compare annual premiums plus expected drug spending and confirm whether each pharmacy has preferred or standard pricing. Repeat the check for travel locations."
+      "q": "Why check the same drug twice in Plan Finder?",
+      "a": "Selecting a second store can reveal a different price. Use the monthly estimates for the months you expect to be there, especially if your deductible affects early fills."
     }
   ],
   "sources": [
@@ -341,6 +326,15 @@
     [
       "Minnesota Aging Pathways",
       "https://mn.gov/board-on-aging/direct-services/aging-pathways/"
+    ],
+    [
+      "Medicare pharmacy networks",
+      "https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/pharmacies"
+    ],
+    [
+      "Plan Finder",
+      "https://www.medicare.gov/plan-compare/"
     ]
-  ]
+  ],
+  "modified": "2026-12-14"
 }
