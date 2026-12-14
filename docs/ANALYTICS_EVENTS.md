@@ -18,7 +18,7 @@ Every custom event also carries `page_url`, `page_path`, `page_hostname`.
 | Event | When | Properties | Formerly (GTM tag) |
 |---|---|---|---|
 | `$pageview` | every navigation (`capture_pageview: "history_change"`) | PostHog defaults | PostHog Integration |
-| `page_viewed` | once per full page load | — | PostHog - Pageview Event |
+| `page_viewed` | every page: full load and each client-side route change | — | PostHog - Pageview Event |
 | `zip_code_submitted` | `ZipFormModal` submit | funnel_name `organic_site`, form_name `zipcode-form` | PostHog Organic SEO - ZIP Form Submission |
 | `form_submitted` | same submit | funnel_name `medicare_lead_funnel`, funnel_step `step_1_zip`, form_name `zipcode-form` | PostHog - Form Submissions |
 | `organic_cta_clicked` | `ZipFormModal` opened by a trigger that has a `ctaName` prop | cta_name (the `ctaName`), click_id (id of the trigger element clicked) | PostHog - Organic CTA Clicks |
