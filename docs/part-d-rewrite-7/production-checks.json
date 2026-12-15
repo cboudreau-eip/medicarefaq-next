@@ -1,0 +1,248 @@
+{
+  "checked": "2026-12-15T14:31:40.666Z",
+  "base": "https://www.medicarefaq.com",
+  "ok": true,
+  "results": [
+    {
+      "key": "massachusetts-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/massachusetts/",
+      "words": 1134,
+      "ctaFraction": 0.142,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "alabama-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/alabama/",
+      "words": 1156,
+      "ctaFraction": 0.138,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "north-dakota-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/north-dakota/",
+      "words": 1183,
+      "ctaFraction": 0.12,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "california-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/california/",
+      "words": 1186,
+      "ctaFraction": 0.136,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "south-carolina-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/south-carolina/",
+      "words": 1175,
+      "ctaFraction": 0.123,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/massachusetts/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/massachusetts/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/massachusetts/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/massachusetts/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/massachusetts/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/alabama/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/alabama/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/alabama/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/alabama/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/alabama/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/north-dakota/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/north-dakota/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/north-dakota/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/north-dakota/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/north-dakota/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/blog/california-birthday-rule/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/california/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/california/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/california/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/california/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/california/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/south-carolina/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/south-carolina/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/south-carolina/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/south-carolina/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/south-carolina/changing-medicare-coverage/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}
