@@ -1,0 +1,244 @@
+{
+  "checked": "2026-12-15T13:17:40.965Z",
+  "base": "http://localhost:3042",
+  "ok": true,
+  "results": [
+    {
+      "key": "connecticut-part-d",
+      "url": "http://localhost:3042/medicare-part-d/connecticut/",
+      "words": 1172,
+      "ctaFraction": 0.145,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "montana-part-d",
+      "url": "http://localhost:3042/medicare-part-d/montana/",
+      "words": 1182,
+      "ctaFraction": 0.124,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "nebraska-part-d",
+      "url": "http://localhost:3042/medicare-part-d/nebraska/",
+      "words": 1168,
+      "ctaFraction": 0.138,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "south-dakota-part-d",
+      "url": "http://localhost:3042/medicare-part-d/south-dakota/",
+      "words": 1205,
+      "ctaFraction": 0.133,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "hawaii-part-d",
+      "url": "http://localhost:3042/medicare-part-d/hawaii/",
+      "words": 1152,
+      "ctaFraction": 0.135,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/connecticut/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/connecticut/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/connecticut/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/connecticut/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/connecticut/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/montana/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/montana/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/montana/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/montana/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/montana/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/nebraska/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/nebraska/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/nebraska/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/nebraska/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/nebraska/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/south-dakota/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/south-dakota/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/south-dakota/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/south-dakota/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/south-dakota/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/hawaii/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/hawaii/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/hawaii/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/hawaii/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/hawaii/changing-medicare-coverage/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}
