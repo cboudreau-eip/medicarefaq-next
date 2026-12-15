@@ -3,8 +3,9 @@ const { parse } = require("next/dist/compiled/node-html-parser");
 const { readFileSync, readdirSync } = require("node:fs");
 const { join } = require("node:path");
 
-function markers(html) {
+function markers(html, inspect) {
   const doc = parse(html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, ""));
+  inspect?.(doc);
   const result = [];
   for (const el of doc.querySelectorAll("[data-track-button],[data-cta-name],[data-invoca-phone-number],button[id],a[href]")) {
     const attr = name => el.getAttribute(name) || "";
@@ -54,11 +55,11 @@ async function requestPages(routes, visit) {
   }
 }
 
-async function inventory() {
+async function inventory(inspectPage) {
   const root = ".next/server/app";
   const pages = {};
   function visit(path, html) {
-    pages[path] = markers(html);
+    pages[path] = markers(html, doc => inspectPage?.(doc, path));
   }
   function scan(dir, prefix) {
     for (const entry of readdirSync(dir, { withFileTypes: true })) {

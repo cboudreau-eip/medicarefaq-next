@@ -9,7 +9,7 @@ import {
   Users,
   ArrowRight,
 } from "lucide-react";
-import { motion } from "framer-motion";
+
 import Link from "next/link";
 import { trackNavClick } from "@/lib/analytics";
 
@@ -80,13 +80,7 @@ export default function TopicSection() {
   return (
     <section className="bg-[#F5F7FA] py-16 md:py-20">
       <div className="container">
-        <motion.div
-          initial={{ opacity: 0, y: 15 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.4 }}
-          className="text-center mb-12"
-        >
+        <div className="text-center mb-12">
           <span className="inline-flex items-center gap-2 text-[#4F46E5] font-semibold text-sm mb-3">
             <span className="w-6 h-px bg-[#4F46E5]" />
             COMPREHENSIVE GUIDES
@@ -99,19 +93,13 @@ export default function TopicSection() {
             Six comprehensive guides covering everything you need to know about
             Medicare. Each one a complete resource, not a sales pitch.
           </p>
-        </motion.div>
+        </div>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
-          {topics.map((topic, index) => {
+          {topics.map((topic) => {
             const Icon = topic.icon;
             return (
-              <motion.div
-                key={topic.title}
-                initial={{ opacity: 0, y: 15 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.3, delay: index * 0.06 }}
-              >
+              <div key={topic.title}>
                 <Link
                   href={topic.href}
                   data-track-button={topic.trackingId}
@@ -148,7 +136,7 @@ export default function TopicSection() {
                     </div>
                   </div>
                 </Link>
-              </motion.div>
+              </div>
             );
           })}
         </div>

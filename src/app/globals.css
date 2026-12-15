@@ -146,13 +146,3 @@ body:has([data-site-header]) .sticky:not([data-site-header]) {
     }
   }
 }
-@keyframes chat-ping {
-  0% {
-    transform: scale(1);
-    opacity: 0.8;
-  }
-  75%, 100% {
-    transform: scale(1.8);
-    opacity: 0;
-  }
-}

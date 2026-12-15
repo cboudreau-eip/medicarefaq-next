@@ -34,7 +34,7 @@ import {
   Play,
   ExternalLink,
 } from "lucide-react";
-import { motion } from "framer-motion";
+
 import type { SimpleFAQArticleData, BlogSectionContent } from "@/lib/article-types";
 import { trackPhoneClick, trackCtaClick } from "@/lib/analytics";
 import { getAuthorPhoto } from "@/lib/authors";
@@ -283,7 +283,6 @@ export default function SimpleFAQContent({ article, blogSlugs }: { article: Simp
         .filter((s) => s.heading)
         .map((s, i) => ({ id: `section-${i}`, label: s.heading }));
 
-
   // Scroll spy
   useEffect(() => {
     if (!toc.length) return;
@@ -310,14 +309,13 @@ export default function SimpleFAQContent({ article, blogSlugs }: { article: Simp
     }
   };
 
-
   return (
     <main className="flex-1">
 
       {/* ─── Article Header ─── */}
       <section className="bg-[#1B2A4A] py-10 md:py-14">
         <div className="container max-w-6xl mx-auto">
-          <motion.div initial={{ opacity: 0, y: 15 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4 }}>
+          <div>
             <div className="flex items-center gap-3 mb-5">
               <span className="bg-[#059669] text-white text-xs font-bold px-3 py-1 rounded-full tracking-wide uppercase">
                 {article.category || "FAQ"}
@@ -354,7 +352,7 @@ export default function SimpleFAQContent({ article, blogSlugs }: { article: Simp
                 </span>
               )}
             </div>
-          </motion.div>
+          </div>
         </div>
       </section>
 
@@ -529,7 +527,6 @@ export default function SimpleFAQContent({ article, blogSlugs }: { article: Simp
                   ))
                 )}
               </div>
-
 
               {useRich && <ArticleContentAdditions items={article.contentAdditions} />}
               {/* ─── Inline Card CTA (for legacy sections only) ─── */}

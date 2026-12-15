@@ -1,7 +1,7 @@
 "use client";
 
 import { Phone, ArrowRight } from "lucide-react";
-import { motion } from "framer-motion";
+
 import ZipFormModal from "@/components/ZipFormModal";
 import { trackPhoneClick } from "@/lib/analytics";
 
@@ -9,13 +9,7 @@ export default function CTABanner() {
   return (
     <section className="bg-[#C41230]">
       <div className="container py-10 md:py-12">
-        <motion.div
-          initial={{ opacity: 0, y: 10 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.4 }}
-          className="flex flex-col md:flex-row items-center justify-between gap-6"
-        >
+        <div className="flex flex-col md:flex-row items-center justify-between gap-6">
           <div>
             <h2 className="text-xl md:text-2xl font-extrabold text-white mb-2">
               Need help choosing the right plan?
@@ -55,7 +49,7 @@ export default function CTABanner() {
               }
             />
           </div>
-        </motion.div>
+        </div>
       </div>
     </section>
   );

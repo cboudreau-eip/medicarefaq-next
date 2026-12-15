@@ -1,6 +1,8 @@
 const { readFileSync, writeFileSync } = require("node:fs");
 const { inventory } = require("./tracking-inventory.cjs");
 
+const { checkContentVisibility } = require("./check-content-visibility.cjs");
+
 const baseline = "docs/tracking-baseline.json";
 const phone = "phone:18883358996:+18883358996";
 const standard = [
@@ -86,7 +88,7 @@ async function check() {
       throw Error("PostHog proxy changed for " + source);
     }
   }
-  const pages = await inventory();
+  const pages = await inventory(checkContentVisibility);
   if (update) {
     writeFileSync(baseline, snapshot(pages));
     console.log("Review the tracking baseline diff before committing.");
@@ -98,7 +100,7 @@ async function check() {
   if (errors.length) {
     throw Error("Tracking regressions (" + errors.length + "):\n" + errors.slice(0, 25).join("\n"));
   }
-  console.log("Tracking checks passed:", Object.keys(pages).length, "routes scanned,",
+  console.log("Tracking and visibility checks passed:", Object.keys(pages).length, "routes scanned,",
     Object.keys(expected).length, "saved page inventories verified.");
 }
 

@@ -2,7 +2,7 @@
 
 import { ArrowRight, Star, MapPin, Users, FileCheck } from "lucide-react";
 import Link from "next/link";
-import { motion } from "framer-motion";
+
 import ZipFormModal from "@/components/ZipFormModal";
 import { trackCtaClick } from "@/lib/analytics";
 
@@ -32,20 +32,13 @@ export default function HeroSection({ headline, aepPreview = false, description,
       {/* Content */}
       <div className={`container relative z-10 pt-14 pb-6 md:pt-20 md:pb-8 ${aepPreview ? "min-h-[629px] sm:min-h-[410px] md:min-h-[487px]" : ""}`}>
         <div className="max-w-3xl">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, ease: "easeOut" }}
-          >
+          <div>
             <span className="inline-flex items-center gap-2 bg-white/15 backdrop-blur-sm text-white/90 text-sm font-medium px-4 py-1.5 rounded-full mb-6">
               <span className="w-1.5 h-1.5 rounded-full bg-[#0D9488]" />
               Trusted by 2,000,000+ Americans nationwide
             </span>
-          </motion.div>
-          <motion.h1
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.1, ease: "easeOut" }}
+          </div>
+          <h1
             className={`${aepPreview ? "text-[38px] md:text-[44px] lg:text-[50px] lg:w-[850px]" : `text-3xl md:text-4xl ${headline ? "lg:text-[42px]" : "lg:text-[50px]"}`} font-extrabold text-white leading-[1.15] mb-5`}
           >
             {headline ?? (
@@ -55,13 +48,8 @@ export default function HeroSection({ headline, aepPreview = false, description,
                 <span className="text-white" style={{ textShadow: '0 1px 4px rgba(0,0,0,0.35)' }}>Doesn&apos;t Have to be Confusing.</span>
               </>
             )}
-          </motion.h1>
-          <motion.p
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.2, ease: "easeOut" }}
-            className="text-white/80 text-lg md:text-xl leading-relaxed mb-8 max-w-xl"
-          >
+          </h1>
+          <p className="text-white/80 text-lg md:text-xl leading-relaxed mb-8 max-w-xl">
             {description ?? (aepPreview ? (
               <>
                 Review your Medicare Advantage and Part D options for 2027 before Annual
@@ -73,13 +61,9 @@ export default function HeroSection({ headline, aepPreview = false, description,
                 help you understand your options with clear, unbiased guidance.
               </>
             ))}
-          </motion.p>
+          </p>
           {aepPreview && (
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.3, ease: "easeOut" }}
-            >
+            <div>
               <Link
                 id={primaryCta?.id ?? "aep-hero-options"}
                 data-track-button={primaryCta?.id ?? "aep-hero-options"}
@@ -89,16 +73,11 @@ export default function HeroSection({ headline, aepPreview = false, description,
               >
                 {primaryCta?.label ?? "Learn About Your Options"}
               </Link>
-            </motion.div>
+            </div>
           )}
           {/* 3 journey buttons */}
           {!aepPreview && (
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.3, ease: "easeOut" }}
-            className="flex flex-col sm:flex-row gap-3"
-          >
+          <div className="flex flex-col sm:flex-row gap-3">
             <Link
               href="/medicare-101-course"
               onClick={() => trackCtaClick({ button_label: "I'm New to Medicare", destination: "/medicare-101-course", page_section: "hero" })}
@@ -141,29 +120,20 @@ export default function HeroSection({ headline, aepPreview = false, description,
                 </button>
               }
             />
-          </motion.div>
+          </div>
           )}
         </div>
       </div>
       {/* Trust bar: the preview adds 15% of the measured hero height at each breakpoint. */}
-      <motion.div
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ duration: 0.5, delay: 0.5 }}
+      <div
         className={`relative z-10 ${tallerPreview ? "mt-[161.2px] sm:mt-[127.4px] md:mt-[136px] lg:mt-[128.8px]" : "mt-10"} bg-[#0F1C35]/80 backdrop-blur-sm border-t border-white/10`}
       >
         <div className="container py-4">
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
-            {trustItems.map((item, index) => {
+            {trustItems.map((item) => {
               const Icon = item.icon;
               return (
-                <motion.div
-                  key={item.label}
-                  initial={{ opacity: 0, y: 8 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.3, delay: 0.5 + index * 0.06 }}
-                  className="flex items-center gap-2.5"
-                >
+                <div key={item.label} className="flex items-center gap-2.5">
                   <div className="w-8 h-8 rounded-md bg-white/10 flex items-center justify-center shrink-0">
                     <Icon className="w-4 h-4 text-[#0D9488]" />
                   </div>
@@ -173,12 +143,12 @@ export default function HeroSection({ headline, aepPreview = false, description,
                     </span>
                     <span className="text-[10px] text-white/55 block">{item.sublabel}</span>
                   </div>
-                </motion.div>
+                </div>
               );
             })}
           </div>
         </div>
-      </motion.div>
+      </div>
     </section>
   );
 }

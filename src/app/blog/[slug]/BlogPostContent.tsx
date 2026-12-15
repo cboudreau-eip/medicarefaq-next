@@ -37,7 +37,7 @@ import {
   Shield,
   User,
 } from "lucide-react";
-import { motion } from "framer-motion";
+
 import type { BlogArticleData, BlogSectionContent } from "@/lib/article-types";
 import EddieProTip from "@/components/EddieProTip";
 import InlineCardCTA from "@/components/InlineCardCTA";
@@ -49,7 +49,6 @@ import { trackPhoneClick } from "@/lib/analytics";
 import { getAuthorPhoto } from "@/lib/authors";
 /* ─── Markdown Inline Parser ─── */
 // Parses ***bold italic***, **bold**, *italic*, and [text](url) in a string and returns React nodes
-
 
 function renderParagraph(text: string, key: number | string, className?: string) {
   return (
@@ -459,11 +458,7 @@ export default function BlogPostContent({ article }: { article: BlogArticleData 
       {/* ─── Article Header ─── */}
       <section className="bg-[#1B2A4A] py-10 md:py-14">
         <div className="container max-w-6xl mx-auto px-4">
-          <motion.div
-            initial={{ opacity: 0, y: 15 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.4 }}
-          >
+          <div>
             {/* Category badge */}
             <div className="flex items-center gap-3 mb-5">
               <span
@@ -500,7 +495,7 @@ export default function BlogPostContent({ article }: { article: BlogArticleData 
               </span>
               <span>{article.dateUpdated ? `Updated: ${article.dateUpdated}` : article.date}</span>
             </div>
-          </motion.div>
+          </div>
         </div>
       </section>
 
@@ -783,7 +778,6 @@ export default function BlogPostContent({ article }: { article: BlogArticleData 
                   </div>
                 </div>
               )}
-
 
               {/* Related Articles */}
               {article.relatedSlugs && article.relatedSlugs.length > 0 && (() => {

@@ -1,7 +1,6 @@
 "use client";
 
 import { Star, MapPin, Users, FileCheck } from "lucide-react";
-import { motion } from "framer-motion";
 
 const trustItems = [
   { icon: Star, label: "BBB a+ Rated", sublabel: "Since 2015" },
@@ -16,17 +15,10 @@ export default function TrustBar() {
     <section className="bg-white border-b border-[#E5E7EB]">
       <div className="container py-6">
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
-          {trustItems.map((item, index) => {
+          {trustItems.map((item) => {
             const Icon = item.icon;
             return (
-              <motion.div
-                key={item.label}
-                initial={{ opacity: 0, y: 10 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.3, delay: index * 0.05 }}
-                className="flex items-center gap-3"
-              >
+              <div key={item.label} className="flex items-center gap-3">
                 <div className="w-10 h-10 rounded-lg bg-[#F5F7FA] flex items-center justify-center shrink-0">
                   <Icon className="w-5 h-5 text-[#1B2A4A]" />
                 </div>
@@ -36,7 +28,7 @@ export default function TrustBar() {
                   </span>
                   <span className="text-xs text-[#6B7280] block">{item.sublabel}</span>
                 </div>
-              </motion.div>
+              </div>
             );
           })}
         </div>

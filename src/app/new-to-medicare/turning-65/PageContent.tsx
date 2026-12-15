@@ -8,7 +8,7 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
-import { motion } from "framer-motion";
+
 import { trackPhoneClick } from "@/lib/analytics";
 import {
   CheckCircle2,
@@ -273,7 +273,7 @@ export default function Turning65() {
             </a>
             <a
               href="tel:+18883358996"
-              
+
               data-invoca-phone-number="18883358996"
               onClick={() => trackPhoneClick({ phone_number: "(888) 335-8996", page_section: "turning_65" })}
               className="invoca-phone inline-flex items-center gap-2 border border-slate-500 hover:border-white text-white font-semibold px-6 py-3 rounded-lg transition-colors"
@@ -315,7 +315,7 @@ export default function Turning65() {
                 <p className="text-xs text-teal-700 mb-3">Our licensed agents can guide you through enrollment.</p>
                 <a
                   href="tel:+18883358996"
-                  
+
                   data-invoca-phone-number="18883358996"
                   onClick={() => trackPhoneClick({ phone_number: "(888) 335-8996", page_section: "turning_65" })}
                   className="invoca-phone flex items-center gap-2 text-sm font-semibold text-teal-700 hover:text-teal-900"
@@ -384,14 +384,7 @@ export default function Turning65() {
 
                 <ol className="space-y-4 ml-0 md:ml-16 list-none">
                   {milestone.tasks.map((task, i) => (
-                    <motion.li
-                      key={i}
-                      initial={{ opacity: 0, x: -10 }}
-                      whileInView={{ opacity: 1, x: 0 }}
-                      viewport={{ once: true }}
-                      transition={{ delay: i * 0.1 }}
-                      className={`${milestone.bgColor} ${milestone.borderColor} border rounded-xl p-5`}
-                    >
+                    <li key={i} className={`${milestone.bgColor} ${milestone.borderColor} border rounded-xl p-5`}>
                       <div className="flex items-start gap-3">
                         <div className={`w-7 h-7 rounded-full ${milestone.color} flex items-center justify-center shrink-0 mt-0.5`}>
                           <span className="text-white text-xs font-bold">{i + 1}</span>
@@ -401,7 +394,7 @@ export default function Turning65() {
                           <p className="text-sm text-slate-600">{task.description}</p>
                         </div>
                       </div>
-                    </motion.li>
+                    </li>
                   ))}
                 </ol>
               </section>
@@ -540,7 +533,7 @@ export default function Turning65() {
                 <div className="flex flex-wrap gap-4">
                   <a
                     href="tel:+18883358996"
-                    
+
                     data-invoca-phone-number="18883358996"
                     onClick={() => trackPhoneClick({ phone_number: "(888) 335-8996", page_section: "turning_65" })}
                     className="invoca-phone inline-flex items-center gap-2 bg-teal-500 hover:bg-teal-400 text-white font-semibold px-6 py-3 rounded-lg transition-colors"

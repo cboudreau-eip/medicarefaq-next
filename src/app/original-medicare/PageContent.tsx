@@ -9,7 +9,7 @@ import GuideCta from "@/components/GuideCta";
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
-import { motion } from "framer-motion";
+
 import { trackCtaClick, trackPhoneClick } from "@/lib/analytics";
 import {
   Building2,

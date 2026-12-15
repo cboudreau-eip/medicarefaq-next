@@ -1,7 +1,7 @@
 "use client";
 
 import { Star, Quote } from "lucide-react";
-import { motion } from "framer-motion";
+
 import { useState, useEffect } from "react";
 import { getRandomReviews, type GoogleReview } from "@/lib/google-reviews";
 
@@ -16,13 +16,7 @@ export default function TestimonialsSection() {
   return (
     <section className="bg-[#F5F7FA] py-16 md:py-20">
       <div className="container">
-        <motion.div
-          initial={{ opacity: 0, y: 15 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.4 }}
-          className="text-center mb-12"
-        >
+        <div className="text-center mb-12">
           <span className="inline-flex items-center gap-2 text-[#C41230] font-semibold text-sm mb-3">
             <span className="w-6 h-px bg-[#C41230]" />
             REAL STORIES
@@ -40,15 +34,12 @@ export default function TestimonialsSection() {
             </svg>
             Verified Google Reviews | Elite Insurance Partners
           </p>
-        </motion.div>
+        </div>
 
         <div className="grid md:grid-cols-3 gap-6">
           {reviews.map((review, index) => (
-            <motion.div
+            <div
               key={review.name + index}
-              initial={{ opacity: 0, y: 15 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.3, delay: index * 0.08 }}
               className="bg-white rounded-xl p-6 border border-[#E5E7EB] relative flex flex-col"
             >
               <Quote className="w-8 h-8 text-[#E5E7EB] absolute top-5 right-5" />
@@ -72,7 +63,7 @@ export default function TestimonialsSection() {
                   Google Review
                 </span>
               </div>
-            </motion.div>
+            </div>
           ))}
         </div>
       </div>

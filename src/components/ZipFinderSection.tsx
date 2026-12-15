@@ -1,7 +1,7 @@
 "use client";
 
 import { MapPin, ArrowRight, Phone } from "lucide-react";
-import { motion } from "framer-motion";
+
 import ZipFormModal from "@/components/ZipFormModal";
 import { trackPhoneClick } from "@/lib/analytics";
 
@@ -16,13 +16,7 @@ export default function ZipFinderSection() {
       </div>
 
       <div className="container relative z-10">
-        <motion.div
-          initial={{ opacity: 0, y: 15 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.4 }}
-          className="text-center max-w-xl mx-auto"
-        >
+        <div className="text-center max-w-xl mx-auto">
           <span className="inline-flex items-center gap-2 text-[#0D9488] font-semibold text-sm mb-3">
             <span className="w-6 h-px bg-[#0D9488]" />
             LOCAL PLANS
@@ -66,7 +60,7 @@ export default function ZipFinderSection() {
           <p className="text-white/50 text-sm mt-5">
             No obligation. No spam. Just plan information for your area.
           </p>
-        </motion.div>
+        </div>
       </div>
     </section>
   );

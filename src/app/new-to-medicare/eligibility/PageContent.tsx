@@ -11,7 +11,7 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import GuideCta from "@/components/GuideCta";
-import { motion } from "framer-motion";
+
 import { trackPhoneClick } from "@/lib/analytics";
 import {
   CheckCircle2,
@@ -823,12 +823,7 @@ export default function Eligibility() {
               <ul className="space-y-6 list-none">
                 {eligibilityPaths.map((path) => (
                   <li key={path.title}>
-                    <motion.div
-                      initial={{ opacity: 0, y: 20 }}
-                      whileInView={{ opacity: 1, y: 0 }}
-                      viewport={{ once: true }}
-                      className={`${path.lightBg} ${path.borderColor} border rounded-xl p-6`}
-                    >
+                    <div className={`${path.lightBg} ${path.borderColor} border rounded-xl p-6`}>
                       <div className="flex items-start gap-4 mb-4">
                         <div
                           className={`w-12 h-12 rounded-xl ${path.color} flex items-center justify-center shrink-0`}
@@ -886,7 +881,7 @@ export default function Eligibility() {
                           </Link>
                         )}
                       </div>
-                    </motion.div>
+                    </div>
                   </li>
                 ))}
               </ul>

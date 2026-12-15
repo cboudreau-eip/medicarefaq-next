@@ -1,7 +1,7 @@
 "use client";
 
 import { ArrowRight, Clock } from "lucide-react";
-import { motion } from "framer-motion";
+
 import { trackCtaClick } from "@/lib/analytics";
 
 const resources = [
@@ -41,13 +41,7 @@ export default function ResourcesSection() {
   return (
     <section className="bg-white py-16 md:py-20">
       <div className="container">
-        <motion.div
-          initial={{ opacity: 0, y: 15 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.4 }}
-          className="text-center mb-12"
-        >
+        <div className="text-center mb-12">
           <span className="inline-flex items-center gap-2 text-[#059669] font-semibold text-sm mb-3">
             <span className="w-6 h-px bg-[#059669]" />
             LATEST UPDATES
@@ -60,19 +54,15 @@ export default function ResourcesSection() {
             Guides, answers, and tools, updated regularly by licensed Medicare
             professionals.
           </p>
-        </motion.div>
+        </div>
 
         <div className="grid md:grid-cols-3 gap-6">
-          {resources.map((resource, index) => (
-            <motion.a
+          {resources.map((resource) => (
+            <a
               key={resource.title}
               href={resource.href}
               data-track-button={resource.trackingId}
               onClick={() => trackCtaClick({ button_label: resource.title, destination: resource.href, page_section: "resources_section" })}
-              initial={{ opacity: 0, y: 15 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.3, delay: index * 0.08 }}
               className="group bg-white border border-[#E5E7EB] rounded-xl overflow-hidden hover:shadow-lg hover:shadow-black/5 transition-all duration-200"
             >
               {/* Top color bar */}
@@ -110,7 +100,7 @@ export default function ResourcesSection() {
                   </span>
                 </div>
               </div>
-            </motion.a>
+            </a>
           ))}
         </div>
       </div>

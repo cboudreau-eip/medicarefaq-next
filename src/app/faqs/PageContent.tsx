@@ -22,7 +22,7 @@ import {
   Accessibility,
   Eye,
 } from "lucide-react";
-import { motion } from "framer-motion";
+
 import { coverageArticles } from "@/lib/coverage-data";
 import { simpleFAQArticles } from "@/lib/simple-faq-data";
 import { trackPhoneClick } from "@/lib/analytics";
@@ -206,11 +206,7 @@ export default function FAQIndex({ categorySlug }: { categorySlug?: string }) {
         {/* ─── Page Header ─── */}
         <section className="bg-[#1B2A4A] py-12 md:py-16">
           <div className="container max-w-6xl mx-auto">
-            <motion.div
-              initial={false}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.4 }}
-            >
+            <div>
               <nav aria-label="Breadcrumb" className="text-sm text-white/50 mb-4 flex items-center gap-2">
                 <Link href="/" className="hover:text-white/80 transition-colors">Home</Link>
                 <ChevronRight className="w-3.5 h-3.5" aria-hidden="true" />
@@ -243,7 +239,7 @@ export default function FAQIndex({ categorySlug }: { categorySlug?: string }) {
                   Written by Licensed Agents
                 </span>
               </div>
-            </motion.div>
+            </div>
           </div>
         </section>
 
@@ -346,16 +342,10 @@ export default function FAQIndex({ categorySlug }: { categorySlug?: string }) {
                   </div>
                 ) : (
                   <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
-                    {filteredArticles.map((article, index) => (
-                      <motion.div
-                        key={article.slug}
-                        initial={false}
-                        whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: true }}
-                        transition={{ duration: 0.25, delay: Math.min(index * 0.02, 0.3) }}
-                      >
+                    {filteredArticles.map((article) => (
+                      <div key={article.slug}>
                         <ArticleCard article={article} />
-                      </motion.div>
+                      </div>
                     ))}
                   </div>
                 )}
@@ -396,16 +386,10 @@ export default function FAQIndex({ categorySlug }: { categorySlug?: string }) {
 
                 {/* 3 featured articles */}
                 <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
-                  {articles.slice(0, 3).map((article, index) => (
-                    <motion.div
-                      key={article.slug}
-                      initial={false}
-                      whileInView={{ opacity: 1, y: 0 }}
-                      viewport={{ once: true }}
-                      transition={{ duration: 0.25, delay: index * 0.06 }}
-                    >
+                  {articles.slice(0, 3).map((article) => (
+                    <div key={article.slug}>
                       <ArticleCard article={article} />
-                    </motion.div>
+                    </div>
                   ))}
                 </div>
 

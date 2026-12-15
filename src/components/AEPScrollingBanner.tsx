@@ -16,15 +16,11 @@ export default function AEPScrollingBanner({ stage }: { stage: AEPBannerStage })
           aria-label={`${message}. ${cta}`}
           className={styles.track}
         >
-          <div className={styles.loop} aria-hidden="true">
-            {Array.from({ length: 4 }, (_, index) => (
-              <p key={index} className={styles.message}>
-                <CalendarDays aria-hidden="true" className="h-4 w-4 shrink-0" />
-                <span>{message}</span>
-                <span className="underline underline-offset-2">{cta}</span>
-              </p>
-            ))}
-          </div>
+          <span className={styles.message} aria-hidden="true">
+            <CalendarDays aria-hidden="true" className="h-4 w-4 shrink-0" />
+            <span>{message}</span>
+            <span className="underline underline-offset-2">{cta}</span>
+          </span>
         </Link>
       </div>
     </aside>

@@ -46,7 +46,7 @@ import {
   Eye,
   Play,
 } from "lucide-react";
-import { motion } from "framer-motion";
+
 import type {
   CoverageArticleData,
   CoverageBadgeData,
@@ -290,14 +290,13 @@ export default function CoverageArticleContent({ article, sidebarLinks }: { arti
     }
   };
 
-
   return (
     <main className="flex-1">
 
       {/* ─── Article Header ─── */}
       <section className="bg-[#1B2A4A] py-10 md:py-14">
         <div className="container max-w-6xl mx-auto">
-          <motion.div initial={{ opacity: 0, y: 15 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4 }}>
+          <div>
             <div className="flex items-center gap-3 mb-5">
               <span className="bg-[#059669] text-white text-xs font-bold px-3 py-1 rounded-full tracking-wide uppercase">{article.enrollmentYear ? "Enrollment Guide" : "Coverage Q&A"}</span>
             </div>
@@ -314,7 +313,7 @@ export default function CoverageArticleContent({ article, sidebarLinks }: { arti
               <span className="flex items-center gap-1.5"><Calendar className="w-4 h-4" />Updated {article.dateUpdated}</span>
               <span className="flex items-center gap-1.5"><Clock className="w-4 h-4" />{article.readTime}</span>
             </div>
-          </motion.div>
+          </div>
         </div>
       </section>
 
@@ -873,7 +872,6 @@ export default function CoverageArticleContent({ article, sidebarLinks }: { arti
                   ))}
                 </div>
               </div>
-
 
               {/* Author Bios */}
               <div className="grid md:grid-cols-2 gap-4 mb-10">

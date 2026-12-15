@@ -86,17 +86,12 @@ const EMPLOYMENT_OPTIONS: { value: EmploymentStatus; label: string; description:
   },
 ];
 
-function TimelineEventCard({ event, index }: { event: TimelineEvent; index: number }) {
+function TimelineEventCard({ event }: { event: TimelineEvent }) {
   const [expanded, setExpanded] = useState(false);
   const IconComponent = ICON_MAP[event.icon] || Calendar;
 
   return (
-    <motion.div
-      initial={{ opacity: 0, x: -20 }}
-      animate={{ opacity: 1, x: 0 }}
-      transition={{ duration: 0.3, delay: index * 0.08 }}
-      className="relative pl-10 md:pl-14 pb-8 last:pb-0"
-    >
+    <div className="relative pl-10 md:pl-14 pb-8 last:pb-0">
       {/* Timeline line */}
       <div className="absolute left-[18px] md:left-[26px] top-0 bottom-0 w-px bg-[#E5E7EB] last:hidden" />
 
@@ -162,18 +157,13 @@ function TimelineEventCard({ event, index }: { event: TimelineEvent; index: numb
           )}
         </AnimatePresence>
       </div>
-    </motion.div>
+    </div>
   );
 }
 
 function ResultsSection({ result }: { result: CalculatorResult }) {
   return (
-    <motion.div
-      initial={{ opacity: 0, y: 20 }}
-      animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.5 }}
-      className="space-y-8"
-    >
+    <div className="space-y-8">
       {/* Summary Cards */}
       <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
         <div className="bg-white rounded-xl border border-[#E5E7EB] p-5 shadow-sm">
@@ -225,8 +215,8 @@ function ResultsSection({ result }: { result: CalculatorResult }) {
         </p>
 
         <div className="relative">
-          {result.events.map((event, index) => (
-            <TimelineEventCard key={event.id} event={event} index={index} />
+          {result.events.map((event) => (
+            <TimelineEventCard key={event.id} event={event} />
           ))}
         </div>
       </div>
@@ -296,7 +286,7 @@ function ResultsSection({ result }: { result: CalculatorResult }) {
           </div>
         </div>
       </div>
-    </motion.div>
+    </div>
   );
 }
 

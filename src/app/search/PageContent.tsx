@@ -25,7 +25,7 @@ import {
   ChevronDown,
 } from "lucide-react";
 import * as SelectPrimitive from "@radix-ui/react-select";
-import { motion, AnimatePresence } from "framer-motion";
+
 import { trackPhoneClick } from "@/lib/analytics";
 import {
   searchContent,
@@ -118,20 +118,14 @@ export default function SearchResults() {
   return (
     <div className="min-h-screen flex flex-col bg-[#F8F9FB]">
       {/* Navigation — Desktop */}
-      
 
       {/* Navigation — Mobile */}
-      
 
       <main className="flex-1">
         {/* ─── Search Header ─── */}
         <section className="bg-white border-b border-[#E5E7EB] py-8 md:py-10">
           <div className="container max-w-4xl mx-auto">
-            <motion.div
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.3 }}
-            >
+            <div>
               <nav className="text-sm text-[#9CA3AF] mb-4 flex items-center gap-2">
                 <Link href="/" className="hover:text-[#1B2A4A] transition-colors">
                   Home
@@ -179,7 +173,7 @@ export default function SearchResults() {
                   </p>
                 </div>
               )}
-            </motion.div>
+            </div>
           </div>
         </section>
 
@@ -248,12 +242,7 @@ export default function SearchResults() {
           <div className="container max-w-4xl mx-auto">
             {/* No query — show popular searches */}
             {!query && (
-              <motion.div
-                initial={{ opacity: 0, y: 10 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.3 }}
-                className="text-center py-12"
-              >
+              <div className="text-center py-12">
                 <div className="w-16 h-16 rounded-2xl bg-[#F5F7FA] flex items-center justify-center mx-auto mb-5">
                   <Search className="w-7 h-7 text-[#9CA3AF]" aria-hidden="true" />
                 </div>
@@ -275,17 +264,12 @@ export default function SearchResults() {
                     </button>
                   ))}
                 </div>
-              </motion.div>
+              </div>
             )}
 
             {/* Query but no results */}
             {query && results.length === 0 && (
-              <motion.div
-                initial={{ opacity: 0, y: 10 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.3 }}
-                className="text-center py-12"
-              >
+              <div className="text-center py-12">
                 <div className="w-16 h-16 rounded-2xl bg-[#FEF2F2] flex items-center justify-center mx-auto mb-5">
                   <Search className="w-7 h-7 text-[#F87171]" aria-hidden="true" />
                 </div>
@@ -314,17 +298,15 @@ export default function SearchResults() {
                   Browse all Coverage FAQs
                   <ArrowRight className="w-4 h-4" aria-hidden="true" />
                 </Link>
-              </motion.div>
+              </div>
             )}
 
             {/* Results list */}
             {query && filteredResults.length > 0 && (
               <div className="space-y-3">
-                <AnimatePresence mode="popLayout">
-                  {filteredResults.map((result, index) => (
-                    <ResultCard key={result.id} result={result} index={index} />
-                  ))}
-                </AnimatePresence>
+                {filteredResults.map((result) => (
+                  <ResultCard key={result.id} result={result} />
+                ))}
               </div>
             )}
 
@@ -375,23 +357,16 @@ export default function SearchResults() {
         </section>
       </main>
 
-      
     </div>
   );
 }
 
 /* ─── Result Card Component ─── */
-function ResultCard({ result, index }: { result: SearchResult; index: number }) {
+function ResultCard({ result }: { result: SearchResult }) {
   const badge = typeBadgeColors[result.type] || typeBadgeColors.page;
 
   return (
-    <motion.div
-      layout
-      initial={{ opacity: 0, y: 8 }}
-      animate={{ opacity: 1, y: 0 }}
-      exit={{ opacity: 0, y: -8 }}
-      transition={{ duration: 0.2, delay: Math.min(index * 0.03, 0.3) }}
-    >
+    <div>
       <Link
         href={result.href}
         className="group block bg-white border border-[#E5E7EB] rounded-xl p-5 hover:shadow-md hover:border-[#C41230]/20 transition-all duration-200"
@@ -462,6 +437,6 @@ function ResultCard({ result, index }: { result: SearchResult; index: number }) 
           </div>
         </div>
       </Link>
-    </motion.div>
+    </div>
   );
 }

@@ -3,8 +3,6 @@
   display: block;
   width: 100%;
   min-width: 0;
-  height: 24px;
-  overflow: hidden;
 }
 
 .track:focus-visible {
@@ -12,62 +10,14 @@
   outline-offset: -2px;
 }
 
-.track:hover .loop,
-.track:focus-visible .loop {
-  animation-play-state: paused;
-}
-
-.loop {
-  position: absolute;
-  top: 50%;
-  left: 0;
-  display: flex;
-  width: max-content;
-  animation: scroll-right 14s linear infinite;
-}
-
 .message {
   display: flex;
   align-items: center;
   gap: 8px;
-  flex: none;
-  margin: 0;
-  padding-right: 96px;
+  justify-content: center;
+  flex-wrap: wrap;
+  text-align: center;
   font-size: 14px;
   font-weight: 600;
   line-height: 20px;
-  white-space: nowrap;
-}
-
-@keyframes scroll-right {
-  from {
-    transform: translate(-25%, -50%);
-  }
-
-  to {
-    transform: translate(0, -50%);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .track {
-    height: auto;
-    overflow: visible;
-  }
-
-  .loop {
-    position: static;
-    width: auto;
-    animation: none;
-  }
-
-  .message {
-    display: block;
-    padding-right: 0;
-    white-space: normal;
-  }
-
-  .message:not(:first-child) {
-    display: none;
-  }
 }

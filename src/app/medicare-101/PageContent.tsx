@@ -10,7 +10,7 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import GuideCta from "@/components/GuideCta";
-import { motion } from "framer-motion";
+
 import { trackPhoneClick } from "@/lib/analytics";
 import { MEDICARE_COSTS } from "@/lib/medicare-costs";
 import {
@@ -226,23 +226,11 @@ const faqs = [
 ];
 
 /* ------------------------------------------------------------------ */
-/*  Animation variants                                                 */
-/* ------------------------------------------------------------------ */
-
-const fadeUp = {
-  hidden: { opacity: 0, y: 24 },
-  visible: (i: number) => ({
-    opacity: 1,
-    y: 0,
-    transition: { delay: i * 0.08, duration: 0.5, ease: [0.25, 0.46, 0.45, 0.94] as const },
-  }),
-};
-
-/* ------------------------------------------------------------------ */
 /*  Component                                                          */
 /* ------------------------------------------------------------------ */
 
-export default function Medicare101() {  const [activeSection, setActiveSection] = useState("what-is-medicare");
+export default function Medicare101() {
+  const [activeSection, setActiveSection] = useState("what-is-medicare");
   const [openFaq, setOpenFaq] = useState<number | null>(null);
 
   useEffect(() => {
@@ -268,10 +256,8 @@ export default function Medicare101() {  const [activeSection, setActiveSection]
   return (
     <div className="min-h-screen flex flex-col bg-white">
       {/* Navigation — Desktop */}
-      
 
       {/* Navigation — Mobile */}
-      
 
       <main className="flex-1">
         {/* Hero Section */}
@@ -281,12 +267,7 @@ export default function Medicare101() {  const [activeSection, setActiveSection]
             backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`,
           }} />
           <div className="max-w-6xl mx-auto px-4 relative">
-            <motion.nav
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              aria-label="Breadcrumb"
-              className="flex items-center gap-2 text-sm text-slate-400 mb-8"
-            >
+            <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-sm text-slate-400 mb-8">
               <ol className="flex items-center gap-2">
                 <li>
                   <Link href="/" className="hover:text-white transition-colors">
@@ -300,7 +281,7 @@ export default function Medicare101() {  const [activeSection, setActiveSection]
                   <span className="text-white">Medicare 101 Guide</span>
                 </li>
               </ol>
-            </motion.nav>
+            </nav>
 
             <div className="flex items-center gap-3 mb-6">
               <div className="w-12 h-12 rounded-xl bg-teal-500/20 flex items-center justify-center">
@@ -311,33 +292,18 @@ export default function Medicare101() {  const [activeSection, setActiveSection]
               </span>
             </div>
 
-            <motion.h1
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6 }}
-              className="text-4xl lg:text-5xl xl:text-6xl font-bold tracking-tight mb-6"
-            >
+            <h1 className="text-4xl lg:text-5xl xl:text-6xl font-bold tracking-tight mb-6">
               Medicare 101: Everything
               <br className="hidden lg:block" />
               You Need to Know
-            </motion.h1>
-            <motion.p
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.15 }}
-              className="text-lg lg:text-xl text-slate-300 max-w-3xl leading-relaxed mb-8"
-            >
+            </h1>
+            <p className="text-lg lg:text-xl text-slate-300 max-w-3xl leading-relaxed mb-8">
               Your complete guide to understanding Medicare — from the four parts
               of coverage to enrollment periods, costs, and choosing the right
               plan for your needs.
-            </motion.p>
+            </p>
 
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.3 }}
-              className="flex flex-wrap gap-4"
-            >
+            <div className="flex flex-wrap gap-4">
               <a
                 href="#four-parts"
                 className="inline-flex items-center gap-2 bg-teal-600 hover:bg-teal-700 text-white font-semibold px-6 py-3 rounded-lg transition-colors"
@@ -353,7 +319,7 @@ export default function Medicare101() {  const [activeSection, setActiveSection]
                 <Phone className="w-4 h-4" aria-hidden="true" />
                 Talk to an Agent
               </a>
-            </motion.div>
+            </div>
           </div>
         </section>
 
@@ -406,13 +372,7 @@ export default function Medicare101() {  const [activeSection, setActiveSection]
             <div className="flex-1 min-w-0 max-w-3xl order-first mx-auto xl:mx-0">
               {/* Section: What Is Medicare? */}
               <section id="what-is-medicare" className="mb-20">
-                <motion.div
-                  initial="hidden"
-                  whileInView="visible"
-                  viewport={{ once: true, margin: "-50px" }}
-                  variants={fadeUp}
-                  custom={0}
-                >
+                <div>
                   <h2 className="text-3xl lg:text-4xl font-bold text-slate-900 mb-6 tracking-tight">
                     What Is Medicare?
                   </h2>
@@ -461,19 +421,13 @@ export default function Medicare101() {  const [activeSection, setActiveSection]
                       </div>
                     ))}
                   </dl>
-                </motion.div>
+                </div>
               </section>
 
               {/* Section: The Four Parts */}
               <div className="mb-20"><GuideCta variant="medicare" /></div>
               <section id="four-parts" className="mb-20">
-                <motion.div
-                  initial="hidden"
-                  whileInView="visible"
-                  viewport={{ once: true, margin: "-50px" }}
-                  variants={fadeUp}
-                  custom={0}
-                >
+                <div>
                   <h2 className="text-3xl lg:text-4xl font-bold text-slate-900 mb-3 tracking-tight">
                     The Four Parts of Medicare
                   </h2>
@@ -481,19 +435,11 @@ export default function Medicare101() {  const [activeSection, setActiveSection]
                     Medicare is divided into four distinct parts, each covering
                     different aspects of your healthcare needs.
                   </p>
-                </motion.div>
+                </div>
 
                 <div className="space-y-8">
-                  {medicareParts.map((part, i) => (
-                    <motion.div
-                      key={part.part}
-                      initial="hidden"
-                      whileInView="visible"
-                      viewport={{ once: true, margin: "-50px" }}
-                      variants={fadeUp}
-                      custom={i}
-                      className="border border-slate-200 rounded-2xl overflow-hidden"
-                    >
+                  {medicareParts.map((part) => (
+                    <div key={part.part} className="border border-slate-200 rounded-2xl overflow-hidden">
                       {/* Part header */}
                       <div className={`${part.color} px-6 py-4 flex items-center gap-3`}>
                         <part.icon className="w-5 h-5 text-white" aria-hidden="true" />
@@ -558,20 +504,14 @@ export default function Medicare101() {  const [activeSection, setActiveSection]
                           </p>
                         </div>
                       </div>
-                    </motion.div>
+                    </div>
                   ))}
                 </div>
               </section>
 
               {/* Section: Eligibility */}
               <section id="eligibility" className="mb-20">
-                <motion.div
-                  initial="hidden"
-                  whileInView="visible"
-                  viewport={{ once: true, margin: "-50px" }}
-                  variants={fadeUp}
-                  custom={0}
-                >
+                <div>
                   <h2 className="text-3xl lg:text-4xl font-bold text-slate-900 mb-3 tracking-tight">
                     Who Is Eligible for Medicare?
                   </h2>
@@ -606,16 +546,8 @@ export default function Medicare101() {  const [activeSection, setActiveSection]
                         description:
                           "Individuals diagnosed with ALS (Lou Gehrig's disease) automatically qualify for Medicare as soon as their SSDI benefits begin — no 24-month waiting period.",
                       },
-                    ].map((item, i) => (
-                      <motion.li
-                        key={item.title}
-                        initial="hidden"
-                        whileInView="visible"
-                        viewport={{ once: true, margin: "-50px" }}
-                        variants={fadeUp}
-                        custom={i}
-                        className="flex gap-4 p-5 bg-slate-50 rounded-xl"
-                      >
+                    ].map((item) => (
+                      <li key={item.title} className="flex gap-4 p-5 bg-slate-50 rounded-xl">
                         <div className="w-10 h-10 rounded-lg bg-teal-100 flex items-center justify-center shrink-0">
                           <item.icon className="w-5 h-5 text-teal-600" aria-hidden="true" />
                         </div>
@@ -627,7 +559,7 @@ export default function Medicare101() {  const [activeSection, setActiveSection]
                             {item.description}
                           </p>
                         </div>
-                      </motion.li>
+                      </li>
                     ))}
                   </ul>
 
@@ -649,18 +581,12 @@ export default function Medicare101() {  const [activeSection, setActiveSection]
                       </div>
                     </div>
                   </aside>
-                </motion.div>
+                </div>
               </section>
 
               {/* Section: Enrollment Periods */}
               <section id="enrollment" className="mb-20">
-                <motion.div
-                  initial="hidden"
-                  whileInView="visible"
-                  viewport={{ once: true, margin: "-50px" }}
-                  variants={fadeUp}
-                  custom={0}
-                >
+                <div>
                   <h2 className="text-3xl lg:text-4xl font-bold text-slate-900 mb-3 tracking-tight">
                     Medicare Enrollment Periods
                   </h2>
@@ -669,19 +595,11 @@ export default function Medicare101() {  const [activeSection, setActiveSection]
                     understanding what Medicare covers. Missing your window can
                     result in lifelong penalties.
                   </p>
-                </motion.div>
+                </div>
 
                 <ul className="space-y-6 list-none">
-                  {enrollmentPeriods.map((period, i) => (
-                    <motion.li
-                      key={period.title}
-                      initial="hidden"
-                      whileInView="visible"
-                      viewport={{ once: true, margin: "-50px" }}
-                      variants={fadeUp}
-                      custom={i}
-                      className="border border-slate-200 rounded-xl p-6"
-                    >
+                  {enrollmentPeriods.map((period) => (
+                    <li key={period.title} className="border border-slate-200 rounded-xl p-6">
                       <div className="flex items-start gap-4">
                         <div className="w-10 h-10 rounded-lg bg-blue-100 flex items-center justify-center shrink-0">
                           <period.icon className="w-5 h-5 text-blue-600" aria-hidden="true" />
@@ -703,20 +621,14 @@ export default function Medicare101() {  const [activeSection, setActiveSection]
                           </aside>
                         </div>
                       </div>
-                    </motion.li>
+                    </li>
                   ))}
                 </ul>
               </section>
 
               {/* Section: Costs & Premiums */}
               <section id="costs" className="mb-20">
-                <motion.div
-                  initial="hidden"
-                  whileInView="visible"
-                  viewport={{ once: true, margin: "-50px" }}
-                  variants={fadeUp}
-                  custom={0}
-                >
+                <div>
                   <h2 className="text-3xl lg:text-4xl font-bold text-slate-900 mb-3 tracking-tight">
                     Medicare Costs & Premiums in 2026
                   </h2>
@@ -791,18 +703,12 @@ export default function Medicare101() {  const [activeSection, setActiveSection]
                       </div>
                     </div>
                   </aside>
-                </motion.div>
+                </div>
               </section>
 
               {/* Section: Supplement vs. Advantage */}
               <section id="supplement-vs-advantage" className="mb-20">
-                <motion.div
-                  initial="hidden"
-                  whileInView="visible"
-                  viewport={{ once: true, margin: "-50px" }}
-                  variants={fadeUp}
-                  custom={0}
-                >
+                <div>
                   <h2 className="text-3xl lg:text-4xl font-bold text-slate-900 mb-3 tracking-tight">
                     Medicare Supplement vs. Medicare Advantage
                   </h2>
@@ -902,37 +808,23 @@ export default function Medicare101() {  const [activeSection, setActiveSection]
                       <ArrowRight className="w-4 h-4" aria-hidden="true" />
                     </Link>
                   </div>
-                </motion.div>
+                </div>
               </section>
 
               {/* Section: FAQs */}
               <section id="faqs" className="mb-20">
-                <motion.div
-                  initial="hidden"
-                  whileInView="visible"
-                  viewport={{ once: true, margin: "-50px" }}
-                  variants={fadeUp}
-                  custom={0}
-                >
+                <div>
                   <h2 className="text-3xl lg:text-4xl font-bold text-slate-900 mb-3 tracking-tight">
                     Frequently Asked Questions
                   </h2>
                   <p className="text-lg text-slate-500 mb-8">
                     Quick answers to the most common Medicare questions.
                   </p>
-                </motion.div>
+                </div>
 
                 <ul className="space-y-3 list-none">
                   {faqs.map((faq, i) => (
-                    <motion.li
-                      key={i}
-                      initial="hidden"
-                      whileInView="visible"
-                      viewport={{ once: true, margin: "-50px" }}
-                      variants={fadeUp}
-                      custom={i}
-                      className="border border-slate-200 rounded-xl overflow-hidden"
-                    >
+                    <li key={i} className="border border-slate-200 rounded-xl overflow-hidden">
                       <button
                         onClick={() => setOpenFaq(openFaq === i ? null : i)}
                         aria-expanded={openFaq === i}
@@ -956,21 +848,14 @@ export default function Medicare101() {  const [activeSection, setActiveSection]
                           </div>
                         </div>
                       )}
-                    </motion.li>
+                    </li>
                   ))}
                 </ul>
               </section>
 
               {/* Section: Next Steps */}
               <section id="next-steps">
-                <motion.div
-                  initial="hidden"
-                  whileInView="visible"
-                  viewport={{ once: true, margin: "-50px" }}
-                  variants={fadeUp}
-                  custom={0}
-                  className="bg-[#0B1F3F] rounded-2xl p-8 lg:p-12 text-white"
-                >
+                <div className="bg-[#0B1F3F] rounded-2xl p-8 lg:p-12 text-white">
                   <h2 className="text-3xl font-bold mb-4 tracking-tight">
                     Ready to Find the Right Medicare Plan?
                   </h2>
@@ -1020,14 +905,13 @@ export default function Medicare101() {  const [activeSection, setActiveSection]
                       </li>
                     ))}
                   </ul>
-                </motion.div>
+                </div>
               </section>
             </div>
           </div>
         </div>
       </main>
 
-      
     </div>
   );
 }

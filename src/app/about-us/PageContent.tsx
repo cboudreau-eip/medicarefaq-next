@@ -7,7 +7,7 @@
  */
 
 import Link from "next/link";
-import { motion } from "framer-motion";
+
 import { trackCtaClick, trackPhoneClick } from "@/lib/analytics";
 import {
   Shield,
@@ -95,57 +95,33 @@ const testimonials = [
   },
 ];
 
-const fadeUp = {
-  hidden: { opacity: 0, y: 24 },
-  visible: (i: number) => ({
-    opacity: 1,
-    y: 0,
-    transition: { delay: i * 0.1, duration: 0.5, ease: [0.25, 0.46, 0.45, 0.94] as const },
-  }),
-};
-
-export default function About() {  return (
+export default function About() {
+  return (
     <div className="min-h-screen flex flex-col bg-white">
       {/* Navigation — Desktop */}
-      
 
       {/* Navigation — Mobile */}
-      
 
       <main className="flex-1">
         {/* Hero Section */}
         <section className="bg-[#0B1F3F] text-white py-20 lg:py-28">
           <div className="max-w-6xl mx-auto px-4">
-            <motion.nav
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              className="flex items-center gap-2 text-sm text-slate-400 mb-8"
-            >
+            <nav className="flex items-center gap-2 text-sm text-slate-400 mb-8">
               <Link href="/" className="hover:text-white transition-colors">
                 Home
               </Link>
               <ChevronRight className="w-3.5 h-3.5" aria-hidden="true" />
               <span className="text-white">About Us</span>
-            </motion.nav>
+            </nav>
 
-            <motion.h1
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6 }}
-              className="text-4xl lg:text-5xl font-bold tracking-tight mb-6"
-            >
+            <h1 className="text-4xl lg:text-5xl font-bold tracking-tight mb-6">
               About MedicareFAQ
-            </motion.h1>
-            <motion.p
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.15 }}
-              className="text-lg lg:text-xl text-slate-300 max-w-3xl leading-relaxed"
-            >
+            </h1>
+            <p className="text-lg lg:text-xl text-slate-300 max-w-3xl leading-relaxed">
               One of the leading Medicare insurtech brokerages in the country,
               specializing in exceptional Medicare coverage through education and
               compassionate agent connections.
-            </motion.p>
+            </p>
           </div>
         </section>
 
@@ -153,13 +129,7 @@ export default function About() {  return (
         <section className="py-16 lg:py-24">
           <div className="max-w-6xl mx-auto px-4">
             <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-start">
-              <motion.div
-                initial="hidden"
-                whileInView="visible"
-                viewport={{ once: true, margin: "-50px" }}
-                variants={fadeUp}
-                custom={0}
-              >
+              <div>
                 <span className="inline-block text-xs font-semibold tracking-widest text-teal-600 uppercase mb-4">
                   Who We Are
                 </span>
@@ -190,16 +160,9 @@ export default function About() {  return (
                     impacting our clients.
                   </p>
                 </div>
-              </motion.div>
+              </div>
 
-              <motion.div
-                initial="hidden"
-                whileInView="visible"
-                viewport={{ once: true, margin: "-50px" }}
-                variants={fadeUp}
-                custom={1}
-                className="flex flex-col gap-6"
-              >
+              <div className="flex flex-col gap-6">
                 {/* YouTube video */}
                 <div className="rounded-2xl overflow-hidden shadow-lg aspect-video">
                   <iframe
@@ -241,7 +204,7 @@ export default function About() {  return (
                   ))}
                 </dl>
                 </div>
-              </motion.div>
+              </div>
             </div>
           </div>
         </section>
@@ -249,14 +212,7 @@ export default function About() {  return (
         {/* Our Medicare Educator */}
         <section className="py-16 lg:py-24 bg-slate-50">
           <div className="max-w-6xl mx-auto px-4">
-            <motion.div
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true, margin: "-50px" }}
-              variants={fadeUp}
-              custom={0}
-              className="grid lg:grid-cols-2 gap-6 lg:gap-8 items-center"
-            >
+            <div className="grid lg:grid-cols-2 gap-6 lg:gap-8 items-center">
               {/* Text column */}
               <div>
               <span className="inline-block text-xs font-semibold tracking-widest text-teal-600 uppercase mb-4">
@@ -298,37 +254,25 @@ export default function About() {  return (
                   className="w-full max-w-md rounded-2xl shadow-xl object-cover"
                 />
               </div>
-            </motion.div>
+            </div>
           </div>
         </section>
         {/* Core Values */}
         <section className="py-16 lg:py-24">
           <div className="max-w-6xl mx-auto px-4">
-            <motion.div
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true, margin: "-50px" }}
-              variants={fadeUp}
-              custom={0}
-              className="text-center mb-14"
-            >
+            <div className="text-center mb-14">
               <span className="inline-block text-xs font-semibold tracking-widest text-teal-600 uppercase mb-4">
                 What Guides Us
               </span>
               <h2 className="text-3xl lg:text-4xl font-bold text-slate-900 tracking-tight">
                 Our Core Values
               </h2>
-            </motion.div>
+            </div>
 
             <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-              {coreValues.map((value, i) => (
-                <motion.div
+              {coreValues.map((value) => (
+                <div
                   key={value.title}
-                  initial="hidden"
-                  whileInView="visible"
-                  viewport={{ once: true, margin: "-30px" }}
-                  variants={fadeUp}
-                  custom={i}
                   className="bg-white border border-slate-200 rounded-xl p-6 hover:shadow-lg hover:border-slate-300 transition-all duration-300"
                 >
                   <div
@@ -342,7 +286,7 @@ export default function About() {  return (
                   <p className="text-sm text-slate-500 leading-relaxed">
                     {value.description}
                   </p>
-                </motion.div>
+                </div>
               ))}
             </div>
           </div>
@@ -351,14 +295,7 @@ export default function About() {  return (
         {/* Growth & Awards */}
         <section className="py-16 lg:py-24 bg-[#0B1F3F] text-white">
           <div className="max-w-6xl mx-auto px-4">
-            <motion.div
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true, margin: "-50px" }}
-              variants={fadeUp}
-              custom={0}
-              className="text-center mb-14"
-            >
+            <div className="text-center mb-14">
               <span className="inline-block text-xs font-semibold tracking-widest text-teal-400 uppercase mb-4">
                 Recognition
               </span>
@@ -369,53 +306,37 @@ export default function About() {  return (
                 Nationally recognized as an industry leader and top workplace
                 since 2014.
               </p>
-            </motion.div>
+            </div>
 
             <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-14">
-              {awards.map((award, i) => (
-                <motion.div
+              {awards.map((award) => (
+                <div
                   key={award.title}
-                  initial="hidden"
-                  whileInView="visible"
-                  viewport={{ once: true, margin: "-30px" }}
-                  variants={fadeUp}
-                  custom={i}
                   className="bg-white/5 border border-white/10 rounded-xl p-6 text-center hover:bg-white/10 transition-colors"
                 >
                   <Trophy className="w-8 h-8 text-amber-400 mx-auto mb-3" aria-hidden="true" />
                   <h3 className="text-lg font-bold">{award.title}</h3>
                   <p className="text-sm text-slate-400">{award.subtitle}</p>
-                </motion.div>
+                </div>
               ))}
             </div>
 
-            <motion.div
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true, margin: "-50px" }}
-              variants={fadeUp}
-              custom={0}
-            >
+            <div>
               <h3 className="text-xl font-bold mb-6 text-center">
                 Workplace Recognitions
               </h3>
               <div className="grid sm:grid-cols-2 gap-4 max-w-3xl mx-auto">
-                {workplaceAwards.map((award, i) => (
-                  <motion.div
+                {workplaceAwards.map((award) => (
+                  <div
                     key={award}
-                    initial="hidden"
-                    whileInView="visible"
-                    viewport={{ once: true }}
-                    variants={fadeUp}
-                    custom={i}
                     className="flex items-center gap-3 bg-white/5 border border-white/10 rounded-lg px-5 py-3"
                   >
                     <Award className="w-5 h-5 text-amber-400 shrink-0" aria-hidden="true" />
                     <span className="text-sm text-slate-300">{award}</span>
-                  </motion.div>
+                  </div>
                 ))}
               </div>
-            </motion.div>
+            </div>
           </div>
         </section>
 
@@ -423,12 +344,7 @@ export default function About() {  return (
         <section className="py-16 lg:py-24">
           <div className="max-w-6xl mx-auto px-4">
             <div className="grid lg:grid-cols-2 gap-8">
-              <motion.div
-                initial="hidden"
-                whileInView="visible"
-                viewport={{ once: true, margin: "-50px" }}
-                variants={fadeUp}
-                custom={0}
+              <div
                 className="bg-white border border-slate-200 rounded-xl p-8 hover:shadow-lg transition-shadow"
               >
                 <div className="flex items-center gap-3 mb-5">
@@ -448,14 +364,9 @@ export default function About() {  return (
                   our readers, empowering them to make informed decisions about
                   their healthcare.
                 </p>
-              </motion.div>
+              </div>
 
-              <motion.div
-                initial="hidden"
-                whileInView="visible"
-                viewport={{ once: true, margin: "-50px" }}
-                variants={fadeUp}
-                custom={1}
+              <div
                 className="bg-white border border-slate-200 rounded-xl p-8 hover:shadow-lg transition-shadow"
               >
                 <div className="flex items-center gap-3 mb-5">
@@ -475,7 +386,7 @@ export default function About() {  return (
                   and information needed for a successful future with your
                   Medicare coverage.
                 </p>
-              </motion.div>
+              </div>
             </div>
           </div>
         </section>
@@ -483,14 +394,7 @@ export default function About() {  return (
         {/* Testimonials */}
         <section className="py-16 lg:py-24 bg-slate-50">
           <div className="max-w-6xl mx-auto px-4">
-            <motion.div
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true, margin: "-50px" }}
-              variants={fadeUp}
-              custom={0}
-              className="text-center mb-14"
-            >
+            <div className="text-center mb-14">
               <div className="flex items-center justify-center gap-1 mb-4">
                 {[...Array(5)].map((_, i) => (
                   <Star
@@ -505,26 +409,18 @@ export default function About() {  return (
               <p className="text-slate-500 mt-2">
                 Based on 2,500+ verified client reviews
               </p>
-            </motion.div>
+            </div>
 
             <div className="grid md:grid-cols-3 gap-6">
-              {testimonials.map((t, i) => (
-                <motion.blockquote
-                  key={t.author}
-                  initial="hidden"
-                  whileInView="visible"
-                  viewport={{ once: true, margin: "-30px" }}
-                  variants={fadeUp}
-                  custom={i}
-                  className="bg-white border border-slate-200 rounded-xl p-6"
-                >
+              {testimonials.map((t) => (
+                <blockquote key={t.author} className="bg-white border border-slate-200 rounded-xl p-6">
                   <p className="text-slate-600 leading-relaxed mb-4 italic">
                     "{t.quote}"
                   </p>
                   <footer className="text-sm font-semibold text-slate-900">
                     {t.author}
                   </footer>
-                </motion.blockquote>
+                </blockquote>
               ))}
             </div>
           </div>
@@ -533,31 +429,17 @@ export default function About() {  return (
         {/* Contact Info */}
         <section className="py-16 lg:py-24">
           <div className="max-w-6xl mx-auto px-4">
-            <motion.div
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true, margin: "-50px" }}
-              variants={fadeUp}
-              custom={0}
-              className="text-center mb-14"
-            >
+            <div className="text-center mb-14">
               <span className="inline-block text-xs font-semibold tracking-widest text-teal-600 uppercase mb-4">
                 Get In Touch
               </span>
               <h2 className="text-3xl lg:text-4xl font-bold text-slate-900 tracking-tight">
                 Contact Us
               </h2>
-            </motion.div>
+            </div>
 
             <div className="grid sm:grid-cols-3 gap-6 max-w-3xl mx-auto">
-              <motion.div
-                initial="hidden"
-                whileInView="visible"
-                viewport={{ once: true }}
-                variants={fadeUp}
-                custom={0}
-                className="text-center p-6"
-              >
+              <div className="text-center p-6">
                 <div className="w-12 h-12 bg-teal-50 rounded-xl flex items-center justify-center mx-auto mb-4">
                   <MapPin className="w-6 h-6 text-teal-600" aria-hidden="true" />
                 </div>
@@ -567,16 +449,9 @@ export default function About() {  return (
                   <br />
                   Tampa, FL 33634
                 </p>
-              </motion.div>
+              </div>
 
-              <motion.div
-                initial="hidden"
-                whileInView="visible"
-                viewport={{ once: true }}
-                variants={fadeUp}
-                custom={1}
-                className="text-center p-6"
-              >
+              <div className="text-center p-6">
                 <div className="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center mx-auto mb-4">
                   <Phone className="w-6 h-6 text-blue-600" aria-hidden="true" />
                 </div>
@@ -593,16 +468,9 @@ export default function About() {  return (
                 <p className="text-xs text-slate-400 mt-1">
                   Fax: (727) 230-8362
                 </p>
-              </motion.div>
+              </div>
 
-              <motion.div
-                initial="hidden"
-                whileInView="visible"
-                viewport={{ once: true }}
-                variants={fadeUp}
-                custom={2}
-                className="text-center p-6"
-              >
+              <div className="text-center p-6">
                 <div className="w-12 h-12 bg-amber-50 rounded-xl flex items-center justify-center mx-auto mb-4">
                   <Mail className="w-6 h-6 text-amber-600" aria-hidden="true" />
                 </div>
@@ -615,7 +483,7 @@ export default function About() {  return (
                     info@medicarefaq.com
                   </a>
                 </p>
-              </motion.div>
+              </div>
             </div>
           </div>
         </section>
@@ -651,8 +519,6 @@ export default function About() {  return (
         </section>
       </main>
 
-      
-    
 </div>
   );
 }

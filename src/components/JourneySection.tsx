@@ -1,7 +1,7 @@
 "use client";
 
 import { ArrowRight, CheckCircle, Compass, Briefcase } from "lucide-react";
-import { motion } from "framer-motion";
+
 import Link from "next/link";
 import ZipFormModal from "@/components/ZipFormModal";
 import { trackCtaClick } from "@/lib/analytics";
@@ -75,13 +75,7 @@ export default function JourneySection() {
   return (
     <section className="bg-white py-16 md:py-20">
       <div className="container">
-        <motion.div
-          initial={{ opacity: 0, y: 15 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.4 }}
-          className="text-center mb-12"
-        >
+        <div className="text-center mb-12">
           <span className="inline-flex items-center gap-2 text-[#D97706] font-semibold text-sm mb-3">
             <span className="w-6 h-px bg-[#D97706]" />
             PERSONALIZED GUIDANCE
@@ -94,18 +88,14 @@ export default function JourneySection() {
             Everyone's situation is different. Choose the path that matches yours and we'll
             guide you through exactly what you need to know.
           </p>
-        </motion.div>
+        </div>
 
         <div className="grid md:grid-cols-3 gap-6">
-          {journeyPaths.map((path, index) => {
+          {journeyPaths.map((path) => {
             const Icon = path.icon;
             return (
-              <motion.div
+              <div
                 key={path.title}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.4, delay: index * 0.1 }}
                 className="group border border-[#E5E7EB] rounded-xl overflow-hidden hover:shadow-lg hover:shadow-black/5 transition-all duration-200"
               >
                 {/* Card header with image */}
@@ -197,7 +187,7 @@ export default function JourneySection() {
                     </Link>
                   )}
                 </div>
-              </motion.div>
+              </div>
             );
           })}
         </div>
