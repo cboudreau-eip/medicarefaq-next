@@ -1,0 +1,32 @@
+[
+  {
+    "key": "oklahoma-part-d",
+    "path": "/medicare-part-d/oklahoma/",
+    "slug": "oklahoma",
+    "title": "Medicare Part D Plans in Oklahoma: Compare 2027 Coverage"
+  },
+  {
+    "key": "maine-part-d",
+    "path": "/medicare-part-d/maine/",
+    "slug": "maine",
+    "title": "Medicare Part D Plans in Maine: Compare 2027 Coverage"
+  },
+  {
+    "key": "new-hampshire-part-d",
+    "path": "/medicare-part-d/new-hampshire/",
+    "slug": "new-hampshire",
+    "title": "Medicare Part D Plans in New Hampshire: Compare 2027 Coverage"
+  },
+  {
+    "key": "colorado-part-d",
+    "path": "/medicare-part-d/colorado/",
+    "slug": "colorado",
+    "title": "Medicare Part D Plans in Colorado: Compare 2027 Coverage"
+  },
+  {
+    "key": "wisconsin-part-d",
+    "path": "/medicare-part-d/wisconsin/",
+    "slug": "wisconsin",
+    "title": "Medicare Part D Plans in Wisconsin: Compare 2027 Coverage"
+  }
+]
