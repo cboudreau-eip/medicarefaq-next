@@ -4,42 +4,42 @@
   "name": "Florida",
   "title": "Medicare Part D Plans in Florida: Compare 2027 Coverage",
   "seoTitle": "Medicare Part D Plans in Florida: Compare 2027 Coverage",
-  "description": "Compare 2027 Florida Part D plans and carriers, premiums, deductibles, pharmacies and total drug costs, with enrollment guidance and SHINE counseling.",
-  "checked": "December 4, 2026",
+  "description": "Compare all 11 Florida Part D plans for 2027, check Wellcare and Humana deductible tiers and estimate pharmacy costs for seasonal travel.",
+  "checked": "December 15, 2026",
   "date": "2026-12-04",
   "ship": "SHINE",
   "phone": "1-800-963-5337",
   "shipUrl": "https://elderaffairs.org/contact-us/",
   "path": "/medicare-part-d/florida/",
   "keyTakeaways": [
-    "Compare the exact plan and medication list, not the carrier name or premium alone.",
-    "Stand-alone Part D plans serve Florida statewide; pharmacy access and costs still vary.",
-    "The examples use 2027 coverage and were checked December 4, 2026."
+    "Check the deductible by drug tier.",
+    "Verify preferred pricing at both stores.",
+    "Include the months you spend outside Florida."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Part D fits your Florida Medicare coverage",
+      "text": "Why do two $700 deductibles work differently in Florida?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "With Original Medicare, you can add a stand-alone prescription drug plan, including when you have a Medigap policy. Most Medicare Advantage plans include Part D. Do not add a separate drug plan to an HMO or PPO without checking the consequences: it can disenroll you from that Medicare Advantage coverage. [Medicare explains the two drug-coverage routes](https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage)."
+      "content": "For 2027, Wellcare Value Script and Wellcare Classic both list a $700 deductible in Florida. The [Wellcare benefit summary](https://www.wellcare.com/-/media/pdfs/pdp-2027/sb/s4802_2027_na_sb_pdp_7017529eng_m.ashx) applies it to tiers 2 through 5 on Value Script and to all tiers on Classic. A person filling a tier 1 medicine in January could therefore face a different bill on each plan."
     },
     {
       "type": "paragraph",
-      "content": "This guide compares **stand-alone 2027 Florida PDPs**, not county Medicare Advantage drug plans. Return to the [Florida Medicare hub](/medicare-by-state/florida/) for the overall choice or the [Florida Medigap guide](/medicare-supplement-plans/florida/) for supplemental medical coverage."
+      "content": "Check where each insurer places your prescription before using the deductible column. The eleven options below are stand-alone policies for people who need separate drug coverage. If you already have Medicare Advantage with drug benefits, start with that plan’s own formulary. Use [Medicare Plan Finder](https://www.medicare.gov/plan-compare/) for a personalized 2027 estimate."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare 2027 Florida plans and carriers",
+      "text": "How Florida’s Wellcare and Humana tiers compare",
       "id": "plan-comparison"
     },
     {
       "type": "paragraph",
-      "content": "The [CMS November 2026 landscape for 2027](https://www.cms.gov/medicare/coverage/prescription-drug-coverage) lists **11 stand-alone PDPs in Florida**. The selected examples below illustrate different premiums and deductible designs; they are not rankings or recommendations. Premiums are the total Part D plan premium before Extra Help, income-related surcharges or late penalties."
+      "content": "The eleven Florida options in the [November CMS file](https://www.cms.gov/medicare/coverage/prescription-drug-coverage) include both Florida Blue plans and all three Humana options. Check the tier rules behind each deductible. Employer-only policies are excluded. Monthly rates precede income adjustments, late penalties and Extra Help."
     },
     {
       "type": "table",
@@ -51,96 +51,143 @@
       ],
       "rows": [
         [
-          "Wellcare Classic (PDP)",
+          "Wellcare Classic (PDP) — Wellcare",
           "S4802-083",
           "$7.30",
           "$700.00"
         ],
         [
-          "Wellcare Value Script (PDP)",
+          "Wellcare Value Script (PDP) — Wellcare",
           "S4802-146",
           "$5.30",
           "$700.00"
         ],
         [
-          "Humana Value Rx Plan (PDP)",
+          "SilverScript Choice (PDP) — Aetna Medicare",
+          "S5601-022",
+          "$126.00",
+          "$700.00"
+        ],
+        [
+          "HealthSpring Assurance Rx (PDP) — HealthSpring",
+          "S5715-032",
+          "$9.30",
+          "$700.00"
+        ],
+        [
+          "Humana Basic Rx Plan (PDP) — Humana",
+          "S5884-105",
+          "$90.30",
+          "$700.00"
+        ],
+        [
+          "Humana Premier Rx Plan (PDP) — Humana",
+          "S5884-157",
+          "$135.20",
+          "$350.00"
+        ],
+        [
+          "Humana Value Rx Plan (PDP) — Humana",
           "S5884-190",
           "$45.20",
           "$687.00"
+        ],
+        [
+          "BlueMedicare Premier Rx (PDP) — Florida Blue",
+          "S5904-001",
+          "$164.60",
+          "$700.00"
+        ],
+        [
+          "BlueMedicare Complete Rx (PDP) — Florida Blue",
+          "S5904-002",
+          "$326.00",
+          "$700.00"
+        ],
+        [
+          "AARP Medicare Rx Saver from UHC (PDP) — UnitedHealthcare",
+          "S5921-356",
+          "$149.20",
+          "$700.00"
+        ],
+        [
+          "AARP Medicare Rx Preferred from UHC (PDP) — UnitedHealthcare",
+          "S5921-383",
+          "$184.10",
+          "$300.00"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "In the [Wellcare 2027 summary](https://www.wellcare.com/-/media/pdfs/pdp-2027/sb/s4802_2027_na_sb_pdp_7017529eng_m.ashx), Florida Value Script applies its $700 deductible to tiers 2–5, while Classic applies it to all tiers. The [Humana Value Rx Florida summary](https://assets.humana.com/is/content/humana/S5884190000SB27pdf) shows $0 deductible for tiers 1–2 and $687 for tiers 3–5. A lower deductible is not enough to establish a lower total cost."
+      "content": "Value Script costs $5.30 a month and Classic costs $7.30. Their annual premium difference is $24. Look up your medication under both S4802-146 and S4802-083. If one plan places it on a different tier, use that plan’s own tier rules to estimate your first refill."
     },
     {
       "type": "paragraph",
-      "content": "The same CMS file also lists SilverScript Choice, HealthSpring Assurance Rx, Humana Basic Rx and Premier Rx, BlueMedicare Premier Rx and Complete Rx, and AARP Medicare Rx Saver and Preferred from UHC. Include all available options in a personalized search. Match the contract/plan ID and year when reviewing documents."
+      "content": "Humana Value Rx takes a third approach. Florida policy S5884-190 has no deductible for tiers 1 and 2. The $687 deductible applies to tiers 3 through 5. At $45.20 a month, this plan costs $478.80 more in annual premiums than Value Script. Check how much you might save across all your prescriptions. [Read the 2027 Humana benefit summary](https://assets.humana.com/is/content/humana/S5884190000SB27pdf)."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Use annual costs, not just monthly premiums",
+      "text": "A Florida example with two generics and two stores",
       "id": "annual-costs"
     },
     {
       "type": "paragraph",
-      "content": "For a full year, calculate **12 monthly premiums + expected covered-drug out-of-pocket costs**, then account separately for any surcharge, penalty or noncovered drugs. Medicare Plan Finder can estimate spending after you enter the exact prescriptions and pharmacies. A deductible is part of drug spending, so do not add it twice to an estimate that already includes it."
+      "content": "Humana’s Florida summary lists a 30-day tier 1 retail copay of $1 at a standard pharmacy and $0 at a preferred one. For tier 2 the corresponding amounts are $4 and $0. Suppose you fill one covered drug on each of those tiers at each of twelve 30-day pickups."
     },
     {
       "type": "table",
       "headers": [
         "2027 example",
         "Premium-only cost for 12 months",
-        "What is still missing"
+        "What to check next"
       ],
       "rows": [
         [
           "Wellcare Value Script: $5.30 × 12",
           "$63.60",
-          "Your medication and pharmacy costs"
+          "Tier 1 exemption"
         ],
         [
           "Wellcare Classic: $7.30 × 12",
           "$87.60",
-          "Your medication and pharmacy costs"
+          "First fill"
         ],
         [
           "Humana Value Rx: $45.20 × 12",
           "$542.40",
-          "Your medication and pharmacy costs"
+          "Preferred pharmacy"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "The premium difference between the Value Script and Humana examples is **$478.80 per year**. A drug list that costs more under the lower-premium option can erase that difference. This is arithmetic using published premiums, not a prediction of anyone’s savings."
+      "content": "The standard location would collect $60 across those pickups and the preferred location would collect $0. Add $542.40 in yearly premiums for totals of $602.40 and $542.40. This comparison changes only the pharmacy. It assumes the published copays apply at each fill and excludes other prescriptions."
     },
     {
       "type": "paragraph",
-      "content": "CMS sets the [2027 standard Part D deductible at $700 and covered-drug out-of-pocket threshold at $2,400](https://www.cms.gov/files/document/2027-announcement.pdf). Plans can use lower deductibles. Premiums and noncovered drugs are outside the covered-drug spending cap; it is not a ceiling on every pharmacy-related expense."
+      "content": "For 2027, [CMS sets a $700 standard deductible and a $2,400 out-of-pocket threshold](https://www.cms.gov/files/document/2027-announcement.pdf) for covered Part D drugs. Premiums and uncovered purchases fall outside that threshold."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Check medicines, pharmacies and travel",
+      "text": "Which pharmacy should a seasonal Florida resident use?",
       "id": "drug-pharmacy-check"
     },
     {
       "type": "list",
       "items": [
-        "Enter each drug’s exact name, strength, quantity and refill frequency in [Medicare Plan Finder](https://www.medicare.gov/plan-compare/).",
-        "Check formulary inclusion, tier, prior authorization, step therapy and quantity limits. Ask the prescriber about alternatives or an exception if needed.",
-        "Compare the pharmacies you actually use. In-network does not always mean preferred pricing; compare retail and mail order and the permitted days’ supply.",
-        "If you spend part of the year outside Florida, check the specific out-of-state pharmacies and refill rules. Statewide PDP availability does not make every pharmacy preferred.",
-        "Save the year, plan ID, drug list and date of your comparison; verify the final premium and effective date before enrolling."
+        "Mark the months you expect to fill each prescription in Florida.",
+        "Choose a pharmacy near your Florida home and one near the place you stay for the summer. Verify that both locations participate in the same policy.",
+        "Ask for the preferred or standard price at each address. A chain’s name alone cannot establish what you will pay at a particular branch.",
+        "For an extended trip, confirm your next eligible refill date and whether you can order a longer supply before leaving."
       ],
       "ordered": true
     },
     {
       "type": "paragraph",
-      "content": "A concrete pharmacy example: Humana Value Rx’s 2027 Florida summary lists a 30-day tier-1 copay of **$0 at preferred retail versus $1 at standard retail**, and tier 2 at **$0 versus $4**. Those amounts do not describe every drug or carrier. Check the plan’s formulary and pharmacy directory for your prescriptions."
+      "content": "For example, a Sarasota resident making eight preferred pickups at home and four standard pickups while away would pay $20 for the two generics in the example. An annual quote using only the Sarasota store would miss that expense. [Medicare explains pharmacy networks](https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/pharmacies)."
     },
     {
       "type": "heading",
@@ -150,11 +197,11 @@
     },
     {
       "type": "paragraph",
-      "content": "Ask [Florida SHINE](https://elderaffairs.org/contact-us/) for free counseling at **1-800-963-5337** (TDD/TTY 1-800-955-8770). [Social Security’s Extra Help application](https://www.ssa.gov/medicare/part-d-extra-help) is available before or after Part D enrollment. Enter your assistance status correctly when comparing premiums and refills. The optional plan form on this page does not apply for Extra Help."
+      "content": "Florida SHINE counselors can compare your usual stores with a temporary location. Bring the complete medication list, the months you expect to be away and the plan numbers from your quotes. [SHINE](https://elderaffairs.org/contact-us/) offers free counseling at **1-800-963-5337**."
     },
     {
       "type": "paragraph",
-      "content": "For Medicare premium help, review [Medicare Savings Programs](/faqs/medicare-savings-programs/). The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) can spread covered drug payments, but it is not a discount and does not replace assistance screening."
+      "content": "Ask SHINE about [Extra Help](https://www.ssa.gov/medicare/part-d-extra-help) for drug costs and [Medicare Savings Programs](/faqs/medicare-savings-programs/) for medical premiums. The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) changes when you pay covered expenses without discounting them."
     },
     {
       "type": "heading",
@@ -164,11 +211,11 @@
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s annual enrollment period runs **October 15–December 7**, generally for coverage starting January 1. At this review date, December 4, 2026, the 2027 enrollment window is still open. Recheck the applicable year if reading later. Other opportunities depend on initial eligibility or a qualifying special enrollment event. See [Medicare enrollment rules](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan)."
+      "content": "If you permanently relocate outside your plan’s service area, check the [special enrollment period](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods) for a move. Tell the insurer when your permanent address changes and confirm the effective date of any new coverage."
     },
     {
       "type": "paragraph",
-      "content": "The January–March Medicare Advantage Open Enrollment Period is not a general stand-alone PDP switching window for people already in Original Medicare. A move or a change in assistance may create a [Special Enrollment Period](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods), but its allowed changes and deadline depend on the situation. Confirm employer or retiree coverage consequences before joining a new drug plan."
+      "content": "The [October 15–December 7 enrollment window](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan) for January 2027 has closed. The January 1–March 31 Medicare Advantage window does not give Original Medicare members a general right to change drug plans. If you qualify for Medicare for the first time this year, check your initial enrollment dates."
     },
     {
       "type": "heading",
@@ -189,21 +236,25 @@
         ],
         [
           "Florida",
-          "Available stand-alone PDPs and their state-specific plan IDs and premiums"
+          "Florida’s eleven individual plans have their own drug lists, premiums and tier rules."
         ],
         [
           "County / pharmacy / individual",
-          "Medicare Advantage alternatives, accessible pharmacies, preferred pricing, drug lists and assistance status"
+          "Check the addresses you use in Florida and while traveling. Medicare Advantage availability varies by county."
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "Need help with premiums or prescription costs? See [Help Paying Medicare Costs in Florida](/medicare-by-state/florida/help-paying-medicare-costs/) for assistance screening and official application routes."
+      "content": "For local applications, see [help paying Medicare costs in Florida](/medicare-by-state/florida/help-paying-medicare-costs/). If you qualify through disability, see [Medicare under 65 in Florida](/medicare-by-state/florida/medicare-under-65/)."
     },
     {
       "type": "paragraph",
-      "content": "Starting Medicare before 65? Read [Medicare Under 65 in Florida: Eligibility and Coverage](/medicare-by-state/florida/medicare-under-65/) for state supplement access, enrollment timing and coverage comparisons."
+      "content": "Review the [Florida Medicare hub](/medicare-by-state/florida/) and [Medigap guide](/medicare-supplement-plans/florida/). Original Medicare can be paired with a stand-alone plan. Adding one to an Advantage HMO or PPO can end that medical coverage. Check retiree benefits first. [Medicare explains the coverage choices](https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage)."
+    },
+    {
+      "type": "paragraph",
+      "content": "Confirm how your regular and seasonal pharmacies will bill the new plan before [changing Medicare coverage in Florida](/medicare-by-state/florida/changing-medicare-coverage/). A gap in creditable prescription coverage can lead to a late enrollment penalty."
     },
     {
       "type": "heading",
@@ -213,7 +264,7 @@
     },
     {
       "type": "paragraph",
-      "content": "Sources checked December 4, 2026. Eligibility and plan details can change. Confirm the coverage year and your own circumstances before applying or enrolling."
+      "content": "Reviewed December 15, 2026. Plan prices and IDs reflect the November 1 CMS release for 2027. Copays come from the Florida Humana Value Rx benefit summary. The examples use hypothetical refill schedules. Confirm your formulary, tier, authorization requirements, quantity limits and final costs directly with your insurer."
     },
     {
       "type": "list",
@@ -228,23 +279,25 @@
         "[Special Enrollment Periods](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods)",
         "[SHINE](https://elderaffairs.org/contact-us/)",
         "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
-        "[Payment Plan](https://www.medicare.gov/prescription-payment-plan)"
+        "[Payment Plan](https://www.medicare.gov/prescription-payment-plan)",
+        "[Medicare pharmacy networks](https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/pharmacies)",
+        "[Plan Finder](https://www.medicare.gov/plan-compare/)"
       ],
       "ordered": false
     }
   ],
   "faqs": [
     {
-      "q": "Are Florida Part D plans the same in every county?",
-      "a": "The stand-alone PDP examples in this guide serve Florida statewide. Pharmacy access, preferred pricing and your medications still affect cost. Medicare Advantage drug plans have their own service areas."
+      "q": "Does a tier 1 exemption mean my drug will always be free?",
+      "a": "An exemption means that deductible does not apply to the tier. Check the copay, pharmacy status and prescribed quantity separately."
     },
     {
-      "q": "Does the lowest premium mean the cheapest drug coverage?",
-      "a": "No. Compare annual premiums plus the expected cost of your covered prescriptions at your pharmacies. Formulary restrictions and assistance eligibility also matter."
+      "q": "Do I need a second drug plan for the months outside Florida?",
+      "a": "For a temporary stay, first check the existing policy’s network and refill options at your destination. If you permanently move, contact the insurer about the service area and your enrollment rights."
     },
     {
-      "q": "Can I add a separate Part D plan to Medicare Advantage?",
-      "a": "Most Medicare Advantage plans include drug coverage. Adding a separate drug plan to an HMO or PPO can disenroll you from that coverage. Confirm your plan type and the Medicare rules first."
+      "q": "Why are eleven plans listed when the examples focus on three?",
+      "a": "The table includes the full individual Florida market in the CMS file. The examples show how deductible tiers and pharmacy prices work. Compare all available plans for your own drug list."
     }
   ],
   "sources": [
@@ -291,6 +344,15 @@
     [
       "Payment Plan",
       "https://www.medicare.gov/prescription-payment-plan"
+    ],
+    [
+      "Medicare pharmacy networks",
+      "https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/pharmacies"
+    ],
+    [
+      "Plan Finder",
+      "https://www.medicare.gov/plan-compare/"
     ]
-  ]
+  ],
+  "modified": "2026-12-15"
 }
