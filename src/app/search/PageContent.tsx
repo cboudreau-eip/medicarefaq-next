@@ -28,11 +28,11 @@ import * as SelectPrimitive from "@radix-ui/react-select";
 
 import { trackPhoneClick } from "@/lib/analytics";
 import {
-  searchContent,
+  rankResults,
   getTypeCounts,
-  getTotalContentCount,
+  type SearchEntry,
   type SearchResult,
-} from "@/lib/search-index";
+} from "@/lib/search-ranking";
 
 /* ─── Type filter config ─── */
 const typeFilters = [
@@ -63,7 +63,7 @@ const popularSearches = [
   "hearing aids",
 ];
 
-export default function SearchResults() {
+export default function SearchResults({ index }: { index: SearchEntry[] }) {
   const searchParams = useSearchParams();
   const initialQuery = searchParams?.get("q") || "";
 
@@ -83,9 +83,9 @@ export default function SearchResults() {
     window.scrollTo(0, 0);
   }, []);
 
-  const results = useMemo(() => searchContent(query), [query]);
+  const results = useMemo(() => rankResults(index, query), [index, query]);
   const typeCounts = useMemo(() => getTypeCounts(results), [results]);
-  const totalContent = useMemo(() => getTotalContentCount(), []);
+  const totalContent = index.length;
 
   const filteredResults = useMemo(() => {
     if (activeFilter === "all") return results;

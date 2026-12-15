@@ -33,7 +33,7 @@ function fixture() {
       get_session_id: () => "test session",
     },
     "@/lib/navigation-data": { utilityLinks: [] },
-    "@/lib/search-index": {},
+    "@/lib/use-search-suggestions": { useSearchSuggestions: () => ({ results: [] }) },
   };
   function load(path, alias) {
     const exports = {};

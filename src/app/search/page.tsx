@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import SiteLayout from "@/components/SiteLayout";
+import { searchIndex } from "@/lib/search-index";
 import SearchResults from "./PageContent";
 
 // Render search content in the initial response so CTA tags are present
@@ -25,7 +26,7 @@ export default function Page() {
   return (
     <SiteLayout>
       <Suspense fallback={<div className="container py-20 text-center text-gray-500">Loading search...</div>}>
-        <SearchResults />
+        <SearchResults index={searchIndex} />
       </Suspense>
     </SiteLayout>
   );

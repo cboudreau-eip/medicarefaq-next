@@ -1,13 +1,13 @@
 "use client";
 
 import { Search, Phone, X } from "lucide-react";
-import { useState, useRef, useEffect, useMemo } from "react";
+import { useState, useRef, useEffect } from "react";
 import Link from "next/link";
 import ZipFormModal from "@/components/ZipFormModal";
 import { trackPhoneClick } from "@/lib/analytics";
 import { appendPostHogParams } from "@/lib/posthog-params";
 import { captureEvent } from "@/lib/posthog/client";
-import { searchContent, type SearchResult } from "@/lib/search-index";
+import { useSearchSuggestions } from "@/lib/use-search-suggestions";
 
 const LOGO_URL = "/images/medicarefaq-logo.png";
 
@@ -32,11 +32,7 @@ export default function HeaderBar({ centeredLogo = false }: { centeredLogo?: boo
   const searchRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
 
-  // Use the unified search index for results
-  const results = useMemo(() => {
-    if (query.trim().length < 2) return [];
-    return searchContent(query).slice(0, 8); // Max 8 results in dropdown
-  }, [query]);
+  const { results, status, load } = useSearchSuggestions(query, 8);
 
   // Show dropdown when there are results or query is long enough
   useEffect(() => {
@@ -132,6 +128,7 @@ export default function HeaderBar({ centeredLogo = false }: { centeredLogo?: boo
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               onFocus={() => {
+                load();
                 if (query.trim().length >= 2) setShowDropdown(true);
               }}
               onKeyDown={handleKeyDown}
@@ -151,10 +148,12 @@ export default function HeaderBar({ centeredLogo = false }: { centeredLogo?: boo
           {/* Results Dropdown */}
           {showDropdown && (
             <div className="absolute top-full left-0 right-0 mt-2 bg-white rounded-xl shadow-xl border border-slate-200 overflow-hidden z-50">
-              {results.length > 0 ? (
+              {status ? (
+                <p role="status" className="px-4 py-3 text-sm text-slate-600">{status}</p>
+              ) : results.length > 0 ? (
                 <>
                   <ul className="py-1 max-h-[400px] overflow-y-auto">
-                    {results.map((result: SearchResult, i: number) => (
+                    {results.map((result, i: number) => (
                       <li key={result.id}>
                         <Link
                           href={result.href}

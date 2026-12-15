@@ -1,11 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { useState, useRef, useEffect } from "react";
-import { useRouter } from "next/navigation";
 import SiteLayout from "@/components/SiteLayout";
-import { searchContent, type SearchResult } from "@/lib/search-index";
-import { BookOpen, Shield, HelpCircle, Phone, Search, ArrowRight } from "lucide-react";
+import { BookOpen, Shield, HelpCircle, Phone, ArrowRight } from "lucide-react";
 
 const paths = [
   {
@@ -35,40 +32,6 @@ const paths = [
 ];
 
 export default function NotFound() {
-  const router = useRouter();
-  const [query, setQuery] = useState("");
-  const [results, setResults] = useState<SearchResult[]>([]);
-  const [showDropdown, setShowDropdown] = useState(false);
-  const searchRef = useRef<HTMLDivElement>(null);
-
-  useEffect(() => {
-    if (query.trim().length < 2) {
-      setResults([]);
-      setShowDropdown(false);
-      return;
-    }
-    const found = searchContent(query).slice(0, 6);
-    setResults(found);
-    setShowDropdown(found.length > 0);
-  }, [query]);
-
-  useEffect(() => {
-    const handleClick = (e: MouseEvent) => {
-      if (searchRef.current && !searchRef.current.contains(e.target as Node)) {
-        setShowDropdown(false);
-      }
-    };
-    document.addEventListener("mousedown", handleClick);
-    return () => document.removeEventListener("mousedown", handleClick);
-  }, []);
-
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (query.trim()) {
-      router.push(`/search/?q=${encodeURIComponent(query.trim())}`);
-    }
-  };
-
   return (
     <SiteLayout>
       {/* Hero */}
