@@ -1,0 +1,200 @@
+{
+  "title": "2027 Medicare Premiums vs Social Security COLA",
+  "slug": "2027-social-security-cola-vs-medicare-costs-your-net-gain",
+  "category": "costs",
+  "sections": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "what-the-2027-cola-means-for-your-medicare-costs",
+      "text": "What the 2027 COLA Means for Your Medicare Costs"
+    },
+    {
+      "type": "paragraph",
+      "content": "Each fall, the Social Security Administration announces a cost-of-living adjustment, or COLA, that increases monthly benefits starting in January. For 2027, that increase arrives alongside a higher Medicare Part B premium, which is typically deducted straight from your Social Security check. A larger gross benefit does not automatically translate into more spending money once that premium comes out."
+    },
+    {
+      "type": "paragraph",
+      "content": "Some retirees see their deposit grow by a meaningful amount. Others notice the increase barely covers the added Medicare cost. This article walks through how the 2027 COLA is calculated, what is changing with Part B and Part D premiums, and how you can figure out your actual net gain rather than relying on the headline percentage."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "how-the-2027-social-security-cola-is-calculated",
+      "text": "How the 2027 Social Security COLA Is Calculated"
+    },
+    {
+      "type": "paragraph",
+      "content": "The COLA is based on changes in the Consumer Price Index for Urban Wage Earners and Clerical Workers, known as CPI-W, measured from the third quarter of one year to the third quarter of the next. The Social Security Administration compares average prices from July, August, and September against the same months from the prior year, and the percentage difference becomes the official COLA. This method ties your benefit increase to a specific basket of goods and a specific measurement window, not to overall inflation you may be feeling at the grocery store or pharmacy."
+    },
+    {
+      "type": "paragraph",
+      "content": "The SSA typically announces the official COLA percentage in October, with the new benefit amounts taking effect the following January. Because the formula only captures a three-month snapshot, the COLA can feel smaller than expected even in years when prices continue climbing through the rest of the year. You can review how the SSA explains this calculation on its [Social Security COLA information page](https://www.ssa.gov/)."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "average-monthly-benefit-increase-for-2027",
+      "text": "Average Monthly Benefit Increase for 2027"
+    },
+    {
+      "type": "paragraph",
+      "content": "Hypothetical example: if your current monthly benefit is $1,800 and the announced COLA is 2.5%, your gross benefit would increase by $45, bringing your new monthly amount to $1,845 before any Medicare deduction. Someone receiving $2,500 a month under the same percentage would see a $62.50 increase instead. Your personal increase always scales with your current benefit amount, so comparing your dollar increase to a neighbor's or a national average figure will not tell you much on its own."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "whats-changing-with-medicare-part-b-and-part-d-premiums-in-2027",
+      "text": "What's Changing with Medicare Part B and Part D Premiums in 2027"
+    },
+    {
+      "type": "paragraph",
+      "content": "Part B premiums tend to rise most years, driven by projected increases in health care spending, utilization of services, and program costs across the Medicare population. For 2026, the standard Part B premium is $202.90 a month, up from $185 in 2025. Part D premiums vary by the private insurer and plan you choose, so your specific increase depends on which plan you are enrolled in rather than a single national figure; the 2026 average Part D premium is estimated at $34.50."
+    },
+    {
+      "type": "paragraph",
+      "content": "When you add up your total Medicare cost picture for the year, several pieces matter beyond the premium alone:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Part B premium: the standard monthly amount deducted from most Social Security checks, $202.90 in 2026",
+        "Part B deductible: the amount you pay before Medicare starts sharing costs for covered services, $283 in 2026",
+        "Part D premium: your specific plan's monthly cost, which varies by carrier and may change at renewal",
+        "IRMAA surcharges: additional amounts added to both Part B and Part D premiums for higher-income beneficiaries"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "The Part B deductible applies before Medicare begins paying its share of outpatient and medical costs, so it factors into your total yearly spending even though it is not deducted from your Social Security check the way the premium is. You can confirm current premium and deductible figures directly on the [Medicare Part B costs page](https://www.medicare.gov/basics/costs/medicare-costs)."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "calculating-your-net-gain-cola-increase-minus-medicare-cost-increase",
+      "text": "Calculating Your Net Gain: COLA Increase Minus Medicare Cost Increase"
+    },
+    {
+      "type": "paragraph",
+      "content": "Your net gain is simply your gross COLA dollar increase minus the increase in your Part B premium, and any change in your Part D or Medigap premium. Hypothetical example: if your benefit increases by $45 under the COLA, and your Part B premium rises by about $18 from the prior year, your net gain before other premium changes would be roughly $27 a month. If you also pay a Part D plan whose premium rose by $5, your net gain narrows further to around $22."
+    },
+    {
+      "type": "paragraph",
+      "content": "Most beneficiaries are protected from an actual decrease in their net Social Security deposit by the hold-harmless provision, which generally prevents your check from dropping due to a Part B premium increase, as long as the increase in your premium does not exceed your COLA dollar amount. This protection does not apply to everyone, including some people newly enrolled in Part B or those who pay their premium directly rather than through a Social Security deduction. You can read more about how this rule works on the [SSA Medicare premiums overview](https://www.ssa.gov/)."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "a-step-by-step-way-to-check-your-own-numbers",
+      "text": "A Step-by-Step Way to Check Your Own Numbers"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Find your current monthly Social Security benefit amount from your latest statement or online account",
+        "Apply the official 2027 COLA percentage once announced to calculate your gross dollar increase",
+        "Subtract the new Part B premium amount from your gross increase",
+        "Factor in any change to your Part D premium or Medigap premium, if either is deducted or billed separately",
+        "Compare the result to last year's net deposit to see your true month-to-month difference"
+      ]
+    },
+    {
+      "type": "eddie-pro-tip",
+      "content": "Before assuming your COLA increase disappears into premium hikes, actually run the subtraction with your own numbers once the official 2027 figures are published. Many retirees overestimate how much a premium increase eats into their raise, while others are surprised by a Part D plan renewal that quietly raised their premium more than Part B did. A five-minute calculation beats guessing."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "who-might-see-a-smaller-net-gain-or-none-at-all",
+      "text": "Who Might See a Smaller Net Gain (or None at All)"
+    },
+    {
+      "type": "paragraph",
+      "content": "Higher-income retirees may see a smaller net gain because of IRMAA, an income-related adjustment that increases both Part B and Part D premiums above the standard amount. For 2026, an individual with income above $109,000, or a married couple filing jointly above $218,000, moves into a higher IRMAA bracket, with Part B premiums ranging from $284.10 to $689.90 depending on income level, and Part D surcharges adding $14.50 to $91.00 on top of your plan premium. Because IRMAA is based on income from two years earlier, a change in your 2025 tax return could affect your 2027 premiums."
+    },
+    {
+      "type": "paragraph",
+      "content": "Beneficiaries juggling multiple supplemental premiums, such as a Medigap policy alongside a Part D plan, may also see their increase absorbed by several smaller cost changes rather than one large one. Even so, most retirees still come out ahead overall, even when the margin feels thin. Understanding where your specific costs are rising helps you see the full picture instead of just the premium headline."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "how-to-protect-your-net-gain-when-you-review-your-coverage",
+      "text": "How to Protect Your Net Gain When You Review Your Coverage"
+    },
+    {
+      "type": "paragraph",
+      "content": "The fall enrollment window gives you a chance to compare plans and see whether a lower-cost option still covers your doctors and prescriptions. Switching to a different Part D plan or Medicare Advantage plan during this period can sometimes offset a rising premium elsewhere, without requiring you to give up the coverage you rely on."
+    },
+    {
+      "type": "callout",
+      "calloutType": "tip",
+      "calloutTitle": "Compare total costs, not just the premium",
+      "calloutText": "A plan with a lower monthly premium can still cost more overall if it has higher copays, a higher deductible, or does not cover your specific medications. Look at the full picture before switching."
+    },
+    {
+      "type": "paragraph",
+      "content": "A licensed agent can walk through your specific numbers, including your current premiums, your prescriptions, and your preferred doctors, without pressuring you to decide immediately. This kind of review can help you spot whether a different plan would protect more of your COLA increase without sacrificing the coverage you depend on."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "frequently-asked-questions",
+      "text": "Frequently Asked Questions"
+    },
+    {
+      "type": "faq",
+      "faqs": [
+        {
+          "question": "Do I need to decide on a new plan right away?",
+          "answer": "No. There is usually a defined enrollment window each fall to compare your options, so you have time to review plan changes, check your doctors and prescriptions, and make a decision without rushing."
+        },
+        {
+          "question": "Will I have to talk to a pushy salesperson if I ask for help?",
+          "answer": "Licensed Medicare agents are expected to explain your options clearly and let you decide at your own pace. You can ask questions, take time to think, and are not obligated to enroll during any single conversation."
+        },
+        {
+          "question": "Can I just calculate this myself without help?",
+          "answer": "Yes, the steps outlined above are something you can work through on your own once official 2027 figures are released. A second opinion from a licensed agent can still help catch savings or plan details you might miss."
+        },
+        {
+          "question": "How do I know which sources to trust for accurate 2027 numbers?",
+          "answer": "Rely on official announcements from the Social Security Administration and Medicare.gov rather than estimates or third-party predictions. These sources publish the confirmed COLA percentage and premium amounts once finalized, typically in the fall."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "making-sense-of-your-2027-numbers",
+      "text": "Making Sense of Your 2027 Numbers"
+    },
+    {
+      "type": "paragraph",
+      "content": "Knowing your real net gain, rather than just the announced COLA percentage, helps you budget with confidence instead of guesswork. Once official 2027 figures are released, take a few minutes to run your own numbers against your current Medicare costs, including your Part B premium, Part D plan, and any Medigap coverage."
+    },
+    {
+      "type": "paragraph",
+      "content": "If the math feels uncertain or you want a second set of eyes, a licensed agent can compare your options against your specific doctors, prescriptions, and budget, helping you protect as much of your increase as possible heading into the new year."
+    }
+  ],
+  "seoTitle": "2027 Medicare Premiums vs Social Security COLA",
+  "seoDescription": "See how the 2027 Medicare premiums and Social Security COLA interact, and learn to calculate what you'll actually keep each month.",
+  "excerpt": "Your 2027 Social Security COLA may look like a raise, but a higher Medicare Part B premium eats into it. Learn how to calculate your true net increase.",
+  "keyTakeaways": [
+    "The Social Security COLA is based on CPI-W data from July through September, not overall inflation you may feel day to day",
+    "Medicare Part B premiums are typically deducted directly from your Social Security check, reducing your net COLA increase",
+    "For 2026, the standard Part B premium rose to $202.90 a month, up from $185 in 2025, with further increases expected in 2027",
+    "Your dollar increase from the COLA scales with your current benefit amount, so percentages alone do not reveal your actual take-home change",
+    "Calculating your true net gain requires subtracting Part B and Part D premium increases from your gross COLA increase"
+  ],
+  "image": "/images/generated/2027-social-security-cola-vs-medicare-costs-your-net-gain-3197a76c6e69.png",
+  "relatedSlugs": [],
+  "sourceUrl": "https://www.al.com/news/2026/12/social-security-benefits-are-going-up-in-2027-but-medicare-eating-away-at-the-increase.html",
+  "pipelineId": "disc-7968e4648cb3abfe2c186d7d50d6520a1b64fd9c878c596877a53ac9b7d578dd",
+  "id": "pipeline-2027-social-security-cola-vs-medicare-costs-your-net-gain",
+  "updatedAt": "2026-12-15T15:13:31.603Z",
+  "createdAt": "2026-12-15T15:13:31.603Z"
+}
