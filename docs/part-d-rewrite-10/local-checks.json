@@ -1,0 +1,152 @@
+{
+  "checked": "2026-12-15T16:13:19.490Z",
+  "base": "http://localhost:3042",
+  "ok": true,
+  "results": [
+    {
+      "key": "vermont-part-d",
+      "url": "http://localhost:3042/medicare-part-d/vermont/",
+      "words": 1240,
+      "ctaFraction": 0.132,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "maryland-part-d",
+      "url": "http://localhost:3042/medicare-part-d/maryland/",
+      "words": 1209,
+      "ctaFraction": 0.133,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "florida-part-d",
+      "url": "http://localhost:3042/medicare-part-d/florida/",
+      "words": 1271,
+      "ctaFraction": 0.131,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/vermont/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/vermont/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/vermont/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/vermont/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/vermont/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/maryland/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/maryland/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/maryland/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/maryland/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/maryland/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/florida/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/florida/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/florida/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/florida/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/florida/changing-medicare-coverage/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}
