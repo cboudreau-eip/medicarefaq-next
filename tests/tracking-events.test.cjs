@@ -24,7 +24,7 @@ function fixture() {
   };
   const modules = {
     react, "react-dom": { createPortal: node => node },
-    "./globals.css": {}, "vwo-smartcode-nextjs": { VWOScript: "VWO" },
+    "./globals.css": {},
     "next/navigation": { usePathname: () => window.location.pathname },
     "posthog-js/react": { PostHogProvider: "TestProvider" },
     "posthog-js": {

@@ -57,7 +57,7 @@ minor path; the main CMS is the in-repo GitHub editor below.
 - Lead capture: `src/app/api/lead-gen`, `contact`, `validate-zip`, `ZipForm*` components,
   `src/lib/demographics-redirect.ts` (posts to demographics.medicarecompared.com). Regulated PII.
 - Decision kit: `src/lib/decision-kit*`, `src/app/api/decision-kit` (n8n webhook, Vercel Blob, consent).
-- Analytics: PostHog (`PostHogProvider`, `src/lib/analytics.ts`, `posthog-params.ts`), GTM, VWO,
+- Analytics: PostHog (`PostHogProvider`, `src/lib/analytics.ts`, `posthog-params.ts`), GTM, and
   Invoca (`InvocaRefresh`). CTAs carry stable button IDs for tracking — preserve them.
 - Heatmap (first-party): `src/lib/heatmap`, `/api/heatmap/*`, `HeatmapTracker`.
 - Chat widget: `ChatWidget.tsx`, gated by `ENABLE_CHAT`.

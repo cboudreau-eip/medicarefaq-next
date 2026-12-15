@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Script from "next/script";
-import { VWOScript } from "vwo-smartcode-nextjs";
 import HeatmapTracker from "@/components/HeatmapTracker";
 import InvocaRefresh from "@/components/InvocaRefresh";
 import ChatWidget from "@/components/ChatWidget";
@@ -83,9 +82,6 @@ export default function RootLayout({
           strategy="afterInteractive"
           src="https://solutions.invocacdn.com/js/invoca-latest.min.js"
         />
-
-        {/* VWO SmartCode */}
-        <VWOScript accountId="735615" />
 
         {/* Google Tag Manager */}
         <Script
