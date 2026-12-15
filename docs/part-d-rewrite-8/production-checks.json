@@ -1,0 +1,248 @@
+{
+  "checked": "2026-12-15T15:22:14.994Z",
+  "base": "https://www.medicarefaq.com",
+  "ok": true,
+  "results": [
+    {
+      "key": "oklahoma-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/oklahoma/",
+      "words": 1146,
+      "ctaFraction": 0.146,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "maine-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/maine/",
+      "words": 1152,
+      "ctaFraction": 0.148,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "new-hampshire-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/new-hampshire/",
+      "words": 1181,
+      "ctaFraction": 0.135,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "colorado-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/colorado/",
+      "words": 1155,
+      "ctaFraction": 0.135,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "wisconsin-part-d",
+      "url": "https://www.medicarefaq.com/medicare-part-d/wisconsin/",
+      "words": 1163,
+      "ctaFraction": 0.133,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/blog/oklahoma-birthday-rule/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/oklahoma/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/oklahoma/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/oklahoma/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/oklahoma/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/oklahoma/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/maine/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/maine/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/maine/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/maine/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/maine/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-hampshire/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-hampshire/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-hampshire/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/new-hampshire/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-hampshire/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/colorado/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/colorado/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/colorado/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/colorado/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/colorado/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/wisconsin/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/wisconsin/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/wisconsin/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/wisconsin/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/wisconsin/changing-medicare-coverage/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}
