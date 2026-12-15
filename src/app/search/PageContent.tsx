@@ -368,7 +368,7 @@ function ResultCard({ result }: { result: SearchResult }) {
   return (
     <div>
       <Link
-        href={result.href}
+        href={result.href} prefetch={false}
         className="group block bg-white border border-[#E5E7EB] rounded-xl p-5 hover:shadow-md hover:border-[#C41230]/20 transition-all duration-200"
       >
         <div className="flex items-start gap-4">

@@ -156,7 +156,7 @@ export default function HeaderBar({ centeredLogo = false }: { centeredLogo?: boo
                     {results.map((result, i: number) => (
                       <li key={result.id}>
                         <Link
-                          href={result.href}
+                          href={result.href} prefetch={false}
                           onClick={() => setShowDropdown(false)}
                           className={`block px-4 py-3 transition-colors duration-100 ${
                             i === selectedIndex

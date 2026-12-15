@@ -16,7 +16,7 @@ export default function MenuTestTwoHeader() {
         <div className="flex items-center gap-6 xl:gap-10">
           <nav aria-label="About and resources" className="flex items-center gap-4 xl:gap-5">
             {utilityLinks.map(link => (
-              <Link key={link.title} href={link.href} className="flex items-center gap-1.5 whitespace-nowrap text-sm font-medium text-[#1B2A4A] hover:underline" onClick={() => trackNavClick({link_text: link.title, destination: link.href, nav_section: "utility_bar"})}>
+              <Link key={link.title} href={link.href} prefetch={link.href === "/faqs" ? false : undefined} className="flex items-center gap-1.5 whitespace-nowrap text-sm font-medium text-[#1B2A4A] hover:underline" onClick={() => trackNavClick({link_text: link.title, destination: link.href, nav_section: "utility_bar"})}>
                 <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full" style={{backgroundColor: link.color}} />
                 {link.title}
               </Link>

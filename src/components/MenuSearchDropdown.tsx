@@ -46,8 +46,8 @@ export default function MenuSearchDropdown({ dark = false }: { dark?: boolean })
           </form>
           {query.trim().length >= 2 && (
             <div className="mt-3 max-h-[50vh] overflow-y-auto" aria-live="polite">
-              {status ? <p className="py-2 text-sm text-slate-600">{status}</p> : results.length ? <ul>{results.map(result => <li key={result.id}><Link href={result.href} onClick={() => setOpen(false)} className="block rounded-lg px-2 py-2 text-sm text-[#1B2A4A] hover:bg-slate-100">{result.title}</Link></li>)}</ul> : <p className="py-2 text-sm text-slate-600">No results. Try another topic.</p>}
-              <Link href={`/search/?q=${encodeURIComponent(query.trim())}`} className="mt-2 block text-sm font-semibold text-[#0B7C72] hover:underline">View all results</Link>
+              {status ? <p className="py-2 text-sm text-slate-600">{status}</p> : results.length ? <ul>{results.map(result => <li key={result.id}><Link href={result.href} prefetch={false} onClick={() => setOpen(false)} className="block rounded-lg px-2 py-2 text-sm text-[#1B2A4A] hover:bg-slate-100">{result.title}</Link></li>)}</ul> : <p className="py-2 text-sm text-slate-600">No results. Try another topic.</p>}
+              <Link prefetch={false} href={`/search/?q=${encodeURIComponent(query.trim())}`} className="mt-2 block text-sm font-semibold text-[#0B7C72] hover:underline">View all results</Link>
             </div>
           )}
         </div>
