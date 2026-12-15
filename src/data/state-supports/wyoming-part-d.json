@@ -4,42 +4,42 @@
   "name": "Wyoming",
   "title": "Medicare Part D Plans in Wyoming: Compare 2027 Coverage",
   "seoTitle": "Medicare Part D Plans in Wyoming: Compare 2027 Coverage",
-  "description": "Compare 2027 Wyoming Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
-  "checked": "December 7, 2026",
+  "description": "Compare nine Wyoming Part D plans for 2027 and estimate backup pharmacy costs when the Wyoming Medication Donation Program cannot fill a prescription.",
+  "checked": "December 15, 2026",
   "date": "2026-12-07",
   "ship": "Wyoming State Health Insurance Information Program (WSHIIP)",
   "phone": "1-800-856-4398",
   "shipUrl": "https://www.wyomingseniors.com/services/wyoming-state-health-insurance-information-program",
   "path": "/medicare-part-d/wyoming/",
   "keyTakeaways": [
-    "Compare the exact plan and medication list, not the carrier name or premium alone.",
-    "Stand-alone Part D plans serve Wyoming statewide; pharmacy access and costs still vary.",
-    "The examples use 2027 coverage and were checked December 7, 2026."
+    "Donated stock varies.",
+    "Laramie County applications go through HealthWorks.",
+    "Price a backup fill before you need one."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Part D fits your Wyoming Medicare coverage",
+      "text": "What if a donated medicine runs out?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "With Original Medicare, you can add a stand-alone prescription drug plan, including when you have a Medigap policy. Most Medicare Advantage plans include Part D. Do not add a separate drug plan to an HMO or PPO without checking the consequences: it can disenroll you from that Medicare Advantage coverage. [Medicare explains the two drug-coverage routes](https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage)."
+      "content": "If you rely on the [Wyoming Medication Donation Program](https://health.wyo.gov/healthcarefin/medicationdonation/) for a prescription, check what your next refill would cost through Part D if the donation pharmacy runs out. Wyoming offers donated medicines at no charge to eligible low-income residents who lack adequate prescription coverage. The supply depends on donations."
     },
     {
       "type": "paragraph",
-      "content": "This guide compares **stand-alone 2027 Wyoming PDPs**, not county Medicare Advantage drug plans. Return to the [Wyoming Medicare hub](/medicare-by-state/wyoming/) for the overall choice or the [Wyoming Medigap guide](/medicare-supplement-plans/wyoming/) for supplemental medical coverage."
+      "content": "The program runs its own mail-order pharmacy in Cheyenne. It cannot reduce the copay at your usual store with a coupon. Residents of Laramie County should apply through HealthWorks, the local dispensing site identified by the state. Ask about eligibility before assuming that a particular prescription will be available. Use [Medicare Plan Finder](https://www.medicare.gov/plan-compare/) for a personalized 2027 estimate."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare 2027 Wyoming plans and carriers",
+      "text": "Price a backup prescription under two Wyoming plans",
       "id": "plan-comparison"
     },
     {
       "type": "paragraph",
-      "content": "The [CMS November 2026 landscape for 2027](https://www.cms.gov/medicare/coverage/prescription-drug-coverage) lists **9 stand-alone PDPs in Wyoming**. The table includes all of those non-employer PDP entries, in CMS file order, rather than a ranking. Monthly figures are total Part D premiums before Extra Help, income-related surcharges or late penalties. These are 2027 figures, checked December 7, 2026; confirm current availability and your final costs in Medicare Plan Finder. CMS places Wyoming in the **Upper Midwest and Northern Plains (Iowa, Minnesota, Montana, Nebraska, North Dakota, South Dakota, and Wyoming)** PDP region. Regional plan availability is separate from county-based Medicare Advantage choices."
+      "content": "These nine Wyoming policies appear in the [November CMS file](https://www.cms.gov/medicare/coverage/prescription-drug-coverage). Price an insured refill separately from a donation request. Employer plans are excluded. Monthly premiums precede income adjustments, late penalties and Extra Help."
     },
     {
       "type": "table",
@@ -108,75 +108,74 @@
     },
     {
       "type": "paragraph",
-      "content": "Deductibles do not necessarily apply to every drug tier. The [2027 Humana Value Rx Wyoming summary](https://assets.humana.com/is/content/humana/S5884204000SB27pdf) identifies **$0 deductible for tiers 1–2 and $687 for tiers 3–5**. For each other plan, check its own Summary of Benefits and formulary before applying the listed annual deductible to your medicines. A lower deductible alone does not establish a lower annual cost."
+      "content": "Wellcare Value Script and AARP Medicare Rx Saver from UnitedHealthcare list a $700 deductible and differ by $5 a month in premiums. Look up the medicine you would need to buy if the state program could not fill it. Check the cost of the first insured fill, especially if you have paid little toward your deductible."
     },
     {
       "type": "paragraph",
-      "content": "Wyoming includes MedicareBlue Rx Standard at $179.10 per month with a $700 deductible, alongside Wellcare, HealthSpring, Humana and UnitedHealthcare. Humana Premier lists $123.00 and $350. Compare annual drug spending before treating the lower deductible as better value. Compare the exact plan, not just the insurer. Use the table to identify options and then check covered drugs, restrictions, pharmacy pricing and service preferences."
+      "content": "Humana Value Rx lists a $33.30 premium and a $687 deductible. Verify whether the medicine is subject to that deductible. Ask the insurer to price the prescription at a pharmacy you can reach on short notice. [Read the 2027 Humana benefit summary](https://assets.humana.com/is/content/humana/S5884204000SB27pdf)."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Use annual costs, not just monthly premiums",
+      "text": "How many paid refills would change your choice?",
       "id": "annual-costs"
     },
     {
       "type": "paragraph",
-      "content": "For a full year, calculate **12 monthly premiums + expected covered-drug out-of-pocket costs**, then account separately for any surcharge, penalty or noncovered drugs. Medicare Plan Finder can estimate spending after you enter the exact prescriptions and pharmacies. A deductible is part of drug spending, so do not add it twice to an estimate that already includes it."
+      "content": "Imagine that a backup fill costs $42 with Value Script and $22 with Saver. The difference in annual premiums is $60. Three such fills would put both plans at $189.60 for premiums and that prescription together."
     },
     {
       "type": "table",
       "headers": [
         "2027 example",
         "Premium-only cost for 12 months",
-        "What is still missing"
+        "What to check next"
       ],
       "rows": [
         [
           "Wellcare Value Script: $5.30 × 12",
           "$63.60",
-          "Your medication and pharmacy costs"
+          "First insured fill"
         ],
         [
           "Wellcare Classic: $16.30 × 12",
           "$195.60",
-          "Your medication and pharmacy costs"
+          "Local availability"
         ],
         [
           "Humana Value Rx: $33.30 × 12",
           "$399.60",
-          "Your medication and pharmacy costs"
+          "Tier exemption"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "The premium difference between the Value Script and Humana examples is **$336.00 per year**. Higher prescription spending under the lower-premium plan could erase that difference. This calculation uses published premiums and assumes 12 months of coverage; it is not an estimate of your savings."
+      "content": "At six fills, Value Script would cost $315.60 and Saver $255.60. With only one fill, Value Script would cost $105.60 and Saver $145.60. These examples hold the price per fill constant. Add your other medicines and ask for a full-year estimate in case prices change after the deductible."
     },
     {
       "type": "paragraph",
-      "content": "CMS sets the [2027 standard Part D deductible at $700 and covered-drug out-of-pocket threshold at $2,400](https://www.cms.gov/files/document/2027-announcement.pdf). Plans can use lower deductibles. Premiums and noncovered drugs are outside the covered-drug spending cap; it is not a ceiling on every pharmacy-related expense."
+      "content": "For 2027, [CMS sets a $700 standard deductible and a $2,400 out-of-pocket threshold](https://www.cms.gov/files/document/2027-announcement.pdf) for covered Part D drugs. Premiums and uncovered purchases fall outside that threshold."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Check medicines, pharmacies and travel",
+      "text": "Build a refill plan before the last dose",
       "id": "drug-pharmacy-check"
     },
     {
       "type": "list",
       "items": [
-        "Enter each drug’s exact name, strength, quantity and refill frequency in [Medicare Plan Finder](https://www.medicare.gov/plan-compare/).",
-        "Check formulary inclusion, tier, prior authorization, step therapy and quantity limits. Ask the prescriber about alternatives or an exception if needed.",
-        "Compare the pharmacies you actually use. In-network does not always mean preferred pricing; compare retail and mail order and the permitted days’ supply.",
-        "If you spend part of the year outside Wyoming, check the specific out-of-state pharmacies and refill rules. Statewide PDP availability does not make every pharmacy preferred.",
-        "Save the year, plan ID, drug list and date of your comparison; verify the final premium and effective date before enrolling."
+        "Write down the date you expect your supply to run out.",
+        "Ask the donation pharmacy whether it has your exact strength and formulation. Confirm when a shipment could leave and how you will learn if the order cannot be filled.",
+        "Identify a local network pharmacy that can obtain the medicine. Check whether your prescriber would need to send a separate order there.",
+        "Confirm which pharmacy will dispense the prescription before requesting a second fill. Let the other pharmacy know if your plans change."
       ],
       "ordered": true
     },
     {
       "type": "paragraph",
-      "content": "A Cheyenne resident receiving care in northern Colorado should compare the Colorado pharmacy with the one used at home. A rural resident should check refill timing, travel distance and an alternative pharmacy if the usual location cannot fill a prescription. Mail order requires its own supply and delivery review. This is an illustrative planning scenario, not a claim that any named location or pharmacy has a particular network status."
+      "content": "For a household in Casper, a package expected later in the week may leave too little time to order medication locally. Contact your pharmacist or prescriber while you still have a supply if the arrival date is uncertain. [Medicare explains pharmacy networks](https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/pharmacies)."
     },
     {
       "type": "heading",
@@ -186,19 +185,11 @@
     },
     {
       "type": "paragraph",
-      "content": "For free, independent Medicare counseling, contact [Wyoming State Health Insurance Information Program (WSHIIP)](https://www.wyomingseniors.com/services/wyoming-state-health-insurance-information-program) at **1-800-856-4398**. Bring your Medicare coverage information, current medicines and preferred pharmacy addresses. [Extra Help](https://www.ssa.gov/medicare/part-d-extra-help) can reduce eligible applicants’ drug costs; you can apply before or after Part D enrollment. The optional comparison form on this page is not an Extra Help application."
+      "content": "Ask a counselor to compare your expected costs assuming your requested donations arrive and again with every refill going through Part D. Take the higher figure into account when setting a budget. [Wyoming State Health Insurance Information Program (WSHIIP)](https://www.wyomingseniors.com/services/wyoming-state-health-insurance-information-program) offers free counseling at **1-800-856-4398**."
     },
     {
       "type": "paragraph",
-      "content": "For Medicare premium help, review [Medicare Savings Programs](/faqs/medicare-savings-programs/). The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) can spread covered drug payments, but it is not a discount and does not replace assistance screening."
-    },
-    {
-      "type": "paragraph",
-      "content": "The [Wyoming Medication Donation Program](https://health.wyo.gov/healthcarefin/medicationdonation/) supplies donated medicines to eligible low-income Wyoming residents who lack adequate prescription coverage. It operates its own mail-order pharmacy; it is not a coupon that lowers copays at another pharmacy. Availability depends on donated inventory and is not guaranteed. The state directs Laramie County applicants to HealthWorks. Ask WSHIIP to review Medicare coverage and assistance together, and confirm donation-program eligibility and medication availability before relying on it."
-    },
-    {
-      "type": "paragraph",
-      "content": "If you are also changing medical coverage, use our [Wyoming changing-coverage guide](/medicare-by-state/wyoming/changing-medicare-coverage/) to coordinate enrollment windows and effective dates. Compare Part D separately using your actual prescriptions and pharmacies."
+      "content": "Check [Extra Help](https://www.ssa.gov/medicare/part-d-extra-help) for lower drug costs and [Medicare Savings Programs](/faqs/medicare-savings-programs/) for medical premiums. The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) can spread eligible pharmacy charges into installments. It does not reduce the total or secure a supply of medicine."
     },
     {
       "type": "heading",
@@ -208,11 +199,11 @@
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s annual enrollment period runs **October 15–December 7**, generally for coverage starting January 1 of the following year. Initial eligibility and qualifying special events can provide other opportunities. Confirm the permitted change and effective date before enrolling; see [Medicare enrollment rules](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan). Going without creditable drug coverage can lead to a late enrollment penalty, even if you currently take no medicines."
+      "content": "A shortage calls for a refill solution with your pharmacist. If you also lose other creditable drug insurance, contact Medicare about a [special enrollment period](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods) and keep proof of the coverage end date."
     },
     {
       "type": "paragraph",
-      "content": "The January–March Medicare Advantage Open Enrollment Period is not a general stand-alone PDP switching window for people already in Original Medicare. A move or a change in assistance may create a [Special Enrollment Period](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods), but its allowed changes and deadline depend on the situation. Confirm employer or retiree coverage consequences before joining a new drug plan."
+      "content": "The [October 15–December 7 enrollment window](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan) for January 2027 has closed. The January 1–March 31 Medicare Advantage window does not give Original Medicare members a general right to change drug plans. New beneficiaries should verify their initial enrollment dates."
     },
     {
       "type": "heading",
@@ -233,21 +224,25 @@
         ],
         [
           "Wyoming / PDP region",
-          "Regional plan choices and IDs; state counseling and assistance programs. Premiums are plan-specific, not a state enrollment rule"
+          "Wyoming’s donation pharmacy depends on available inventory. Compare the nine individual plans for backup coverage."
         ],
         [
           "County / pharmacy / individual",
-          "Medicare Advantage service areas, reachable pharmacies and preferred pricing; your drugs and assistance eligibility determine your comparison"
+          "Laramie County applicants use HealthWorks. Check local pharmacy availability for backup fills. Medicare Advantage availability varies by county."
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "Need help with premiums or prescription costs? See [Help Paying Medicare Costs in Wyoming](/medicare-by-state/wyoming/help-paying-medicare-costs/) for assistance screening and official application routes."
+      "content": "For local applications, see [help paying Medicare costs in Wyoming](/medicare-by-state/wyoming/help-paying-medicare-costs/). If you qualify through disability, see [Medicare under 65 in Wyoming](/medicare-by-state/wyoming/medicare-under-65/)."
     },
     {
       "type": "paragraph",
-      "content": "Starting Medicare before 65? Read [Medicare Under 65 in Wyoming: Eligibility and Coverage](/medicare-by-state/wyoming/medicare-under-65/) for state supplement access, enrollment timing and coverage comparisons."
+      "content": "Review the [Wyoming Medicare hub](/medicare-by-state/wyoming/) and [Medigap guide](/medicare-supplement-plans/wyoming/). You can add stand-alone drug coverage to Original Medicare. Check your retiree benefits first. A separate enrollment can end coverage under a Medicare Advantage HMO or PPO. [Medicare explains the coverage choices](https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage)."
+    },
+    {
+      "type": "paragraph",
+      "content": "Confirm how your next prescription will be filled before [changing Medicare coverage in Wyoming](/medicare-by-state/wyoming/changing-medicare-coverage/). A gap in creditable prescription coverage can lead to a late enrollment penalty."
     },
     {
       "type": "heading",
@@ -257,7 +252,7 @@
     },
     {
       "type": "paragraph",
-      "content": "Reviewed December 7, 2026 for 2027 coverage. Plan figures come from the November 2026 CMS landscape, which excludes employer-only plans. Confirm the exact plan ID, formulary and pharmacy directory before enrolling. Counseling contacts and enrollment rules were checked against official sources. This educational comparison does not rank plans or recommend one plan for everyone."
+      "content": "Reviewed December 15, 2026. Plan prices and IDs reflect the November 1 CMS release for 2027. Examples use hypothetical pharmacy costs. Confirm your formulary, tier, authorization requirements, quantity limits and final costs directly with your insurer."
     },
     {
       "type": "list",
@@ -272,34 +267,24 @@
         "[Payment Plan](https://www.medicare.gov/prescription-payment-plan)",
         "[Humana Value Rx Wyoming 2027 benefits](https://assets.humana.com/is/content/humana/S5884204000SB27pdf)",
         "[Wyoming State Health Insurance Information Program (WSHIIP)](https://www.wyomingseniors.com/services/wyoming-state-health-insurance-information-program)",
-        "[Wyoming Department of Health: Medication Donation Program](https://health.wyo.gov/healthcarefin/medicationdonation/)"
+        "[Wyoming Department of Health: Medication Donation Program](https://health.wyo.gov/healthcarefin/medicationdonation/)",
+        "[Medicare pharmacy networks](https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/pharmacies)",
+        "[Plan Finder](https://www.medicare.gov/plan-compare/)"
       ]
     }
   ],
   "faqs": [
     {
-      "q": "Are Wyoming Part D plans the same in every county?",
-      "a": "The stand-alone PDP examples in this guide serve Wyoming statewide. Pharmacy access, preferred pricing and your medications still affect cost. Medicare Advantage drug plans have their own service areas."
+      "q": "Can I pick up a donation at the state office in Cheyenne?",
+      "a": "The state describes its central pharmacy as closed to the public. Laramie County residents should follow the instructions for HealthWorks on the program page."
     },
     {
-      "q": "Does the lowest premium mean the cheapest drug coverage?",
-      "a": "No. Compare annual premiums plus the expected cost of your covered prescriptions at your pharmacies. Formulary restrictions and assistance eligibility also matter."
+      "q": "Do donated fills reduce my annual drug deductible?",
+      "a": "Check your plan statement for the amount credited. Do not assume a donated prescription processed outside the policy will appear as a paid claim."
     },
     {
-      "q": "Can I add a separate Part D plan to Medicare Advantage?",
-      "a": "Most Medicare Advantage plans include drug coverage. Adding a separate drug plan to an HMO or PPO can disenroll you from that coverage. Confirm your plan type and the Medicare rules first."
-    },
-    {
-      "q": "Is Wyoming’s Medication Donation Program a substitute for a Part D plan?",
-      "a": "It is a separate assistance resource with eligibility rules and inventory limits, not a Medicare insurance plan. Do not assume a requested medicine will be available or that participation replaces creditable drug coverage. Review your coverage with WSHIIP."
-    },
-    {
-      "q": "Does the listed premium show what I will pay after assistance?",
-      "a": "No. The table shows the published Part D premium before Extra Help or other assistance, income-related surcharges and penalties. Ask the counseling program and your plan to confirm your personal premium and prescription costs."
-    },
-    {
-      "q": "How do I compare pharmacies in Wyoming?",
-      "a": "Enter your home address and exact medicines in Medicare Plan Finder, then add the pharmacies you actually use. Compare annual premiums plus expected drug spending and confirm whether each pharmacy has preferred or standard pricing. Repeat the check for travel locations."
+      "q": "Can I use the donation program instead of enrolling in Part D?",
+      "a": "The state cannot guarantee inventory. Ask Medicare to confirm whether you have creditable drug coverage before delaying enrollment based on access to donated medicines."
     }
   ],
   "sources": [
@@ -346,6 +331,15 @@
     [
       "Wyoming Department of Health: Medication Donation Program",
       "https://health.wyo.gov/healthcarefin/medicationdonation/"
+    ],
+    [
+      "Medicare pharmacy networks",
+      "https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/pharmacies"
+    ],
+    [
+      "Plan Finder",
+      "https://www.medicare.gov/plan-compare/"
     ]
-  ]
+  ],
+  "modified": "2026-12-15"
 }

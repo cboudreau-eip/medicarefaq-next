@@ -4,42 +4,42 @@
   "name": "Iowa",
   "title": "Medicare Part D Plans in Iowa: Compare 2027 Coverage",
   "seoTitle": "Medicare Part D Plans in Iowa: Compare 2027 Coverage",
-  "description": "Compare 2027 Iowa Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
-  "checked": "December 7, 2026",
+  "description": "Estimate 2027 Iowa Part D costs before and after Extra Help approval, check the effective date and get help applying through Iowa SHIIP-SMP.",
+  "checked": "December 15, 2026",
   "date": "2026-12-07",
   "ship": "Iowa SHIIP-SMP",
   "phone": "1-800-351-4664",
   "shipUrl": "https://shiip.iowa.gov/",
   "path": "/medicare-part-d/iowa/",
   "keyTakeaways": [
-    "Compare the exact plan and medication list, not the carrier name or premium alone.",
-    "Stand-alone Part D plans serve Iowa statewide; pharmacy access and costs still vary.",
-    "The examples use 2027 coverage and were checked December 7, 2026."
+    "Applications are available throughout the year.",
+    "Check the first month of assistance.",
+    "Keep receipts for claims that may need review."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Part D fits your Iowa Medicare coverage",
+      "text": "Can you apply for Extra Help after open enrollment?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "With Original Medicare, you can add a stand-alone prescription drug plan, including when you have a Medigap policy. Most Medicare Advantage plans include Part D. Do not add a separate drug plan to an HMO or PPO without checking the consequences: it can disenroll you from that Medicare Advantage coverage. [Medicare explains the two drug-coverage routes](https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage)."
+      "content": "Yes. [Iowa SHIIP-SMP](https://shiip.iowa.gov/find-resources/extra-help) says people who do not automatically qualify for Extra Help can apply at any time. If your income dropped after retirement, you can ask for a screening now even if you missed the fall plan comparison period."
     },
     {
       "type": "paragraph",
-      "content": "This guide compares **stand-alone 2027 Iowa PDPs**, not county Medicare Advantage drug plans. Return to the [Iowa Medicare hub](/medicare-by-state/iowa/) for the overall choice or the [Iowa Medigap guide](/medicare-supplement-plans/iowa/) for supplemental medical coverage."
+      "content": "Applying for help and enrolling in a drug plan are separate steps. While waiting for a decision, keep two estimates. Use the price you can document today for your budget. Save the second estimate to revisit once you know the benefit amount and start date. Use [Medicare Plan Finder](https://www.medicare.gov/plan-compare/) for a personalized 2027 estimate."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare 2027 Iowa plans and carriers",
+      "text": "Compare Iowa policies before and after a decision",
       "id": "plan-comparison"
     },
     {
       "type": "paragraph",
-      "content": "The [CMS November 2026 landscape for 2027](https://www.cms.gov/medicare/coverage/prescription-drug-coverage) lists **9 stand-alone PDPs in Iowa**. The table includes all of those non-employer PDP entries, in CMS file order, rather than a ranking. Monthly figures are total Part D premiums before Extra Help, income-related surcharges or late penalties. These are 2027 figures, checked December 7, 2026; confirm current availability and your final costs in Medicare Plan Finder. CMS places Iowa in the **Upper Midwest and Northern Plains (Iowa, Minnesota, Montana, Nebraska, North Dakota, South Dakota, and Wyoming)** PDP region. Regional plan availability is separate from county-based Medicare Advantage choices."
+      "content": "Use the eight Iowa listings in the [November CMS file](https://www.cms.gov/medicare/coverage/prescription-drug-coverage) to compare full premiums before a decision arrives. Employer plans are excluded. Monthly premiums precede income adjustments, late penalties and Extra Help."
     },
     {
       "type": "table",
@@ -108,75 +108,74 @@
     },
     {
       "type": "paragraph",
-      "content": "Deductibles do not necessarily apply to every drug tier. The [2027 Humana Value Rx Iowa summary](https://assets.humana.com/is/content/humana/S5884204000SB27pdf) identifies **$0 deductible for tiers 1–2 and $687 for tiers 3–5**. For each other plan, check its own Summary of Benefits and formulary before applying the listed annual deductible to your medicines. A lower deductible alone does not establish a lower annual cost."
+      "content": "Wellcare Classic lists $16.30 per month and Humana Basic Rx lists $18.30. Both have a $700 deductible. Use the current monthly premium for each policy first. After a decision, ask how much of each premium would remain and what cost sharing would apply to your drugs."
     },
     {
       "type": "paragraph",
-      "content": "Iowa has nine stand-alone choices in this snapshot. Wellcare Classic costs $16.30 per month and Value Script $5.30, both with $700 annual deductibles. The $132 annual premium difference is a starting point for comparing the same prescriptions, not proof that one is cheaper overall. MedicareBlue Rx Standard is a separate product at $179.10 per month with a $700 deductible; a familiar Blue name or existing medical insurance card does not establish its drug coverage. Compare the exact plan, not just the insurer. Use the table to identify options and then check covered drugs, restrictions, pharmacy pricing and service preferences."
+      "content": "Humana Value Rx charges $33.30 monthly before assistance. Look up S5884-204 if your records also include Basic Rx. Ask whether the amount shown on your new estimate already reflects federal help before subtracting any credit. [Read the 2027 Humana benefit summary](https://assets.humana.com/is/content/humana/S5884204000SB27pdf)."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Use annual costs, not just monthly premiums",
+      "text": "What if assistance starts in the middle of the year?",
       "id": "annual-costs"
     },
     {
       "type": "paragraph",
-      "content": "For a full year, calculate **12 monthly premiums + expected covered-drug out-of-pocket costs**, then account separately for any surcharge, penalty or noncovered drugs. Medicare Plan Finder can estimate spending after you enter the exact prescriptions and pharmacies. A deductible is part of drug spending, so do not add it twice to an estimate that already includes it."
+      "content": "Consider someone paying $16.30 a month for Classic from January through June. Suppose the insurer confirms a remaining premium of $3 a month starting in July. Six payments of $16.30 and six of $3 total $115.80. Using the new balance for all twelve months would understate spending by $79.80."
     },
     {
       "type": "table",
       "headers": [
         "2027 example",
         "Premium-only cost for 12 months",
-        "What is still missing"
+        "What to check next"
       ],
       "rows": [
         [
           "Wellcare Value Script: $5.30 × 12",
           "$63.60",
-          "Your medication and pharmacy costs"
+          "Current bill"
         ],
         [
           "Wellcare Classic: $16.30 × 12",
           "$195.60",
-          "Your medication and pharmacy costs"
+          "Start month"
         ],
         [
           "Humana Value Rx: $33.30 × 12",
           "$399.60",
-          "Your medication and pharmacy costs"
+          "Revised copay"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "The premium difference between the Value Script and Humana examples is **$336.00 per year**. Higher prescription spending under the lower-premium plan could erase that difference. This calculation uses published premiums and assumes 12 months of coverage; it is not an estimate of your savings."
+      "content": "Now add $180 in pharmacy charges from the first six months and an estimated $48 for the rest of the year. That produces $343.80 in premiums and prescriptions. These amounts show the calculation only. Your award letter and processed claims determine the figures to use."
     },
     {
       "type": "paragraph",
-      "content": "CMS sets the [2027 standard Part D deductible at $700 and covered-drug out-of-pocket threshold at $2,400](https://www.cms.gov/files/document/2027-announcement.pdf). Plans can use lower deductibles. Premiums and noncovered drugs are outside the covered-drug spending cap; it is not a ceiling on every pharmacy-related expense."
+      "content": "For 2027, [CMS sets a $700 standard deductible and a $2,400 out-of-pocket threshold](https://www.cms.gov/files/document/2027-announcement.pdf) for covered Part D drugs. Premiums and uncovered purchases fall outside that threshold."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Check medicines, pharmacies and travel",
+      "text": "Match the effective date to an Iowa pharmacy claim",
       "id": "drug-pharmacy-check"
     },
     {
       "type": "list",
       "items": [
-        "Enter each drug’s exact name, strength, quantity and refill frequency in [Medicare Plan Finder](https://www.medicare.gov/plan-compare/).",
-        "Check formulary inclusion, tier, prior authorization, step therapy and quantity limits. Ask the prescriber about alternatives or an exception if needed.",
-        "Compare the pharmacies you actually use. In-network does not always mean preferred pricing; compare retail and mail order and the permitted days’ supply.",
-        "If you spend part of the year outside Iowa, check the specific out-of-state pharmacies and refill rules. Statewide PDP availability does not make every pharmacy preferred.",
-        "Save the year, plan ID, drug list and date of your comparison; verify the final premium and effective date before enrolling."
+        "Write down the effective date on the formal decision.",
+        "Ask the drug insurer when it updated your account. Check which benefit level it shows for a prescription filled on or after the effective date.",
+        "If the program applied earlier than the date the pharmacy received the update, ask the insurer how it reviews earlier claims. Save the original receipts.",
+        "Update your estimate for future fills only after you confirm the price for the quantity you use."
       ],
       "ordered": true
     },
     {
       "type": "paragraph",
-      "content": "Illustrative Iowa check: a Council Bluffs resident who uses an Omaha pharmacy should enter the Iowa home address and both pharmacy locations. Iowa and Nebraska share this PDP region, but a pharmacy across the river can still have different preferred pricing. A Davenport resident using an Illinois pharmacy should also check that exact location; Illinois is outside this region. Compare refill timing, travel distance and mail delivery as well as price. This is an illustrative planning scenario, not a claim that any named location or pharmacy has a particular network status."
+      "content": "For example, a person who paid full price in Des Moines in June and picked up a refill in Ames in July changed both location and month. Ask for the July price at the original store to separate a change in assistance from a difference between pharmacies. [Medicare explains pharmacy networks](https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/pharmacies)."
     },
     {
       "type": "heading",
@@ -186,15 +185,11 @@
     },
     {
       "type": "paragraph",
-      "content": "For free, independent Medicare counseling, contact [Iowa SHIIP-SMP](https://shiip.iowa.gov/) at **1-800-351-4664**. Bring your Medicare coverage information, current medicines and preferred pharmacy addresses. [Extra Help](https://www.ssa.gov/medicare/part-d-extra-help) can reduce eligible applicants’ drug costs; you can apply before or after Part D enrollment. The optional comparison form on this page is not an Extra Help application."
+      "content": "Iowa counselors can help with the public assistance application. Use the public application to request benefits. The private comparison form on this page serves a separate purpose. Bring your Medicaid, Medicare Savings Program or Social Security letters to the appointment. [Iowa SHIIP-SMP](https://shiip.iowa.gov/) offers free counseling at **1-800-351-4664**."
     },
     {
       "type": "paragraph",
-      "content": "For Medicare premium help, review [Medicare Savings Programs](/faqs/medicare-savings-programs/). The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) can spread covered drug payments, but it is not a discount and does not replace assistance screening."
-    },
-    {
-      "type": "paragraph",
-      "content": "[Iowa SHIIP-SMP](https://shiip.iowa.gov/find-resources/extra-help) says people who do not automatically qualify for Extra Help can apply at any time, and counselors can help with the application. Bring any Medicaid, Medicare Savings Program or Extra Help notice so your drug-plan comparison reflects the assistance you actually receive. Our [Iowa cost-help guide](/medicare-by-state/iowa/help-paying-medicare-costs/) explains the separate application routes. The enrollment comparison form on this page does not apply for public assistance."
+      "content": "Apply directly for [Extra Help](https://www.ssa.gov/medicare/part-d-extra-help) through Social Security if needed. Check [Medicare Savings Programs](/faqs/medicare-savings-programs/) for assistance with Medicare premiums. The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) changes when covered bills are due and leaves the balance unchanged."
     },
     {
       "type": "heading",
@@ -204,11 +199,11 @@
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s annual enrollment period runs **October 15–December 7**, generally for coverage starting January 1 of the following year. Initial eligibility and qualifying special events can provide other opportunities. Confirm the permitted change and effective date before enrolling; see [Medicare enrollment rules](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan). Going without creditable drug coverage can lead to a late enrollment penalty, even if you currently take no medicines."
+      "content": "An Extra Help determination may affect which drug plan changes Medicare allows. Ask about the [special enrollment period](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods) for your circumstances before submitting an election. Check the new plan date separately from the subsidy date."
     },
     {
       "type": "paragraph",
-      "content": "The January–March Medicare Advantage Open Enrollment Period is not a general stand-alone PDP switching window for people already in Original Medicare. A move or a change in assistance may create a [Special Enrollment Period](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods), but its allowed changes and deadline depend on the situation. Confirm employer or retiree coverage consequences before joining a new drug plan."
+      "content": "The [October 15–December 7 enrollment window](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan) for January 2027 has closed. The January 1–March 31 Medicare Advantage window does not give Original Medicare members a general right to change drug plans. New beneficiaries should verify their initial enrollment dates."
     },
     {
       "type": "heading",
@@ -229,17 +224,25 @@
         ],
         [
           "Iowa / PDP region",
-          "The CMS plan choices and regional plan IDs shown here; premiums are plan-specific, not a special state enrollment rule; state assistance programs and counseling contacts also differ"
+          "Iowa SHIIP-SMP can help with Extra Help applications throughout the year."
         ],
         [
           "County / pharmacy / individual",
-          "Medicare Advantage service areas, accessible pharmacies and preferred pricing; your drug list and individual assistance eligibility determine your comparison"
+          "Separate a new subsidy effective date from a change of store. Medicare Advantage availability varies by county."
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "Starting Medicare before 65? Read [Medicare Under 65 in Iowa: Eligibility and Coverage](/medicare-by-state/iowa/medicare-under-65/) for state supplement access, enrollment timing and coverage comparisons."
+      "content": "For local applications, see [help paying Medicare costs in Iowa](/medicare-by-state/iowa/help-paying-medicare-costs/). If you qualify through disability, see [Medicare under 65 in Iowa](/medicare-by-state/iowa/medicare-under-65/)."
+    },
+    {
+      "type": "paragraph",
+      "content": "Review the [Iowa Medicare hub](/medicare-by-state/iowa/) and [Medigap guide](/medicare-supplement-plans/iowa/). Original Medicare can be paired with a stand-alone plan. Adding one to an Advantage HMO or PPO can end that medical coverage. Check retiree benefits first. [Medicare explains the coverage choices](https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage)."
+    },
+    {
+      "type": "paragraph",
+      "content": "Check whether the new policy reflects your assistance before [changing Medicare coverage in Iowa](/medicare-by-state/iowa/changing-medicare-coverage/). A gap in creditable prescription coverage can lead to a late enrollment penalty."
     },
     {
       "type": "heading",
@@ -249,7 +252,7 @@
     },
     {
       "type": "paragraph",
-      "content": "Reviewed December 7, 2026 for 2027 coverage. Plan figures come from the November 2026 CMS landscape, which excludes employer-only plans. Confirm the exact plan ID, formulary and pharmacy directory before enrolling. Counseling contacts and enrollment rules were checked against official sources. This educational comparison does not rank plans or recommend one plan for everyone."
+      "content": "Reviewed December 15, 2026. Plan prices and IDs reflect the November 1 CMS release for 2027. Examples use hypothetical pharmacy costs. Confirm your formulary, tier, authorization requirements, quantity limits and final costs directly with your insurer."
     },
     {
       "type": "list",
@@ -264,34 +267,24 @@
         "[Payment Plan](https://www.medicare.gov/prescription-payment-plan)",
         "[Humana Value Rx Iowa 2027 benefits](https://assets.humana.com/is/content/humana/S5884204000SB27pdf)",
         "[Iowa SHIIP-SMP](https://shiip.iowa.gov/)",
-        "[Iowa SHIIP-SMP: Extra Help](https://shiip.iowa.gov/find-resources/extra-help)"
+        "[Iowa SHIIP-SMP: Extra Help](https://shiip.iowa.gov/find-resources/extra-help)",
+        "[Medicare pharmacy networks](https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/pharmacies)",
+        "[Plan Finder](https://www.medicare.gov/plan-compare/)"
       ]
     }
   ],
   "faqs": [
     {
-      "q": "Are Iowa Part D plans the same in every county?",
-      "a": "The stand-alone PDP examples in this guide serve Iowa statewide. Pharmacy access, preferred pricing and your medications still affect cost. Medicare Advantage drug plans have their own service areas."
+      "q": "What if I never received a separate Extra Help application?",
+      "a": "Some people qualify automatically. Ask a counselor to check your existing benefits before assuming you need to file a new application."
     },
     {
-      "q": "Does the lowest premium mean the cheapest drug coverage?",
-      "a": "No. Compare annual premiums plus the expected cost of your covered prescriptions at your pharmacies. Formulary restrictions and assistance eligibility also matter."
+      "q": "Can I use my application date to estimate the lower bill?",
+      "a": "Use the effective date in the decision and confirm how the plan applied it. The day you submitted paperwork may differ from the first month of assistance."
     },
     {
-      "q": "Can I add a separate Part D plan to Medicare Advantage?",
-      "a": "Most Medicare Advantage plans include drug coverage. Adding a separate drug plan to an HMO or PPO can disenroll you from that coverage. Confirm your plan type and the Medicare rules first."
-    },
-    {
-      "q": "Do I have to wait for fall enrollment to apply for Extra Help in Iowa?",
-      "a": "No. Iowa SHIIP-SMP says you can apply at any time if you do not automatically qualify, and counselors can help. Applying for assistance and choosing a Part D plan are separate steps; confirm any enrollment opportunity and effective date with Medicare."
-    },
-    {
-      "q": "Does the listed premium show what I will pay after assistance?",
-      "a": "No. The table shows the published Part D premium before Extra Help or other assistance, income-related surcharges and penalties. Ask the counseling program and your plan to confirm your personal premium and prescription costs."
-    },
-    {
-      "q": "How do I compare pharmacies in Iowa?",
-      "a": "Enter your home address and exact medicines in Medicare Plan Finder, then add the pharmacies you actually use. Compare annual premiums plus expected drug spending and confirm whether each pharmacy has preferred or standard pricing. Repeat the check for travel locations."
+      "q": "Do I subtract the subsidy from a pharmacy receipt?",
+      "a": "Use the final amount you paid. If the pharmacy already processed the subsidy, subtracting it again would understate your cost."
     }
   ],
   "sources": [
@@ -338,6 +331,15 @@
     [
       "Iowa SHIIP-SMP: Extra Help",
       "https://shiip.iowa.gov/find-resources/extra-help"
+    ],
+    [
+      "Medicare pharmacy networks",
+      "https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/pharmacies"
+    ],
+    [
+      "Plan Finder",
+      "https://www.medicare.gov/plan-compare/"
     ]
-  ]
+  ],
+  "modified": "2026-12-15"
 }

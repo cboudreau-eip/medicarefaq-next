@@ -1,0 +1,247 @@
+[
+  {
+    "key": "wyoming-part-d",
+    "peer": "vermont-part-d",
+    "percent": 76.07413647851727
+  },
+  {
+    "key": "nevada-part-d",
+    "peer": "maryland-part-d",
+    "percent": 75.69558101472995
+  },
+  {
+    "key": "kansas-part-d",
+    "peer": "iowa-part-d",
+    "percent": 75.2770673486786
+  },
+  {
+    "key": "iowa-part-d",
+    "peer": "wyoming-part-d",
+    "percent": 74.87394957983193
+  },
+  {
+    "key": "virginia-part-d",
+    "peer": "nevada-part-d",
+    "percent": 74.5928338762215
+  },
+  {
+    "key": "maryland-part-d",
+    "peer": "nevada-part-d",
+    "percent": 74.53666398066076
+  },
+  {
+    "key": "vermont-part-d",
+    "peer": "wyoming-part-d",
+    "percent": 74.25986842105263
+  },
+  {
+    "key": "florida-part-d",
+    "peer": "wyoming-part-d",
+    "percent": 61.24567474048443
+  },
+  {
+    "key": "idaho-part-d",
+    "peer": "oregon-part-d",
+    "percent": 28.67132867132867
+  },
+  {
+    "key": "oregon-part-d",
+    "peer": "idaho-part-d",
+    "percent": 28.243398392652125
+  },
+  {
+    "key": "utah-part-d",
+    "peer": "idaho-part-d",
+    "percent": 27.85388127853881
+  },
+  {
+    "key": "arizona-part-d",
+    "peer": "georgia-part-d",
+    "percent": 23.529411764705884
+  },
+  {
+    "key": "georgia-part-d",
+    "peer": "arizona-part-d",
+    "percent": 22.52141982864137
+  },
+  {
+    "key": "indiana-part-d",
+    "peer": "west-virginia-part-d",
+    "percent": 20.998531571218795
+  },
+  {
+    "key": "rhode-island-part-d",
+    "peer": "missouri-part-d",
+    "percent": 20.549927641099856
+  },
+  {
+    "key": "new-jersey-part-d",
+    "peer": "rhode-island-part-d",
+    "percent": 20.113314447592067
+  },
+  {
+    "key": "west-virginia-part-d",
+    "peer": "indiana-part-d",
+    "percent": 20.028011204481793
+  },
+  {
+    "key": "wisconsin-part-d",
+    "peer": "south-carolina-part-d",
+    "percent": 19.78609625668449
+  },
+  {
+    "key": "missouri-part-d",
+    "peer": "rhode-island-part-d",
+    "percent": 19.749652294853963
+  },
+  {
+    "key": "minnesota-part-d",
+    "peer": "west-virginia-part-d",
+    "percent": 19.747899159663866
+  },
+  {
+    "key": "south-carolina-part-d",
+    "peer": "wisconsin-part-d",
+    "percent": 19.733333333333334
+  },
+  {
+    "key": "new-hampshire-part-d",
+    "peer": "north-dakota-part-d",
+    "percent": 19.571045576407506
+  },
+  {
+    "key": "north-dakota-part-d",
+    "peer": "new-hampshire-part-d",
+    "percent": 19.571045576407506
+  },
+  {
+    "key": "louisiana-part-d",
+    "peer": "delaware-part-d",
+    "percent": 19.485294117647058
+  },
+  {
+    "key": "texas-part-d",
+    "peer": "washington-part-d",
+    "percent": 19.41747572815534
+  },
+  {
+    "key": "washington-part-d",
+    "peer": "new-jersey-part-d",
+    "percent": 19.390581717451525
+  },
+  {
+    "key": "delaware-part-d",
+    "peer": "kentucky-part-d",
+    "percent": 19.390243902439025
+  },
+  {
+    "key": "colorado-part-d",
+    "peer": "north-dakota-part-d",
+    "percent": 19.27710843373494
+  },
+  {
+    "key": "kentucky-part-d",
+    "peer": "delaware-part-d",
+    "percent": 19.272727272727273
+  },
+  {
+    "key": "north-carolina-part-d",
+    "peer": "ohio-part-d",
+    "percent": 19.210526315789473
+  },
+  {
+    "key": "ohio-part-d",
+    "peer": "north-carolina-part-d",
+    "percent": 19.134993446920053
+  },
+  {
+    "key": "tennessee-part-d",
+    "peer": "michigan-part-d",
+    "percent": 18.926974664679584
+  },
+  {
+    "key": "arkansas-part-d",
+    "peer": "rhode-island-part-d",
+    "percent": 18.88586956521739
+  },
+  {
+    "key": "california-part-d",
+    "peer": "new-hampshire-part-d",
+    "percent": 18.70794078061911
+  },
+  {
+    "key": "michigan-part-d",
+    "peer": "tennessee-part-d",
+    "percent": 18.676470588235293
+  },
+  {
+    "key": "hawaii-part-d",
+    "peer": "nebraska-part-d",
+    "percent": 18.513513513513512
+  },
+  {
+    "key": "nebraska-part-d",
+    "peer": "hawaii-part-d",
+    "percent": 18.315508021390375
+  },
+  {
+    "key": "south-dakota-part-d",
+    "peer": "nebraska-part-d",
+    "percent": 17.93193717277487
+  },
+  {
+    "key": "alabama-part-d",
+    "peer": "maine-part-d",
+    "percent": 17.24137931034483
+  },
+  {
+    "key": "mississippi-part-d",
+    "peer": "new-mexico-part-d",
+    "percent": 17.097701149425287
+  },
+  {
+    "key": "new-york-part-d",
+    "peer": "pennsylvania-part-d",
+    "percent": 16.951566951566953
+  },
+  {
+    "key": "new-mexico-part-d",
+    "peer": "mississippi-part-d",
+    "percent": 16.879432624113477
+  },
+  {
+    "key": "massachusetts-part-d",
+    "peer": "alabama-part-d",
+    "percent": 16.831683168316832
+  },
+  {
+    "key": "maine-part-d",
+    "peer": "alabama-part-d",
+    "percent": 16.801075268817204
+  },
+  {
+    "key": "oklahoma-part-d",
+    "peer": "alabama-part-d",
+    "percent": 16.573816155988858
+  },
+  {
+    "key": "pennsylvania-part-d",
+    "peer": "new-york-part-d",
+    "percent": 16.55076495132128
+  },
+  {
+    "key": "connecticut-part-d",
+    "peer": "massachusetts-part-d",
+    "percent": 16.00547195622435
+  },
+  {
+    "key": "montana-part-d",
+    "peer": "hawaii-part-d",
+    "percent": 14.22872340425532
+  },
+  {
+    "key": "illinois-part-d",
+    "peer": "florida-part-d",
+    "percent": 0.343878954607978
+  }
+]
