@@ -4,42 +4,42 @@
   "name": "Washington",
   "title": "Medicare Part D Plans in Washington: Compare 2027 Coverage",
   "seoTitle": "Medicare Part D Plans in Washington: Compare 2027 Coverage",
-  "description": "Compare 2027 Washington Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
-  "checked": "December 7, 2026",
+  "description": "Check Washington PEBB retiree benefits before comparing eight 2027 Part D plans, household premiums and pharmacy access on Bainbridge Island.",
+  "checked": "December 15, 2026",
   "date": "2026-12-07",
   "ship": "Washington SHIBA",
   "phone": "1-800-562-6900",
   "shipUrl": "https://www.insurance.wa.gov/insurance-resources/medicare/get-free-medicare-help-shiba",
   "path": "/medicare-part-d/washington/",
   "keyTakeaways": [
-    "Compare the exact plan and medication list, not the carrier name or premium alone.",
-    "Stand-alone Part D plans serve Washington statewide; pharmacy access and costs still vary.",
-    "The examples use 2027 coverage and were checked December 7, 2026."
+    "Identify the exact UMP policy first.",
+    "Include dependents in your budget.",
+    "Verify specialty pharmacy delivery."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Part D fits your Washington Medicare coverage",
+      "text": "Does your Washington retiree plan already include Part D?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "With Original Medicare, you can add a stand-alone prescription drug plan, including when you have a Medigap policy. Most Medicare Advantage plans include Part D. Do not add a separate drug plan to an HMO or PPO without checking the consequences: it can disenroll you from that Medicare Advantage coverage. [Medicare explains the two drug-coverage routes](https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage)."
+      "content": "Washington’s [2027 UMP Classic Medicare with Part D certificate](https://www.hca.wa.gov/assets/pebb/54-0035-ump-classic-medicare-part-d-coc-2027.pdf) includes prescription benefits. If that name appears on your Public Employees Benefits Board paperwork, use the group plan’s drug list to look up your medicines before shopping for a stand-alone policy."
     },
     {
       "type": "paragraph",
-      "content": "This guide compares **stand-alone 2027 Washington PDPs**, not county Medicare Advantage drug plans. Return to the [Washington Medicare hub](/medicare-by-state/washington/) for the overall choice or the [Washington Medigap guide](/medicare-supplement-plans/washington/) for supplemental medical coverage."
+      "content": "Contact PEBB before applying elsewhere. Ask what a separate enrollment would do to your medical coverage, your spouse’s benefits and your ability to return. The eight individual options below are for people who need separate Part D coverage with Original Medicare. Use [Medicare Plan Finder](https://www.medicare.gov/plan-compare/) for a personalized 2027 estimate."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare 2027 Washington plans and carriers",
+      "text": "Compare the Washington retail options outside PEBB",
       "id": "plan-comparison"
     },
     {
       "type": "paragraph",
-      "content": "The [CMS November 2026 landscape for 2027](https://www.cms.gov/medicare/coverage/prescription-drug-coverage) lists **8 stand-alone PDPs in Washington**. The table includes all of those non-employer PDP entries, in CMS file order, rather than a ranking. Monthly figures are total Part D premiums before Extra Help, income-related surcharges or late penalties. These are 2027 figures, checked December 7, 2026; confirm current availability and your final costs in Medicare Plan Finder. CMS places Washington in the **Oregon, Washington** PDP region. Regional plan availability is separate from county-based Medicare Advantage choices."
+      "content": "Use the Washington entries from the [November CMS file](https://www.cms.gov/medicare/coverage/prescription-drug-coverage) only for individual coverage estimates. Employer plans are excluded. Monthly premiums precede Extra Help, income adjustments and late penalties."
     },
     {
       "type": "table",
@@ -102,75 +102,74 @@
     },
     {
       "type": "paragraph",
-      "content": "Deductibles do not necessarily apply to every drug tier. The [2027 Humana Value Rx Washington summary](https://assets.humana.com/is/content/humana/S5884209000SB27pdf) identifies **$0 deductible for tiers 1–2 and $687 for tiers 3–5**. For each other plan, check its own Summary of Benefits and formulary before applying the listed annual deductible to your medicines. A lower deductible alone does not establish a lower annual cost."
+      "content": "Humana Basic Rx and Wellcare Classic differ by $1 a month. Both list a $700 deductible. A retiree who sees a familiar company name on an individual policy should still verify the plan ID. The employer’s pharmacy agreement may differ from what the insurer offers individuals."
     },
     {
       "type": "paragraph",
-      "content": "Washington and Oregon share this PDP region. Humana Basic lists $6.30 per month with a $700 deductible; HealthSpring Assurance lists $9.30 and $700. Wellcare and UnitedHealthcare offer additional options. Equal deductibles do not mean equal drug coverage, copays or pharmacy prices. Compare the exact plan, not just the insurer. Use the table to identify options and then check covered drugs, restrictions, pharmacy pricing and service preferences."
+      "content": "At $37.40 per month, Humana Value Rx costs $31.10 more than Basic Rx. Look for your specialty medications in each formulary and ask whether you must order through a designated pharmacy. [Read the 2027 Humana benefit summary](https://assets.humana.com/is/content/humana/S5884209000SB27pdf)."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Use annual costs, not just monthly premiums",
+      "text": "What belongs in a retiree household budget?",
       "id": "annual-costs"
     },
     {
       "type": "paragraph",
-      "content": "For a full year, calculate **12 monthly premiums + expected covered-drug out-of-pocket costs**, then account separately for any surcharge, penalty or noncovered drugs. Medicare Plan Finder can estimate spending after you enter the exact prescriptions and pharmacies. A deductible is part of drug spending, so do not add it twice to an estimate that already includes it."
+      "content": "For a person buying individual coverage, Basic Rx costs $75.60 per year before prescriptions and Value Rx costs $448.80. If the latter saved you $25 per month at the pharmacy, that would cover $300 of the $373.20 premium difference."
     },
     {
       "type": "table",
       "headers": [
         "2027 example",
         "Premium-only cost for 12 months",
-        "What is still missing"
+        "What to check next"
       ],
       "rows": [
         [
           "Wellcare Value Script: $5.30 × 12",
           "$63.60",
-          "Your medication and pharmacy costs"
+          "Nearby pickup"
         ],
         [
           "Wellcare Classic: $7.30 × 12",
           "$87.60",
-          "Your medication and pharmacy costs"
+          "Delivery area"
         ],
         [
           "Humana Value Rx: $37.40 × 12",
           "$448.80",
-          "Your medication and pharmacy costs"
+          "Specialty drug rules"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "The premium difference between the Value Script and Humana examples is **$385.20 per year**. Higher prescription spending under the lower-premium plan could erase that difference. This calculation uses published premiums and assumes 12 months of coverage; it is not an estimate of your savings."
+      "content": "That leaves $73.20 in additional annual costs. Comparing either option with PEBB takes another step. Obtain a quote for replacement medical benefits and any dependent coverage you would need. Comparing one drug premium with a bundled family premium gives an incomplete result."
     },
     {
       "type": "paragraph",
-      "content": "CMS sets the [2027 standard Part D deductible at $700 and covered-drug out-of-pocket threshold at $2,400](https://www.cms.gov/files/document/2027-announcement.pdf). Plans can use lower deductibles. Premiums and noncovered drugs are outside the covered-drug spending cap; it is not a ceiling on every pharmacy-related expense."
+      "content": "For 2027, [CMS sets a $700 standard deductible and a $2,400 out-of-pocket threshold](https://www.cms.gov/files/document/2027-announcement.pdf) for covered Part D drugs. Premiums and uncovered purchases fall outside that threshold."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Check medicines, pharmacies and travel",
+      "text": "Plan around the pharmacy you can reach in Washington",
       "id": "drug-pharmacy-check"
     },
     {
       "type": "list",
       "items": [
-        "Enter each drug’s exact name, strength, quantity and refill frequency in [Medicare Plan Finder](https://www.medicare.gov/plan-compare/).",
-        "Check formulary inclusion, tier, prior authorization, step therapy and quantity limits. Ask the prescriber about alternatives or an exception if needed.",
-        "Compare the pharmacies you actually use. In-network does not always mean preferred pricing; compare retail and mail order and the permitted days’ supply.",
-        "If you spend part of the year outside Washington, check the specific out-of-state pharmacies and refill rules. Statewide PDP availability does not make every pharmacy preferred.",
-        "Save the year, plan ID, drug list and date of your comparison; verify the final premium and effective date before enrolling."
+        "Collect the pharmacy directory for each policy you are comparing.",
+        "For someone on Bainbridge Island, check a local pickup option before using a Seattle pharmacy quote. Add ferry costs only for trips made specifically for a refill.",
+        "If the plan requires a specialty pharmacy, ask whether delivery is available to your address and how to arrange the first shipment.",
+        "Identify a participating backup location for short-term prescriptions that cannot wait for home delivery."
       ],
       "ordered": true
     },
     {
       "type": "paragraph",
-      "content": "A Vancouver resident who sees a specialist in Portland should compare the pharmacies used on both sides of the Columbia River. A Spokane resident who fills prescriptions in Idaho should check that pharmacy separately. A shared brand or nearby location does not establish preferred network status. This is an illustrative planning scenario, not a claim that any named location or pharmacy has a particular network status."
+      "content": "A Seattle quote that saves $10 per fill would save $120 for twelve purchases. If collecting them requires six extra trips, an average round-trip cost above $20 would erase those savings. [Medicare explains pharmacy networks](https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/pharmacies)."
     },
     {
       "type": "heading",
@@ -180,19 +179,11 @@
     },
     {
       "type": "paragraph",
-      "content": "For free, independent Medicare counseling, contact [Washington SHIBA](https://www.insurance.wa.gov/insurance-resources/medicare/get-free-medicare-help-shiba) at **1-800-562-6900**. Bring your Medicare coverage information, current medicines and preferred pharmacy addresses. [Extra Help](https://www.ssa.gov/medicare/part-d-extra-help) can reduce eligible applicants’ drug costs; you can apply before or after Part D enrollment. The optional comparison form on this page is not an Extra Help application."
+      "content": "Washington’s Statewide Health Insurance Benefits Advisors can help compare Medicare options. Bring your PEBB confirmation letter and separate estimates for each family member. Get a written answer from PEBB about eligibility before you make a change. [Washington SHIBA](https://www.insurance.wa.gov/insurance-resources/medicare/get-free-medicare-help-shiba) offers free counseling at **1-800-562-6900**."
     },
     {
       "type": "paragraph",
-      "content": "For Medicare premium help, review [Medicare Savings Programs](/faqs/medicare-savings-programs/). The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) can spread covered drug payments, but it is not a discount and does not replace assistance screening."
-    },
-    {
-      "type": "paragraph",
-      "content": "Washington SHIBA offers free Medicare counseling through the Office of the Insurance Commissioner. Bring your medicines, pharmacy addresses and any employer or retiree benefit notices. If you have Washington PEBB retiree coverage, ask the benefits office how a separate Part D enrollment affects that coverage before submitting an application. A stand-alone plan comparison does not establish compatibility with your retiree medical plan or dependent coverage."
-    },
-    {
-      "type": "paragraph",
-      "content": "If you are also changing medical coverage, use our [Washington changing-coverage guide](/medicare-by-state/washington/changing-medicare-coverage/) to coordinate enrollment windows and effective dates. Compare Part D separately using your actual prescriptions and pharmacies."
+      "content": "If income has fallen in retirement, request a review for [Extra Help](https://www.ssa.gov/medicare/part-d-extra-help) and [Medicare Savings Programs](/faqs/medicare-savings-programs/). Ask your current drug insurer about the [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) for spreading eligible bills over time at the same total cost."
     },
     {
       "type": "heading",
@@ -202,11 +193,11 @@
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s annual enrollment period runs **October 15–December 7**, generally for coverage starting January 1 of the following year. Initial eligibility and qualifying special events can provide other opportunities. Confirm the permitted change and effective date before enrolling; see [Medicare enrollment rules](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan). Going without creditable drug coverage can lead to a late enrollment penalty, even if you currently take no medicines."
+      "content": "Keep the notice showing how long your retiree drug benefits qualify as creditable coverage. If that coverage ends, ask Medicare about a [special enrollment period](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods) and confirm the start date of any replacement."
     },
     {
       "type": "paragraph",
-      "content": "The January–March Medicare Advantage Open Enrollment Period is not a general stand-alone PDP switching window for people already in Original Medicare. A move or a change in assistance may create a [Special Enrollment Period](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods), but its allowed changes and deadline depend on the situation. Confirm employer or retiree coverage consequences before joining a new drug plan."
+      "content": "The [October 15–December 7 enrollment window](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan) for January 2027 has closed. The January 1–March 31 Medicare Advantage window does not give Original Medicare members a general right to change drug plans. New beneficiaries should verify their initial enrollment dates."
     },
     {
       "type": "heading",
@@ -227,21 +218,25 @@
         ],
         [
           "Washington / PDP region",
-          "Regional plan choices and IDs; state counseling and assistance programs. Premiums are plan-specific, not a state enrollment rule"
+          "Check Washington PEBB group coverage separately from the eight individual plans."
         ],
         [
           "County / pharmacy / individual",
-          "Medicare Advantage service areas, reachable pharmacies and preferred pricing; your drugs and assistance eligibility determine your comparison"
+          "Include only extra ferry trips when comparing pickup locations. Medicare Advantage choices vary by county."
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "Need help with premiums or prescription costs? See [Help Paying Medicare Costs in Washington](/medicare-by-state/washington/help-paying-medicare-costs/) for assistance screening and official application routes."
+      "content": "For local applications, see [help paying Medicare costs in Washington](/medicare-by-state/washington/help-paying-medicare-costs/). If you qualify through disability, see [Medicare under 65 in Washington](/medicare-by-state/washington/medicare-under-65/)."
     },
     {
       "type": "paragraph",
-      "content": "Starting Medicare before 65? Read [Medicare Under 65 in Washington: Eligibility and Coverage](/medicare-by-state/washington/medicare-under-65/) for state supplement access, enrollment timing and coverage comparisons."
+      "content": "Review the [Washington Medicare hub](/medicare-by-state/washington/) and [Medigap guide](/medicare-supplement-plans/washington/). Original Medicare can be paired with a stand-alone plan. Adding one to an Advantage HMO or PPO can end that medical coverage. Check retiree benefits first. [Medicare explains the coverage choices](https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage)."
+    },
+    {
+      "type": "paragraph",
+      "content": "Ask PEBB about the effect on dependents before [changing Medicare coverage in Washington](/medicare-by-state/washington/changing-medicare-coverage/). A gap in creditable prescription coverage can lead to a late enrollment penalty."
     },
     {
       "type": "heading",
@@ -251,7 +246,7 @@
     },
     {
       "type": "paragraph",
-      "content": "Reviewed December 7, 2026 for 2027 coverage. Plan figures come from the November 2026 CMS landscape, which excludes employer-only plans. Confirm the exact plan ID, formulary and pharmacy directory before enrolling. Counseling contacts and enrollment rules were checked against official sources. This educational comparison does not rank plans or recommend one plan for everyone."
+      "content": "Reviewed December 15, 2026. Plan prices and IDs reflect the November 1 CMS release for 2027. Examples use hypothetical pharmacy costs. Confirm your formulary, tier, authorization requirements, quantity limits and final costs directly with your insurer."
     },
     {
       "type": "list",
@@ -265,34 +260,25 @@
         "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
         "[Payment Plan](https://www.medicare.gov/prescription-payment-plan)",
         "[Humana Value Rx Washington 2027 benefits](https://assets.humana.com/is/content/humana/S5884209000SB27pdf)",
-        "[Washington SHIBA](https://www.insurance.wa.gov/insurance-resources/medicare/get-free-medicare-help-shiba)"
+        "[Washington SHIBA](https://www.insurance.wa.gov/insurance-resources/medicare/get-free-medicare-help-shiba)",
+        "[Medicare pharmacy networks](https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/pharmacies)",
+        "[Plan Finder](https://www.medicare.gov/plan-compare/)",
+        "[2027 UMP Classic Medicare with Part D certificate](https://www.hca.wa.gov/assets/pebb/54-0035-ump-classic-medicare-part-d-coc-2027.pdf)"
       ]
     }
   ],
   "faqs": [
     {
-      "q": "Are Washington Part D plans the same in every county?",
-      "a": "The stand-alone PDP examples in this guide serve Washington statewide. Pharmacy access, preferred pricing and your medications still affect cost. Medicare Advantage drug plans have their own service areas."
+      "q": "Is UMP Classic Medicare with Part D included in this table?",
+      "a": "No. The table covers individual stand-alone policies. Consult your group certificate for UMP benefits and contact information."
     },
     {
-      "q": "Does the lowest premium mean the cheapest drug coverage?",
-      "a": "No. Compare annual premiums plus the expected cost of your covered prescriptions at your pharmacies. Formulary restrictions and assistance eligibility also matter."
+      "q": "What if my spouse has a different Medicare start date?",
+      "a": "Ask the benefits office to explain coverage for each person on both dates. Request the applicable household premium for each period."
     },
     {
-      "q": "Can I add a separate Part D plan to Medicare Advantage?",
-      "a": "Most Medicare Advantage plans include drug coverage. Adding a separate drug plan to an HMO or PPO can disenroll you from that coverage. Confirm your plan type and the Medicare rules first."
-    },
-    {
-      "q": "Should Washington retirees check existing benefits before enrolling in a stand-alone Part D plan?",
-      "a": "Yes. Ask the employer or retiree benefits office how a separate drug plan affects existing medical and dependent coverage. SHIBA can help with the Medicare comparison, while the benefits administrator confirms the retiree plan’s rules."
-    },
-    {
-      "q": "Does the listed premium show what I will pay after assistance?",
-      "a": "No. The table shows the published Part D premium before Extra Help or other assistance, income-related surcharges and penalties. Ask the counseling program and your plan to confirm your personal premium and prescription costs."
-    },
-    {
-      "q": "How do I compare pharmacies in Washington?",
-      "a": "Enter your home address and exact medicines in Medicare Plan Finder, then add the pharmacies you actually use. Compare annual premiums plus expected drug spending and confirm whether each pharmacy has preferred or standard pricing. Repeat the check for travel locations."
+      "q": "Can I assume an existing specialty drug approval will carry over?",
+      "a": "Ask the new insurer what records it requires. Give your prescriber time to submit a new request if necessary."
     }
   ],
   "sources": [
@@ -335,6 +321,19 @@
     [
       "Washington SHIBA",
       "https://www.insurance.wa.gov/insurance-resources/medicare/get-free-medicare-help-shiba"
+    ],
+    [
+      "Medicare pharmacy networks",
+      "https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/pharmacies"
+    ],
+    [
+      "Plan Finder",
+      "https://www.medicare.gov/plan-compare/"
+    ],
+    [
+      "2027 UMP Classic Medicare with Part D certificate",
+      "https://www.hca.wa.gov/assets/pebb/54-0035-ump-classic-medicare-part-d-coc-2027.pdf"
     ]
-  ]
+  ],
+  "modified": "2026-12-15"
 }

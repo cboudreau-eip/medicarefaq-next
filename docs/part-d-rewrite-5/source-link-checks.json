@@ -1,0 +1,261 @@
+{
+  "ok": false,
+  "checked": "2026-12-15T12:31:45.333Z",
+  "results": [
+    {
+      "url": "https://www.cms.gov/files/zip/cy2027-landscape-202611.zip",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/files/zip/cy2027-landscape-202611.zip"
+    },
+    {
+      "url": "https://www.cms.gov/files/document/2027-announcement.pdf",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/files/document/2027-announcement.pdf"
+    },
+    {
+      "url": "https://www.cms.gov/medicare/coverage/prescription-drug-coverage",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/medicare/coverage/prescription-drug-coverage"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage"
+    },
+    {
+      "url": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884185000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884185000SB27pdf"
+    },
+    {
+      "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+      "status": 200,
+      "finalUrl": "https://www.ssa.gov/medicare/part-d-extra-help"
+    },
+    {
+      "url": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods"
+    },
+    {
+      "url": "https://www.pa.gov/agencies/aging/aging-programs-and-services/pa-medi-medicare-counseling",
+      "status": 200,
+      "finalUrl": "https://www.pa.gov/agencies/aging/aging-programs-and-services/pa-medi-medicare-counseling"
+    },
+    {
+      "url": "https://www.medicare.gov/prescription-payment-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/prescription-payment-plan"
+    },
+    {
+      "url": "https://www.pa.gov/agencies/aging/aging-programs-and-services/pace-program",
+      "status": 200,
+      "finalUrl": "https://www.pa.gov/agencies/aging/aging-programs-and-services/pace-program"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/medicare-savings-programs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/medicare-savings-programs/"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/pharmacies",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/pharmacies"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/pennsylvania/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/pennsylvania/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicare.gov/plan-compare/",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/plan-compare/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/pennsylvania/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/pennsylvania/medicare-under-65/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/pennsylvania/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/pennsylvania/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/pennsylvania/changing-medicare-coverage/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/pennsylvania/changing-medicare-coverage/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/pennsylvania/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/pennsylvania/"
+    },
+    {
+      "url": "https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/drug-plans",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/drug-plans"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884199000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884199000SB27pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/mississippi/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/mississippi/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/mississippi/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/mississippi/medicare-under-65/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/mississippi/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/mississippi/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/mississippi/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/mississippi/"
+    },
+    {
+      "url": "https://oha.ri.gov/media/2966/download?language=en",
+      "status": 403,
+      "finalUrl": "https://oha.ri.gov/media/2966/download?language=en"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/mississippi/changing-medicare-coverage/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/mississippi/changing-medicare-coverage/"
+    },
+    {
+      "url": "https://www.shiphelp.org/ships/rhode-island/",
+      "status": 200,
+      "finalUrl": "https://www.shiphelp.org/ships/rhode-island/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/rhode-island/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/rhode-island/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/rhode-island/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/rhode-island/medicare-under-65/"
+    },
+    {
+      "url": "https://www.mdhs.ms.gov/aging/finding-services-for-older-adults/",
+      "status": 200,
+      "finalUrl": "https://www.mdhs.ms.gov/aging/finding-services-for-older-adults/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/rhode-island/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/rhode-island/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/rhode-island/changing-medicare-coverage/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/rhode-island/changing-medicare-coverage/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/rhode-island/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/rhode-island/"
+    },
+    {
+      "url": "https://www.insurance.wa.gov/insurance-resources/medicare/get-free-medicare-help-shiba",
+      "status": 200,
+      "finalUrl": "https://www.insurance.wa.gov/insurance-resources/medicare/get-free-medicare-help-shiba"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/washington/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/washington/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.hca.wa.gov/assets/pebb/54-0035-ump-classic-medicare-part-d-coc-2027.pdf",
+      "status": 200,
+      "finalUrl": "https://www.hca.wa.gov/assets/pebb/54-0035-ump-classic-medicare-part-d-coc-2027.pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/washington/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/washington/medicare-under-65/"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884182000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884182000SB27pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/washington/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/washington/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/washington/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/washington/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/washington/changing-medicare-coverage/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/washington/changing-medicare-coverage/"
+    },
+    {
+      "url": "https://insurance.arkansas.gov/consumer-assistance/medicare-resources/shiip/",
+      "status": 200,
+      "finalUrl": "https://insurance.arkansas.gov/consumer-assistance/medicare-resources/shiip/"
+    },
+    {
+      "url": "https://www.shiphelp.org/ships/arkansas/",
+      "status": 200,
+      "finalUrl": "https://www.shiphelp.org/ships/arkansas/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/arkansas/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/arkansas/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/arkansas/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/arkansas/medicare-under-65/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/arkansas/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/arkansas/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/arkansas/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/arkansas/"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884209000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884209000SB27pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/arkansas/changing-medicare-coverage/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/arkansas/changing-medicare-coverage/"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884198000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884198000SB27pdf"
+    }
+  ]
+}

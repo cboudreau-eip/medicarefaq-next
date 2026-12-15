@@ -4,42 +4,42 @@
   "name": "Pennsylvania",
   "title": "Medicare Part D Plans in Pennsylvania: Compare 2027 Coverage",
   "seoTitle": "Medicare Part D Plans in Pennsylvania: Compare 2027 Coverage",
-  "description": "Compare 2027 Pennsylvania Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
-  "checked": "December 7, 2026",
+  "description": "Compare eight Pennsylvania Part D plans for 2027 and use your PACE or PACENET records to estimate premiums and prescription costs after assistance.",
+  "checked": "December 15, 2026",
   "date": "2026-12-07",
   "ship": "PA MEDI",
   "phone": "1-800-783-7067",
   "shipUrl": "https://www.pa.gov/agencies/aging/aging-programs-and-services/pa-medi-medicare-counseling",
   "path": "/medicare-part-d/pennsylvania/",
   "keyTakeaways": [
-    "Compare the exact plan and medication list, not the carrier name or premium alone.",
-    "Stand-alone Part D plans serve Pennsylvania statewide; pharmacy access and costs still vary.",
-    "The examples use 2027 coverage and were checked December 7, 2026."
+    "Compare the final amount on each receipt.",
+    "Use the 2027 plan number.",
+    "Confirm the state program’s premium arrangement."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Part D fits your Pennsylvania Medicare coverage",
+      "text": "How much will you owe after PACE or PACENET?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "With Original Medicare, you can add a stand-alone prescription drug plan, including when you have a Medigap policy. Most Medicare Advantage plans include Part D. Do not add a separate drug plan to an HMO or PPO without checking the consequences: it can disenroll you from that Medicare Advantage coverage. [Medicare explains the two drug-coverage routes](https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage)."
+      "content": "If a Pennsylvania pharmacy receipt shows a smaller balance than your Medicare drug plan statement, you may already be seeing the effect of state assistance. [PACE and PACENET](https://www.pa.gov/agencies/aging/aging-programs-and-services/pace-program) help eligible Pennsylvanians age 65 or older pay for prescriptions. They can work alongside Part D and other coverage."
     },
     {
       "type": "paragraph",
-      "content": "This guide compares **stand-alone 2027 Pennsylvania PDPs**, not county Medicare Advantage drug plans. Return to the [Pennsylvania Medicare hub](/medicare-by-state/pennsylvania/) for the overall choice or the [Pennsylvania Medigap guide](/medicare-supplement-plans/pennsylvania/) for supplemental medical coverage."
+      "content": "Start with the amount you actually pay each month. Then ask the state program how switching to a particular 2027 plan would affect your premium and your share at the counter. If you have a Medicare Advantage HMO or PPO, enrolling separately in Part D can also end your medical coverage. Use [Medicare Plan Finder](https://www.medicare.gov/plan-compare/) for a personalized 2027 estimate."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare 2027 Pennsylvania plans and carriers",
+      "text": "Find the Pennsylvania plan number behind the quote",
       "id": "plan-comparison"
     },
     {
       "type": "paragraph",
-      "content": "The [CMS November 2026 landscape for 2027](https://www.cms.gov/medicare/coverage/prescription-drug-coverage) lists **8 stand-alone PDPs in Pennsylvania**. The table includes all of those non-employer PDP entries, in CMS file order, rather than a ranking. Monthly figures are total Part D premiums before Extra Help, income-related surcharges or late penalties. These are 2027 figures, checked December 7, 2026; confirm current availability and your final costs in Medicare Plan Finder. CMS places Pennsylvania in the **Pennsylvania, West Virginia** PDP region. Regional plan availability is separate from county-based Medicare Advantage choices."
+      "content": "Find the eight Pennsylvania plan IDs in the [November CMS file](https://www.cms.gov/medicare/coverage/prescription-drug-coverage). Keep the state program notice alongside the corresponding row. Employer plans are excluded. Monthly premiums precede Extra Help, income adjustments and late penalties."
     },
     {
       "type": "table",
@@ -102,75 +102,74 @@
     },
     {
       "type": "paragraph",
-      "content": "Deductibles do not necessarily apply to every drug tier. The [2027 Humana Value Rx Pennsylvania summary](https://assets.humana.com/is/content/humana/S5884185000SB27pdf) identifies **$0 deductible for tiers 1–2 and $687 for tiers 3–5**. For each other plan, check its own Summary of Benefits and formulary before applying the listed annual deductible to your medicines. A lower deductible alone does not establish a lower annual cost."
+      "content": "Wellcare Classic and Value Script have the same $700 listed deductible. Give the counselor S4802-080 for Classic or S4802-141 for Value Script. Ask which arrangement applies to each policy under your state benefit for 2027. An older partner list may be out of date."
     },
     {
       "type": "paragraph",
-      "content": "Pennsylvania has eight stand-alone choices in this snapshot. Humana Basic Rx lists a $16.30 monthly premium and $700 deductible; Humana Value Rx lists $31.70 and $687. The $13 deductible difference alone does not justify a full year of higher premiums, but tier exemptions and actual drug costs may change the result. If you use PACE or PACENET, compare the amount you owe after the program coordinates benefits, not just the unsubsidized table. Compare the exact plan, not just the insurer. Use the table to identify options and then check covered drugs, restrictions, pharmacy pricing and service preferences."
+      "content": "Humana Value Rx costs $31.70 monthly before adjustments. At $16.30 a month, Basic Rx has a lower premium but a slightly higher deductible. Look up the tier for your most expensive refill under both contracts before estimating what PACE or PACENET might cover. [Read the 2027 Humana benefit summary](https://assets.humana.com/is/content/humana/S5884185000SB27pdf)."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Use annual costs, not just monthly premiums",
+      "text": "Compare two sets of receipts",
       "id": "annual-costs"
     },
     {
       "type": "paragraph",
-      "content": "For a full year, calculate **12 monthly premiums + expected covered-drug out-of-pocket costs**, then account separately for any surcharge, penalty or noncovered drugs. Medicare Plan Finder can estimate spending after you enter the exact prescriptions and pharmacies. A deductible is part of drug spending, so do not add it twice to an estimate that already includes it."
+      "content": "At full price, Classic costs $24 more per year than Value Script. Suppose you pay $10 each month for prescriptions with Value Script and $7 with Classic after all claims are processed. Over twelve months your combined bills would be $183.60 and $171.60 respectively."
     },
     {
       "type": "table",
       "headers": [
         "2027 example",
         "Premium-only cost for 12 months",
-        "What is still missing"
+        "What to check next"
       ],
       "rows": [
         [
           "Wellcare Value Script: $5.30 × 12",
           "$63.60",
-          "Your medication and pharmacy costs"
+          "State payment"
         ],
         [
           "Wellcare Classic: $7.30 × 12",
           "$87.60",
-          "Your medication and pharmacy costs"
+          "Net copay"
         ],
         [
           "Humana Value Rx: $31.70 × 12",
           "$380.40",
-          "Your medication and pharmacy costs"
+          "Applicable tier"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "The premium difference between the Value Script and Humana examples is **$316.80 per year**. Higher prescription spending under the lower-premium plan could erase that difference. This calculation uses published premiums and assumes 12 months of coverage; it is not an estimate of your savings."
+      "content": "In that example, Classic leaves you $12 ahead. If your final prescription costs are identical instead, Value Script saves $24. Recalculate using your own premium notices if either amount changes with assistance."
     },
     {
       "type": "paragraph",
-      "content": "CMS sets the [2027 standard Part D deductible at $700 and covered-drug out-of-pocket threshold at $2,400](https://www.cms.gov/files/document/2027-announcement.pdf). Plans can use lower deductibles. Premiums and noncovered drugs are outside the covered-drug spending cap; it is not a ceiling on every pharmacy-related expense."
+      "content": "For 2027, [CMS sets a $700 standard deductible and a $2,400 out-of-pocket threshold](https://www.cms.gov/files/document/2027-announcement.pdf) for covered Part D drugs. Premiums and uncovered purchases fall outside that threshold."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Check medicines, pharmacies and travel",
+      "text": "What to ask at a Pennsylvania pharmacy",
       "id": "drug-pharmacy-check"
     },
     {
       "type": "list",
       "items": [
-        "Enter each drug’s exact name, strength, quantity and refill frequency in [Medicare Plan Finder](https://www.medicare.gov/plan-compare/).",
-        "Check formulary inclusion, tier, prior authorization, step therapy and quantity limits. Ask the prescriber about alternatives or an exception if needed.",
-        "Compare the pharmacies you actually use. In-network does not always mean preferred pricing; compare retail and mail order and the permitted days’ supply.",
-        "If you spend part of the year outside Pennsylvania, check the specific out-of-state pharmacies and refill rules. Statewide PDP availability does not make every pharmacy preferred.",
-        "Save the year, plan ID, drug list and date of your comparison; verify the final premium and effective date before enrolling."
+        "Match the date of service on your Medicare statement to the date on the receipt.",
+        "Check the drug name, strength and number of tablets on both documents. A 90-day supply can look expensive beside a 30-day refill.",
+        "Ask the pharmacist which insurers or state programs processed the claim and what each paid.",
+        "If a different store in Pittsburgh quotes less, confirm it can bill your state benefit and your exact Part D plan."
       ],
       "ordered": true
     },
     {
       "type": "paragraph",
-      "content": "Illustrative Pennsylvania check: a resident near Pittsburgh who also fills prescriptions in West Virginia should list both pharmacies. Pennsylvania and West Virginia share a PDP region, but a shared plan ID does not guarantee the same pharmacy pricing. In the Philadelphia area, check any New Jersey pharmacy separately; New Jersey is a different PDP region. This is an illustrative planning scenario, not a claim that any named location or pharmacy has a particular network status."
+      "content": "A price shown before the state program has processed a claim may overstate your final bill. Ask whether the pharmacy is waiting on updated information from you or a response from the program. [Medicare explains pharmacy networks](https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/pharmacies)."
     },
     {
       "type": "heading",
@@ -180,15 +179,11 @@
     },
     {
       "type": "paragraph",
-      "content": "For free, independent Medicare counseling, contact [PA MEDI](https://www.pa.gov/agencies/aging/aging-programs-and-services/pa-medi-medicare-counseling) at **1-800-783-7067**. Bring your Medicare coverage information, current medicines and preferred pharmacy addresses. [Extra Help](https://www.ssa.gov/medicare/part-d-extra-help) can reduce eligible applicants’ drug costs; you can apply before or after Part D enrollment. The optional comparison form on this page is not an Extra Help application."
+      "content": "For an independent comparison, bring your award letter, premium invoice and recent prescription receipts. Circle the amounts you paid yourself. [PA MEDI](https://www.pa.gov/agencies/aging/aging-programs-and-services/pa-medi-medicare-counseling) offers free counseling at **1-800-783-7067**."
     },
     {
       "type": "paragraph",
-      "content": "For Medicare premium help, review [Medicare Savings Programs](/faqs/medicare-savings-programs/). The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) can spread covered drug payments, but it is not a discount and does not replace assistance screening."
-    },
-    {
-      "type": "paragraph",
-      "content": "Pennsylvania’s [PACE and PACENET programs](https://www.pa.gov/agencies/aging/aging-programs-and-services/pace-program) coordinate prescription assistance with other coverage. Ask the program to confirm the current coverage-year partner-plan and premium arrangements before switching; a prior-year partner list is not proof for 2027. Our [Pennsylvania cost-help guide](/medicare-by-state/pennsylvania/help-paying-medicare-costs/) explains applications. These pharmaceutical assistance programs are different from Medicare’s similarly named all-inclusive elder-care program."
+      "content": "Check your [Extra Help](https://www.ssa.gov/medicare/part-d-extra-help) determination for federal drug benefits and [Medicare Savings Programs](/faqs/medicare-savings-programs/) for premium assistance. The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) lets you spread eligible prescription charges across the year without reducing your total."
     },
     {
       "type": "heading",
@@ -198,11 +193,11 @@
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s annual enrollment period runs **October 15–December 7**, generally for coverage starting January 1 of the following year. Initial eligibility and qualifying special events can provide other opportunities. Confirm the permitted change and effective date before enrolling; see [Medicare enrollment rules](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan). Going without creditable drug coverage can lead to a late enrollment penalty, even if you currently take no medicines."
+      "content": "If your participation in a state pharmaceutical assistance program changes, ask Medicare whether a [special enrollment period](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods) applies. Give the counselor the date on your notice and the policy you want to join."
     },
     {
       "type": "paragraph",
-      "content": "The January–March Medicare Advantage Open Enrollment Period is not a general stand-alone PDP switching window for people already in Original Medicare. A move or a change in assistance may create a [Special Enrollment Period](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods), but its allowed changes and deadline depend on the situation. Confirm employer or retiree coverage consequences before joining a new drug plan."
+      "content": "The [October 15–December 7 enrollment window](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan) for January 2027 has closed. The January 1–March 31 Medicare Advantage window does not give Original Medicare members a general right to change drug plans. New beneficiaries should verify their initial enrollment dates."
     },
     {
       "type": "heading",
@@ -223,17 +218,25 @@
         ],
         [
           "Pennsylvania / PDP region",
-          "The CMS plan choices and regional plan IDs shown here; premiums are plan-specific, not a special state enrollment rule"
+          "Pennsylvania offers PACE and PACENET assistance alongside prescription coverage."
         ],
         [
           "County / pharmacy / individual",
-          "Medicare Advantage alternatives, accessible pharmacies, preferred pricing, drug lists and assistance status"
+          "Confirm that the pharmacy can process your state benefit. Medicare Advantage choices vary by county."
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "Starting Medicare before 65? Read [Medicare Under 65 in Pennsylvania: Eligibility and Coverage](/medicare-by-state/pennsylvania/medicare-under-65/) for state supplement access, enrollment timing and coverage comparisons."
+      "content": "For local applications, see [help paying Medicare costs in Pennsylvania](/medicare-by-state/pennsylvania/help-paying-medicare-costs/). If you qualify through disability, see [Medicare under 65 in Pennsylvania](/medicare-by-state/pennsylvania/medicare-under-65/)."
+    },
+    {
+      "type": "paragraph",
+      "content": "Review the [Pennsylvania Medicare hub](/medicare-by-state/pennsylvania/) and [Medigap guide](/medicare-supplement-plans/pennsylvania/). Check retiree benefits before applying. [Medicare explains the coverage choices](https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage)."
+    },
+    {
+      "type": "paragraph",
+      "content": "Verify your eligibility for premium assistance before [changing Medicare coverage in Pennsylvania](/medicare-by-state/pennsylvania/changing-medicare-coverage/). A gap in creditable prescription coverage can lead to a late enrollment penalty."
     },
     {
       "type": "heading",
@@ -243,7 +246,7 @@
     },
     {
       "type": "paragraph",
-      "content": "Reviewed December 7, 2026 for 2027 coverage. Plan figures come from the November 2026 CMS landscape, which excludes employer-only plans. Confirm the exact plan ID, formulary and pharmacy directory before enrolling. Counseling contacts and enrollment rules were checked against official sources. This educational comparison does not rank plans or recommend one plan for everyone."
+      "content": "Reviewed December 15, 2026. Plan prices and IDs reflect the November 1 CMS release for 2027. Examples use hypothetical pharmacy costs. Confirm your formulary, tier, authorization requirements, quantity limits and final costs directly with your insurer."
     },
     {
       "type": "list",
@@ -258,30 +261,24 @@
         "[Payment Plan](https://www.medicare.gov/prescription-payment-plan)",
         "[Humana Value Rx Pennsylvania 2027 benefits](https://assets.humana.com/is/content/humana/S5884185000SB27pdf)",
         "[PA MEDI](https://www.pa.gov/agencies/aging/aging-programs-and-services/pa-medi-medicare-counseling)",
-        "[PACE/PACENET program](https://www.pa.gov/agencies/aging/aging-programs-and-services/pace-program)"
+        "[PACE/PACENET program](https://www.pa.gov/agencies/aging/aging-programs-and-services/pace-program)",
+        "[Medicare pharmacy networks](https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/pharmacies)",
+        "[Plan Finder](https://www.medicare.gov/plan-compare/)"
       ]
     }
   ],
   "faqs": [
     {
-      "q": "Are Pennsylvania Part D plans the same in every county?",
-      "a": "The stand-alone PDP examples in this guide serve Pennsylvania statewide. Pharmacy access, preferred pricing and your medications still affect cost. Medicare Advantage drug plans have their own service areas."
+      "q": "Is Pennsylvania PACE the same as Medicare PACE?",
+      "a": "Pennsylvania uses PACE for prescription assistance. Medicare also uses that name for the Program of All-Inclusive Care for the Elderly, which provides broader care and services."
     },
     {
-      "q": "Does the lowest premium mean the cheapest drug coverage?",
-      "a": "No. Compare annual premiums plus the expected cost of your covered prescriptions at your pharmacies. Formulary restrictions and assistance eligibility also matter."
+      "q": "Does every policy listed here participate in the same way?",
+      "a": "The list shows individual plans available in Pennsylvania. Confirm the current partner arrangement with PACE or PACENET before changing coverage."
     },
     {
-      "q": "Can I add a separate Part D plan to Medicare Advantage?",
-      "a": "Most Medicare Advantage plans include drug coverage. Adding a separate drug plan to an HMO or PPO can disenroll you from that coverage. Confirm your plan type and the Medicare rules first."
-    },
-    {
-      "q": "Does the listed premium show what I will pay after assistance?",
-      "a": "No. The table shows the published Part D premium before Extra Help or other assistance, income-related surcharges and penalties. Ask the counseling program and your plan to confirm your personal premium and prescription costs."
-    },
-    {
-      "q": "How do I compare pharmacies in Pennsylvania?",
-      "a": "Enter your home address and exact medicines in Medicare Plan Finder, then add the pharmacies you actually use. Compare annual premiums plus expected drug spending and confirm whether each pharmacy has preferred or standard pricing. Repeat the check for travel locations."
+      "q": "Can I apply if I have retiree drug benefits?",
+      "a": "Pennsylvania says its programs can coordinate with retiree coverage. Have the state review your eligibility and ask your benefits office before joining a separate policy."
     }
   ],
   "sources": [
@@ -328,6 +325,15 @@
     [
       "PACE/PACENET program",
       "https://www.pa.gov/agencies/aging/aging-programs-and-services/pace-program"
+    ],
+    [
+      "Medicare pharmacy networks",
+      "https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/pharmacies"
+    ],
+    [
+      "Plan Finder",
+      "https://www.medicare.gov/plan-compare/"
     ]
-  ]
+  ],
+  "modified": "2026-12-15"
 }

@@ -1,0 +1,32 @@
+[
+  {
+    "key": "pennsylvania-part-d",
+    "path": "/medicare-part-d/pennsylvania/",
+    "slug": "pennsylvania",
+    "title": "Medicare Part D Plans in Pennsylvania: Compare 2027 Coverage"
+  },
+  {
+    "key": "mississippi-part-d",
+    "path": "/medicare-part-d/mississippi/",
+    "slug": "mississippi",
+    "title": "Medicare Part D Plans in Mississippi: Compare 2027 Coverage"
+  },
+  {
+    "key": "rhode-island-part-d",
+    "path": "/medicare-part-d/rhode-island/",
+    "slug": "rhode-island",
+    "title": "Medicare Part D Plans in Rhode Island: Compare 2027 Coverage"
+  },
+  {
+    "key": "washington-part-d",
+    "path": "/medicare-part-d/washington/",
+    "slug": "washington",
+    "title": "Medicare Part D Plans in Washington: Compare 2027 Coverage"
+  },
+  {
+    "key": "arkansas-part-d",
+    "path": "/medicare-part-d/arkansas/",
+    "slug": "arkansas",
+    "title": "Medicare Part D Plans in Arkansas: Compare 2027 Coverage"
+  }
+]
