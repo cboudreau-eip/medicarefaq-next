@@ -528,7 +528,8 @@
     "https://www.medicarefaq.com/medicare-part-c/medicare-advantage-plans/florida/",
     "https://www.medicarefaq.com/medicare-part-c/medicare-advantage-plans/new-york/",
     "https://www.medicarefaq.com/medicare-part-c/medicare-advantage-plans/ohio/",
-    "https://www.medicarefaq.com/medicare-part-c/medicare-advantage-plans/texas/"
+    "https://www.medicarefaq.com/medicare-part-c/medicare-advantage-plans/texas/",
+    "https://www.medicarefaq.com/blog/understanding-indiana-hospital-pricing-vs-medicare-rates/"
   ],
   "automatic": {
     "/blog/medicare-acos-to-waive-part-b-copays-key-changes-in-2027/": {
@@ -2022,6 +2023,10 @@
     "/medicare-part-c/medicare-advantage-plans/texas/": {
       "variant": "medicare",
       "description": "Compare Medicare coverage options in your area. Check your doctors, prescriptions and expected annual costs."
+    },
+    "/blog/understanding-indiana-hospital-pricing-vs-medicare-rates/": {
+      "variant": "medicare",
+      "description": "Exploring Medicare coverage options? Enter your ZIP code to compare plans in your area."
     }
   }
 }
