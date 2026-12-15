@@ -1,0 +1,251 @@
+{
+  "ok": true,
+  "checked": "2026-12-15T14:17:47.568Z",
+  "results": [
+    {
+      "url": "https://www.cms.gov/files/zip/cy2027-landscape-202611.zip",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/files/zip/cy2027-landscape-202611.zip"
+    },
+    {
+      "url": "https://www.cms.gov/medicare/coverage/prescription-drug-coverage",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/medicare/coverage/prescription-drug-coverage"
+    },
+    {
+      "url": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan"
+    },
+    {
+      "url": "https://www.cms.gov/files/document/2027-announcement.pdf",
+      "status": 200,
+      "finalUrl": "https://www.cms.gov/files/document/2027-announcement.pdf"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage"
+    },
+    {
+      "url": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884182000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884182000SB27pdf"
+    },
+    {
+      "url": "https://www.ssa.gov/medicare/part-d-extra-help",
+      "status": 200,
+      "finalUrl": "https://www.ssa.gov/medicare/part-d-extra-help"
+    },
+    {
+      "url": "https://www.mass.gov/shine-program",
+      "status": 200,
+      "finalUrl": "https://www.mass.gov/shine-program"
+    },
+    {
+      "url": "https://www.medicare.gov/prescription-payment-plan",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/prescription-payment-plan"
+    },
+    {
+      "url": "https://www.mass.gov/info-details/prescription-advantage-documents-and-resources",
+      "status": 200,
+      "finalUrl": "https://www.mass.gov/info-details/prescription-advantage-documents-and-resources"
+    },
+    {
+      "url": "https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/pharmacies",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/pharmacies"
+    },
+    {
+      "url": "https://www.medicarefaq.com/faqs/medicare-savings-programs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/faqs/medicare-savings-programs/"
+    },
+    {
+      "url": "https://www.medicare.gov/plan-compare/",
+      "status": 200,
+      "finalUrl": "https://www.medicare.gov/plan-compare/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/massachusetts/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/massachusetts/medicare-under-65/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/massachusetts/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/massachusetts/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/massachusetts/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/massachusetts/"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884191000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884191000SB27pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/massachusetts/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/massachusetts/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/alabama/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/alabama/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/massachusetts/changing-medicare-coverage/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/massachusetts/changing-medicare-coverage/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/alabama/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/alabama/medicare-under-65/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/alabama/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/alabama/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/alabama/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/alabama/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/alabama/changing-medicare-coverage/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/alabama/changing-medicare-coverage/"
+    },
+    {
+      "url": "https://alabamaageline.gov/ship/",
+      "status": 200,
+      "finalUrl": "https://alabamaageline.gov/ship/"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884204000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884204000SB27pdf"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/north-dakota/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/north-dakota/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/north-dakota/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/north-dakota/medicare-under-65/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/north-dakota/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/north-dakota/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/north-dakota/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/north-dakota/"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884211000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884211000SB27pdf"
+    },
+    {
+      "url": "https://www.insurance.nd.gov/consumers/medicare",
+      "status": 200,
+      "finalUrl": "https://www.insurance.nd.gov/consumers/medicare"
+    },
+    {
+      "url": "https://www.insurance.nd.gov/consumers/medicare/medicare-part-d",
+      "status": 200,
+      "finalUrl": "https://www.insurance.nd.gov/consumers/medicare/medicare-part-d"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/north-dakota/changing-medicare-coverage/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/north-dakota/changing-medicare-coverage/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/blog/california-birthday-rule/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/blog/california-birthday-rule/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/california/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/california/medicare-under-65/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/california/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/california/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/california/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/california/"
+    },
+    {
+      "url": "https://www.aging.ca.gov/programs_and_services/Medicare_Counseling/",
+      "status": 200,
+      "finalUrl": "https://www.aging.ca.gov/programs_and_services/Medicare_Counseling/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/california/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/california/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/california/changing-medicare-coverage/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/california/changing-medicare-coverage/"
+    },
+    {
+      "url": "https://assets.humana.com/is/content/humana/S5884188000SB27pdf",
+      "status": 200,
+      "finalUrl": "https://assets.humana.com/is/content/humana/S5884188000SB27pdf"
+    },
+    {
+      "url": "https://aging.sc.gov/programs-initiatives/medicare-and-medicare-fraud",
+      "status": 200,
+      "finalUrl": "https://aging.sc.gov/programs-initiatives/medicare-and-medicare-fraud"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/south-carolina/help-paying-medicare-costs/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/south-carolina/help-paying-medicare-costs/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/south-carolina/medicare-under-65/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/south-carolina/medicare-under-65/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/south-carolina/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/south-carolina/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-by-state/south-carolina/changing-medicare-coverage/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-by-state/south-carolina/changing-medicare-coverage/"
+    },
+    {
+      "url": "https://www.medicarefaq.com/medicare-supplement-plans/south-carolina/",
+      "status": 200,
+      "finalUrl": "https://www.medicarefaq.com/medicare-supplement-plans/south-carolina/"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "key": "massachusetts-part-d",
+    "path": "/medicare-part-d/massachusetts/",
+    "slug": "massachusetts",
+    "title": "Medicare Part D Plans in Massachusetts: Compare 2027 Coverage"
+  },
+  {
+    "key": "alabama-part-d",
+    "path": "/medicare-part-d/alabama/",
+    "slug": "alabama",
+    "title": "Medicare Part D Plans in Alabama: Compare 2027 Coverage"
+  },
+  {
+    "key": "north-dakota-part-d",
+    "path": "/medicare-part-d/north-dakota/",
+    "slug": "north-dakota",
+    "title": "Medicare Part D Plans in North Dakota: Compare 2027 Coverage"
+  },
+  {
+    "key": "california-part-d",
+    "path": "/medicare-part-d/california/",
+    "slug": "california",
+    "title": "Medicare Part D Plans in California: Compare 2027 Coverage"
+  },
+  {
+    "key": "south-carolina-part-d",
+    "path": "/medicare-part-d/south-carolina/",
+    "slug": "south-carolina",
+    "title": "Medicare Part D Plans in South Carolina: Compare 2027 Coverage"
+  }
+]

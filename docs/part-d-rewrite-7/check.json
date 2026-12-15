@@ -1,0 +1,3686 @@
+{
+  "limitExclusive": 40,
+  "pass": true,
+  "rows": [
+    {
+      "from": "massachusetts-part-d",
+      "to": "arizona-part-d",
+      "matched": 89,
+      "total": 707,
+      "percent": 12.58840169731259,
+      "pass": true
+    },
+    {
+      "from": "arizona-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 89,
+      "total": 782,
+      "percent": 11.381074168797953,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "arkansas-part-d",
+      "matched": 99,
+      "total": 707,
+      "percent": 14.002828854314004,
+      "pass": true
+    },
+    {
+      "from": "arkansas-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 99,
+      "total": 736,
+      "percent": 13.451086956521738,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "colorado-part-d",
+      "matched": 2,
+      "total": 707,
+      "percent": 0.2828854314002829,
+      "pass": true
+    },
+    {
+      "from": "colorado-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 2,
+      "total": 1202,
+      "percent": 0.16638935108153077,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "connecticut-part-d",
+      "matched": 117,
+      "total": 707,
+      "percent": 16.548797736916548,
+      "pass": true
+    },
+    {
+      "from": "connecticut-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 117,
+      "total": 731,
+      "percent": 16.00547195622435,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "delaware-part-d",
+      "matched": 83,
+      "total": 707,
+      "percent": 11.73974540311174,
+      "pass": true
+    },
+    {
+      "from": "delaware-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 83,
+      "total": 820,
+      "percent": 10.121951219512194,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "florida-part-d",
+      "matched": 1,
+      "total": 707,
+      "percent": 0.14144271570014144,
+      "pass": true
+    },
+    {
+      "from": "florida-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 1,
+      "total": 867,
+      "percent": 0.11534025374855825,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "georgia-part-d",
+      "matched": 92,
+      "total": 707,
+      "percent": 13.012729844413013,
+      "pass": true
+    },
+    {
+      "from": "georgia-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 92,
+      "total": 817,
+      "percent": 11.260709914320685,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "hawaii-part-d",
+      "matched": 99,
+      "total": 707,
+      "percent": 14.002828854314004,
+      "pass": true
+    },
+    {
+      "from": "hawaii-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 99,
+      "total": 740,
+      "percent": 13.378378378378379,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "idaho-part-d",
+      "matched": 79,
+      "total": 707,
+      "percent": 11.173974540311175,
+      "pass": true
+    },
+    {
+      "from": "idaho-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 79,
+      "total": 858,
+      "percent": 9.207459207459207,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "indiana-part-d",
+      "matched": 87,
+      "total": 707,
+      "percent": 12.305516265912306,
+      "pass": true
+    },
+    {
+      "from": "indiana-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 87,
+      "total": 681,
+      "percent": 12.775330396475772,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "iowa-part-d",
+      "matched": 2,
+      "total": 707,
+      "percent": 0.2828854314002829,
+      "pass": true
+    },
+    {
+      "from": "iowa-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 2,
+      "total": 1190,
+      "percent": 0.16806722689075632,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "kansas-part-d",
+      "matched": 2,
+      "total": 707,
+      "percent": 0.2828854314002829,
+      "pass": true
+    },
+    {
+      "from": "kansas-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 2,
+      "total": 1173,
+      "percent": 0.17050298380221654,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "kentucky-part-d",
+      "matched": 81,
+      "total": 707,
+      "percent": 11.456859971711458,
+      "pass": true
+    },
+    {
+      "from": "kentucky-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 81,
+      "total": 825,
+      "percent": 9.818181818181818,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "louisiana-part-d",
+      "matched": 85,
+      "total": 707,
+      "percent": 12.022630834512023,
+      "pass": true
+    },
+    {
+      "from": "louisiana-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 85,
+      "total": 816,
+      "percent": 10.416666666666666,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "maine-part-d",
+      "matched": 2,
+      "total": 707,
+      "percent": 0.2828854314002829,
+      "pass": true
+    },
+    {
+      "from": "maine-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 2,
+      "total": 1188,
+      "percent": 0.16835016835016836,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "maryland-part-d",
+      "matched": 2,
+      "total": 707,
+      "percent": 0.2828854314002829,
+      "pass": true
+    },
+    {
+      "from": "maryland-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 2,
+      "total": 1241,
+      "percent": 0.16116035455278002,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "michigan-part-d",
+      "matched": 97,
+      "total": 707,
+      "percent": 13.71994342291372,
+      "pass": true
+    },
+    {
+      "from": "michigan-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 97,
+      "total": 680,
+      "percent": 14.264705882352942,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "minnesota-part-d",
+      "matched": 86,
+      "total": 707,
+      "percent": 12.164073550212164,
+      "pass": true
+    },
+    {
+      "from": "minnesota-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 86,
+      "total": 714,
+      "percent": 12.044817927170868,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "mississippi-part-d",
+      "matched": 109,
+      "total": 707,
+      "percent": 15.417256011315418,
+      "pass": true
+    },
+    {
+      "from": "mississippi-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 109,
+      "total": 696,
+      "percent": 15.660919540229886,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "missouri-part-d",
+      "matched": 98,
+      "total": 707,
+      "percent": 13.861386138613861,
+      "pass": true
+    },
+    {
+      "from": "missouri-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 98,
+      "total": 719,
+      "percent": 13.630041724617524,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "montana-part-d",
+      "matched": 100,
+      "total": 707,
+      "percent": 14.144271570014144,
+      "pass": true
+    },
+    {
+      "from": "montana-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 100,
+      "total": 752,
+      "percent": 13.297872340425531,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "nebraska-part-d",
+      "matched": 103,
+      "total": 707,
+      "percent": 14.56859971711457,
+      "pass": true
+    },
+    {
+      "from": "nebraska-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 103,
+      "total": 748,
+      "percent": 13.770053475935828,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "nevada-part-d",
+      "matched": 2,
+      "total": 707,
+      "percent": 0.2828854314002829,
+      "pass": true
+    },
+    {
+      "from": "nevada-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 2,
+      "total": 1222,
+      "percent": 0.16366612111292964,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "new-hampshire-part-d",
+      "matched": 2,
+      "total": 707,
+      "percent": 0.2828854314002829,
+      "pass": true
+    },
+    {
+      "from": "new-hampshire-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 2,
+      "total": 1149,
+      "percent": 0.17406440382941687,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "new-jersey-part-d",
+      "matched": 103,
+      "total": 707,
+      "percent": 14.56859971711457,
+      "pass": true
+    },
+    {
+      "from": "new-jersey-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 103,
+      "total": 706,
+      "percent": 14.589235127478753,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "new-mexico-part-d",
+      "matched": 109,
+      "total": 707,
+      "percent": 15.417256011315418,
+      "pass": true
+    },
+    {
+      "from": "new-mexico-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 109,
+      "total": 705,
+      "percent": 15.460992907801419,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "new-york-part-d",
+      "matched": 111,
+      "total": 707,
+      "percent": 15.700141442715701,
+      "pass": true
+    },
+    {
+      "from": "new-york-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 111,
+      "total": 702,
+      "percent": 15.811965811965813,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "north-carolina-part-d",
+      "matched": 96,
+      "total": 707,
+      "percent": 13.578500707213578,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 96,
+      "total": 760,
+      "percent": 12.631578947368421,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 108,
+      "total": 707,
+      "percent": 15.275813295615276,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 108,
+      "total": 746,
+      "percent": 14.47721179624665,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "ohio-part-d",
+      "matched": 102,
+      "total": 707,
+      "percent": 14.427157001414427,
+      "pass": true
+    },
+    {
+      "from": "ohio-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 102,
+      "total": 763,
+      "percent": 13.368283093053735,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "oklahoma-part-d",
+      "matched": 2,
+      "total": 707,
+      "percent": 0.2828854314002829,
+      "pass": true
+    },
+    {
+      "from": "oklahoma-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 2,
+      "total": 1208,
+      "percent": 0.16556291390728478,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "oregon-part-d",
+      "matched": 78,
+      "total": 707,
+      "percent": 11.032531824611032,
+      "pass": true
+    },
+    {
+      "from": "oregon-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 78,
+      "total": 871,
+      "percent": 8.955223880597014,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "pennsylvania-part-d",
+      "matched": 109,
+      "total": 707,
+      "percent": 15.417256011315418,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 109,
+      "total": 719,
+      "percent": 15.159944367176633,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "rhode-island-part-d",
+      "matched": 101,
+      "total": 707,
+      "percent": 14.285714285714286,
+      "pass": true
+    },
+    {
+      "from": "rhode-island-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 101,
+      "total": 691,
+      "percent": 14.616497829232996,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 108,
+      "total": 707,
+      "percent": 15.275813295615276,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 108,
+      "total": 750,
+      "percent": 14.4,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "south-dakota-part-d",
+      "matched": 99,
+      "total": 707,
+      "percent": 14.002828854314004,
+      "pass": true
+    },
+    {
+      "from": "south-dakota-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 99,
+      "total": 764,
+      "percent": 12.958115183246074,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "tennessee-part-d",
+      "matched": 98,
+      "total": 707,
+      "percent": 13.861386138613861,
+      "pass": true
+    },
+    {
+      "from": "tennessee-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 98,
+      "total": 671,
+      "percent": 14.605067064083457,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "texas-part-d",
+      "matched": 101,
+      "total": 707,
+      "percent": 14.285714285714286,
+      "pass": true
+    },
+    {
+      "from": "texas-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 101,
+      "total": 721,
+      "percent": 14.008321775312067,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "utah-part-d",
+      "matched": 78,
+      "total": 707,
+      "percent": 11.032531824611032,
+      "pass": true
+    },
+    {
+      "from": "utah-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 78,
+      "total": 876,
+      "percent": 8.904109589041095,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "vermont-part-d",
+      "matched": 2,
+      "total": 707,
+      "percent": 0.2828854314002829,
+      "pass": true
+    },
+    {
+      "from": "vermont-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 2,
+      "total": 1216,
+      "percent": 0.16447368421052633,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "virginia-part-d",
+      "matched": 2,
+      "total": 707,
+      "percent": 0.2828854314002829,
+      "pass": true
+    },
+    {
+      "from": "virginia-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 2,
+      "total": 1228,
+      "percent": 0.16286644951140064,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "washington-part-d",
+      "matched": 102,
+      "total": 707,
+      "percent": 14.427157001414427,
+      "pass": true
+    },
+    {
+      "from": "washington-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 102,
+      "total": 722,
+      "percent": 14.12742382271468,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "west-virginia-part-d",
+      "matched": 87,
+      "total": 707,
+      "percent": 12.305516265912306,
+      "pass": true
+    },
+    {
+      "from": "west-virginia-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 87,
+      "total": 714,
+      "percent": 12.184873949579831,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "wisconsin-part-d",
+      "matched": 2,
+      "total": 707,
+      "percent": 0.2828854314002829,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 2,
+      "total": 1162,
+      "percent": 0.1721170395869191,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "wyoming-part-d",
+      "matched": 2,
+      "total": 707,
+      "percent": 0.2828854314002829,
+      "pass": true
+    },
+    {
+      "from": "wyoming-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 2,
+      "total": 1187,
+      "percent": 0.16849199663016007,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "illinois-part-d",
+      "matched": 0,
+      "total": 707,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "illinois-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 0,
+      "total": 1454,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "arizona-part-d",
+      "matched": 92,
+      "total": 725,
+      "percent": 12.689655172413794,
+      "pass": true
+    },
+    {
+      "from": "arizona-part-d",
+      "to": "alabama-part-d",
+      "matched": 92,
+      "total": 782,
+      "percent": 11.764705882352942,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "arkansas-part-d",
+      "matched": 109,
+      "total": 725,
+      "percent": 15.03448275862069,
+      "pass": true
+    },
+    {
+      "from": "arkansas-part-d",
+      "to": "alabama-part-d",
+      "matched": 109,
+      "total": 736,
+      "percent": 14.809782608695652,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "california-part-d",
+      "matched": 107,
+      "total": 725,
+      "percent": 14.758620689655173,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "alabama-part-d",
+      "matched": 107,
+      "total": 743,
+      "percent": 14.401076716016151,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "colorado-part-d",
+      "matched": 1,
+      "total": 725,
+      "percent": 0.13793103448275862,
+      "pass": true
+    },
+    {
+      "from": "colorado-part-d",
+      "to": "alabama-part-d",
+      "matched": 1,
+      "total": 1202,
+      "percent": 0.08319467554076539,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "connecticut-part-d",
+      "matched": 110,
+      "total": 725,
+      "percent": 15.172413793103448,
+      "pass": true
+    },
+    {
+      "from": "connecticut-part-d",
+      "to": "alabama-part-d",
+      "matched": 110,
+      "total": 731,
+      "percent": 15.047879616963064,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "delaware-part-d",
+      "matched": 83,
+      "total": 725,
+      "percent": 11.448275862068966,
+      "pass": true
+    },
+    {
+      "from": "delaware-part-d",
+      "to": "alabama-part-d",
+      "matched": 83,
+      "total": 820,
+      "percent": 10.121951219512194,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "florida-part-d",
+      "matched": 0,
+      "total": 725,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "florida-part-d",
+      "to": "alabama-part-d",
+      "matched": 0,
+      "total": 867,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "georgia-part-d",
+      "matched": 91,
+      "total": 725,
+      "percent": 12.551724137931034,
+      "pass": true
+    },
+    {
+      "from": "georgia-part-d",
+      "to": "alabama-part-d",
+      "matched": 91,
+      "total": 817,
+      "percent": 11.138310893512852,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "hawaii-part-d",
+      "matched": 102,
+      "total": 725,
+      "percent": 14.068965517241379,
+      "pass": true
+    },
+    {
+      "from": "hawaii-part-d",
+      "to": "alabama-part-d",
+      "matched": 102,
+      "total": 740,
+      "percent": 13.783783783783784,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "idaho-part-d",
+      "matched": 79,
+      "total": 725,
+      "percent": 10.89655172413793,
+      "pass": true
+    },
+    {
+      "from": "idaho-part-d",
+      "to": "alabama-part-d",
+      "matched": 79,
+      "total": 858,
+      "percent": 9.207459207459207,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "indiana-part-d",
+      "matched": 89,
+      "total": 725,
+      "percent": 12.275862068965518,
+      "pass": true
+    },
+    {
+      "from": "indiana-part-d",
+      "to": "alabama-part-d",
+      "matched": 89,
+      "total": 681,
+      "percent": 13.069016152716593,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "iowa-part-d",
+      "matched": 1,
+      "total": 725,
+      "percent": 0.13793103448275862,
+      "pass": true
+    },
+    {
+      "from": "iowa-part-d",
+      "to": "alabama-part-d",
+      "matched": 1,
+      "total": 1190,
+      "percent": 0.08403361344537816,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "kansas-part-d",
+      "matched": 1,
+      "total": 725,
+      "percent": 0.13793103448275862,
+      "pass": true
+    },
+    {
+      "from": "kansas-part-d",
+      "to": "alabama-part-d",
+      "matched": 1,
+      "total": 1173,
+      "percent": 0.08525149190110827,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "kentucky-part-d",
+      "matched": 85,
+      "total": 725,
+      "percent": 11.724137931034482,
+      "pass": true
+    },
+    {
+      "from": "kentucky-part-d",
+      "to": "alabama-part-d",
+      "matched": 85,
+      "total": 825,
+      "percent": 10.303030303030303,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "louisiana-part-d",
+      "matched": 83,
+      "total": 725,
+      "percent": 11.448275862068966,
+      "pass": true
+    },
+    {
+      "from": "louisiana-part-d",
+      "to": "alabama-part-d",
+      "matched": 83,
+      "total": 816,
+      "percent": 10.17156862745098,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "maine-part-d",
+      "matched": 1,
+      "total": 725,
+      "percent": 0.13793103448275862,
+      "pass": true
+    },
+    {
+      "from": "maine-part-d",
+      "to": "alabama-part-d",
+      "matched": 1,
+      "total": 1188,
+      "percent": 0.08417508417508418,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "maryland-part-d",
+      "matched": 1,
+      "total": 725,
+      "percent": 0.13793103448275862,
+      "pass": true
+    },
+    {
+      "from": "maryland-part-d",
+      "to": "alabama-part-d",
+      "matched": 1,
+      "total": 1241,
+      "percent": 0.08058017727639001,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 119,
+      "total": 725,
+      "percent": 16.413793103448278,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "alabama-part-d",
+      "matched": 119,
+      "total": 707,
+      "percent": 16.831683168316832,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "michigan-part-d",
+      "matched": 103,
+      "total": 725,
+      "percent": 14.206896551724139,
+      "pass": true
+    },
+    {
+      "from": "michigan-part-d",
+      "to": "alabama-part-d",
+      "matched": 103,
+      "total": 680,
+      "percent": 15.147058823529411,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "minnesota-part-d",
+      "matched": 87,
+      "total": 725,
+      "percent": 12,
+      "pass": true
+    },
+    {
+      "from": "minnesota-part-d",
+      "to": "alabama-part-d",
+      "matched": 87,
+      "total": 714,
+      "percent": 12.184873949579831,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "mississippi-part-d",
+      "matched": 112,
+      "total": 725,
+      "percent": 15.448275862068966,
+      "pass": true
+    },
+    {
+      "from": "mississippi-part-d",
+      "to": "alabama-part-d",
+      "matched": 112,
+      "total": 696,
+      "percent": 16.091954022988507,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "missouri-part-d",
+      "matched": 102,
+      "total": 725,
+      "percent": 14.068965517241379,
+      "pass": true
+    },
+    {
+      "from": "missouri-part-d",
+      "to": "alabama-part-d",
+      "matched": 102,
+      "total": 719,
+      "percent": 14.186369958275382,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "montana-part-d",
+      "matched": 101,
+      "total": 725,
+      "percent": 13.931034482758621,
+      "pass": true
+    },
+    {
+      "from": "montana-part-d",
+      "to": "alabama-part-d",
+      "matched": 101,
+      "total": 752,
+      "percent": 13.430851063829786,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "nebraska-part-d",
+      "matched": 101,
+      "total": 725,
+      "percent": 13.931034482758621,
+      "pass": true
+    },
+    {
+      "from": "nebraska-part-d",
+      "to": "alabama-part-d",
+      "matched": 101,
+      "total": 748,
+      "percent": 13.502673796791443,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "nevada-part-d",
+      "matched": 1,
+      "total": 725,
+      "percent": 0.13793103448275862,
+      "pass": true
+    },
+    {
+      "from": "nevada-part-d",
+      "to": "alabama-part-d",
+      "matched": 1,
+      "total": 1222,
+      "percent": 0.08183306055646482,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "new-hampshire-part-d",
+      "matched": 1,
+      "total": 725,
+      "percent": 0.13793103448275862,
+      "pass": true
+    },
+    {
+      "from": "new-hampshire-part-d",
+      "to": "alabama-part-d",
+      "matched": 1,
+      "total": 1149,
+      "percent": 0.08703220191470844,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "new-jersey-part-d",
+      "matched": 103,
+      "total": 725,
+      "percent": 14.206896551724139,
+      "pass": true
+    },
+    {
+      "from": "new-jersey-part-d",
+      "to": "alabama-part-d",
+      "matched": 103,
+      "total": 706,
+      "percent": 14.589235127478753,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "new-mexico-part-d",
+      "matched": 115,
+      "total": 725,
+      "percent": 15.862068965517242,
+      "pass": true
+    },
+    {
+      "from": "new-mexico-part-d",
+      "to": "alabama-part-d",
+      "matched": 115,
+      "total": 705,
+      "percent": 16.31205673758865,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "new-york-part-d",
+      "matched": 114,
+      "total": 725,
+      "percent": 15.724137931034482,
+      "pass": true
+    },
+    {
+      "from": "new-york-part-d",
+      "to": "alabama-part-d",
+      "matched": 114,
+      "total": 702,
+      "percent": 16.23931623931624,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "north-carolina-part-d",
+      "matched": 96,
+      "total": 725,
+      "percent": 13.241379310344827,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-part-d",
+      "to": "alabama-part-d",
+      "matched": 96,
+      "total": 760,
+      "percent": 12.631578947368421,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 110,
+      "total": 725,
+      "percent": 15.172413793103448,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "alabama-part-d",
+      "matched": 110,
+      "total": 746,
+      "percent": 14.745308310991957,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "ohio-part-d",
+      "matched": 97,
+      "total": 725,
+      "percent": 13.379310344827585,
+      "pass": true
+    },
+    {
+      "from": "ohio-part-d",
+      "to": "alabama-part-d",
+      "matched": 97,
+      "total": 763,
+      "percent": 12.7129750982962,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "oklahoma-part-d",
+      "matched": 1,
+      "total": 725,
+      "percent": 0.13793103448275862,
+      "pass": true
+    },
+    {
+      "from": "oklahoma-part-d",
+      "to": "alabama-part-d",
+      "matched": 1,
+      "total": 1208,
+      "percent": 0.08278145695364239,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "oregon-part-d",
+      "matched": 79,
+      "total": 725,
+      "percent": 10.89655172413793,
+      "pass": true
+    },
+    {
+      "from": "oregon-part-d",
+      "to": "alabama-part-d",
+      "matched": 79,
+      "total": 871,
+      "percent": 9.07003444316877,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "pennsylvania-part-d",
+      "matched": 111,
+      "total": 725,
+      "percent": 15.310344827586206,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-part-d",
+      "to": "alabama-part-d",
+      "matched": 111,
+      "total": 719,
+      "percent": 15.438108484005562,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "rhode-island-part-d",
+      "matched": 106,
+      "total": 725,
+      "percent": 14.620689655172415,
+      "pass": true
+    },
+    {
+      "from": "rhode-island-part-d",
+      "to": "alabama-part-d",
+      "matched": 106,
+      "total": 691,
+      "percent": 15.340086830680173,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 110,
+      "total": 725,
+      "percent": 15.172413793103448,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "alabama-part-d",
+      "matched": 110,
+      "total": 750,
+      "percent": 14.666666666666666,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "south-dakota-part-d",
+      "matched": 99,
+      "total": 725,
+      "percent": 13.655172413793103,
+      "pass": true
+    },
+    {
+      "from": "south-dakota-part-d",
+      "to": "alabama-part-d",
+      "matched": 99,
+      "total": 764,
+      "percent": 12.958115183246074,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "tennessee-part-d",
+      "matched": 102,
+      "total": 725,
+      "percent": 14.068965517241379,
+      "pass": true
+    },
+    {
+      "from": "tennessee-part-d",
+      "to": "alabama-part-d",
+      "matched": 102,
+      "total": 671,
+      "percent": 15.201192250372578,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "texas-part-d",
+      "matched": 102,
+      "total": 725,
+      "percent": 14.068965517241379,
+      "pass": true
+    },
+    {
+      "from": "texas-part-d",
+      "to": "alabama-part-d",
+      "matched": 102,
+      "total": 721,
+      "percent": 14.147018030513177,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "utah-part-d",
+      "matched": 81,
+      "total": 725,
+      "percent": 11.172413793103448,
+      "pass": true
+    },
+    {
+      "from": "utah-part-d",
+      "to": "alabama-part-d",
+      "matched": 81,
+      "total": 876,
+      "percent": 9.246575342465754,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "vermont-part-d",
+      "matched": 1,
+      "total": 725,
+      "percent": 0.13793103448275862,
+      "pass": true
+    },
+    {
+      "from": "vermont-part-d",
+      "to": "alabama-part-d",
+      "matched": 1,
+      "total": 1216,
+      "percent": 0.08223684210526316,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "virginia-part-d",
+      "matched": 1,
+      "total": 725,
+      "percent": 0.13793103448275862,
+      "pass": true
+    },
+    {
+      "from": "virginia-part-d",
+      "to": "alabama-part-d",
+      "matched": 1,
+      "total": 1228,
+      "percent": 0.08143322475570032,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "washington-part-d",
+      "matched": 102,
+      "total": 725,
+      "percent": 14.068965517241379,
+      "pass": true
+    },
+    {
+      "from": "washington-part-d",
+      "to": "alabama-part-d",
+      "matched": 102,
+      "total": 722,
+      "percent": 14.12742382271468,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "west-virginia-part-d",
+      "matched": 95,
+      "total": 725,
+      "percent": 13.10344827586207,
+      "pass": true
+    },
+    {
+      "from": "west-virginia-part-d",
+      "to": "alabama-part-d",
+      "matched": 95,
+      "total": 714,
+      "percent": 13.305322128851541,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "wisconsin-part-d",
+      "matched": 1,
+      "total": 725,
+      "percent": 0.13793103448275862,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-part-d",
+      "to": "alabama-part-d",
+      "matched": 1,
+      "total": 1162,
+      "percent": 0.08605851979345955,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "wyoming-part-d",
+      "matched": 1,
+      "total": 725,
+      "percent": 0.13793103448275862,
+      "pass": true
+    },
+    {
+      "from": "wyoming-part-d",
+      "to": "alabama-part-d",
+      "matched": 1,
+      "total": 1187,
+      "percent": 0.08424599831508003,
+      "pass": true
+    },
+    {
+      "from": "alabama-part-d",
+      "to": "illinois-part-d",
+      "matched": 0,
+      "total": 725,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "illinois-part-d",
+      "to": "alabama-part-d",
+      "matched": 0,
+      "total": 1454,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "arizona-part-d",
+      "matched": 80,
+      "total": 746,
+      "percent": 10.723860589812332,
+      "pass": true
+    },
+    {
+      "from": "arizona-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 80,
+      "total": 782,
+      "percent": 10.230179028132993,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "arkansas-part-d",
+      "matched": 131,
+      "total": 746,
+      "percent": 17.560321715817693,
+      "pass": true
+    },
+    {
+      "from": "arkansas-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 131,
+      "total": 736,
+      "percent": 17.79891304347826,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "colorado-part-d",
+      "matched": 1,
+      "total": 746,
+      "percent": 0.13404825737265416,
+      "pass": true
+    },
+    {
+      "from": "colorado-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 1,
+      "total": 1202,
+      "percent": 0.08319467554076539,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "connecticut-part-d",
+      "matched": 99,
+      "total": 746,
+      "percent": 13.270777479892761,
+      "pass": true
+    },
+    {
+      "from": "connecticut-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 99,
+      "total": 731,
+      "percent": 13.543091655266759,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "delaware-part-d",
+      "matched": 114,
+      "total": 746,
+      "percent": 15.281501340482574,
+      "pass": true
+    },
+    {
+      "from": "delaware-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 114,
+      "total": 820,
+      "percent": 13.902439024390244,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "florida-part-d",
+      "matched": 0,
+      "total": 746,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "florida-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 0,
+      "total": 867,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "georgia-part-d",
+      "matched": 80,
+      "total": 746,
+      "percent": 10.723860589812332,
+      "pass": true
+    },
+    {
+      "from": "georgia-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 80,
+      "total": 817,
+      "percent": 9.791921664626683,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "hawaii-part-d",
+      "matched": 135,
+      "total": 746,
+      "percent": 18.096514745308312,
+      "pass": true
+    },
+    {
+      "from": "hawaii-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 135,
+      "total": 740,
+      "percent": 18.243243243243242,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "idaho-part-d",
+      "matched": 113,
+      "total": 746,
+      "percent": 15.14745308310992,
+      "pass": true
+    },
+    {
+      "from": "idaho-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 113,
+      "total": 858,
+      "percent": 13.17016317016317,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "indiana-part-d",
+      "matched": 121,
+      "total": 746,
+      "percent": 16.219839142091153,
+      "pass": true
+    },
+    {
+      "from": "indiana-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 121,
+      "total": 681,
+      "percent": 17.76798825256975,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "iowa-part-d",
+      "matched": 1,
+      "total": 746,
+      "percent": 0.13404825737265416,
+      "pass": true
+    },
+    {
+      "from": "iowa-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 1,
+      "total": 1190,
+      "percent": 0.08403361344537816,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "kansas-part-d",
+      "matched": 1,
+      "total": 746,
+      "percent": 0.13404825737265416,
+      "pass": true
+    },
+    {
+      "from": "kansas-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 1,
+      "total": 1173,
+      "percent": 0.08525149190110827,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "kentucky-part-d",
+      "matched": 115,
+      "total": 746,
+      "percent": 15.415549597855227,
+      "pass": true
+    },
+    {
+      "from": "kentucky-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 115,
+      "total": 825,
+      "percent": 13.93939393939394,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "louisiana-part-d",
+      "matched": 114,
+      "total": 746,
+      "percent": 15.281501340482574,
+      "pass": true
+    },
+    {
+      "from": "louisiana-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 114,
+      "total": 816,
+      "percent": 13.970588235294118,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "maine-part-d",
+      "matched": 1,
+      "total": 746,
+      "percent": 0.13404825737265416,
+      "pass": true
+    },
+    {
+      "from": "maine-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 1,
+      "total": 1188,
+      "percent": 0.08417508417508418,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "maryland-part-d",
+      "matched": 1,
+      "total": 746,
+      "percent": 0.13404825737265416,
+      "pass": true
+    },
+    {
+      "from": "maryland-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 1,
+      "total": 1241,
+      "percent": 0.08058017727639001,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "michigan-part-d",
+      "matched": 90,
+      "total": 746,
+      "percent": 12.064343163538874,
+      "pass": true
+    },
+    {
+      "from": "michigan-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 90,
+      "total": 680,
+      "percent": 13.235294117647058,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "minnesota-part-d",
+      "matched": 119,
+      "total": 746,
+      "percent": 15.951742627345844,
+      "pass": true
+    },
+    {
+      "from": "minnesota-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 119,
+      "total": 714,
+      "percent": 16.666666666666668,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "mississippi-part-d",
+      "matched": 114,
+      "total": 746,
+      "percent": 15.281501340482574,
+      "pass": true
+    },
+    {
+      "from": "mississippi-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 114,
+      "total": 696,
+      "percent": 16.379310344827587,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "missouri-part-d",
+      "matched": 132,
+      "total": 746,
+      "percent": 17.694369973190348,
+      "pass": true
+    },
+    {
+      "from": "missouri-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 132,
+      "total": 719,
+      "percent": 18.358831710709318,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "montana-part-d",
+      "matched": 102,
+      "total": 746,
+      "percent": 13.672922252010723,
+      "pass": true
+    },
+    {
+      "from": "montana-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 102,
+      "total": 752,
+      "percent": 13.563829787234043,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "nebraska-part-d",
+      "matched": 133,
+      "total": 746,
+      "percent": 17.828418230563003,
+      "pass": true
+    },
+    {
+      "from": "nebraska-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 133,
+      "total": 748,
+      "percent": 17.780748663101605,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "nevada-part-d",
+      "matched": 1,
+      "total": 746,
+      "percent": 0.13404825737265416,
+      "pass": true
+    },
+    {
+      "from": "nevada-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 1,
+      "total": 1222,
+      "percent": 0.08183306055646482,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "new-hampshire-part-d",
+      "matched": 1,
+      "total": 746,
+      "percent": 0.13404825737265416,
+      "pass": true
+    },
+    {
+      "from": "new-hampshire-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 1,
+      "total": 1149,
+      "percent": 0.08703220191470844,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "new-jersey-part-d",
+      "matched": 134,
+      "total": 746,
+      "percent": 17.962466487935657,
+      "pass": true
+    },
+    {
+      "from": "new-jersey-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 134,
+      "total": 706,
+      "percent": 18.980169971671387,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "new-mexico-part-d",
+      "matched": 101,
+      "total": 746,
+      "percent": 13.53887399463807,
+      "pass": true
+    },
+    {
+      "from": "new-mexico-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 101,
+      "total": 705,
+      "percent": 14.326241134751774,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "new-york-part-d",
+      "matched": 99,
+      "total": 746,
+      "percent": 13.270777479892761,
+      "pass": true
+    },
+    {
+      "from": "new-york-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 99,
+      "total": 702,
+      "percent": 14.102564102564102,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "north-carolina-part-d",
+      "matched": 85,
+      "total": 746,
+      "percent": 11.394101876675602,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 85,
+      "total": 760,
+      "percent": 11.18421052631579,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "ohio-part-d",
+      "matched": 85,
+      "total": 746,
+      "percent": 11.394101876675602,
+      "pass": true
+    },
+    {
+      "from": "ohio-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 85,
+      "total": 763,
+      "percent": 11.140235910878113,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "oklahoma-part-d",
+      "matched": 1,
+      "total": 746,
+      "percent": 0.13404825737265416,
+      "pass": true
+    },
+    {
+      "from": "oklahoma-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 1,
+      "total": 1208,
+      "percent": 0.08278145695364239,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "oregon-part-d",
+      "matched": 110,
+      "total": 746,
+      "percent": 14.745308310991957,
+      "pass": true
+    },
+    {
+      "from": "oregon-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 110,
+      "total": 871,
+      "percent": 12.629161882893227,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "pennsylvania-part-d",
+      "matched": 99,
+      "total": 746,
+      "percent": 13.270777479892761,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 99,
+      "total": 719,
+      "percent": 13.769123783031988,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "rhode-island-part-d",
+      "matched": 133,
+      "total": 746,
+      "percent": 17.828418230563003,
+      "pass": true
+    },
+    {
+      "from": "rhode-island-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 133,
+      "total": 691,
+      "percent": 19.247467438494933,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 139,
+      "total": 746,
+      "percent": 18.632707774798927,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 139,
+      "total": 750,
+      "percent": 18.533333333333335,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "south-dakota-part-d",
+      "matched": 131,
+      "total": 746,
+      "percent": 17.560321715817693,
+      "pass": true
+    },
+    {
+      "from": "south-dakota-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 131,
+      "total": 764,
+      "percent": 17.146596858638745,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "tennessee-part-d",
+      "matched": 90,
+      "total": 746,
+      "percent": 12.064343163538874,
+      "pass": true
+    },
+    {
+      "from": "tennessee-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 90,
+      "total": 671,
+      "percent": 13.412816691505217,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "texas-part-d",
+      "matched": 135,
+      "total": 746,
+      "percent": 18.096514745308312,
+      "pass": true
+    },
+    {
+      "from": "texas-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 135,
+      "total": 721,
+      "percent": 18.723994452149793,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "utah-part-d",
+      "matched": 112,
+      "total": 746,
+      "percent": 15.013404825737265,
+      "pass": true
+    },
+    {
+      "from": "utah-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 112,
+      "total": 876,
+      "percent": 12.785388127853881,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "vermont-part-d",
+      "matched": 1,
+      "total": 746,
+      "percent": 0.13404825737265416,
+      "pass": true
+    },
+    {
+      "from": "vermont-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 1,
+      "total": 1216,
+      "percent": 0.08223684210526316,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "virginia-part-d",
+      "matched": 1,
+      "total": 746,
+      "percent": 0.13404825737265416,
+      "pass": true
+    },
+    {
+      "from": "virginia-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 1,
+      "total": 1228,
+      "percent": 0.08143322475570032,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "washington-part-d",
+      "matched": 131,
+      "total": 746,
+      "percent": 17.560321715817693,
+      "pass": true
+    },
+    {
+      "from": "washington-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 131,
+      "total": 722,
+      "percent": 18.14404432132964,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "west-virginia-part-d",
+      "matched": 124,
+      "total": 746,
+      "percent": 16.621983914209114,
+      "pass": true
+    },
+    {
+      "from": "west-virginia-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 124,
+      "total": 714,
+      "percent": 17.366946778711483,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "wisconsin-part-d",
+      "matched": 1,
+      "total": 746,
+      "percent": 0.13404825737265416,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 1,
+      "total": 1162,
+      "percent": 0.08605851979345955,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "wyoming-part-d",
+      "matched": 1,
+      "total": 746,
+      "percent": 0.13404825737265416,
+      "pass": true
+    },
+    {
+      "from": "wyoming-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 1,
+      "total": 1187,
+      "percent": 0.08424599831508003,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "illinois-part-d",
+      "matched": 0,
+      "total": 746,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "illinois-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 0,
+      "total": 1454,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "arizona-part-d",
+      "matched": 78,
+      "total": 743,
+      "percent": 10.497981157469717,
+      "pass": true
+    },
+    {
+      "from": "arizona-part-d",
+      "to": "california-part-d",
+      "matched": 78,
+      "total": 782,
+      "percent": 9.974424552429667,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "arkansas-part-d",
+      "matched": 130,
+      "total": 743,
+      "percent": 17.49663526244953,
+      "pass": true
+    },
+    {
+      "from": "arkansas-part-d",
+      "to": "california-part-d",
+      "matched": 130,
+      "total": 736,
+      "percent": 17.66304347826087,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "colorado-part-d",
+      "matched": 1,
+      "total": 743,
+      "percent": 0.13458950201884254,
+      "pass": true
+    },
+    {
+      "from": "colorado-part-d",
+      "to": "california-part-d",
+      "matched": 1,
+      "total": 1202,
+      "percent": 0.08319467554076539,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "connecticut-part-d",
+      "matched": 100,
+      "total": 743,
+      "percent": 13.458950201884253,
+      "pass": true
+    },
+    {
+      "from": "connecticut-part-d",
+      "to": "california-part-d",
+      "matched": 100,
+      "total": 731,
+      "percent": 13.679890560875513,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "delaware-part-d",
+      "matched": 113,
+      "total": 743,
+      "percent": 15.208613728129206,
+      "pass": true
+    },
+    {
+      "from": "delaware-part-d",
+      "to": "california-part-d",
+      "matched": 113,
+      "total": 820,
+      "percent": 13.78048780487805,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "florida-part-d",
+      "matched": 0,
+      "total": 743,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "florida-part-d",
+      "to": "california-part-d",
+      "matched": 0,
+      "total": 867,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "georgia-part-d",
+      "matched": 78,
+      "total": 743,
+      "percent": 10.497981157469717,
+      "pass": true
+    },
+    {
+      "from": "georgia-part-d",
+      "to": "california-part-d",
+      "matched": 78,
+      "total": 817,
+      "percent": 9.547123623011016,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "hawaii-part-d",
+      "matched": 130,
+      "total": 743,
+      "percent": 17.49663526244953,
+      "pass": true
+    },
+    {
+      "from": "hawaii-part-d",
+      "to": "california-part-d",
+      "matched": 130,
+      "total": 740,
+      "percent": 17.56756756756757,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "idaho-part-d",
+      "matched": 110,
+      "total": 743,
+      "percent": 14.804845222072679,
+      "pass": true
+    },
+    {
+      "from": "idaho-part-d",
+      "to": "california-part-d",
+      "matched": 110,
+      "total": 858,
+      "percent": 12.820512820512821,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "indiana-part-d",
+      "matched": 122,
+      "total": 743,
+      "percent": 16.41991924629879,
+      "pass": true
+    },
+    {
+      "from": "indiana-part-d",
+      "to": "california-part-d",
+      "matched": 122,
+      "total": 681,
+      "percent": 17.91483113069016,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "iowa-part-d",
+      "matched": 1,
+      "total": 743,
+      "percent": 0.13458950201884254,
+      "pass": true
+    },
+    {
+      "from": "iowa-part-d",
+      "to": "california-part-d",
+      "matched": 1,
+      "total": 1190,
+      "percent": 0.08403361344537816,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "kansas-part-d",
+      "matched": 1,
+      "total": 743,
+      "percent": 0.13458950201884254,
+      "pass": true
+    },
+    {
+      "from": "kansas-part-d",
+      "to": "california-part-d",
+      "matched": 1,
+      "total": 1173,
+      "percent": 0.08525149190110827,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "kentucky-part-d",
+      "matched": 114,
+      "total": 743,
+      "percent": 15.343203230148049,
+      "pass": true
+    },
+    {
+      "from": "kentucky-part-d",
+      "to": "california-part-d",
+      "matched": 114,
+      "total": 825,
+      "percent": 13.818181818181818,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "louisiana-part-d",
+      "matched": 114,
+      "total": 743,
+      "percent": 15.343203230148049,
+      "pass": true
+    },
+    {
+      "from": "louisiana-part-d",
+      "to": "california-part-d",
+      "matched": 114,
+      "total": 816,
+      "percent": 13.970588235294118,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "maine-part-d",
+      "matched": 1,
+      "total": 743,
+      "percent": 0.13458950201884254,
+      "pass": true
+    },
+    {
+      "from": "maine-part-d",
+      "to": "california-part-d",
+      "matched": 1,
+      "total": 1188,
+      "percent": 0.08417508417508418,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "maryland-part-d",
+      "matched": 1,
+      "total": 743,
+      "percent": 0.13458950201884254,
+      "pass": true
+    },
+    {
+      "from": "maryland-part-d",
+      "to": "california-part-d",
+      "matched": 1,
+      "total": 1241,
+      "percent": 0.08058017727639001,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "massachusetts-part-d",
+      "matched": 106,
+      "total": 743,
+      "percent": 14.266487213997308,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-part-d",
+      "to": "california-part-d",
+      "matched": 106,
+      "total": 707,
+      "percent": 14.992927864214993,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "michigan-part-d",
+      "matched": 91,
+      "total": 743,
+      "percent": 12.24764468371467,
+      "pass": true
+    },
+    {
+      "from": "michigan-part-d",
+      "to": "california-part-d",
+      "matched": 91,
+      "total": 680,
+      "percent": 13.382352941176471,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "minnesota-part-d",
+      "matched": 119,
+      "total": 743,
+      "percent": 16.01615074024226,
+      "pass": true
+    },
+    {
+      "from": "minnesota-part-d",
+      "to": "california-part-d",
+      "matched": 119,
+      "total": 714,
+      "percent": 16.666666666666668,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "mississippi-part-d",
+      "matched": 99,
+      "total": 743,
+      "percent": 13.32436069986541,
+      "pass": true
+    },
+    {
+      "from": "mississippi-part-d",
+      "to": "california-part-d",
+      "matched": 99,
+      "total": 696,
+      "percent": 14.224137931034482,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "missouri-part-d",
+      "matched": 131,
+      "total": 743,
+      "percent": 17.63122476446837,
+      "pass": true
+    },
+    {
+      "from": "missouri-part-d",
+      "to": "california-part-d",
+      "matched": 131,
+      "total": 719,
+      "percent": 18.219749652294855,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "montana-part-d",
+      "matched": 100,
+      "total": 743,
+      "percent": 13.458950201884253,
+      "pass": true
+    },
+    {
+      "from": "montana-part-d",
+      "to": "california-part-d",
+      "matched": 100,
+      "total": 752,
+      "percent": 13.297872340425531,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "nebraska-part-d",
+      "matched": 131,
+      "total": 743,
+      "percent": 17.63122476446837,
+      "pass": true
+    },
+    {
+      "from": "nebraska-part-d",
+      "to": "california-part-d",
+      "matched": 131,
+      "total": 748,
+      "percent": 17.513368983957218,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "nevada-part-d",
+      "matched": 1,
+      "total": 743,
+      "percent": 0.13458950201884254,
+      "pass": true
+    },
+    {
+      "from": "nevada-part-d",
+      "to": "california-part-d",
+      "matched": 1,
+      "total": 1222,
+      "percent": 0.08183306055646482,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "new-hampshire-part-d",
+      "matched": 1,
+      "total": 743,
+      "percent": 0.13458950201884254,
+      "pass": true
+    },
+    {
+      "from": "new-hampshire-part-d",
+      "to": "california-part-d",
+      "matched": 1,
+      "total": 1149,
+      "percent": 0.08703220191470844,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "new-jersey-part-d",
+      "matched": 136,
+      "total": 743,
+      "percent": 18.304172274562585,
+      "pass": true
+    },
+    {
+      "from": "new-jersey-part-d",
+      "to": "california-part-d",
+      "matched": 136,
+      "total": 706,
+      "percent": 19.26345609065156,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "new-mexico-part-d",
+      "matched": 106,
+      "total": 743,
+      "percent": 14.266487213997308,
+      "pass": true
+    },
+    {
+      "from": "new-mexico-part-d",
+      "to": "california-part-d",
+      "matched": 106,
+      "total": 705,
+      "percent": 15.035460992907801,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "new-york-part-d",
+      "matched": 98,
+      "total": 743,
+      "percent": 13.189771197846568,
+      "pass": true
+    },
+    {
+      "from": "new-york-part-d",
+      "to": "california-part-d",
+      "matched": 98,
+      "total": 702,
+      "percent": 13.96011396011396,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "north-carolina-part-d",
+      "matched": 86,
+      "total": 743,
+      "percent": 11.574697173620457,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-part-d",
+      "to": "california-part-d",
+      "matched": 86,
+      "total": 760,
+      "percent": 11.31578947368421,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "north-dakota-part-d",
+      "matched": 139,
+      "total": 743,
+      "percent": 18.70794078061911,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-part-d",
+      "to": "california-part-d",
+      "matched": 139,
+      "total": 746,
+      "percent": 18.632707774798927,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "ohio-part-d",
+      "matched": 86,
+      "total": 743,
+      "percent": 11.574697173620457,
+      "pass": true
+    },
+    {
+      "from": "ohio-part-d",
+      "to": "california-part-d",
+      "matched": 86,
+      "total": 763,
+      "percent": 11.271297509829619,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "oklahoma-part-d",
+      "matched": 1,
+      "total": 743,
+      "percent": 0.13458950201884254,
+      "pass": true
+    },
+    {
+      "from": "oklahoma-part-d",
+      "to": "california-part-d",
+      "matched": 1,
+      "total": 1208,
+      "percent": 0.08278145695364239,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "oregon-part-d",
+      "matched": 110,
+      "total": 743,
+      "percent": 14.804845222072679,
+      "pass": true
+    },
+    {
+      "from": "oregon-part-d",
+      "to": "california-part-d",
+      "matched": 110,
+      "total": 871,
+      "percent": 12.629161882893227,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "pennsylvania-part-d",
+      "matched": 100,
+      "total": 743,
+      "percent": 13.458950201884253,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-part-d",
+      "to": "california-part-d",
+      "matched": 100,
+      "total": 719,
+      "percent": 13.908205841446453,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "rhode-island-part-d",
+      "matched": 130,
+      "total": 743,
+      "percent": 17.49663526244953,
+      "pass": true
+    },
+    {
+      "from": "rhode-island-part-d",
+      "to": "california-part-d",
+      "matched": 130,
+      "total": 691,
+      "percent": 18.81331403762663,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 138,
+      "total": 743,
+      "percent": 18.57335127860027,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "california-part-d",
+      "matched": 138,
+      "total": 750,
+      "percent": 18.4,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "south-dakota-part-d",
+      "matched": 130,
+      "total": 743,
+      "percent": 17.49663526244953,
+      "pass": true
+    },
+    {
+      "from": "south-dakota-part-d",
+      "to": "california-part-d",
+      "matched": 130,
+      "total": 764,
+      "percent": 17.015706806282722,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "tennessee-part-d",
+      "matched": 89,
+      "total": 743,
+      "percent": 11.978465679676985,
+      "pass": true
+    },
+    {
+      "from": "tennessee-part-d",
+      "to": "california-part-d",
+      "matched": 89,
+      "total": 671,
+      "percent": 13.263785394932937,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "texas-part-d",
+      "matched": 133,
+      "total": 743,
+      "percent": 17.900403768506056,
+      "pass": true
+    },
+    {
+      "from": "texas-part-d",
+      "to": "california-part-d",
+      "matched": 133,
+      "total": 721,
+      "percent": 18.446601941747574,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "utah-part-d",
+      "matched": 110,
+      "total": 743,
+      "percent": 14.804845222072679,
+      "pass": true
+    },
+    {
+      "from": "utah-part-d",
+      "to": "california-part-d",
+      "matched": 110,
+      "total": 876,
+      "percent": 12.557077625570777,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "vermont-part-d",
+      "matched": 1,
+      "total": 743,
+      "percent": 0.13458950201884254,
+      "pass": true
+    },
+    {
+      "from": "vermont-part-d",
+      "to": "california-part-d",
+      "matched": 1,
+      "total": 1216,
+      "percent": 0.08223684210526316,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "virginia-part-d",
+      "matched": 1,
+      "total": 743,
+      "percent": 0.13458950201884254,
+      "pass": true
+    },
+    {
+      "from": "virginia-part-d",
+      "to": "california-part-d",
+      "matched": 1,
+      "total": 1228,
+      "percent": 0.08143322475570032,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "washington-part-d",
+      "matched": 130,
+      "total": 743,
+      "percent": 17.49663526244953,
+      "pass": true
+    },
+    {
+      "from": "washington-part-d",
+      "to": "california-part-d",
+      "matched": 130,
+      "total": 722,
+      "percent": 18.005540166204987,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "west-virginia-part-d",
+      "matched": 119,
+      "total": 743,
+      "percent": 16.01615074024226,
+      "pass": true
+    },
+    {
+      "from": "west-virginia-part-d",
+      "to": "california-part-d",
+      "matched": 119,
+      "total": 714,
+      "percent": 16.666666666666668,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "wisconsin-part-d",
+      "matched": 1,
+      "total": 743,
+      "percent": 0.13458950201884254,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-part-d",
+      "to": "california-part-d",
+      "matched": 1,
+      "total": 1162,
+      "percent": 0.08605851979345955,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "wyoming-part-d",
+      "matched": 1,
+      "total": 743,
+      "percent": 0.13458950201884254,
+      "pass": true
+    },
+    {
+      "from": "wyoming-part-d",
+      "to": "california-part-d",
+      "matched": 1,
+      "total": 1187,
+      "percent": 0.08424599831508003,
+      "pass": true
+    },
+    {
+      "from": "california-part-d",
+      "to": "illinois-part-d",
+      "matched": 0,
+      "total": 743,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "illinois-part-d",
+      "to": "california-part-d",
+      "matched": 0,
+      "total": 1454,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "arizona-part-d",
+      "matched": 79,
+      "total": 750,
+      "percent": 10.533333333333333,
+      "pass": true
+    },
+    {
+      "from": "arizona-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 79,
+      "total": 782,
+      "percent": 10.10230179028133,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "arkansas-part-d",
+      "matched": 136,
+      "total": 750,
+      "percent": 18.133333333333333,
+      "pass": true
+    },
+    {
+      "from": "arkansas-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 136,
+      "total": 736,
+      "percent": 18.47826086956522,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "colorado-part-d",
+      "matched": 1,
+      "total": 750,
+      "percent": 0.13333333333333333,
+      "pass": true
+    },
+    {
+      "from": "colorado-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 1,
+      "total": 1202,
+      "percent": 0.08319467554076539,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "connecticut-part-d",
+      "matched": 100,
+      "total": 750,
+      "percent": 13.333333333333334,
+      "pass": true
+    },
+    {
+      "from": "connecticut-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 100,
+      "total": 731,
+      "percent": 13.679890560875513,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "delaware-part-d",
+      "matched": 114,
+      "total": 750,
+      "percent": 15.2,
+      "pass": true
+    },
+    {
+      "from": "delaware-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 114,
+      "total": 820,
+      "percent": 13.902439024390244,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "florida-part-d",
+      "matched": 0,
+      "total": 750,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "florida-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 0,
+      "total": 867,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "georgia-part-d",
+      "matched": 79,
+      "total": 750,
+      "percent": 10.533333333333333,
+      "pass": true
+    },
+    {
+      "from": "georgia-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 79,
+      "total": 817,
+      "percent": 9.66952264381885,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "hawaii-part-d",
+      "matched": 135,
+      "total": 750,
+      "percent": 18,
+      "pass": true
+    },
+    {
+      "from": "hawaii-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 135,
+      "total": 740,
+      "percent": 18.243243243243242,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "idaho-part-d",
+      "matched": 111,
+      "total": 750,
+      "percent": 14.8,
+      "pass": true
+    },
+    {
+      "from": "idaho-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 111,
+      "total": 858,
+      "percent": 12.937062937062937,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "indiana-part-d",
+      "matched": 120,
+      "total": 750,
+      "percent": 16,
+      "pass": true
+    },
+    {
+      "from": "indiana-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 120,
+      "total": 681,
+      "percent": 17.621145374449338,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "iowa-part-d",
+      "matched": 1,
+      "total": 750,
+      "percent": 0.13333333333333333,
+      "pass": true
+    },
+    {
+      "from": "iowa-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 1,
+      "total": 1190,
+      "percent": 0.08403361344537816,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "kansas-part-d",
+      "matched": 1,
+      "total": 750,
+      "percent": 0.13333333333333333,
+      "pass": true
+    },
+    {
+      "from": "kansas-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 1,
+      "total": 1173,
+      "percent": 0.08525149190110827,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "kentucky-part-d",
+      "matched": 113,
+      "total": 750,
+      "percent": 15.066666666666666,
+      "pass": true
+    },
+    {
+      "from": "kentucky-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 113,
+      "total": 825,
+      "percent": 13.696969696969697,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "louisiana-part-d",
+      "matched": 113,
+      "total": 750,
+      "percent": 15.066666666666666,
+      "pass": true
+    },
+    {
+      "from": "louisiana-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 113,
+      "total": 816,
+      "percent": 13.848039215686274,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "maine-part-d",
+      "matched": 1,
+      "total": 750,
+      "percent": 0.13333333333333333,
+      "pass": true
+    },
+    {
+      "from": "maine-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 1,
+      "total": 1188,
+      "percent": 0.08417508417508418,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "maryland-part-d",
+      "matched": 1,
+      "total": 750,
+      "percent": 0.13333333333333333,
+      "pass": true
+    },
+    {
+      "from": "maryland-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 1,
+      "total": 1241,
+      "percent": 0.08058017727639001,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "michigan-part-d",
+      "matched": 87,
+      "total": 750,
+      "percent": 11.6,
+      "pass": true
+    },
+    {
+      "from": "michigan-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 87,
+      "total": 680,
+      "percent": 12.794117647058824,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "minnesota-part-d",
+      "matched": 119,
+      "total": 750,
+      "percent": 15.866666666666667,
+      "pass": true
+    },
+    {
+      "from": "minnesota-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 119,
+      "total": 714,
+      "percent": 16.666666666666668,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "mississippi-part-d",
+      "matched": 98,
+      "total": 750,
+      "percent": 13.066666666666666,
+      "pass": true
+    },
+    {
+      "from": "mississippi-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 98,
+      "total": 696,
+      "percent": 14.080459770114942,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "missouri-part-d",
+      "matched": 131,
+      "total": 750,
+      "percent": 17.466666666666665,
+      "pass": true
+    },
+    {
+      "from": "missouri-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 131,
+      "total": 719,
+      "percent": 18.219749652294855,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "montana-part-d",
+      "matched": 99,
+      "total": 750,
+      "percent": 13.2,
+      "pass": true
+    },
+    {
+      "from": "montana-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 99,
+      "total": 752,
+      "percent": 13.164893617021276,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "nebraska-part-d",
+      "matched": 132,
+      "total": 750,
+      "percent": 17.6,
+      "pass": true
+    },
+    {
+      "from": "nebraska-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 132,
+      "total": 748,
+      "percent": 17.647058823529413,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "nevada-part-d",
+      "matched": 1,
+      "total": 750,
+      "percent": 0.13333333333333333,
+      "pass": true
+    },
+    {
+      "from": "nevada-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 1,
+      "total": 1222,
+      "percent": 0.08183306055646482,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "new-hampshire-part-d",
+      "matched": 1,
+      "total": 750,
+      "percent": 0.13333333333333333,
+      "pass": true
+    },
+    {
+      "from": "new-hampshire-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 1,
+      "total": 1149,
+      "percent": 0.08703220191470844,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "new-jersey-part-d",
+      "matched": 131,
+      "total": 750,
+      "percent": 17.466666666666665,
+      "pass": true
+    },
+    {
+      "from": "new-jersey-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 131,
+      "total": 706,
+      "percent": 18.555240793201133,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "new-mexico-part-d",
+      "matched": 99,
+      "total": 750,
+      "percent": 13.2,
+      "pass": true
+    },
+    {
+      "from": "new-mexico-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 99,
+      "total": 705,
+      "percent": 14.042553191489361,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "new-york-part-d",
+      "matched": 104,
+      "total": 750,
+      "percent": 13.866666666666667,
+      "pass": true
+    },
+    {
+      "from": "new-york-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 104,
+      "total": 702,
+      "percent": 14.814814814814815,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "north-carolina-part-d",
+      "matched": 85,
+      "total": 750,
+      "percent": 11.333333333333334,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 85,
+      "total": 760,
+      "percent": 11.18421052631579,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "ohio-part-d",
+      "matched": 85,
+      "total": 750,
+      "percent": 11.333333333333334,
+      "pass": true
+    },
+    {
+      "from": "ohio-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 85,
+      "total": 763,
+      "percent": 11.140235910878113,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "oklahoma-part-d",
+      "matched": 1,
+      "total": 750,
+      "percent": 0.13333333333333333,
+      "pass": true
+    },
+    {
+      "from": "oklahoma-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 1,
+      "total": 1208,
+      "percent": 0.08278145695364239,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "oregon-part-d",
+      "matched": 116,
+      "total": 750,
+      "percent": 15.466666666666667,
+      "pass": true
+    },
+    {
+      "from": "oregon-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 116,
+      "total": 871,
+      "percent": 13.318025258323766,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "pennsylvania-part-d",
+      "matched": 99,
+      "total": 750,
+      "percent": 13.2,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 99,
+      "total": 719,
+      "percent": 13.769123783031988,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "rhode-island-part-d",
+      "matched": 132,
+      "total": 750,
+      "percent": 17.6,
+      "pass": true
+    },
+    {
+      "from": "rhode-island-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 132,
+      "total": 691,
+      "percent": 19.1027496382055,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "south-dakota-part-d",
+      "matched": 132,
+      "total": 750,
+      "percent": 17.6,
+      "pass": true
+    },
+    {
+      "from": "south-dakota-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 132,
+      "total": 764,
+      "percent": 17.277486910994764,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "tennessee-part-d",
+      "matched": 87,
+      "total": 750,
+      "percent": 11.6,
+      "pass": true
+    },
+    {
+      "from": "tennessee-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 87,
+      "total": 671,
+      "percent": 12.965722801788376,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "texas-part-d",
+      "matched": 131,
+      "total": 750,
+      "percent": 17.466666666666665,
+      "pass": true
+    },
+    {
+      "from": "texas-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 131,
+      "total": 721,
+      "percent": 18.169209431345354,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "utah-part-d",
+      "matched": 111,
+      "total": 750,
+      "percent": 14.8,
+      "pass": true
+    },
+    {
+      "from": "utah-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 111,
+      "total": 876,
+      "percent": 12.67123287671233,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "vermont-part-d",
+      "matched": 1,
+      "total": 750,
+      "percent": 0.13333333333333333,
+      "pass": true
+    },
+    {
+      "from": "vermont-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 1,
+      "total": 1216,
+      "percent": 0.08223684210526316,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "virginia-part-d",
+      "matched": 1,
+      "total": 750,
+      "percent": 0.13333333333333333,
+      "pass": true
+    },
+    {
+      "from": "virginia-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 1,
+      "total": 1228,
+      "percent": 0.08143322475570032,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "washington-part-d",
+      "matched": 131,
+      "total": 750,
+      "percent": 17.466666666666665,
+      "pass": true
+    },
+    {
+      "from": "washington-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 131,
+      "total": 722,
+      "percent": 18.14404432132964,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "west-virginia-part-d",
+      "matched": 119,
+      "total": 750,
+      "percent": 15.866666666666667,
+      "pass": true
+    },
+    {
+      "from": "west-virginia-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 119,
+      "total": 714,
+      "percent": 16.666666666666668,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "wisconsin-part-d",
+      "matched": 1,
+      "total": 750,
+      "percent": 0.13333333333333333,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 1,
+      "total": 1162,
+      "percent": 0.08605851979345955,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "wyoming-part-d",
+      "matched": 1,
+      "total": 750,
+      "percent": 0.13333333333333333,
+      "pass": true
+    },
+    {
+      "from": "wyoming-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 1,
+      "total": 1187,
+      "percent": 0.08424599831508003,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-part-d",
+      "to": "illinois-part-d",
+      "matched": 0,
+      "total": 750,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "illinois-part-d",
+      "to": "south-carolina-part-d",
+      "matched": 0,
+      "total": 1454,
+      "percent": 0,
+      "pass": true
+    }
+  ]
+}

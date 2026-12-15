@@ -4,42 +4,42 @@
   "name": "South Carolina",
   "title": "Medicare Part D Plans in South Carolina: Compare 2027 Coverage",
   "seoTitle": "Medicare Part D Plans in South Carolina: Compare 2027 Coverage",
-  "description": "Compare 2027 South Carolina Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
-  "checked": "December 7, 2026",
+  "description": "Compare 2027 South Carolina Part D plans, see why AARP Rx Preferred costs less in premiums than Saver and verify preferred pharmacy pricing.",
+  "checked": "December 15, 2026",
   "date": "2026-12-07",
   "ship": "South Carolina SHIP / I-CARE",
   "phone": "1-800-868-9095",
   "shipUrl": "https://aging.sc.gov/programs-initiatives/medicare-and-medicare-fraud",
   "path": "/medicare-part-d/south-carolina/",
   "keyTakeaways": [
-    "Compare the exact plan and medication list, not the carrier name or premium alone.",
-    "Stand-alone Part D plans serve South Carolina statewide; pharmacy access and costs still vary.",
-    "The examples use 2027 coverage and were checked December 7, 2026."
+    "Preferred has the lower published premium.",
+    "Compare full-year pharmacy charges.",
+    "Check store status under each policy."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Part D fits your South Carolina Medicare coverage",
+      "text": "Can an Rx Preferred policy cost less than Saver?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "With Original Medicare, you can add a stand-alone prescription drug plan, including when you have a Medigap policy. Most Medicare Advantage plans include Part D. Do not add a separate drug plan to an HMO or PPO without checking the consequences: it can disenroll you from that Medicare Advantage coverage. [Medicare explains the two drug-coverage routes](https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage)."
+      "content": "In South Carolina, the 2027 monthly premium for AARP Medicare Rx Preferred from UnitedHealthcare is $234.20. Saver costs $235.30. Preferred also has the lower listed deductible. Before choosing by name, check what each policy charges for the medications you refill most often."
     },
     {
       "type": "paragraph",
-      "content": "This guide compares **stand-alone 2027 South Carolina PDPs**, not county Medicare Advantage drug plans. Return to the [South Carolina Medicare hub](/medicare-by-state/south-carolina/) for the overall choice or the [South Carolina Medigap guide](/medicare-supplement-plans/south-carolina/) for supplemental medical coverage."
+      "content": "These are individual prescription plans. If a Medicare Advantage plan already provides your medications, use its drug list and pharmacy directory to check those benefits. A stand-alone plan can affect your existing medical enrollment. Use [Medicare Plan Finder](https://www.medicare.gov/plan-compare/) for a personalized 2027 estimate."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare 2027 South Carolina plans and carriers",
+      "text": "Look beyond UnitedHealthcare’s $1.10 monthly difference",
       "id": "plan-comparison"
     },
     {
       "type": "paragraph",
-      "content": "The [CMS November 2026 landscape for 2027](https://www.cms.gov/medicare/coverage/prescription-drug-coverage) lists **8 stand-alone PDPs in South Carolina**. The table includes all of those non-employer PDP entries, in CMS file order, rather than a ranking. Monthly figures are total Part D premiums before Extra Help, income-related surcharges or late penalties. These are 2027 figures, checked December 7, 2026; confirm current availability and your final costs in Medicare Plan Finder. CMS places South Carolina in the **South Carolina** PDP region. Regional plan availability is separate from county-based Medicare Advantage choices."
+      "content": "The eight South Carolina policies in the [November CMS file](https://www.cms.gov/medicare/coverage/prescription-drug-coverage) include both UnitedHealthcare listings. Check the final three digits carefully. Employer plans are excluded. Monthly premiums precede personal income adjustments, late penalties and Extra Help."
     },
     {
       "type": "table",
@@ -102,75 +102,74 @@
     },
     {
       "type": "paragraph",
-      "content": "Deductibles do not necessarily apply to every drug tier. The [2027 Humana Value Rx South Carolina summary](https://assets.humana.com/is/content/humana/S5884188000SB27pdf) identifies **$0 deductible for tiers 1–2 and $687 for tiers 3–5**. For each other plan, check its own Summary of Benefits and formulary before applying the listed annual deductible to your medicines. A lower deductible alone does not establish a lower annual cost."
+      "content": "Preferred lists a $300 deductible and Saver lists $700. Check the two formularies for the same drug, strength and quantity. A medicine can be on a different tier under each policy, and a plan may exempt certain tiers from its deductible."
     },
     {
       "type": "paragraph",
-      "content": "South Carolina has eight stand-alone choices in this snapshot. AARP Medicare Rx Preferred from UHC lists a $234.20 monthly premium and $300 deductible; its Saver counterpart lists $235.30 and $700. Preferred is slightly lower in premium here, but that does not establish better coverage for your medicines. Product names such as Saver and Preferred are not substitutes for a prescription-specific annual comparison. Compare the exact plan, not just the insurer. Use the table to identify options and then check covered drugs, restrictions, pharmacy pricing and service preferences."
+      "content": "Two other South Carolina options sit close together at a much lower premium. Humana Basic Rx costs $14.70 per month and HealthSpring Assurance Rx costs $15.50. Humana Value Rx is a third product at $84.90. Check which insurer offers preferred pricing at the counter you use. [Read the 2027 Humana benefit summary](https://assets.humana.com/is/content/humana/S5884188000SB27pdf)."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Use annual costs, not just monthly premiums",
+      "text": "How much would one monthly refill have to change?",
       "id": "annual-costs"
     },
     {
       "type": "paragraph",
-      "content": "For a full year, calculate **12 monthly premiums + expected covered-drug out-of-pocket costs**, then account separately for any surcharge, penalty or noncovered drugs. Medicare Plan Finder can estimate spending after you enter the exact prescriptions and pharmacies. A deductible is part of drug spending, so do not add it twice to an estimate that already includes it."
+      "content": "Preferred costs $2,810.40 in annual premiums and Saver costs $2,823.60. That gives Preferred a $13.20 head start. If your annual pharmacy charges on Saver are more than $13.20 lower, Saver comes out ahead despite the higher premium."
     },
     {
       "type": "table",
       "headers": [
         "2027 example",
         "Premium-only cost for 12 months",
-        "What is still missing"
+        "What to check next"
       ],
       "rows": [
         [
           "Wellcare Value Script: $5.30 × 12",
           "$63.60",
-          "Your medication and pharmacy costs"
+          "Branch status"
         ],
         [
           "Wellcare Classic: $7.30 × 12",
           "$87.60",
-          "Your medication and pharmacy costs"
+          "Price per drug"
         ],
         [
           "Humana Value Rx: $84.90 × 12",
           "$1018.80",
-          "Your medication and pharmacy costs"
+          "Plan number"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "The premium difference between the Value Script and Humana examples is **$955.20 per year**. Higher prescription spending under the lower-premium plan could erase that difference. This calculation uses published premiums and assumes 12 months of coverage; it is not an estimate of your savings."
+      "content": "Suppose your prescriptions cost $480 on Preferred and $450 on Saver for the full year, including any deductible. The combined totals are $3,290.40 and $3,273.60. Saver would cost $16.80 less. Compare those results with the lower-premium examples below before settling on either option."
     },
     {
       "type": "paragraph",
-      "content": "CMS sets the [2027 standard Part D deductible at $700 and covered-drug out-of-pocket threshold at $2,400](https://www.cms.gov/files/document/2027-announcement.pdf). Plans can use lower deductibles. Premiums and noncovered drugs are outside the covered-drug spending cap; it is not a ceiling on every pharmacy-related expense."
+      "content": "For 2027, [CMS sets a $700 standard deductible and a $2,400 out-of-pocket threshold](https://www.cms.gov/files/document/2027-announcement.pdf) for covered Part D drugs. Premiums and uncovered purchases fall outside that threshold."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Check medicines, pharmacies and travel",
+      "text": "How to verify preferred pricing at your store",
       "id": "drug-pharmacy-check"
     },
     {
       "type": "list",
       "items": [
-        "Enter each drug’s exact name, strength, quantity and refill frequency in [Medicare Plan Finder](https://www.medicare.gov/plan-compare/).",
-        "Check formulary inclusion, tier, prior authorization, step therapy and quantity limits. Ask the prescriber about alternatives or an exception if needed.",
-        "Compare the pharmacies you actually use. In-network does not always mean preferred pricing; compare retail and mail order and the permitted days’ supply.",
-        "If you spend part of the year outside South Carolina, check the specific out-of-state pharmacies and refill rules. Statewide PDP availability does not make every pharmacy preferred.",
-        "Save the year, plan ID, drug list and date of your comparison; verify the final premium and effective date before enrolling."
+        "Copy the plan IDs ending in 354 and 391 onto your estimates.",
+        "Look up your regular pharmacy under both plan numbers. Record whether the insurer labels the location preferred or standard in-network.",
+        "Choose another location near your usual errands. Request the price for exactly the same prescription and supply length.",
+        "Check each drug on your list. A lower charge on one refill can disappear if a second medication costs more at that store."
       ],
       "ordered": true
     },
     {
       "type": "paragraph",
-      "content": "Illustrative South Carolina check: a Rock Hill resident who uses a pharmacy near a Charlotte specialist should enter the South Carolina home address and the exact North Carolina pharmacy. The two states have different PDP regions. A coastal resident who spends part of the year inland should also compare refill locations and confirm an accessible backup pharmacy before a disruption. This is an illustrative planning scenario, not a claim that any named location or pharmacy has a particular network status."
+      "content": "Imagine a Charleston resident who uses one branch downtown and another in Mount Pleasant. The word Preferred in a policy name gives no guarantee about either store. Ask the insurer to verify both street addresses for the coming plan year. [Medicare explains pharmacy networks](https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/pharmacies)."
     },
     {
       "type": "heading",
@@ -180,15 +179,11 @@
     },
     {
       "type": "paragraph",
-      "content": "For free, independent Medicare counseling, contact [South Carolina SHIP / I-CARE](https://aging.sc.gov/programs-initiatives/medicare-and-medicare-fraud) at **1-800-868-9095**. Bring your Medicare coverage information, current medicines and preferred pharmacy addresses. [Extra Help](https://www.ssa.gov/medicare/part-d-extra-help) can reduce eligible applicants’ drug costs; you can apply before or after Part D enrollment. The optional comparison form on this page is not an Extra Help application."
+      "content": "South Carolina’s Department on Aging can direct you to your local Area Agency on Aging. Ask a counselor for a comparison using your prescription list and assistance status. Use the dated plan IDs here when discussing 2027 rates. [South Carolina SHIP / I-CARE](https://aging.sc.gov/programs-initiatives/medicare-and-medicare-fraud) offers free counseling at **1-800-868-9095**."
     },
     {
       "type": "paragraph",
-      "content": "For Medicare premium help, review [Medicare Savings Programs](/faqs/medicare-savings-programs/). The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) can spread covered drug payments, but it is not a discount and does not replace assistance screening."
-    },
-    {
-      "type": "paragraph",
-      "content": "South Carolina SHIP can help compare drug plans and review Medicaid, Medicare Savings Programs and Extra Help. Use our [South Carolina cost-help guide](/medicare-by-state/south-carolina/help-paying-medicare-costs/) for applications and documentation. Ask the counselor to apply your current assistance status to the comparison rather than treating an unsubsidized premium as the amount you must pay. The state counseling page includes general plan counts; this guide uses the dated CMS 2027 PDP file for the specific comparison year."
+      "content": "Ask about [Extra Help](https://www.ssa.gov/medicare/part-d-extra-help) if prescription costs are high and [Medicare Savings Programs](/faqs/medicare-savings-programs/) for medical expenses. The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) offers monthly billing for covered out-of-pocket costs without lowering the total."
     },
     {
       "type": "heading",
@@ -198,11 +193,11 @@
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s annual enrollment period runs **October 15–December 7**, generally for coverage starting January 1 of the following year. Initial eligibility and qualifying special events can provide other opportunities. Confirm the permitted change and effective date before enrolling; see [Medicare enrollment rules](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan). Going without creditable drug coverage can lead to a late enrollment penalty, even if you currently take no medicines."
+      "content": "A change in store preference alone generally gives you no new election. If you lose other qualifying drug coverage, review the [special enrollment period](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods) for that loss and keep the written notice."
     },
     {
       "type": "paragraph",
-      "content": "The January–March Medicare Advantage Open Enrollment Period is not a general stand-alone PDP switching window for people already in Original Medicare. A move or a change in assistance may create a [Special Enrollment Period](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods), but its allowed changes and deadline depend on the situation. Confirm employer or retiree coverage consequences before joining a new drug plan."
+      "content": "The [October 15–December 7 enrollment window](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan) for January 2027 has closed. The January 1–March 31 Medicare Advantage window does not give Original Medicare members a general right to change drug plans. New beneficiaries should verify their initial enrollment dates."
     },
     {
       "type": "heading",
@@ -223,17 +218,25 @@
         ],
         [
           "South Carolina / PDP region",
-          "The CMS plan choices and regional plan IDs shown here; premiums are plan-specific, not a special state enrollment rule"
+          "South Carolina lists eight stand-alone plans. I-CARE counselors can review available assistance."
         ],
         [
           "County / pharmacy / individual",
-          "Medicare Advantage alternatives, accessible pharmacies, preferred pricing, drug lists and assistance status"
+          "Verify preferred pricing at the exact Charleston or Mount Pleasant address. Medicare Advantage choices vary by county."
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "Starting Medicare before 65? Read [Medicare Under 65 in South Carolina: Eligibility and Coverage](/medicare-by-state/south-carolina/medicare-under-65/) for state supplement access, enrollment timing and coverage comparisons."
+      "content": "For local applications, see [help paying Medicare costs in South Carolina](/medicare-by-state/south-carolina/help-paying-medicare-costs/). If you qualify through disability, see [Medicare under 65 in South Carolina](/medicare-by-state/south-carolina/medicare-under-65/)."
+    },
+    {
+      "type": "paragraph",
+      "content": "Review the [South Carolina Medicare hub](/medicare-by-state/south-carolina/) and [Medigap guide](/medicare-supplement-plans/south-carolina/). Original Medicare can be paired with a stand-alone plan. Adding one to an Advantage HMO or PPO can end that medical coverage. Check retiree benefits first. [Medicare explains the coverage choices](https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage)."
+    },
+    {
+      "type": "paragraph",
+      "content": "Check the pharmacy directory for each insurer before [changing Medicare coverage in South Carolina](/medicare-by-state/south-carolina/changing-medicare-coverage/). A gap in creditable prescription coverage can lead to a late enrollment penalty."
     },
     {
       "type": "heading",
@@ -243,7 +246,7 @@
     },
     {
       "type": "paragraph",
-      "content": "Reviewed December 7, 2026 for 2027 coverage. Plan figures come from the November 2026 CMS landscape, which excludes employer-only plans. Confirm the exact plan ID, formulary and pharmacy directory before enrolling. Counseling contacts and enrollment rules were checked against official sources. This educational comparison does not rank plans or recommend one plan for everyone."
+      "content": "Reviewed December 15, 2026. Plan prices and IDs reflect the November 1 CMS release for 2027. Examples use hypothetical pharmacy costs. Confirm your formulary, tier, authorization requirements, quantity limits and final costs directly with your insurer."
     },
     {
       "type": "list",
@@ -257,34 +260,24 @@
         "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
         "[Payment Plan](https://www.medicare.gov/prescription-payment-plan)",
         "[Humana Value Rx South Carolina 2027 benefits](https://assets.humana.com/is/content/humana/S5884188000SB27pdf)",
-        "[South Carolina SHIP / I-CARE](https://aging.sc.gov/programs-initiatives/medicare-and-medicare-fraud)"
+        "[South Carolina SHIP / I-CARE](https://aging.sc.gov/programs-initiatives/medicare-and-medicare-fraud)",
+        "[Medicare pharmacy networks](https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/pharmacies)",
+        "[Plan Finder](https://www.medicare.gov/plan-compare/)"
       ]
     }
   ],
   "faqs": [
     {
-      "q": "Are South Carolina Part D plans the same in every county?",
-      "a": "The stand-alone PDP examples in this guide serve South Carolina statewide. Pharmacy access, preferred pricing and your medications still affect cost. Medicare Advantage drug plans have their own service areas."
+      "q": "Which policy has the lower premium in South Carolina?",
+      "a": "For the two UnitedHealthcare listings, Preferred costs $1.10 less each month than Saver before adjustments. Other carriers in the table charge lower premiums than either one."
     },
     {
-      "q": "Does the lowest premium mean the cheapest drug coverage?",
-      "a": "No. Compare annual premiums plus the expected cost of your covered prescriptions at your pharmacies. Formulary restrictions and assistance eligibility also matter."
+      "q": "Does a preferred store have to be the cheapest for every prescription?",
+      "a": "Check the actual quoted prices. Preferred status can reduce cost sharing, but prices may vary by medication, tier and supply length."
     },
     {
-      "q": "Can I add a separate Part D plan to Medicare Advantage?",
-      "a": "Most Medicare Advantage plans include drug coverage. Adding a separate drug plan to an HMO or PPO can disenroll you from that coverage. Confirm your plan type and the Medicare rules first."
-    },
-    {
-      "q": "Can I use a North Carolina plan advertisement to choose my South Carolina drug coverage?",
-      "a": "Use your South Carolina home address and exact plan ID. The states are in different PDP regions. You can check a North Carolina pharmacy in your comparison, but its location does not make a North Carolina plan the offer for your home address."
-    },
-    {
-      "q": "Does the listed premium show what I will pay after assistance?",
-      "a": "No. The table shows the published Part D premium before Extra Help or other assistance, income-related surcharges and penalties. Ask the counseling program and your plan to confirm your personal premium and prescription costs."
-    },
-    {
-      "q": "How do I compare pharmacies in South Carolina?",
-      "a": "Enter your home address and exact medicines in Medicare Plan Finder, then add the pharmacies you actually use. Compare annual premiums plus expected drug spending and confirm whether each pharmacy has preferred or standard pricing. Repeat the check for travel locations."
+      "q": "What if a plan search gives a different number of choices?",
+      "a": "Confirm the year and ZIP code. Select stand-alone drug plans and check for filters that exclude options. Medicare Advantage policies with drug benefits are a different comparison."
     }
   ],
   "sources": [
@@ -327,6 +320,15 @@
     [
       "South Carolina SHIP / I-CARE",
       "https://aging.sc.gov/programs-initiatives/medicare-and-medicare-fraud"
+    ],
+    [
+      "Medicare pharmacy networks",
+      "https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/pharmacies"
+    ],
+    [
+      "Plan Finder",
+      "https://www.medicare.gov/plan-compare/"
     ]
-  ]
+  ],
+  "modified": "2026-12-15"
 }
