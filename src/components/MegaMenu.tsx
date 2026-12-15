@@ -4,7 +4,6 @@ import { useState, useRef, useEffect, useCallback } from "react";
 import Link from "next/link";
 import { ChevronDown, ArrowRight } from "lucide-react";
 import { navigationData, type NavCategory } from "@/lib/navigation-data";
-import { motion, AnimatePresence } from "framer-motion";
 import { trackNavClick } from "@/lib/analytics";
 import ZipFormModal from "@/components/ZipFormModal";
 import MenuSearchDropdown from "@/components/MenuSearchDropdown";
@@ -19,13 +18,9 @@ function MegaMenuPanel({
   left: number;
 }) {
   return (
-    <motion.div
-      initial={{ opacity: 0, y: -4 }}
-      animate={{ opacity: 1, y: 0 }}
-      exit={{ opacity: 0, y: -4 }}
-      transition={{ duration: 0.15, ease: "easeOut" }}
+    <div
       style={{ left }}
-      className="absolute top-full w-[min(90vw,960px)] bg-white border border-[#E5E7EB] shadow-xl rounded-b-xl z-50"
+      className="motion-safe:animate-in fade-in slide-in-from-top-1 duration-150 absolute top-full w-[min(90vw,960px)] bg-white border border-[#E5E7EB] shadow-xl rounded-b-xl z-50"
     >
       <div className="px-6 py-4">
         <div className="flex gap-5">
@@ -118,7 +113,7 @@ function MegaMenuPanel({
           )}
         </div>
       </div>
-    </motion.div>
+    </div>
   );
 }
 
@@ -231,15 +226,13 @@ export default function MegaMenu({ lightWithCta = false, searchVariant = false, 
         </nav>
       </div>
       {/* Keep the panel beneath its trigger and inside the viewport. */}
-      <AnimatePresence>
-        {activeIndex !== null && (
-          <MegaMenuPanel
-            category={navigationData[activeIndex]}
-            onClose={() => setActiveIndex(null)}
-            left={panelLeft}
-          />
-        )}
-      </AnimatePresence>
+      {activeIndex !== null && (
+        <MegaMenuPanel
+          category={navigationData[activeIndex]}
+          onClose={() => setActiveIndex(null)}
+          left={panelLeft}
+        />
+      )}
     </div>
   );
 }

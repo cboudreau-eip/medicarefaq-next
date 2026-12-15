@@ -1,7 +1,11 @@
 import type { AEPBannerStage } from "@/components/AEPStickyBanner";
 
+// Midnight Eastern on the day after the campaign ends.
+export const AEP_END = Date.parse("2026-12-08T00:00:00-05:00");
+
 /** The 2026 AEP runs October 15 through December 7, inclusive, in Eastern time. */
 export function getAEPHomepageStage(now = new Date()): AEPBannerStage | null {
+  if (now.getTime() >= AEP_END) return null;
   const parts = new Intl.DateTimeFormat("en-US", {
     timeZone: "America/New_York",
     year: "numeric",
