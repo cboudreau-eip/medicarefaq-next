@@ -1,0 +1,244 @@
+{
+  "checked": "2026-12-15T12:38:24.237Z",
+  "base": "http://localhost:3042",
+  "ok": true,
+  "results": [
+    {
+      "key": "pennsylvania-part-d",
+      "url": "http://localhost:3042/medicare-part-d/pennsylvania/",
+      "words": 1121,
+      "ctaFraction": 0.151,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "mississippi-part-d",
+      "url": "http://localhost:3042/medicare-part-d/mississippi/",
+      "words": 1124,
+      "ctaFraction": 0.14,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "rhode-island-part-d",
+      "url": "http://localhost:3042/medicare-part-d/rhode-island/",
+      "words": 1145,
+      "ctaFraction": 0.14,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "washington-part-d",
+      "url": "http://localhost:3042/medicare-part-d/washington/",
+      "words": 1133,
+      "ctaFraction": 0.132,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "arkansas-part-d",
+      "url": "http://localhost:3042/medicare-part-d/arkansas/",
+      "words": 1173,
+      "ctaFraction": 0.13,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "siblingBacklink": true,
+        "supplementBacklink": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/pennsylvania/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/pennsylvania/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/pennsylvania/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/pennsylvania/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/pennsylvania/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/mississippi/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/mississippi/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/mississippi/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/mississippi/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/mississippi/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/rhode-island/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/rhode-island/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/rhode-island/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/rhode-island/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/rhode-island/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/washington/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/washington/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/washington/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/washington/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/washington/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/arkansas/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/arkansas/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/arkansas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/arkansas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/arkansas/changing-medicare-coverage/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}
