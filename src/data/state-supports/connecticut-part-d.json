@@ -4,42 +4,42 @@
   "name": "Connecticut",
   "title": "Medicare Part D Plans in Connecticut: Compare 2027 Coverage",
   "seoTitle": "Medicare Part D Plans in Connecticut: Compare 2027 Coverage",
-  "description": "Compare 2027 Connecticut Part D plans and carriers, premiums, deductibles and pharmacy costs, with enrollment guidance and local Medicare counseling.",
-  "checked": "December 7, 2026",
+  "description": "Compare Connecticut Part D plans for 2027 and see how an SLMB award, Extra Help and pharmacy receipts can change your personal cost estimate.",
+  "checked": "December 15, 2026",
   "date": "2026-12-07",
   "ship": "Connecticut CHOICES",
   "phone": "1-800-994-9422",
   "shipUrl": "https://portal.ct.gov/ads/programs-and-services/choices",
   "path": "/medicare-part-d/connecticut/",
   "keyTakeaways": [
-    "Compare the exact plan and medication list, not the carrier name or premium alone.",
-    "Stand-alone Part D plans serve Connecticut statewide; pharmacy access and costs still vary.",
-    "The examples use 2027 coverage and were checked December 7, 2026."
+    "Check the start month on your assistance letter.",
+    "Ask for the premium after Extra Help.",
+    "Match the receipt to your plan number."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Part D fits your Connecticut Medicare coverage",
+      "text": "Why does your Connecticut premium bill differ from the listed rate?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "With Original Medicare, you can add a stand-alone prescription drug plan, including when you have a Medigap policy. Most Medicare Advantage plans include Part D. Do not add a separate drug plan to an HMO or PPO without checking the consequences: it can disenroll you from that Medicare Advantage coverage. [Medicare explains the two drug-coverage routes](https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage)."
+      "content": "A Connecticut resident who receives a letter approving help with Part B premiums may also see a change in prescription costs. [Connecticut’s Department of Social Services](https://portal.ct.gov/dss/knowledge-base/articles/healthcare-coverage/slmb) says recipients of the Specified Low-Income Medicare Beneficiary program, or SLMB, automatically receive the Part D low-income subsidy called Extra Help."
     },
     {
       "type": "paragraph",
-      "content": "This guide compares **stand-alone 2027 Connecticut PDPs**, not county Medicare Advantage drug plans. Return to the [Connecticut Medicare hub](/medicare-by-state/connecticut/) for the overall choice or the [Connecticut Medigap guide](/medicare-supplement-plans/connecticut/) for supplemental medical coverage."
+      "content": "Put your approval letter next to the drug insurer’s bill. Check the month assistance starts before comparing a subsidized bill with the full rates below. These stand-alone policies can accompany Original Medicare. Adding one to a Medicare Advantage HMO or PPO could end your medical benefits. Use [Medicare Plan Finder](https://www.medicare.gov/plan-compare/) for a personalized 2027 estimate."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare 2027 Connecticut plans and carriers",
+      "text": "Three Connecticut policies within $5 a month",
       "id": "plan-comparison"
     },
     {
       "type": "paragraph",
-      "content": "The [CMS November 2026 landscape for 2027](https://www.cms.gov/medicare/coverage/prescription-drug-coverage) lists **10 stand-alone PDPs in Connecticut**. The table includes all of those non-employer PDP entries, in CMS file order, rather than a ranking. Monthly figures are total Part D premiums before Extra Help, income-related surcharges or late penalties. These are 2027 figures, checked December 7, 2026; confirm current availability and your final costs in Medicare Plan Finder. CMS places Connecticut in the **Central New England (Connecticut, Massachusetts, Rhode Island, and Vermont)** PDP region. Regional plan availability is separate from county-based Medicare Advantage choices."
+      "content": "The ten Connecticut entries from the [November CMS file](https://www.cms.gov/medicare/coverage/prescription-drug-coverage) show rates before your personal subsidy. Employer plans are excluded. Rates precede income adjustments, penalties and Extra Help."
     },
     {
       "type": "table",
@@ -114,75 +114,74 @@
     },
     {
       "type": "paragraph",
-      "content": "Deductibles do not necessarily apply to every drug tier. The [2027 Humana Value Rx Connecticut summary](https://assets.humana.com/is/content/humana/S5884182000SB27pdf) identifies **$0 deductible for tiers 1–2 and $687 for tiers 3–5**. For each other plan, check its own Summary of Benefits and formulary before applying the listed annual deductible to your medicines. A lower deductible alone does not establish a lower annual cost."
+      "content": "Wellcare Classic lists $21.30 per month, Blue MedicareRx Value Plus costs $25.50 and Humana Basic Rx costs $26.10. Each shows a $700 deductible. If you qualify for help, ask each carrier for the premium you would personally owe and how the subsidy changes the deductible."
     },
     {
       "type": "paragraph",
-      "content": "Connecticut has ten stand-alone choices in this snapshot. Wellcare Value Script lists a $13.30 monthly premium and Wellcare Classic $21.30, both with $700 deductibles. Their premium difference is $96 over twelve months; different formularies or pharmacy pricing could outweigh it. The four-state PDP region does not mean Connecticut CHOICES counseling or state assistance eligibility is interchangeable with another state’s programs. Compare the exact plan, not just the insurer. Use the table to identify options and then check covered drugs, restrictions, pharmacy pricing and service preferences."
+      "content": "Be precise when requesting a Humana estimate. Value Rx costs $107.30 monthly before assistance, more than four times the Basic Rx rate. Ask the representative to repeat the plan number before checking your prescription list. [Read the 2027 Humana benefit summary](https://assets.humana.com/is/content/humana/S5884182000SB27pdf)."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Use annual costs, not just monthly premiums",
+      "text": "Compare your share on two different bills",
       "id": "annual-costs"
     },
     {
       "type": "paragraph",
-      "content": "For a full year, calculate **12 monthly premiums + expected covered-drug out-of-pocket costs**, then account separately for any surcharge, penalty or noncovered drugs. Medicare Plan Finder can estimate spending after you enter the exact prescriptions and pharmacies. A deductible is part of drug spending, so do not add it twice to an estimate that already includes it."
+      "content": "Imagine comparing Blue MedicareRx Value Plus with Humana Basic Rx without assistance. Their annual premiums are $306 and $313.20. A medicine that costs $2 less each month on Basic Rx would save $24 at the pharmacy. After the premium difference, Basic Rx would leave you $16.80 ahead."
     },
     {
       "type": "table",
       "headers": [
         "2027 example",
         "Premium-only cost for 12 months",
-        "What is still missing"
+        "What to check next"
       ],
       "rows": [
         [
           "Wellcare Value Script: $13.30 × 12",
           "$159.60",
-          "Your medication and pharmacy costs"
+          "Premium balance"
         ],
         [
           "Wellcare Classic: $21.30 × 12",
           "$255.60",
-          "Your medication and pharmacy costs"
+          "Subsidy date"
         ],
         [
           "Humana Value Rx: $107.30 × 12",
           "$1287.60",
-          "Your medication and pharmacy costs"
+          "Exact product"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "The premium difference between the Value Script and Humana examples is **$1128.00 per year**. Higher prescription spending under the lower-premium plan could erase that difference. This calculation uses published premiums and assumes 12 months of coverage; it is not an estimate of your savings."
+      "content": "Now suppose your benefit letters show the same remaining monthly premium on both policies. Cross out the $7.20 difference and compare each insurer’s revised pharmacy prices. The original $2 difference could change too. Use the actual figures for the months your award covers."
     },
     {
       "type": "paragraph",
-      "content": "CMS sets the [2027 standard Part D deductible at $700 and covered-drug out-of-pocket threshold at $2,400](https://www.cms.gov/files/document/2027-announcement.pdf). Plans can use lower deductibles. Premiums and noncovered drugs are outside the covered-drug spending cap; it is not a ceiling on every pharmacy-related expense."
+      "content": "For 2027, [CMS sets a $700 standard deductible and a $2,400 out-of-pocket threshold](https://www.cms.gov/files/document/2027-announcement.pdf) for covered Part D drugs. Premiums and uncovered purchases fall outside that threshold."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Check medicines, pharmacies and travel",
+      "text": "Check the first refill after an award",
       "id": "drug-pharmacy-check"
     },
     {
       "type": "list",
       "items": [
-        "Enter each drug’s exact name, strength, quantity and refill frequency in [Medicare Plan Finder](https://www.medicare.gov/plan-compare/).",
-        "Check formulary inclusion, tier, prior authorization, step therapy and quantity limits. Ask the prescriber about alternatives or an exception if needed.",
-        "Compare the pharmacies you actually use. In-network does not always mean preferred pricing; compare retail and mail order and the permitted days’ supply.",
-        "If you spend part of the year outside Connecticut, check the specific out-of-state pharmacies and refill rules. Statewide PDP availability does not make every pharmacy preferred.",
-        "Save the year, plan ID, drug list and date of your comparison; verify the final premium and effective date before enrolling."
+        "Record the date printed on your assistance decision.",
+        "Match the policy number on the bill with the card your pharmacist used.",
+        "Ask whether the insurer applied Extra Help on the day you picked up the medicine. Keep a receipt if the charge looks wrong.",
+        "If the pharmacy still shows the previous benefit level, call the drug plan with the effective date from your letter and ask how to request a review."
       ],
       "ordered": true
     },
     {
       "type": "paragraph",
-      "content": "Illustrative Connecticut check: a Stamford resident who fills prescriptions near a New York specialist should search using the Connecticut home address and add the New York pharmacy. Connecticut shares its PDP region with Massachusetts, Rhode Island and Vermont, not New York. A resident near the Rhode Island border still needs to verify the exact pharmacy’s pricing even when the plan ID is shared. This is an illustrative planning scenario, not a claim that any named location or pharmacy has a particular network status."
+      "content": "Someone who fills prescriptions near work in Hartford and near home in New Britain can run the same check at both locations. Keep the quantity fixed so a larger supply does not look like a subsidy error. [Medicare explains pharmacy networks](https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/pharmacies)."
     },
     {
       "type": "heading",
@@ -192,15 +191,11 @@
     },
     {
       "type": "paragraph",
-      "content": "For free, independent Medicare counseling, contact [Connecticut CHOICES](https://portal.ct.gov/ads/programs-and-services/choices) at **1-800-994-9422**. Bring your Medicare coverage information, current medicines and preferred pharmacy addresses. [Extra Help](https://www.ssa.gov/medicare/part-d-extra-help) can reduce eligible applicants’ drug costs; you can apply before or after Part D enrollment. The optional comparison form on this page is not an Extra Help application."
+      "content": "Counselors can help you compare policies and screen for Medicaid and assistance programs. Bring the state notice, the insurer’s latest invoice and a pharmacy receipt from the same month. [Connecticut CHOICES](https://portal.ct.gov/ads/programs-and-services/choices) offers free counseling at **1-800-994-9422**."
     },
     {
       "type": "paragraph",
-      "content": "For Medicare premium help, review [Medicare Savings Programs](/faqs/medicare-savings-programs/). The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) can spread covered drug payments, but it is not a discount and does not replace assistance screening."
-    },
-    {
-      "type": "paragraph",
-      "content": "CHOICES can review both Part D plans and eligibility for Medicaid, Medicare Savings Programs and Extra Help. Bring any assistance award letter when comparing the published premiums; the table is not a quote after subsidies. Our [Connecticut cost-help guide](/medicare-by-state/connecticut/help-paying-medicare-costs/) explains state application routes. Shared New England plan IDs do not transfer another state’s assistance rules to a Connecticut resident."
+      "content": "Read about [Medicare Savings Programs](/faqs/medicare-savings-programs/) and [Extra Help](https://www.ssa.gov/medicare/part-d-extra-help) before estimating your share. The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) spreads eligible drug expenses across monthly bills without reducing their total."
     },
     {
       "type": "heading",
@@ -210,11 +205,11 @@
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s annual enrollment period runs **October 15–December 7**, generally for coverage starting January 1 of the following year. Initial eligibility and qualifying special events can provide other opportunities. Confirm the permitted change and effective date before enrolling; see [Medicare enrollment rules](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan). Going without creditable drug coverage can lead to a late enrollment penalty, even if you currently take no medicines."
+      "content": "If Medicare sends you a notice about a new subsidy or plan assignment, check the policy named in the letter. Ask which [special enrollment period](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods) you can use and when a choice would take effect."
     },
     {
       "type": "paragraph",
-      "content": "The January–March Medicare Advantage Open Enrollment Period is not a general stand-alone PDP switching window for people already in Original Medicare. A move or a change in assistance may create a [Special Enrollment Period](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods), but its allowed changes and deadline depend on the situation. Confirm employer or retiree coverage consequences before joining a new drug plan."
+      "content": "The [October 15–December 7 enrollment window](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan) for January 2027 has closed. The January 1–March 31 Medicare Advantage window does not give Original Medicare members a general right to change drug plans. New beneficiaries should verify their initial enrollment dates."
     },
     {
       "type": "heading",
@@ -235,17 +230,25 @@
         ],
         [
           "Connecticut / PDP region",
-          "The CMS plan choices and regional plan IDs shown here; premiums are plan-specific, not a special state enrollment rule"
+          "Connecticut sets eligibility rules for SLMB. CHOICES can review the resulting drug subsidy."
         ],
         [
           "County / pharmacy / individual",
-          "Medicare Advantage alternatives, accessible pharmacies, preferred pricing, drug lists and assistance status"
+          "Check the effective date on a Hartford or New Britain claim. Medicare Advantage availability varies by county."
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "Starting Medicare before 65? Read [Medicare Under 65 in Connecticut: Eligibility and Coverage](/medicare-by-state/connecticut/medicare-under-65/) for state supplement access, enrollment timing and coverage comparisons."
+      "content": "For local applications, see [help paying Medicare costs in Connecticut](/medicare-by-state/connecticut/help-paying-medicare-costs/). If you qualify through disability, see [Medicare under 65 in Connecticut](/medicare-by-state/connecticut/medicare-under-65/)."
+    },
+    {
+      "type": "paragraph",
+      "content": "Review the [Connecticut Medicare hub](/medicare-by-state/connecticut/) and [Medigap guide](/medicare-supplement-plans/connecticut/). Check retiree benefits before applying. [Medicare explains the coverage choices](https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage)."
+    },
+    {
+      "type": "paragraph",
+      "content": "Verify which drug insurer received the state eligibility update before [changing Medicare coverage in Connecticut](/medicare-by-state/connecticut/changing-medicare-coverage/). A gap in creditable prescription coverage can lead to a late enrollment penalty."
     },
     {
       "type": "heading",
@@ -255,7 +258,7 @@
     },
     {
       "type": "paragraph",
-      "content": "Reviewed December 7, 2026 for 2027 coverage. Plan figures come from the November 2026 CMS landscape, which excludes employer-only plans. Confirm the exact plan ID, formulary and pharmacy directory before enrolling. Counseling contacts and enrollment rules were checked against official sources. This educational comparison does not rank plans or recommend one plan for everyone."
+      "content": "Reviewed December 15, 2026. Plan prices and IDs reflect the November 1 CMS release for 2027. Examples use hypothetical pharmacy costs. Confirm your formulary, tier, authorization requirements, quantity limits and final costs directly with your insurer."
     },
     {
       "type": "list",
@@ -269,34 +272,25 @@
         "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
         "[Payment Plan](https://www.medicare.gov/prescription-payment-plan)",
         "[Humana Value Rx Connecticut 2027 benefits](https://assets.humana.com/is/content/humana/S5884182000SB27pdf)",
-        "[Connecticut CHOICES](https://portal.ct.gov/ads/programs-and-services/choices)"
+        "[Connecticut CHOICES](https://portal.ct.gov/ads/programs-and-services/choices)",
+        "[Medicare pharmacy networks](https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/pharmacies)",
+        "[Plan Finder](https://www.medicare.gov/plan-compare/)",
+        "[Connecticut’s Department of Social Services](https://portal.ct.gov/dss/knowledge-base/articles/healthcare-coverage/slmb)"
       ]
     }
   ],
   "faqs": [
     {
-      "q": "Are Connecticut Part D plans the same in every county?",
-      "a": "The stand-alone PDP examples in this guide serve Connecticut statewide. Pharmacy access, preferred pricing and your medications still affect cost. Medicare Advantage drug plans have their own service areas."
+      "q": "Does SLMB pay my Part D bill directly?",
+      "a": "SLMB helps with the Part B premium. Connecticut links that approval to Extra Help for Part D. Ask the drug insurer what balance remains after the subsidy."
     },
     {
-      "q": "Does the lowest premium mean the cheapest drug coverage?",
-      "a": "No. Compare annual premiums plus the expected cost of your covered prescriptions at your pharmacies. Formulary restrictions and assistance eligibility also matter."
+      "q": "Does Connecticut count savings when I apply for a Medicare Savings Program?",
+      "a": "Connecticut’s Department of Social Services says these programs have no asset limit. Income rules still apply. Ask CHOICES to check your circumstances."
     },
     {
-      "q": "Can I add a separate Part D plan to Medicare Advantage?",
-      "a": "Most Medicare Advantage plans include drug coverage. Adding a separate drug plan to an HMO or PPO can disenroll you from that coverage. Confirm your plan type and the Medicare rules first."
-    },
-    {
-      "q": "Do shared New England drug plans mean assistance rules are the same in every state?",
-      "a": "No. Connecticut shares a PDP region with Massachusetts, Rhode Island and Vermont, but state assistance and counseling programs remain separate. Use Connecticut CHOICES and the appropriate Connecticut application process."
-    },
-    {
-      "q": "Does the listed premium show what I will pay after assistance?",
-      "a": "No. The table shows the published Part D premium before Extra Help or other assistance, income-related surcharges and penalties. Ask the counseling program and your plan to confirm your personal premium and prescription costs."
-    },
-    {
-      "q": "How do I compare pharmacies in Connecticut?",
-      "a": "Enter your home address and exact medicines in Medicare Plan Finder, then add the pharmacies you actually use. Compare annual premiums plus expected drug spending and confirm whether each pharmacy has preferred or standard pricing. Repeat the check for travel locations."
+      "q": "Can I use a relative’s Rhode Island quote for the same plan number?",
+      "a": "Use your Connecticut address and your own award information. A shared regional plan number does not establish the same assistance or pharmacy price for both people."
     }
   ],
   "sources": [
@@ -339,6 +333,19 @@
     [
       "Connecticut CHOICES",
       "https://portal.ct.gov/ads/programs-and-services/choices"
+    ],
+    [
+      "Medicare pharmacy networks",
+      "https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/pharmacies"
+    ],
+    [
+      "Plan Finder",
+      "https://www.medicare.gov/plan-compare/"
+    ],
+    [
+      "Connecticut’s Department of Social Services",
+      "https://portal.ct.gov/dss/knowledge-base/articles/healthcare-coverage/slmb"
     ]
-  ]
+  ],
+  "modified": "2026-12-15"
 }

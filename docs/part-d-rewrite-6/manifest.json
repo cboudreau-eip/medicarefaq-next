@@ -1,0 +1,32 @@
+[
+  {
+    "key": "connecticut-part-d",
+    "path": "/medicare-part-d/connecticut/",
+    "slug": "connecticut",
+    "title": "Medicare Part D Plans in Connecticut: Compare 2027 Coverage"
+  },
+  {
+    "key": "montana-part-d",
+    "path": "/medicare-part-d/montana/",
+    "slug": "montana",
+    "title": "Medicare Part D Plans in Montana: Compare 2027 Coverage"
+  },
+  {
+    "key": "nebraska-part-d",
+    "path": "/medicare-part-d/nebraska/",
+    "slug": "nebraska",
+    "title": "Medicare Part D Plans in Nebraska: Compare 2027 Coverage"
+  },
+  {
+    "key": "south-dakota-part-d",
+    "path": "/medicare-part-d/south-dakota/",
+    "slug": "south-dakota",
+    "title": "Medicare Part D Plans in South Dakota: Compare 2027 Coverage"
+  },
+  {
+    "key": "hawaii-part-d",
+    "path": "/medicare-part-d/hawaii/",
+    "slug": "hawaii",
+    "title": "Medicare Part D Plans in Hawaii: Compare 2027 Coverage"
+  }
+]
