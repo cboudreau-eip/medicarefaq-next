@@ -38,6 +38,7 @@ import {
   trackZipSubmitted,
   trackPhoneClick,
 } from "@/lib/analytics";
+import { beginZip } from "@/lib/heatmap/zip-client";
 import { captureEvent } from "@/lib/posthog/client";
 
 interface ZipFormModalProps {
@@ -105,6 +106,14 @@ export default function ZipFormModal({
   const inputRef = useRef<HTMLInputElement>(null);
   const debounceRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
+  const record = useRef<ReturnType<typeof beginZip>>(undefined);
+  const revision = useRef(0);
+  const sent = useRef(false);
+  useEffect(() => () => {
+    revision.current++;
+    if (debounceRef.current) clearTimeout(debounceRef.current);
+  }, []);
+
   // Derive the label to use in analytics from whichever trigger variant is used
   const resolvedTriggerLabel = triggerLabel ?? (typeof trigger === "string" ? trigger : "");
 
@@ -130,14 +139,14 @@ export default function ZipFormModal({
   useEffect(() => {
     if (!open) return;
     const handler = (e: KeyboardEvent) => {
-      if (e.key === "Escape") setOpen(false);
+      if (e.key === "Escape") handleClose();
     };
     window.addEventListener("keydown", handler);
     return () => window.removeEventListener("keydown", handler);
   }, [open]);
 
   // ZIP lookup via internal API route (server-side proxy to avoid CORS)
-  const lookupZip = useCallback(async (value: string) => {
+  const lookupZip = useCallback(async (value: string, version: number) => {
     if (value.length !== 5) {
       setZipStatus("idle");
       setCityState("");
@@ -149,7 +158,9 @@ export default function ZipFormModal({
     try {
       const res = await fetch(`/api/validate-zip/?zip=${value}`);
       const data = await res.json();
-      if (data.valid) {
+      if (version !== revision.current) return;
+      if (res.ok && data.valid === true) {
+        record.current?.("valid");
         setCityState(data.city && data.state ? `${data.city}, ${data.state}` : "");
         setZipStatus("valid");
         setError("");
@@ -158,6 +169,7 @@ export default function ZipFormModal({
         setError("ZIP code not found. Please check and try again.");
       }
     } catch {
+      if (version !== revision.current) return;
       // Network error — fail closed: mark invalid so bad ZIPs can't slip through
       setZipStatus("invalid");
       setError("Unable to validate ZIP. Please try again.");
@@ -167,6 +179,8 @@ export default function ZipFormModal({
   // Debounce ZIP lookup — fires 400ms after user stops typing
   function handleZipChange(value: string) {
     const digits = value.replace(/\D/g, "").slice(0, 5);
+    const version = ++revision.current;
+    if (digits) record.current?.("started");
     setZip(digits);
     setError("");
     if (digits.length < 5) {
@@ -176,10 +190,15 @@ export default function ZipFormModal({
       return;
     }
     if (debounceRef.current) clearTimeout(debounceRef.current);
-    debounceRef.current = setTimeout(() => lookupZip(digits), 400);
+    setZipStatus("validating");
+    setCityState("");
+    debounceRef.current = setTimeout(() => lookupZip(digits, version), 400);
   }
 
   function handleOpen(e: React.MouseEvent<HTMLSpanElement>) {
+    const child = e.currentTarget.firstElementChild;
+    record.current = beginZip(trackingId || triggerId || child?.id || ctaName ||
+      [pageSection, resolvedTriggerLabel || child?.textContent?.trim()].filter(Boolean).join(":"));
     setOpen(true);
     trackZipModalOpen({
       coverage_type: coverageType,
@@ -204,11 +223,13 @@ export default function ZipFormModal({
       setError("Please enter a valid US ZIP code.");
       return;
     }
-    if (zipStatus === "validating") {
+    if (zipStatus !== "valid" || sent.current) {
       // Still checking — wait for result
       return;
     }
     setError("");
+    sent.current = true;
+    record.current?.("compare");
     setSubmitting(true);
     trackZipSubmitted({
       coverage_type: coverageType,
@@ -225,6 +246,9 @@ export default function ZipFormModal({
   }
 
   function handleClose() {
+    revision.current++;
+    record.current = undefined;
+    sent.current = false;
     setOpen(false);
     setZip("");
     setError("");
@@ -246,8 +270,7 @@ export default function ZipFormModal({
 
   const isSubmitDisabled =
     submitting ||
-    zipStatus === "validating" ||
-    zipStatus === "invalid" ||
+    zipStatus !== "valid" ||
     zip.length !== 5;
 
   return (
@@ -390,12 +413,13 @@ export default function ZipFormModal({
                 {/* Phone CTA */}
                 <a
                   href={`tel:${phoneNumber.replace(/\D/g, "")}`}
-                  onClick={() =>
+                  onClick={() => {
+                    record.current?.("phone");
                     trackPhoneClick({
                       phone_number: phoneNumber,
                       page_section: "zip_modal",
-                    })
-                  }
+                    });
+                  }}
                   className="flex items-center justify-center gap-2.5 w-full py-3 rounded-xl border border-slate-200 text-slate-700 hover:bg-slate-50 hover:border-slate-300 transition-colors font-semibold text-[15px]"
                 >
                   <Phone className="w-4 h-4 text-[#0D9488]" />

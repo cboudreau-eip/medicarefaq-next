@@ -1,3 +1,4 @@
+import { recordZip } from "@/lib/heatmap/zip-events";
 import { NextRequest, NextResponse } from "next/server";
 import { getDb, initHeatmapSchema } from "@/lib/heatmap/db";
 
@@ -49,6 +50,7 @@ interface PageviewEvent {
 }
 
 interface TrackPayload {
+  zipEvent?: unknown;
   clicks?: ClickEvent[];
   scrolls?: ScrollEvent[];
   pageviews?: PageviewEvent[];
@@ -119,6 +121,11 @@ export async function POST(request: NextRequest) {
   try {
     const body: TrackPayload = await request.json();
     const sql = getDb();
+
+    if (body.zipEvent !== undefined) {
+      const success = await recordZip(sql, body.zipEvent);
+      return NextResponse.json({success}, {status: success ? 200 : 400});
+    }
 
     // Validate and cap batch sizes
     const clicks = (body.clicks || []).slice(0, MAX_CLICKS_PER_REQUEST);
