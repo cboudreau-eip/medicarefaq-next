@@ -146,3 +146,10 @@ body:has([data-site-header]) .sticky:not([data-site-header]) {
     }
   }
 }
+
+@media screen {
+  .home-deferred {
+    content-visibility: auto;
+    contain-intrinsic-height: auto var(--reserve);
+  }
+}

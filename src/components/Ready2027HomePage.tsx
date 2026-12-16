@@ -57,9 +57,22 @@ export default function Ready2027HomePage() {
           </aside>
         </div>
       </section>
-      <JourneySection />
+      {/* Keep the content server-rendered. Reserve space until sections approach the viewport. */}
+      <div className="home-deferred [--reserve:1625px] md:[--reserve:795px] lg:[--reserve:754px]">
+        <JourneySection />
+      </div>
       <div className="container py-8"><GuideCta variant="medicare" /></div>
-      <TopicSection /><ZipFinderSection /><ResourcesSection /><TestimonialsSection /><CTABanner />
+      <div className="home-deferred [--reserve:2070px] sm:[--reserve:1700px] md:[--reserve:1384px] lg:[--reserve:1244px] xl:[--reserve:1161px]">
+        <TopicSection />
+        <ZipFinderSection />
+      </div>
+      <div className="home-deferred [--reserve:1125px] sm:[--reserve:984px] md:[--reserve:709px] lg:[--reserve:630px]">
+        <ResourcesSection />
+      </div>
+      <div className="home-deferred [--reserve:1892px] sm:[--reserve:1575px] md:[--reserve:1165px] lg:[--reserve:960px]">
+        <TestimonialsSection />
+      </div>
+      <CTABanner />
     </main>
     <Footer />
   </div>;
