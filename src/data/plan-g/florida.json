@@ -1,0 +1,87 @@
+{
+  "slug": "florida",
+  "name": "Florida",
+  "abbr": "fl",
+  "area": "Hillsborough County, ZIP 33547",
+  "date": "November 10, 2026",
+  "rates": [
+    [
+      "HealthSpring National Health (HCSC)",
+      "$161.91",
+      "$217.87"
+    ],
+    [
+      "Washington National",
+      "$188.87",
+      "$241.70"
+    ],
+    [
+      "AARP / UnitedHealthcare",
+      "$201.76",
+      "$246.19"
+    ],
+    [
+      "Florida Blue",
+      "$210.44",
+      "$255.07"
+    ]
+  ],
+  "title": "Medicare Supplement Plan G in Florida",
+  "description": "Retiring in Florida? Coordinate Plan G with the end of employer insurance, compare Hillsborough County premiums and check coverage for seasonal travel.",
+  "source": [
+    "Florida Department of Financial Services supplement overview",
+    "https://www.myfloridacfo.com/division/consumers/understanding-insurance/medicare-supplement-insurance-overview"
+  ],
+  "sections": [
+    [
+      "Retiring in Florida with Part B already active",
+      "If you enrolled in Medicare Part B while you were still working, your first chance to buy Medigap without health screening may have passed. Before you accept a retiree plan or let your group benefits end, check Florida’s separate protection for people losing employer coverage.",
+      "The Florida Department of Financial Services describes a two-month guaranteed issue period following termination of employer-based group health coverage. Ask how it applies to your policy and whether you can obtain standard Plan G. A benefits letter giving the exact last day of coverage is more useful here than a retirement announcement."
+    ],
+    [
+      "Set your coverage dates before comparing prices",
+      "Write down three dates from your paperwork. Find the effective date of Part B on your Medicare card, the last covered day on the employer notice and the earliest start date the supplement company will confirm. Ask the benefits office what happens to a spouse or dependent before dropping a family policy.",
+      "If you delayed Part B until retiring after 65, its effective month starts your six months of Medigap open enrollment. If you have already used that time, ask about state and federal protections promptly. Missing an applicable deadline could leave you subject to medical underwriting.",
+      "Florida also provides a six-month opportunity for people under 65 who enroll in Parts A and B because of disability, including end-stage renal disease. Request a quote for your actual eligibility category. The Tampa area examples assume age 65."
+    ],
+    [
+      "Building a monthly retirement budget",
+      "At Washington National’s sample price, twelve months of G would cost $2,900.40. Florida Blue’s corresponding total is $3,060.84. That leaves a difference of $160.44 for the year before any changes to premiums. Both companies offer the same core benefits for standard G.",
+      "To see what you would gain over Plan N, look at the Florida Blue row. The extra $44.63 monthly buys coverage for permitted Part B excess charges and avoids the potential N copays. Those can reach $20 for certain office appointments and $50 for emergency treatment when you leave without an inpatient admission.",
+      "Set aside money separately for Part B premiums, medications and any routine dental work you expect. You also remain responsible for the Part B deductible of $283 in 2026 or $292 in 2027. The supplement does not replace the dental or drug benefits you may have had through work."
+    ],
+    [
+      "If you spend the summer outside Florida",
+      "With regular Plan G you can visit providers who accept Original Medicare elsewhere in the country. Before a planned operation near your summer home, confirm that the hospital and the physicians will bill Medicare. Check network conditions separately for a Medicare SELECT proposal.",
+      "Standard G takes care of the deductible on a covered Part A admission and the applicable hospital coinsurance. With a high-deductible version, you could first have to pay qualifying expenses up to $2,950 in 2026 or $3,050 in 2027. Ask for the exact policy name on any quote you receive by phone."
+    ],
+    [
+      "Keep the prescription decision on your calendar",
+      "Find out whether your employer drug benefit is creditable and save the written notice. If you need a separate Part D plan, compare the pharmacies near both homes. Your Plan G application will not enroll you in prescription coverage."
+    ]
+  ],
+  "faqs": [
+    {
+      "q": "Does my spouse get Plan G when my employer plan ends?",
+      "a": "A supplement insures one person. Your spouse needs a separate coverage arrangement based on their own age, Medicare status and enrollment rights."
+    },
+    {
+      "q": "Does the end of my job start every Medicare deadline?",
+      "a": "The job end date and the date group coverage ends can differ. Check Part B enrollment with Social Security and verify the supplement deadline separately with the insurer or Florida’s consumer assistance office."
+    }
+  ],
+  "related": [
+    [
+      "National Plan N guide",
+      "/medicare-supplement-plans/plan-n/"
+    ],
+    [
+      "Medicare costs by year",
+      "https://www.medicare.gov/basics/costs/medicare-costs"
+    ],
+    [
+      "Switching supplement policies",
+      "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies"
+    ]
+  ]
+}

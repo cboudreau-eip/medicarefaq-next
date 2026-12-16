@@ -1,0 +1,85 @@
+{
+  "slug": "michigan",
+  "name": "Michigan",
+  "abbr": "mi",
+  "area": "Wayne County, ZIP 48111",
+  "date": "September 10, 2026",
+  "rates": [
+    [
+      "Members Health",
+      "$89.47",
+      "$113.48"
+    ],
+    [
+      "McLaren Health Plan",
+      "$145.11",
+      "$158.63"
+    ],
+    [
+      "Priority Health",
+      "$160.21",
+      "$182.94"
+    ],
+    [
+      "Blue Cross Blue Shield of Michigan",
+      "$172.78",
+      "$191.31"
+    ]
+  ],
+  "title": "Medicare Supplement Plan G in Michigan",
+  "description": "Compare Wayne County Plan G premiums, see how an inpatient stay affects your costs and check Michigan protections if your current coverage ends.",
+  "source": [
+    "Michigan DIFS guidance on Medicare supplements",
+    "https://www.michigan.gov/difs/consumers/insurance/health-insurance/seniors/medicare-supp"
+  ],
+  "sections": [
+    [
+      "What does Plan G pay when you go to the hospital?",
+      "A Michigan hospital can send you several bills for a single stay. Whether Medicare treats the stay as inpatient care or outpatient observation helps explain which costs a standard Medicare Supplement Plan G policy will pick up. Ask about that classification even if you spend the night.",
+      "For an inpatient admission covered by Part A, standard G pays the hospital deductible and applicable hospital coinsurance. For observation care billed to Part B, you may first owe some or all of your remaining annual deductible. The insurer you select affects your monthly payment, while the basic Plan G benefits follow the same rules across Michigan."
+    ],
+    [
+      "What a second admission could cost",
+      "The Part A deductible applies to each benefit period. It is $1,736 in 2026 and $1,776 in 2027. Two admissions in different benefit periods during 2026 could therefore generate $3,472 in hospital deductibles. Standard G covers both. Two stays in one benefit period would trigger only one such deductible.",
+      "You can still receive a separate Part B claim for a physician’s work in the hospital. Your share of the Part B deductible is $283 for 2026 or $292 for 2027. After you meet it, standard G covers Medicare-approved Part B coinsurance and any permitted excess charges. Private conveniences and services outside Medicare’s benefits can still leave you with a bill."
+    ],
+    [
+      "Comparing the Wayne County premiums",
+      "McLaren’s sample G rate comes to $1,903.56 for twelve months at the listed price. Priority Health’s comes to $2,195.28. That $291.72 difference buys the same standardized hospital protection. Check which rate class you qualify for and whether an insurer has already announced a change for your start date.",
+      "The Blue Cross Blue Shield of Michigan example puts standard G $18.53 per month above Plan N. Both letters cover the Part A hospital deductible. The extra $222.36 a year for G removes N’s possible copays of up to $20 at certain office visits and up to $50 for emergency care without inpatient admission. N also excludes Part B excess charges."
+    ],
+    [
+      "Check the version on the proposal",
+      "A high-deductible G quote deserves a separate calculation. Where offered, it requires you to incur $2,950 in qualifying Medicare cost sharing in 2026, increasing to $3,050 in 2027, before the policy starts paying. In the two-admission example, you could have to fund much of that expense yourself. Compare the premium reduction with the cash you would need early in the year."
+    ],
+    [
+      "If your Michigan coverage is ending",
+      "Michigan’s insurance department distinguishes an involuntary loss of qualifying coverage from a decision to cancel. Keep the letter giving the reason and end date. Ask the department whether you have a guaranteed right to G, which documents you need and when your application is due. The date you first became eligible for Medicare can affect the letters available under that right.",
+      "For a first purchase, count six months from the first month you are at least 65 with Part B in effect. After this protected period an insurer can consider your medical history unless another right applies. Wait for approval before giving up an existing supplement."
+    ]
+  ],
+  "faqs": [
+    {
+      "q": "Will G cover help at home after discharge?",
+      "a": "It can pay eligible cost sharing on Medicare-covered services. Help with cooking, dressing or bathing alone generally falls outside that coverage. Ask the discharge planner which services Medicare has approved."
+    },
+    {
+      "q": "Should I keep my Michigan drug plan?",
+      "a": "A new G policy lacks outpatient prescription benefits. If you already have Part D, review it separately for your medications and pharmacies before making changes."
+    }
+  ],
+  "related": [
+    [
+      "National Plan N guide",
+      "/medicare-supplement-plans/plan-n/"
+    ],
+    [
+      "Medicare costs by year",
+      "https://www.medicare.gov/basics/costs/medicare-costs"
+    ],
+    [
+      "Switching supplement policies",
+      "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies"
+    ]
+  ]
+}

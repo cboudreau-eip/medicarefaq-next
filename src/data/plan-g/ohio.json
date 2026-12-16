@@ -1,0 +1,81 @@
+{
+  "slug": "ohio",
+  "name": "Ohio",
+  "abbr": "oh",
+  "area": "Cuyahoga County, ZIP 44139",
+  "date": "September 11, 2026",
+  "rates": [
+    [
+      "AARP / UnitedHealthcare",
+      "$104.29",
+      "$118.17"
+    ],
+    [
+      "Bankers Fidelity (Atlantic Capital Life)",
+      "$102.31",
+      "$135.52"
+    ],
+    [
+      "HealthSpring Insurance (HCSC)",
+      "$103.37",
+      "$142.94"
+    ]
+  ],
+  "title": "Medicare Supplement Plan G in Ohio",
+  "description": "Decide whether Plan G is worth its premium in Ohio using a Cuyahoga County example, the state’s balance billing law and a schedule of follow-up care.",
+  "source": [
+    "Ohio Revised Code Chapter 4769 on balance billing",
+    "https://codes.ohio.gov/ohio-revised-code/chapter-4769"
+  ],
+  "sections": [
+    [
+      "What are you paying extra for in Ohio?",
+      "If your regular doctors practice in Ohio, the most valuable feature of standard Plan G may be knowing what repeated visits will cost. Ohio already restricts balance billing for Medicare-covered services. The value of the policy’s protection against Part B excess charges depends in part on where you receive care.",
+      "Start with a list of the appointments you actually expect. A patient seeing several specialists at a Cleveland clinic has a different comparison to make than someone who visits a family doctor twice a year. Put your own premium difference next to that schedule before choosing between G and N."
+    ],
+    [
+      "A year of follow-up care near Cleveland",
+      "Consider a year with twelve qualifying office visits after the Part B deductible is met. At the full Plan N copay of $20 each, those visits could cost $240. A single emergency room visit with no inpatient admission could bring that to $290 if the full $50 copay applies. G has no corresponding copays.",
+      "The HealthSpring figures show a $39.57 monthly difference between the two letters. Over twelve months you would spend $474.84 more on G. Even with the $290 in visit costs, N would leave $184.84 in your pocket if you had no other differences in expenses.",
+      "Try the same comparison with AARP / UnitedHealthcare. Here the annual premium difference is $166.56, so standard G would save $123.44 in that scenario. Ask which of your appointments count as office visits. A monthly lab draw or an imaging claim does not automatically add another copay."
+    ],
+    [
+      "When the Ohio law matters",
+      "Ohio Revised Code Chapter 4769 bars practitioners within its scope from collecting amounts above the permitted Medicare reimbursement for covered services. It still allows ordinary patient cost sharing. A bill for the remaining deductible can be valid even when a charge above the approved fee would be prohibited.",
+      "If you travel to a specialist across the state line, check the billing rules at that practice. Ask whether the clinician agrees to accept Medicare assignment. When an excess charge is legally allowed, Plan G covers it and Plan N does not. A private contract with a doctor who has opted out of Medicare is a different situation. Confirm payment arrangements before accepting care."
+    ],
+    [
+      "What to expect at the start of the year",
+      "You pay the first $283 of covered costs subject to the Part B deductible in 2026. That figure goes to $292 in 2027. Standard G then handles the usual Part B coinsurance. For a covered inpatient admission it pays the Part A deductible and hospital coinsurance.",
+      "High-deductible G, where available, changes the timing of those payments. The supplement waits until qualifying expenses reach $2,950 for 2026 or $3,050 for 2027. Check which version the quote describes if the monthly payment looks unusually low."
+    ],
+    [
+      "Getting a policy while you have appointments scheduled",
+      "Being in treatment does not prevent you from buying during your initial Medigap window. That protection lasts six months starting when you have both reached 65 and enrolled in Part B. Outside that window, check for a guaranteed issue right. Otherwise, a company can review your health and may decline coverage."
+    ]
+  ],
+  "faqs": [
+    {
+      "q": "Will Plan G pay for my take-home medicines after an outpatient procedure?",
+      "a": "Check your prescription plan for drugs you fill at a pharmacy. G can help with cost sharing for medications covered by Part B, which is different from retail drug coverage."
+    },
+    {
+      "q": "Can I use G with an Ohio Medicare Advantage HMO?",
+      "a": "No. G supplements Original Medicare. Before leaving an HMO, verify your election dates and whether you can obtain the supplement you want."
+    }
+  ],
+  "related": [
+    [
+      "National Plan N guide",
+      "/medicare-supplement-plans/plan-n/"
+    ],
+    [
+      "Medicare costs by year",
+      "https://www.medicare.gov/basics/costs/medicare-costs"
+    ],
+    [
+      "Switching supplement policies",
+      "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies"
+    ]
+  ]
+}

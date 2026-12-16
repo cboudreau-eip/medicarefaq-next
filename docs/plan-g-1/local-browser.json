@@ -1,0 +1,180 @@
+[
+  {
+    "slug": "florida",
+    "vw": 1440,
+    "sw": 1440,
+    "table": 1212,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401,
+      401,
+      401,
+      401,
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "florida",
+    "vw": 390,
+    "sw": 390,
+    "table": 370,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401,
+      401,
+      401,
+      401,
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "georgia",
+    "vw": 1440,
+    "sw": 1440,
+    "table": 1212,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401,
+      401,
+      401,
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "georgia",
+    "vw": 390,
+    "sw": 390,
+    "table": 370,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401,
+      401,
+      401,
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "michigan",
+    "vw": 1440,
+    "sw": 1440,
+    "table": 1212,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401,
+      401,
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "michigan",
+    "vw": 390,
+    "sw": 390,
+    "table": 370,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401,
+      401,
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "ohio",
+    "vw": 1440,
+    "sw": 1440,
+    "table": 1212,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401,
+      401,
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "ohio",
+    "vw": 390,
+    "sw": 390,
+    "table": 370,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401,
+      401,
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "texas",
+    "vw": 1440,
+    "sw": 1440,
+    "table": 1212,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401,
+      401,
+      401,
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "texas",
+    "vw": 390,
+    "sw": 390,
+    "table": 370,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401,
+      401,
+      401,
+      401,
+      401,
+      401
+    ]
+  }
+]

@@ -1,0 +1,86 @@
+{
+  "slug": "texas",
+  "name": "Texas",
+  "abbr": "tx",
+  "area": "Harris County, ZIP 77532",
+  "date": "November 10, 2026",
+  "rates": [
+    [
+      "New Era Life",
+      "$132.03",
+      "$168.24"
+    ],
+    [
+      "AARP / UnitedHealthcare",
+      "$138.60",
+      "$176.73"
+    ],
+    [
+      "Blue Cross Blue Shield",
+      "$137.57",
+      "$177.03"
+    ],
+    [
+      "WPS Health Solutions",
+      "$163.33",
+      "$193.64"
+    ]
+  ],
+  "title": "Medicare Supplement Plan G in Texas",
+  "description": "Compare standard and high-deductible Plan G in Texas, calculate a year of premiums in Harris County and check buying rights for Texans under 65.",
+  "source": [
+    "Texas Department of Insurance Medicare supplement guide",
+    "https://tdi.texas.gov/pubs/consumer/medsup.html"
+  ],
+  "sections": [
+    [
+      "Which version of Plan G did the agent quote?",
+      "Two proposals marked G can leave a Houston household with very different bills in January. Look for the words high deductible on the outline of coverage. With that version you pay eligible Medicare cost sharing up to a yearly threshold before your supplement contributes. Standard G starts paying its covered benefits without that extra hurdle.",
+      "For an honest comparison, put the standard quotes together first. The Harris County table shows standard policies. Ask for a separate high-deductible price for the same person, effective date and address if a company offers one. Then compare what you could owe after an expensive first month."
+    ],
+    [
+      "How much would you need in reserve?",
+      "In 2026, the high-deductible threshold is $2,950. It becomes $3,050 in 2027. Premium payments do not count toward it. Standard G leaves the annual Part B deductible of $283 in 2026 or $292 in 2027 to you, but it covers the deductible on Medicare-approved inpatient stays.",
+      "Imagine you could lower your premium by $65 each month by choosing high-deductible G. That hypothetical offer saves $780 a year. If you incur $1,200 of eligible costs that standard G would have paid and remain below the threshold, the lower premium still leaves you $420 behind. With just $150 of those costs, you would come out $630 ahead. Use your own quotes and exclude bills you would owe either way."
+    ],
+    [
+      "When a different company costs less",
+      "The Blue Cross Blue Shield and AARP / UnitedHealthcare examples for standard G are only 30 cents apart per month. Over a year that is $3.60. Ask how long any discount lasts and what each policy would cost without it. A single enrollment fee could outweigh that difference.",
+      "The spread between New Era Life and WPS Health Solutions is much wider at $25.40 a month. Compare the companies’ renewal histories for the policy form you would buy and check whether the premium increases as you age. Get a written offer before treating the $304.80 annual difference as savings."
+    ],
+    [
+      "How Plan N handles smaller bills",
+      "For a Texan comfortable paying at appointments, N offers another way to reduce the premium. Certain office visits can cost up to $20 each. An emergency room visit may cost up to $50 if you are not admitted as an inpatient. Plan N leaves legal Part B excess charges unpaid. Standard G picks up those charges and avoids both visit copays.",
+      "Neither supplement takes the place of Medicare Parts A and B or includes a new Part D drug policy. Keep your Medicare premium and prescription expenses in the household budget."
+    ],
+    [
+      "Texas buying rights by age and diagnosis",
+      "The Texas Department of Insurance says people under 65 with Medicare due to ALS or end-stage renal disease can buy available supplements during open enrollment. A company may charge as much as twice the age-65 rate for G. For other disability-based Medicare eligibility before 65, the state’s six-month protection guarantees Medigap A. Check whether G is offered voluntarily.",
+      "If you have Part B when you turn 65, you get six months to choose again regardless of health. Starting Part B later moves the start of that window to your Part B effective month. A company may decline you afterward if no other enrollment protection applies."
+    ]
+  ],
+  "faqs": [
+    {
+      "q": "Can I start with high-deductible G and move to standard G after surgery?",
+      "a": "A planned procedure does not create an automatic right to switch. Check underwriting requirements and the replacement effective date before planning on a change."
+    },
+    {
+      "q": "Is a quote from Harris County valid for a move to Austin?",
+      "a": "Ask the insurer for the price at the new permanent address. A change in ZIP can change your rate even if your benefits stay the same."
+    }
+  ],
+  "related": [
+    [
+      "National Plan N guide",
+      "/medicare-supplement-plans/plan-n/"
+    ],
+    [
+      "Medicare costs by year",
+      "https://www.medicare.gov/basics/costs/medicare-costs"
+    ],
+    [
+      "Switching supplement policies",
+      "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies"
+    ]
+  ]
+}

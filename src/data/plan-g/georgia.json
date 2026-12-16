@@ -1,0 +1,87 @@
+{
+  "slug": "georgia",
+  "name": "Georgia",
+  "abbr": "ga",
+  "area": "Fulton County, ZIP 30213",
+  "date": "December 5, 2026",
+  "rates": [
+    [
+      "Bankers Fidelity (Atlantic Capital Life)",
+      "$108.78",
+      "$144.62"
+    ],
+    [
+      "Medico Insurance Company",
+      "$115.65",
+      "$158.92"
+    ],
+    [
+      "Washington National",
+      "$136.60",
+      "$175.07"
+    ],
+    [
+      "AARP / UnitedHealthcare",
+      "$175.50",
+      "$177.50"
+    ]
+  ],
+  "title": "Medicare Supplement Plan G in Georgia",
+  "description": "Compare Fulton County Plan G prices, understand issue-age renewals and learn what to ask Georgia SHIP before changing Medicare supplement policies.",
+  "source": [
+    "Georgia SHIP Medicare counseling",
+    "https://aging.georgia.gov/georgia-ship"
+  ],
+  "sections": [
+    [
+      "Why a new Georgia Plan G quote can differ from your renewal",
+      "If you bought Medigap at 65 and now pay more at 72, ask for the reason behind the increase before replacing your policy. The Georgia examples below use issue-age pricing. Under that method your age when you first buy helps set the premium. An insurer can still change the price for a group of policyholders.",
+      "A replacement company may calculate its offer using your age today. Compare the new written quote with your actual renewal for the coming year. An advertised rate for a 65-year-old in Fulton County tells you how the carriers compare for that applicant, but it cannot settle the decision for an existing customer."
+    ],
+    [
+      "What to look for on a renewal notice",
+      "Find the full company name and policy form number. Ask the insurer how much of the increase reflects a general rate change and how much comes from a discount ending. If your spouse recently moved into a care facility, for example, check whether the household discount still applies.",
+      "Georgia’s Office of Commissioner of Insurance and Safety Fire provides access to insurance filings. Look for the form number printed on your own policy. A rate change for a different line of business sold under the same brand may have no bearing on the amount you owe."
+    ],
+    [
+      "How much does the choice of insurer matter?",
+      "At the two lowest G prices in this Fulton County sample, Medico costs $14.30 more a month than Bankers Fidelity. The difference adds up to $171.60 over a year. Request each insurer’s full premium after temporary discounts and ask when the next price adjustment can take effect.",
+      "A different comparison comes up with Washington National. Its standard G costs $38.47 more per month than its Plan N. If rates stayed level, the extra annual cost would be $461.64. Ten qualifying office visits at N’s maximum $20 copay and one emergency visit at $50 without inpatient admission would use $250 of that amount.",
+      "Under those assumptions N would cost $211.64 less overall. That calculation leaves out any lawful Part B excess charges, which G pays and N excludes. G also removes those office and emergency copays. Ask your doctors about Medicare assignment before estimating what you might owe."
+    ],
+    [
+      "What a standard G renewal continues to cover",
+      "The core benefits include the inpatient hospital deductible, eligible skilled nursing facility coinsurance and your usual share of covered Part B services after the deductible. You still pay the yearly Part B deductible, $283 for 2026 and $292 for 2027. Budget separately for routine dental visits and outpatient prescriptions.",
+      "Watch for the words high deductible when comparing offers. That version generally starts paying only after your qualifying costs total $2,950 in 2026 or $3,050 in 2027. A lower monthly bill for that policy comes with a different financial commitment."
+    ],
+    [
+      "Get an independent review before switching",
+      "Georgia SHIP offers free counseling at 1-866-552-4464, option 4. Bring your renewal notice and Medicare card. Ask whether any guaranteed issue protection applies before you sign a replacement application.",
+      "When you first have Part B at age 65 or later, federal law gives you six months to buy an available supplement regardless of health. A premium increase alone generally does not restore that protection. A new carrier may decline your application outside a protected period, so keep current coverage until you have written approval and a start date."
+    ]
+  ],
+  "faqs": [
+    {
+      "q": "Does renewing G change my original issue age?",
+      "a": "Keeping an existing issue-age contract generally preserves the original issue age. Ask whether an offer from your insurer involves replacing the contract with a new one."
+    },
+    {
+      "q": "Can I shop for drug coverage without changing my supplement?",
+      "a": "Yes. With Original Medicare, you can review your separate Part D options during the applicable election period while keeping your current G policy."
+    }
+  ],
+  "related": [
+    [
+      "National Plan N guide",
+      "/medicare-supplement-plans/plan-n/"
+    ],
+    [
+      "Medicare costs by year",
+      "https://www.medicare.gov/basics/costs/medicare-costs"
+    ],
+    [
+      "Switching supplement policies",
+      "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies"
+    ]
+  ]
+}

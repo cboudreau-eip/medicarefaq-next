@@ -1,0 +1,42 @@
+[
+  {
+    "key": "michigan-plan-g",
+    "max": 97.90660225442834
+  },
+  {
+    "key": "texas-plan-g",
+    "max": 97.90660225442834
+  },
+  {
+    "key": "ohio-plan-g",
+    "max": 97.74557165861513
+  },
+  {
+    "key": "florida-plan-g",
+    "max": 97.58454106280193
+  },
+  {
+    "key": "georgia-plan-g",
+    "max": 96.95024077046548
+  },
+  {
+    "key": "pennsylvania-plan-g",
+    "max": 96.64
+  },
+  {
+    "key": "north-carolina-plan-g",
+    "max": 96.3258785942492
+  },
+  {
+    "key": "california-plan-g",
+    "max": 87.48043818466354
+  },
+  {
+    "key": "new-york-plan-g",
+    "max": 74.92163009404389
+  },
+  {
+    "key": "illinois-plan-g",
+    "max": 7.303370786516854
+  }
+]
