@@ -30,7 +30,7 @@ export default function MobileNav() {
     <div className="relative">
       {/* Top bar */}
       <div className="relative z-50 flex items-center justify-between h-14 px-4 bg-white">
-        <Link href="/" className="shrink-0" onClick={() => setIsOpen(false)}>
+        <Link prefetch={false} href="/" className="shrink-0" onClick={() => setIsOpen(false)}>
           <img src={LOGO_URL} srcSet="/images/medicarefaq-logo-320.webp 320w, /images/medicarefaq-logo-560.webp 560w, /images/medicarefaq-logo-800.webp 800w" sizes="(max-width: 1023px) 180px, 234px" width={1280} height={233} alt="MedicareFAQ" className="h-7 w-auto" />
         </Link>
         <div className="flex items-center gap-3">
@@ -113,6 +113,7 @@ export default function MobileNav() {
                           const Icon = item.icon;
                           return (
                             <Link
+                              prefetch={false}
                               key={item.title}
                               href={item.href}
                               onClick={() => {
@@ -144,6 +145,7 @@ export default function MobileNav() {
               <div className="px-4 pt-4 space-y-3">
                 {utilityLinks.map((link) => (
                   <Link
+                    prefetch={false}
                     key={link.title}
                     href={link.href}
                     onClick={() => {
