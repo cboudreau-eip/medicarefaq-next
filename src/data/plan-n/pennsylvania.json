@@ -1,0 +1,67 @@
+{
+  "slug": "pennsylvania",
+  "name": "Pennsylvania",
+  "abbr": "pa",
+  "area": "Philadelphia County, ZIP 19153",
+  "date": "September 11, 2026",
+  "rates": [
+    [
+      "HealthSpring Insurance (HCSC)",
+      "$123.88",
+      "$186.91"
+    ],
+    [
+      "Medico Life and Health",
+      "$148.76",
+      "$202.64"
+    ],
+    [
+      "United American",
+      "$202.00",
+      "$216.00"
+    ]
+  ],
+  "title": "Medicare Supplement Plan N in Pennsylvania",
+  "description": "See how Pennsylvania limits balance billing and compare Philadelphia Plan N and Plan G rates against a year of visits in and out of state.",
+  "source": [
+    "Pennsylvania Health Care Practitioners Medicare Fee Control Act",
+    "https://www.legis.state.pa.us/WU01/LI/LI/US/HTM/1990/0/0081..HTM"
+  ],
+  "sections": [
+    [
+      "What Pennsylvania’s fee law changes for Plan N",
+      "A patient in Philadelphia who goes to a local cardiologist and a specialist across the Delaware River may face different billing rules at the two offices. That matters when choosing a Medicare supplement. Standard Plan G covers Part B excess charges. Plan N leaves you to pay them where the law permits them.",
+      "Pennsylvania’s Health Care Practitioners Medicare Fee Control Act prohibits practitioners and entities covered by the law from balance billing for Medicare-covered care. For someone receiving all their treatment from those providers, the practical difference between N and G may come down to the premium and the number of visits with a copay."
+    ],
+    [
+      "How to read an office bill",
+      "Suppose a practice bills $250 for a covered service and Medicare approves $180. The $70 difference alone is no reason to send a check. Read the column showing the maximum you may be billed on your Medicare Summary Notice. Then check how much your supplement paid. If the office still seeks the full difference, ask its billing staff to reconcile the two statements.",
+      "You may legitimately owe part of the approved amount. Both policies leave the annual Part B deductible with you. It is $283 in 2026 and rises to $292 in 2027. After that, some office appointments under N can cost you up to $20 each. The state law does not cancel that copay."
+    ],
+    [
+      "Does a lower premium cover your trips to the doctor?",
+      "Consider the United American example. Choosing N saves $14 each month, which adds up to $168 over a year. Six office visits at the maximum copay consume $120. One emergency room visit that ends without inpatient admission could add up to $50, putting you $2 over the savings.",
+      "Run that same year through the HealthSpring figures. A $63.03 monthly difference leaves $756.36 before visits and $586.36 after those same $170 in copays. These examples assume the two letters otherwise pay alike and you incur no excess charges. Standard G has neither of those visit copays.",
+      "There is a second comparison worth making. Medico’s sample G costs just 64 cents more per month than United American’s N. Check whether both companies will accept your application at those rates before deciding how much certainty is worth."
+    ],
+    [
+      "Before a referral outside Pennsylvania",
+      "Ask the receiving office if the clinician accepts Medicare assignment for your appointment. Acceptance means the provider agrees to the amount Medicare approves as full payment. Check the rules where the service will occur, even when the referral came from your regular Pennsylvania doctor.",
+      "For an inpatient stay, both supplements cover the Part A deductible and hospital coinsurance. Neither replaces Original Medicare or buys outpatient prescription drug coverage. If you take medications at home, include the cost of a separate Part D plan in your budget."
+    ],
+    [
+      "Timing a change in coverage",
+      "Federal Medigap open enrollment runs for six months from the first month you are 65 or older with Part B. You can buy an available supplement in that period regardless of health. A later application could require medical underwriting. If you are losing coverage, ask which letters you can obtain under any guaranteed issue protection before selecting N."
+    ]
+  ],
+  "faqs": [
+    {
+      "q": "Does a physical therapy claim count as another $20 visit?",
+      "a": "Do not multiply every outpatient claim by $20. Only certain office visits qualify. Ask the insurer how it processes the service code your therapist bills."
+    },
+    {
+      "q": "Does the Philadelphia price apply in Pittsburgh?",
+      "a": "The quoted ZIP is in Philadelphia County. Get Allegheny County prices for the same effective date and applicant before using this example to estimate your own expenses."
+    }
+  ]
+}

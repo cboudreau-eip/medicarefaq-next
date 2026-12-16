@@ -1,0 +1,74 @@
+{
+  "slug": "california",
+  "heading": "Annual premium ranges across California",
+  "caption": "Age 65, individual, non-tobacco. Statewide annual ranges from the 2026 California insurance guide as reported by Candor Medicare on November 21, 2026. The endpoints can represent different ZIP codes.",
+  "references": [
+    [
+      "Candor Medicare on Blue Shield of California",
+      "https://www.candormedicare.com/california/medigap/blue-shield-of-california/"
+    ],
+    [
+      "Candor Medicare on Anthem Blue Cross",
+      "https://www.candormedicare.com/california/medigap/anthem-blue-cross"
+    ]
+  ],
+  "name": "California",
+  "abbr": "ca",
+  "area": "California",
+  "date": "November 21, 2026",
+  "rates": [
+    [
+      "Blue Shield of California",
+      "$2,028 to $2,472",
+      "$2,256 to $2,724"
+    ],
+    [
+      "Anthem Blue Cross",
+      "$2,494 to $3,013",
+      "$2,367 to $2,750"
+    ]
+  ],
+  "title": "Medicare Supplement Plan N in California",
+  "description": "Use California’s birthday rule to compare Plan N policies, check whether a switch from G qualifies and weigh annual premiums against potential copays.",
+  "source": [
+    "California Insurance Code section 10192.11",
+    "https://california.public.law/codes/insurance_code_section_10192.11"
+  ],
+  "sections": [
+    [
+      "What can you change on your birthday?",
+      "If you already have Medigap in California, your birthday can be a useful time to compare insurers. The state provides an annual window of at least 60 days starting on your birthday to buy a supplement with benefits equal to or less than your existing coverage. For a qualifying switch, the insurer cannot reject you or charge more because of your health.",
+      "A straightforward use of that protection is to replace standard Plan N with another company’s standard N. If you have G and are considering N to cut your bill, check what you would give up and what it might cost to get those benefits back."
+    ],
+    [
+      "Why compare two letters even if you want N?",
+      "Look at the Anthem figures. Its range for standard Plan G starts below the low end for N. Blue Shield of California shows the opposite ordering. These statewide numbers tell you which questions to ask. Subtracting two minimums will not tell you what you could save in San Diego or Sacramento.",
+      "Request four quotes using one address and one start date. Get N and G from each carrier. Make sure the proposal for G is the standard version. The high-deductible option has a different threshold for benefits and would change the calculation."
+    ],
+    [
+      "What a move from G to N could cost",
+      "Suppose your own quotes show a $17 monthly reduction if you accept N. After a year you have $204 to cover costs that standard G would have absorbed. At eight office appointments subject to the full $20 copay, you would have $44 left. An emergency room trip with a $50 copay could take you $6 beyond your savings.",
+      "Only some office visits carry that copay, and $50 is the ceiling for an emergency visit without admission as an inpatient. The other difference is Part B excess charges. N does not cover them. Before a planned service, check whether your physician accepts Medicare assignment to avoid a charge above the approved amount.",
+      "You pay the same Medicare Part B deductible under both choices, $283 during 2026 and $292 during 2027. Both supplements cover Part A hospital coinsurance and the deductible for a covered inpatient stay."
+    ],
+    [
+      "Can you go back to G next year?",
+      "Moving from standard N to standard G adds coverage. California’s birthday protection for equal or lesser benefits does not guarantee that upgrade. You might need to answer medical questions unless another enrollment right applies. Think about future visits as well as the appointments already on your calendar.",
+      "Before applying, send the prospective company the exact name of your current policy. Request a written determination of eligibility under the birthday rule, especially if either contract has added benefits. Keep the acceptance letter and verify the replacement date before ending the first policy."
+    ],
+    [
+      "Buying a first supplement in California",
+      "A birthday by itself does not give someone without Medigap this annual replacement right. For a first purchase, the six-month federal protection starts once you are at least 65 and have Medicare Part B. If you have Medicare Advantage, establish when you can return to Original Medicare before trying to coordinate a supplement and separate drug plan."
+    ]
+  ],
+  "faqs": [
+    {
+      "q": "Can I keep my doctor if I change from one regular Plan N to another?",
+      "a": "A doctor who sees you through Original Medicare generally does not need to join a new supplement network. Check for Medicare SELECT provisions and tell the billing office which insurer will pay second."
+    },
+    {
+      "q": "Will a household discount transfer automatically?",
+      "a": "Ask the new company to check its own eligibility rules. Request a second price without the discount to see the cost if you later stop qualifying."
+    }
+  ]
+}

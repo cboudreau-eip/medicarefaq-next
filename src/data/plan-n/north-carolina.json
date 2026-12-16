@@ -1,0 +1,67 @@
+{
+  "slug": "north-carolina",
+  "name": "North Carolina",
+  "abbr": "nc",
+  "area": "Mecklenburg County, ZIP 28078",
+  "date": "September 10, 2026",
+  "rates": [
+    [
+      "Bankers Fidelity (Atlantic Capital Life)",
+      "$88.67",
+      "$114.97"
+    ],
+    [
+      "HealthSpring Insurance (HCSC)",
+      "$109.13",
+      "$149.50"
+    ],
+    [
+      "AARP / UnitedHealthcare",
+      "$124.72",
+      "$132.20"
+    ]
+  ],
+  "title": "Medicare Supplement Plan N in North Carolina",
+  "description": "Check North Carolina’s Medigap options before age 65, then compare Plan N and G premiums near Charlotte and see how the cost changes with your care.",
+  "source": [
+    "North Carolina Department of Insurance and SHIIP",
+    "https://www.ncdoi.gov/consumers/medicare-and-seniors-health-insurance-information-program-shiip/medicare-supplement-medigap-plans"
+  ],
+  "sections": [
+    [
+      "Can you get Plan N before 65 in North Carolina?",
+      "If you have Medicare because of a disability, start with the list of policies a company must make available. North Carolina’s Department of Insurance identifies Medigap A, D and G for qualifying beneficiaries under 65. Plan N is missing from that list. Ask about voluntary offers before building a budget around an advertised N price.",
+      "The state’s Seniors’ Health Insurance Information Program, or SHIIP, can help you check your options. Have the effective dates for both Medicare parts handy. Ask for pricing at your current age because disability premiums can differ substantially from the figures for a new 65-year-old."
+    ],
+    [
+      "When turning 65 gives you another choice",
+      "Picture someone in Huntersville who enrolled in Medicare at 59 and bought a supplement at that time. With Part B still active, reaching 65 brings a six-month federal Medigap window to consider other policies, including N. A health condition that developed in those six years cannot be used to deny an available policy during open enrollment.",
+      "If instead you delayed Part B past 65 while working, use the month Part B starts to count those six months. Mark your final month on the calendar. The fall Medicare election period does not reopen that window every year.",
+      "After the window closes, a company might review your medical history or decline an application. Get written confirmation of new coverage and its start date before ending your old policy."
+    ],
+    [
+      "A Charlotte area example with regular follow-ups",
+      "Imagine quarterly specialist appointments plus two visits to your family doctor. If all six qualify for the full Plan N office copay of $20, set aside $120. Under AARP / UnitedHealthcare’s sample prices you would save $89.76 a year on premiums by picking N. Those appointments would make standard Plan G $30.24 less expensive overall.",
+      "With Bankers Fidelity, the premium savings reach $315.60. Subtracting $120 leaves $195.60. If you needed emergency care without an inpatient admission, a single additional copay could reduce that by as much as $50. The figures assume no extra billing beyond the Medicare-approved amount."
+    ],
+    [
+      "Which costs follow you into retirement?",
+      "The Part B deductible comes out of your pocket with either policy. Allow $283 for the 2026 calendar year or $292 for 2027. N generally handles the remaining Part B coinsurance apart from its visit copays. It does not pay Part B excess charges. A doctor who accepts assignment agrees to take the approved amount, which removes that exposure for the service.",
+      "G pays eligible excess charges and eliminates those two copays. Both options cover the inpatient deductible under Part A and the coinsurance for Medicare-covered skilled nursing facility care. Neither is designed to pay for long-term custodial care."
+    ],
+    [
+      "What to ask SHIIP to compare",
+      "Bring your current renewal letter, not just a premium you remember from last year. Ask the counselor to help you compare the insurer’s pricing method, any change in household discounts and the monthly premium once a first-year discount ends. Get the final terms directly from the company."
+    ]
+  ],
+  "faqs": [
+    {
+      "q": "Is Medigap D the drug benefit available in North Carolina?",
+      "a": "Medigap D is a supplement letter. Medicare Part D is the separate prescription benefit. Buying a new Medigap policy does not enroll you in a drug plan."
+    },
+    {
+      "q": "Can I choose a different Plan N company than my spouse?",
+      "a": "Yes. Each applicant has a separate policy and enrollment timeline. Confirm whether separate insurers would affect either person’s household savings."
+    }
+  ]
+}

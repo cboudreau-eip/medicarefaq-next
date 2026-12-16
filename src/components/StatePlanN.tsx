@@ -7,6 +7,7 @@ type Guide = {
   slug: string; name: string; abbr: string; area: string; date: string;
   title: string; description: string; source: string[]; sections: string[][];
   rates: string[][]; faqs: {q: string; a: string}[];
+  heading?: string; caption?: string; references?: string[][]; related?: string[][];
 };
 const site = "https://www.medicarefaq.com";
 const plans = "/medicare-supplement-plans/";
@@ -36,6 +37,7 @@ export default function StatePlanN({data}: {data: Guide}) {
   ];
   const resources = [
     data.source,
+    ...(data.related ?? []),
     ...(slug === "georgia" ? [["Georgia insurance filings","https://oci.georgia.gov/regulatory-filings/insurance-product-filings"]] : []),
     ["Medicare benefit chart","https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"],
     ["When to buy Medigap","https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy"],
@@ -66,18 +68,20 @@ export default function StatePlanN({data}: {data: Guide}) {
           {paragraphs.map(p=><p className="mt-4 text-lg leading-8" key={p}>{p}</p>)}
           {i===0 && <>
             <ArticleGuideCta path={path}/>
-            <h2 className={h2+" mt-10"}>Monthly Medigap premiums in {data.area}</h2>
+            <h2 className={h2+" mt-10"}>{data.heading ?? "Monthly Medigap premiums in " + data.area}</h2>
             <table className="w-full text-sm md:text-base text-left">
-              <caption className="text-left pb-4">Selected rates as of {data.date} for one 65-year-old woman who does not use tobacco. Each insurer’s lowest reported rate class is shown without a household discount.</caption>
+              <caption className="text-left pb-4">{data.caption ?? ("Selected rates as of "+data.date+" for one 65-year-old woman who does not use tobacco. Each insurer’s lowest reported rate class is shown without a household discount.")}</caption>
               <thead className="bg-blue-900 text-white"><tr>
-                {["Insurer","Plan N","Plan G"].map(v=><th scope="col" className="p-2 md:p-4 whitespace-nowrap" key={v}>{v}</th>)}
+                {[slug==="illinois"?"ZIP prefix":"Insurer","Plan N","Plan G"].map(v=><th scope="col" className="p-2 md:p-4 whitespace-nowrap" key={v}>{v}</th>)}
               </tr></thead>
               <tbody>{rates.map(([carrier,n,g])=><tr key={carrier} className="border-b even:bg-slate-50">
                 <th scope="row" className="p-2 md:p-4 font-medium">{carrier}</th>
                 <td className="p-2 md:p-4 font-bold text-teal-800">{n}</td><td className="p-2 md:p-4">{g}</td>
               </tr>)}</tbody>
             </table>
-            <p className="text-sm mt-4">Source: <a className={link} href={"https://medicareyourself.com/medicare-supplement/"+slug+"/plan-g-vs-plan-n"}>MedicareYourself’s {name} comparison</a> using CSG Actuarial data. These 2026 examples do not guarantee a price or availability. Request a current quote for your ZIP code and start date, especially for 2027 coverage.</p>
+            <p className="text-sm mt-4">Source: {data.references ? data.references.map(([label,url],i)=>
+              <span key={url}>{i>0?" and ":""}<a className={link} href={url}>{label}</a></span>
+            ) : <><a className={link} href={"https://medicareyourself.com/medicare-supplement/"+slug+"/plan-g-vs-plan-n"}>MedicareYourself’s {name} comparison</a> using CSG Actuarial data</>}. These 2026 examples do not guarantee a price or availability. Request a current quote for your ZIP code and start date, especially for 2027 coverage.</p>
           </>}
           {i===1 && <PlanNQuote {...quote} position="mid"/>}
           {i===sections.length-1 && <PlanNQuote {...quote} position="enroll"/>}
