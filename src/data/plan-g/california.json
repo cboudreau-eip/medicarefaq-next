@@ -1,0 +1,89 @@
+{
+  "slug": "california",
+  "heading": "Annual premium ranges across California",
+  "caption": "Age 65, individual, non-tobacco. Statewide annual ranges from the 2026 California insurance guide as reported by Candor Medicare on November 21, 2026. The endpoints can represent different ZIP codes.",
+  "references": [
+    [
+      "Candor Medicare on Blue Shield of California",
+      "https://www.candormedicare.com/california/medigap/blue-shield-of-california/"
+    ],
+    [
+      "Candor Medicare on Anthem Blue Cross",
+      "https://www.candormedicare.com/california/medigap/anthem-blue-cross"
+    ]
+  ],
+  "name": "California",
+  "abbr": "ca",
+  "area": "California",
+  "date": "November 21, 2026",
+  "rates": [
+    [
+      "Blue Shield of California",
+      "$2,028 to $2,472",
+      "$2,256 to $2,724"
+    ],
+    [
+      "Anthem Blue Cross",
+      "$2,494 to $3,013",
+      "$2,367 to $2,750"
+    ]
+  ],
+  "title": "Medicare Supplement Plan G in California",
+  "description": "Use California’s birthday notice to shop for a new Plan G insurer, compare annual rates and check the difference between standard and high-deductible coverage.",
+  "source": [
+    "California Insurance Code section 10192.11",
+    "https://california.public.law/codes/insurance_code_section_10192.11"
+  ],
+  "sections": [
+    [
+      "A California Plan G renewal checklist",
+      "Look for a notice from your Medigap company in the month or two before your birthday. California requires an explanation of your annual switching rights 30 to 60 days before the window opens. That gives you time to request prices while you still have your current renewal letter in hand.",
+      "Write down your insurer’s full name, your policy version and the monthly amount you will pay after the renewal. If the new bill seems high, the first comparison to make is the same standard G coverage from another company. You may be able to reduce your premium without taking on additional bills for medical care."
+    ],
+    [
+      "Convert the annual figures to a monthly budget",
+      "The Blue Shield of California range for G translates to $188 through $227 a month when divided by twelve. Across the Anthem Blue Cross examples, the equivalent runs from about $197.25 to $229.17. Actual billing frequency and fees can affect what appears on your statement.",
+      "A statewide range cannot tell you which carrier offers the better price on your block. The two insurers may use different geographic boundaries. Request quotes for the same ZIP code, age, household and proposed policy date. Compare both the amount due at enrollment and the price after any introductory savings end."
+    ],
+    [
+      "What your birthday lets you do",
+      "California Insurance Code section 10192.11 gives existing supplement holders at least 60 days starting on their birthday to buy equal or lesser benefits without health-based rejection or pricing. Replacing an ordinary G with another ordinary G is a practical use of that right. You can compare competing companies.",
+      "For example, if your birthday is in August and your premium changes in January, use the August window to ask about switching. Waiting for the January bill could put you outside the protected period. Confirm the last application date and when replacement benefits can start.",
+      "A first-time buyer without a supplement should check the federal enrollment period instead. It lasts six months beginning in the first month you are 65 or older and enrolled in Part B. Without an applicable right, a company may review your health before approving an application."
+    ],
+    [
+      "Should you take a smaller premium in exchange for copays?",
+      "With standard G, you pay the yearly Part B deductible, $283 for 2026 and $292 for 2027. G handles the usual Part B coinsurance after that and covers permitted excess charges. It also pays the deductible when Medicare covers a Part A inpatient admission.",
+      "Switching to Plan N gives up excess charge protection and can add office copays of up to $20 on qualifying visits. Emergency care without inpatient admission can cost up to $50. For someone saving only $10 a month, six office copays at the maximum would use the entire $120 annual reduction.",
+      "Returning from N to standard G adds benefits. The birthday rule alone does not guarantee you can reverse that decision. Get the insurer’s assessment in writing before agreeing to a change."
+    ],
+    [
+      "When both proposals say G",
+      "Check for a high-deductible label. Where available, this version makes you responsible for qualifying Medicare costs until you reach $2,950 during 2026 or $3,050 during 2027. Ask how the replacement rules apply to your particular contracts before moving between versions. Budget for a costly January as well as an inexpensive year."
+    ]
+  ],
+  "faqs": [
+    {
+      "q": "Can I keep my current supplement while reviewing the replacement?",
+      "a": "Medicare describes a 30-day review period after you receive the new policy. Allow for both premiums during that overlap and follow the cancellation instructions for the policy you decide to leave."
+    },
+    {
+      "q": "Does the birthday rule change my prescription plan?",
+      "a": "Changing your Medigap carrier does not switch your Part D enrollment. Review your drug plan’s pharmacy list and costs separately."
+    }
+  ],
+  "related": [
+    [
+      "National Plan N guide",
+      "/medicare-supplement-plans/plan-n/"
+    ],
+    [
+      "Medicare costs by year",
+      "https://www.medicare.gov/basics/costs/medicare-costs"
+    ],
+    [
+      "Switching supplement policies",
+      "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies"
+    ]
+  ]
+}

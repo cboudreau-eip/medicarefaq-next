@@ -1,0 +1,85 @@
+{
+  "slug": "north-carolina",
+  "name": "North Carolina",
+  "abbr": "nc",
+  "area": "Mecklenburg County, ZIP 28078",
+  "date": "September 10, 2026",
+  "rates": [
+    [
+      "Bankers Fidelity (Atlantic Capital Life)",
+      "$88.67",
+      "$114.97"
+    ],
+    [
+      "AARP / UnitedHealthcare",
+      "$124.72",
+      "$132.20"
+    ],
+    [
+      "HealthSpring Insurance (HCSC)",
+      "$109.13",
+      "$149.50"
+    ]
+  ],
+  "title": "Medicare Supplement Plan G in North Carolina",
+  "description": "Check North Carolina’s Plan G deadlines for Medicare disability coverage, including retroactive Part B decisions, and compare Charlotte area premiums at 65.",
+  "source": [
+    "North Carolina Department of Insurance and SHIIP",
+    "https://www.ncdoi.gov/consumers/medicare-and-seniors-health-insurance-information-program-shiip/medicare-supplement-medigap-plans"
+  ],
+  "sections": [
+    [
+      "Which date starts your North Carolina application window?",
+      "If Social Security approved your disability claim months after the date printed on your Medicare card, keep the approval letter. In North Carolina, the month you received that notice can determine whether you still have time to buy a supplement without medical screening.",
+      "The state has specific protections for people who qualify for Medicare before age 65 because of disability. The rules depend on when you first qualified and whether you are starting Part B or leaving a managed care plan. Start by checking the deadline that fits your situation. The premiums below illustrate a separate question, what a first-time buyer at 65 might pay."
+    ],
+    [
+      "Buying G with Medicare disability benefits",
+      "For people first eligible for Medicare on or after January 1, 2020, North Carolina law requires insurers to make Medigap A available during the protected disability enrollment period. It also addresses D or G when the insurer markets those policies to the corresponding age-eligible group. Ask which companies offer standard G under that provision. Earlier Medicare eligibility falls under a different list of letters.",
+      "Ordinarily you have six months beginning with the month you first enroll in Part B. If Social Security made a retroactive determination and enrolled you in Part B retroactively, the state counts from the month you receive the decision. For example, a notice received in April makes April through September the six months to mark, even if Part B dates back to January.",
+      "A second protection applies if you qualified because of disability before 65 and your managed care coverage ends by cancellation, nonrenewal or disenrollment. State law provides 63 days after termination or disenrollment to purchase A, D or G. Verify your right to leave the managed care plan separately before making that change."
+    ],
+    [
+      "What to ask about a disability premium",
+      "North Carolina permits a separate rate for disability coverage. During a protected application period, an insurer cannot single you out for a higher price because of your claims history or medical condition. Request a written premium for your category instead of relying on an age-65 advertisement.",
+      "When you reach 65 with Part B already in place, you get a new six-month federal Medigap opportunity. Ask the Seniors’ Health Insurance Information Program, known as SHIIP, to help you check rates again. If you apply outside protected periods, medical underwriting may limit your choices."
+    ],
+    [
+      "Comparing Mecklenburg County offers at age 65",
+      "The AARP / UnitedHealthcare example for G is $17.23 above Bankers Fidelity’s each month. That works out to $206.76 annually. Both standard G policies pay the same basic benefits, including the Part A deductible on covered hospital stays and eligible Part B excess charges.",
+      "Within the AARP / UnitedHealthcare row, G adds just $7.48 monthly over Plan N. At $89.76 for a year, that difference is less than five maximum $20 office copays under N. Only certain appointments carry a copay. N may also charge up to $50 for emergency care without inpatient admission. Standard G avoids both charges."
+    ],
+    [
+      "What remains yours to pay",
+      "For ordinary G, the Part B deductible remains your responsibility each year. It is $283 in 2026 and $292 in 2027. A quote marked high deductible introduces a much larger threshold for qualifying costs, $2,950 in 2026 or $3,050 in 2027. Check the exact version before budgeting for outpatient treatment."
+    ]
+  ],
+  "faqs": [
+    {
+      "q": "Can my caregiver help with the SHIIP appointment?",
+      "a": "Bring the caregiver, your Medicare card, any decision letters and a list of questions. Ask the counselor what permission is needed to discuss your individual records."
+    },
+    {
+      "q": "Does buying G also arrange drug coverage?",
+      "a": "You will need to make a separate decision about outpatient prescriptions. If you are leaving a plan that included drugs, coordinate the start of Part D with your return to Original Medicare."
+    }
+  ],
+  "related": [
+    [
+      "North Carolina disability enrollment law",
+      "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_58/GS_58-54-45.html"
+    ],
+    [
+      "National Plan N guide",
+      "/medicare-supplement-plans/plan-n/"
+    ],
+    [
+      "Medicare costs by year",
+      "https://www.medicare.gov/basics/costs/medicare-costs"
+    ],
+    [
+      "Switching supplement policies",
+      "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies"
+    ]
+  ]
+}

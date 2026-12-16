@@ -1,0 +1,142 @@
+[
+  {
+    "slug": "california",
+    "vw": 1440,
+    "sw": 1440,
+    "table": 1212,
+    "footer": true,
+    "logo": true,
+    "statuses": []
+  },
+  {
+    "slug": "california",
+    "vw": 390,
+    "sw": 390,
+    "table": 370,
+    "footer": true,
+    "logo": true,
+    "statuses": []
+  },
+  {
+    "slug": "illinois",
+    "vw": 1440,
+    "sw": 1440,
+    "table": 1212,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "illinois",
+    "vw": 390,
+    "sw": 390,
+    "table": 370,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "new-york",
+    "vw": 1440,
+    "sw": 1440,
+    "table": 1212,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "new-york",
+    "vw": 390,
+    "sw": 390,
+    "table": 370,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "north-carolina",
+    "vw": 1440,
+    "sw": 1440,
+    "table": 1212,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401,
+      401,
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "north-carolina",
+    "vw": 390,
+    "sw": 390,
+    "table": 370,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401,
+      401,
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "pennsylvania",
+    "vw": 1440,
+    "sw": 1440,
+    "table": 1212,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401,
+      401,
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "pennsylvania",
+    "vw": 390,
+    "sw": 390,
+    "table": 370,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401,
+      401,
+      401,
+      401,
+      401
+    ]
+  }
+]

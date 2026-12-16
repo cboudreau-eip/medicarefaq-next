@@ -1,11 +1,11 @@
 const fs=require('node:fs'),assert=require('node:assert/strict'),parse=require('next/dist/compiled/node-html-parser').parse;
 const batch=process.argv[4]||'1';
-const isG=batch==='g1';
-assert(['1','2','g1'].includes(batch));
-const check=require('./check-state-prose.cjs'),dir=isG?'docs/plan-g-1/':'docs/plan-n-'+batch+'/',mode=process.argv[2],live='https://www.medicarefaq.com',base=process.argv[3]||live;
+const isG=batch.startsWith('g');
+assert(['1','2','g1','g2'].includes(batch));
+const check=require('./check-state-prose.cjs'),dir=isG?'docs/plan-g-'+batch.slice(1)+'/':'docs/plan-n-'+batch+'/',mode=process.argv[2],live='https://www.medicarefaq.com',base=process.argv[3]||live;
 const save=(n,v)=>fs.writeFileSync(dir+n+'.json',JSON.stringify(v,null,2)+'\n');
 fs.mkdirSync(dir,{recursive:true});
-const targets=(batch==='2'?["pennsylvania","north-carolina","new-york","california","illinois"]:['michigan','texas','ohio','florida','georgia']).map(s=>s+(isG?'-plan-g':'-plan-n'));
+const targets=(batch.endsWith('2')?["pennsylvania","north-carolina","new-york","california","illinois"]:['michigan','texas','ohio','florida','georgia']).map(s=>s+(isG?'-plan-g':'-plan-n'));
 const routes=fs.readdirSync('src/app/medicare-supplement-plans').flatMap(slug=>['plan-g','plan-n'].map(letter=>({slug,key:slug+'-'+letter,path:'/medicare-supplement-plans/'+slug+'/'+letter+'/'}))).filter(r=>fs.existsSync('src/app'+r.path+'page.tsx'));
 const manifest=routes.filter(x=>targets.includes(x.key));assert.equal(manifest.length,5);
 async function get(url){const r=await fetch(url,{signal:AbortSignal.timeout(180000)});assert.equal(r.status,200,url);assert.equal(r.url,url);return r.text()}
@@ -34,7 +34,7 @@ async function run(){
  for(let a of body.querySelectorAll('a[href]')){let u=a.getAttribute('href');if(u.startsWith('/')||u.startsWith('https://'))links.add(u.startsWith('/')?live+u:u)}
  if(isG){
    const rows=article.querySelectorAll('table tr').map(row=>row.querySelectorAll('th,td').map(c=>clean(c.text)));
-   tests.columns=JSON.stringify(rows)===JSON.stringify([['Insurer','Plan G','Plan N'],...d.rates.map(([c,n,g])=>[c,g,n])]);
+   tests.columns=JSON.stringify(rows)===JSON.stringify([[r.slug==='illinois'?'ZIP prefix':'Insurer','Plan G','Plan N'],...d.rates.map(([c,n,g])=>[c,g,n])]);
    tests.letter=article.querySelector('nav').text.trim().endsWith('Plan G')&&!!article.querySelector('a[href="/medicare-supplement-plans/'+r.slug+'/plan-n/"]');
    tests.thresholds=['$2,950','$3,050'].every(v=>article.text.includes(v));
    tests.buttons=['hero','mid','enroll','bottom'].every(pos=>article.querySelector('#'+d.abbr+'-plan-g-'+pos+'-compare')?.text.includes('Plan G'));

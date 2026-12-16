@@ -1,0 +1,90 @@
+{
+  "slug": "new-york",
+  "heading": "Monthly premiums in the Albany region",
+  "caption": "Community-rated examples effective December 1, 2026. New York lists ZIP prefixes 120 through 123 and 128 through 129 in this region. An insurer may serve only part of it.",
+  "references": [
+    [
+      "New York DFS tables, pages 7 and 10",
+      "https://www.dfs.ny.gov/consumers/health-insurance/supplement-plans-rates/comparisons-12-2026"
+    ]
+  ],
+  "name": "New York",
+  "abbr": "ny",
+  "area": "Albany",
+  "date": "December 1, 2026",
+  "rates": [
+    [
+      "Globe Life Insurance",
+      "$375.00",
+      "$384.00"
+    ],
+    [
+      "Humana",
+      "$426.20",
+      "$601.17"
+    ],
+    [
+      "Bankers Conseco",
+      "$415.40",
+      "$666.60"
+    ]
+  ],
+  "title": "Medicare Supplement Plan G in New York",
+  "description": "Compare New York’s regional Plan G premiums, calculate the cost of changing carriers and check how prior coverage affects a waiting period for treatment.",
+  "source": [
+    "New York Department of Financial Services enrollment guidance",
+    "https://www.dfs.ny.gov/consumers/health_insurance/information_for_medicare_beneficiaries"
+  ],
+  "sections": [
+    [
+      "Changing Plan G while you are in treatment",
+      "A New Yorker with a procedure scheduled for March can shop for a Medicare supplement in February. Insurers writing Medigap in New York must take applications year-round, even from someone who is already receiving care. Before changing policies, find out when the new company will pay its share of that particular procedure.",
+      "Ask for two answers in writing. When does the contract begin? Will there be any waiting period for the condition being treated? The answers depend in part on your coverage history. Collect your old insurance cards and evidence of start and end dates while comparing premiums."
+    ],
+    [
+      "What the Albany column tells you",
+      "The New York Department of Financial Services publishes separate monthly tables for each letter. For an Albany address beginning with 122, use the Albany column. A New York City resident with a 100 prefix would instead use the NYC Proper column. Check the date at the top of each table before comparing two companies.",
+      "In December’s Albany examples, Humana lists G at $601.17 and Globe Life at $384. The difference is $217.17 per month for the same standard benefits. That would add up to $2,606.04 if the gap held for twelve months. Verify both offers at your exact address and check for January rate changes before counting on that amount.",
+      "The state uses community rates. A carrier cannot charge you more because you have been filing claims or have a chronic diagnosis. Two insurers serving the same region can still have very different prices."
+    ],
+    [
+      "How prior insurance can shorten a waiting period",
+      "New York permits a wait of up to six months for a preexisting condition. Under state rules, an insurer must credit eligible days of prior insurance when there has been no break longer than 63 calendar days. Employer group insurance, Medicare Advantage and an earlier supplement can qualify. Special timing requirements apply to credit for Medicare itself.",
+      "Send the insurer a timeline with proof of coverage and ask it to calculate any remaining wait. Keep a copy of the answer with your appointment paperwork. Your underlying Medicare benefits and the supplement’s responsibility for a claim are separate decisions.",
+      "These enrollment protections also extend to beneficiaries with Medicare due to disability or end-stage renal disease. If you are still in Medicare Advantage, first identify a valid election period to return to Original Medicare. New York’s Medigap rules do not set that date."
+    ],
+    [
+      "Which bills would standard G remove?",
+      "For covered outpatient care, you remain responsible for the annual Part B deductible of $283 in 2026 or $292 in 2027. Standard G pays the applicable coinsurance afterward and covers lawful Part B excess charges. It also covers the Part A hospital deductible for a covered admission. Retail prescriptions typically require separate drug coverage.",
+      "At Globe Life’s sample prices, choosing G over Plan N costs $108 for a full year. N can leave you with up to $20 on some office visits and up to $50 for an emergency room visit without inpatient admission. Four maximum office copays and one such emergency copay total $130, exceeding that premium difference by $22."
+    ],
+    [
+      "How to spot a different policy in the tables",
+      "New York lists high-deductible G separately as G+. For that version, the policy waits until you incur $2,950 in qualifying expenses in 2026 or $3,050 in 2027. Use the ordinary G column if your priority is limiting what you need to pay when treatment begins."
+    ]
+  ],
+  "faqs": [
+    {
+      "q": "Can my insurer decline me because I am having surgery soon?",
+      "a": "New York prohibits denial based on health or current treatment. Verify the effective date and any remaining preexisting condition wait before relinquishing your old contract."
+    },
+    {
+      "q": "Does moving from Albany to Buffalo require a new supplement?",
+      "a": "Contact your current insurer with the new ZIP code first. Ask whether your premium changes and request a written figure to compare with Buffalo regional prices."
+    }
+  ],
+  "related": [
+    [
+      "National Plan N guide",
+      "/medicare-supplement-plans/plan-n/"
+    ],
+    [
+      "Medicare costs by year",
+      "https://www.medicare.gov/basics/costs/medicare-costs"
+    ],
+    [
+      "Switching supplement policies",
+      "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies"
+    ]
+  ]
+}

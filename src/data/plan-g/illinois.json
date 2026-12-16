@@ -1,0 +1,109 @@
+{
+  "slug": "illinois",
+  "heading": "WPS annual rates by Illinois ZIP code",
+  "caption": "The two ends of each range show the lower and higher amounts on the male and female schedules at age 65. Annual premiums effective January 1, 2026, before discounts.",
+  "references": [
+    [
+      "WPS Illinois outline, pages 3 and 4",
+      "https://secure.wpsic.com/sales-materials/files/31042_2026-mms-ooc-il.pdf"
+    ]
+  ],
+  "related": [
+    [
+      "BCBSIL policy options",
+      "https://www.bcbsil.com/medicare/shop-plans/medicare-supplement/guaranteed-issue-plans"
+    ],
+    [
+      "Illinois SHIP",
+      "https://ilaging.illinois.gov/ship.html"
+    ],
+    [
+      "Medicare under 65 in Illinois",
+      "/medicare-by-state/illinois/medicare-under-65/"
+    ],
+    [
+      "Illinois prescription drug plans",
+      "/medicare-part-d/illinois/"
+    ],
+    [
+      "Illinois birthday rule",
+      "/blog/illinois-birthday-rule/"
+    ],
+    [
+      "Illinois Medicare Advantage",
+      "/medicare-part-c/medicare-advantage-plans/illinois/"
+    ],
+    [
+      "National Plan N guide",
+      "/medicare-supplement-plans/plan-n/"
+    ],
+    [
+      "Medicare costs by year",
+      "https://www.medicare.gov/basics/costs/medicare-costs"
+    ],
+    [
+      "Switching supplement policies",
+      "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies"
+    ]
+  ],
+  "name": "Illinois",
+  "abbr": "il",
+  "area": "Illinois",
+  "date": "January 1, 2026",
+  "rates": [
+    [
+      "600 to 608",
+      "$2,195.28 to $2,414.76",
+      "$2,537.52 to $2,790.84"
+    ],
+    [
+      "Other Illinois ZIPs",
+      "$1,960.20 to $2,156.04",
+      "$2,265.36 to $2,492.04"
+    ]
+  ],
+  "title": "Medicare Supplement Plan G in Illinois",
+  "description": "Compare Illinois standard Plan G, Medicare SELECT and high-deductible options, check WPS annual premiums and understand the state’s 45-day birthday window.",
+  "source": [
+    "Illinois Insurance Code, section 363",
+    "https://www.ilga.gov/Documents/legislation/ilcs/documents/021500050K363.htm"
+  ],
+  "sections": [
+    [
+      "Which Illinois Plan G quote fits your hospital choice?",
+      "Before asking how much you could save on a supplement, write down the hospital you would use for a scheduled operation. If one of your Illinois Plan G offers includes Medicare SELECT, the facility you pick could affect how much the policy pays. Ask the insurer to check that exact hospital campus.",
+      "A second reason for a lower premium is a high deductible. It changes when the insurer begins paying your covered costs. Separate these two features when you compare offers. A standard policy without either feature gives you a useful starting price."
+    ],
+    [
+      "How to compare WPS and Blue Cross and Blue Shield of Illinois",
+      "The WPS outline lists annual premiums. On the lower of its two age-65 schedules, standard G for ZIP codes starting with 600 through 608 works out to $211.46 a month. The corresponding figure for the rest of Illinois is $188.78. These are monthly equivalents before discounts. Ask for the actual payment schedule for your address.",
+      "Blue Cross and Blue Shield of Illinois describes a reduced-premium Medicare SELECT option in eligible ZIP codes. Ask for standard G and the SELECT version side by side. Check how a planned admission outside the hospital network would be handled and which exceptions apply. Get those terms before making a comparison with WPS.",
+      "If the proposal includes extra benefits, list their separate cost and whether you expect to use them. A richer package may still have the same basic Medicare cost sharing as another insurer’s standard G."
+    ],
+    [
+      "What happens if you need surgery?",
+      "For inpatient surgery covered under Part A, regular Plan G pays the hospital deductible. That deductible is $1,736 per benefit period in 2026 and $1,776 in 2027. Outpatient surgery usually falls under Part B, where you pay any remaining portion of the $283 annual deductible for 2026 or $292 for 2027. G handles the usual coinsurance and allowed Part B excess charges.",
+      "With high-deductible G, you could first owe $2,950 in qualifying expenses in 2026 or $3,050 in 2027. Imagine an offer that saves you $90 a month. At $1,080 for a full year, those savings would fall $656 short of a single 2026 inpatient deductible if you had paid nothing toward the threshold and had no other claims."
+    ],
+    [
+      "Does the Illinois birthday rule let you change companies?",
+      "For an Illinois supplement holder ages 65 through 75, the annual opportunity begins on the birthday and runs for 45 days. Section 363 of the Illinois Insurance Code limits the protected purchase to the current insurer or an affiliate authorized in Illinois. The replacement must provide equal or lesser benefits.",
+      "If you already own G, ask for the names of eligible affiliates and their standard G prices. A lower quote from an unrelated company may require medical underwriting. If you currently own Plan N, the birthday provision alone does not guarantee an upgrade to G.",
+      "For someone starting Part B at 65 or later, the first six months with that coverage offer broader federal buying rights. Illinois SHIP can help you identify which enrollment period applies before you change policies."
+    ],
+    [
+      "What would you give up by choosing N?",
+      "Plan N leaves excess charges unpaid and can cost up to $20 for some office appointments or up to $50 for an emergency visit without inpatient admission. Standard G avoids those two copays. If you consider reducing benefits, ask how you could qualify for G again in the future."
+    ]
+  ],
+  "faqs": [
+    {
+      "q": "Is the annual premium in the WPS table a household price?",
+      "a": "It covers one applicant. A married couple should obtain two individual offers and verify whether a household discount changes either amount."
+    },
+    {
+      "q": "Can I use G to cover a hospital copay from Medicare Advantage?",
+      "a": "No. A supplement works with Original Medicare. Confirm when you can change coverage and arrange any needed Part D benefits before leaving a Medicare Advantage plan."
+    }
+  ]
+}

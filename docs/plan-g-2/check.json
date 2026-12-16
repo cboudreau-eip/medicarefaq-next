@@ -1,0 +1,1446 @@
+{
+  "limitExclusive": 40,
+  "pass": true,
+  "rows": [
+    {
+      "from": "california-plan-g",
+      "to": "california-plan-n",
+      "matched": 0,
+      "total": 594,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "california-plan-n",
+      "to": "california-plan-g",
+      "matched": 0,
+      "total": 571,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "california-plan-g",
+      "to": "florida-plan-g",
+      "matched": 0,
+      "total": 594,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "florida-plan-g",
+      "to": "california-plan-g",
+      "matched": 0,
+      "total": 590,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "california-plan-g",
+      "to": "florida-plan-n",
+      "matched": 1,
+      "total": 594,
+      "percent": 0.16835016835016836,
+      "pass": true
+    },
+    {
+      "from": "florida-plan-n",
+      "to": "california-plan-g",
+      "matched": 1,
+      "total": 571,
+      "percent": 0.17513134851138354,
+      "pass": true
+    },
+    {
+      "from": "california-plan-g",
+      "to": "georgia-plan-g",
+      "matched": 6,
+      "total": 594,
+      "percent": 1.0101010101010102,
+      "pass": true
+    },
+    {
+      "from": "georgia-plan-g",
+      "to": "california-plan-g",
+      "matched": 6,
+      "total": 600,
+      "percent": 1,
+      "pass": true
+    },
+    {
+      "from": "california-plan-g",
+      "to": "georgia-plan-n",
+      "matched": 0,
+      "total": 594,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "georgia-plan-n",
+      "to": "california-plan-g",
+      "matched": 0,
+      "total": 592,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "california-plan-g",
+      "to": "illinois-plan-g",
+      "matched": 0,
+      "total": 594,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "illinois-plan-g",
+      "to": "california-plan-g",
+      "matched": 0,
+      "total": 601,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "california-plan-g",
+      "to": "illinois-plan-n",
+      "matched": 0,
+      "total": 594,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "illinois-plan-n",
+      "to": "california-plan-g",
+      "matched": 0,
+      "total": 585,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "california-plan-g",
+      "to": "michigan-plan-g",
+      "matched": 0,
+      "total": 594,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "michigan-plan-g",
+      "to": "california-plan-g",
+      "matched": 0,
+      "total": 571,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "california-plan-g",
+      "to": "michigan-plan-n",
+      "matched": 0,
+      "total": 594,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "michigan-plan-n",
+      "to": "california-plan-g",
+      "matched": 0,
+      "total": 582,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "california-plan-g",
+      "to": "minnesota-plan-n",
+      "matched": 0,
+      "total": 594,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "minnesota-plan-n",
+      "to": "california-plan-g",
+      "matched": 0,
+      "total": 487,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "california-plan-g",
+      "to": "new-york-plan-g",
+      "matched": 0,
+      "total": 594,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "new-york-plan-g",
+      "to": "california-plan-g",
+      "matched": 0,
+      "total": 607,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "california-plan-g",
+      "to": "new-york-plan-n",
+      "matched": 0,
+      "total": 594,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "new-york-plan-n",
+      "to": "california-plan-g",
+      "matched": 0,
+      "total": 563,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "california-plan-g",
+      "to": "north-carolina-plan-g",
+      "matched": 0,
+      "total": 594,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-plan-g",
+      "to": "california-plan-g",
+      "matched": 0,
+      "total": 598,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "california-plan-g",
+      "to": "north-carolina-plan-n",
+      "matched": 0,
+      "total": 594,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-plan-n",
+      "to": "california-plan-g",
+      "matched": 0,
+      "total": 545,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "california-plan-g",
+      "to": "ohio-plan-g",
+      "matched": 0,
+      "total": 594,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "ohio-plan-g",
+      "to": "california-plan-g",
+      "matched": 0,
+      "total": 566,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "california-plan-g",
+      "to": "ohio-plan-n",
+      "matched": 0,
+      "total": 594,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "ohio-plan-n",
+      "to": "california-plan-g",
+      "matched": 0,
+      "total": 573,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "california-plan-g",
+      "to": "pennsylvania-plan-g",
+      "matched": 0,
+      "total": 594,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-plan-g",
+      "to": "california-plan-g",
+      "matched": 0,
+      "total": 584,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "california-plan-g",
+      "to": "pennsylvania-plan-n",
+      "matched": 1,
+      "total": 594,
+      "percent": 0.16835016835016836,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-plan-n",
+      "to": "california-plan-g",
+      "matched": 1,
+      "total": 572,
+      "percent": 0.17482517482517482,
+      "pass": true
+    },
+    {
+      "from": "california-plan-g",
+      "to": "texas-plan-g",
+      "matched": 0,
+      "total": 594,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "texas-plan-g",
+      "to": "california-plan-g",
+      "matched": 0,
+      "total": 589,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "california-plan-g",
+      "to": "texas-plan-n",
+      "matched": 0,
+      "total": 594,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "texas-plan-n",
+      "to": "california-plan-g",
+      "matched": 0,
+      "total": 588,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "illinois-plan-g",
+      "to": "california-plan-n",
+      "matched": 0,
+      "total": 601,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "california-plan-n",
+      "to": "illinois-plan-g",
+      "matched": 0,
+      "total": 571,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "illinois-plan-g",
+      "to": "florida-plan-g",
+      "matched": 0,
+      "total": 601,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "florida-plan-g",
+      "to": "illinois-plan-g",
+      "matched": 0,
+      "total": 590,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "illinois-plan-g",
+      "to": "florida-plan-n",
+      "matched": 0,
+      "total": 601,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "florida-plan-n",
+      "to": "illinois-plan-g",
+      "matched": 0,
+      "total": 571,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "illinois-plan-g",
+      "to": "georgia-plan-g",
+      "matched": 0,
+      "total": 601,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "georgia-plan-g",
+      "to": "illinois-plan-g",
+      "matched": 0,
+      "total": 600,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "illinois-plan-g",
+      "to": "georgia-plan-n",
+      "matched": 0,
+      "total": 601,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "georgia-plan-n",
+      "to": "illinois-plan-g",
+      "matched": 0,
+      "total": 592,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "illinois-plan-g",
+      "to": "illinois-plan-n",
+      "matched": 0,
+      "total": 601,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "illinois-plan-n",
+      "to": "illinois-plan-g",
+      "matched": 0,
+      "total": 585,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "illinois-plan-g",
+      "to": "michigan-plan-g",
+      "matched": 0,
+      "total": 601,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "michigan-plan-g",
+      "to": "illinois-plan-g",
+      "matched": 0,
+      "total": 571,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "illinois-plan-g",
+      "to": "michigan-plan-n",
+      "matched": 0,
+      "total": 601,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "michigan-plan-n",
+      "to": "illinois-plan-g",
+      "matched": 0,
+      "total": 582,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "illinois-plan-g",
+      "to": "minnesota-plan-n",
+      "matched": 0,
+      "total": 601,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "minnesota-plan-n",
+      "to": "illinois-plan-g",
+      "matched": 0,
+      "total": 487,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "illinois-plan-g",
+      "to": "new-york-plan-g",
+      "matched": 3,
+      "total": 601,
+      "percent": 0.49916805324459235,
+      "pass": true
+    },
+    {
+      "from": "new-york-plan-g",
+      "to": "illinois-plan-g",
+      "matched": 3,
+      "total": 607,
+      "percent": 0.4942339373970346,
+      "pass": true
+    },
+    {
+      "from": "illinois-plan-g",
+      "to": "new-york-plan-n",
+      "matched": 0,
+      "total": 601,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "new-york-plan-n",
+      "to": "illinois-plan-g",
+      "matched": 0,
+      "total": 563,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "illinois-plan-g",
+      "to": "north-carolina-plan-g",
+      "matched": 0,
+      "total": 601,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-plan-g",
+      "to": "illinois-plan-g",
+      "matched": 0,
+      "total": 598,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "illinois-plan-g",
+      "to": "north-carolina-plan-n",
+      "matched": 0,
+      "total": 601,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-plan-n",
+      "to": "illinois-plan-g",
+      "matched": 0,
+      "total": 545,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "illinois-plan-g",
+      "to": "ohio-plan-g",
+      "matched": 0,
+      "total": 601,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "ohio-plan-g",
+      "to": "illinois-plan-g",
+      "matched": 0,
+      "total": 566,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "illinois-plan-g",
+      "to": "ohio-plan-n",
+      "matched": 0,
+      "total": 601,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "ohio-plan-n",
+      "to": "illinois-plan-g",
+      "matched": 0,
+      "total": 573,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "illinois-plan-g",
+      "to": "pennsylvania-plan-g",
+      "matched": 0,
+      "total": 601,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-plan-g",
+      "to": "illinois-plan-g",
+      "matched": 0,
+      "total": 584,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "illinois-plan-g",
+      "to": "pennsylvania-plan-n",
+      "matched": 0,
+      "total": 601,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-plan-n",
+      "to": "illinois-plan-g",
+      "matched": 0,
+      "total": 572,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "illinois-plan-g",
+      "to": "texas-plan-g",
+      "matched": 0,
+      "total": 601,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "texas-plan-g",
+      "to": "illinois-plan-g",
+      "matched": 0,
+      "total": 589,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "illinois-plan-g",
+      "to": "texas-plan-n",
+      "matched": 0,
+      "total": 601,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "texas-plan-n",
+      "to": "illinois-plan-g",
+      "matched": 0,
+      "total": 588,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "new-york-plan-g",
+      "to": "california-plan-n",
+      "matched": 0,
+      "total": 607,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "california-plan-n",
+      "to": "new-york-plan-g",
+      "matched": 0,
+      "total": 571,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "new-york-plan-g",
+      "to": "florida-plan-g",
+      "matched": 4,
+      "total": 607,
+      "percent": 0.6589785831960461,
+      "pass": true
+    },
+    {
+      "from": "florida-plan-g",
+      "to": "new-york-plan-g",
+      "matched": 4,
+      "total": 590,
+      "percent": 0.6779661016949152,
+      "pass": true
+    },
+    {
+      "from": "new-york-plan-g",
+      "to": "florida-plan-n",
+      "matched": 0,
+      "total": 607,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "florida-plan-n",
+      "to": "new-york-plan-g",
+      "matched": 0,
+      "total": 571,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "new-york-plan-g",
+      "to": "georgia-plan-g",
+      "matched": 0,
+      "total": 607,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "georgia-plan-g",
+      "to": "new-york-plan-g",
+      "matched": 0,
+      "total": 600,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "new-york-plan-g",
+      "to": "georgia-plan-n",
+      "matched": 0,
+      "total": 607,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "georgia-plan-n",
+      "to": "new-york-plan-g",
+      "matched": 0,
+      "total": 592,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "new-york-plan-g",
+      "to": "illinois-plan-n",
+      "matched": 0,
+      "total": 607,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "illinois-plan-n",
+      "to": "new-york-plan-g",
+      "matched": 0,
+      "total": 585,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "new-york-plan-g",
+      "to": "michigan-plan-g",
+      "matched": 0,
+      "total": 607,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "michigan-plan-g",
+      "to": "new-york-plan-g",
+      "matched": 0,
+      "total": 571,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "new-york-plan-g",
+      "to": "michigan-plan-n",
+      "matched": 6,
+      "total": 607,
+      "percent": 0.9884678747940692,
+      "pass": true
+    },
+    {
+      "from": "michigan-plan-n",
+      "to": "new-york-plan-g",
+      "matched": 6,
+      "total": 582,
+      "percent": 1.0309278350515463,
+      "pass": true
+    },
+    {
+      "from": "new-york-plan-g",
+      "to": "minnesota-plan-n",
+      "matched": 0,
+      "total": 607,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "minnesota-plan-n",
+      "to": "new-york-plan-g",
+      "matched": 0,
+      "total": 487,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "new-york-plan-g",
+      "to": "new-york-plan-n",
+      "matched": 2,
+      "total": 607,
+      "percent": 0.32948929159802304,
+      "pass": true
+    },
+    {
+      "from": "new-york-plan-n",
+      "to": "new-york-plan-g",
+      "matched": 2,
+      "total": 563,
+      "percent": 0.3552397868561279,
+      "pass": true
+    },
+    {
+      "from": "new-york-plan-g",
+      "to": "north-carolina-plan-g",
+      "matched": 0,
+      "total": 607,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-plan-g",
+      "to": "new-york-plan-g",
+      "matched": 0,
+      "total": 598,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "new-york-plan-g",
+      "to": "north-carolina-plan-n",
+      "matched": 0,
+      "total": 607,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-plan-n",
+      "to": "new-york-plan-g",
+      "matched": 0,
+      "total": 545,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "new-york-plan-g",
+      "to": "ohio-plan-g",
+      "matched": 0,
+      "total": 607,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "ohio-plan-g",
+      "to": "new-york-plan-g",
+      "matched": 0,
+      "total": 566,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "new-york-plan-g",
+      "to": "ohio-plan-n",
+      "matched": 0,
+      "total": 607,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "ohio-plan-n",
+      "to": "new-york-plan-g",
+      "matched": 0,
+      "total": 573,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "new-york-plan-g",
+      "to": "pennsylvania-plan-g",
+      "matched": 6,
+      "total": 607,
+      "percent": 0.9884678747940692,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-plan-g",
+      "to": "new-york-plan-g",
+      "matched": 6,
+      "total": 584,
+      "percent": 1.0273972602739727,
+      "pass": true
+    },
+    {
+      "from": "new-york-plan-g",
+      "to": "pennsylvania-plan-n",
+      "matched": 0,
+      "total": 607,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-plan-n",
+      "to": "new-york-plan-g",
+      "matched": 0,
+      "total": 572,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "new-york-plan-g",
+      "to": "texas-plan-g",
+      "matched": 6,
+      "total": 607,
+      "percent": 0.9884678747940692,
+      "pass": true
+    },
+    {
+      "from": "texas-plan-g",
+      "to": "new-york-plan-g",
+      "matched": 6,
+      "total": 589,
+      "percent": 1.0186757215619695,
+      "pass": true
+    },
+    {
+      "from": "new-york-plan-g",
+      "to": "texas-plan-n",
+      "matched": 0,
+      "total": 607,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "texas-plan-n",
+      "to": "new-york-plan-g",
+      "matched": 0,
+      "total": 588,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-plan-g",
+      "to": "california-plan-n",
+      "matched": 0,
+      "total": 598,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "california-plan-n",
+      "to": "north-carolina-plan-g",
+      "matched": 0,
+      "total": 571,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-plan-g",
+      "to": "florida-plan-g",
+      "matched": 0,
+      "total": 598,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "florida-plan-g",
+      "to": "north-carolina-plan-g",
+      "matched": 0,
+      "total": 590,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-plan-g",
+      "to": "florida-plan-n",
+      "matched": 0,
+      "total": 598,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "florida-plan-n",
+      "to": "north-carolina-plan-g",
+      "matched": 0,
+      "total": 571,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-plan-g",
+      "to": "georgia-plan-g",
+      "matched": 0,
+      "total": 598,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "georgia-plan-g",
+      "to": "north-carolina-plan-g",
+      "matched": 0,
+      "total": 600,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-plan-g",
+      "to": "georgia-plan-n",
+      "matched": 2,
+      "total": 598,
+      "percent": 0.33444816053511706,
+      "pass": true
+    },
+    {
+      "from": "georgia-plan-n",
+      "to": "north-carolina-plan-g",
+      "matched": 2,
+      "total": 592,
+      "percent": 0.33783783783783783,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-plan-g",
+      "to": "illinois-plan-n",
+      "matched": 0,
+      "total": 598,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "illinois-plan-n",
+      "to": "north-carolina-plan-g",
+      "matched": 0,
+      "total": 585,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-plan-g",
+      "to": "michigan-plan-g",
+      "matched": 4,
+      "total": 598,
+      "percent": 0.6688963210702341,
+      "pass": true
+    },
+    {
+      "from": "michigan-plan-g",
+      "to": "north-carolina-plan-g",
+      "matched": 4,
+      "total": 571,
+      "percent": 0.7005253940455342,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-plan-g",
+      "to": "michigan-plan-n",
+      "matched": 0,
+      "total": 598,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "michigan-plan-n",
+      "to": "north-carolina-plan-g",
+      "matched": 0,
+      "total": 582,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-plan-g",
+      "to": "minnesota-plan-n",
+      "matched": 0,
+      "total": 598,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "minnesota-plan-n",
+      "to": "north-carolina-plan-g",
+      "matched": 0,
+      "total": 487,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-plan-g",
+      "to": "new-york-plan-n",
+      "matched": 0,
+      "total": 598,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "new-york-plan-n",
+      "to": "north-carolina-plan-g",
+      "matched": 0,
+      "total": 563,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-plan-g",
+      "to": "north-carolina-plan-n",
+      "matched": 0,
+      "total": 598,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-plan-n",
+      "to": "north-carolina-plan-g",
+      "matched": 0,
+      "total": 545,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-plan-g",
+      "to": "ohio-plan-g",
+      "matched": 0,
+      "total": 598,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "ohio-plan-g",
+      "to": "north-carolina-plan-g",
+      "matched": 0,
+      "total": 566,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-plan-g",
+      "to": "ohio-plan-n",
+      "matched": 0,
+      "total": 598,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "ohio-plan-n",
+      "to": "north-carolina-plan-g",
+      "matched": 0,
+      "total": 573,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-plan-g",
+      "to": "pennsylvania-plan-g",
+      "matched": 0,
+      "total": 598,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-plan-g",
+      "to": "north-carolina-plan-g",
+      "matched": 0,
+      "total": 584,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-plan-g",
+      "to": "pennsylvania-plan-n",
+      "matched": 0,
+      "total": 598,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-plan-n",
+      "to": "north-carolina-plan-g",
+      "matched": 0,
+      "total": 572,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-plan-g",
+      "to": "texas-plan-g",
+      "matched": 0,
+      "total": 598,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "texas-plan-g",
+      "to": "north-carolina-plan-g",
+      "matched": 0,
+      "total": 589,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-plan-g",
+      "to": "texas-plan-n",
+      "matched": 0,
+      "total": 598,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "texas-plan-n",
+      "to": "north-carolina-plan-g",
+      "matched": 0,
+      "total": 588,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-plan-g",
+      "to": "california-plan-n",
+      "matched": 0,
+      "total": 584,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "california-plan-n",
+      "to": "pennsylvania-plan-g",
+      "matched": 0,
+      "total": 571,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-plan-g",
+      "to": "florida-plan-g",
+      "matched": 4,
+      "total": 584,
+      "percent": 0.684931506849315,
+      "pass": true
+    },
+    {
+      "from": "florida-plan-g",
+      "to": "pennsylvania-plan-g",
+      "matched": 4,
+      "total": 590,
+      "percent": 0.6779661016949152,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-plan-g",
+      "to": "florida-plan-n",
+      "matched": 0,
+      "total": 584,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "florida-plan-n",
+      "to": "pennsylvania-plan-g",
+      "matched": 0,
+      "total": 571,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-plan-g",
+      "to": "georgia-plan-g",
+      "matched": 0,
+      "total": 584,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "georgia-plan-g",
+      "to": "pennsylvania-plan-g",
+      "matched": 0,
+      "total": 600,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-plan-g",
+      "to": "georgia-plan-n",
+      "matched": 0,
+      "total": 584,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "georgia-plan-n",
+      "to": "pennsylvania-plan-g",
+      "matched": 0,
+      "total": 592,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-plan-g",
+      "to": "illinois-plan-n",
+      "matched": 0,
+      "total": 584,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "illinois-plan-n",
+      "to": "pennsylvania-plan-g",
+      "matched": 0,
+      "total": 585,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-plan-g",
+      "to": "michigan-plan-g",
+      "matched": 0,
+      "total": 584,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "michigan-plan-g",
+      "to": "pennsylvania-plan-g",
+      "matched": 0,
+      "total": 571,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-plan-g",
+      "to": "michigan-plan-n",
+      "matched": 5,
+      "total": 584,
+      "percent": 0.8561643835616438,
+      "pass": true
+    },
+    {
+      "from": "michigan-plan-n",
+      "to": "pennsylvania-plan-g",
+      "matched": 5,
+      "total": 582,
+      "percent": 0.8591065292096219,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-plan-g",
+      "to": "minnesota-plan-n",
+      "matched": 0,
+      "total": 584,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "minnesota-plan-n",
+      "to": "pennsylvania-plan-g",
+      "matched": 0,
+      "total": 487,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-plan-g",
+      "to": "new-york-plan-n",
+      "matched": 0,
+      "total": 584,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "new-york-plan-n",
+      "to": "pennsylvania-plan-g",
+      "matched": 0,
+      "total": 563,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-plan-g",
+      "to": "north-carolina-plan-n",
+      "matched": 0,
+      "total": 584,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-plan-n",
+      "to": "pennsylvania-plan-g",
+      "matched": 0,
+      "total": 545,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-plan-g",
+      "to": "ohio-plan-g",
+      "matched": 0,
+      "total": 584,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "ohio-plan-g",
+      "to": "pennsylvania-plan-g",
+      "matched": 0,
+      "total": 566,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-plan-g",
+      "to": "ohio-plan-n",
+      "matched": 1,
+      "total": 584,
+      "percent": 0.17123287671232876,
+      "pass": true
+    },
+    {
+      "from": "ohio-plan-n",
+      "to": "pennsylvania-plan-g",
+      "matched": 1,
+      "total": 573,
+      "percent": 0.17452006980802792,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-plan-g",
+      "to": "pennsylvania-plan-n",
+      "matched": 5,
+      "total": 584,
+      "percent": 0.8561643835616438,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-plan-n",
+      "to": "pennsylvania-plan-g",
+      "matched": 5,
+      "total": 572,
+      "percent": 0.8741258741258742,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-plan-g",
+      "to": "texas-plan-g",
+      "matched": 6,
+      "total": 584,
+      "percent": 1.0273972602739727,
+      "pass": true
+    },
+    {
+      "from": "texas-plan-g",
+      "to": "pennsylvania-plan-g",
+      "matched": 6,
+      "total": 589,
+      "percent": 1.0186757215619695,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-plan-g",
+      "to": "texas-plan-n",
+      "matched": 0,
+      "total": 584,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "texas-plan-n",
+      "to": "pennsylvania-plan-g",
+      "matched": 0,
+      "total": 588,
+      "percent": 0,
+      "pass": true
+    }
+  ]
+}

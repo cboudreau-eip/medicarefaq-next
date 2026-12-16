@@ -1,0 +1,84 @@
+{
+  "slug": "pennsylvania",
+  "name": "Pennsylvania",
+  "abbr": "pa",
+  "area": "Philadelphia County, ZIP 19153",
+  "date": "September 11, 2026",
+  "rates": [
+    [
+      "HealthSpring Insurance (HCSC)",
+      "$123.88",
+      "$186.91"
+    ],
+    [
+      "Medico Life and Health",
+      "$148.76",
+      "$202.64"
+    ],
+    [
+      "United American",
+      "$202.00",
+      "$216.00"
+    ]
+  ],
+  "title": "Medicare Supplement Plan G in Pennsylvania",
+  "description": "Estimate what Plan G adds to a Philadelphia household budget, compare carrier premiums and check Pennsylvania’s rules for physician bills and out-of-state care.",
+  "source": [
+    "Pennsylvania Health Care Practitioners Medicare Fee Control Act",
+    "https://www.legis.state.pa.us/WU01/LI/LI/US/HTM/1990/0/0081..HTM"
+  ],
+  "sections": [
+    [
+      "What is Plan G worth if your doctor cannot balance bill?",
+      "Pennsylvania residents have a good reason to look closely at the price difference between Medicare Supplement Plan G and Plan N. State law already limits what a practitioner can collect above the Medicare rate for covered care. Both supplements also help with large inpatient expenses. For many patients, the choice turns on smaller bills that can arrive throughout the year.",
+      "Start with the premium you can actually get for standard G. Compare it with the best available N offer, even if the companies are different. Then think about where you see your doctors and how often you return for follow-up visits."
+    ],
+    [
+      "A Philadelphia comparison across companies",
+      "Suppose your offers match the HealthSpring G and Medico N examples. You would pay $38.15 more each month for G. Over a full year that works out to $457.80 if neither price changes. With United American as the only company on your list, upgrading from N to G would cost just $168 a year.",
+      "There is a third possibility in the same table. HealthSpring’s G costs $15.09 less per month than United American’s N. Check that the insurer is accepting applications for your address, confirm your rate class and ask how long any discount lasts. A change of company could matter more to your budget than the choice of letter."
+    ],
+    [
+      "Put a price on your follow-up care",
+      "Imagine seeing an orthopedist four times and your family doctor three times after satisfying your Part B deductible. If every appointment qualifies for the maximum $20 Plan N office copay, the total is $140. One emergency department trip without inpatient admission could add up to $50. At $190 in copays, G would put you $22 ahead in the United American comparison.",
+      "With the $457.80 premium difference, that same pattern of visits would leave N ahead by $267.80. Both calculations assume no other cost differences. Use your Medicare notices to count appointments. A separate line for each test on a single visit can overstate the number of copays."
+    ],
+    [
+      "When you cross the Delaware River for treatment",
+      "Pennsylvania’s Health Care Practitioners Medicare Fee Control Act prohibits balance billing by practitioners and organizations covered by the law. If you receive care in New Jersey, ask about that office’s billing practices before treatment. Confirm that the clinician accepts Medicare assignment for the service.",
+      "Standard G pays legally permitted Part B excess charges. N does not. With G, you still owe the annual Part B deductible of $283 in 2026 or $292 in 2027. Neither policy guarantees payment for an item Medicare excludes, such as routine dental cleanings."
+    ],
+    [
+      "How to recognize a different kind of G quote",
+      "Standard G covers the Part A hospital deductible and Medicare inpatient coinsurance. A high-deductible version, if offered, requires you to pay qualifying expenses before it begins paying. The threshold is $2,950 for 2026 and $3,050 for 2027. Ask the agent to identify the version in writing before you compare monthly prices."
+    ],
+    [
+      "When to apply in Pennsylvania",
+      "Your first month with Part B at age 65 or older starts six months of protected Medigap shopping. If that time has passed, ask whether losing other insurance gives you guaranteed access to G. Without a protection, a company may use medical underwriting. Get a decision and effective date before canceling your current supplement."
+    ]
+  ],
+  "faqs": [
+    {
+      "q": "Does G pay for medicines prescribed after surgery?",
+      "a": "A prescription filled at a retail pharmacy usually goes through your drug coverage. G helps with Medicare cost sharing for eligible drugs administered under Part B."
+    },
+    {
+      "q": "Do I need to change doctors if I switch Plan G insurers?",
+      "a": "For regular Medigap coverage, check that your providers continue to accept Original Medicare. Review network restrictions separately if the quote says Medicare SELECT."
+    }
+  ],
+  "related": [
+    [
+      "National Plan N guide",
+      "/medicare-supplement-plans/plan-n/"
+    ],
+    [
+      "Medicare costs by year",
+      "https://www.medicare.gov/basics/costs/medicare-costs"
+    ],
+    [
+      "Switching supplement policies",
+      "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies"
+    ]
+  ]
+}

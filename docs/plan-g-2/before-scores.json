@@ -1,0 +1,57 @@
+[
+  {
+    "key": "pennsylvania-plan-g",
+    "closest": {
+      "peer": "north-carolina-plan-g",
+      "percent": 96.16
+    },
+    "samePlan": {
+      "peer": "north-carolina-plan-g",
+      "percent": 96.16
+    }
+  },
+  {
+    "key": "north-carolina-plan-g",
+    "closest": {
+      "peer": "pennsylvania-plan-g",
+      "percent": 96.00638977635782
+    },
+    "samePlan": {
+      "peer": "pennsylvania-plan-g",
+      "percent": 96.00638977635782
+    }
+  },
+  {
+    "key": "new-york-plan-g",
+    "closest": {
+      "peer": "california-plan-g",
+      "percent": 74.92163009404389
+    },
+    "samePlan": {
+      "peer": "california-plan-g",
+      "percent": 74.92163009404389
+    }
+  },
+  {
+    "key": "california-plan-g",
+    "closest": {
+      "peer": "north-carolina-plan-g",
+      "percent": 86.3849765258216
+    },
+    "samePlan": {
+      "peer": "north-carolina-plan-g",
+      "percent": 86.3849765258216
+    }
+  },
+  {
+    "key": "illinois-plan-g",
+    "closest": {
+      "peer": "california-plan-g",
+      "percent": 7.303370786516854
+    },
+    "samePlan": {
+      "peer": "california-plan-g",
+      "percent": 7.303370786516854
+    }
+  }
+]
