@@ -1,0 +1,96 @@
+{
+  "slug": "illinois",
+  "heading": "WPS annual rates by Illinois ZIP code",
+  "caption": "The two ends of each range show the lower and higher amounts on the male and female schedules at age 65. Annual premiums effective January 1, 2026, before discounts.",
+  "references": [
+    [
+      "WPS Illinois outline, pages 3 and 4",
+      "https://secure.wpsic.com/sales-materials/files/31042_2026-mms-ooc-il.pdf"
+    ]
+  ],
+  "related": [
+    [
+      "BCBSIL policy options",
+      "https://www.bcbsil.com/medicare/shop-plans/medicare-supplement/guaranteed-issue-plans"
+    ],
+    [
+      "Illinois SHIP",
+      "https://ilaging.illinois.gov/ship.html"
+    ],
+    [
+      "Medicare under 65 in Illinois",
+      "/medicare-by-state/illinois/medicare-under-65/"
+    ],
+    [
+      "Illinois prescription drug plans",
+      "/medicare-part-d/illinois/"
+    ],
+    [
+      "Illinois birthday rule",
+      "/blog/illinois-birthday-rule/"
+    ],
+    [
+      "Illinois Medicare Advantage",
+      "/medicare-part-c/medicare-advantage-plans/illinois/"
+    ]
+  ],
+  "name": "Illinois",
+  "abbr": "il",
+  "area": "Illinois",
+  "date": "January 1, 2026",
+  "rates": [
+    [
+      "600 to 608",
+      "$2,195.28 to $2,414.76",
+      "$2,537.52 to $2,790.84"
+    ],
+    [
+      "Other Illinois ZIPs",
+      "$1,960.20 to $2,156.04",
+      "$2,265.36 to $2,492.04"
+    ]
+  ],
+  "title": "Medicare Supplement Plan N in Illinois",
+  "description": "Check the Illinois birthday rule, compare WPS premiums by ZIP prefix and see what to ask about standard and Medicare SELECT policies before switching.",
+  "source": [
+    "Illinois Insurance Code, section 363",
+    "https://www.ilga.gov/Documents/legislation/ilcs/documents/021500050K363.htm"
+  ],
+  "sections": [
+    [
+      "Which companies can you switch to in Illinois?",
+      "An Illinois resident turning 70 with a Medicare supplement may have more than one place to shop without answering health questions. The key is the relationship between the company on the current policy and the company offering the new one. A familiar logo is only a starting point.",
+      "Under section 363 of the Illinois Insurance Code, existing Medigap policyholders ages 65 through 75 have a 45-day window beginning on their birthday. During that window, they can buy equal or lesser benefits from the same issuer or an affiliate authorized in Illinois. This is a useful opportunity to price Plan N if your renewal just went up."
+    ],
+    [
+      "How much does a ZIP prefix change the comparison?",
+      "WPS places Chicago ZIP codes beginning with 606 in the first group. A Springfield address starting with 627 belongs in the second. Use the same end of each range to compare premiums within one profile. Do not treat the difference between the two ends as a discount available on request.",
+      "At the lower end of the Chicago group, standard Plan G costs $342.24 more per year than Plan N. That works out to $28.52 per month. On the corresponding Springfield schedule the annual difference is $305.16, or $25.43 monthly. Ask WPS for the premium for your age and coverage date before using either figure."
+    ],
+    [
+      "What would you pay at the doctor?",
+      "Suppose you see a primary care doctor twice and a specialist four times. Even if all six visits carry the maximum $20 Plan N copay, that adds up to $120, leaving $222.24 from the Chicago example. A trip to the emergency room could add another $50 at most if you go home without an inpatient admission.",
+      "A provider who does not accept assignment can sometimes bill more than Medicare approves. Standard G covers permitted Part B excess charges and avoids the two visit copays. N leaves those expenses to you. Both cover the inpatient hospital deductible but leave the Part B deductible unpaid. Budget $283 for 2026 and $292 for 2027 for that annual expense."
+    ],
+    [
+      "How to compare WPS with Blue Cross and Blue Shield of Illinois",
+      "Start with the outline of coverage. WPS puts its standard policy prices in separate columns by letter. Blue Cross and Blue Shield of Illinois also describes options such as Medicare SELECT. Ask for the comparable standard version first, then review any alternatives in a separate quote.",
+      "If a proposal mentions SELECT, check which hospitals you must use for full benefits on planned admissions. Include any facility your surgeon prefers. A lower premium may have little value if it changes where you can receive scheduled care at the cost you expect."
+    ],
+    [
+      "Three questions for the birthday window",
+      "Ask for the legal names of the current and proposed insurers. Get confirmation that the companies meet the affiliation rule and that the new policy qualifies as equal or lesser coverage. Finally, confirm the application deadline and effective date in writing.",
+      "Switching from N to standard G adds benefits, so the birthday rule alone cannot guarantee the change. Outside a protected enrollment period you may face underwriting. Illinois SHIP offers free counseling if you want help reviewing your rights before applying."
+    ]
+  ],
+  "faqs": [
+    {
+      "q": "What if I just started Medicare at 67?",
+      "a": "If this is your first month with Part B, your six-month federal Medigap enrollment period begins now. You can shop across insurers for an available policy without relying on the narrower birthday provision."
+    },
+    {
+      "q": "Does the 45-day rule let me leave Medicare Advantage?",
+      "a": "The Illinois rule applies to people who already have a Medicare supplement. To move from Medicare Advantage, first check your federal election options and any separate right to buy Medigap. Review Part D at the same time."
+    }
+  ]
+}

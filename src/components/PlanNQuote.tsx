@@ -6,7 +6,7 @@ import { trackPhoneClick } from "@/lib/analytics";
 export default function PlanNQuote({ slug, name, abbr, position }: {
   slug: string; name: string; abbr: string; position: "hero" | "mid" | "enroll" | "bottom";
 }) {
-  const section = slug + "_plan_n_" + position;
+  const section = slug.replace(/-/g, "_") + "_plan_n_" + position;
   return <div className="mt-6 flex flex-wrap items-center gap-5">
     <ZipFormModal coverageType="ms" pageSection={section}
       triggerId={abbr + "-plan-n-" + position + "-compare"}

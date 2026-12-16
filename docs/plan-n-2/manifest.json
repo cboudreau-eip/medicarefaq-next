@@ -1,0 +1,27 @@
+[
+  {
+    "slug": "california",
+    "key": "california-plan-n",
+    "path": "/medicare-supplement-plans/california/plan-n/"
+  },
+  {
+    "slug": "illinois",
+    "key": "illinois-plan-n",
+    "path": "/medicare-supplement-plans/illinois/plan-n/"
+  },
+  {
+    "slug": "new-york",
+    "key": "new-york-plan-n",
+    "path": "/medicare-supplement-plans/new-york/plan-n/"
+  },
+  {
+    "slug": "north-carolina",
+    "key": "north-carolina-plan-n",
+    "path": "/medicare-supplement-plans/north-carolina/plan-n/"
+  },
+  {
+    "slug": "pennsylvania",
+    "key": "pennsylvania-plan-n",
+    "path": "/medicare-supplement-plans/pennsylvania/plan-n/"
+  }
+]

@@ -1,0 +1,75 @@
+{
+  "slug": "new-york",
+  "heading": "Monthly premiums in the Albany region",
+  "caption": "Community-rated examples effective December 1, 2026. New York lists ZIP prefixes 120 through 123 and 128 through 129 in this region. An insurer may serve only part of it.",
+  "references": [
+    [
+      "New York DFS tables, pages 7 and 10",
+      "https://www.dfs.ny.gov/consumers/health-insurance/supplement-plans-rates/comparisons-12-2026"
+    ]
+  ],
+  "name": "New York",
+  "abbr": "ny",
+  "area": "Albany",
+  "date": "December 1, 2026",
+  "rates": [
+    [
+      "Globe Life Insurance",
+      "$375.00",
+      "$384.00"
+    ],
+    [
+      "Bankers Conseco",
+      "$415.40",
+      "$666.60"
+    ],
+    [
+      "Humana",
+      "$426.20",
+      "$601.17"
+    ]
+  ],
+  "title": "Medicare Supplement Plan N in New York",
+  "description": "Compare Albany region premiums and learn how New York’s year-round Medigap rights, community rates and waiting periods affect a switch to Plan N.",
+  "source": [
+    "New York Department of Financial Services enrollment guidance",
+    "https://www.dfs.ny.gov/consumers/health_insurance/information_for_medicare_beneficiaries"
+  ],
+  "sections": [
+    [
+      "Can you switch to Plan N in the middle of the year?",
+      "New Yorkers can apply for Medigap throughout the year. If a renewal letter arrives in May, you can shop for a different policy then. A company selling Medicare supplements in New York cannot turn you down or raise your price because of a diagnosis, recent claims or ongoing treatment.",
+      "Two dates still matter. Find out when the new policy takes effect and when it will start paying for a condition you already have. New York’s continuous enrollment protection answers the question of acceptance. It does not settle every question about your first few months of benefits."
+    ],
+    [
+      "Reading New York’s regional premium tables",
+      "Look up the first three digits of your ZIP code before choosing a column. For example, 122 falls in the Albany region and 142 belongs in Buffalo. The state publishes a separate table for each plan letter. Match the insurer name and region across both tables and check the effective month printed at the top.",
+      "Community rating means a birthday alone does not move you into a more expensive age bracket. The monthly price can still change when the insurer adjusts its community rate. A December premium may be different by January. Request the amount that applies on your actual start date."
+    ],
+    [
+      "A small monthly difference can disappear quickly",
+      "At the Albany prices above, Globe Life’s standard Plan G costs $9 more per month than N. That comes to $108 for a year if premiums hold steady. With Plan N, five office visits at the maximum $20 each would leave $8 of that savings. A sixth at the same price puts you $12 behind.",
+      "Compare across companies too. Globe Life’s G is $31.40 less per month than Bankers Conseco’s N in this regional example. Someone who wants to avoid office copayments could miss a lower premium by looking at only one letter.",
+      "For a more complete estimate, include up to $50 for each emergency department visit without inpatient admission. N also leaves any lawful Part B excess charges to you. Standard G covers them and has no office or emergency copays. Neither letter pays the annual Part B deductible, set at $283 in 2026 and $292 in 2027."
+    ],
+    [
+      "What to document if you are receiving treatment",
+      "The Department of Financial Services says a Medigap policy can have a waiting period of up to six months for a preexisting condition. Prior coverage can shorten or eliminate that wait. Collect your previous policy dates and any evidence of continuous coverage, including the dates of any gaps.",
+      "Ask the new insurer to tell you in writing how much credit you will receive. If a procedure is coming up, check the proposed coverage date for that condition before canceling your current plan. Original Medicare continues to process eligible claims even if a supplement has a waiting period."
+    ],
+    [
+      "Leaving a New York Medicare Advantage plan",
+      "A Medigap insurer’s willingness to sell you N does not give you permission to leave Medicare Advantage on any day you choose. Verify when you can return to Original Medicare and coordinate prescription coverage. Plan N works with Parts A and B, including help with the Part A hospital deductible."
+    ]
+  ],
+  "faqs": [
+    {
+      "q": "Must I wait until age 65 if I have Medicare because of disability?",
+      "a": "New York’s year-round protections also apply to Medicare beneficiaries under 65. Check with the insurer about your Medicare enrollment and proposed start date."
+    },
+    {
+      "q": "Is a regional premium a binding quote for my address?",
+      "a": "No. A company may sell in only part of the listed area. Confirm availability at your full ZIP and ask whether any membership requirements apply."
+    }
+  ]
+}
