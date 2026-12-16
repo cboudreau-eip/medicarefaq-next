@@ -20,16 +20,19 @@ function profile(d) {
   return {key:d.key, topic:d.key.slice(d.slug.length+1), grams, set:new Set(grams)};
 }
 
-function check(manifest, output) {
+function check(manifest, output, medigapPages) {
   const targets = new Set(manifest.map(x => x.key));
   if (!targets.size || targets.size !== manifest.length) throw Error('Empty or duplicate targets');
-  const docs = fs.readdirSync(folder).filter(x => x.endsWith('.json'))
+  const docs = medigapPages || fs.readdirSync(folder).filter(x => x.endsWith('.json'))
     .map(x => JSON.parse(fs.readFileSync(path.join(folder,x))));
   if ([...targets].some(key => key.endsWith('-part-d'))) {
     docs.push({...JSON.parse(fs.readFileSync('src/data/illinois-part-d.json')),slug:'illinois',key:'illinois-part-d'});
   }
   const topics = new Set(docs.filter(x => targets.has(x.key)).map(x => x.key.slice(x.slug.length+1)));
-  const peers = docs.filter(x => topics.has(x.key.slice(x.slug.length+1))).map(profile);
+  const peers = medigapPages
+    ? docs.filter(x => /-plan-[gn]$/.test(x.key)).map(x => ({...profile(x),topic:'medigap-gn'}))
+    : docs.filter(x => topics.has(x.key.slice(x.slug.length+1))).map(profile);
+  if (medigapPages && (peers.length <= targets.size || !peers.some(p => p.key.endsWith('-plan-g')))) throw Error('Missing Medigap peers');
   const rows = [];
   for (const key of targets) {
     const a = peers.find(x => x.key === key);
@@ -52,4 +55,5 @@ function check(manifest, output) {
 }
 module.exports = check;
 module.exports.profile = profile;
-if (require.main === module) check(JSON.parse(fs.readFileSync(process.argv[2])),process.argv[3]);
+if (require.main === module) check(JSON.parse(fs.readFileSync(process.argv[2])),process.argv[3],
+  process.argv[4] ? JSON.parse(fs.readFileSync(process.argv[4])) : undefined);

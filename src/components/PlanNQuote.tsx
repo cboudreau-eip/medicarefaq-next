@@ -1,0 +1,23 @@
+"use client";
+
+import ZipFormModal from "@/components/ZipFormModal";
+import { trackPhoneClick } from "@/lib/analytics";
+
+export default function PlanNQuote({ slug, name, abbr, position }: {
+  slug: string; name: string; abbr: string; position: "hero" | "mid" | "enroll" | "bottom";
+}) {
+  const section = slug + "_plan_n_" + position;
+  return <div className="mt-6 flex flex-wrap items-center gap-5">
+    <ZipFormModal coverageType="ms" pageSection={section}
+      triggerId={abbr + "-plan-n-" + position + "-compare"}
+      triggerLabel={"Compare " + name + " Plan N rates"}
+      triggerClassName="rounded-lg bg-teal-700 hover:bg-teal-800 text-white px-6 py-3 font-bold shadow-sm"
+      title={"Compare Medicare Supplement plans in " + name}
+      subtitle="Enter your ZIP code to get started." />
+    {(position === "hero" || position === "bottom") &&
+      <a href="tel:+18883358996" data-invoca-phone-number="18883358996" className="invoca-phone font-bold underline underline-offset-4"
+        onClick={() => trackPhoneClick({phone_number: "(888) 335-8996", page_section: section})}>
+        (888) 335-8996
+      </a>}
+  </div>;
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "slug": "florida",
+    "key": "florida-plan-n",
+    "path": "/medicare-supplement-plans/florida/plan-n/"
+  },
+  {
+    "slug": "georgia",
+    "key": "georgia-plan-n",
+    "path": "/medicare-supplement-plans/georgia/plan-n/"
+  },
+  {
+    "slug": "michigan",
+    "key": "michigan-plan-n",
+    "path": "/medicare-supplement-plans/michigan/plan-n/"
+  },
+  {
+    "slug": "ohio",
+    "key": "ohio-plan-n",
+    "path": "/medicare-supplement-plans/ohio/plan-n/"
+  },
+  {
+    "slug": "texas",
+    "key": "texas-plan-n",
+    "path": "/medicare-supplement-plans/texas/plan-n/"
+  }
+]

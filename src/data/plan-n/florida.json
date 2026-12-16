@@ -1,0 +1,73 @@
+{
+  "slug": "florida",
+  "name": "Florida",
+  "abbr": "fl",
+  "area": "Hillsborough County, ZIP 33547",
+  "date": "November 10, 2026",
+  "rates": [
+    [
+      "HealthSpring National Health (HCSC)",
+      "$161.91",
+      "$217.87"
+    ],
+    [
+      "Washington National",
+      "$188.87",
+      "$241.70"
+    ],
+    [
+      "AARP / UnitedHealthcare",
+      "$201.76",
+      "$246.19"
+    ],
+    [
+      "Florida Blue",
+      "$210.44",
+      "$255.07"
+    ]
+  ],
+  "title": "Medicare Supplement Plan N in Florida",
+  "description": "Compare Florida Plan N rates in Hillsborough County, plan for care in two states and check enrollment protections for Medicare beneficiaries under 65.",
+  "source": [
+    "Florida Department of Financial Services supplement overview",
+    "https://www.myfloridacfo.com/division/consumers/understanding-insurance/medicare-supplement-insurance-overview"
+  ],
+  "sections": [
+    [
+      "Spending part of the year outside Florida?",
+      "A Florida resident who winters near Tampa and spends summers up north has two different questions to ask about Plan N. Which home address should the insurer use to calculate the premium? And what will the doctor at each end of the trip charge for a visit?",
+      "Use your permanent residence when requesting quotes and explain any upcoming move. With a standard Medigap policy, a trip across state lines does not require changing supplements. You can use Original Medicare at participating practices around the country. A Medicare SELECT contract may have network rules, so check the policy type before you sign."
+    ],
+    [
+      "Why a Tampa area price may not follow you",
+      "The same published comparison lists HealthSpring National Health at $149.51 for N in its Orange County example, compared with $161.91 in the Hillsborough sample. That works out to $148.80 a year between the two examples for the same profile. Neither figure sets a price for every address in its county.",
+      "If you already own a supplement and move permanently, tell the insurer and ask for an updated bill. You can generally keep a regular Medigap policy with Original Medicare. Starting over with a different company could mean answering medical questions."
+    ],
+    [
+      "Make a list of doctors at both homes",
+      "Call each practice and confirm it takes new Medicare patients and accepts assignment. A nonparticipating clinician who declines assignment may be allowed to charge extra. Plan N does not reimburse Part B excess charges, while standard Plan G does.",
+      "Think about a winter with three office visits in Florida and a summer with four visits elsewhere. Seven appointments subject to the $20 maximum would cost at most $140 in office copays. Add as much as $50 for a single emergency room trip that does not result in inpatient admission.",
+      "Florida Blue’s example puts G $44.63 above N each month. Across a year that is $535.56, leaving $345.56 after the $190 in possible copays in this scenario. A different premium, more visits or an excess charge can change your result."
+    ],
+    [
+      "What happens when January arrives?",
+      "The Medicare deductible follows the calendar even if your stay spans two years. For example, meeting the $283 Part B deductible in December 2026 does not satisfy the $292 deductible for 2027. Plan N and standard G both leave this expense to you.",
+      "Both pay the Part A deductible for covered hospital stays and help with eligible skilled nursing facility costs. If you fill prescriptions in two places, check both pharmacy locations with your separate Part D insurer before traveling."
+    ],
+    [
+      "Florida enrollment rights before and after age 65",
+      "Florida provides six months of guaranteed access to a Medicare supplement when you enroll in Parts A and B due to disability, including end-stage renal disease. Ask for the premium for your actual age and eligibility category. The table uses age 65.",
+      "Federal Medigap open enrollment gives you six months beginning when you are both 65 or older and enrolled in Part B. If you had Medicare earlier, review your choices again at 65. Outside protected periods a new insurer may refuse coverage. Confirm that any special right covers the letter you want."
+    ]
+  ],
+  "faqs": [
+    {
+      "q": "Is a vacation the same as a move for Medicare Advantage?",
+      "a": "A seasonal absence and a permanent change of service area can have different consequences. Ask your plan about its absence rules before leaving. You cannot use N to pay bills under Medicare Advantage."
+    },
+    {
+      "q": "What should I carry to an out-of-state appointment?",
+      "a": "Bring your red, white and blue Medicare card and the supplement card. Give the office both sets of details so the claim can reach the correct insurer."
+    }
+  ]
+}

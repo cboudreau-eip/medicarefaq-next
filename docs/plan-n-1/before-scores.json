@@ -1,0 +1,57 @@
+[
+  {
+    "key": "michigan-plan-n",
+    "closest": {
+      "peer": "texas-plan-n",
+      "percent": 97.90660225442834
+    },
+    "samePlan": {
+      "peer": "texas-plan-n",
+      "percent": 97.90660225442834
+    }
+  },
+  {
+    "key": "texas-plan-n",
+    "closest": {
+      "peer": "michigan-plan-n",
+      "percent": 97.90660225442834
+    },
+    "samePlan": {
+      "peer": "michigan-plan-n",
+      "percent": 97.90660225442834
+    }
+  },
+  {
+    "key": "ohio-plan-n",
+    "closest": {
+      "peer": "michigan-plan-n",
+      "percent": 97.74557165861513
+    },
+    "samePlan": {
+      "peer": "michigan-plan-n",
+      "percent": 97.74557165861513
+    }
+  },
+  {
+    "key": "florida-plan-n",
+    "closest": {
+      "peer": "michigan-plan-n",
+      "percent": 97.58454106280193
+    },
+    "samePlan": {
+      "peer": "michigan-plan-n",
+      "percent": 97.58454106280193
+    }
+  },
+  {
+    "key": "georgia-plan-n",
+    "closest": {
+      "peer": "pennsylvania-plan-n",
+      "percent": 96.95024077046548
+    },
+    "samePlan": {
+      "peer": "pennsylvania-plan-n",
+      "percent": 96.95024077046548
+    }
+  }
+]

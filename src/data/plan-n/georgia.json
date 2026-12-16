@@ -1,0 +1,73 @@
+{
+  "slug": "georgia",
+  "name": "Georgia",
+  "abbr": "ga",
+  "area": "Fulton County, ZIP 30213",
+  "date": "December 5, 2026",
+  "rates": [
+    [
+      "Bankers Fidelity (Atlantic Capital Life)",
+      "$108.78",
+      "$144.62"
+    ],
+    [
+      "Medico Insurance Company",
+      "$115.65",
+      "$158.92"
+    ],
+    [
+      "Washington National",
+      "$136.60",
+      "$175.07"
+    ],
+    [
+      "AARP / UnitedHealthcare",
+      "$175.50",
+      "$177.50"
+    ]
+  ],
+  "title": "Medicare Supplement Plan N in Georgia",
+  "description": "Use Fulton County examples to compare Georgia Medigap premiums, check how age affects renewals and decide when Plan G may cost less overall.",
+  "source": [
+    "Georgia SHIP Medicare counseling",
+    "https://aging.georgia.gov/georgia-ship"
+  ],
+  "sections": [
+    [
+      "When two office visits change the answer",
+      "For one Fulton County shopper, the difference between Medicare Supplement Plan N and standard Plan G could be just $2 per month. Two office copays of $20 would more than erase a year of savings. With a different company in the same ZIP, those two appointments could still leave hundreds of dollars in the shopper’s pocket.",
+      "To see which situation resembles yours, get prices for both letters from several Georgia companies. Separate the cost of choosing a different insurer from the cost of changing benefits. All the examples below use the same applicant so you can see each decision on its own."
+    ],
+    [
+      "Compare down the column first",
+      "Look at the N premium for Medico and Washington National. The monthly difference is $20.95, or $251.40 over a year. The basic benefits for the letter stay the same. Ask whether both offers use your exact address and include all required fees before counting that difference as savings.",
+      "Then check the lowest G quote you can actually obtain. In this set, Bankers Fidelity’s G is $30.88 a month below the AARP / UnitedHealthcare N example. Even if you prefer N for its usual premium advantage, give the other letter a chance to compete."
+    ],
+    [
+      "Now read across each row",
+      "For AARP / UnitedHealthcare, the extra annual premium for G is $24. If your only eligible cost is one $20 office copay, N still saves $4. A second full copay would make G cheaper by $16. For Bankers Fidelity the corresponding annual premium gap is $430.08, leaving $390.08 after the same two visits.",
+      "Those calculations assume you have met the yearly Part B deductible, which you owe under either letter. It is $283 in 2026 and $292 in 2027. Only certain office visits carry a copay, and the actual amount can fall below the cap.",
+      "Include up to $50 per emergency room visit unless you are admitted as an inpatient. Plan N also excludes Part B excess charges that a provider who declines Medicare assignment can legally collect. G covers that risk and the two types of copay. Both policies cover the Medicare Part A deductible and inpatient coinsurance."
+    ],
+    [
+      "How will the premium look in a few years?",
+      "If your Georgia proposal says issue-age rated, the company uses your age when you buy. Getting older by itself will not raise that rate. Medical costs and broader increases can still drive it up. Ask when any temporary discount ends and request the renewal history for that exact policy.",
+      "You can look up insurer filings through Georgia’s Office of Commissioner of Insurance and Safety Fire. Match the full legal company name and policy form number on the application. A filing for another product under a similar brand may have little bearing on your renewal."
+    ],
+    [
+      "Get help with the timing",
+      "Georgia SHIP offers free Medicare counseling. Take your quotes, your Part B effective date and any notice that your existing coverage is ending. Ask which policies you can buy without health questions.",
+      "Your initial six months of Medigap open enrollment begin in the first month you have Part B and are at least 65. Once that period ends, medical underwriting may apply. Some guaranteed issue protections cover G but exclude N, so verify your options before giving up coverage."
+    ]
+  ],
+  "faqs": [
+    {
+      "q": "Does the Fulton County comparison work for Savannah?",
+      "a": "It shows how to do the math. Request Chatham County rates for your own ZIP and repeat the calculation using the same start date for every offer."
+    },
+    {
+      "q": "Can I use the premium savings to buy prescription coverage?",
+      "a": "You can budget for a separate Part D plan alongside Original Medicare and Plan N. Compare the total yearly drug cost at your pharmacy as well as the monthly premium."
+    }
+  ]
+}

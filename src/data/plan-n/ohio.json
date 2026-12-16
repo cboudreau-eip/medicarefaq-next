@@ -1,0 +1,68 @@
+{
+  "slug": "ohio",
+  "name": "Ohio",
+  "abbr": "oh",
+  "area": "Cuyahoga County, ZIP 44139",
+  "date": "September 11, 2026",
+  "rates": [
+    [
+      "Bankers Fidelity (Atlantic Capital Life)",
+      "$102.31",
+      "$135.52"
+    ],
+    [
+      "HealthSpring Insurance (HCSC)",
+      "$103.37",
+      "$142.94"
+    ],
+    [
+      "AARP / UnitedHealthcare",
+      "$104.29",
+      "$118.17"
+    ]
+  ],
+  "title": "Medicare Supplement Plan N in Ohio",
+  "description": "Learn how Ohio limits balance billing, compare Cuyahoga County Plan N and G premiums, and see which charges to check on a Medicare Summary Notice.",
+  "source": [
+    "Ohio Revised Code Chapter 4769 on balance billing",
+    "https://codes.ohio.gov/ohio-revised-code/chapter-4769"
+  ],
+  "sections": [
+    [
+      "How Ohio’s billing rules affect the choice",
+      "An Ohio doctor’s bill for $20 can be perfectly consistent with the state’s balance billing protections. To decide whether Medicare Supplement Plan N makes sense, separate the share Medicare assigns to you from anything a practitioner tries to collect above the approved price.",
+      "Ohio Revised Code sections 4769.01 and 4769.02 limit what practitioners covered by the law may bill Medicare beneficiaries for covered services and supplies. This matters because Plan N omits a benefit included in standard Plan G, coverage for Part B excess charges. The protection comes from Ohio law and has limits, particularly when you seek care outside Ohio."
+    ],
+    [
+      "Read a Cleveland area bill in three steps",
+      "First, find the service date and approved amount on your Medicare Summary Notice. Compare those with the same line on the provider’s statement. A large difference between the amount billed and the amount approved does not by itself mean you owe the difference.",
+      "Next, look for what Medicare applied to your Part B deductible. That annual amount rises from $283 in 2026 to $292 in 2027. You pay it with either supplement. Check your Medigap explanation of benefits to see whether the carrier has processed its share.",
+      "Finally, look for a remaining office copay. Certain visits can cost up to $20 under N. If the provider wants more than the statements show you owe, ask the billing office to identify each charge and verify the claim with Medicare before paying a disputed amount."
+    ],
+    [
+      "How much are predictable visits worth?",
+      "Compare the two AARP / UnitedHealthcare figures. Standard G adds $13.88 a month, or $166.56 for twelve months. Four qualifying office appointments at the full copay would use $80 of that difference. Nine at the same amount would cost $180 and put G ahead by $13.44, assuming no other differences.",
+      "An emergency department trip can change the result. With Plan N you may owe up to $50 if the visit ends without an inpatient admission. An overnight observation stay can still be outpatient care. Ask about admission status before estimating the bill.",
+      "Notice how tightly the three Plan N examples cluster. The highest and lowest differ by just $1.98 monthly. The G prices span $24.77. Comparing the same insurer for both letters can miss a more affordable G elsewhere."
+    ],
+    [
+      "When your doctor is across the state line",
+      "If you routinely see a specialist in Pennsylvania or Kentucky, ask whether that office accepts assignment for the specific service. A provider accepting assignment agrees to the Medicare-approved amount as full payment. Ohio residency alone gives you no assurance about another state’s billing rules.",
+      "Both standard policies travel with Original Medicare to providers who accept it nationwide. They help cover Part A inpatient cost sharing and eligible skilled nursing facility coinsurance. Neither turns a service Medicare excludes into a covered benefit simply because a doctor recommends it."
+    ],
+    [
+      "Can you change your mind later?",
+      "The first month you have Part B at age 65 or older starts a six-month federal opportunity to buy without medical underwriting. Afterward, switching from N to G can require a health review. If you lose coverage, have the insurer identify any guaranteed issue rights and eligible letters before you drop your policy."
+    ]
+  ],
+  "faqs": [
+    {
+      "q": "Does Ohio prohibit every bill from a Medicare provider?",
+      "a": "No. You can still owe deductibles, permitted cost sharing and charges for services Medicare does not cover. Check whether the practitioner and service fall within the statute."
+    },
+    {
+      "q": "Would purchasing G eliminate the need for Part D?",
+      "a": "Neither G nor a new N policy includes outpatient prescription coverage. Compare separate drug plans using your medications and pharmacy."
+    }
+  ]
+}

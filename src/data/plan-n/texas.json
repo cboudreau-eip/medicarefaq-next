@@ -1,0 +1,72 @@
+{
+  "slug": "texas",
+  "name": "Texas",
+  "abbr": "tx",
+  "area": "Harris County, ZIP 77532",
+  "date": "November 10, 2026",
+  "rates": [
+    [
+      "New Era Life",
+      "$132.03",
+      "$168.24"
+    ],
+    [
+      "Blue Cross Blue Shield",
+      "$137.57",
+      "$177.03"
+    ],
+    [
+      "AARP / UnitedHealthcare",
+      "$138.60",
+      "$176.73"
+    ],
+    [
+      "WPS Health Solutions",
+      "$163.33",
+      "$193.64"
+    ]
+  ],
+  "title": "Medicare Supplement Plan N in Texas",
+  "description": "Check Texas Plan N enrollment rights by age and disability, compare Harris County carrier prices and estimate what you could spend on doctor visits.",
+  "source": [
+    "Texas Department of Insurance Medicare supplement guide",
+    "https://tdi.texas.gov/pubs/consumer/medsup.html"
+  ],
+  "sections": [
+    [
+      "Who can buy Plan N in Texas?",
+      "For a Texan starting Medicare before 65, the reason for eligibility can change which supplement an insurer must offer. Check that first. A Houston area price for a new 65-year-old tells you little about the offer a younger applicant will receive.",
+      "Plan N works alongside Original Medicare Parts A and B. It can help pay a hospital deductible and much of your share of outpatient care. You still pay a premium for the supplement, even in months when you never see a doctor. That makes the effective date, the rate class and the copays worth checking together."
+    ],
+    [
+      "Three paths into Texas Medigap",
+      "Turning 65 with Part B already active? You get a fresh six months to shop for any Medigap policy sold to people in your situation, even if you previously bought a disability policy. If you start Part B later, count from the month it takes effect. Insurers cannot turn you down for poor health during that window.",
+      "Under 65 with a qualifying disability other than ALS or end-stage renal disease? The Texas Department of Insurance describes a six-month right beginning with Part B that guarantees access to Plan A. That is a Medigap letter, distinct from Medicare Part A. Ask insurers whether they will also consider you for N.",
+      "Texas gives people under 65 with ALS or end-stage renal disease broader options during open enrollment. Available choices include N, but its premium can be as much as twice the rate for a 65-year-old. Request the disability rate in writing and check the state guide for the different pricing rules on A, B and D."
+    ],
+    [
+      "Comparing a pair of Harris County quotes",
+      "New Era Life shows a monthly difference of $36.21 between N and standard G. That gives the Plan N buyer $434.52 a year to put toward costs that G would have paid. By contrast, the WPS premium difference comes to $363.72 per year. Your choice of company changes how much room you have in the budget.",
+      "Ask for a second quote showing any household discount separately. Find out whether another adult must apply, whether both policies have to stay active and how much you would pay alone. A discount that ends when a spouse changes plans can alter the calculation."
+    ],
+    [
+      "A year with specialists and an emergency visit",
+      "Imagine ten qualifying office appointments at up to $20 each and one emergency room visit without inpatient admission at up to $50. Together those copays could reach $250. At the New Era prices you would still have $184.52 in savings if all eleven visits cost the maximum and no other differences applied.",
+      "Before scheduling a specialist, ask whether the office accepts Medicare assignment. When a provider can legally bill above the approved amount, Plan N leaves Part B excess charges unpaid. Standard Plan G covers them. Both options leave the same annual Part B deductible to you, $283 for 2026 and $292 for 2027."
+    ],
+    [
+      "What to take to an enrollment call",
+      "Bring your Medicare start dates and paperwork for any group coverage that is ending. Ask the insurer whether medical questions or a waiting period for prior conditions could apply. Outside a protected period your health can affect approval, and a right to another letter does not necessarily extend to N."
+    ]
+  ],
+  "faqs": [
+    {
+      "q": "Is my Texas Plan N quote for both spouses?",
+      "a": "Each person buys a separate policy. Add both individual premiums after confirmed discounts to calculate the household bill."
+    },
+    {
+      "q": "Can Plan N cover my Medicare Advantage copays?",
+      "a": "No. If you are considering returning to Original Medicare, verify your right to leave your plan, your supplement approval and the date separate drug coverage can begin before making a change."
+    }
+  ]
+}

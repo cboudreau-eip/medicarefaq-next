@@ -1,0 +1,72 @@
+{
+  "slug": "michigan",
+  "name": "Michigan",
+  "abbr": "mi",
+  "area": "Wayne County, ZIP 48111",
+  "date": "September 10, 2026",
+  "rates": [
+    [
+      "Members Health",
+      "$89.47",
+      "$113.48"
+    ],
+    [
+      "McLaren Health Plan",
+      "$145.11",
+      "$158.63"
+    ],
+    [
+      "Priority Health",
+      "$160.21",
+      "$182.94"
+    ],
+    [
+      "Blue Cross Blue Shield of Michigan",
+      "$172.78",
+      "$191.31"
+    ]
+  ],
+  "title": "Medicare Supplement Plan N in Michigan",
+  "description": "Compare Wayne County premiums for Michigan Medigap Plan N and Plan G. See how office visits affect your costs and what to check before switching insurers.",
+  "source": [
+    "Michigan DIFS guidance on Medicare supplements",
+    "https://www.michigan.gov/difs/consumers/insurance/health-insurance/seniors/medicare-supp"
+  ],
+  "sections": [
+    [
+      "What changes when you switch Michigan insurers?",
+      "If your Michigan Plan N renewal just arrived, compare two prices before giving up benefits to save money. First, ask what another company charges for the same Plan N. Then ask what standard Plan G would cost. In one Wayne County example, the difference between two Plan N premiums was larger than the cost of moving up to G with either company.",
+      "With a regular, standardized Medigap policy, your ability to keep a physician depends on whether the practice sees patients with Original Medicare. A familiar insurer logo does not mean you need to follow that company’s Medicare Advantage provider directory. Ask separately about any Medicare SELECT restrictions."
+    ],
+    [
+      "How much does the company name cost?",
+      "In the sample, Priority Health and McLaren differ by $15.10 per month for the same basic Plan N benefits. Over twelve months that adds up to $181.20. McLaren’s own Plan G costs $158.63, slightly less than Priority’s Plan N. Ask for an offer in writing before assuming either price applies to you.",
+      "Compare the legal insurer on your renewal with the name on the new application. Ask each company for the premium after any introductory discount expires and whether your age affects future bills. Keep the start date and payment frequency identical on both quotes."
+    ],
+    [
+      "Would eight appointments use up your savings?",
+      "Using McLaren’s figures, choosing N frees up $13.52 each month, or $162.24 over a full year. Suppose you have eight office visits subject to the maximum $20 copayment after satisfying the deductible. That would leave just $2.24 of the premium savings. With only two such visits you would keep $122.24.",
+      "Check last year’s Medicare Summary Notices for actual visits. A lab test is a separate service, so counting every claim line as an office visit can inflate your estimate. Allow up to $50 for an emergency room visit if you leave without an inpatient admission. Plan N also leaves you responsible for any permitted Part B excess charges. Standard G pays those charges and removes both visit copays."
+    ],
+    [
+      "What stays on your Michigan household budget?",
+      "Both letters help with the inpatient Part A deductible, hospital coinsurance and coinsurance for qualifying skilled nursing care. Neither pays your annual Part B deductible of $283 in 2026 or $292 in 2027. Keep paying your Part B premium and budget separately for prescriptions if you need a Part D plan.",
+      "A spouse needs an individual supplement. If one of you is still working, compare the dates on each Medicare card separately. One person’s chance to buy without health screening may end months before the other’s begins."
+    ],
+    [
+      "Before you give up an existing policy",
+      "Michigan’s Department of Insurance and Financial Services explains when a company can review your health. Your federal six-month Medigap open enrollment starts the first month you are at least 65 and have Part B. Later, an insurer may decline an application unless a protection applies.",
+      "If a plan is ending, save the termination notice. Ask DIFS which letters you have the right to buy and when to apply. A guaranteed issue right may leave Plan N off the list. Secure written acceptance and confirm when replacement coverage starts before canceling anything."
+    ]
+  ],
+  "faqs": [
+    {
+      "q": "Will changing Plan N companies reset my Part B deductible?",
+      "a": "Medicare tracks that deductible by calendar year. Replacing a supplement midyear does not restart it. Keep the latest Medicare notice if the new insurer needs to reconcile a claim."
+    },
+    {
+      "q": "Can I wait until fall to switch from N to G?",
+      "a": "You can apply at other times. The annual fall election period for drug and Medicare Advantage plans does not guarantee acceptance into a Michigan Medigap policy."
+    }
+  ]
+}
