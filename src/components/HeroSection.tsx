@@ -17,17 +17,35 @@ const trustItems = [
 const HERO_BG = "/images/hero-bg.webp";
 const AEP_TEST_HERO_BG = "/images/hero-aep-couple.jpg";
 
-export default function HeroSection({ headline, aepPreview = false, description, primaryCta, prioritizeImage = false, backgroundImage, tallerPreview = false }: { headline?: string; aepPreview?: boolean; description?: string; prioritizeImage?: boolean; backgroundImage?: string; tallerPreview?: boolean; primaryCta?: { label: string; href: string; id: string } } = {}) {
+export default function HeroSection({ headline, aepPreview = false, description, primaryCta, prioritizeImage = false, mobileImage, backgroundImage, tallerPreview = false }: { headline?: string; aepPreview?: boolean; description?: string; prioritizeImage?: boolean; mobileImage?: string; backgroundImage?: string; tallerPreview?: boolean; primaryCta?: { label: string; href: string; id: string } } = {}) {
+  const mobileMedia = "(max-width: 639px)"
+  const imageSrc = backgroundImage ?? (aepPreview ? AEP_TEST_HERO_BG : HERO_BG)
+  const image = (
+    <img
+      fetchPriority={prioritizeImage ? "high" : undefined}
+      src={imageSrc}
+      alt=""
+      className={`w-full h-full object-cover ${backgroundImage ? "object-[75%_center] md:object-center" : aepPreview ? "object-[35%_center] md:object-center" : ""}`}
+    />
+  )
   return (
     <section className="relative overflow-hidden">
       {/* Background image with overlay */}
       <div className="absolute inset-0">
-        <img
-          fetchPriority={prioritizeImage ? "high" : undefined}
-          src={backgroundImage ?? (aepPreview ? AEP_TEST_HERO_BG : HERO_BG)}
-          alt=""
-          className={`w-full h-full object-cover ${backgroundImage ? "object-[75%_center] md:object-center" : aepPreview ? "object-[35%_center] md:object-center" : ""}`}
-        />
+        {mobileImage ? (
+          <>
+            {prioritizeImage && (
+              <>
+                <link rel="preload" as="image" media={mobileMedia} href={mobileImage} fetchPriority="high" />
+                <link rel="preload" as="image" media="(min-width: 640px)" href={imageSrc} fetchPriority="high" />
+              </>
+            )}
+            <picture className="block w-full h-full">
+              <source media={mobileMedia} srcSet={mobileImage} />
+              {image}
+            </picture>
+          </>
+        ) : image}
         <div className="absolute inset-0 bg-gradient-to-r from-[#1B2A4A]/95 via-[#1B2A4A]/80 to-[#1B2A4A]/40" />
       </div>
       {/* Content */}
