@@ -5,11 +5,11 @@ import PageContent from "./PageContent";
 export const metadata: Metadata = {
   title: "Medicare Part B Late Enrollment Penalty Calculator | MedicareFAQ",
   description:
-    "Calculate your Medicare Part B late enrollment penalty instantly. Enter when you became eligible and when you enrolled to see your permanent monthly penalty amount and lifetime cost.",
+    "Estimate your Part B late enrollment penalty at 2027 rates using the end of your initial enrollment window and your sign-up month.",
   openGraph: {
     title: "Medicare Part B Late Enrollment Penalty Calculator",
     description:
-      "Find out exactly how much your Part B late enrollment penalty will cost you — monthly and over your lifetime.",
+      "Estimate your Part B late enrollment penalty at 2027 rates using the end of your initial enrollment window and your sign-up month.",
     url: "https://www.medicarefaq.com/tools/part-b-penalty-calculator",
     type: "website",
   },
@@ -23,7 +23,7 @@ export default function Page() {
     "@context": "https://schema.org",
     "@type": "WebApplication",
     name: "Medicare Part B Late Enrollment Penalty Calculator | MedicareFAQ",
-    description: "Calculate your Medicare Part B late enrollment penalty instantly. Enter when you became eligible and when you enrolled to see your permanent monthly penalty amount and lifetime cost.",
+    description: "Estimate your Part B late enrollment penalty at 2027 rates using the end of your initial enrollment window and your sign-up month.",
     url: "https://www.medicarefaq.com/tools/part-b-penalty-calculator/",
     publisher: {
       "@type": "Organization",

@@ -3,11 +3,11 @@ import SiteLayout from "@/components/SiteLayout";
 import PageContent from "./PageContent";
 
 export const metadata: Metadata = {
-  title: "How Much Does Medicare Cost in 2026? | Medicare Premiums & Deductibles",
-  description: "See the 2026 Medicare costs for Parts A, B, C, and D — including premiums, deductibles, coinsurance, and out-of-pocket limits. Updated for 2026.",
+  title: "How Much Does Medicare Cost in 2027? | Medicare Premiums & Deductibles",
+  description: "See the 2027 Medicare costs for Parts A, B, C, and D — including premiums, deductibles, coinsurance, and out-of-pocket limits. Updated for 2027.",
   openGraph: {
-    title: "How Much Does Medicare Cost in 2026? | Medicare Premiums & Deductibles",
-    description: "See the 2026 Medicare costs for Parts A, B, C, and D — including premiums, deductibles, coinsurance, and out-of-pocket limits. Updated for 2026.",
+    title: "How Much Does Medicare Cost in 2027? | Medicare Premiums & Deductibles",
+    description: "See the 2027 Medicare costs for Parts A, B, C, and D — including premiums, deductibles, coinsurance, and out-of-pocket limits. Updated for 2027.",
     url: "https://www.medicarefaq.com/original-medicare/medicare-costs/",
     type: "article",
     images: [{ url: "https://www.medicarefaq.com/images/medicarefaq-cover.jpg" }],
@@ -21,10 +21,10 @@ export default function Page() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    headline: "How Much Does Medicare Cost in 2026? | Medicare Premiums & Deductibles",
-    description: "See the 2026 Medicare costs for Parts A, B, C, and D — including premiums, deductibles, coinsurance, and out-of-pocket limits. Updated for 2026.",
+    headline: "How Much Does Medicare Cost in 2027? | Medicare Premiums & Deductibles",
+    description: "See the 2027 Medicare costs for Parts A, B, C, and D — including premiums, deductibles, coinsurance, and out-of-pocket limits. Updated for 2027.",
     url: "https://www.medicarefaq.com/original-medicare/medicare-costs/",
-    dateModified: "2026-01-01",
+    dateModified: "2026-12-16",
     author: { "@type": "Organization", name: "MedicareFAQ" },
     publisher: {
       "@type": "Organization",

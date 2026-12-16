@@ -5,13 +5,13 @@ import GuideCta from "@/components/GuideCta";
 /**
  * What Does It Cost? Page
  * Design: Comprehensive cost breakdown with comparison tables,
- * premium calculators, and visual cost breakdowns for 2026.
+ * premium calculators, and visual cost breakdowns for 2027.
  */
 
 import { useState, useEffect } from "react";
 
 import { trackPhoneClick } from "@/lib/analytics";
-import { MEDICARE_COSTS } from "@/lib/medicare-costs";
+import { faqs } from "./cost-faqs";
 import {
   ChevronRight,
   ChevronDown,
@@ -34,7 +34,7 @@ import {
 /* ------------------------------------------------------------------ */
 
 const tableOfContents = [
-  { id: "overview", label: "2026 Cost Overview" },
+  { id: "overview", label: "2027 Cost Overview" },
   { id: "part-a", label: "Part a Costs" },
   { id: "part-b", label: "Part B Costs" },
   { id: "part-d", label: "Part D Costs" },
@@ -48,106 +48,79 @@ const tableOfContents = [
 
 const partACosts = [
   { item: "Part A Premium", amount: "$0", note: "For most people (40+ quarters of work)" },
-  { item: "Part A Premium (no work history)", amount: "$565/mo", note: "If you don't qualify for premium-free Part A" },
-  { item: "Hospital Deductible", amount: "$1,736", note: "Per benefit period (not per year)" },
+  { item: "Part A buy-in premium", amount: "$328 or $597/mo", note: "Usually $328 with 30 to 39 qualifying quarters or $597 with fewer than 30" },
+  { item: "Hospital Deductible", amount: "$1,776", note: "Per benefit period (not per year)" },
   { item: "Days 1–60 Coinsurance", amount: "$0/day", note: "After meeting the deductible" },
-  { item: "Days 61–90 Coinsurance", amount: "$434/day", note: "For each day of inpatient hospital stay" },
-  { item: "Lifetime Reserve Days (91+)", amount: "$868/day", note: "60 lifetime reserve days total" },
-  { item: "Skilled Nursing Facility (Days 21–100)", amount: "$217/day", note: "After first 20 days covered in full" },
+  { item: "Days 61–90 Coinsurance", amount: "$444/day", note: "For each day of inpatient hospital stay" },
+  { item: "Lifetime Reserve Days (91+)", amount: "$888/day", note: "60 lifetime reserve days total" },
+  { item: "Skilled Nursing Facility (Days 21–100)", amount: "$222/day", note: "After first 20 days covered in full" },
 ];
 
 const partBCosts = [
-  { item: "Standard Monthly Premium", amount: "$202.90/mo", note: "Most beneficiaries pay this amount" },
-  { item: "Annual Deductible", amount: "$283", note: "Must be met before Medicare pays" },
+  { item: "Standard Monthly Premium", amount: "$209.40/mo", note: "Most beneficiaries pay this amount" },
+  { item: "Annual Deductible", amount: "$292", note: "Applies to most services" },
   { item: "Coinsurance", amount: "20%", note: "You pay 20% of Medicare-approved amount after deductible" },
-  { item: "Outpatient Surgery", amount: "20%", note: "After deductible, in Medicare-approved facilities" },
+  { item: "Outpatient Surgery", amount: "20%", note: "Facility charges may also apply" },
   { item: "Doctor Visits", amount: "20%", note: "After deductible for office and specialist visits" },
   { item: "Durable Medical Equipment", amount: "20%", note: "Wheelchairs, walkers, hospital beds, etc." },
 ];
 
 const partDCosts = [
-  { item: "Average Monthly Premium", amount: "~$34.50/mo", note: "Varies by plan and location" },
-  { item: "Annual Deductible", amount: "Up to $615", note: "Some plans have $0 deductible" },
-  { item: "Initial Coverage Phase", amount: "25% coinsurance", note: "Until drug costs reach $5,030" },
-  { item: "Coverage Gap (Donut Hole)", amount: "$0 for generics", note: "Eliminated for brand-name drugs in 2025; $2,000 OOP cap in 2026" },
-  { item: "Out-of-Pocket Cap", amount: "$2,000", note: "New for 2025 - maximum you pay annually for Part D drugs" },
+  { item: "Stand-alone monthly premium", amount: "$36 projected average", note: "Your plan sets its own premium" },
+  { item: "Annual Deductible", amount: "Up to $700", note: "Some plans have $0 deductible" },
+  { item: "Initial coverage", amount: "Typically 25% under the standard benefit", note: "Your plan may use copays or different coinsurance" },
+  { item: "Catastrophic coverage", amount: "$0", note: "For covered Part D drugs after reaching the annual threshold" },
+  { item: "Annual out-of-pocket limit", amount: "$2,400", note: "Excludes premiums and noncovered drugs" },
 ];
 
 const irmaaBrackets = [
-  { income: `${MEDICARE_COSTS.irmaa.individualLevel1} or less (single) / ${MEDICARE_COSTS.irmaa.jointLevel1} or less (joint)`, partB: MEDICARE_COSTS.partB.monthlyPremium, partD: "$0.00" },
-  { income: `${MEDICARE_COSTS.irmaa.individualLevel2} / ${MEDICARE_COSTS.irmaa.jointLevel2}`, partB: MEDICARE_COSTS.irmaa.partBWithLevel2, partD: MEDICARE_COSTS.irmaa.partDAdditionLevel2 },
-  { income: `${MEDICARE_COSTS.irmaa.individualLevel3} / ${MEDICARE_COSTS.irmaa.jointLevel3}`, partB: MEDICARE_COSTS.irmaa.partBWithLevel3, partD: MEDICARE_COSTS.irmaa.partDAdditionLevel3 },
-  { income: `${MEDICARE_COSTS.irmaa.individualLevel4} / ${MEDICARE_COSTS.irmaa.jointLevel4}`, partB: MEDICARE_COSTS.irmaa.partBWithLevel4, partD: MEDICARE_COSTS.irmaa.partDAdditionLevel4 },
-  { income: `${MEDICARE_COSTS.irmaa.individualLevel5} / ${MEDICARE_COSTS.irmaa.jointLevel5}`, partB: MEDICARE_COSTS.irmaa.partBWithLevel5, partD: MEDICARE_COSTS.irmaa.partDAdditionLevel5 },
-  { income: `${MEDICARE_COSTS.irmaa.individualLevel6} / ${MEDICARE_COSTS.irmaa.jointLevel6}`, partB: MEDICARE_COSTS.irmaa.partBWithLevel6, partD: MEDICARE_COSTS.irmaa.partDAdditionLevel6 },
+  {"income":"Up to $112,000 / Up to $224,000","partB":"$209.40","partD":"$0.00"},
+  {"income":"Over $112,000 to $141,000 / Over $224,000 to $282,000","partB":"$293.10","partD":"$15.40"},
+  {"income":"Over $141,000 to $177,000 / Over $282,000 to $354,000","partB":"$418.80","partD":"$39.70"},
+  {"income":"Over $177,000 to $212,000 / Over $354,000 to $424,000","partB":"$544.40","partD":"$64.00"},
+  {"income":"Over $212,000 but under $500,000 / Over $424,000 but under $750,000","partB":"$670.00","partD":"$88.30"},
+  {"income":"$500,000 or more / $750,000 or more","partB":"$711.80","partD":"$96.40"},
 ];
 
 const totalCostScenarios = [
   {
-    name: "Original Medicare ++ Medigap Plan G ++ Part D",
-    monthly: "$350–$550/mo",
-    annual: "$4,200–$6,600/yr",
-    maxOOP: "Predictable - very low out-of-pocket after premiums",
+    name: "Original Medicare + Medigap Plan G + Part D",
+    monthly: "$395.40",
+    annual: "$4,744.80",
+    maxOOP: "Drug and medical costs are separate",
     color: "bg-blue-600",
     items: [
-      "Part B Premium: $202.90/mo",
-      "Medigap Plan G: $100–$300/mo (varies by age/state)",
-      "Part D Premium: ~$35/mo",
-      "Part B Deductible: $283/yr (only out-of-pocket cost with Plan G)",
+      "Part B Premium: $209.40/mo",
+      "Example Plan G premium of $150/mo",
+      "Example Part D premium of $36/mo",
+      "You pay the $292 Part B deductible with standard Plan G",
     ],
   },
   {
     name: "Medicare Advantage (Part C)",
-    monthly: "$0–$150/mo",
-    annual: "$0–$1,800/yr (premiums only)",
-    maxOOP: "Up to $9,250 in-network MOOP in 2026",
+    monthly: "$209.40",
+    annual: "$2,512.80",
+    maxOOP: "See your plan’s medical limit",
     color: "bg-teal-600",
     items: [
-      "Part B Premium: $202.90/mo (still required)",
-      "Plan Premium: Many plans are $0/mo",
-      "Copays per visit: $10–$50 depending on service",
-      "Maximum Out-of-Pocket: Up to $9,250/yr in-network",
+      "Part B Premium: $209.40/mo (still required)",
+      "Example plan premium of $0 with drug coverage",
+      "Check visit copays and prescription costs separately",
+      "Confirm that your doctors and hospitals are in network",
     ],
   },
   {
     name: "Original Medicare Only (No Supplement)",
-    monthly: "$202.90/mo",
-    annual: "$2,220/yr (premiums only)",
+    monthly: "$209.40",
+    annual: "$2,512.80",
     maxOOP: "Unlimited - no cap on out-of-pocket costs",
     color: "bg-amber-600",
     items: [
-      "Part B Premium: $202.90/mo",
-      "20% coinsurance on all Part B services",
-      "Hospital deductible: $1,736 per benefit period",
+      "Part B Premium: $209.40/mo",
+      "Usually 20% coinsurance for covered Part B care after the deductible",
+      "Hospital deductible: $1,776 per benefit period",
       "No maximum out-of-pocket limit",
     ],
-  },
-];
-
-const faqs = [
-  {
-    question: "Is Medicare Free?",
-    answer: "Part A is premium-free for most people who worked and paid Medicare taxes for 10+ years (40 quarters). However, Part B has a monthly premium ($202.90 in 2026), and you'll also pay deductibles, coinsurance, and copays. Most people also add supplemental coverage (Medigap or Medicare Advantage) which may have additional premiums.",
-  },
-  {
-    question: "What's the most I could pay out-of-pocket in a year?",
-    answer: "With Original Medicare alone, there is NO maximum out-of-pocket limit - your costs are theoretically unlimited. With a Medigap Plan G, your only out-of-pocket cost is the $283 Part B deductible. With Medicare Advantage, the maximum out-of-pocket is capped at $9,250 in-network for 2026.",
-  },
-  {
-    question: "Do I Have to Pay the Part B Premium Even with Medicare Advantage?",
-    answer: "Yes. You must continue paying your Part B premium ($202.90/mo in 2026) regardless of whether you choose Original Medicare or Medicare Advantage. The Medicare Advantage plan premium is in addition to your Part B premium, though many MA plans have $0 additional premiums.",
-  },
-  {
-    question: "What is IRMAA and Will it Affect Me?",
-    answer: `IRMAA (Income-Related Monthly Adjustment Amount) is a surcharge added to your Part B and Part D premiums if your modified adjusted gross income exceeds certain thresholds. It's based on your tax return from 2 years prior. In ${MEDICARE_COSTS.currentYear}, IRMAA kicks in for individuals earning above ${MEDICARE_COSTS.irmaa.individualLevel1} or couples above ${MEDICARE_COSTS.irmaa.jointLevel1}.`,
-  },
-  {
-    question: "Can I Get Help Paying for Medicare?",
-    answer: "Yes. Programs like Medicare Savings Programs (MSPs), Extra Help/Low-Income Subsidy (LIS), and Medicaid can help cover premiums, deductibles, and copays. State Health Insurance Assistance Programs (SHIPs) can help you apply. Contact your local SHIP or call 1-800-MEDICARE for assistance.",
-  },
-  {
-    question: "How Much Does a Medigap Plan Cost?",
-    answer: "Medigap premiums vary significantly based on your age, location, gender, tobacco use, and the plan letter you choose. Plan G (the most popular) typically ranges from $100–$300/month. Plans are standardized by letter, so benefits are the same regardless of the insurance company - only the premium differs.",
   },
 ];
 
@@ -207,11 +180,11 @@ export default function PageContent() {
             <div className="w-12 h-12 rounded-xl bg-emerald-500/20 flex items-center justify-center">
               <DollarSign className="w-6 h-6 text-emerald-300" aria-hidden="true" />
             </div>
-            <span className="text-sm font-semibold text-emerald-300 uppercase tracking-wider">2026 Cost Guide</span>
+            <span className="text-sm font-semibold text-emerald-300 uppercase tracking-wider">2027 Cost Guide</span>
           </div>
 
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight mb-6 max-w-3xl">
-            How Much Does Medicare Cost in 2026?
+            How Much Does Medicare Cost in 2027?
           </h1>
           <p className="text-lg md:text-xl text-slate-300 max-w-2xl mb-10 leading-relaxed">
             A complete breakdown of every Medicare <strong>premium</strong>, <strong>deductible</strong>, <strong>coinsurance</strong>, and out-of-pocket cost - plus how to minimize what you pay.
@@ -220,10 +193,10 @@ export default function PageContent() {
           {/* Quick cost stats */}
           <dl className="grid grid-cols-2 md:grid-cols-4 gap-4">
             {[
-              { label: "Part B Premium", value: "$202.90/mo" },
-              { label: "Part B Deductible", value: "$283/yr" },
-              { label: "Hospital Deductible", value: "$1,736" },
-              { label: "Part D OOP Cap", value: "$2,000" },
+              { label: "Part B Premium", value: "$209.40/mo" },
+              { label: "Part B Deductible", value: "$292/yr" },
+              { label: "Hospital Deductible", value: "$1,776" },
+              { label: "Part D OOP Cap", value: "$2,400" },
             ].map((stat) => (
               <div key={stat.label} className="bg-white/10 backdrop-blur-sm rounded-xl p-4 border border-white/10">
                 <dt className="text-xs text-slate-400 mb-1">{stat.label}</dt>
@@ -234,7 +207,7 @@ export default function PageContent() {
           {/* Answer Block - AI Overview optimized */}
           <div className="mt-10 bg-white rounded-xl p-6 shadow-sm">
             <p className="text-base text-slate-800 leading-relaxed">
-              <strong>Most people pay $202.90 per month for Medicare Part B in 2026.</strong> Part A is premium-free if you worked 10+ years. The Part A hospital deductible is $1,736 per benefit period. Part D drug plans average $34.50/month with a $2,000 annual out-of-pocket cap. Total Medicare costs range from $203/month (Original Medicare only) to $350-$550/month with supplemental coverage.
+              <strong>The standard Part B premium is $209.40 a month in 2027.</strong> Most people pay no Part A premium. Budget separately for the $1,776 hospital deductible per benefit period and any drug or supplemental plan premiums.
             </p>
           </div>
         </div>
@@ -281,9 +254,9 @@ export default function PageContent() {
           <main className="flex-1 min-w-0 order-first">
             {/* Overview */}
             <section id="overview" className="mb-16 scroll-mt-24">
-              <h2 className="text-3xl font-bold text-slate-900 mb-6">2026 Medicare Cost Overview</h2>
+              <h2 className="text-3xl font-bold text-slate-900 mb-6">2027 Medicare Cost Overview</h2>
               <p className="text-lg text-slate-600 mb-6 leading-relaxed">
-                Medicare isn't free - even with <strong>premium-free Part A</strong>, most beneficiaries pay <strong>several hundred dollars per month</strong> when you factor in Part B premiums, supplemental coverage, and prescription drug plans. Understanding these costs upfront helps you budget effectively and choose the right coverage.
+                Start with the premiums you pay every month, then add the care and prescriptions you expect to use. See the <a className="underline" href="https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles">CMS Part A and B figures</a> and <a className="underline" href="https://www.cms.gov/files/document/2027-announcement.pdf#page=95">Part D limits</a> for the underlying amounts.
               </p>
               <aside aria-label="Important warning about out-of-pocket maximum" className="bg-amber-50 border border-amber-200 rounded-xl p-5 mb-8">
                 <div className="flex items-start gap-3">
@@ -314,7 +287,7 @@ export default function PageContent() {
                   <thead>
                     <tr className="bg-blue-50">
                       <th className="text-left p-4 font-semibold text-slate-700">Cost Item</th>
-                      <th className="text-left p-4 font-semibold text-slate-700">2026 Amount</th>
+                      <th className="text-left p-4 font-semibold text-slate-700">2027 Amount</th>
                       <th className="text-left p-4 font-semibold text-slate-700">Notes</th>
                     </tr>
                   </thead>
@@ -340,7 +313,7 @@ export default function PageContent() {
                 <h2 className="text-3xl font-bold text-slate-900"><strong>Part B</strong> Costs (Medical Insurance)</h2>
               </div>
               <p className="text-lg text-slate-600 mb-6">
-                Part B covers doctor visits, outpatient care, preventive services, durable medical equipment, and more. Everyone pays a monthly <strong>premium</strong>, and there's a 20% <strong>coinsurance</strong> with no annual cap.
+                Part B covers outpatient care, equipment and many preventive services. After the deductible, you generally pay 20% of the Medicare-approved amount for covered services. Many preventive services cost $0 when eligibility and assignment requirements are met.
               </p>
 
               <div className="overflow-x-auto rounded-xl border border-slate-200">
@@ -348,7 +321,7 @@ export default function PageContent() {
                   <thead>
                     <tr className="bg-teal-50">
                       <th className="text-left p-4 font-semibold text-slate-700">Cost Item</th>
-                      <th className="text-left p-4 font-semibold text-slate-700">2026 Amount</th>
+                      <th className="text-left p-4 font-semibold text-slate-700">2027 Amount</th>
                       <th className="text-left p-4 font-semibold text-slate-700">Notes</th>
                     </tr>
                   </thead>
@@ -368,7 +341,7 @@ export default function PageContent() {
                 <div className="flex items-start gap-3">
                   <Info className="w-5 h-5 text-teal-600 shrink-0 mt-0.5" aria-hidden="true" />
                   <p className="text-sm text-teal-800">
-                    <strong>Key Takeaway:</strong> The 20% Part B coinsurance has no annual limit. A single hospital outpatient procedure could cost you thousands. This is the primary reason most people purchase a <strong>Medigap</strong> supplement or choose <strong>Medicare Advantage</strong>.
+                    <strong>Budget tip</strong> Original Medicare has no yearly limit on your share of covered medical costs. Check how supplemental coverage would affect what you pay.
                   </p>
                 </div>
               </aside>
@@ -383,7 +356,7 @@ export default function PageContent() {
                 <h2 className="text-3xl font-bold text-slate-900"><strong>Part D</strong> Costs (Prescription Drugs)</h2>
               </div>
               <p className="text-lg text-slate-600 mb-6">
-                Part D covers prescription medications. Plans are offered by private insurers and costs vary by plan. A major improvement starting in 2025: the annual <strong>out-of-pocket maximum</strong> cap of $2,000.
+                For 2027, CMS <a className="underline" href="https://www.cms.gov/newsroom/press-releases/medicare-advantage-medicare-prescription-drug-programs-expected-remain-stable-2027">projects a $36 national monthly average</a> for stand-alone Part D plans. Compare your local premium and prescription costs using your pharmacy and medication list.
               </p>
 
               <div className="overflow-x-auto rounded-xl border border-slate-200">
@@ -391,7 +364,7 @@ export default function PageContent() {
                   <thead>
                     <tr className="bg-purple-50">
                       <th className="text-left p-4 font-semibold text-slate-700">Cost Item</th>
-                      <th className="text-left p-4 font-semibold text-slate-700">2026 Amount</th>
+                      <th className="text-left p-4 font-semibold text-slate-700">2027 Amount</th>
                       <th className="text-left p-4 font-semibold text-slate-700">Notes</th>
                     </tr>
                   </thead>
@@ -411,7 +384,7 @@ export default function PageContent() {
                 <div className="flex items-start gap-3">
                   <CheckCircle2 className="w-5 h-5 text-green-600 shrink-0 mt-0.5" aria-hidden="true" />
                   <p className="text-sm text-green-800">
-                    <strong>Good News:</strong> The Inflation Reduction Act introduced a $2,000 annual <strong>out-of-pocket cap</strong> for Part D prescription drugs starting in 2025. This eliminates the catastrophic coverage phase and protects you from unlimited drug costs.
+                    <strong>What counts toward the limit?</strong> Your deductible and qualifying payments for covered Part D drugs count toward $2,400. Monthly premiums and noncovered drugs are separate. The former coverage gap ended in 2025.
                   </p>
                 </div>
               </aside>
@@ -426,7 +399,7 @@ export default function PageContent() {
                 <h2 className="text-3xl font-bold text-slate-900"><strong>Medigap</strong> (Medicare Supplement) Costs</h2>
               </div>
               <p className="text-lg text-slate-600 mb-6">
-                <strong>Medigap</strong> plans help cover the "gaps" in Original Medicare - deductibles, coinsurance, and copays. Plans are standardized by letter (A, B, C, D, F, G, K, L, M, N) so benefits are identical across insurers.
+                Medigap helps cover certain costs under Original Medicare. In most states the same plan letter has standardized basic benefits. Massachusetts, Minnesota and Wisconsin use different systems.
               </p>
 
               <div className="grid md:grid-cols-2 gap-4 mb-6">
@@ -434,15 +407,15 @@ export default function PageContent() {
                   {
                     plan: "Plan G",
                     label: "Most Popular",
-                    premium: "$100–$300/mo",
-                    covers: "Everything except Part B deductible ($283/yr)",
+                    premium: "Request a local quote",
+                    covers: "Standard Plan G leaves the $292 Part B deductible to you.",
                     color: "border-indigo-300 bg-indigo-50",
                   },
                   {
                     plan: "Plan N",
                     label: "Budget-Friendly",
-                    premium: "$75–$225/mo",
-                    covers: "Most costs, but has small copays ($20 office / $50 ER)",
+                    premium: "Request a local quote",
+                    covers: "You pay the Part B deductible, some visit copays and any Part B excess charges.",
                     color: "border-slate-300 bg-slate-50",
                   },
                 ].map((plan) => (
@@ -477,10 +450,10 @@ export default function PageContent() {
               <div className="bg-orange-50 border border-orange-200 rounded-xl p-6 mb-6">
                 <dl className="grid grid-cols-2 md:grid-cols-4 gap-4">
                   {[
-                    { label: "Avg. Monthly Premium", value: "$0–$50" },
-                    { label: "PCP Copay", value: "$0–$20" },
-                    { label: "Specialist Copay", value: "$20–$50" },
-                    { label: "Max OOP (In-Network)", value: "$9,250" },
+                    { label: "Monthly plan premium", value: "Varies" },
+                    { label: "Primary care", value: "Check copay" },
+                    { label: "Specialist", value: "Check copay" },
+                    { label: "Medical limit", value: "Plan specific" },
                   ].map((stat) => (
                     <div key={stat.label}>
                       <dt className="text-xs text-orange-700 mb-1">{stat.label}</dt>
@@ -494,7 +467,7 @@ export default function PageContent() {
                 <div className="flex items-start gap-3">
                   <AlertTriangle className="w-5 h-5 text-amber-600 shrink-0 mt-0.5" aria-hidden="true" />
                   <p className="text-sm text-amber-800">
-                    <strong>Remember:</strong> You still pay the Part B <strong>premium</strong> ($202.90/mo) even with a $0-premium Medicare Advantage plan. And while premiums are lower, you'll pay <strong>copays</strong> and <strong>coinsurance</strong> each time you use services, up to the plan's <strong>maximum out-of-pocket</strong> limit.
+                    <strong>Remember</strong> to include your Part B premium even with a $0-premium plan. Some plans reduce that premium. Check your Summary of Benefits for medical cost sharing and the annual limit on covered medical services.
                   </p>
                 </div>
               </aside>
@@ -504,7 +477,7 @@ export default function PageContent() {
             <section id="total-costs" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-slate-900 mb-6">Total Monthly Cost Scenarios</h2>
               <p className="text-lg text-slate-600 mb-8">
-                Here's what you can expect to pay each month under the three most common Medicare coverage paths:
+                These examples assume premium-free Part A and standard Part B with no extra charges or premium reductions. The totals cover premiums only. The $150 Plan G and $36 drug plan premiums are examples, not quotes.
               </p>
 
               <div className="space-y-6">
@@ -514,17 +487,17 @@ export default function PageContent() {
                       <h3 className="text-lg font-bold">{scenario.name}</h3>
                     </div>
                     <div className="p-6">
-                      <dl className="grid grid-cols-3 gap-4 mb-4">
+                      <dl className="grid sm:grid-cols-3 gap-4 mb-4">
                         <div>
-                          <dt className="text-xs text-slate-500 mb-1">Monthly Cost</dt>
+                          <dt className="text-xs text-slate-500 mb-1">Monthly premiums</dt>
                           <dd className="text-xl font-bold text-slate-900">{scenario.monthly}</dd>
                         </div>
                         <div>
-                          <dt className="text-xs text-slate-500 mb-1">Annual Cost</dt>
+                          <dt className="text-xs text-slate-500 mb-1">Annual premiums</dt>
                           <dd className="text-xl font-bold text-slate-900">{scenario.annual}</dd>
                         </div>
                         <div>
-                          <dt className="text-xs text-slate-500 mb-1">Max Out-of-Pocket</dt>
+                          <dt className="text-xs text-slate-500 mb-1">Cost sharing</dt>
                           <dd className="text-sm font-semibold text-slate-700">{scenario.maxOOP}</dd>
                         </div>
                       </dl>
@@ -546,7 +519,7 @@ export default function PageContent() {
             <section id="irmaa" className="mb-16 scroll-mt-24">
               <h2 className="text-3xl font-bold text-slate-900 mb-6"><strong>IRMAA</strong> Surcharges (Higher-Income Beneficiaries)</h2>
               <p className="text-lg text-slate-600 mb-6">
-                If your modified adjusted gross income (MAGI) exceeds certain thresholds, you'll pay higher Part B and Part D premiums. This is called <strong>IRMAA</strong> - the Income-Related Monthly Adjustment Amount. It's based on your tax return from <strong>2 years prior</strong>.
+                Social Security generally uses 2025 modified adjusted gross income to set 2027 income-related monthly adjustment amounts (IRMAA). The Part B column includes the standard premium. Add the Part D surcharge to your plan premium. Separate rules apply to married people filing separately.
               </p>
 
               <div className="overflow-x-auto rounded-xl border border-slate-200">

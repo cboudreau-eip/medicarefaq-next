@@ -10037,48 +10037,223 @@ export const blogArticles: BlogArticleData[] = [
       slug: "amazon-rx-pass",
       seo: {
       focusKeyword: "",
-        title: "Amazon RxPass and Medicare: What Seniors Need to Know",
-        description: "Amazon's RxPass offers generic medications for a flat monthly fee, but Medicare beneficiaries face important restrictions. Learn what RxPass covers and whe",
+        title: "Amazon RxPass and Medicare Part D Costs for 2027",
+        description: "Compare Amazon RxPass with 2027 Medicare Part D costs. See who qualifies, how the $5 subscription works and when it may lower your prescription costs.",
         canonical: "https://www.medicarefaq.com/blog/amazon-rx-pass/",
         ogImage: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&h=500&fit=crop",
       },
-      title: "Amazon RxPass and Medicare: What You Need to Know",
-      excerpt: "Amazon's RxPass offers generic medications for a flat monthly fee, but Medicare beneficiaries face important restrictions. Learn what RxPass covers and whether it\'s compatible with your Medicare coverage.",
+      title: "Amazon RxPass and Medicare Part D: Compare Costs for 2027",
+      excerpt: "Compare Amazon RxPass with 2027 Medicare Part D costs. See who qualifies, how the $5 subscription works and when it may lower your prescription costs.",
       category: "Medicare Plans",
       categoryColor: "#1B2A4A",
       date: "April 8, 2026",
+      dateUpdated: "December 16, 2026",
       author: "David Haass",
       reviewer: "Ashlee Zareczny",
       readTime: "7 min read",
       featured: false,
       image: "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=800&h=500&fit=crop",
       imageAlt: "Several blister packs of pills and capsules scattered on a light blue surface",
-      keyTakeaways: ["Amazon RxPass offers generic medications for $5/month but isn't integrated with Medicare", "Medicare beneficiaries can use RxPass only if they decline Part D coverage", "RxPass covers about 50 generic medications, a fraction of typical Part D formularies"],
-      tableOfContents: [
-        { id: "what-is-rxpass", title: "What is Amazon RxPass?" },
-        { id: "rxpass-medicare-compatibility", title: "RxPass and Medicare Compatibility" },
-        { id: "rxpass-coverage", title: "What Medications Does RxPass Cover?" },
-        { id: "comparing-costs", title: "RxPass vs. Medicare Part D" },
-        { id: "how-to-use", title: "How to Use RxPass with Medicare" }],
-      sections: [
-      { type: "paragraph", content: "Amazon RxPass is a prescription discount service offering generic medications for a flat $5 monthly fee. While it sounds attractive, Medicare beneficiaries need to understand important restrictions before using it alongside their coverage. RxPass cannot be combined with traditional [Medicare Part D](/original-medicare/medicare-parts/medicare-part-d/) plans, creating a significant choice for seniors managing medication costs." },
-      { type: "heading", level: 2, text: "What Is Amazon RxPass?", id: "what-is-rxpass" },
-      { type: "paragraph", content: "Amazon RxPass is a membership service providing access to generic medications for $5 per month. Members can fill unlimited prescriptions from the covered medication list at participating pharmacies. The service is separate from insurance and operates as a discount program, making it fundamentally different from [prescription drug insurance like Medicare Part D](https://www.medicare.gov/)." },
-      { type: "heading", level: 2, text: "RxPass and Medicare Compatibility", id: "rxpass-medicare-compatibility" },
-      { type: "paragraph", content: "Medicare beneficiaries cannot use RxPass while enrolled in Part D. If you have Part D coverage, using RxPass violates your plan's terms. However, Medicare beneficiaries without Part D coverage can use RxPass. This is only viable if you've actively declined Part D during your [Initial Enrollment Period](/faqs/medicare-initial-enrollment-period/) or don't qualify for Part D." },
-      { type: "callout", calloutType: "info", calloutTitle: "Important Coverage Note", calloutText: "Using RxPass while enrolled in Medicare Part D could result in coverage denial and plan violations. Verify your enrollment status before using RxPass." },
-      { type: "heading", level: 2, text: "What Medications Does RxPass Cover?", id: "rxpass-coverage" },
-      { type: "paragraph", content: "RxPass covers approximately 50 generic medications, including common drugs for diabetes, high blood pressure, and cholesterol. This limited formulary is much smaller than [typical Medicare Part D plans](https://www.medicare.gov/), which cover hundreds of drugs. Check RxPass's medication list to confirm your prescriptions are covered before deciding it's right for you." },
-      { type: "table", title: "", headers: ["Feature", "Amazon RxPass", "Medicare Part D (2026)"], rows: [["Monthly Cost", "$5 flat fee", "$202.90 average premium"], ["Covered Medications", "~50 generics", "Hundreds of drugs"], ["Deductible", "$0", "$283"], ["Pharmacies Accepted", "Participating only", "Network pharmacies"], ["Insurance Integration", "No", "Yes"]] },
-      { type: "heading", level: 2, text: "RxPass vs. Medicare Part D", id: "comparing-costs" },
-      { type: "paragraph", content: "For beneficiaries taking only the 50 covered RxPass medications, the $5 monthly fee ($60/year) is significantly cheaper than Part D's average $202.90 monthly premium ($2,220/year). However, [Part D](/original-medicare/medicare-parts/medicare-part-d/) offers broader coverage for brand-name and specialty drugs. The choice depends on your specific medications and health needs." },
-      { type: "heading", level: 2, text: "How to Use RxPass with Medicare", id: "how-to-use" },
-      { type: "paragraph", content: "To use RxPass as a Medicare beneficiary, you must not be enrolled in Part D. Visit Amazon's RxPass website, verify your medications are covered, and pay the $5 monthly fee. You can then fill prescriptions at participating pharmacies. If you currently have Part D but want to explore RxPass, contact your plan administrator about disenrollment options during the [Annual Enrollment Period](/medicare-enrollment/annual-changes)." },
-    ],
-      faqs: [
-        { question: "Can I Use Amazon RxPass with My Medicare Part D Plan?", answer: "No. Medicare beneficiaries cannot use RxPass while enrolled in Part D. Part D plans prohibit using other prescription discount programs. You can only use RxPass if you've declined Part D coverage." },
-        { question: "Is Amazon RxPass Cheaper than Medicare Part D?", answer: "RxPass costs $5/month versus Part D's average $202.90/month premium. However, RxPass covers only 50 generic drugs compared to Part D\'s broader formulary. For limited medication needs, RxPass may save money, but Part D provides better coverage for complex or brand-name prescriptions." },
-        { question: "What Happens if I Use RxPass While Enrolled in Part D?", answer: "Using RxPass while enrolled in Part D violates your plan's terms and could result in coverage denial. Your Part D plan may deny claims or impose penalties. Always verify your enrollment status before using alternative prescription programs." }],
+      "keyTakeaways": [
+        "You can keep Part D while using RxPass if you qualify.",
+        "RxPass costs $5 per month in addition to Amazon Prime membership.",
+        "Compare your yearly copays for eligible generics with the subscription fee."
+      ],
+      "tableOfContents": [
+        {
+          "id": "what-is-rxpass",
+          "title": "What Is Amazon RxPass?"
+        },
+        {
+          "id": "rxpass-medicare-compatibility",
+          "title": "Can You Use RxPass While Enrolled in Medicare Part D?"
+        },
+        {
+          "id": "rxpass-coverage",
+          "title": "Which Prescriptions Qualify for RxPass?"
+        },
+        {
+          "id": "comparing-costs",
+          "title": "Amazon RxPass vs. Medicare Part D Costs for 2027"
+        },
+        {
+          "id": "how-to-use",
+          "title": "How to Compare RxPass With Your Current Plan"
+        },
+        {
+          "id": "rxpass-faq",
+          "title": "Frequently Asked Questions About RxPass and Medicare"
+        }
+      ],
+      "sections": [
+        {
+          "type": "paragraph",
+          "content": "You can keep [Medicare Part D](/original-medicare/medicare-parts/medicare-part-d/) and use Amazon RxPass if you meet Amazon’s eligibility rules. You pay Amazon directly for eligible prescriptions through the subscription. You don’t have to leave your drug plan to sign up."
+        },
+        {
+          "type": "heading",
+          "id": "what-is-rxpass",
+          "text": "What Is Amazon RxPass?",
+          "level": 2
+        },
+        {
+          "type": "paragraph",
+          "content": "RxPass is an optional Amazon Pharmacy subscription for eligible Prime members. The $5 monthly fee covers selected generic medications. You still need a valid prescription. Prime membership costs extra, so include that expense if you would join Prime solely to get RxPass."
+        },
+        {
+          "type": "paragraph",
+          "content": "For example, if you take three eligible medications, you pay one $5 fee each month for the subscription. A fourth drug outside the list would need to be filled separately. You could use your drug plan for that prescription at a network pharmacy."
+        },
+        {
+          "type": "heading",
+          "id": "rxpass-medicare-compatibility",
+          "text": "Can You Use RxPass While Enrolled in Medicare Part D?",
+          "level": 2
+        },
+        {
+          "type": "paragraph",
+          "content": "[Amazon confirms Medicare eligibility](https://www.aboutamazon.com/news/retail/rxpass-amazon-pharmacy-medication-subscription-delivery). You can use your Part D plan for some prescriptions and pay through RxPass for others. Amazon does not bill your insurance for an RxPass fill. Don’t count the subscription fee toward your plan’s deductible or annual out-of-pocket limit."
+        },
+        {
+          "type": "callout",
+          "calloutType": "warning",
+          "calloutTitle": "Keep your prescription coverage in mind",
+          "calloutText": "RxPass is a subscription, not creditable prescription drug insurance. Going 63 consecutive days or more without Part D or other creditable drug coverage after your initial enrollment period can lead to a [Part D late enrollment penalty](/faqs/medicare-part-d-late-enrollment-penalty/)."
+        },
+        {
+          "type": "heading",
+          "id": "rxpass-coverage",
+          "text": "Which Prescriptions Qualify for RxPass?",
+          "level": 2
+        },
+        {
+          "type": "paragraph",
+          "content": "Check the [current RxPass list and eligibility rules](https://pharmacy.amazon.com/rxpass) for the exact medication, strength and form on your prescription. A generic tablet and an extended-release version of the same drug may have different eligibility. Ask your pharmacist if the listing is unclear."
+        },
+        {
+          "type": "paragraph",
+          "content": "As of December 2026, Amazon excludes shipments to California and Washington. People with certain state-funded coverage such as Medicaid or CHIP are also ineligible. Check again before ordering because terms can change. If you receive [Extra Help](/faqs/medicare-extra-help-program/), check your actual copay first."
+        },
+        {
+          "type": "heading",
+          "id": "comparing-costs",
+          "text": "Amazon RxPass vs. Medicare Part D Costs for 2027",
+          "level": 2
+        },
+        {
+          "type": "paragraph",
+          "content": "When deciding whether to add RxPass, compare $5 with what you would otherwise pay at the pharmacy for eligible drugs. If you keep Part D, your insurance premium stays in your budget either way."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Cost or benefit",
+            "Amazon RxPass",
+            "Medicare Part D in 2027"
+          ],
+          "rows": [
+            [
+              "Monthly price",
+              "$5 plus Prime membership",
+              "Plan-specific. CMS projects a $36 average for stand-alone drug plans."
+            ],
+            [
+              "Annual price before prescription cost sharing",
+              "$60 for 12 months, plus Prime",
+              "$432 at the projected average, before any income adjustment or penalty"
+            ],
+            [
+              "Deductible",
+              "No insurance deductible",
+              "Up to $700. Some plans have a lower or $0 deductible."
+            ],
+            [
+              "Drug selection",
+              "Selected generic prescriptions",
+              "Check the plan’s formulary and pharmacy network"
+            ],
+            [
+              "Spending protection",
+              "No insurance protection for other drugs",
+              "$2,400 annual out-of-pocket limit for covered Part D drugs. Premiums and noncovered drugs are separate."
+            ]
+          ],
+          "footnote": "See the [CMS premium projection](https://www.cms.gov/newsroom/press-releases/medicare-advantage-medicare-prescription-drug-programs-expected-remain-stable-2027) and [2027 Part D benefit limits](https://www.cms.gov/files/document/2027-announcement.pdf#page=95). The stand-alone average does not apply to bundled Medicare Advantage drug coverage."
+        },
+        {
+          "type": "callout",
+          "calloutType": "tip",
+          "calloutTitle": "Compare a year of refills",
+          "calloutText": "Suppose you already have Prime and pay $4 each month for each of three eligible prescriptions. At those prices, you would pay $144 a year through your plan or $60 through RxPass, a difference of $84. If your total monthly copays are only $3, the subscription would cost $24 more per year."
+        },
+        {
+          "type": "eddie-pro-tip",
+          "content": "Compare a full year of refills. If you usually reach the Part D spending limit, moving some prescriptions outside the plan may reduce the amount that counts toward that limit. A lower January price can still cost more by December."
+        },
+        {
+          "type": "heading",
+          "id": "how-to-use",
+          "text": "How to Compare RxPass With Your Current Plan",
+          "level": 2
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Check your [Part D formulary](/faqs/part-d-formulary/) and record the cost of each medication at your preferred pharmacy.",
+            "Compare the same quantity and refill schedule on [Medicare Plan Finder](https://www.medicare.gov/plan-compare/). Check the price after your deductible as well as your first fill.",
+            "Check Amazon’s list and add the annual cost of any medications that would stay with your drug plan.",
+            "If you subscribe, confirm the prescription transfer and delivery date before stopping automatic refills elsewhere. Keep an updated medication list for your pharmacist."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": "If your current pharmacy already offers low-cost generics, check [other ways to save on prescriptions](/blog/how-can-seniors-save-on-prescription-drug-costs/) before paying for another subscription."
+        },
+        {
+          "type": "heading",
+          "id": "rxpass-faq",
+          "text": "Frequently Asked Questions About RxPass and Medicare",
+          "level": 2
+        },
+        {
+          "type": "faq",
+          "faqs": [
+            {
+              "question": "Do I need to cancel Part D to use Amazon RxPass?",
+              "answer": "No. Eligible Medicare beneficiaries can keep Part D and subscribe to RxPass. You pay separately for prescriptions supplied under the subscription. Your drug plan remains available for covered medications you fill through the plan, subject to its pharmacy and coverage rules."
+            },
+            {
+              "question": "Is RxPass cheaper than using my Part D plan?",
+              "answer": "Add up what you pay for the eligible medications over a full year. If you already pay for Prime, compare that amount with $60 for a year of RxPass. Include any changes to costs for other drugs before deciding whether you would save."
+            },
+            {
+              "question": "Does RxPass count toward my Part D deductible?",
+              "answer": "The RxPass subscription fee is paid directly to Amazon outside your drug plan. Don’t include it in your Part D deductible or spending limit calculation. Check your plan’s Explanation of Benefits to see which prescription costs have been credited to your account."
+            },
+            {
+              "question": "Can I use RxPass instead of drug insurance?",
+              "answer": "RxPass covers a limited list of medications and does not provide creditable drug coverage. Dropping Part D could leave you paying the full price for other prescriptions, waiting for another enrollment opportunity and potentially owing a late enrollment penalty."
+            },
+            {
+              "question": "Does every Amazon Prime member qualify?",
+              "answer": "Prime membership is required, and restrictions also depend on insurance and shipping location. Check Amazon’s eligibility screen before transferring a prescription. People who receive both Medicare and Medicaid should pay particular attention to the restriction on state-funded health coverage."
+            },
+            {
+              "question": "Can I use my regular pharmacy for other prescriptions?",
+              "answer": "Yes. You can keep filling other prescriptions through your drug plan at a participating pharmacy. Tell both pharmacies which medicines you take and where you fill them so your pharmacists can check for interactions and help you avoid duplicate refills."
+            },
+            {
+              "question": "How can I tell if my medication is on the list?",
+              "answer": "Use the drug search on Amazon’s RxPass page. Match the generic name, dosage form and strength to your prescription. If the result differs from your label, ask your pharmacist or prescriber to confirm the match before requesting a transfer."
+            },
+            {
+              "question": "Will I still pay my Medicare drug plan premium?",
+              "answer": "Yes. If your plan charges a premium, subscribing to RxPass does not change that amount. The subscription is a separate expense. If your Medicare Advantage plan includes prescription coverage, use its actual costs when comparing your options instead of a national average."
+            }
+          ]
+        }
+      ],
       relatedSlugs: ["how-can-seniors-save-on-prescription-drug-costs", "medicare-part-d-payment-plan-2026", "coverage-gap-discount-program", "how-is-medicare-part-d-changing-in-2026", "medicare-and-prescription-drugs-whats-covered-and-whats-not"],
     },
 {

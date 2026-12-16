@@ -3,7 +3,7 @@
 /**
  * Annual Changes Page
  * Design: Educational layout covering what changes each year in Medicare,
- * enrollment periods for making changes, and 2026 cost updates.
+ * enrollment periods for making changes, and 2027 cost updates.
  * Color accent: amber/orange (#D97706) matching the Enrollment section identity.
  */
 
@@ -31,7 +31,7 @@ import {
 
 const tableOfContents = [
   { id: "overview", label: "What Changes Each Year?" },
-  { id: "2026-costs", label: "2026 Cost Updates" },
+  { id: "2027-costs", label: "2027 Cost Updates" },
   { id: "aep", label: "Annual Enrollment Period" },
   { id: "ma-oep", label: "MA Open Enrollment Period" },
   { id: "anoc", label: "Annual Notice of Change" },
@@ -56,7 +56,7 @@ const faqs: { q: string; a: ReactNode }[] = [
   },
   {
     q: "When do changes made during AEP take effect?",
-    a: "Any changes you make during the Annual Enrollment Period (October 15 – December 7) take effect on January 1 of the following year. For example, changes made during AEP 2025 take effect January 1, 2026.",
+    a: "Any changes you make during the Annual Enrollment Period (October 15 – December 7) take effect on January 1 of the following year. For example, changes made during AEP 2026 take effect January 1, 2027.",
   },
   {
     q: "Can I change my Medigap plan during AEP?",
@@ -84,7 +84,7 @@ const faqsForSchema = [
   },
   {
     q: "When do changes made during AEP take effect?",
-    a: "Any changes you make during the Annual Enrollment Period (October 15 – December 7) take effect on January 1 of the following year. For example, changes made during AEP 2025 take effect January 1, 2026.",
+    a: "Any changes you make during the Annual Enrollment Period (October 15 – December 7) take effect on January 1 of the following year. For example, changes made during AEP 2026 take effect January 1, 2027.",
   },
   {
     q: "Can I change my Medigap plan during AEP?",
@@ -133,10 +133,10 @@ export default function AnnualChanges() {
       />
       <ArticleSchema
         title="Medicare Annual Enrollment Period | AEP Dates & Changes"
-        description="The Medicare Annual Enrollment Period runs October 15 – December 7 each year. Learn what changes you can make, 2026 cost updates, and how to review your coverage."
+        description="The Medicare Annual Enrollment Period runs October 15 – December 7 each year. Learn what changes you can make, 2027 cost updates, and how to review your coverage."
         url="https://www.medicarefaq.com/medicare-enrollment/annual-enrollment-period/"
         datePublished="2024-09-15T00:00:00+00:00"
-        dateModified="2026-01-10T00:00:00+00:00"
+        dateModified="2026-12-16T00:00:00+00:00"
         authorName="David Haass"
         authorUrl="https://www.medicarefaq.com/about"
         imageUrl="https://www.medicarefaq.com/images/medicarefaq-cover.jpg"
@@ -178,11 +178,11 @@ export default function AnnualChanges() {
             Medicare Annual Changes: What Updates Each Year
           </h1>
           <p className="text-lg text-amber-100/90 max-w-2xl mb-8">
-            Medicare costs, plan benefits, and coverage rules change every year. Learn what's new for 2026 and how to review and adjust your coverage during the annual enrollment windows.
+            Medicare costs, plan benefits, and coverage rules change every year. Learn what's new for 2027 and how to review and adjust your coverage during the annual enrollment windows.
           </p>
           <div className="flex flex-wrap gap-4">
-            <a href="#2026-costs" className="inline-flex items-center gap-2 bg-white text-amber-800 font-semibold px-6 py-3 rounded-lg hover:bg-amber-50 transition-colors">
-              See 2026 Changes <ArrowRight className="w-4 h-4" aria-hidden="true" />
+            <a href="#2027-costs" className="inline-flex items-center gap-2 bg-white text-amber-800 font-semibold px-6 py-3 rounded-lg hover:bg-amber-50 transition-colors">
+              See 2027 Changes <ArrowRight className="w-4 h-4" aria-hidden="true" />
             </a>
             <a href="tel:+18883358996"  data-invoca-phone-number="18883358996"
               onClick={() => trackPhoneClick({ phone_number: "(888) 335-8996", page_section: "annual_changes" })} className="invoca-phone inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 text-white font-semibold px-6 py-3 rounded-lg transition-colors border border-white/20">
@@ -227,14 +227,15 @@ export default function AnnualChanges() {
                 </ul>
               </section>
 
-              {/* 2026 Costs */}
+              {/* 2027 Costs */}
               <div className="mb-16"><GuideCta variant="medicare" /></div>
-              <section id="2026-costs" className="mb-16">
+              <span id="2026-costs" aria-hidden="true" />
+              <section id="2027-costs" className="mb-16">
                 <h2 className="text-3xl font-bold text-slate-900 mb-6" style={{ fontFamily: "'Merriweather', serif" }}>
-                  2026 Medicare Cost Updates
+                  2027 Medicare Cost Updates
                 </h2>
                 <p className="text-slate-600 leading-relaxed mb-6">
-                  Here are the key Medicare cost changes for 2026, as announced by CMS:
+                  Compare the <a className="underline" href="https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles">CMS Part A and B figures</a> and <a className="underline" href="https://www.cms.gov/files/document/2027-announcement.pdf#page=95">Part D limits</a> below. Most people pay no Part A premium.
                 </p>
 
                 <div className="overflow-x-auto mb-8">
@@ -242,24 +243,33 @@ export default function AnnualChanges() {
                     <thead>
                       <tr className="bg-slate-800 text-white">
                         <th className="text-left p-4 font-semibold text-sm rounded-tl-lg">Cost Item</th>
-                        <th className="text-left p-4 font-semibold text-sm">2025</th>
                         <th className="text-left p-4 font-semibold text-sm">2026</th>
+                        <th className="text-left p-4 font-semibold text-sm">2027</th>
                         <th className="text-left p-4 font-semibold text-sm rounded-tr-lg">Change</th>
                       </tr>
                     </thead>
                     <tbody>
                       {[
-                        { item: "Part B Monthly Premium", y2025: "$202.90", y2026: "$202.90", change: "No change", color: "text-green-700" },
-                        { item: "Part B Annual Deductible", y2025: "$283", y2026: "$283", change: "No change", color: "text-green-700" },
-                        { item: "Part A Hospital Deductible", y2025: "$1,736", y2026: "$1,736", change: "No change", color: "text-green-700" },
-                        { item: "Part A Coinsurance (Days 61–90)", y2025: "$419/day", y2026: "$434/day", change: "+$15/day", color: "text-amber-700" },
-                        { item: "Part D Out-of-Pocket Cap", y2025: "$2,000", y2026: "$2,000", change: "New cap", color: "text-blue-700" },
-                        { item: "Part A Premium (if applicable)", y2025: "$565/mo", y2026: "$565/mo", change: "No change", color: "text-green-700" },
+                        {"item":"Part B standard monthly premium","y2026":"$202.90","y2027":"$209.40","change":"+$6.50","color":"text-amber-700"},
+                        {"item":"Part B annual deductible","y2026":"$283","y2027":"$292","change":"+$9","color":"text-amber-700"},
+                        {"item":"Part A hospital deductible per benefit period","y2026":"$1,736","y2027":"$1,776","change":"+$40","color":"text-amber-700"},
+                        {"item":"Hospital days 61 to 90","y2026":"$434/day","y2027":"$444/day","change":"+$10/day","color":"text-amber-700"},
+                        {"item":"Lifetime reserve days","y2026":"$868/day","y2027":"$888/day","change":"+$20/day","color":"text-amber-700"},
+                        {"item":"Skilled nursing days 21 to 100","y2026":"$217/day","y2027":"$222/day","change":"+$5/day","color":"text-amber-700"},
+                        {"item":"Maximum Part D deductible","y2026":"$615","y2027":"$700","change":"+$85","color":"text-amber-700"},
+                        {"item":"Covered Part D drug spending limit","y2026":"$2,100","y2027":"$2,400","change":"+$300","color":"text-amber-700"},
+                        {"item":"Reduced Part A monthly premium","y2026":"$311","y2027":"$328","change":"+$17","color":"text-amber-700"},
+                        {"item":"Full Part A monthly premium","y2026":"$565","y2027":"$597","change":"+$32","color":"text-amber-700"},
+
+
+
+
+
                       ].map((row, i) => (
                         <tr key={i} className={`border-b border-slate-100 ${i % 2 === 1 ? "bg-slate-50/50" : ""}`}>
                           <td className="p-4 text-sm font-semibold text-slate-700">{row.item}</td>
-                          <td className="p-4 text-sm text-slate-600">{row.y2025}</td>
-                          <td className="p-4 text-sm font-semibold text-slate-900">{row.y2026}</td>
+                          <td className="p-4 text-sm text-slate-600">{row.y2026}</td>
+                          <td className="p-4 text-sm font-semibold text-slate-900">{row.y2027}</td>
                           <td className={`p-4 text-sm font-semibold ${row.color}`}>{row.change}</td>
                         </tr>
                       ))}
@@ -267,13 +277,13 @@ export default function AnnualChanges() {
                   </table>
                 </div>
 
-                <aside aria-label="Note: New for 2026 Part D Out-of-Pocket Cap" className="bg-blue-50 border border-blue-100 rounded-xl p-5">
+                <aside aria-label="2027 Part D Out-of-Pocket Cap" className="bg-blue-50 border border-blue-100 rounded-xl p-5">
                   <div className="flex items-start gap-3">
                     <TrendingUp className="w-5 h-5 text-blue-600 mt-0.5 shrink-0" aria-hidden="true" />
                     <div>
-                      <p className="font-semibold text-blue-900 mb-1">New for 2026: <strong>Part D</strong> Out-of-Pocket Cap</p>
+                      <p className="font-semibold text-blue-900 mb-1">What counts toward the 2027 Part D limit?</p>
                       <p className="text-sm text-blue-800">
-                        Starting in 2025, the Inflation Reduction Act introduced a <strong>$2,000 annual out-of-pocket cap</strong> for <Link href="/original-medicare/medicare-parts/medicare-part-d/" className="text-blue-900 underline font-semibold hover:text-blue-700">Part D prescription drug costs</Link>. This continues in 2026 and eliminates the catastrophic coverage phase where beneficiaries previously had to pay 5% of drug costs indefinitely.
+                        In 2027, after qualifying out-of-pocket spending on <Link href="/original-medicare/medicare-parts/medicare-part-d/" className="underline">covered Part D prescriptions</Link> reaches $2,400, you pay $0 for covered drugs for the rest of the year. Premiums and noncovered drugs are excluded.
                       </p>
                     </div>
                   </div>
@@ -506,7 +516,7 @@ export default function AnnualChanges() {
                     Need Help Reviewing Your Options?
                   </h2>
                   <p className="text-amber-100 mb-6 max-w-xl">
-                    Our licensed agents can review your current coverage, compare plans available in your area for 2026, and help you make the best decision during the <strong>Annual Enrollment Period</strong>.
+                    Our licensed agents can help you compare coverage available in your area for 2027 and check which enrollment periods may apply.
                   </p>
                   <div className="flex flex-wrap gap-4">
                     <a href="tel:+18883358996"  data-invoca-phone-number="18883358996"

@@ -7,9 +7,7 @@
  *
  * Logic:
  *  - Penalty = 10% of standard Part B premium × number of full 12-month periods delayed
- *  - "Full 12-month period" = consecutive months you were eligible but not enrolled
- *    (months with creditable employer coverage don't count)
- *  - Penalty is permanent — added to monthly premium for life
+ *  - For first enrollments since 2023 without excluded months or exceptions.
  */
 
 import { useState, useMemo } from "react";
@@ -33,8 +31,7 @@ import {
 import { trackPhoneClick } from "@/lib/analytics";
 import EddieProTip from "@/components/EddieProTip";
 
-// 2026 standard Part B premium
-const STANDARD_PREMIUM = 185.0;
+import { type CalcResult, calculatePenalty, penaltyAtRate, STANDARD_PREMIUM } from "./penalty";
 
 const MONTHS = [
   "January", "February", "March", "April", "May", "June",
@@ -43,71 +40,9 @@ const MONTHS = [
 
 const currentYear = new Date().getFullYear();
 // Eligible year range: people who became eligible between 1990 and current year
-const ELIGIBLE_YEARS = Array.from({ length: currentYear - 1989 }, (_, i) => 1990 + i);
-// Enrollment year: from 1990 to current year + 5
-const ENROLLMENT_YEARS = Array.from({ length: currentYear - 1989 + 6 }, (_, i) => 1990 + i);
-
-interface CalcResult {
-  delayedMonths: number;
-  fullPeriods: number;
-  penaltyPercent: number;
-  monthlyPenalty: number;
-  totalMonthlyPremium: number;
-  lifetimeCost10yr: number;
-  lifetimeCost20yr: number;
-  annualExtraCost: number;
-}
-
-function calculatePenalty(
-  eligibleMonth: number,
-  eligibleYear: number,
-  enrolledMonth: number,
-  enrolledYear: number
-): CalcResult | null {
-  // Total months delayed (from first eligible month to enrollment month, exclusive)
-  const eligibleDate = new Date(eligibleYear, eligibleMonth - 1, 1);
-  const enrolledDate = new Date(enrolledYear, enrolledMonth - 1, 1);
-
-  if (enrolledDate <= eligibleDate) return null;
-
-  const totalMonths =
-    (enrolledYear - eligibleYear) * 12 + (enrolledMonth - eligibleMonth);
-
-  // Full 12-month periods
-  const fullPeriods = Math.floor(totalMonths / 12);
-
-  if (fullPeriods === 0) {
-    // Less than 12 months — no penalty
-    return {
-      delayedMonths: totalMonths,
-      fullPeriods: 0,
-      penaltyPercent: 0,
-      monthlyPenalty: 0,
-      totalMonthlyPremium: STANDARD_PREMIUM,
-      lifetimeCost10yr: 0,
-      lifetimeCost20yr: 0,
-      annualExtraCost: 0,
-    };
-  }
-
-  const penaltyPercent = fullPeriods * 10;
-  const monthlyPenalty = Math.round(STANDARD_PREMIUM * (penaltyPercent / 100) * 100) / 100;
-  const totalMonthlyPremium = STANDARD_PREMIUM + monthlyPenalty;
-  const annualExtraCost = Math.round(monthlyPenalty * 12 * 100) / 100;
-  const lifetimeCost10yr = Math.round(monthlyPenalty * 12 * 10 * 100) / 100;
-  const lifetimeCost20yr = Math.round(monthlyPenalty * 12 * 20 * 100) / 100;
-
-  return {
-    delayedMonths: totalMonths,
-    fullPeriods,
-    penaltyPercent,
-    monthlyPenalty,
-    totalMonthlyPremium,
-    lifetimeCost10yr,
-    lifetimeCost20yr,
-    annualExtraCost,
-  };
-}
+const ELIGIBLE_YEARS = Array.from({ length: currentYear + 5 - 1989 }, (_, i) => 1990 + i);
+// Current SSA counting rules apply to first enrollments from January 2023.
+const ENROLLMENT_YEARS = Array.from({ length: currentYear + 6 - 2023 }, (_, i) => 2023 + i);
 
 function fmt(n: number): string {
   return n.toLocaleString("en-US", { style: "currency", currency: "USD", minimumFractionDigits: 2 });
@@ -116,23 +51,23 @@ function fmt(n: number): string {
 const faqs = [
   {
     q: "How is the Part B late enrollment penalty calculated?",
-    a: "The penalty is 10% of the standard Part B premium for each full 12-month period you were eligible for Part B but didn't enroll and didn't have creditable coverage. For example, if you delayed 25 months, that's 2 full 12-month periods, so your penalty is 20% of the standard premium — permanently.",
+    a: "For first enrollments since January 2023, count the months after your Initial Enrollment Period ends through the month you sign up. Each full 12 months of unprotected delay adds 10% of the standard premium. Special enrollment rights can change this calculation.",
   },
   {
     q: "Is the Part B penalty really permanent?",
-    a: "Yes. Unlike some other financial penalties, the Medicare Part B late enrollment penalty never goes away. It's added to your monthly Part B premium for as long as you have Medicare — which could be 20, 30, or more years.",
+    a: "You generally pay the penalty for as long as you have Part B. If you qualified through disability before 65, you get another enrollment opportunity at 65 and the earlier penalty generally ends.",
   },
   {
     q: "Does employer coverage protect me from the penalty?",
-    a: "Yes, if your employer coverage is creditable — meaning it's at least as good as Medicare. If you have creditable coverage through your own employer or your spouse's employer (with 20+ employees), months covered by that insurance don't count toward your delay period. Ask your HR department for a creditable coverage letter.",
+    a: "Group health coverage based on your current job or your spouse’s current job may qualify you for a Special Enrollment Period. Check with Social Security and your benefits administrator before delaying Part B.",
   },
   {
     q: "What about COBRA coverage?",
-    a: "COBRA is NOT considered creditable coverage for Medicare purposes. If you relied on COBRA after losing employer coverage instead of enrolling in Medicare, those months count toward your penalty period. Always enroll in Medicare during your Initial Enrollment Period if COBRA is your only option.",
+    a: "COBRA generally does not extend your Part B special enrollment window. The eight-month clock usually begins after employment or qualifying job-based coverage ends, whichever happens first.",
   },
   {
     q: "Can I appeal a Part B late enrollment penalty?",
-    a: "In some cases, yes. If you believe you were incorrectly assessed a penalty — for example, if you had creditable coverage that wasn't properly documented — you can request a reconsideration from Medicare. You'll need to provide documentation proving your prior creditable coverage.",
+    a: "If you think a penalty is incorrect, follow the reconsideration instructions in your Social Security notice. Keep documents showing your employment dates and group health coverage.",
   },
   {
     q: "Does the penalty amount change over time?",
@@ -189,7 +124,7 @@ export default function PartBPenaltyCalculator() {
             Medicare Part B Late Enrollment<br className="hidden sm:block" /> Penalty Calculator
           </h1>
           <p className="text-blue-100 text-lg max-w-2xl leading-relaxed">
-            Find out exactly how much your Part B late enrollment penalty will cost you — every month, every year, for the rest of your life.
+            Estimate a first-time Part B late enrollment penalty at 2027 rates. Social Security determines your actual penalty.
           </p>
           <div className="flex flex-wrap gap-4 mt-6 text-sm text-blue-200">
             <span className="flex items-center gap-1.5"><CheckCircle className="w-4 h-4 text-green-400" aria-hidden="true" /> Free to use</span>
@@ -211,7 +146,7 @@ export default function PartBPenaltyCalculator() {
                 </div>
                 <div>
                   <p className="font-bold text-[#1B2A4A] text-base">Calculate Your Penalty</p>
-                  <p className="text-sm text-gray-500">Enter your eligibility and enrollment dates below</p>
+                  <p className="text-sm text-gray-500">For first-time sign-ups from January 2023 onward without a special enrollment exception.</p>
                 </div>
               </div>
 
@@ -220,10 +155,10 @@ export default function PartBPenaltyCalculator() {
                 <div>
                   <div className="flex items-center gap-2 mb-3">
                     <span className="w-6 h-6 rounded-full bg-[#1B2A4A] text-white text-xs font-bold flex items-center justify-center">1</span>
-                    <p className="font-semibold text-[#1B2A4A]">When did you first become eligible for Part B?</p>
+                    <p className="font-semibold text-[#1B2A4A]">When did your Initial Enrollment Period end?</p>
                   </div>
                   <p className="text-sm text-gray-500 mb-3 ml-8">
-                    This is typically the month you turned 65. If you became eligible due to disability, use that date.
+                    Enter the last month of your initial sign-up window. Usually this is three months after your 65th birthday month, or two months after if your birthday is on the first.
                   </p>
                   <div className="grid grid-cols-2 gap-3 ml-8">
                     <div>
@@ -265,7 +200,7 @@ export default function PartBPenaltyCalculator() {
                     <p className="font-semibold text-[#1B2A4A]">When did you (or will you) enroll in Part B?</p>
                   </div>
                   <p className="text-sm text-gray-500 mb-3 ml-8">
-                    If you haven't enrolled yet, enter your planned enrollment date to estimate your future penalty.
+                    Choose the month you apply, even if coverage begins later. The estimate uses 2027 prices for every sign-up year.
                   </p>
                   <div className="grid grid-cols-2 gap-3 ml-8">
                     <div>
@@ -298,7 +233,7 @@ export default function PartBPenaltyCalculator() {
                   {isFormValid && !enrolledDateAfterEligible && (
                     <p className="ml-8 mt-2 text-sm text-red-600 flex items-center gap-1.5">
                       <AlertTriangle className="w-4 h-4" aria-hidden="true" />
-                      Enrollment date must be after your eligibility date.
+                      Choose a sign-up month after your Initial Enrollment Period ends.
                     </p>
                   )}
                 </div>
@@ -307,9 +242,9 @@ export default function PartBPenaltyCalculator() {
                 <div className="ml-8 bg-blue-50 border border-blue-100 rounded-xl p-4 flex gap-3">
                   <Info className="w-5 h-5 text-blue-500 shrink-0 mt-0.5" aria-hidden="true" />
                   <div>
-                    <p className="text-sm font-semibold text-blue-800 mb-1">Had creditable employer coverage?</p>
+                    <p className="text-sm font-semibold text-blue-800 mb-1">Had job-based coverage?</p>
                     <p className="text-sm text-blue-700">
-                      If you delayed Part B because you had creditable coverage through an employer (yours or your spouse's), those months don't count toward your penalty. Use your <strong>coverage end date</strong> as your eligibility start date instead of your 65th birthday.
+                      If you had coverage through current employment or qualify for another Special Enrollment Period, this simple estimate may overstate your penalty. Ask Social Security which months count before relying on the result.
                     </p>
                   </div>
                 </div>
@@ -349,12 +284,12 @@ export default function PartBPenaltyCalculator() {
                         <CheckCircle className="w-6 h-6 text-green-600" aria-hidden="true" />
                       </div>
                       <div>
-                        <h2 className="text-xl font-bold text-green-800 mb-1">No Penalty!</h2>
+                        <h2 className="text-xl font-bold text-green-800 mb-1">No penalty estimated</h2>
                         <p className="text-green-700 text-base">
-                          You delayed <strong>{result.delayedMonths} month{result.delayedMonths !== 1 ? "s" : ""}</strong> — less than one full 12-month period. The Part B penalty only applies after a full year of delay, so <strong>you owe $0 in penalties</strong>.
+                          You delayed <strong>{result.delayedMonths} month{result.delayedMonths !== 1 ? "s" : ""}</strong> — less than one full 12-month period. The Part B penalty only applies after a full year of delay, so <strong>your estimated penalty is $0</strong>.
                         </p>
                         <p className="text-green-600 text-sm mt-2">
-                          Your standard monthly Part B premium will be <strong>{fmt(STANDARD_PREMIUM)}/month</strong>.
+                          The standard monthly Part B premium for 2027 is <strong>{fmt(STANDARD_PREMIUM)}/month</strong>.
                         </p>
                       </div>
                     </div>
@@ -378,7 +313,7 @@ export default function PartBPenaltyCalculator() {
                           <div className="bg-white rounded-xl border border-red-100 p-4 text-center">
                             <p className="text-xs font-semibold text-gray-500 uppercase tracking-wide mb-1">Penalty</p>
                             <p className="text-2xl font-extrabold text-red-600">{result.penaltyPercent}%</p>
-                            <p className="text-xs text-gray-500">permanent</p>
+                            <p className="text-xs text-gray-500">usually ongoing</p>
                           </div>
                           <div className="bg-white rounded-xl border border-red-100 p-4 text-center">
                             <p className="text-xs font-semibold text-gray-500 uppercase tracking-wide mb-1">Monthly Add-On</p>
@@ -400,7 +335,7 @@ export default function PartBPenaltyCalculator() {
                           </h3>
                           <div className="space-y-2 text-sm text-gray-700">
                             <div className="flex justify-between py-1.5 border-b border-gray-100">
-                              <span>Months delayed without creditable coverage</span>
+                              <span>Months after your initial window</span>
                               <span className="font-semibold">{result.delayedMonths} months</span>
                             </div>
                             <div className="flex justify-between py-1.5 border-b border-gray-100">
@@ -412,7 +347,7 @@ export default function PartBPenaltyCalculator() {
                               <span className="font-semibold">{result.fullPeriods} × 10% = <span className="text-red-600">{result.penaltyPercent}%</span></span>
                             </div>
                             <div className="flex justify-between py-1.5 border-b border-gray-100">
-                              <span>2026 standard Part B premium</span>
+                              <span>2027 standard Part B premium</span>
                               <span className="font-semibold">{fmt(STANDARD_PREMIUM)}/mo</span>
                             </div>
                             <div className="flex justify-between py-1.5 font-bold text-base">
@@ -426,7 +361,7 @@ export default function PartBPenaltyCalculator() {
                         <div className="bg-amber-50 border border-amber-200 rounded-xl p-5">
                           <h3 className="font-bold text-[#1B2A4A] mb-3 flex items-center gap-2">
                             <TrendingUp className="w-4 h-4 text-amber-600" aria-hidden="true" />
-                            Lifetime Cost of This Penalty
+                            Estimated Extra Cost at 2027 Rates
                           </h3>
                           <div className="grid grid-cols-3 gap-3 text-center">
                             <div>
@@ -443,7 +378,7 @@ export default function PartBPenaltyCalculator() {
                             </div>
                           </div>
                           <p className="text-xs text-amber-700 mt-3 text-center">
-                            * Estimates based on 2026 standard premium of {fmt(STANDARD_PREMIUM)}/mo. Actual amounts may vary as the standard premium changes each year.
+                            * Estimates based on 2027 standard premium of {fmt(STANDARD_PREMIUM)}/mo. Actual amounts may vary as the standard premium changes each year.
                           </p>
                         </div>
                       </div>
@@ -452,14 +387,14 @@ export default function PartBPenaltyCalculator() {
                     {/* Eddie Pro Tip */}
                     <EddieProTip
                       variant="amber"
-                      tip={`A ${result.penaltyPercent}% penalty means you'll pay an extra ${fmt(result.monthlyPenalty)} every single month — forever. Over 20 years, that's ${fmt(result.lifetimeCost20yr)} in extra premiums. The good news: if you haven't enrolled yet, call us now. We can walk you through your options and make sure you enroll at the right time to minimize or avoid any additional penalty.`}
+                      tip={`At the 2027 rate, your estimated extra premium is ${fmt(result.monthlyPenalty)} per month. The dollar amount changes with the standard premium. Ask Social Security about exceptions before assuming you owe a penalty.`}
                     />
 
                     {/* CTA */}
                     <div className="bg-[#1B2A4A] rounded-2xl p-6 text-white">
                       <h3 className="text-lg font-bold mb-2">Want to minimize the damage?</h3>
                       <p className="text-blue-200 text-sm mb-4">
-                        Our licensed Medicare agents can review your situation, confirm whether your delay qualifies for any exceptions, and help you enroll correctly.
+                        Our licensed agents can explain coverage choices. Social Security confirms your enrollment dates and any penalty.
                       </p>
                       <div className="flex flex-col sm:flex-row gap-3">
                         <a
@@ -489,13 +424,13 @@ export default function PartBPenaltyCalculator() {
               <h2 className="text-2xl font-bold text-[#1B2A4A] mb-4">How the Part B Late Enrollment Penalty Works</h2>
               <div className="prose prose-slate max-w-none text-gray-700 space-y-4 text-base leading-relaxed">
                 <p>
-                  Medicare Part B covers outpatient services — doctor visits, preventive care, lab tests, and medical equipment. Most people are first eligible for Part B when they turn 65. If you don't enroll during your <Link href="/medicare-enrollment/turning-65" className="text-[#0066CC] underline hover:text-blue-800">Initial Enrollment Period (IEP)</Link> and don't have creditable employer coverage, you'll face a permanent late enrollment penalty.
+                  Medicare Part B covers outpatient services — doctor visits, preventive care, lab tests, and medical equipment. Most people are first eligible for Part B when they turn 65. If you don't enroll during your <Link href="/medicare-enrollment/turning-65" className="text-[#0066CC] underline hover:text-blue-800">Initial Enrollment Period (IEP)</Link> and no exception applies, you may incur a penalty.
                 </p>
                 <p>
-                  The penalty is calculated as <strong>10% of the standard Part B premium for each full 12-month period</strong> you were eligible but didn't enroll. In 2026, the standard premium is {fmt(STANDARD_PREMIUM)}/month. So if you delayed 2 full years, your penalty is 20% — an extra {fmt(STANDARD_PREMIUM * 0.2)}/month added to your premium for life.
+                  For each full 12 months of delay, add <strong>10% of the standard Part B premium</strong>. In 2027, a two-year delay raises the monthly premium from {fmt(STANDARD_PREMIUM)} to {fmt(penaltyAtRate(20).total)} after rounding to the nearest dime. See <a className="underline" href="https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties">Medicare’s penalty examples</a>.
                 </p>
                 <p>
-                  The penalty is permanent. It doesn't expire after a few years, and it doesn't get forgiven when you turn a certain age. It follows you for as long as you have Medicare Part B.
+                  The penalty generally applies while you have Part B. The examples assume a constant 2027 rate and exclude income-related adjustments and financial assistance.
                 </p>
               </div>
 
@@ -503,7 +438,7 @@ export default function PartBPenaltyCalculator() {
               <div className="mt-6 bg-gray-50 border border-gray-200 rounded-2xl p-6">
                 <h3 className="font-bold text-[#1B2A4A] mb-4 flex items-center gap-2">
                   <Clock className="w-4 h-4 text-amber-500" aria-hidden="true" />
-                  Penalty by Delay Length (2026 Rates)
+                  Penalty by Delay Length (2027 Rates)
                 </h3>
                 <div className="overflow-x-auto">
                   <table className="w-full text-sm">
@@ -519,15 +454,15 @@ export default function PartBPenaltyCalculator() {
                     <tbody>
                       {[
                         { label: "Less than 12 months", periods: 0 },
-                        { label: "1–2 years (1 period)", periods: 1 },
-                        { label: "2–3 years (2 periods)", periods: 2 },
-                        { label: "3–4 years (3 periods)", periods: 3 },
-                        { label: "5–6 years (5 periods)", periods: 5 },
-                        { label: "10+ years (10 periods)", periods: 10 },
+                        { label: "1 full year", periods: 1 },
+                        { label: "2 full years", periods: 2 },
+                        { label: "3 full years", periods: 3 },
+                        { label: "5 full years", periods: 5 },
+                        { label: "10 full years", periods: 10 },
                       ].map((row, i) => {
                         const pct = row.periods * 10;
-                        const addon = Math.round(STANDARD_PREMIUM * pct / 100 * 100) / 100;
-                        const total = STANDARD_PREMIUM + addon;
+                        const { total, addon } = penaltyAtRate(pct);
+
                         const tenYr = Math.round(addon * 12 * 10 * 100) / 100;
                         return (
                           <tr key={i} className={i % 2 === 0 ? "bg-white" : "bg-gray-50"}>
@@ -556,7 +491,7 @@ export default function PartBPenaltyCalculator() {
                     </tbody>
                   </table>
                 </div>
-                <p className="text-xs text-gray-500 mt-3">Based on 2026 standard Part B premium of {fmt(STANDARD_PREMIUM)}/month. Actual amounts vary as the standard premium adjusts annually.</p>
+                <p className="text-xs text-gray-500 mt-3">Based on 2027 standard Part B premium of {fmt(STANDARD_PREMIUM)}/month. Actual amounts vary as the standard premium adjusts annually.</p>
               </div>
             </div>
 
@@ -576,8 +511,8 @@ export default function PartBPenaltyCalculator() {
                   {
                     icon: Shield,
                     color: "blue",
-                    title: "Maintain Creditable Coverage",
-                    desc: "If you're still working with employer coverage (20+ employees), you can delay Part B penalty-free. Get a creditable coverage letter from your HR department.",
+                    title: "Check Job-Based Coverage",
+                    desc: "Ask whether group coverage through current employment protects you and which insurer pays first. Employer size can affect how your benefits coordinate.",
                     link: "/medicare-enrollment/working-past-65",
                     linkText: "Working past 65 guide",
                   },
@@ -585,7 +520,7 @@ export default function PartBPenaltyCalculator() {
                     icon: Clock,
                     color: "amber",
                     title: "Use Your Special Enrollment Period",
-                    desc: "When your employer coverage ends, you get an 8-month Special Enrollment Period to sign up for Part B without penalty.",
+                    desc: "If you qualify, you generally have eight months after employment or group coverage ends, whichever happens first. COBRA does not extend this period.",
                     link: "/blog/medicare-special-enrollment-periods",
                     linkText: "About Special Enrollment",
                   },
@@ -683,8 +618,8 @@ export default function PartBPenaltyCalculator() {
               <ul className="space-y-3">
                 {[
                   { icon: AlertTriangle, text: "10% penalty per full 12-month period of delay", color: "text-red-500" },
-                  { icon: Clock, text: "Penalty is permanent — lasts your entire Medicare lifetime", color: "text-amber-600" },
-                  { icon: DollarSign, text: `2026 standard premium: ${fmt(STANDARD_PREMIUM)}/month`, color: "text-blue-600" },
+                  { icon: Clock, text: "Generally applies while you have Part B", color: "text-amber-600" },
+                  { icon: DollarSign, text: `2027 standard premium: ${fmt(STANDARD_PREMIUM)}/month`, color: "text-blue-600" },
                   { icon: Shield, text: "Creditable employer coverage protects you from penalties", color: "text-green-600" },
                   { icon: Calendar, text: "GEP runs Jan 1–Mar 31; coverage starts July 1", color: "text-purple-600" },
                 ].map((fact, i) => {
