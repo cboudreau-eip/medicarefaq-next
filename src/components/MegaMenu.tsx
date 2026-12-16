@@ -37,6 +37,7 @@ function MegaMenuPanel({
                 const Icon = item.icon;
                 return (
                   <Link
+                    prefetch={false}
                     key={item.title}
                     href={item.href}
                     onClick={() => {
@@ -80,6 +81,7 @@ function MegaMenuPanel({
               <div className="space-y-2">
                 {category.sidebarItems.map((item) => (
                   <Link
+                    prefetch={false}
                     key={item.title}
                     href={item.href}
                     onClick={() => {

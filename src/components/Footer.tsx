@@ -119,7 +119,7 @@ export default function Footer() {
           {/* Centered logo & contact row */}
           <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
             <img
-              src={LOGO_URL} width={1280} height={233}
+              src={LOGO_URL} srcSet="/images/medicarefaq-logo-320.webp 320w, /images/medicarefaq-logo-560.webp 560w, /images/medicarefaq-logo-800.webp 800w" sizes="(max-width: 1023px) 180px, 234px" width={1280} height={233}
               alt="MedicareFAQ.com"
               className="h-10 w-auto brightness-0 invert opacity-70"
             />

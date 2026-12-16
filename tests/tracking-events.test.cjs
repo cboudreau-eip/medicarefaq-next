@@ -24,6 +24,7 @@ function fixture() {
   };
   const modules = {
     react, "react-dom": { createPortal: node => node },
+    "next/font/google": { Plus_Jakarta_Sans: () => ({ variable: "test-font" }) },
     "./globals.css": {},
     "@/lib/heatmap/zip-client": { beginZip: () => () => {} },
     "next/navigation": { usePathname: () => window.location.pathname },

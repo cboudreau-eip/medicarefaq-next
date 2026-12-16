@@ -102,6 +102,11 @@ export default function JourneySection() {
                 <div className="relative h-40 overflow-hidden">
                   <img
                     src={path.image}
+                    srcSet={[400, 560, 800].map(width => (width === 800 ? path.image : path.image.replace(".webp", "-" + width + ".webp")) + " " + width + "w").join(", ")}
+                    sizes="(min-width: 1280px) 390px, (min-width: 768px) calc((100vw - 96px) / 3), calc(100vw - 32px)"
+                    loading="lazy"
+                    width={800}
+                    height={320}
                     alt={path.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
