@@ -18,15 +18,16 @@ export async function GET(request: NextRequest) {
       next: { revalidate: 86400 }, // cache for 24h — ZIP→city mapping rarely changes
     });
 
-    if (!res.ok) {
+    if (res.status === 404) {
       return NextResponse.json({ valid: false }, { status: 200 });
     }
+    if (!res.ok) throw new Error("ZIP lookup unavailable");
 
     const data = await res.json();
     const place = data?.places?.[0];
 
     if (!place || !place["place name"] || !place["state abbreviation"]) {
-      return NextResponse.json({ valid: false }, { status: 200 });
+      throw new Error("Incomplete ZIP response");
     }
 
     return NextResponse.json({
@@ -35,7 +36,6 @@ export async function GET(request: NextRequest) {
       state: place["state abbreviation"],
     });
   } catch {
-    // If the upstream API is unreachable, fail closed (invalid) rather than open
-    return NextResponse.json({ valid: false }, { status: 200 });
+    return NextResponse.json({ valid: false, unavailable: true }, { status: 503 });
   }
 }

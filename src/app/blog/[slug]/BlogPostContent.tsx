@@ -328,7 +328,11 @@ function renderSection(section: BlogSectionContent, idx: number) {
     }
     case "zip-cta": {
       if (section.guideVariant) {
-        return <div key={idx} className="not-prose my-10"><GuideCta variant={section.guideVariant} description={section.subtext} /></div>;
+        return <div key={idx} className="not-prose my-10"><GuideCta variant={section.guideVariant} description={section.subtext}
+          {...(section.guideTrackingSection && {
+            headline: section.headline, buttonLabel: section.buttonLabel,
+            pageSection: section.guideTrackingSection, triggerId: section.guideTrackingSection,
+          })} /></div>;
       }
       const headline = section.headline || "Not Sure Which Plan Is Right for You?";
       const subtext = section.subtext || "Answer a few quick questions and get matched with plans in your area. Free, no obligation.";

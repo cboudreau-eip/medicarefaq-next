@@ -159,12 +159,14 @@ export default function ZipFormModal({
       const res = await fetch(`/api/validate-zip/?zip=${value}`);
       const data = await res.json();
       if (version !== revision.current) return;
-      if (res.ok && data.valid === true) {
+      if (!res.ok || typeof data.valid !== "boolean") throw new Error("ZIP lookup unavailable");
+      if (data.valid) {
         record.current?.("valid");
         setCityState(data.city && data.state ? `${data.city}, ${data.state}` : "");
         setZipStatus("valid");
         setError("");
       } else {
+        record.current?.("invalid");
         setZipStatus("invalid");
         setError("ZIP code not found. Please check and try again.");
       }

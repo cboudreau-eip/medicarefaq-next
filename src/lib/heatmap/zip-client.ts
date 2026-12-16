@@ -22,10 +22,20 @@ export function beginZip(source: string) {
     const context = { session: getSessionId(), device: getDeviceType(), page,
       source: source.toLowerCase().replace(/[^a-z0-9_.:-]+/g, "-").slice(0,160) || "zip-modal" };
     const seen = new Set<Step>();
-    const record = (step: Step) => {
-      if (seen.has(step)) return;
-      seen.add(step);
-      void deliver(JSON.stringify({zipEvent: {...context, steps: [...seen]}}));
+    const opened = performance.now();
+    let elapsed: number | undefined;
+    const record = (step: Step | "invalid") => {
+      // Retries reuse the same ID. Two separate failed lookups count as two attempts.
+      let invalidId: string | undefined;
+      if (step === "invalid") {
+        if (!globalThis.crypto?.randomUUID) return;
+        invalidId = crypto.randomUUID();
+      } else {
+        if (seen.has(step)) return;
+        seen.add(step);
+        if (step === "compare") elapsed = Math.round(performance.now() - opened);
+      }
+      void deliver(JSON.stringify({zipEvent: {...context, steps: [...seen], version: 2, invalidId, elapsed}}));
     };
     record("open");
     return record;
