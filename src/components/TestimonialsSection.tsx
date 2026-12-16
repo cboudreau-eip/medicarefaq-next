@@ -2,19 +2,41 @@
 
 import { Star, Quote } from "lucide-react";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { getRandomReviews, type GoogleReview } from "@/lib/google-reviews";
 
-export default function TestimonialsSection() {
+export default function TestimonialsSection({ deferCards = false }: { deferCards?: boolean }) {
   const [reviews, setReviews] = useState<GoogleReview[]>([]);
+  const section = useRef<HTMLElement>(null);
 
   useEffect(() => {
-    // Pick 3 random reviews on every page load (client-side to avoid hydration mismatch)
-    setReviews(getRandomReviews(6));
-  }, []);
+    // Choose once per visit, including for print and browsers without an observer.
+    let loaded = false;
+    const show = () => {
+      if (loaded) return;
+      loaded = true;
+      setReviews(getRandomReviews(6));
+    };
+    if (!deferCards || !section.current || !window.IntersectionObserver) {
+      show();
+      return;
+    }
+    const observer = new IntersectionObserver(entries => {
+      if (entries.some(entry => entry.isIntersecting)) {
+        observer.disconnect();
+        show();
+      }
+    }, { rootMargin: "1200px 0px" });
+    observer.observe(section.current);
+    window.addEventListener("beforeprint", show);
+    return () => {
+      observer.disconnect();
+      window.removeEventListener("beforeprint", show);
+    };
+  }, [deferCards]);
 
   return (
-    <section className="bg-[#F5F7FA] py-16 md:py-20">
+    <section ref={section} className="bg-[#F5F7FA] py-16 md:py-20">
       <div className="container">
         <div className="text-center mb-12">
           <span className="inline-flex items-center gap-2 text-[#C41230] font-semibold text-sm mb-3">
@@ -36,7 +58,9 @@ export default function TestimonialsSection() {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-6">
+        <div className={`grid md:grid-cols-3 gap-6 ${deferCards && !reviews.length
+          ? "min-h-[1550px] sm:min-h-[1260px] md:min-h-[840px] lg:min-h-[600px] xl:min-h-[530px] print:min-h-0"
+          : ""}`}>
           {reviews.map((review, index) => (
             <div
               key={review.name + index}

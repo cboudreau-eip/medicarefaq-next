@@ -59,7 +59,7 @@ export default function Ready2027HomePage() {
       </section>
       <JourneySection />
       <div className="container py-8"><GuideCta variant="medicare" /></div>
-      <TopicSection /><ZipFinderSection /><ResourcesSection /><TestimonialsSection /><CTABanner />
+      <TopicSection /><ZipFinderSection /><ResourcesSection /><TestimonialsSection deferCards /><CTABanner />
     </main>
     <Footer />
   </div>;
