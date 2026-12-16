@@ -3,7 +3,7 @@ import inventory from "../../docs/guide-cta-pages.json";
 import GuideCta from "./GuideCta";
 
 // Existing rollout overrides plus pages registered atomically by CMS publishing.
-export const ARTICLE_GUIDE_CTAS:Record<string,{variant:"part-d"|"advantage"|"medigap"|"medicare";description:string}>={
+export const ARTICLE_GUIDE_CTAS:Record<string,{variant:"part-d"|"advantage"|"medigap"|"medicare";description:string;headline?:string;buttonLabel?:string}>={
   "/blog/medicare-blue-button/":{variant:"medicare",description:"Reviewing your coverage options? Enter your ZIP code to explore Medicare plans in your area. To download your claims, use Medicare.gov rather than this form."},
   "/faqs/does-medicare-cover-feeding-tubes-enteral-nutrition/":{variant:"medicare",description:"Reviewing coverage for ongoing care and supplies? Enter your ZIP code to explore Medicare plan options and compare provider access and costs in your area."},
   "/faqs/does-medicare-cover-allergy-testing/":{variant:"medicare",description:"Reviewing coverage for specialist visits and testing? Enter your ZIP code to explore Medicare plan options and compare provider access and costs in your area."},
@@ -46,7 +46,7 @@ export const ARTICLE_GUIDE_CTAS:Record<string,{variant:"part-d"|"advantage"|"med
   "/faqs/medicare-and-employer-coverage/":{"variant":"medicare","description":"Planning your transition from employer coverage? Enter your ZIP code to explore Medicare options in your area."},
   "/faqs/when-is-medicare-primary/":{"variant":"medicare","description":"Reviewing your Medicare coverage options? Enter your ZIP code to explore plans in your area."},
   "/blog/medicare-part-d-subsidy-ending-2027/":{"variant":"part-d","description":"Reviewing your prescription drug coverage? Enter your ZIP code to explore available Part D plans in your area."},
-  "/blog/best-medicare-plan-comparison-tools/":{"variant":"medicare","description":"Ready to compare Medicare coverage? Enter your ZIP code to explore options in your area."},
+  "/blog/best-medicare-plan-comparison-tools/":{"variant":"medicare","headline":"Compare Medicare Plans Available in Your Area","buttonLabel":"Compare Plans","description":"Enter your ZIP code to explore Medicare options where you live."},
   "/faqs/can-my-employer-pay-my-medicare-premiums/":{"variant":"medicare","description":"Reviewing your Medicare coverage options? Enter your ZIP code to explore plans in your area. This form does not arrange employer premium reimbursement."},
   "/faqs/medicare-supplement-open-enrollment/":{"variant":"medigap","description":"Exploring Medicare Supplement coverage? Enter your ZIP code to compare options in your area. Enrollment and eligibility requirements apply."},
   "/faqs/can-i-cancel-medicare-advantage-plan/":{"variant":"medicare","description":"Considering a change to your Medicare coverage? Enter your ZIP code to explore options in your area. This form does not cancel your current plan."},
