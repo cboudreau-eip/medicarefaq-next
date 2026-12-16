@@ -11,7 +11,7 @@ export default function MenuTestTwoHeader() {
     <div className="border-b border-[#E5E7EB] bg-white">
       <div className="container flex h-[72px] items-center justify-between gap-6">
         <Link href="/" className="w-[234px] shrink-0">
-          <img src="/images/medicarefaq-logo.png" width={1280} height={233} alt="MedicareFAQ.com - Powered by Elite Insurance Partners" className="h-auto w-full" />
+          <img src="/images/medicarefaq-logo.png" srcSet="/images/medicarefaq-logo-320.webp 320w, /images/medicarefaq-logo-560.webp 560w, /images/medicarefaq-logo-800.webp 800w" sizes="(max-width: 1023px) 180px, 234px" width={1280} height={233} alt="MedicareFAQ.com - Powered by Elite Insurance Partners" className="h-auto w-full" />
         </Link>
         <div className="flex items-center gap-6 xl:gap-10">
           <nav aria-label="About and resources" className="flex items-center gap-4 xl:gap-5">

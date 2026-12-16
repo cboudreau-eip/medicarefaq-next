@@ -17,13 +17,15 @@ const trustItems = [
 const HERO_BG = "/images/hero-bg.webp";
 const AEP_TEST_HERO_BG = "/images/hero-aep-couple.jpg";
 
-export default function HeroSection({ headline, aepPreview = false, description, primaryCta, prioritizeImage = false, mobileImage, backgroundImage, tallerPreview = false }: { headline?: string; aepPreview?: boolean; description?: string; prioritizeImage?: boolean; mobileImage?: string; backgroundImage?: string; tallerPreview?: boolean; primaryCta?: { label: string; href: string; id: string } } = {}) {
+export default function HeroSection({ headline, aepPreview = false, description, primaryCta, prioritizeImage = false, mobileImage, desktopSrcSet, backgroundImage, tallerPreview = false }: { headline?: string; aepPreview?: boolean; description?: string; prioritizeImage?: boolean; mobileImage?: string; desktopSrcSet?: string; backgroundImage?: string; tallerPreview?: boolean; primaryCta?: { label: string; href: string; id: string } } = {}) {
   const mobileMedia = "(max-width: 639px)"
   const imageSrc = backgroundImage ?? (aepPreview ? AEP_TEST_HERO_BG : HERO_BG)
   const image = (
     <img
       fetchPriority={prioritizeImage ? "high" : undefined}
       src={imageSrc}
+      srcSet={desktopSrcSet}
+      sizes={desktopSrcSet ? "max(100vw, 974px)" : undefined}
       alt=""
       className={`w-full h-full object-cover ${backgroundImage ? "object-[75%_center] md:object-center" : aepPreview ? "object-[35%_center] md:object-center" : ""}`}
     />
@@ -37,7 +39,7 @@ export default function HeroSection({ headline, aepPreview = false, description,
             {prioritizeImage && (
               <>
                 <link rel="preload" as="image" media={mobileMedia} href={mobileImage} fetchPriority="high" />
-                <link rel="preload" as="image" media="(min-width: 640px)" href={imageSrc} fetchPriority="high" />
+                <link rel="preload" as="image" media="(min-width: 640px)" href={imageSrc} imageSrcSet={desktopSrcSet} imageSizes={desktopSrcSet ? "max(100vw, 974px)" : undefined} fetchPriority="high" />
               </>
             )}
             <picture className="block w-full h-full">
