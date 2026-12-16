@@ -17,12 +17,13 @@ const trustItems = [
 const HERO_BG = "/images/hero-bg.webp";
 const AEP_TEST_HERO_BG = "/images/hero-aep-couple.jpg";
 
-export default function HeroSection({ headline, aepPreview = false, description, primaryCta, backgroundImage, tallerPreview = false }: { headline?: string; aepPreview?: boolean; description?: string; backgroundImage?: string; tallerPreview?: boolean; primaryCta?: { label: string; href: string; id: string } } = {}) {
+export default function HeroSection({ headline, aepPreview = false, description, primaryCta, prioritizeImage = false, backgroundImage, tallerPreview = false }: { headline?: string; aepPreview?: boolean; description?: string; prioritizeImage?: boolean; backgroundImage?: string; tallerPreview?: boolean; primaryCta?: { label: string; href: string; id: string } } = {}) {
   return (
     <section className="relative overflow-hidden">
       {/* Background image with overlay */}
       <div className="absolute inset-0">
         <img
+          fetchPriority={prioritizeImage ? "high" : undefined}
           src={backgroundImage ?? (aepPreview ? AEP_TEST_HERO_BG : HERO_BG)}
           alt=""
           className={`w-full h-full object-cover ${backgroundImage ? "object-[75%_center] md:object-center" : aepPreview ? "object-[35%_center] md:object-center" : ""}`}
