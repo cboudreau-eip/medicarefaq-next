@@ -25,6 +25,7 @@ function fixture() {
   const modules = {
     react, "react-dom": { createPortal: node => node },
     "./globals.css": {},
+    "@/lib/heatmap/zip-client": { beginZip: () => () => {} },
     "next/navigation": { usePathname: () => window.location.pathname },
     "posthog-js/react": { PostHogProvider: "TestProvider" },
     "posthog-js": {
@@ -47,7 +48,7 @@ function fixture() {
       process: { env: { NEXT_PUBLIC_POSTHOG_KEY: "test" } },
       require: id => modules[id] ?? (path === "app/layout.tsx" && id.startsWith("@/components/") ? id : require(id)),
       setTimeout: fn => { if (fn) void fn(); return 1; }, clearTimeout() {},
-      fetch: async () => ({ json: async () => ({ valid: true }) }),
+      fetch: async () => ({ ok: true, json: async () => ({ valid: true }) }),
     }, { filename: path });
     modules[alias || "@/" + path.replace(/\.tsx?$/, "")] = exports;
     return exports;

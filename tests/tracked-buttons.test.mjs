@@ -11,7 +11,7 @@ test('tracked CTA sends one immediate click, stable identity and tagged pageview
   const source=fs.readFileSync(new URL('../src/components/HeatmapTracker.tsx',import.meta.url),'utf8');
   const compiled=ts.transpileModule(source,{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2020}}).outputText;
   const exports={};
-  vm.runInNewContext(compiled,{exports,require:name=>name==='react'?react:{usePathname:()=>'/'} ,process:{env:{}},
+  vm.runInNewContext(compiled,{exports,require:name=>name==='react'?react:name==='@/lib/heatmap/browser-session'?{getDeviceType:()=> 'desktop',getSessionId:()=> 'test-session'}:{usePathname:()=>'/'} ,process:{env:{}},
     window:{innerWidth:1200,innerHeight:800,scrollY:0,addEventListener(){},removeEventListener(){}},
     document:{documentElement:{scrollHeight:2000},referrer:'',querySelectorAll:()=>[button],addEventListener:(name,fn)=>listeners.set(name,fn),removeEventListener(){}},
     sessionStorage:{getItem:()=> 'test-session'},fetch:(_url,init)=>{requests.push(JSON.parse(init.body));return Promise.resolve({ok:true});},setTimeout:()=>99,clearTimeout(){}});
