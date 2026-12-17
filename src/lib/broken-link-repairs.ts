@@ -2,6 +2,7 @@
  * Null entries have no verified equivalent; related cards for them are omitted.
  */
 export const BROKEN_LINK_REPAIRS: Readonly<Record<string, string | null>> = {
+  "/faqs/does-medicare-cover-life-alert": "/faqs/does-medicare-cover-medical-alert-systems/",
   // October 26 audit: also protects legacy related-card slugs and old bookmarks.
   "/faqs/medicare-advantage-costs": "/medicare-part-c/medicare-advantage-costs/",
   "/faqs/medigap-supplement-open-enrollment": "/faqs/medicare-supplement-open-enrollment/",

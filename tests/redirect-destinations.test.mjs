@@ -40,6 +40,7 @@ test('legacy redirect destinations skip other redirects and use the final traili
 
 test('related links bypass legacy article aliases while preserving query strings and fragments', () => {
   for (const [old, target] of [
+    ['/faqs/does-medicare-cover-life-alert', '/faqs/does-medicare-cover-medical-alert-systems/'],
     ['/faqs/plan-g', '/medicare-supplement-plans/plan-g/'],
     ['/faqs/protect-yourself-from-medicare-penalties-key-tips-and-deadlines', '/blog/medicare-penalty-avoidance-strategies/'],
     ['/faqs/what-is-medicare-part-b', '/original-medicare/medicare-parts/medicare-part-b/'],

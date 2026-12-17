@@ -22,7 +22,6 @@ const orphanedSlugs = [
   "does-medicare-cover-hepatitis-c-screening",
   "does-medicare-cover-hormone-therapy-for-menopause",
   "does-medicare-cover-leqembi",
-  "does-medicare-cover-life-alert",
   "does-medicare-cover-meals-on-wheels",
   "does-medicare-cover-memory-care",
   "does-medicare-cover-mental-health",
