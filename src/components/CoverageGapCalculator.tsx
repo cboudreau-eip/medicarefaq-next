@@ -1,7 +1,7 @@
 "use client";
 import { useState, useMemo } from "react";
 import { Calculator, DollarSign, Shield, ShieldCheck, AlertTriangle } from "lucide-react";
-
+import { estimateAnnualCosts, PART_A_DEDUCTIBLE, PLAN_G_EXAMPLE_MONTHLY, PLAN_N_EXAMPLE_MONTHLY, ESTIMATED_OFFICE_VISITS_PER_YEAR } from "@/app/medicare-101-course/coverage-gaps/costs";
 /**
  * Interactive Cost Calculator for Lesson 4 (Coverage Gaps)
  *
@@ -11,20 +11,11 @@ import { Calculator, DollarSign, Shield, ShieldCheck, AlertTriangle } from "luci
  * - Original Medicare + Plan N
  */
 
-// 2025 values (update annually)
-const PART_B_DEDUCTIBLE = 283;
-const PART_A_DEDUCTIBLE = 1736;
-const PLAN_G_AVG_MONTHLY = 175; // national average
-const PLAN_N_AVG_MONTHLY = 130; // national average
-const PLAN_N_OFFICE_COPAY = 20; // up to $20 per office visit
-const PLAN_N_ER_COPAY = 50; // $50 ER copay if not admitted
-
-// Assumptions for the calculator
-const ESTIMATED_OFFICE_VISITS_PER_YEAR = 6;
 
 export default function CoverageGapCalculator() {
   const [inputValue, setInputValue] = useState("");
   const [medicalCosts, setMedicalCosts] = useState<number | null>(null);
+  const [includeHospital, setIncludeHospital] = useState(false);
 
   const handleCalculate = () => {
     const cleaned = inputValue.replace(/[,$\s]/g, "");
@@ -40,36 +31,8 @@ export default function CoverageGapCalculator() {
 
   const results = useMemo(() => {
     if (medicalCosts === null) return null;
-
-    // Original Medicare: You pay Part B deductible + 20% of remaining
-    // For simplicity, we assume all costs are Part B (outpatient/doctor)
-    // Part A deductible applies separately for hospital stays
-    const isLikelyHospital = medicalCosts > 30000;
-    const partADeductible = isLikelyHospital ? PART_A_DEDUCTIBLE : 0;
-
-    // Part B: deductible + 20% of the rest
-    const afterDeductible = Math.max(0, medicalCosts - PART_B_DEDUCTIBLE);
-    const coinsurance20 = afterDeductible * 0.2;
-    const originalMedicareOOP = PART_B_DEDUCTIBLE + coinsurance20 + partADeductible;
-
-    // Plan G: You only pay the Part B deductible ($283). Plan G covers everything else.
-    const planGPremiumAnnual = PLAN_G_AVG_MONTHLY * 12;
-    const planGOOP = PART_B_DEDUCTIBLE + planGPremiumAnnual;
-
-    // Plan N: You pay Part B deductible + up to $20 copay per office visit + $50 ER copay
-    // Plan N does NOT cover Part B excess charges (rare)
-    const planNPremiumAnnual = PLAN_N_AVG_MONTHLY * 12;
-    const planNCopays = Math.min(ESTIMATED_OFFICE_VISITS_PER_YEAR, Math.ceil(medicalCosts / 500)) * PLAN_N_OFFICE_COPAY;
-    const planNOOP = PART_B_DEDUCTIBLE + planNCopays + planNPremiumAnnual;
-
-    return {
-      originalMedicare: Math.round(originalMedicareOOP),
-      planG: Math.round(planGOOP),
-      planN: Math.round(planNOOP),
-      savings: Math.round(originalMedicareOOP - planGOOP),
-      medicalCosts: Math.round(medicalCosts),
-    };
-  }, [medicalCosts]);
+    return estimateAnnualCosts(medicalCosts, includeHospital);
+  }, [medicalCosts, includeHospital]);
 
   const formatCurrency = (n: number) =>
     new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 }).format(n);
@@ -96,13 +59,13 @@ export default function CoverageGapCalculator() {
         </h3>
       </div>
       <p className="text-slate-600 text-sm mb-6 ml-[52px]">
-        Enter your estimated annual medical costs to see what you would pay out-of-pocket under three scenarios.
+        Enter 2027 Medicare-approved outpatient charges subject to the Part B deductible and 20% coinsurance. Add a hospital stay separately below.
       </p>
 
       {/* Input */}
       <div className="mb-6">
         <label className="block text-sm font-semibold text-slate-700 mb-2">
-          Estimated Annual Medical Costs
+          Annual Part B charges
         </label>
         <div className="flex flex-col sm:flex-row gap-3">
           <div className="relative flex-1">
@@ -140,13 +103,17 @@ export default function CoverageGapCalculator() {
             </button>
           ))}
         </div>
+        <label className="mt-4 flex items-start gap-2 text-sm text-slate-700">
+          <input type="checkbox" className="mt-1" checked={includeHospital} onChange={event => setIncludeHospital(event.target.checked)} />
+          Include one inpatient stay of up to 60 days in a new benefit period ($1,776 Part A deductible).
+        </label>
       </div>
 
       {/* Results */}
       {results && (
         <div className="animate-in fade-in duration-300">
           <div className="text-sm text-slate-500 mb-3 font-medium">
-            If your medical bills total {formatCurrency(results.medicalCosts)} this year:
+            Estimated costs for {formatCurrency(results.medicalCosts)} in Part B charges{includeHospital ? " plus one hospital stay" : ""}
           </div>
 
           <div className="grid md:grid-cols-3 gap-4 mb-5">
@@ -164,9 +131,9 @@ export default function CoverageGapCalculator() {
               </div>
               <p className="text-xs text-slate-500">Your out-of-pocket cost</p>
               <div className="mt-3 pt-3 border-t border-slate-100 text-xs text-slate-500 space-y-1">
-                <div>Part B deductible: {formatCurrency(PART_B_DEDUCTIBLE)}</div>
-                <div>20% coinsurance: {formatCurrency(results.originalMedicare - PART_B_DEDUCTIBLE - (results.medicalCosts > 30000 ? PART_A_DEDUCTIBLE : 0))}</div>
-                {results.medicalCosts > 30000 && (
+                <div>Part B deductible: {formatCurrency(results.deductible)}</div>
+                <div>20% coinsurance: {formatCurrency(results.coinsurance20)}</div>
+                {includeHospital && (
                   <div>Part A deductible: {formatCurrency(PART_A_DEDUCTIBLE)}</div>
                 )}
               </div>
@@ -186,8 +153,8 @@ export default function CoverageGapCalculator() {
               </div>
               <p className="text-xs text-slate-500">Total annual cost (premiums + OOP)</p>
               <div className="mt-3 pt-3 border-t border-slate-100 text-xs text-slate-500 space-y-1">
-                <div>Part B deductible: {formatCurrency(PART_B_DEDUCTIBLE)}</div>
-                <div>Monthly premium: ~${PLAN_G_AVG_MONTHLY}/mo</div>
+                <div>Part B deductible: {formatCurrency(results.deductible)}</div>
+                <div>Monthly premium: ~${PLAN_G_EXAMPLE_MONTHLY}/mo</div>
                 <div>Everything else: $0</div>
               </div>
             </div>
@@ -206,9 +173,9 @@ export default function CoverageGapCalculator() {
               </div>
               <p className="text-xs text-slate-500">Total annual cost (premiums + OOP)</p>
               <div className="mt-3 pt-3 border-t border-slate-100 text-xs text-slate-500 space-y-1">
-                <div>Part B deductible: {formatCurrency(PART_B_DEDUCTIBLE)}</div>
-                <div>Monthly premium: ~${PLAN_N_AVG_MONTHLY}/mo</div>
-                <div>Office copays: ~{formatCurrency(Math.min(ESTIMATED_OFFICE_VISITS_PER_YEAR, Math.ceil(results.medicalCosts / 500)) * PLAN_N_OFFICE_COPAY)}/yr</div>
+                <div>Part B deductible: {formatCurrency(results.deductible)}</div>
+                <div>Monthly premium: ~${PLAN_N_EXAMPLE_MONTHLY}/mo</div>
+                <div>Office copays: ~{formatCurrency(results.planNCopays)}/yr</div>
               </div>
             </div>
           </div>
@@ -219,11 +186,10 @@ export default function CoverageGapCalculator() {
               <ShieldCheck className="w-6 h-6 text-green-600 shrink-0" />
               <div>
                 <p className="font-bold text-green-900">
-                  Plan G would save you {formatCurrency(results.savings)} this year
+                  Estimated Plan G savings in this example: {formatCurrency(results.savings)}
                 </p>
                 <p className="text-sm text-green-700">
-                  Even after paying premiums, Medigap coverage protects you from the uncapped 20% coinsurance.
-                  {results.medicalCosts >= 50000 && " For high medical costs, the savings are dramatic."}
+                  This estimate includes the sample Plan G premium. Compare it with your own quote.
                 </p>
               </div>
             </div>
@@ -231,9 +197,9 @@ export default function CoverageGapCalculator() {
 
           {/* Disclaimer */}
           <p className="text-xs text-slate-400 mt-4 leading-relaxed">
-            * This calculator uses national average Medigap premiums (Plan G: ~${PLAN_G_AVG_MONTHLY}/mo, Plan N: ~${PLAN_N_AVG_MONTHLY}/mo).
-            Actual premiums vary by ZIP code, age, gender, and tobacco use. Assumes all costs are Medicare-approved charges.
-            Plan N includes estimated copays for {ESTIMATED_OFFICE_VISITS_PER_YEAR} office visits/year.
+            * This calculator uses illustrative Medigap premiums (Plan G: ~${PLAN_G_EXAMPLE_MONTHLY}/mo, Plan N: ~${PLAN_N_EXAMPLE_MONTHLY}/mo).
+            Actual premiums vary. The comparison excludes Part B and drug premiums, excess charges and emergency visits.
+            Plan N assumes one office visit per $500 of charges after the deductible, up to {ESTIMATED_OFFICE_VISITS_PER_YEAR} visits. Estimated copays cannot exceed the coinsurance.
           </p>
         </div>
       )}

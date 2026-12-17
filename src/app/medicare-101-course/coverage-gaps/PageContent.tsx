@@ -3,7 +3,7 @@ import GuideCta from "@/components/GuideCta";
 import CourseLayout from "@/components/CourseLayout";
 import EddieProTip from "@/components/EddieProTip";
 import CoverageGapCalculator from "@/components/CoverageGapCalculator";
-import { MEDICARE_COSTS } from "@/lib/medicare-costs";
+import { PART_A_DEDUCTIBLE, PART_B_DEDUCTIBLE, DAILY_HOSPITAL, DAILY_RESERVE } from "./costs";
 import { AlertTriangle, DollarSign, XCircle, TrendingUp } from "lucide-react";
 
 export default function PageContent() {
@@ -26,22 +26,22 @@ export default function PageContent() {
         </div>
         <div className="ml-12">
           <p className="text-slate-700 leading-relaxed mb-4">
-            After your Part B deductible ({MEDICARE_COSTS.partB.annualDeductible}), Medicare pays 80% of
-            approved charges. You pay the remaining 20%. The critical issue:{" "}
-            <strong>there is NO annual out-of-pocket maximum on Original Medicare.</strong>
+            For most outpatient services in 2027, after the ${PART_B_DEDUCTIBLE} annual Part B deductible, Medicare pays 80% of
+            the approved amount and you pay 20%.{" "}
+            <strong>Original Medicare has no annual out-of-pocket maximum.</strong>
           </p>
           <div className="bg-red-50 border border-red-200 rounded-xl p-5 mb-4">
-            <p className="text-red-900 font-semibold mb-3">Real-World Examples:</p>
+            <p className="text-red-900 font-semibold mb-3">Examples of approved Part B charges after the deductible</p>
             <ul className="space-y-2 text-sm text-red-800">
-              <li>A hip replacement costs $40,000 → You owe <strong>$8,000</strong></li>
-              <li>A heart bypass costs $150,000 → You owe <strong>$30,000</strong></li>
-              <li>Cancer treatment costs $300,000 → You owe <strong>$60,000</strong></li>
-              <li>Extended hospital + rehab costs $500,000 → You owe <strong>$100,000</strong></li>
+              <li>$500 in charges → Your share is <strong>$100</strong></li>
+              <li>$1,000 in charges → Your share is <strong>$200</strong></li>
+              <li>$5,000 in charges → Your share is <strong>$1,000</strong></li>
+              <li>$15,000 in charges → Your share is <strong>$3,000</strong></li>
             </ul>
           </div>
           <p className="text-slate-700 text-sm">
-            This is the primary reason Medicare Supplement plans exist — to cover that 20% so you do not
-            face unlimited financial exposure.
+            Part A inpatient hospital charges follow a different schedule. A Medigap policy can
+            help pay your share of eligible costs under both parts.
           </p>
         </div>
       </div>
@@ -55,7 +55,7 @@ export default function PageContent() {
             <DollarSign className="w-5 h-5 text-amber-700" aria-hidden="true" />
           </div>
           <h2 className="text-xl font-bold text-slate-900" style={{ fontFamily: "'Merriweather', serif" }}>
-            Part A Hospital Gaps
+            2027 Part A hospital costs
           </h2>
         </div>
         <div className="ml-12">
@@ -70,25 +70,25 @@ export default function PageContent() {
               <tbody>
                 <tr className="border-b border-slate-100">
                   <td className="py-3 px-4 text-slate-700">Days 1-60</td>
-                  <td className="py-3 px-4 text-slate-700">{MEDICARE_COSTS.partA.inpatientDeductible} (one-time per benefit period)</td>
+                  <td className="py-3 px-4 text-slate-700">${PART_A_DEDUCTIBLE.toLocaleString("en-US")} (one-time per benefit period)</td>
                 </tr>
                 <tr className="border-b border-slate-100 bg-amber-50">
                   <td className="py-3 px-4 text-slate-700">Days 61-90</td>
-                  <td className="py-3 px-4 text-amber-800 font-semibold">{MEDICARE_COSTS.partA.coinsuranceDays61to90}/day</td>
+                  <td className="py-3 px-4 text-amber-800 font-semibold">${DAILY_HOSPITAL}/day</td>
                 </tr>
                 <tr className="border-b border-slate-100 bg-red-50">
-                  <td className="py-3 px-4 text-slate-700">Days 91-150 (lifetime reserve)</td>
-                  <td className="py-3 px-4 text-red-800 font-semibold">{MEDICARE_COSTS.partA.coinsuranceReserveDays}/day</td>
+                  <td className="py-3 px-4 text-slate-700">After day 90 (up to 60 lifetime reserve days)</td>
+                  <td className="py-3 px-4 text-red-800 font-semibold">${DAILY_RESERVE}/day</td>
                 </tr>
                 <tr className="bg-red-100">
-                  <td className="py-3 px-4 text-slate-700">Beyond 150 days</td>
+                  <td className="py-3 px-4 text-slate-700">After all covered days are exhausted</td>
                   <td className="py-3 px-4 text-red-900 font-bold">100% — you pay everything</td>
                 </tr>
               </tbody>
             </table>
           </div>
           <p className="text-slate-600 text-sm">
-            Skilled nursing: $0 for days 1-20, then $209.50/day for days 21-100, then 100% after day 100.
+            For qualifying skilled nursing facility stays, coinsurance is $0 for days 1–20 and $222 daily for covered days 21–100 per benefit period. You pay all costs after day 100.
           </p>
         </div>
       </div>
@@ -135,6 +135,7 @@ export default function PageContent() {
           </h2>
         </div>
         <div className="ml-12 overflow-x-auto">
+          <p className="mb-4 text-sm text-slate-600">These 2027 examples assume covered care in one benefit period and standard Plan G. Outpatient amounts are approved charges after the Part B deductible. Hospital rows exclude physician charges. Premiums are separate.</p>
           <table className="w-full border-collapse text-sm">
             <thead>
               <tr className="bg-blue-900 text-white">
@@ -145,11 +146,11 @@ export default function PageContent() {
             </thead>
             <tbody>
               {[
-                ["5-day hospital stay", `${MEDICARE_COSTS.partA.inpatientDeductible} (Part A deductible)`, "$0"],
+                ["5-day inpatient stay", "$" + PART_A_DEDUCTIBLE.toLocaleString("en-US") + " deductible", "$0"],
                 ["Outpatient surgery ($15,000)", "$3,000 (20% coinsurance)", "$0"],
-                ["Cancer treatment ($200,000)", "$40,000+ (20% coinsurance)", "$0"],
-                ["90-day hospital stay", `${MEDICARE_COSTS.partA.inpatientDeductible} + $12,570 (days 61-90)`, "$0"],
-                ["Healthy year (routine care)", `${MEDICARE_COSTS.partB.annualDeductible} deductible + copays`, `${MEDICARE_COSTS.partB.annualDeductible} Part B deductible only`],
+                ["Outpatient tests ($1,000)", "$200 (20% coinsurance)", "$0"],
+                ["90-day inpatient stay", "$1,776 + $13,320 for days 61–90 = $15,096", "$0"],
+                ["Annual Part B deductible", "Up to $292", "Up to $292"],
               ].map((row, i) => (
                 <tr key={row[0]} className={i % 2 === 0 ? "bg-slate-50" : "bg-white"}>
                   <td className="py-3 px-4 font-medium text-slate-800">{row[0]}</td>
@@ -169,12 +170,7 @@ export default function PageContent() {
       <EddieProTip
         tip={
           <>
-            I have been in this business for over 20 years, and the most common regret I hear is:{" "}
-            <em>&quot;I did not think I needed a Supplement because I felt healthy.&quot;</em> The
-            problem is, you do not buy insurance for when you are healthy. You buy it for the
-            unexpected. A single hospital stay or cancer diagnosis without supplemental coverage can
-            wipe out years of retirement savings. Plan G costs roughly $150-200/month in most states.
-            That is your insurance against a $50,000 or $100,000 medical bill.
+            Multiply your monthly Medigap quote by 12. Compare that annual premium with the cost sharing the policy would pay in a year with a hospital stay and in a year with only a few outpatient visits.
           </>
         }
       />

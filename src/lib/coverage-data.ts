@@ -17815,7 +17815,7 @@ export const coverageArticles: CoverageArticleData[] = [
     title: "Does Medicare Cover Cardiovascular Disease Treatment?",
     subtitle: "Yes - Medicare covers a wide range of cardiovascular disease services including cardiologist visits, cardiac tests, heart surgery, and cardiac rehabilitation. Learn what's covered under Part A and Part B, what you'll pay, and how Medigap can help.",
     category: "Medicare Coverage",
-    dateUpdated: "April 15, 2026",
+    dateUpdated: "December 17, 2026",
     lastReviewed: "2026-05-18",
     author: {
       name: "David Haass",
@@ -17853,7 +17853,7 @@ export const coverageArticles: CoverageArticleData[] = [
         paragraphs: [
           "[Medicare Part B](/original-medicare/medicare-parts/medicare-part-b/) covers outpatient cardiovascular services when they are medically necessary. This includes visits to a cardiologist for diagnosis, treatment, and management of heart conditions. Medicare also covers a range of cardiac diagnostic tests including electrocardiograms (ECGs), [echocardiograms](/faqs/does-medicare-cover-an-echocardiogram), stress tests, nuclear stress tests, and cardiac catheterization.",
           "Medicare Part B also covers several cardiovascular preventive services at no cost to you. These include cardiovascular disease screenings (cholesterol, lipid, and triglyceride tests) once every five years, and cardiovascular behavioral therapy - a once-per-year visit with your doctor to discuss aspirin use, blood pressure management, and diet.",
-          "For most outpatient cardiovascular services, you pay 20% coinsurance after your annual $283 Part B deductible (2026). Preventive services are covered at 100% with no deductible or coinsurance."],
+          "In 2027, you generally pay 20% of the Medicare-approved amount for outpatient visits after meeting the $292 annual Part B deductible. A qualifying preventive screening can cost $0. Tests ordered to investigate symptoms may have different costs."],
         whatItCovers: [
           "Cardiologist visits (diagnosis, treatment, and management)",
           "Electrocardiograms (ECGs/EKGs)",
@@ -17867,7 +17867,7 @@ export const coverageArticles: CoverageArticleData[] = [
         whatItDoesntCover: [
           "Routine physical exams (unless combined with a covered service)",
           "Services from providers who do not accept Medicare"],
-        costNote: "Preventive cardiovascular services: $0. Outpatient diagnostic services and cardiologist visits: 20% coinsurance after $283 Part B deductible (2026).",
+        costNote: "For a covered office visit with a Medicare-approved amount of $150, your usual share after the Part B deductible is $30. Hospital outpatient copayments may also apply.",
       },
       {
         planName: "Original Medicare (Part a - Inpatient)",
@@ -17878,7 +17878,7 @@ export const coverageArticles: CoverageArticleData[] = [
         statusBadge: "Covers hospitalization for heart attacks, strokes, and heart surgery",
         paragraphs: [
           "[Medicare Part A](/original-medicare/medicare-parts/medicare-part-a/) covers inpatient hospital stays for cardiovascular conditions including heart attacks, strokes, heart failure, and heart surgery. This includes open-heart surgery, bypass surgery, triple bypass surgery, valve replacement, and other cardiac surgical procedures. Medicare covers these as medically necessary inpatient procedures.",
-          "After a qualifying hospital stay, Medicare Part A also covers inpatient cardiac rehabilitation at a skilled nursing facility. If your doctor recommends inpatient cardiac rehab following a heart attack or heart surgery, Medicare covers up to 100 days per benefit period, with $0 coinsurance for days 1–20 and $217/day for days 21–100 (2026)."],
+          "If you need daily skilled care after a qualifying inpatient stay, Part A may cover a skilled nursing facility for up to 100 days per benefit period. In 2027, daily coinsurance is $0 for covered days 1–20 and $222 for covered days 21–100. Outpatient cardiac rehabilitation falls under Part B."],
         whatItCovers: [
           "Inpatient hospitalization for heart attacks and strokes",
           "Open-heart surgery, bypass surgery, and valve replacement",
@@ -17887,7 +17887,7 @@ export const coverageArticles: CoverageArticleData[] = [
         whatItDoesntCover: [
           "Long-term custodial care (personal care without skilled nursing needs)",
           "Treatment at non-Medicare-approved facilities"],
-        costNote: "Part A: $1,736 deductible per benefit period; $0 coinsurance for days 1–60; $434/day for days 61–90 (2026).",
+        costNote: "Part A: $1,776 deductible per benefit period; $0 coinsurance for days 1–60; $444/day for days 61–90 (2027).",
       },
       {
         planName: "Medicare Advantage (Part C)",
@@ -17913,7 +17913,7 @@ export const coverageArticles: CoverageArticleData[] = [
         },
       }],
     costTable: {
-      title: "Cardiovascular Disease Treatment Costs under Medicare (2026)",
+      title: "Cardiovascular Disease Treatment Costs under Medicare (2027)",
       headers: ["Service", "Medicare Part", "What Medicare Pays", "Your Cost (No Supplement)", "Your Cost (With Plan G)"],
       rows: [
         {
@@ -17927,31 +17927,31 @@ export const coverageArticles: CoverageArticleData[] = [
           "Service": "Cardiologist visit (outpatient)",
           "Medicare Part": "Part B",
           "What Medicare Pays": "80% after deductible",
-          "Your Cost (No Supplement)": "20% + $283 deductible",
-          "Your Cost (With Plan G)": "$283 deductible only",
+          "Your Cost (No Supplement)": "Usually 20% after deductible",
+          "Your Cost (With Plan G)": "Remaining Part B deductible",
         },
         {
           "Service": "Echocardiogram or stress test",
           "Medicare Part": "Part B",
           "What Medicare Pays": "80% after deductible",
-          "Your Cost (No Supplement)": "20% + $283 deductible",
-          "Your Cost (With Plan G)": "$283 deductible only",
+          "Your Cost (No Supplement)": "Usually 20% after deductible",
+          "Your Cost (With Plan G)": "Remaining Part B deductible",
         },
         {
-          "Service": "Heart surgery (inpatient, days 1–60)",
+          "Service": "Inpatient hospital facility (days 1–60)",
           "Medicare Part": "Part A",
           "What Medicare Pays": "100% after deductible",
-          "Your Cost (No Supplement)": "$1,736 per benefit period",
+          "Your Cost (No Supplement)": "$1,776 per benefit period",
           "Your Cost (With Plan G)": "$0 (Plan G covers Part A deductible)",
         },
         {
           "Service": "Cardiac rehabilitation (outpatient)",
           "Medicare Part": "Part B",
           "What Medicare Pays": "80% after deductible",
-          "Your Cost (No Supplement)": "20% + $283 deductible",
-          "Your Cost (With Plan G)": "$283 deductible only",
+          "Your Cost (No Supplement)": "Usually 20% after deductible",
+          "Your Cost (With Plan G)": "Remaining Part B deductible",
         }],
-      footnote: "Costs based on 2026 Medicare figures. Part B deductible: $283/year. Part A deductible: $1,736 per benefit period. Actual costs vary by provider and location.",
+      footnote: "2027 Original Medicare examples assume assignment and standard Plan G. You meet the $292 Part B deductible once per year across eligible services. Hospital outpatient copayments may apply. Inpatient physician fees are separate from the Part A hospital bill.",
     },
     exceptionsSection: {
       title: "Key Rules for Cardiovascular Disease Coverage",
@@ -17969,11 +17969,11 @@ export const coverageArticles: CoverageArticleData[] = [
     faqs: [
       {
         question: "Does Medicare Cover Cardiologist Visits?",
-        answer: "Yes. Medicare Part B covers cardiologist visits when they are medically necessary for the diagnosis, treatment, or management of a heart condition. You pay 20% coinsurance after your annual $283 Part B deductible (2026). The cardiologist must accept Medicare assignment.",
+        answer: "Yes. Medicare Part B covers cardiologist visits when they are medically necessary for the diagnosis, treatment, or management of a heart condition. You pay 20% coinsurance after your annual $292 Part B deductible (2027). The cardiologist must accept Medicare assignment.",
       },
       {
         question: "Does Medicare Cover Open-heart Surgery?",
-        answer: "Yes. Medicare covers open-heart surgery as a medically necessary inpatient procedure under Part A. You pay the $1,736 Part A deductible per benefit period (2026), with $0 coinsurance for days 1–60. Medigap Plan G covers the Part A deductible, leaving you with $0 out of pocket.",
+        answer: "Yes, when medically necessary. For an inpatient admission in 2027, the Part A hospital deductible is $1,776 per benefit period. Standard Plan G covers that deductible. Surgeons generally bill separately under Part B, so you may still owe some of the $292 annual deductible.",
       },
       {
         question: "Does Medicare Cover Heart Bypass Surgery?",
@@ -17994,9 +17994,9 @@ export const coverageArticles: CoverageArticleData[] = [
     quickReference: [
       { icon: "check", text: "<strong>Cardiovascular disease screenings</strong> (cholesterol/lipid panel) covered at $0 once every 5 years" },
       { icon: "check", text: "<strong>Cardiologist visits</strong> and cardiac tests covered under Part B (20% coinsurance)" },
-      { icon: "check", text: "<strong>Heart surgery</strong> covered under Part A ($1,736 deductible per benefit period)" },
+      { icon: "check", text: "<strong>Heart surgery</strong> covered under Part A ($1,776 deductible per benefit period)" },
       { icon: "check", text: "<strong>Cardiac rehabilitation</strong> covered under Part B (up to 36–72 sessions)" },
-      { icon: "dollar", text: "Outpatient services: <strong>20% coinsurance</strong> after $283 Part B deductible (2026)" },
+      { icon: "dollar", text: "Outpatient services: <strong>20% coinsurance</strong> after $292 Part B deductible (2027)" },
       { icon: "info", text: "<strong>Medigap Plan G</strong> covers Part A deductible and Part B coinsurance for cardiac care" }],
     relatedTopics: [
       { title: "Does Medicare Cover an Echocardiogram?", description: "Learn about Medicare's coverage for echocardiograms and EKGs.", slug: "does-medicare-cover-an-echocardiogram" },
@@ -21142,7 +21142,7 @@ export const coverageArticles: CoverageArticleData[] = [
     title: "Medicare Coverage for Stroke Victims & Rehabilitation",
     subtitle: "Medicare covers stroke treatment, inpatient and outpatient rehabilitation, skilled nursing facility care, durable medical equipment, and medications. Learn about coverage details, costs, and how supplemental plans can help reduce out-of-pocket expenses.",
     category: "Medicare Coverage",
-    dateUpdated: "April 15, 2026",
+    dateUpdated: "December 17, 2026",
     lastReviewed: "2026-05-18",
     author: {
       name: "David Haass",
@@ -21158,7 +21158,7 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     readTime: "8 min read",
     quickAnswer: {
-      text: "Yes. <strong>Medicare covers stroke treatment and rehabilitation</strong>, including inpatient hospital care (Part A), outpatient therapy (Part B), skilled nursing facility care, durable medical equipment like walkers, and prescription medications (Part D). The average first-year rehabilitation cost exceeds $17,000.",
+      text: "Yes. <strong>Medicare covers stroke treatment and rehabilitation</strong>, including inpatient hospital care (Part A), outpatient therapy (Part B), skilled nursing facility care, durable medical equipment like walkers, and prescription medications (Part D). Your share depends on where you receive care, how long you need it and any supplemental coverage.",
       badges: [
         { plan: "Original Medicare", status: "covered" },
         { plan: "Medicare Advantage", status: "covered" },
@@ -21190,7 +21190,7 @@ export const coverageArticles: CoverageArticleData[] = [
         whatItDoesntCover: [
           "Long-term custodial care (bathing, feeding, toileting)",
           "24-hour home care or personal care aides"],
-        costNote: "Part A: $1,736 deductible; days 1-60 $0 coinsurance; days 61-90 $434/day. Part B: 20% coinsurance after $283 deductible. SNF: days 1-20 $0; days 21-100 $217/day.",
+        costNote: "In 2027 the Part A deductible is $1,776 per benefit period. Hospital coinsurance is $0 for days 1–60 and $444 daily for days 61–90. Outpatient therapy generally costs 20% after the $292 annual Part B deductible.",
       },
       {
         planName: "Medicare Advantage (Part C)",
@@ -21209,8 +21209,8 @@ export const coverageArticles: CoverageArticleData[] = [
         coverageLabel: "Covers Cost-Sharing",
         coverageType: "covered",
         paragraphs: [
-          "Medigap plans cover the cost-sharing left after Original Medicare pays its portion for stroke treatment and rehabilitation. This includes the Part A deductible, Part B coinsurance (20%), skilled nursing facility coinsurance (days 21-100), and excess charges.",
-          "Given the high cost of stroke rehabilitation - averaging over $17,000 in the first year - a Medigap plan can provide significant financial protection against unexpected out-of-pocket expenses."],
+          "Medigap benefits depend on the policy. Check whether your plan covers your share of hospital, therapy and skilled nursing charges.",
+          "For example, 25 covered skilled nursing days in one benefit period would leave five days of coinsurance. At $222 per day in 2027, that is $1,110 before supplemental coverage. Ask your insurer how much your specific policy pays."],
       },
       {
         planName: "Medicare Part D",
@@ -21222,31 +21222,31 @@ export const coverageArticles: CoverageArticleData[] = [
           "Medicare Part D covers prescription medications for stroke treatment and prevention, including blood thinners, blood pressure medications, cholesterol drugs, and other stroke-related prescriptions. Always verify your medications are on the plan formulary before enrolling."],
       }],
     costTable: {
-      title: "Stroke Treatment & Rehabilitation Cost Estimates",
-      headers: ["Service", "Average Cost", "Medicare Coverage"],
+      title: "What you pay for stroke care in 2027",
+      headers: ["Service", "Your share", "When it applies"],
       rows: [
-        { "Service": "First-year stroke rehabilitation (total)", "Average Cost": "$17,000+", "Medicare Coverage": "Covered (cost-sharing applies)" },
-        { "Service": "Inpatient hospital stay (Part A)", "Average Cost": "Varies", "Medicare Coverage": "$1,736 deductible; $0/day (days 1-60)" },
-        { "Service": "Skilled nursing facility (days 21-100)", "Average Cost": "$217/day coinsurance", "Medicare Coverage": "Covered with coinsurance" },
-        { "Service": "Outpatient therapy (per session)", "Average Cost": "$100 – $300", "Medicare Coverage": "80% after Part B deductible" },
-        { "Service": "DME (walker/wheelchair)", "Average Cost": "$100 – $3,000+", "Medicare Coverage": "80% after Part B deductible" },
-        { "Service": "Stroke medications (annual)", "Average Cost": "$5,000+", "Medicare Coverage": "Part D copays (varies)" }],
-      footnote: "Costs are estimates and vary by provider, location, and severity of stroke. Medigap can significantly reduce out-of-pocket expenses.",
+        {"Service":"Inpatient hospital","Your share":"$1,776 deductible","When it applies":"Per benefit period"},
+        {"Service":"Hospital days 61–90","Your share":"$444 per day","When it applies":"After 60 covered inpatient days"},
+        {"Service":"Skilled nursing facility","Your share":"$222 per covered day","When it applies":"Days 21–100 of a benefit period"},
+        {"Service":"Outpatient therapy","Your share":"Usually 20%","When it applies":"After the $292 Part B deductible"},
+        {"Service":"Covered walker or wheelchair","Your share":"Usually 20%","When it applies":"After the same Part B deductible with assignment"},
+        {"Service":"Part D prescriptions","Your share":"$2,400 annual out-of-pocket limit","When it applies":"Covered drugs only. Premiums are separate."}],
+      footnote: "Medical costs assume Original Medicare without a supplement. Part D is separate. Your Medicare Advantage plan may set different medical copays.",
     },
     exceptionsSection: {
       title: "Important Exceptions & Limitations",
       items: [
         { title: "Long-term Custodial Care is not Covered", text: "Medicare does not cover long-term custodial care (bathing, feeding, toileting) if it is the only type of care needed. This type of care requires separate long-term care insurance." },
-        { title: "SNF Requires Qualifying Hospital Stay", text: "To qualify for skilled nursing facility coverage, you must have a qualifying inpatient hospital stay of at least 3 consecutive days. Observation status does not count." },
+        { title: "Skilled nursing eligibility", text: "Original Medicare generally requires three consecutive inpatient days, excluding the discharge day. Observation time does not count. You must need daily skilled care and meet other requirements. Some waivers apply." },
         { title: "Therapy Must be Medically Necessary", text: "All rehabilitation therapy sessions must be deemed medically necessary by your doctor. Medicare may review claims if therapy continues beyond expected timelines." },
-        { title: "90-day inpatient limit per benefit period", text: "Medicare Part A covers up to 90 days of inpatient care per benefit period. After 90 days, you begin using lifetime reserve days (60 total), which have higher coinsurance." },
+        { title: "Hospital days can carry over", text: "Inpatient rehabilitation and acute hospital care can share one Part A benefit period. Moving to a rehabilitation hospital does not automatically reset the deductible or day count." },
         { title: "DME Supplier Must Accept Medicare", text: "Your durable medical equipment supplier must be enrolled in Medicare and accept assignment for you to receive the standard 80% coverage." },
         { title: "Special Needs Plans Vary by Location", text: "Medicare Advantage Special Needs Plans for stroke survivors are not available in all areas. Plan availability depends on your location and the carriers operating in your region." }],
     },
     faqs: [
       {
         question: "How Long Does Medicare Pay for Rehab after a Stroke?",
-        answer: "Medicare Part A covers up to 90 days of inpatient rehabilitation per benefit period. After 90 days, you can use your 60 lifetime reserve days. For outpatient therapy, there is no session cap as long as your doctor certifies medical necessity.",
+        answer: "The duration depends on medical need and remaining covered hospital days. Inpatient rehabilitation and hospital care share the same Part A benefit period. After day 90, remaining lifetime reserve days cost $888 each in 2027. There are 60 over your lifetime. Outpatient therapy has no fixed session limit while it remains medically necessary.",
       },
       {
         question: "Does Medicare Cover Physical Therapy after a Stroke?",
@@ -21262,7 +21262,7 @@ export const coverageArticles: CoverageArticleData[] = [
       },
       {
         question: "Will Medicare Cover Skilled Nursing after a Stroke?",
-        answer: "Yes. Medicare covers skilled nursing facility (SNF) care after a qualifying 3-day inpatient hospital stay. Days 1-20 are covered at $0, and days 21-100 require a $217/day coinsurance (2025). Medigap can cover this coinsurance.",
+        answer: "If you meet the skilled care requirements, Part A covers up to 100 skilled nursing days per benefit period. Daily coinsurance is $0 for covered days 1–20 and $222 for days 21–100 in 2027. Coverage can end sooner if you no longer qualify.",
       },
       {
         question: "Does Medicare Cover Long-term Care after a Stroke?",
@@ -21273,7 +21273,7 @@ export const coverageArticles: CoverageArticleData[] = [
       { icon: "check", text: "Part B covers <strong>outpatient therapy</strong> with no session cap" },
       { icon: "check", text: "SNF covered for <strong>up to 100 days</strong> after qualifying stay" },
       { icon: "x", text: "Long-term <strong>custodial care is not covered</strong>" },
-      { icon: "dollar", text: "Average first-year rehab cost: <strong>$17,000+</strong>" },
+      { icon: "dollar", text: "2027 outpatient therapy usually costs <strong>20% after the $292 annual Part B deductible</strong>." },
       { icon: "info", text: "Medigap covers <strong>cost-sharing</strong> for stroke treatment" }],
     relatedTopics: [
       { title: "Medicare Coverage for Physical Therapy", description: "Learn about Medicare's coverage for physical therapy services.", slug: "medicare-coverage-for-physical-therapy" },

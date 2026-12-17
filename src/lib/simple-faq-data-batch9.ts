@@ -6,7 +6,7 @@ export const simpleFAQBatch9: SimpleFAQArticleData[] = [
     seo: {
       title: "What Medicare Doesn't Cover: Common Surprises | MedicareFAQ",
       description:
-        "Original Medicare has significant coverage gaps. Learn what Medicare doesn't cover in 2026 , dental, vision, hearing, long-term care, and more , and how to fill those gaps.",
+        "See what Original Medicare excludes in 2027, what you pay for skilled nursing and prescriptions, and how Medigap and Medicare Advantage differ.",
       canonical:
         "https://www.medicarefaq.com/faqs/what-medicare-doesnt-cover-common-surprises/",
       ogImage:
@@ -14,9 +14,9 @@ export const simpleFAQBatch9: SimpleFAQArticleData[] = [
     },
     title: "What Medicare Doesn't Cover: Common Surprises",
     summary:
-      "Original Medicare has significant coverage gaps that can cost thousands of dollars each year. Learn what Medicare doesn't cover in 2026 , including dental, vision, hearing, long-term care, and prescription drugs , and how supplemental options like Medigap and Medicare Advantage can help fill those gaps.",
+      "Original Medicare has limits on dental, vision, hearing and long-term care. Compare your 2027 costs and the options for filling specific gaps.",
     category: "Medicare Coverage",
-    dateUpdated: "May 8, 2026",
+    dateUpdated: "December 17, 2026",
     author: "David Haass",
     authorTitle: "CTO & Co-Founder",
     reviewer: "Ashlee Zareczny",
@@ -48,7 +48,7 @@ export const simpleFAQBatch9: SimpleFAQArticleData[] = [
       {
         type: "paragraph",
         content:
-          "Understanding **what Medicare doesn't cover** is just as important as knowing what it does, especially as you plan your healthcare budget in 2026. Here's a quick overview of the major exclusions:",
+          "Understanding **what Medicare doesn't cover** is just as important as knowing what it does, especially as you plan your healthcare budget in 2027. Here's a quick overview of the major exclusions:",
       },
       {
         type: "list",
@@ -99,7 +99,7 @@ export const simpleFAQBatch9: SimpleFAQArticleData[] = [
       {
         type: "paragraph",
         content:
-          "Hearing services present a similar story. Routine hearing exams and hearing aids are not covered under Original Medicare. This is significant given that the National Institute on Deafness and Other Communication Disorders reports that approximately one in three adults between ages 65 and 74 experiences hearing loss. A single pair of hearing aids can cost **$3,000 to $7,000** out of pocket.",
+          "Original Medicare generally excludes hearing aids and the exams to fit them. Ask for an itemized price for the devices, fittings and follow-up visits before comparing benefits.",
       },
       {
         type: "paragraph",
@@ -120,7 +120,7 @@ export const simpleFAQBatch9: SimpleFAQArticleData[] = [
       {
         type: "paragraph",
         content:
-          "Medicare does cover skilled nursing facility (SNF) care, but only under specific conditions. After a qualifying inpatient hospital stay of at least three days, Medicare covers SNF care for up to 20 days at full cost. From days 21 through 100, you pay **$217 per day** in 2026 for coinsurance. After day 100, Medicare pays nothing.",
+          "Original Medicare generally requires three consecutive inpatient days before a qualifying skilled nursing facility stay. Observation time and the discharge day do not count. You must need daily skilled care and meet other requirements. In 2027 you pay $0 in coinsurance for covered days 1–20, then **$222 per day** for days 21–100 per benefit period. Coverage can end sooner if you stop qualifying.",
       },
       {
         type: "paragraph",
@@ -130,7 +130,7 @@ export const simpleFAQBatch9: SimpleFAQArticleData[] = [
       {
         type: "paragraph",
         content:
-          "The financial stakes are high. The median annual cost of a private room in a nursing home topped **$108,000** in 2024, according to Genworth's Cost of Care survey. Assisted living facilities averaged over **$64,000** annually. These costs accumulate quickly without a long-term plan in place.",
+          "Ask the facility for its private-pay daily rate and when Medicare coverage is expected to end. Request separate prices for room and board, personal care and medical services so you can compare local options.",
       },
       {
         type: "heading",
@@ -146,12 +146,12 @@ export const simpleFAQBatch9: SimpleFAQArticleData[] = [
       {
         type: "paragraph",
         content:
-          "Medicare Part D was created to address this gap. It's offered through private insurance companies approved by Medicare, and you can add it to Original Medicare or get it bundled into a Medicare Advantage plan (MAPD). In 2026, the average Part D premium is approximately $34.50 per month, though plans vary significantly by price and formulary.",
+          "You can add standalone Part D coverage to Original Medicare or choose a Medicare Advantage plan that includes drug coverage. For 2027, CMS projects a $36 monthly average for standalone drug plans. Check your actual plan premium and your pharmacy costs separately.",
       },
       {
         type: "paragraph",
         content:
-          "One important nuance: Part D plans have a **coverage gap**, historically called the \"donut hole.\" For 2026, the catastrophic coverage threshold sits at $2,100 in true out-of-pocket (TROOP) costs, which does not include the plan's share of drug costs. Once you cross that threshold, your cost-sharing drops substantially. The Inflation Reduction Act has significantly reduced the financial sting of the donut hole compared to previous years, but costs in the initial coverage phase still vary by drug tier and plan design.",
+          "In 2027, the maximum Part D deductible is **$700**. Eligible payments toward it count toward the **$2,400 annual out-of-pocket limit**. Once you reach that limit, covered Part D prescriptions cost $0 for the rest of the calendar year. Premiums and noncovered drugs are separate.",
       },
       {
         type: "paragraph",
@@ -213,7 +213,7 @@ export const simpleFAQBatch9: SimpleFAQArticleData[] = [
       {
         type: "heading",
         level: 2,
-        text: "How to Fill Medicare Coverage Gaps: Supplemental Options in 2026",
+        text: "How to Fill Medicare Coverage Gaps: Supplemental Options in 2027",
         id: "filling-coverage-gaps",
       },
       {
@@ -245,7 +245,7 @@ export const simpleFAQBatch9: SimpleFAQArticleData[] = [
       {
         type: "paragraph",
         content:
-          "Medigap plans are sold by private insurance companies and work alongside Original Medicare. They are designed to cover cost-sharing obligations , deductibles, copayments, and coinsurance , that Medicare leaves behind. In 2026, the Part A deductible is **$1,736** per benefit period and the Part B deductible is **$283**. Medigap plans like Plan G cover the Part A deductible, coinsurance, and more, leaving you with very predictable out-of-pocket costs.",
+          "In 2027 the Part A inpatient deductible is **$1,776 per benefit period**. The Part B deductible is **$292 annually**. Standard Plan G pays the Part A deductible and generally covers Part B coinsurance. You pay the Part B deductible and separate premiums.",
       },
       {
         type: "paragraph",
@@ -271,7 +271,7 @@ export const simpleFAQBatch9: SimpleFAQArticleData[] = [
       {
         type: "paragraph",
         content:
-          "The trade-offs deserve careful attention. Medicare Advantage plans use provider networks , HMO or PPO structures , which can limit your doctor choices. Many require referrals to see specialists. And while they cap your annual out-of-pocket costs (the 2026 maximum is **$9,250** for in-network services, with out-of-network maximums typically higher), reaching that cap is possible with heavy utilization. Comparing Medicare Advantage vs. Medicare Supplement carefully before enrolling will help you avoid surprises.",
+          "Check your plan’s provider network, referral rules and medical cost limit. For 2027, Medicare Advantage plans can set an in-network maximum of up to **$9,850** for covered Part A and B care. Your plan may set a lower limit. Premiums and Part D expenses are separate.",
       },
       {
         type: "heading",
@@ -304,7 +304,7 @@ export const simpleFAQBatch9: SimpleFAQArticleData[] = [
       {
         type: "heading",
         level: 2,
-        text: "Conclusion: Navigating Your Medicare Coverage in 2026",
+        text: "Conclusion: Navigating Your Medicare Coverage in 2027",
         id: "conclusion",
       },
       {
@@ -328,7 +328,7 @@ export const simpleFAQBatch9: SimpleFAQArticleData[] = [
           {
             question: "What is the biggest coverage gap in Original Medicare?",
             answer:
-              "Long-term custodial care is widely considered the largest gap. Medicare does not cover assisted living, nursing home care for daily activities, or ongoing in-home personal care. The costs can reach $64,000 to $108,000 annually, with no Medicare benefit to offset them.",
+              "Long-term personal care can be a major expense. Medicare generally does not pay for ongoing help with bathing, dressing or meals when that is the only care you need. Ask about local costs, Medicaid eligibility and any existing long-term care policy.",
           },
           {
             question: "Does Medicare cover dental implants or dentures?",
@@ -343,7 +343,7 @@ export const simpleFAQBatch9: SimpleFAQArticleData[] = [
           {
             question: "What is the \"donut hole\" in Medicare Part D?",
             answer:
-              "The donut hole refers to a coverage gap in Part D prescription drug plans where your cost-sharing changes after your spending reaches a certain threshold. In 2026, once your true out-of-pocket drug costs reach $2,100, you enter the catastrophic phase where costs drop significantly. Changes from recent legislation have substantially reduced the financial burden compared to earlier years.",
+              "The Part D coverage gap, also called the donut hole, ended in 2025. In 2027, after $2,400 in qualifying out-of-pocket costs, you pay $0 for covered Part D drugs for the rest of the year.",
           },
           {
             question: "Does Medicare cover assisted living or nursing home care?",
