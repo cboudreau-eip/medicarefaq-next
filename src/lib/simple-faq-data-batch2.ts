@@ -577,7 +577,7 @@ export const simpleFAQBatch2: SimpleFAQArticleData[] = [
     title: 'Turning 65? These are the Most Common Medicare Questions Answered',
     summary: 'Turning 65 is one of the most important milestones for your healthcare. This guide answers the questions people ask most often about Medicare: what it is, what it costs, when to enroll, and how to choose the right coverage.',
     category: 'Enrollment',
-    dateUpdated: 'May 11, 2026',
+    dateUpdated: "December 17, 2026",
     author: 'David Haass',
     reviewer: 'Ashlee Zareczny',
     readTime: '9 min',
@@ -585,13 +585,13 @@ export const simpleFAQBatch2: SimpleFAQArticleData[] = [
     richSections: [
       {
         type: 'paragraph',
-        content: 'Turning 65 is one of the most significant healthcare milestones you will face. For most Americans, it marks the beginning of Medicare eligibility, and the decisions you make in the months surrounding your 65th birthday can affect your coverage and costs for years to come. This guide answers the questions people ask most often when they are new to Medicare, using 2026 figures throughout.',
+        content: 'Turning 65 is one of the most significant healthcare milestones you will face. For most Americans, it marks the beginning of Medicare eligibility, and the decisions you make in the months surrounding your 65th birthday can affect your coverage and costs for years to come. This guide answers the questions people ask most often when they are new to Medicare, using 2027 figures throughout.',
       },
       {
         type: 'callout',
         calloutType: 'info',
-        calloutTitle: 'Key 2026 Medicare Costs at a Glance',
-        calloutText: '**Part B standard premium:** $202.90/month | **Part B deductible:** $283/year | **Part A deductible:** $1,736 per benefit period | **Average Part D premium:** $34.50/month',
+        calloutTitle: 'Key 2027 Medicare Costs at a Glance',
+        calloutText: '**Part B standard premium:** $209.40/month | **Part B deductible:** $292/year | **Part A deductible:** $1,776 per benefit period | **Projected average stand-alone Part D premium:** $36/month',
       },
       {
         type: 'heading',
@@ -622,12 +622,12 @@ export const simpleFAQBatch2: SimpleFAQArticleData[] = [
         headers: ['Part', 'What It Covers', 'Who Pays'],
         rows: [
           ['Part A', 'Inpatient hospital stays, skilled nursing facility care, hospice, and limited home health services', 'Usually premium-free if you paid Medicare taxes for 10+ years'],
-          ['Part B', 'Doctor visits, outpatient services, lab tests, preventive screenings, and durable medical equipment', '$202.90/month standard premium in 2026 (income-adjusted)'],
+          ['Part B', 'Doctor visits, outpatient services, lab tests, preventive screenings, and durable medical equipment', '$209.40/month standard premium in 2027 (income-adjusted)'],
           ['Part C (Medicare Advantage)', 'All Part A and Part B benefits bundled into a private plan; often adds dental, vision, hearing, and drug coverage', 'Varies by plan; many have $0 or low monthly premiums'],
-          ['Part D', 'Prescription drug coverage offered through private insurers', 'Average $34.50/month in 2026; varies by plan and drugs covered'],
+          ['Part D', 'Prescription drug coverage offered through private insurers', 'CMS projects a $36 monthly average for stand-alone plans in 2027. Your premium varies by plan.'],
           ['Medicare Supplement (Medigap)', 'Helps pay the out-of-pocket costs Original Medicare leaves behind: deductibles, coinsurance, and copays', 'Monthly premium varies by plan letter and insurer'],
         ],
-        footnote: "2026 figures. Part B premium may be higher for higher-income beneficiaries due to IRMAA surcharges, which are based on your modified adjusted gross income (MAGI) reported on your federal tax return from two years earlier and are reassessed annually; for 2026, this generally applies if your MAGI exceeds $109,000 (individual) or $218,000 (joint filers).",
+        footnote: "For 2027, Social Security generally uses 2025 modified adjusted gross income (MAGI) to calculate income-related monthly adjustment amounts (IRMAA). Surcharges start above $112,000 for single filers or $224,000 for joint filers.",
       },
       {
         type: 'paragraph',
@@ -660,16 +660,16 @@ export const simpleFAQBatch2: SimpleFAQArticleData[] = [
       },
       {
         type: 'paragraph',
-        content: 'Medicare is not entirely free, though some parts cost less than others. Here is what you can expect to pay in 2026:',
+        content: 'Medicare is not entirely free, though some parts cost less than others. Here is what you can expect to pay in 2027:',
       },
       {
         type: 'list',
         ordered: false,
         items: [
-          '**Part A:** Premium-free for most people who worked and paid Medicare taxes for at least 10 years. If you have 30 to 39 work credits, the 2026 premium is $311/month. With fewer than 30 credits, it is $565/month.',
-          "**Part B:** The standard monthly premium in 2026 is **$202.90**. Higher-income beneficiaries pay more due to IRMAA surcharges, which are based on your modified adjusted gross income (MAGI) from your federal tax return filed two years earlier (reassessed annually); for 2026, IRMAA generally applies if your MAGI is above $109,000 (individual) or $218,000 (joint filers). There is also a $283 annual deductible. See our [IRMAA guide](https://www.ssa.gov/benefits/medicare/medicare-premiums.html) for the full bracket table.",
-          '**Part D:** The average monthly premium in 2026 is **$34.50**, though costs vary widely by plan and the drugs you take. The maximum deductible is $615.',
-          '**Medicare Advantage:** Many plans have $0 or low monthly premiums, but you still pay your Part B premium. Plans may have copays, coinsurance, and an annual out-of-pocket maximum (up to $9,250 in 2026).',
+          '**Part A:** Premium-free for most people who worked and paid Medicare taxes for at least 10 years. If you have 30 to 39 work credits, the 2027 premium is $328/month. With fewer than 30 credits, it is $597/month.',
+          "**Part B:** The standard monthly premium is **$209.40** and the annual deductible is $292. See our [IRMAA guide](/faqs/irmaa/) for income thresholds and monthly surcharges.",
+          "**Part D:** CMS projects a **$36** monthly average for stand-alone plans. The maximum deductible is $700. The $2,400 out-of-pocket limit for covered drugs includes eligible deductible payments and excludes premiums.",
+          "**Medicare Advantage:** You generally keep paying the Part B premium plus any plan premium. In 2027 the in-network out-of-pocket limit for covered Part A and B services can be as high as $9,850. Check your plan for its actual limit.",
           '**Medicare Supplement:** Monthly premiums vary by plan letter and insurer, but these plans significantly reduce your unpredictable out-of-pocket costs.',
         ],
       },
@@ -681,11 +681,11 @@ export const simpleFAQBatch2: SimpleFAQArticleData[] = [
       },
       {
         type: 'paragraph',
-        content: 'Most people enroll during their **Initial Enrollment Period (IEP)**, which is a 7-month window that starts 3 months before the month you turn 65, includes your birthday month, and ends 3 months after. Enrolling during the first 3 months of your IEP means your coverage starts on the first day of your birthday month.',
+        content: "Your **Initial Enrollment Period (IEP)** generally covers the three months before your 65th birthday month, that month and the following three months. Sign up before your birthday month for Part B to start on the first of that month. If your birthday is on the first, this schedule shifts one month earlier.",
       },
       {
         type: 'paragraph',
-        content: 'If you miss your IEP, you can enroll during the **General Enrollment Period** (January 1 through March 31 each year), with coverage starting July 1. However, enrolling late may result in permanent premium penalties. Read more about [Medicare enrollment periods and timing](/blog/your-guide-to-medicare-enrollment-periods-when-to-sign-up).',
+        content: "If you miss your IEP, check whether you qualify for a Special Enrollment Period. Otherwise, you can enroll in Part B from January 1 through March 31 each year. Coverage starts the next month and a penalty may apply. Review [Medicare enrollment periods](/blog/your-guide-to-medicare-enrollment-periods-when-to-sign-up/).",
       },
       {
         type: 'callout',
@@ -701,17 +701,17 @@ export const simpleFAQBatch2: SimpleFAQArticleData[] = [
       },
       {
         type: 'paragraph',
-        content: 'Yes, you can delay Medicare in certain situations without facing a penalty. If you are still working at 65 and covered by a qualifying employer health plan through your own active employment (or your spouse\'s), you can delay Parts A and B without penalty. When that employer coverage ends, you will have a **Special Enrollment Period (SEP)** of 8 months to sign up for Part B.',
+        content: "You may qualify to delay Part B if your group health coverage is based on your current employment or that of your spouse. Ask which plan pays first before delaying. The eight-month Part B enrollment window generally starts the month after employment or qualifying job-based coverage ends, whichever happens first.",
       },
       {
         type: 'paragraph',
-        content: 'Coverage through COBRA, retiree insurance, or a marketplace plan does **not** count as qualifying employer coverage for the purpose of delaying Medicare. Relying on those plans past your IEP can trigger late enrollment penalties.',
+        content: "Retiree and Marketplace coverage do not qualify as current employment coverage for the Part B enrollment extension. Check separately whether your prescription coverage is creditable for Part D.",
       },
       {
         type: 'callout',
         calloutType: 'warning',
-        calloutTitle: 'COBRA Does Not Count',
-        calloutText: 'COBRA continuation coverage is not considered active employer coverage under Medicare rules. If you rely on COBRA after leaving work, you should still enroll in Medicare during your Initial Enrollment Period to avoid late penalties.',
+        calloutTitle: "Check COBRA and Drug Coverage Separately",
+        calloutText: "COBRA does not extend your Part B enrollment window. Its prescription benefits may count for Part D. Ask the plan for written confirmation.",
       },
       {
         type: 'heading',
@@ -721,20 +721,20 @@ export const simpleFAQBatch2: SimpleFAQArticleData[] = [
       },
       {
         type: 'paragraph',
-        content: 'Late enrollment penalties are permanent and can add up to significant costs over time. There are separate penalties for Part B and Part D:',
+        content: "Part B and Part D use different rules. After your Initial Enrollment Period, going 63 or more consecutive days without Part D or other creditable prescription coverage can trigger a penalty.",
       },
       {
         type: 'table',
         headers: ['Part', 'Penalty Amount', 'How Long It Lasts'],
         rows: [
-          ['Part B', '10% added to the monthly premium for each full 12-month period you were eligible but did not enroll', 'Permanent -- you pay it as long as you have Part B'],
-          ['Part D', '1% of the national base beneficiary premium ($38.99 in 2026) multiplied by the number of uncovered months', 'Permanent -- you pay it as long as you have Part D'],
+          ["Part B", "10% of the standard premium per full 12 months of delay that count", "Usually while enrolled in Part B"],
+          ["Part D", "1% of the $41.33 national base premium per full uncovered month, rounded to the nearest dime", "Usually while enrolled in Part D, except while receiving Extra Help"],
         ],
-        footnote: 'Penalties do not apply if you had qualifying coverage (such as active employer coverage) during the period you delayed.',
+        footnote: "Check your Part B enrollment rights and your prescription coverage separately. A plan can protect you from one penalty without protecting you from the other.",
       },
       {
         type: 'paragraph',
-        content: 'For example, if you delay Part B for 2 full years without qualifying coverage, your monthly premium increases by 20% permanently. At the 2026 standard premium of $202.90, that would add about $40.58 per month for life. Learn more about the [Part B late enrollment penalty](/faqs/medicare-part-b-late-enrollment-penalty) and the [Part D late enrollment penalty](/faqs/medicare-part-d-late-enrollment-penalty).',
+        content: "For two full years of delay that count toward a Part B penalty, the surcharge is 20%. In 2027 the $209.40 standard premium becomes $251.30 per month after rounding, an extra $41.90. Learn more about the [Part B penalty](/faqs/medicare-part-b-late-enrollment-penalty/) and [Part D penalty](/original-medicare/medicare-parts/medicare-part-d/medicare-part-d-late-enrollment-penalty/).",
       },
       {
         type: 'heading',
@@ -764,7 +764,7 @@ export const simpleFAQBatch2: SimpleFAQArticleData[] = [
       },
       {
         type: 'paragraph',
-        content: 'In addition, Original Medicare has no annual out-of-pocket maximum. You are responsible for 20% of the cost for most Part B services after meeting your deductible, and Part A has a $1,736 per-benefit-period deductible in 2026 with daily coinsurance after day 60 in the hospital.',
+        content: 'In addition, Original Medicare has no annual out-of-pocket maximum. You are responsible for 20% of the cost for most Part B services after meeting your deductible, and Part A has a $1,776 per-benefit-period deductible in 2027 with daily coinsurance after day 60 in the hospital.',
       },
       {
         type: 'heading',
@@ -806,11 +806,11 @@ export const simpleFAQBatch2: SimpleFAQArticleData[] = [
         faqs: [
           {
             question: 'Do I have to sign up for Medicare when I turn 65?',
-            answer: 'Not necessarily. If you have qualifying employer coverage through active employment, you can delay Medicare without penalty. Otherwise, you should enroll during your Initial Enrollment Period to avoid late penalties.',
+            answer: "You may be able to delay Part B under a group plan based on current employment. Ask your benefits office who pays first and whether the drug coverage is creditable before deciding.",
           },
           {
             question: 'What happens if I miss my Initial Enrollment Period?',
-            answer: "You can enroll during the General Enrollment Period (January 1 to March 31 each year). Under current rules, your coverage will start the month after you sign up, and you may still owe a permanent late enrollment penalty ([Medicare.gov](https://www.medicare.gov/node/38351)).",
+            answer: "You can enroll during the General Enrollment Period (January 1 to March 31 each year). Under current rules, your coverage will start the month after you sign up, and you may still owe a late enrollment penalty ([Medicare.gov](https://www.medicare.gov/node/38351)).",
           },
           {
             question: 'Can I have both Medicare and employer insurance at the same time?',
@@ -818,7 +818,7 @@ export const simpleFAQBatch2: SimpleFAQArticleData[] = [
           },
           {
             question: 'Is there a penalty for not getting Part D drug coverage?',
-            answer: 'Yes, if you go 63 or more consecutive days without creditable drug coverage after your Initial Enrollment Period ends, you will owe a permanent Part D late enrollment penalty when you do enroll.',
+            answer: "After your Initial Enrollment Period, going 63 or more consecutive days without Part D or other creditable prescription coverage can trigger a penalty. You do not pay this penalty while receiving Extra Help.",
           },
           {
             question: 'When is the best time to buy a Medicare Supplement plan?',

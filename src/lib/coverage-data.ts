@@ -6404,15 +6404,15 @@ export const coverageArticles: CoverageArticleData[] = [
   {
     slug: "new-medicare-changes",
     seo: {
-      title: "New Medicare Changes for 2026",
-      description: "Get clear, unbiased answers to your Medicare questions.",
+      title: "New Medicare Changes for 2027",
+      description: "Compare 2027 Medicare premiums, hospital costs, deductibles, Part D prescription limits and income surcharges. See how much each amount changed.",
       canonical: "https://www.medicarefaq.com/faqs/new-medicare-changes/",
       ogImage: "https://www.medicarefaq.com/images/medicarefaq-cover.jpg",
     },
-    title: "New Medicare Changes for 2026",
-    subtitle: "Every Year, Changes Come to Medicare. in 2026, Medicare Has Several New Benefits and Adjustments to Speak Of.",
+    title: "New Medicare Changes for 2027",
+    subtitle: "See how the 2027 changes affect your monthly premiums, hospital bills and prescription costs.",
     category: "General Medicare",
-    dateUpdated: "February 18, 2026",
+    dateUpdated: "December 17, 2026",
     lastReviewed: "2026-05-18",
     author: {
       name: "David Haass",
@@ -6428,7 +6428,7 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     readTime: "3 min read",
     quickAnswer: {
-      text: "Every year, changes come to Medicare. In 2026, Medicare has several new benefits and adjustments to speak of.",
+      text: "In 2027, the standard Medicare Part B premium rises $6.50 to $209.40 a month. The annual Part B deductible rises $9 to $292. The Part A hospital deductible increases $40 to $1,776 per benefit period. The Part D out-of-pocket limit rises $300 to $2,400 for covered drugs.",
       badges: [
 {
           plan: "Original Medicare",
@@ -6446,113 +6446,113 @@ export const coverageArticles: CoverageArticleData[] = [
     comparisonTable: [
 {
         planType: "Original Medicare",
-        coverage: "Varies",
+        coverage: "Part A and Part B",
         icon: "shield",
-        notes: "Coverage depends on specific services",
+        notes: "The standard Part B premium costs $78 more over 12 months.",
       },
 {
         planType: "Medicare Advantage",
-        coverage: "Varies",
+        coverage: "Plan-specific medical costs",
         icon: "shield",
-        notes: "Additional benefits may be available",
+        notes: "Check the annual limit for covered in-network care.",
       },
 {
-        planType: "Medigap",
-        coverage: "Supplements",
+        planType: "Part D",
+        coverage: "Prescription drugs",
         icon: "shield",
-        notes: "Helps cover out-of-pocket costs",
+        notes: "The maximum annual deductible increases $85 to $700.",
       }],
     planBreakdowns: [
 {
-        planName: "What is the Medicare Deductible for 2026?",
+        planName: "What are the Medicare deductibles for 2027?",
         icon: "shield",
         iconColor: "#1B2A4A",
-        coverageLabel: "Not Covered",
-        coverageType: "not-covered",
+        coverageLabel: "Parts A and B",
+        coverageType: "partial",
         paragraphs: [
-          "The annual [Medicare Part B deductible](/blog/medicare-part-b-annual-deductible-explained-what-youll-pay) has increased in 2026 to $283, which is $26 more than last year. The standard [Part B premium](/faqs/medicare-part-b-premiums) is increased to $202.90 monthly, which is $17.90 more per month.",
-          "Medicare Part A is does not have a premium for most people. However, the premium does increase each year. In 2026, the [Medicare Part A deductible](/faqs/medicare-costs-in-2026-premiums-deductibles-and-key-changes) will be $1,736 for each benefit period. That makes the increase $60 more than last year. But, those who buy into Medicare could pay a full Part A premium of $565 each month. And, those who paid 30-39 quarters could pay $311 per month.",
-          "The [inpatient hospital benefit](/blog/observation-vs-inpatient-why-it-can-affect-your-medicare-bill) period costs are rising slightly for 2026. For days 1-60 beneficiaries will continue to pay $0 each day. Days 61-90 now cost $434 per day. Finally, for days 91 and beyond, you’ll pay $868 coinsurance for each day. Now, skilled nursing facility copayments also saw an increase; days 21-100 cost $217 per day."],
+          "For 2027, the [Part B premium](/faqs/medicare-part-b-premiums/) is $209.40 per month at the standard rate. The annual deductible is $292. After that, you generally pay 20% of the Medicare-approved amount for most Part B services.",
+          "Most people pay no Part A premium. If you buy Part A, the monthly rate is $328 or $597 depending on qualifying work history. The [Part A hospital deductible](/original-medicare/medicare-parts/medicare-part-a/) is $1,776 per benefit period. You can have more than one benefit period in a year.",
+          "After the deductible, covered inpatient hospital days 1 through 60 have no daily coinsurance. You pay $444 per day for days 61 through 90 and $888 per lifetime reserve day used. For a qualifying skilled nursing facility stay, coinsurance is $222 per day for days 21 through 100. See the [CMS cost tables](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles)."],
       },
 {
-        planName: "New Medicare Benefits for 2026",
+        planName: "How are prescription costs changing in 2027?",
         icon: "shield",
         iconColor: "#1B2A4A",
         coverageLabel: "See Details",
         coverageType: "partial",
         paragraphs: [
-          "The number of [Medicare Advantage plans](/blog/the-essentials-medicare-supplement-vs-medicare-advantage-explained) available to the average beneficiary has increased for 2026. Also, telemedicine is growing in availability. Before we go over all the specifics on new Medicare benefits, let’s take a look at the cost of Medicare in 2026."],
+          "The [Part D deductible](/original-medicare/medicare-parts/medicare-part-d/medicare-part-d-deductible/) can be as high as $700. Qualifying payments toward it count toward the $2,400 annual out-of-pocket limit. After you reach that limit, covered Part D drugs cost $0 for the rest of the year. Premiums and noncovered drugs are separate. CMS projects a $36 monthly average premium for stand-alone plans. Check your own plan for the actual amount."],
       },
 {
-        planName: "What Does Medicare Advantage Look Like for 2026?",
+        planName: "What Does Medicare Advantage Look Like for 2027?",
         icon: "shield",
         iconColor: "#1B2A4A",
         coverageLabel: "See Details",
         coverageType: "partial",
         paragraphs: [
-          "Medicare Advantage plans are available across the United States. Beneficiaries can also expect to see more plan options, even for those in rural areas. More options and lower costs are good news to beneficiaries opting for [Part C insurance](/blog/key-questions-to-ask-when-comparing-medicare-advantage-plans)."],
+          "In 2027, the maximum in-network limit for covered Part A and B services is $9,850. Your plan may set a lower limit. Compare your plan’s Evidence of Coverage with last year’s costs and check that your doctors and pharmacy still participate. Premiums and Part D prescriptions do not count toward this medical limit."],
       }],
     faqs: [
 {
-        question: "When Will 2026 Medicare Premiums be Announced?",
-        answer: "Contact a licensed Medicare agent at (888) 335-8996 for detailed information about this topic.",
+        question: "How much more will I pay for Part B in 2027?",
+        answer: "The standard rate increases by $6.50 per month, or $78 over 12 months. The annual deductible rises by $9. Your total depends on how much care you use and whether you pay an income surcharge.",
       },
 {
-        question: "When Will 2026 Medicare Advantage Plans be Available?",
-        answer: "Contact a licensed Medicare agent at (888) 335-8996 for detailed information about this topic.",
+        question: "Does every Medicare Advantage plan charge $9,850?",
+        answer: "No. That is the federal ceiling for the in-network medical out-of-pocket limit. Check the lower limit, if any, in your plan documents. You only pay applicable cost sharing as you receive covered services.",
       },
 {
-        question: "Have the Medicare Income Limits Changed for 2026?",
-        answer: "Contact a licensed Medicare agent at (888) 335-8996 for detailed information about this topic.",
+        question: "When do 2027 Medicare income surcharges apply?",
+        answer: "Social Security generally checks your 2025 modified adjusted gross income. Part B and Part D surcharges start above $112,000 for single filers and $224,000 for joint filers. Special rules apply to some married people filing separately.",
       },
 {
-        question: "Is Plan F Still Available in 2026?",
-        answer: "Contact a licensed Medicare agent at (888) 335-8996 for detailed information about this topic.",
+        question: "Do I have to pay $700 plus $2,400 for Part D?",
+        answer: "No. If you pay a $700 deductible for covered prescriptions, those payments count toward the $2,400 limit. Another $1,700 in qualifying costs would reach the limit.",
       }],
     quickReference: [
 {
         icon: "info",
-        text: "<strong>General Medicare</strong> topic",
+        text: "Standard monthly Part B premium of $209.40",
       },
 {
         icon: "alert",
-        text: "Coverage details vary by plan and location",
+        text: "Part A deductible of $1,776 per benefit period",
       },
 {
         icon: "dollar",
-        text: "Compare plans to find the best value",
+        text: "Annual limit of $2,400 for covered Part D prescriptions",
       }],
     relatedTopics: [
 {
-        title: "Dental Implants",
-        description: "Learn more about dental implants",
-        slug: "does-medicare-cover-dental-implants",
+        title: "Part B Premiums",
+        description: "Check monthly premiums and annual totals.",
+        slug: "medicare-part-b-premiums",
       },
 {
-        title: "Glasses",
-        description: "Learn more about glasses",
-        slug: "does-medicare-cover-glasses",
+        title: "Medicare Part A vs. Part B",
+        description: "Compare inpatient and outpatient costs.",
+        slug: "medicare-part-a-vs-part-b",
       },
 {
-        title: "Hearing Aids",
-        description: "Learn more about hearing aids",
-        slug: "does-medicare-cover-hearing-aids",
+        title: "Medicare Income Surcharges",
+        description: "Look up your income bracket.",
+        slug: "irmaa",
       },
 {
-        title: "Sleep Apnea",
-        description: "Learn more about sleep apnea",
-        slug: "does-medicare-cover-sleep-apnea",
+        title: "Medicare Late Enrollment Penalties",
+        description: "Estimate a late enrollment penalty.",
+        slug: "medicare-late-enrollment-penalties",
       }],
     sidebarRelatedLinks: [
-      "Dental Implants",
-      "Glasses",
-      "Hearing Aids",
-      "Sleep Apnea"],
+      "Part B Premiums",
+      "Medicare Part A vs. Part B",
+      "Medicare Income Surcharges",
+      "Medicare Late Enrollment Penalties"],
     ctaBanner: {
       title: "Get Expert Medicare Guidance",
       text: "Our licensed agents can help you understand your Medicare options and find the right coverage for your needs.",
     },
-    relatedSlugs: ["medicare-news", "how-is-medicare-part-d-changing-in-2026", "medicare-part-d-payment-plan-2026", "medicare-costs-2025", "medicare-changes"],
+    relatedSlugs: ["medicare-part-b-premiums","medicare-part-a-vs-part-b","irmaa","medicare-late-enrollment-penalties"],
   },
   {
     slug: "do-disposable-adult-diaper-manufacturers-have-assistance-programs-for-free-or-reduced-cost-depends",

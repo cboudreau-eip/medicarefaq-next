@@ -15,7 +15,8 @@ test('2027 hospital and prescription amounts and penalty example', () => {
 
 test('Part B tiers agree with the premium FAQ annual totals', () => {
   const data = read('src/lib/coverage-data.ts');
-  const start = data.indexOf('slug: "medicare-part-b-premiums"');
+  const start = data.search(/slug: "medicare-part-b-premiums",\s*seo:/);
+  assert.ok(start >= 0, 'Part B premium FAQ entry');
   const faq = data.slice(start, data.indexOf('relatedTopics:', start));
   const monthly = [209.40,293.10,418.80,544.40,670,711.80];
   for (const price of monthly) {
