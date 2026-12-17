@@ -107,6 +107,7 @@ export default function ZipFormModal({
   const debounceRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const record = useRef<ReturnType<typeof beginZip>>(undefined);
+  const popupSource = useRef("");
   const revision = useRef(0);
   const sent = useRef(false);
   useEffect(() => () => {
@@ -199,8 +200,11 @@ export default function ZipFormModal({
 
   function handleOpen(e: React.MouseEvent<HTMLSpanElement>) {
     const child = e.currentTarget.firstElementChild;
-    record.current = beginZip(trackingId || triggerId || child?.id || ctaName ||
-      [pageSection, resolvedTriggerLabel || child?.textContent?.trim()].filter(Boolean).join(":"));
+    const source = trackingId || triggerId || child?.id || ctaName ||
+      [pageSection, resolvedTriggerLabel || child?.textContent?.trim()].filter(Boolean).join(":");
+    record.current = beginZip(source);
+    // Keep the opening placement on this modal instance even across re-renders.
+    popupSource.current = source.toLowerCase().replace(/[^a-z0-9_.:-]+/g, "-").slice(0,160) || "zip-modal";
     setOpen(true);
     trackZipModalOpen({
       coverage_type: coverageType,
@@ -213,6 +217,7 @@ export default function ZipFormModal({
         click_id: e.currentTarget.firstElementChild?.id ?? "",
       });
     }
+    captureEvent("zip_popup_opened", { zip_button_id: popupSource.current });
   }
 
   function handleSubmit(e: FormEvent<HTMLFormElement>) {
@@ -238,7 +243,7 @@ export default function ZipFormModal({
       zip_code: zip,
       page_section: pageSection,
     });
-    captureEvent("zip_code_submitted", { funnel_name: "organic_site", form_name: "zipcode-form" });
+    captureEvent("zip_code_submitted", { funnel_name: "organic_site", form_name: "zipcode-form", zip_button_id: popupSource.current });
     captureEvent("form_submitted", {
       funnel_name: "medicare_lead_funnel",
       funnel_step: "step_1_zip",

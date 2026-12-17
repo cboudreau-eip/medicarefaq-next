@@ -11,7 +11,7 @@ function fixture() {
   const hooks = [];
   let cursor = 0;
   const react = {
-    useRef: current => ({ current }),
+    useRef: current => hooks[cursor++] ??= { current },
     useCallback: fn => fn,
     useMemo: fn => fn(),
     useEffect: (fn, deps) => effects.push({ fn, deps }),
@@ -131,8 +131,10 @@ test("ZIP click, both submission events and cross-domain visitor handoff", async
   input.props.onChange({ target: { value: "33602" } });
   await new Promise(resolve => setImmediate(resolve));
   find(open(), el => el.type === "form").props.onSubmit({ preventDefault() {} });
-  assert.deepEqual(events.map(e => e.name), ["organic_cta_clicked", "zip_code_submitted", "form_submitted"]);
-  assert.deepEqual(events.slice(1).map(e => [e.funnel_name, e.form_name, e.funnel_step]), [
+  assert.deepEqual(events.map(e => e.name), ["organic_cta_clicked", "zip_popup_opened", "zip_code_submitted", "form_submitted"]);
+  assert.equal(events[1].zip_button_id,props.triggerId);
+  assert.equal(events[2].zip_button_id,props.triggerId);
+  assert.deepEqual(events.slice(2).map(e => [e.funnel_name, e.form_name, e.funnel_step]), [
     ["organic_site", "zipcode-form", undefined], ["medicare_lead_funnel", "zipcode-form", "step_1_zip"],
   ]);
   assert.deepEqual(window.dataLayer.map(e => [e.event, e.page_section, e.coverage_type]),
@@ -155,8 +157,22 @@ test("custom homepage buttons retain their original PostHog names and child IDs"
     const trigger = render(modal, find(element, el => el.type === modal).props);
     const wrapper = find(trigger, el => el.type === "span" && el.props.onClick);
     wrapper.props.onClick({ currentTarget: { firstElementChild: wrapper.props.children.props } });
-    assert.deepEqual(events.map(e => [e.name, e.cta_name, e.click_id]), [["organic_cta_clicked", name, id]]);
+    assert.deepEqual(events.filter(e=>e.name==="organic_cta_clicked").map(e => [e.name, e.cta_name, e.click_id]), [["organic_cta_clicked", name, id]]);
+    assert.equal(events.at(-1).zip_button_id,trigger.props["data-track-button"] || wrapper.props["data-track-button"] || wrapper.props.children.props["data-track-button"]);
   }
+});
+
+test("Guide CTA keeps its placement and page when the ZIP is submitted twice",async()=>{
+  const {render,modal,events,client}=fixture();
+  client.markPostHogReady();
+  const open=()=>render(modal,{trackingId:"guide-cta",triggerId:"guide-inline-cta",coverageType:"ms",triggerLabel:"Compare"});
+  find(open(),el=>el.type==="span"&&el.props.onClick).props.onClick({currentTarget:{}});
+  find(open(),el=>el.type==="input").props.onChange({target:{value:"33579"}});
+  await new Promise(resolve=>setImmediate(resolve));
+  for(let i=0;i<2;i++)find(open(),el=>el.type==="form").props.onSubmit({preventDefault(){}});
+  assert.deepEqual(events.filter(e=>e.zip_button_id).map(e=>[e.name,e.zip_button_id,e.page_path]),[
+    ["zip_popup_opened","guide-cta","/example/"],["zip_code_submitted","guide-cta","/example/"]
+  ]);
 });
 
 test("seasonal and default hero tracking follows the rendered button ID", () => {

@@ -6,8 +6,10 @@ export interface AnalyticsEventMap {
   /** Once per full page load. SPA navigations are `$pageview`. */
   page_viewed: Record<string, never>;
 
+  zip_popup_opened: { zip_button_id: string };
   /** ZIP modal form submitted, just before the redirect to demographics. */
   zip_code_submitted: {
+    zip_button_id: string;
     funnel_name: "organic_site";
     form_name: "zipcode-form";
   };
