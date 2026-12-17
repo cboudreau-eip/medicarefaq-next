@@ -32710,14 +32710,14 @@ export const coverageArticles: CoverageArticleData[] = [
     slug: "what-is-medicare-cost-sharing",
     seo: {
       title: "Medicare Cost-Sharing: Deductibles, Copays, Coinsurance & Medigap Plans Explained",
-      description: "Medicare cost-sharing includes premiums, deductibles, copays, and coinsurance. Learn how each works, what you owe in 2026, and how Medigap cost-sharing plans (Plan K, L, M, N) reduce your out-of-pocket costs.",
+      description: "Compare 2027 Medicare deductibles, copays and coinsurance under Original Medicare, Medicare Advantage and Medigap Plans G, K, L and N.",
       canonical: "https://www.medicarefaq.com/faqs/what-is-medicare-cost-sharing/",
       ogImage: "/images/medicarefaq-cover.jpg",
     },
     title: "Medicare Cost-Sharing: Deductibles, Copays, Coinsurance & Medigap Plans Explained",
-    subtitle: "Medicare cost-sharing refers to the portion of healthcare costs you pay out of pocket - including premiums, deductibles, copays, and coinsurance. Medigap cost-sharing plans (Plan K, L, M, N) offer lower premiums in exchange for sharing some of these costs.",
+    subtitle: "Learn how deductibles, copayments and coinsurance affect your medical bills and compare your share of costs under Original Medicare, Medigap and Medicare Advantage.",
     category: "Costs & Savings",
-    dateUpdated: "April 29, 2026",
+    dateUpdated: "December 17, 2026",
     lastReviewed: "2026-05-18",
     author: {
       name: "David Haass",
@@ -32733,7 +32733,7 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     readTime: "6 min read",
     quickAnswer: {
-      text: "Medicare cost-sharing is the amount you pay for covered services - including deductibles, copays, and coinsurance. In 2026, the Part B deductible is $283, the Part A deductible is $1,736/benefit period, and Part B coinsurance is 20% after the deductible. Medigap plans like Plan K, L, M, and N are designed to reduce these out-of-pocket costs.",
+      text: "Medicare cost sharing is what you pay when you use covered care. It includes deductibles, copayments and coinsurance. In 2027, the Part B deductible is $292 a year and the Part A inpatient deductible is $1,776 per benefit period. Monthly premiums are separate.",
       badges: [
         { plan: "Original Medicare", status: "partial" },
         { plan: "Medigap Plan G", status: "covered" },
@@ -32742,24 +32742,24 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     comparisonTable: [
       { planType: "Original Medicare Only", coverage: "You Pay 20% + Deductibles", icon: "shield", notes: "No cap on out-of-pocket costs" },
-      { planType: "Medigap Plan G", coverage: "Covers Most Cost-Sharing", icon: "shield", notes: "You pay only Part B deductible ($283 in 2026)" },
+      { planType: "Medigap Plan G", coverage: "Covers Most Cost-Sharing", icon: "shield", notes: "You pay the $292 Part B deductible in 2027 and separate premiums" },
       { planType: "Medigap Plan K or L", coverage: "Partial Cost-Sharing", icon: "shield", notes: "Lower premium; you share costs up to OOP limit" },
       { planType: "Medicare Advantage", coverage: "Fixed Copays", icon: "shield", notes: "Predictable copays but network restrictions apply" }],
     planBreakdowns: [
       {
-        planName: "The Four Types of Medicare Cost-Sharing",
+        planName: "Three types of cost sharing and your monthly premium",
         icon: "dollar-sign",
         iconColor: "#1B2A4A",
         coverageLabel: "You Pay These Costs",
         coverageType: "partial",
         paragraphs: [
-          "Medicare cost-sharing has four components: (1) **Premiums** - the monthly amount you pay for coverage regardless of whether you use services; (2) **Deductibles** - the amount you pay before Medicare starts covering costs; (3) **Copays** - a fixed dollar amount per service (common in Medicare Advantage); (4) **Coinsurance** - a percentage of the cost you pay after the deductible (Original Medicare typically charges 20%)."],
+          "A deductible is what you pay before coverage begins for certain services. A copayment is a fixed amount, while coinsurance is a percentage of an approved charge. You pay a premium to keep coverage even in months when you receive no care."],
         whatItCovers: [
-          "2026 Part B premium: $202.90/month (standard)",
-          "2026 Part B deductible: $283/year",
-          "2026 Part B coinsurance: 20% of Medicare-approved amount",
-          "2026 Part A deductible: $1,736/benefit period",
-          "Part A coinsurance: $0 days 1–60; $419/day days 61–90; $838/day days 91+"],
+          "2027 Part B premium: $209.40/month (standard)",
+          "2027 Part B deductible: $292/year",
+          "2027 Part B coinsurance: 20% of Medicare-approved amount",
+          "2027 Part A deductible: $1,776/benefit period",
+          "Part A inpatient coinsurance after the deductible is $0 for days 1–60, $444 daily for days 61–90 and $888 per lifetime reserve day. You have 60 reserve days in total."],
         whatItDoesntCover: [
           "Does not include long-term care or custodial care costs",
           "Does not cap total out-of-pocket spending under Original Medicare alone",
@@ -32773,15 +32773,15 @@ export const coverageArticles: CoverageArticleData[] = [
         coverageType: "partial",
         paragraphs: [
           "Medigap cost-sharing plans offer lower monthly premiums in exchange for sharing some Medicare cost-sharing with you. They are a good option for beneficiaries who are generally healthy and want to reduce their premium while still having protection against catastrophic costs.",
-          "Plan K covers 50% of most cost-sharing (with a $7,220 OOP limit in 2026). Plan L covers 75% (with a $3,610 OOP limit). Plan M covers the Part B deductible and 50% of the Part A deductible. Plan N covers most costs but requires copays of up to $20 for office visits and $50 for ER visits."],
+          "In 2027, Plan K has an $8,360 annual out-of-pocket limit and Plan L has a $4,180 limit. Once you meet your plan’s limit and the $292 Part B deductible, the policy pays 100% of covered services for the rest of the calendar year."],
         whatItCovers: [
-          "Plan K: 50% cost-sharing; $7,220 OOP limit (2026)",
-          "Plan L: 75% cost-sharing; $3,610 OOP limit (2026)",
-          "Plan M: Covers Part B deductible; 50% of Part A deductible",
-          "Plan N: Covers most costs; $20 office visit copay; $50 ER copay",
-          "All four plans have lower premiums than Plan G or Plan F"],
+          "Plan K pays 50% of the Part A deductible. You pay $888 before reaching the limit.",
+          "Plan L pays 75% of the Part A deductible. You pay $444 before reaching the limit.",
+          "Plan M pays half the Part A deductible and leaves the Part B deductible to you.",
+          "Plan N can require up to $20 for certain office visits and up to $50 for emergency visits without inpatient admission.",
+          "Premiums vary by insurer. Compare quotes for the same location and start date."],
         whatItDoesntCover: [
-          "Plan K and L do not cover 100% of costs until the annual OOP limit is reached",
+          "Plan K and L do not cover 100% of costs until you meet both the annual limit and the Part B deductible",
           "Plan M does not cover the Part A deductible in full",
           "Plan N does not cover Part B excess charges"],
       },
@@ -32793,17 +32793,17 @@ export const coverageArticles: CoverageArticleData[] = [
         coverageType: "not-covered",
         paragraphs: [
           "Original Medicare (Parts A and B) has no annual out-of-pocket maximum. If you have a serious illness or long hospital stay, your costs can be substantial. The 20% Part B coinsurance alone can add up quickly for expensive procedures or specialist visits.",
-          "For example, a $100,000 surgery would leave you with a $20,000 coinsurance bill under Original Medicare alone. This is why most beneficiaries choose either a Medigap plan or Medicare Advantage (which has an OOP cap)."],
+          "For example, if you have met your Part B deductible and incur $1,000 in approved outpatient charges subject to 20% coinsurance, your share is $200 without other coverage."],
         callout: {
           type: "warning",
           title: "No Annual Out-of-Pocket Cap",
           text: "Original Medicare has no annual out-of-pocket maximum. Without a Medigap plan or Medicare Advantage, you are exposed to unlimited cost-sharing for serious illnesses.",
         },
         whatItCovers: [
-          "Part A hospital deductible ($1,736 per benefit period in 2026)",
-          "Part B deductible ($283/year in 2026)",
+          "Part A hospital deductible ($1,776 per benefit period in 2027)",
+          "Part B deductible ($292/year in 2027)",
           "Part B coinsurance (20% of Medicare-approved amount)",
-          "Part A coinsurance ($419/day for days 61–90 in hospital)"],
+          "Part A coinsurance ($444/day for days 61–90 in hospital)"],
         whatItDoesntCover: [
           "No annual out-of-pocket maximum - costs are unlimited for serious illness",
           "Does not cover dental, vision, hearing, or long-term care",
@@ -32816,10 +32816,10 @@ export const coverageArticles: CoverageArticleData[] = [
         coverageLabel: "Fixed Copays + OOP Cap",
         coverageType: "partial",
         paragraphs: [
-          "Medicare Advantage plans replace Original Medicare and typically use fixed copays instead of percentage-based coinsurance. In 2026, the maximum out-of-pocket limit for MA plans is $9,350 for in-network services. Once you hit the OOP cap, the plan pays 100% of covered services for the rest of the year."],
+          "In 2027, Medicare Advantage plans can set an in-network limit of up to $9,850 for covered Part A and B services. Your plan may set a lower limit. Premiums and Part D costs are separate."],
         whatItCovers: [
           "Fixed copays per service (e.g., $10 PCP visit, $40 specialist)",
-          "2026 MA OOP cap: $9,350 in-network",
+          "2027 in-network medical limit of $9,850 or less",
           "After OOP cap: plan pays 100% of covered services",
           "Network restrictions apply - out-of-network costs may be higher"],
         whatItDoesntCover: [
@@ -32828,14 +32828,14 @@ export const coverageArticles: CoverageArticleData[] = [
           "Does not cover prescription drugs - requires separate Part D plan"],
       }],
     costTable: {
-      title: "2026 Medicare Cost-Sharing: Original Medicare vs. Medigap Plans",
+      title: "Your share of 2027 costs with Original Medicare and standard Medigap policies",
       headers: ["Cost Type", "Original Medicare", "Plan G", "Plan K", "Plan L", "Plan N"],
       rows: [
-        { costType: "Part B Premium", originalMedicare: "$202.90/month", planG: "$202.90 + Medigap premium", planK: "$202.90 + Medigap premium", planL: "$202.90 + Medigap premium", planN: "$202.90 + Medigap premium" },
-        { costType: "Part B Deductible", originalMedicare: "$257/year", planG: "You pay $257", planK: "50% ($128.50)", planL: "75% ($64.25)", planN: "$0" },
-        { costType: "Part B Coinsurance", originalMedicare: "20%", planG: "$0", planK: "50%", planL: "25%", planN: "$0 (+ $20 copay)" },
-        { costType: "Part A Deductible", originalMedicare: "$1,676/benefit period", planG: "$0", planK: "50% ($838)", planL: "75% ($419)", planN: "$0" },
-        { costType: "Annual OOP Limit", originalMedicare: "None", planG: "None (low exposure)", planK: "$7,220", planL: "$3,610", planN: "None (low exposure)" }],
+        { costType: "Part B Premium", originalMedicare: "$209.40/month", planG: "$209.40 + Medigap premium", planK: "$209.40 + Medigap premium", planL: "$209.40 + Medigap premium", planN: "$209.40 + Medigap premium" },
+        { costType: "Annual Part B deductible", originalMedicare: "$292", planG: "$292", planK: "$292", planL: "$292", planN: "$292" },
+        { costType: "Typical Part B share after deductible", originalMedicare: "20%", planG: "$0", planK: "10% of approved amount", planL: "5% of approved amount", planN: "Certain copays apply" },
+        { costType: "Part A deductible per benefit period", originalMedicare: "$1,776", planG: "$0", planK: "$888", planL: "$444", planN: "$0" },
+        { costType: "Annual OOP Limit", originalMedicare: "None", planG: "None (low exposure)", planK: "$8,360", planL: "$4,180", planN: "None (low exposure)" }],
     },
     exceptionsSection: {
       title: "Important Exceptions and Notes",
@@ -32850,7 +32850,7 @@ export const coverageArticles: CoverageArticleData[] = [
         },
         {
           title: "Part D Has Separate Cost-Sharing",
-          text: "Part D (prescription drug coverage) has its own deductible (up to $615 in 2026), copays, and coinsurance. The IRA capped Part D out-of-pocket costs at $2,000 starting in 2025.",
+          text: "In 2027 the maximum Part D deductible is $700. Eligible payments toward it count toward the $2,400 out-of-pocket limit for covered drugs. You pay $0 for covered Part D drugs for the rest of the year after reaching the limit.",
         },
         {
           title: "Plan N Excess Charges",
@@ -32861,25 +32861,25 @@ export const coverageArticles: CoverageArticleData[] = [
       title: "Recent Legislative and Regulatory Updates",
       items: [
         {
-          title: "2026 Part B Deductible Increased to $283",
+          title: "2027 Part B Deductible Increased to $292",
           status: "Passed",
-          description: "The Part B annual deductible increased to $257 for 2026, up from $240 in 2025. Medigap Plan G enrollees pay this deductible before their plan covers the remaining 20% coinsurance.",
+          description: "The annual Part B deductible rises $9 for 2027. Standard Plans G, K, L, M and N all leave this deductible to you.",
         },
         {
-          title: "2026 Part A Deductible Increased to $1,736",
+          title: "2027 Part A Deductible Increased to $1,776",
           status: "Passed",
-          description: "The Part A inpatient hospital deductible increased to $1,676 per benefit period for 2026, up from $1,632 in 2025.",
+          description: "The inpatient deductible rises $40 in 2027. It applies per benefit period, so you can owe it more than once in a calendar year.",
         },
         {
-          title: "Part D OOP Cap: $2,000 (IRA)",
+          title: "2027 Part D out-of-pocket limit of $2,400",
           status: "Passed",
-          description: "The Inflation Reduction Act capped Part D out-of-pocket costs at $2,000 starting in 2025, eliminating the coverage gap (donut hole) for most beneficiaries.",
+          description: "The annual limit increases by $300. It excludes monthly premiums and drugs your plan does not cover.",
         }],
     },
     faqs: [
       {
         question: "What is Medicare Cost-sharing?",
-        answer: "Cost-sharing is the portion of healthcare costs you pay - including premiums, deductibles, copays, and coinsurance. Original Medicare typically charges 20% coinsurance after the deductible.",
+        answer: "Cost sharing includes deductibles, copays and coinsurance you pay for covered services. Add monthly premiums separately when estimating your yearly expenses.",
       },
       {
         question: "What are Medigap Cost-sharing Plans?",
@@ -32887,21 +32887,21 @@ export const coverageArticles: CoverageArticleData[] = [
       },
       {
         question: "Does Original Medicare Have an Out-of-pocket Maximum?",
-        answer: "No. Original Medicare has no annual OOP cap. Medigap plans and Medicare Advantage both provide protection against unlimited cost-sharing.",
+        answer: "Original Medicare alone has no annual ceiling on medical costs. Medicare Advantage plans have medical limits. Among standard Medigap plans, K and L have specific annual out-of-pocket limits.",
       },
       {
         question: "Is Plan N a Good Cost-sharing Plan?",
-        answer: "Plan N is popular for healthy beneficiaries who want lower premiums. You pay up to $20 for office visits and $50 for ER visits, but the plan covers most other cost-sharing.",
+        answer: "Plan N can be a good fit if the premium savings outweigh potential copays and excess charges. You may pay up to $20 for certain office visits and up to $50 for emergency visits without inpatient admission.",
       },
       {
-        question: "What is the 2026 Part B Deductible?",
-        answer: "The Part B deductible is $283 for 2026. After meeting the deductible, Medicare pays 80% of approved costs and you pay 20% (unless you have a Medigap plan).",
+        question: "What is the 2027 Part B Deductible?",
+        answer: "The Part B deductible is $292 for 2027. After meeting the deductible, Medicare pays 80% of approved costs and you pay 20% (unless you have a Medigap plan).",
       }],
     quickReference: [
-      { icon: "dollar", text: "2026 Part B deductible: $283; coinsurance: 20% of approved amount" },
-      { icon: "dollar", text: "2026 Part A deductible: $1,736 per benefit period" },
+      { icon: "dollar", text: "2027 Part B deductible: $292; coinsurance: 20% of approved amount" },
+      { icon: "dollar", text: "2027 Part A deductible: $1,776 per benefit period" },
       { icon: "alert", text: "Original Medicare has no annual out-of-pocket maximum" },
-      { icon: "check", text: "Medigap Plan K/L have OOP caps: $7,220 and $3,610 in 2026" },
+      { icon: "check", text: "Medigap Plan K/L have OOP caps: $8,360 and $4,180 in 2027" },
       { icon: "info", text: "Medigap cannot be used with Medicare Advantage" }],
     relatedTopics: [
       { title: "Deductible vs. Copay vs. Coinsurance vs. Premium", description: "Plain-English definitions of Medicare cost terms.", slug: "deductible-copay-coinsurance-premium" },
