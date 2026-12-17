@@ -530,7 +530,8 @@
     "https://www.medicarefaq.com/medicare-part-c/medicare-advantage-plans/ohio/",
     "https://www.medicarefaq.com/medicare-part-c/medicare-advantage-plans/texas/",
     "https://www.medicarefaq.com/blog/understanding-indiana-hospital-pricing-vs-medicare-rates/",
-    "https://www.medicarefaq.com/blog/medigap-plan-d-jersey/"
+    "https://www.medicarefaq.com/blog/medigap-plan-d-jersey/",
+    "https://www.medicarefaq.com/blog/medicare-premium-increases-over-five-years/"
   ],
   "automatic": {
     "/blog/medicare-acos-to-waive-part-b-copays-key-changes-in-2027/": {
@@ -2032,6 +2033,10 @@
     "/blog/medigap-plan-d-jersey/": {
       "variant": "medigap",
       "description": "Comparing Medicare Supplement coverage? Enter your ZIP code to explore options in your area. Enrollment and eligibility requirements apply."
+    },
+    "/blog/medicare-premium-increases-over-five-years/": {
+      "variant": "medicare",
+      "description": "Exploring Medicare coverage options? Enter your ZIP code to compare plans in your area."
     }
   }
 }
