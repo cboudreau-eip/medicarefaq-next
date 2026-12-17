@@ -2,8 +2,15 @@
 import GuideCta from "@/components/GuideCta";
 import CourseLayout from "@/components/CourseLayout";
 import EddieProTip from "@/components/EddieProTip";
-import { MEDICARE_COSTS } from "@/lib/medicare-costs";
 import { Building2, Stethoscope, Shield, Pill, CheckCircle2, XCircle } from "lucide-react";
+
+// CMS 2027 Parts A and B fact sheet and Part D benefit parameters.
+const MEDICARE_COSTS = {
+  currentYear: 2027,
+  partA: { inpatientDeductible: "$1,776", coinsuranceDays61to90: "$444", coinsuranceReserveDays: "$888" },
+  partB: { monthlyPremium: "$209.40", annualDeductible: "$292" },
+  partD: { maxDeductible: "$700" },
+} as const;
 
 const parts = [
   {
@@ -27,7 +34,7 @@ const parts = [
       "Private-duty nursing",
     ],
     cost: `$0 premium for most people (if you or your spouse paid Medicare taxes for 10+ years). The ${MEDICARE_COSTS.currentYear} deductible is ${MEDICARE_COSTS.partA.inpatientDeductible} per benefit period.`,
-    keyGap: `You pay $0 for days 1-60, then ${MEDICARE_COSTS.partA.coinsuranceDays61to90}/day for days 61-90, then ${MEDICARE_COSTS.partA.coinsuranceReserveDays}/day for "lifetime reserve days" (60 total). After that, you pay everything.`,
+    keyGap: `After the deductible, you pay $0 for days 1-60, then ${MEDICARE_COSTS.partA.coinsuranceDays61to90}/day for days 61-90, then ${MEDICARE_COSTS.partA.coinsuranceReserveDays}/day for "lifetime reserve days" (60 total). After that, you pay everything.`,
   },
   {
     letter: "B",
@@ -53,7 +60,7 @@ const parts = [
       "Care outside the U.S. (with limited exceptions)",
     ],
     cost: `Standard ${MEDICARE_COSTS.currentYear} monthly premium: ${MEDICARE_COSTS.partB.monthlyPremium}. Annual deductible: ${MEDICARE_COSTS.partB.annualDeductible}. After deductible, Medicare covers 80% and you pay 20%.`,
-    keyGap: "That 20% coinsurance has no annual limit. A $500,000 cancer treatment means $100,000 out of pocket with no cap.",
+    keyGap: "Original Medicare alone has no annual limit on your share of covered medical bills.",
   },
   {
     letter: "C",
@@ -76,7 +83,7 @@ const parts = [
       "Services not covered by Original Medicare",
       "Care outside the plan's service area",
     ],
-    cost: `Often $0 premium (you still pay the Part B premium). Out-of-pocket maximum: ${MEDICARE_COSTS.partC.maxMOOP} in ${MEDICARE_COSTS.currentYear}.`,
+    cost: "Some plans charge $0 beyond your Part B premium. In 2027 the in-network limit for covered Part A and B services can be as high as $9,850. Check your plan’s own limit.",
     keyGap: "Network restrictions mean you may not be able to see your preferred doctors. Prior authorizations can delay or deny care.",
   },
   {
@@ -98,8 +105,8 @@ const parts = [
       "Over-the-counter medications",
       "Drugs covered under Part A or B",
     ],
-    cost: `Average monthly premium: ${MEDICARE_COSTS.partD.avgMonthlyPremium} in ${MEDICARE_COSTS.currentYear}. Maximum deductible: ${MEDICARE_COSTS.partD.maxDeductible}.`,
-    keyGap: "Coverage has phases: deductible, initial coverage, coverage gap, and catastrophic. Costs vary significantly depending on which phase you are in.",
+    cost: `Premiums vary by plan. The 2027 deductible is at most ${MEDICARE_COSTS.partD.maxDeductible}. Eligible payments toward it count toward your $2,400 annual out-of-pocket limit.`,
+    keyGap: "After reaching the limit, you pay $0 for covered Part D drugs for the rest of the year. Premiums and noncovered drugs are separate.",
   },
 ];
 
@@ -192,9 +199,9 @@ export default function PageContent() {
           <tbody>
             {[
               ["Covers", "Hospital", "Medical/Doctor", "All-in-one (private)", "Prescriptions"],
-              ["Premium", "$0 (most)", MEDICARE_COSTS.partB.monthlyPremium, "Varies ($0-$200+)", `~${MEDICARE_COSTS.partD.avgMonthlyPremium}`],
+              ["Monthly premium", "$0 (most)", MEDICARE_COSTS.partB.monthlyPremium, "Varies, plus Part B", "Varies by plan"],
               ["Deductible", `${MEDICARE_COSTS.partA.inpatientDeductible}/period`, `${MEDICARE_COSTS.partB.annualDeductible}/year`, "Varies", `Up to ${MEDICARE_COSTS.partD.maxDeductible}/year`],
-              ["Network", "Any Medicare provider", "Any Medicare provider", "Plan network only", "Plan formulary"],
+              ["Network", "Any Medicare provider", "Any Medicare provider", "Varies by plan", "Plan formulary"],
             ].map((row, i) => (
               <tr key={row[0]} className={i % 2 === 0 ? "bg-slate-50" : "bg-white"}>
                 <td className="py-3 px-4 font-semibold text-slate-800">{row[0]}</td>
