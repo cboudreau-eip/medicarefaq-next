@@ -5458,27 +5458,28 @@ export const blogArticles: BlogArticleData[] = [
   {
     slug: "medicare-options-georgia",
     seo: {
-      title: "Best Medicare Plan Options in Georgia: Complete 2026 Guide",
-      description: "Compare the best Medicare options in Georgia for 2026, from Medicare Advantage in Atlanta to Medigap plans in rural counties, so you can choose wisely",
+      title: "Best Medicare Plan Options in Georgia: Complete 2027 Guide",
+      description: "Compare the best Medicare options in Georgia for 2027, from Medicare Advantage in Atlanta to Medigap plans in rural counties, so you can choose wisely",
       canonical: "https://www.medicarefaq.com/blog/medicare-options-georgia/",
       ogImage: "/images/generated/best-medicare-options-in.png",
     },
-    title: "Best Medicare Options in Georgia: A Clear 2026 Guide to Choosing the Right Plan",
+    title: "Best Medicare Options in Georgia: A Clear 2027 Guide to Choosing the Right Plan",
     excerpt: "A clear breakdown of Medicare choices across Georgia, from Atlanta's crowded Advantage market to rural counties with fewer options.",
     category: "Medicare Plans",
     categoryColor: "#1B2A4A",
     date: "August 19, 2026",
+    dateUpdated: "December 17, 2026",
     author: "David Haass",
     reviewer: "Ashlee Zareczny",
     readTime: "10 min read",
     featured: false,
     image: "/images/generated/best-medicare-options-in.png",
-    imageAlt: "Best Medicare Options in Georgia: A Clear 2026 Guide to Choosing the Right Plan",
+    imageAlt: "Best Medicare Options in Georgia: A Clear 2027 Guide to Choosing the Right Plan",
     keyTakeaways: ["Medicare Advantage plan availability in Georgia varies widely, with Atlanta metro counties offering far more options than rural south Georgia", "Original Medicare covers hospital care (Part A) and doctor visits (Part B), forming the base for either a Medigap or Medicare Advantage path", "Medigap plus Part D offers more provider flexibility, while Medicare Advantage often costs less but requires using a plan network", "Missing the Annual Enrollment Period (October 15 to December 7) can result in lasting late enrollment penalties", "Reviewing coverage annually and consulting a licensed agent helps ensure your plan still fits your doctors, prescriptions, and budget"],
     tableOfContents: [
       { id: "making-sense-of-medicare-in-georgia", title: "Making Sense of Medicare in Georgia" },
       { id: "medicare-terms-and-plan-types-explained", title: "Medicare Terms and Plan Types, Explained in Plain Language" },
-      { id: "top-medicare-options-in-georgia-2026", title: "Top Medicare Options Available to Georgia Residents in 2026" },
+      { id: "top-medicare-options-in-georgia-2026", title: "Top Medicare Options Available to Georgia Residents in 2027" },
       { id: "avoiding-the-wrong-plan", title: "Avoiding the Wrong Plan: What to Check Before You Decide" },
       { id: "understanding-the-true-cost-of-medicare", title: "Understanding the True Cost of Your Medicare Coverage" },
       { id: "will-your-doctors-and-prescriptions-be-covered", title: "Will Your Doctors and Prescriptions Be Covered?" },
@@ -5490,7 +5491,7 @@ export const blogArticles: BlogArticleData[] = [
     sections: [
       { type: "heading", level: 2, text: "Making Sense of Medicare in Georgia", id: "making-sense-of-medicare-in-georgia" },
       { type: "paragraph", content: "Georgia's Medicare landscape looks different depending on where you live. Someone in downtown Atlanta might have a dozen Medicare Advantage plans to sort through, while a resident of a rural county in south Georgia may have far fewer choices and rely more heavily on Original Medicare with a supplement. Neither situation is simple, and both come with real decisions about doctors, prescriptions, and monthly costs." },
-      { type: "paragraph", content: "This guide walks through how Medicare works in Georgia for 2026, what to check before enrolling, and how to avoid common mistakes. You do not need to memorize every rule or become a policy expert. You just need a clear framework and, when you're ready, someone trustworthy to help you apply it to your situation." },
+      { type: "paragraph", content: "This guide walks through how Medicare works in Georgia for 2027, what to check before enrolling, and how to avoid common mistakes. You do not need to memorize every rule or become a policy expert. You just need a clear framework and, when you're ready, someone trustworthy to help you apply it to your situation." },
       { type: "callout", calloutType: "info", calloutTitle: "Key Takeaways", calloutText: "The right Medicare plan depends on your doctors, prescriptions, and budget, not just the lowest advertised premium.\nGeorgia's Medicare Advantage plan options vary significantly between metro Atlanta and rural counties, and availability can change each year.\nMissing enrollment deadlines, including the Annual Enrollment Period from October 15 to December 7, can lead to lasting late enrollment penalties.\nReview your coverage every year and consider speaking with a licensed agent for a no-pressure comparison before you commit." },
       { type: "heading", level: 2, text: "Medicare Terms and Plan Types, Explained in Plain Language", id: "medicare-terms-and-plan-types-explained" },
       { type: "paragraph", content: "Original Medicare has two parts. Part A covers hospital stays, skilled nursing care, and hospice. Part B covers doctor visits, outpatient care, and preventive services. Together, they form the foundation that nearly every other Medicare option builds on." },
@@ -5499,7 +5500,7 @@ export const blogArticles: BlogArticleData[] = [
       { type: "heading", level: 3, text: "Original Medicare vs. Medicare Advantage: The Core Difference", id: "original-medicare-vs-medicare-advantage" },
       { type: "paragraph", content: "With Original Medicare, you can generally see any doctor or hospital in the country that accepts Medicare, without needing referrals. With Medicare Advantage, you typically use a network of providers, and some plans require referrals to see specialists." },
       { type: "paragraph", content: "This distinction matters most if you split time between Georgia and another state, see multiple specialists, or want the freedom to switch doctors without checking a network list first." },
-      { type: "heading", level: 2, text: "Top Medicare Options Available to Georgia Residents in 2026", id: "top-medicare-options-in-georgia-2026" },
+      { type: "heading", level: 2, text: "Top Medicare Options Available to Georgia Residents in 2027", id: "top-medicare-options-in-georgia-2026" },
       { type: "paragraph", content: "Metro Atlanta residents typically see one of the highest concentrations of Medicare Advantage plans in the state, with multiple insurers competing across Fulton, DeKalb, Cobb, and Gwinnett counties. Savannah and Augusta also offer solid plan variety, though usually with fewer choices than Atlanta. Rural counties in south and middle Georgia tend to have a smaller number of Medicare Advantage options, which makes Original Medicare paired with a Medigap policy a common choice there." },
       { type: "paragraph", content: "Medigap plans can be especially useful if you travel frequently, spend part of the year outside Georgia, or simply want to avoid surprise bills tied to network restrictions. Because Medigap pricing and coverage rules are standardized by plan letter, comparing [Medicare Supplement plans](/medicare-supplement-plans/plan-g/) often comes down to premium and insurer reputation rather than guessing what's covered." },
       { type: "paragraph", content: "If you choose Original Medicare, you'll also want a standalone Part D plan for prescriptions. Georgia's major pharmacy chains and independent pharmacies are not all included in every plan's network, so checking pharmacy access alongside drug pricing is a step worth taking seriously." },
@@ -5509,13 +5510,13 @@ export const blogArticles: BlogArticleData[] = [
       { type: "heading", level: 2, text: "Avoiding the Wrong Plan: What to Check Before You Decide", id: "avoiding-the-wrong-plan" },
       { type: "paragraph", content: "A plan can look appealing on paper and still be a poor fit in practice. Warning signs include a network that excludes your preferred hospital system, high copays for specialists you see regularly, or a drug formulary that places your medications in an expensive tier." },
       { type: "paragraph", content: "The lowest monthly premium is not always the best value. A plan with a $0 premium might carry higher copays, a larger out-of-pocket maximum, or limited coverage for services you use often. Over a full year, that combination can cost more than a plan with a modest monthly premium and lower cost-sharing." },
-      { type: "callout", calloutType: "warning", calloutTitle: "Don't Set It and Forget It", calloutText: "Plans, networks, and formularies can change every year. A plan that fit your needs last year may shift its costs or coverage for 2026, so reviewing your options annually helps you avoid getting stuck with coverage that no longer works for you." },
+      { type: "callout", calloutType: "warning", calloutTitle: "Don't Set It and Forget It", calloutText: "Plans, networks, and formularies can change every year. A plan that fit your needs last year may shift its costs or coverage for 2027, so reviewing your options annually helps you avoid getting stuck with coverage that no longer works for you." },
       { type: "paragraph", content: "Reviewing your plan each year, even briefly, gives you the chance to catch these changes before they affect your care. It also gives you a natural checkpoint to ask whether your health needs have changed enough to warrant a different type of coverage altogether." },
       { type: "eddie-pro-tip", content: "I always tell people to compare plans based on how they'd use care in a bad year, not a healthy one. If you had a hospital stay or a new specialist added to your care next year, would this plan still make sense? That single question tends to reveal more than comparing premiums side by side." },
       { type: "heading", level: 2, text: "Understanding the True Cost of Your Medicare Coverage", id: "understanding-the-true-cost-of-medicare" },
-      { type: "paragraph", content: "Your Medicare costs generally break down into a few categories: premiums you pay monthly, deductibles you pay before coverage kicks in, copays or coinsurance for services, and an out-of-pocket maximum that caps what you'll spend in a year on Medicare Advantage plans. In 2026, the Part B standard premium is $202.90 and the Part B deductible is $283. Medicare Advantage plans carry a maximum out-of-pocket limit of up to $9,250 for in-network care." },
-      { type: "table", title: "2026 Medicare Cost Snapshot", headers: ["Cost Type", "2026 Amount"], rows: [["Part A Hospital Deductible", "$1,736"], ["Part B Standard Premium", "$202.90/month"], ["Part B Annual Deductible", "$283"], ["Part D Maximum Deductible", "$615"], ["Part D Catastrophic Threshold", "$2,100.00"], ["Medicare Advantage Max Out-of-Pocket", "$9,250"]], footnote: "Actual costs vary by plan. These figures represent standard 2026 amounts set by Medicare." },
-      { type: "paragraph", content: "If your income is limited, Georgia residents may qualify for Medicare Savings Programs or Extra Help, which can reduce or eliminate certain premiums and drug costs. For 2025 figures, the Extra Help income limit is $23,475 for an individual and $31,725 for a married couple, with updated 2026 limits expected later in the year." },
+      { type: "paragraph", content: "Start with the [2027 Medicare costs](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles) that apply nationwide. Then check premiums and copays for your Georgia county. The standard Part B premium is $209.40 a month. Medicare Advantage plans can set a lower in-network limit than the federal ceiling. Look for the limit in each plan’s Summary of Benefits." },
+      { type: "table", title: "2027 Medicare Cost Snapshot", headers: ["Cost type","2027 amount"], rows: [["Part A hospital deductible","$1,776 per benefit period"],["Standard Part B premium","$209.40 per month"],["Part B deductible","$292 per year"],["Maximum Part D deductible","$700 per year"],["Covered Part D drugs","$2,400 annual out-of-pocket limit"],["Medicare Advantage in-network limit","Up to $9,850 for covered Part A and B care"]] },
+      { type: "paragraph", content: "Eligible Part D deductible payments count toward the [annual drug limit](https://www.cms.gov/files/document/2027-announcement.pdf#page=95). Premiums and noncovered drugs are separate. If costs strain your budget, ask Georgia Medicaid about Medicare Savings Programs and check whether you qualify for Extra Help with prescriptions." },
       { type: "paragraph", content: "When comparing plans, add up the full picture, premium, deductible, expected copays, and drug costs, rather than focusing on the monthly bill alone. A plan that looks slightly more expensive each month can still save you money across a full year of care." },
       { type: "heading", level: 2, text: "Will Your Doctors and Prescriptions Be Covered?", id: "will-your-doctors-and-prescriptions-be-covered" },
       { type: "paragraph", content: "Georgia is home to large health systems including Emory Healthcare, Piedmont, and Wellstar, and not every Medicare Advantage plan includes all of them in-network. Before enrolling, check whether your current doctors and preferred hospital system participate in the plan's network for the coming year, since networks can change even if you're renewing the same plan." },
@@ -15075,16 +15076,17 @@ export const blogArticles: BlogArticleData[] = [
     podcastDuration: "5:00",
     seo: {
       focusKeyword: "medicare plan g pros and cons",
-      title: "Medicare Plan G Pros and Cons: Is the Premium Worth It in 2026?",
-      description: "Honest pros and cons of Medicare Supplement Plan G in 2026. We break down whether the premium is worth it based on real costs, coverage gaps, and alternatives.",
+      title: "Medicare Plan G Pros and Cons: Is the Premium Worth It in 2027?",
+      description: "Honest pros and cons of Medicare Supplement Plan G in 2027. We break down whether the premium is worth it based on real costs, coverage gaps, and alternatives.",
       canonical: "https://www.medicarefaq.com/blog/medicare-plan-g-pros-and-cons/",
       ogImage: "https://www.medicarefaq.com/images/medicarefaq-cover.jpg",
     },
     title: "Medicare Plan G Pros and Cons: Is the Premium Worth It?",
-    excerpt: "Plan G is the most popular Medigap plan in 2026, but it is not cheap. Here is an honest look at the pros and cons of Medicare Supplement Plan G, including who it works best for and who should consider alternatives.",
+    excerpt: "Compare the 2027 costs of standard Plan G, high-deductible Plan G and Original Medicare alone using your own premium quote.",
     category: "Medicare Supplement",
     categoryColor: "#4F46E5",
     date: "July 27, 2026",
+    dateUpdated: "December 17, 2026",
     author: "David Haass",
     reviewer: "Ashlee Zareczny",
     readTime: "10 min read",
@@ -15092,8 +15094,8 @@ export const blogArticles: BlogArticleData[] = [
     image: "https://images.pexels.com/photos/8441812/pexels-photo-8441812.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
     imageAlt: "Senior couple reviewing Medicare supplement plan options with an insurance agent",
     keyTakeaways: [
-      "Plan G covers nearly all Medicare cost-sharing except the $283 Part B deductible, making your annual out-of-pocket exposure highly predictable.",
-      "The biggest con is the premium itself: $130 to $300+ per month in 2026, with many carriers raising rates 12-26% this year.",
+      "Standard Plan G covers most Original Medicare cost sharing. You still pay the $292 Part B deductible in 2027.",
+      "Multiply your monthly quote by 12 to see what you will pay even in a year with few medical visits.",
       "Plan G does not cover dental, vision, hearing, or prescription drugs, so you still need additional coverage for those.",
       "For healthy beneficiaries with low healthcare usage, Plan N or High-Deductible Plan G may deliver better value.",
     ],
@@ -15108,27 +15110,27 @@ export const blogArticles: BlogArticleData[] = [
       { id: "alternatives", title: "Plan G Alternatives Compared" },
     ],
     sections: [
-      { type: "paragraph", content: "Medicare Supplement Plan G is the most enrolled Medigap plan in the United States. It covers nearly everything Original Medicare does not, which makes it appealing. But with premiums ranging from $130 to over $300 per month in 2026, and many carriers raising rates by [12% to 26% this year](/blog/medigap-plan-g-premiums-surge/), the question is no longer just 'what does Plan G cover?' The real question is whether the premium is worth what you get in return." },
+      { type: "paragraph", content: "Would you pay a monthly premium to avoid most of the bills that come with a hospital stay? Standard Medicare Supplement Plan G covers the Part A hospital deductible and most Part B coinsurance. Whether that protection fits your budget depends on your premium and how much risk you can afford to take." },
       { type: "paragraph", content: "This article gives you an honest breakdown of the pros and cons of Plan G, not a sales pitch. We will cover what it actually costs, what it does not cover, and who should consider alternatives like Plan N or High-Deductible Plan G instead." },
 
       { type: "heading", level: 2, text: "What Plan G Actually Covers", id: "what-plan-g-covers" },
       { type: "paragraph", content: "Plan G is a federally standardized Medigap plan. This means every Plan G from every insurance company covers the exact same benefits. The only differences between carriers are price, customer service, and rate increase history." },
-      { type: "paragraph", content: "Here is what Plan G pays for in 2026:" },
+      { type: "paragraph", content: "Here is what Plan G pays for in 2027:" },
       { type: "list", ordered: false, items: [
-        "Part A hospital deductible ($1,736 per benefit period)",
+        "Part A hospital deductible ($1,776 per benefit period)",
         "Part A coinsurance and hospital costs up to 365 additional days after Medicare benefits are exhausted",
         "Part B coinsurance (the 20% you normally owe on outpatient services)",
         "Part B excess charges (amounts above Medicare's approved rate)",
-        "Skilled nursing facility coinsurance ($217.50/day for days 21-100)",
+        "Skilled nursing facility coinsurance ($222 a day for covered days 21–100)",
         "First three pints of blood",
         "80% of foreign travel emergency care (up to plan limits)"
       ] },
-      { type: "paragraph", content: "The only Medicare cost-sharing Plan G does not cover is the annual Part B deductible, which is $283 in 2026. Once you pay that $283, Plan G covers 100% of your remaining Medicare-approved costs for the year." },
+      { type: "paragraph", content: "You pay the [2027 Part B deductible](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles) of $292. Standard Plan G generally picks up the 20% coinsurance on covered Part B care after you meet it. Services Medicare excludes can still leave you with bills." },
 
       { type: "paragraph", content: "For help evaluating insurer service rather than coverage benefits, use our [Plan G reviews guide](/faqs/medicare-plan-g-reviews/) to check customer feedback and complaint records." },
       { type: "heading", level: 2, text: "The Pros of Medicare Plan G", id: "pros" },
       { type: "heading", level: 3, text: "1. Near-complete cost predictability" },
-      { type: "paragraph", content: "With Plan G, your maximum annual out-of-pocket cost for Medicare-covered services is $283 (the Part B deductible) plus your monthly premium. That is it. No surprise hospital bills. No 20% coinsurance on a $50,000 surgery. No skilled nursing facility charges. For people on fixed incomes who need to budget precisely, this predictability is the single biggest advantage." },
+      { type: "paragraph", content: "For a covered inpatient stay, standard Plan G pays the $1,776 Part A deductible. If you start another benefit period in the same year, the policy can pay that deductible again." },
       { type: "heading", level: 3, text: "2. No network restrictions" },
       { type: "paragraph", content: "Unlike Medicare Advantage, Plan G has no provider network. Any doctor, specialist, or hospital in the country that accepts Medicare accepts your Plan G. You never need referrals. You never need prior authorization. If you travel, see specialists in other states, or simply want the freedom to choose any provider, this is a significant advantage over network-based plans." },
       { type: "heading", level: 3, text: "3. Part B excess charge protection" },
@@ -15142,43 +15144,43 @@ export const blogArticles: BlogArticleData[] = [
 
       { type: "heading", level: 2, text: "The Cons of Medicare Plan G", id: "cons" },
       { type: "heading", level: 3, text: "1. The premium is not cheap" },
-      { type: "paragraph", content: "This is the biggest con. Plan G premiums in 2026 typically range from $130 to $300+ per month depending on your age, location, gender, and carrier. That is $1,560 to $3,600+ per year before you use a single medical service. For comparison, many Medicare Advantage plans have $0 monthly premiums (though they shift costs to when you actually use care)." },
-      { type: "heading", level: 3, text: "2. Premiums increase every year" },
-      { type: "paragraph", content: "Plan G premiums are not locked in. They rise annually due to medical inflation, your aging, and the overall claims experience of your carrier's risk pool. In 2026, many carriers raised Plan G rates by [12% to 26%](/blog/medigap-plan-g-premiums-surge/), with some filing increases above 40%. Over a 20-year retirement, compounding rate increases can make Plan G significantly more expensive than it was when you first enrolled." },
+      { type: "paragraph", content: "Ask several insurers for quotes for the same ZIP code, effective date and policy type. For example, a $200 monthly quote costs $2,400 over 12 months. This is an illustration. Your actual premium may be higher or lower." },
+      { type: "heading", level: 3, text: "2. Premiums can rise at renewal" },
+      { type: "paragraph", content: "Your premium can change at renewal. Ask how the insurer sets rates, when any introductory discount expires and how often it has raised premiums in your state. Past [Plan G rate increases](/blog/medigap-plan-g-premiums-surge/) do not predict your next bill." },
       { type: "heading", level: 3, text: "3. Does not cover the Part B deductible" },
-      { type: "paragraph", content: "Plan G leaves the $283 annual Part B deductible uncovered. This is a minor con in dollar terms, but it is worth noting because Plan F (no longer available to new beneficiaries after 2020) did cover it. If you are comparing Plan G to a grandfathered Plan F, this is the only coverage difference." },
+      { type: "paragraph", content: "Standard Plan G leaves you responsible for the $292 Part B deductible in 2027. Plan F covers that deductible, but people first eligible for Medicare on or after January 1, 2020 cannot buy Plan F." },
       { type: "heading", level: 3, text: "4. No dental, vision, or hearing coverage" },
       { type: "paragraph", content: "Plan G covers Medicare cost-sharing only. It does not add any benefits that Original Medicare itself does not cover. That means no dental cleanings, no eyeglasses, no hearing aids, and no routine foot care. You need separate policies or out-of-pocket spending for these. Medicare Advantage plans often include these benefits at no additional premium." },
       { type: "heading", level: 3, text: "5. No prescription drug coverage" },
-      { type: "paragraph", content: "Plan G does not cover medications. You must enroll in a separate [Medicare Part D plan](/blog/how-is-medicare-part-d-changing-in-2026/) for prescription drug coverage, which adds another $10 to $100+ per month in premiums. This is another area where Medicare Advantage plans often bundle drug coverage into the plan." },
+      { type: "paragraph", content: "Plan G does not include outpatient prescription coverage. If you have no other creditable drug coverage, compare [Part D plans](/blog/strategies-for-choosing-medicare-part-d-plan/) and add the premium and expected pharmacy costs to your budget." },
       { type: "heading", level: 3, text: "6. Medical underwriting outside Open Enrollment" },
       { type: "paragraph", content: "If you do not enroll in Plan G during your 6-month Medigap Open Enrollment Period (starting when you turn 65 and enroll in Part B), you may face medical underwriting. Insurers can deny you coverage or charge higher premiums based on pre-existing conditions. This makes timing critical and creates a 'lock-in' effect: once you leave Plan G, getting back in may be difficult or impossible if your health has changed." },
       { type: "heading", level: 3, text: "7. You pay the premium whether you use care or not" },
-      { type: "paragraph", content: "If you are healthy and rarely visit the doctor, you are paying $1,560 to $3,600+ per year for coverage you may not use much. Unlike Medicare Advantage, where your costs are lower when you use less care, Plan G charges the same premium regardless of utilization. For healthy 65-year-olds, this can feel like overpaying for peace of mind." },
+      { type: "paragraph", content: "You pay the same policy premium whether you visit the doctor twice or twenty times. Consider whether you can afford that premium each year and how you would pay a large bill without the policy." },
 
       { type: "heading", level: 2, text: "Pros and Cons Summary Table", id: "pros-cons-table" },
       { type: "table", headers: ["Pros", "Cons"], rows: [
-        ["Covers nearly all Medicare cost-sharing (only $283/year exposure)", "Premiums range $130-$300+/month ($1,560-$3,600+/year)"],
-        ["No network restrictions; any Medicare-accepting provider works", "Premiums increase annually (12-26% increases common in 2026)"],
+        ["Covers most Part A and B cost sharing", "Monthly premium even if you use little care"],
+        ["Standard policies work with Medicare providers nationwide", "Rates may increase at renewal"],
         ["Covers Part B excess charges in full", "Does not cover dental, vision, or hearing"],
         ["Guaranteed renewable regardless of health changes", "Does not include prescription drug coverage (need separate Part D)"],
         ["Portable across all 50 states", "Medical underwriting applies outside Open Enrollment"],
         ["Simple claims process (crossover filing)", "You pay the full premium even in years you use little care"],
-        ["Standardized benefits (same coverage from every carrier)", "Does not cover the $283 Part B deductible"]
+        ["Standardized benefits (same coverage from every carrier)", "Does not cover the $292 Part B deductible"]
       ] },
 
       { type: "image", src: "/images/cta-banner-find-plan.jpg", alt: "Find the Right Medicare Plan for You - Answer a few quick questions and get matched with plans in your area", link: "https://demographics.medicarecompared.com/ms/" },
 
       { type: "heading", level: 2, text: "Is the Premium Worth It? A Real Cost Analysis", id: "is-it-worth-it" },
-      { type: "paragraph", content: "Whether Plan G's premium is 'worth it' depends on how much healthcare you actually use. Here is a straightforward comparison for a 67-year-old in 2026:" },
-      { type: "table", headers: ["Scenario", "Plan G Total Annual Cost", "Original Medicare Only (No Supplement)", "Difference"], rows: [
-        ["Healthy year (2 doctor visits, routine labs)", "$2,683 (premium) + $283 (deductible) = $2,966", "$283 (deductible) + ~$200 (20% coinsurance) = ~$483", "Plan G costs ~$2,483 more"],
-        ["Moderate year (specialist visits, imaging, minor procedure)", "$2,683 + $283 = $2,966", "$283 + ~$2,000 (20% of $10,000 in services) = ~$2,283", "Plan G costs ~$683 more"],
-        ["Major year (surgery, hospitalization, rehab)", "$2,683 + $283 = $2,966", "$1,736 (Part A deductible) + $283 + ~$10,000+ (20% coinsurance on $50,000+) = $12,000+", "Plan G saves $9,000+"],
-        ["Catastrophic year (cancer treatment, extended hospital stay)", "$2,683 + $283 = $2,966", "$1,736 + $283 + $20,000-$50,000+ in coinsurance", "Plan G saves $20,000-$50,000+"]
+      { type: "paragraph", content: "Assume a $200 monthly quote for standard Plan G in 2027. In every example you meet the $292 Part B deductible. The outpatient amounts below are Medicare-approved charges after that deductible, subject to 20% coinsurance. Both options exclude identical Part B premiums, drug costs and noncovered care." },
+      { type: "table", headers: ["Example", "With Plan G", "Original Medicare alone", "Difference"], rows: [
+        ["$1,000 outpatient","$2,692","$492","Plan G costs $2,200 more"],
+        ["$10,000 outpatient","$2,692","$2,292","Plan G costs $400 more"],
+        ["$12,000 outpatient","$2,692","$2,692","Even"],
+        ["One inpatient deductible and $10,000 outpatient","$2,692","$4,068","Plan G saves $1,376"]
       ] },
-      { type: "paragraph", content: "The math is clear: Plan G is expensive insurance against expensive outcomes. In healthy years, you are overpaying relative to what you would have spent without it. In major medical years, it saves you tens of thousands of dollars. The question is whether you can afford to self-insure the risk of a bad year." },
-      { type: "callout", calloutType: "info", calloutTitle: "The Breakeven Point", calloutText: "At a typical Plan G premium of $200/month ($2,400/year), you break even when your annual Medicare cost-sharing would exceed approximately $2,683 ($2,400 premium + $283 deductible). That happens with roughly $13,400 in Medicare-approved outpatient services (20% of $13,400 = $2,680) or any inpatient hospital stay (Part A deductible alone is $1,736)." },
+      { type: "paragraph", content: "In the last example, Original Medicare alone leaves you with $1,776 for the hospital deductible, $292 for the Part B deductible and $2,000 in coinsurance. With standard Plan G you pay $2,400 in policy premiums and the same $292 deductible." },
+      { type: "callout", calloutType: "info", calloutTitle: "The Breakeven Point", calloutText: "The Part B deductible is the same on both sides. With a $200 monthly quote, the policy breaks even when it pays $2,400 in benefits. Outpatient coinsurance alone would reach that amount at $12,000 in charges after the deductible." },
 
       { type: "heading", level: 2, text: "Who Should Choose Plan G", id: "who-should-choose" },
       { type: "paragraph", content: "Plan G is the right choice if you match most of these criteria:" },
@@ -15188,38 +15190,38 @@ export const blogArticles: BlogArticleData[] = [
         "You travel frequently or see providers in multiple states",
         "You want freedom to see any specialist without referrals or prior authorization",
         "You are within your Medigap Open Enrollment Period and can lock in coverage without underwriting",
-        "You can comfortably afford $150-$250/month in premiums on top of your Part B premium ($202.90/month in 2026)"
+        "Your budget covers the policy premium plus the standard Part B premium of $209.40 a month in 2027."
       ] },
 
       { type: "heading", level: 2, text: "Who Should Consider Alternatives", id: "who-should-not" },
       { type: "paragraph", content: "Plan G may not be the best fit if:" },
       { type: "list", ordered: false, items: [
         "You are healthy, rarely visit the doctor, and are comfortable taking on more financial risk in exchange for lower premiums",
-        "Your budget is tight and $150-$300/month in Medigap premiums (on top of Part B) strains your finances",
+        "A fixed monthly Medigap premium would strain your budget.",
         "You want dental, vision, hearing, and drug coverage bundled into one plan (consider Medicare Advantage)",
         "You primarily see local providers and do not need nationwide network freedom",
         "You are outside your Open Enrollment Period and would face high underwriting premiums"
       ] },
 
       { type: "heading", level: 2, text: "Plan G Alternatives Compared", id: "alternatives" },
-      { type: "table", headers: ["Plan", "Monthly Premium Range (2026)", "Key Differences from Plan G", "Best For"], rows: [
-        ["Plan N", "$90-$220/month", "Does not cover Part B excess charges; $20 copay for office visits, $50 ER copay if not admitted", "Healthy beneficiaries who want Medigap protection at a lower premium"],
-        ["High-Deductible Plan G", "$30-$70/month", "Same coverage as Plan G but you pay first $2,950 in cost-sharing before plan pays", "Very healthy beneficiaries who want catastrophic protection at minimal monthly cost"],
-        ["Medicare Advantage (HMO/PPO)", "$0-$50/month (plus Part B premium)", "Network-based; includes drug coverage, often dental/vision/hearing; prior auth required for many services", "Budget-conscious beneficiaries who use local providers and want bundled benefits"],
-        ["Original Medicare with no supplement", "$0 (Part B premium only)", "You pay all deductibles and 20% coinsurance out of pocket; no annual out-of-pocket cap", "Wealthy beneficiaries who can self-insure or those with employer/retiree coverage"]
+      { type: "table", headers: ["Plan", "2027 premium", "Key Differences from Plan G", "Best For"], rows: [
+        ["Plan N", "Get a local quote", "Up to $20 for some office visits and $50 for emergency visits without inpatient admission. No Part B excess charge coverage.", "People comfortable with copays"],
+        ["High-deductible Plan G", "Get a separate quote", "Qualifying expenses must reach $3,050 in 2027 before the policy pays.", "People able to budget for the deductible"],
+        ["Medicare Advantage", "Plan premium plus Part B", "Provider networks and prior authorization may apply.", "People whose doctors participate"],
+        ["Original Medicare alone", "No Medigap premium", "No annual limit on Part A and B cost sharing.", "People able to cover unpredictable bills"]
       ] },
       { type: "paragraph", content: "For a detailed comparison of Plan G vs. Plan N, including a breakeven calculator, see our guide to [finding your best Medigap plan](/blog/finding-your-best-medigap-plan/). If you are considering Medicare Advantage as an alternative, read our [Medigap vs. Medicare Advantage comparison](/blog/the-essentials-medicare-supplement-vs-medicare-advantage-explained/)." },
 
-      { type: "eddie-pro-tip", calloutTitle: "Eddie's Pro Tip", calloutText: "Do not compare Plan G's premium to zero. Compare it to what you would actually spend without it. Pull up last year's Medicare Summary Notices and add up your cost-sharing. Under $2,000? Plan N might save you money. Over $3,000? Plan G is already paying for itself." },
+      { type: "eddie-pro-tip", content: "Compare your annual premium savings with the [2027 high deductible](https://www.cms.gov/medicare/health-drug-plans/medigap/f-g-j-deductible-announcements). Your Part B deductible counts toward the $3,050 threshold. Premiums do not." },
     ],
     showInlineCta: true,
     faqs: [
-      { question: "Is Medicare Plan G worth the money?", answer: "Plan G is worth the money if you use significant healthcare services, have chronic conditions, or want maximum cost predictability. At a typical premium of $200/month, you break even when your annual Medicare cost-sharing would exceed about $2,683. Any hospital stay, surgery, or ongoing specialist care typically exceeds this threshold. For very healthy beneficiaries who rarely see doctors, Plan N or High-Deductible Plan G may offer better value." },
-      { question: "What are the disadvantages of Medicare Plan G?", answer: "The main disadvantages are: (1) high monthly premiums ($130-$300+ in 2026), (2) annual premium increases averaging 12-26% in 2026, (3) no dental, vision, or hearing coverage, (4) no prescription drug coverage (you need separate Part D), (5) you pay the full premium even in years you use little care, and (6) medical underwriting applies if you enroll outside your Open Enrollment Period." },
-      { question: "Is Plan G better than Medicare Advantage?", answer: "Plan G and Medicare Advantage serve different needs. Plan G offers unrestricted provider access, no prior authorization, and predictable costs, but has higher monthly premiums and no dental/vision/drug coverage. Medicare Advantage typically has lower premiums and bundled benefits but restricts you to a network, requires prior authorization, and can have high out-of-pocket costs during major medical events. Neither is universally better; it depends on your health, budget, and preferences." },
-      { question: "How much does Plan G cost per month in 2026?", answer: "Plan G premiums in 2026 range from approximately $130 to $300+ per month depending on your age, state, gender, tobacco use, and carrier. The national average is roughly $180-$220/month for a 65-year-old. Premiums increase as you age and as carriers file annual rate adjustments. Getting quotes from at least 3-5 carriers in your zip code is essential because the same Plan G can vary by $100+/month between companies." },
-      { question: "What does Plan G not cover?", answer: "Plan G does not cover: the annual Part B deductible ($283 in 2026), dental care, vision care (eyeglasses, eye exams), hearing aids, prescription drugs, long-term care, or any service that Original Medicare itself does not cover. You need separate Part D for drugs and standalone dental/vision policies for those benefits." },
-      { question: "Should I get Plan G or Plan N?", answer: "Choose Plan G if you see specialists who may charge Part B excess fees, want zero copays at doctor visits, or prefer absolute cost predictability. Choose Plan N if you are comfortable with $20 office visit copays and $50 ER copays, your doctors all accept Medicare assignment (no excess charges), and you want to save $20-$60/month in premiums. The breakeven point is typically 2-3 specialist visits per month where excess charges apply." },
+      { question: "Is Medicare Plan G worth the money?", answer: "Compare your annual premium with the cost sharing the policy would pay. At an illustrative $200 per month, that is $2,400 per year. A single $1,776 inpatient deductible alone would fall short of that amount." },
+      { question: "What are the disadvantages of Medicare Plan G?", answer: "You pay a premium every month, rates may increase, and standard Plan G leaves the Part B deductible to you. You also need to budget for prescriptions and routine dental care." },
+      { question: "Is Plan G better than Medicare Advantage?", answer: "Standard Plan G helps pay Original Medicare cost sharing. Medicare Advantage provides your Medicare benefits through a private plan. Compare your providers, annual costs and prescription coverage before choosing." },
+      { question: "How much does Plan G cost per month in 2027?", answer: "There is no single national price. Compare local quotes using the same policy type, start date and household discount assumptions. The $200 monthly example above is illustrative." },
+      { question: "What does Plan G not cover?", answer: "Plan G does not cover: the annual Part B deductible ($292 in 2027), dental care, vision care (eyeglasses, eye exams), hearing aids, prescription drugs, long-term care, or any service that Original Medicare itself does not cover. You need separate Part D for drugs and standalone dental/vision policies for those benefits." },
+      { question: "Should I get Plan G or Plan N?", answer: "Compare the yearly premium difference with your likely Plan N copays and potential Part B excess charges. Standard Plan G covers those charges. Plan N can cost less if the premium savings exceed your extra expenses." },
       { question: "Can I switch from Plan G to Medicare Advantage later?", answer: "Yes, you can switch from Plan G to Medicare Advantage during the Annual Enrollment Period (October 15 to December 7) or during a Special Enrollment Period. However, switching back from Medicare Advantage to Plan G later is risky. In most states, you will face medical underwriting, and insurers can deny you or charge higher premiums based on health conditions you developed while on Medicare Advantage." },
       { question: "When is the best time to enroll in Plan G?", answer: "The best time is during your 6-month Medigap Open Enrollment Period, which starts the month you turn 65 and are enrolled in Part B. During this window, insurers cannot deny you coverage or charge more based on health conditions. After this period, you may face medical underwriting in most states. Some states (like California, Connecticut, and Maine) offer additional guaranteed issue opportunities through Birthday Rules." },
     ],
@@ -18521,6 +18523,7 @@ imageAlt: "Older couple link arms drinking champagne at a party with bunting and
     "category": "Medicare Part D",
     "categoryColor": "#7C3AED",
     "date": "August 19, 2026",
+    dateUpdated: "December 17, 2026",
     "author": "David Haass",
     "reviewer": "Ashlee Zareczny",
     "readTime": "12 min read",
@@ -18532,7 +18535,7 @@ imageAlt: "Older couple link arms drinking champagne at a party with bunting and
     "tableOfContents": [
       {
         "id": "part-d-basics",
-        "title": "Start With 2026 Part D Cost Benchmarks"
+        "title": "Start With 2027 Part D Cost Benchmarks"
       },
       {
         "id": "total-annual-cost",
@@ -18564,24 +18567,24 @@ imageAlt: "Older couple link arms drinking champagne at a party with bunting and
       }
     ],
     "keyTakeaways": [
-      "The 2026 maximum Part D deductible is $615, and the annual out-of-pocket cap is $2,100.",
+      "The 2027 maximum Part D deductible is $700. Eligible deductible payments count toward the $2,400 annual out-of-pocket limit for covered drugs.",
       "The right plan is the one with the lowest estimated total annual cost for your medications and pharmacy choices, not necessarily the lowest premium.",
-      "Higher-income beneficiaries may pay a Part D IRMAA surcharge of $14.50 to $91.00 per month in addition to their plan premium."
+      "In 2027, income-related Part D surcharges range from $15.40 to $96.40 a month on top of the plan premium."
     ],
     "sections": [
       {
         "type": "heading",
         "level": 2,
-        "text": "Start With 2026 Medicare Part D Cost Benchmarks",
+        "text": "Start With 2027 Medicare Part D Cost Benchmarks",
         "id": "part-d-basics"
       },
       {
         "type": "paragraph",
-        "content": "Choosing a Medicare Part D prescription drug plan is easier when you start with the costs that apply across the market. In 2026, the average Part D premium is $34.50 per month, the maximum deductible is $615, and the annual Part D out-of-pocket cap is $2,100. Those numbers give you a baseline, but they do not tell you what a particular plan will cost for your medications."
+        "content": "CMS [projects a $36 monthly average](https://www.cms.gov/newsroom/press-releases/medicare-advantage-medicare-prescription-drug-programs-expected-remain-stable-2027) for standalone Part D plans in 2027. Your premium may differ. The [maximum deductible is $700](https://www.cms.gov/files/document/2027-announcement.pdf#page=95). Once qualifying costs reach $2,400, you pay $0 for covered Part D drugs for the rest of the year. Premiums and noncovered drugs do not count toward that limit."
       },
       {
         "type": "paragraph",
-        "content": "Your personal total depends on the drugs you take, the plan's deductible, each drug's formulary tier, your pharmacy, and any income-related surcharge. The five strategies below turn those moving pieces into a practical decision process. For a broader overview of current costs, see [Medicare costs in 2026](/new-to-medicare/costs/)."
+        "content": "Your personal total depends on the drugs you take, the plan's deductible, each drug's formulary tier, your pharmacy, and any income-related surcharge. The five strategies below turn those moving pieces into a practical decision process. For a broader overview of current costs, see [Medicare costs in 2027](/new-to-medicare/costs/)."
       },
       {
         "type": "heading",
@@ -18599,15 +18602,15 @@ imageAlt: "Older couple link arms drinking champagne at a party with bunting and
         "headers": [
           "Example",
           "Monthly premium",
-          "Monthly drug cost",
+          "Average monthly drug cost",
           "Estimated annual total"
         ],
         "rows": [
           [
             "Plan A",
             "$0",
-            "$300",
-            "$3,600"
+            "$150",
+            "$1,800"
           ],
           [
             "Plan B",
@@ -18619,7 +18622,7 @@ imageAlt: "Older couple link arms drinking champagne at a party with bunting and
       },
       {
         "type": "paragraph",
-        "content": "In this illustration, Plan B has a higher premium but a lower estimated annual total because its drug cost-sharing is more favorable. Use [Medicare Plan Finder](https://www.medicare.gov/plan-compare/) to enter your exact medications, doses, and preferred pharmacies. Then compare the total estimated yearly cost instead of sorting by premium alone."
+        "content": "These examples include deductible payments in the average drug cost. At $150 a month, Plan A costs $1,800 annually. Plan B costs $1,428, saving $372. Use [Medicare Plan Finder](https://www.medicare.gov/plan-compare/) to enter your exact medications, doses, and preferred pharmacies. Then compare the total estimated yearly cost instead of sorting by premium alone."
       },
       {
         "type": "paragraph",
@@ -18655,39 +18658,39 @@ imageAlt: "Older couple link arms drinking champagne at a party with bunting and
       },
       {
         "type": "paragraph",
-        "content": "Most people pay their plan premium only. Higher-income beneficiaries may also pay a Part D Income-Related Monthly Adjustment Amount, or IRMAA, billed separately by Social Security. For 2026, Part D IRMAA ranges from $14.50 to $91.00 per month, based on income reported on your 2024 tax return. The first surcharge tier begins above $109,000 for an individual filer or above $218,000 for joint filers."
+        "content": "For 2027, Social Security generally uses 2025 modified adjusted gross income (MAGI) to calculate your [Part D income adjustment](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles). You pay it separately from the plan premium. Surcharges start above $112,000 for individual filers and $224,000 for joint filers. Special rules apply to married people who file separately."
       },
       {
         "type": "table",
-        "title": "2026 Part D IRMAA surcharges for individual filers",
+        "title": "2027 Part D IRMAA surcharges for individual filers",
         "headers": [
-          "2024 individual MAGI",
+          "2025 individual MAGI",
           "Monthly Part D IRMAA surcharge"
         ],
         "rows": [
           [
-            "Up to $109,000",
+            "Up to $112,000",
             "$0"
           ],
           [
-            "$109,001 to $136,999",
-            "$14.50"
+            "Over $112,000 through $141,000",
+            "$15.40"
           ],
           [
-            "$137,000 to $170,999",
-            "$37.50"
+            "Over $141,000 through $177,000",
+            "$39.70"
           ],
           [
-            "$171,000 to $204,999",
-            "$60.40"
+            "Over $177,000 through $212,000",
+            "$64.00"
           ],
           [
-            "$205,000 to $499,999",
-            "$83.30"
+            "Over $212,000 but below $500,000",
+            "$88.30"
           ],
           [
             "$500,000 and above",
-            "$91.00"
+            "$96.40"
           ]
         ]
       },
@@ -18707,7 +18710,7 @@ imageAlt: "Older couple link arms drinking champagne at a party with bunting and
       },
       {
         "type": "paragraph",
-        "content": "The current reference document includes 2025 Extra Help benchmarks, but eligibility values are updated periodically. Use the [Medicare Extra Help program guide](/faqs/medicare-extra-help-program/) and the [Social Security Administration's Medicare resources](https://www.ssa.gov/medicare) to confirm the current rules before applying."
+        "content": "Income and resource rules can change each year. Use the [Medicare Extra Help program guide](/faqs/medicare-extra-help-program/) and the [Social Security Administration's Medicare resources](https://www.ssa.gov/medicare) to confirm the current rules before applying."
       },
       {
         "type": "paragraph",
@@ -18721,11 +18724,11 @@ imageAlt: "Older couple link arms drinking champagne at a party with bunting and
       },
       {
         "type": "paragraph",
-        "content": "Part D's late enrollment penalty can increase your premium when you go without qualifying prescription coverage after you are eligible. Protect yourself by enrolling when appropriate or keeping documentation that shows your employer, union, retiree, or other drug coverage is creditable for Part D purposes."
+        "content": "Part D's late enrollment penalty may apply if you go 63 consecutive days or longer without creditable drug coverage after your initial enrollment period ends. Protect yourself by enrolling when appropriate or keeping documentation that shows your employer, union, retiree, or other drug coverage is creditable for Part D purposes."
       },
       {
         "type": "paragraph",
-        "content": "For 2026, the Part D penalty calculation uses a national base beneficiary premium of $38.99. The number of uncovered months affects the penalty, and the rules depend on your coverage history. Review the [Medicare Part D late enrollment penalty](/faqs/medicare-part-d-late-enrollment-penalty/) guide before deciding to delay enrollment."
+        "content": "For 2027, [Medicare calculates the penalty](https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties) using 1% of the $41.33 national base beneficiary premium per full uncovered month. For 12 months that is $4.96, rounded to $5.00 per month. The amount can change each year. People with Extra Help do not pay this penalty."
       },
       {
         "type": "callout",
@@ -18775,12 +18778,12 @@ imageAlt: "Older couple link arms drinking champagne at a party with bunting and
             "answer": "Use Medicare Plan Finder to enter your exact medications, doses, and preferred pharmacies. Compare each plan's total estimated annual cost, including premium, deductible, copays, and coinsurance, instead of choosing based on premium alone."
           },
           {
-            "question": "What is the maximum Medicare Part D deductible for 2026?",
-            "answer": "The maximum allowable Part D deductible for 2026 is $615. Some plans offer a lower or zero deductible, although their premiums or drug cost-sharing may be higher."
+            "question": "What is the maximum Medicare Part D deductible for 2027?",
+            "answer": "The maximum allowable Part D deductible for 2027 is $700. Some plans offer a lower or zero deductible, although their premiums or drug cost-sharing may be higher."
           },
           {
-            "question": "What is the 2026 Part D out-of-pocket cap?",
-            "answer": "The 2026 Part D annual out-of-pocket cap is $2,100. The cap is an important protection for people with high prescription costs, but you should still compare how each plan covers your medications before you reach it."
+            "question": "What is the 2027 Part D out-of-pocket cap?",
+            "answer": "The 2027 limit is $2,400 for covered Part D drugs. Amounts you pay toward the deductible count toward this limit. Premiums and noncovered medicines do not."
           },
           {
             "question": "Why should I compare total annual cost instead of the monthly premium?",
@@ -18792,7 +18795,7 @@ imageAlt: "Older couple link arms drinking champagne at a party with bunting and
           },
           {
             "question": "How does IRMAA affect my Part D cost?",
-            "answer": "If your income exceeds the applicable threshold, Social Security adds a monthly Part D IRMAA surcharge to your plan premium. In 2026, the surcharge ranges from $14.50 to $91.00 per month."
+            "answer": "The monthly Part D income adjustment ranges from $15.40 to $96.40 in 2027 for people above the applicable threshold. You pay it separately from your plan premium."
           },
           {
             "question": "Can Extra Help lower my Part D costs?",

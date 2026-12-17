@@ -42,7 +42,7 @@ const faqs = [
   },
   {
     q: "What is the difference between Medicare Advantage and Original Medicare?",
-    a: (<>Original Medicare lets you see any Medicare-accepting doctor nationwide with no network restrictions but has no annual out-of-pocket cap. Medicare Advantage uses managed care networks (HMO or PPO) with a $9,250 annual cap in 2026, and often includes drug coverage and extra benefits like dental and vision.</>),
+    a: "Original Medicare lets you use providers nationwide who accept Medicare. It has no annual limit on medical cost sharing. Medicare Advantage plans often use networks. In 2027 their in-network limit for covered Part A and B care can be as high as $9,850.",
   },
   {
     q: "Can I have both Medigap and Medicare Advantage?",
@@ -58,11 +58,11 @@ const faqs = [
   },
   {
     q: "What does Medigap cover that Medicare Advantage does not?",
-    a: "Medigap covers the cost-sharing gaps in Original Medicare - the Part A deductible ($1,736 in 2026), Part B coinsurance (20% of approved charges), and hospital coinsurance for extended stays. It provides predictable costs with no network restrictions, while Medicare Advantage uses copays and coinsurance that vary by service.",
+    a: "Depending on the policy, Medigap can cover the Part A inpatient deductible ($1,776 per benefit period in 2027), hospital coinsurance and your share of Part B costs. You use Medigap with Original Medicare.",
   },
   {
-    q: "How much does Medicare cost per month in 2026?",
-    a: "Everyone pays the Part B premium of $202.90 per month. Beyond that, costs depend on your plan type: Medigap adds $30-$300+ monthly, Medicare Advantage often adds $0, and Part D averages $34.50 per month. Higher-income enrollees also pay IRMAA surcharges.",
+    q: "How much does Medicare cost per month in 2027?",
+    a: "The standard 2027 Part B premium is $209.40 a month. Add any Medicare Advantage or Medigap premium and any separate drug premium. CMS projects a $36 monthly average for standalone Part D plans. Higher-income enrollees may pay surcharges.",
   },
   {
     q: "When can I change my Medicare plan type?",
@@ -118,7 +118,7 @@ export default function PageContent() {
             Types of Medicare Plans Explained
           </h1>
           <p className="text-lg text-slate-300 max-w-2xl mb-8">
-            Understand every Medicare plan type available in 2026 - Original Medicare, Medicare Advantage, Medigap, and Part D - so you can choose the right combination for your health needs and budget.
+            Understand every Medicare plan type available in 2027 - Original Medicare, Medicare Advantage, Medigap, and Part D - so you can choose the right combination for your health needs and budget.
           </p>
           <div className="flex flex-wrap gap-4">
             <ZipFormModal
@@ -185,7 +185,7 @@ export default function PageContent() {
                   {[
                     (<>Medicare has <strong>four main plan types</strong>: Original Medicare (A + B), Medicare Advantage (Part C), Medigap supplements, and Part D drug plans.</>),
                     (<>You cannot have both Medigap and Medicare Advantage at the same time - you must choose one path.</>),
-                    (<>Original Medicare has <strong>no out-of-pocket cap</strong> without Medigap, while Medicare Advantage caps costs at $9,250 in 2026.</>),
+                    (<>Original Medicare alone has <strong>no annual out-of-pocket cap</strong>. Medicare Advantage plans limit covered in-network medical costs to $9,850 or less in 2027.</>),
                     (<>The best plan type depends on your health needs, preferred doctors, medications, and budget tolerance for unexpected costs.</>),
                   ].map((item, i) => (
                     <li key={i} className="flex items-start gap-2 text-sm text-teal-800">
@@ -200,9 +200,9 @@ export default function PageContent() {
               <div className="grid md:grid-cols-4 gap-4 mb-12">
                 {[
                   { value: "4", label: "Main Medicare plan types" },
-                  { value: "$202.90", label: "Part B premium (2026)" },
-                  { value: "$9,250", label: "MA out-of-pocket max (2026)" },
-                  { value: "$2,100", label: "Part D out-of-pocket cap (2026)" },
+                  { value: "$209.40", label: "Part B premium (2027)" },
+                  { value: "$9,850", label: "MA in-network ceiling (2027)" },
+                  { value: "$2,400", label: "Part D out-of-pocket cap (2027)" },
                 ].map((stat, i) => (
                   <div key={i} className="bg-slate-50 rounded-xl p-5 border border-slate-100 text-center">
                     <div className="text-2xl font-bold text-teal-600 mb-1">{stat.value}</div>
@@ -233,8 +233,8 @@ export default function PageContent() {
                     <tbody className="divide-y divide-slate-100">
                       {[
                         ["What It Covers", "Hospital (A) + Medical (B)", "All of A + B, often drugs + extras", "Fills gaps in Original Medicare costs", "Prescription drugs only"],
-                        ["Monthly Premium", "$202.90 (Part B, 2026)", "Often $0 beyond Part B", "$30-$300+ depending on plan/age", "Avg. $34.50 (2026)"],
-                        ["Out-of-Pocket Max", "No cap without Medigap", "$9,250 in-network (2026)", "Most plans cover 100% after deductible", "$2,100 (2026)"],
+                        ["Monthly Premium", "$209.40 (Part B, 2027)", "Often $0 beyond Part B", "Varies by policy", "Projected standalone average $36 (2027)"],
+                        ["Out-of-Pocket Max", "No cap without Medigap", "Up to $9,850 in network (2027)", "Depends on policy", "$2,400 (2027)"],
                         ["Network Rules", "Any doctor accepting Medicare", "HMO/PPO network required", "Works with any Medicare provider", "Plan formulary applies"],
                         ["Referrals Needed", "No", "Yes (HMO) / No (PPO)", "No", "No"],
                         ["Drug Coverage", "Not included", "Usually included (MAPD)", "Not included", "Yes - standalone or bundled"],
@@ -271,7 +271,7 @@ export default function PageContent() {
                     <p className="text-sm text-slate-600 mb-3">Covers inpatient hospital stays, skilled nursing facility care, hospice, and some home health services.</p>
                     <ul className="space-y-1 text-sm text-slate-600 list-none">
                       <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-blue-500 mt-0.5 shrink-0" aria-hidden="true" />Premium-free for most (40+ work credits)</li>
-                      <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-blue-500 mt-0.5 shrink-0" aria-hidden="true" />2026 deductible: $1,736 per benefit period</li>
+                      <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-blue-500 mt-0.5 shrink-0" aria-hidden="true" />2027 deductible: $1,776 per benefit period</li>
                     </ul>
                     <Link href="/original-medicare/medicare-parts/medicare-part-a/" className="inline-flex items-center gap-1 text-sm font-semibold text-teal-700 hover:text-teal-800 mt-3">
                       What does Part A cover? <ArrowRight className="w-3 h-3" aria-hidden="true" />
@@ -284,8 +284,8 @@ export default function PageContent() {
                     </div>
                     <p className="text-sm text-slate-600 mb-3">Covers doctor visits, outpatient care, preventive services, durable medical equipment, and lab tests.</p>
                     <ul className="space-y-1 text-sm text-slate-600 list-none">
-                      <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-green-500 mt-0.5 shrink-0" aria-hidden="true" />2026 premium: $202.90/month</li>
-                      <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-green-500 mt-0.5 shrink-0" aria-hidden="true" />2026 deductible: $283/year</li>
+                      <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-green-500 mt-0.5 shrink-0" aria-hidden="true" />2027 premium: $209.40/month</li>
+                      <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-green-500 mt-0.5 shrink-0" aria-hidden="true" />2027 deductible: $292/year</li>
                     </ul>
                     <Link href="/original-medicare/medicare-parts/medicare-part-b/" className="inline-flex items-center gap-1 text-sm font-semibold text-teal-700 hover:text-teal-800 mt-3">
                       What does Part B cover? <ArrowRight className="w-3 h-3" aria-hidden="true" />
@@ -309,7 +309,7 @@ export default function PageContent() {
                 </p>
                 <ul className="space-y-2 mb-6 list-none">
                   {[
-                    { positive: true, text: "Annual out-of-pocket maximum of $9,250 for in-network services (2026)" },
+                    { positive: true, text: "Annual limit of $9,850 or less for covered in-network medical care in 2027" },
                     { positive: true, text: "Often $0 additional monthly premium beyond Part B" },
                     { positive: true, text: "Extra benefits not covered by Original Medicare (dental, vision, hearing)" },
                     { positive: false, text: "Network restrictions - must use plan providers (HMO) or pay more (PPO)" },
@@ -322,7 +322,7 @@ export default function PageContent() {
                   ))}
                 </ul>
                 <p className="text-slate-600 leading-relaxed">
-                  You must continue paying your Part B premium ($202.90/month in 2026) in addition to any Medicare Advantage plan premium. Learn more about the <Link href="/medicare-part-c/medicare-advantage-costs" className="text-teal-700 underline hover:text-teal-900">full cost breakdown</Link> and how it compares to <Link href="/medicare-part-c/medicare-advantage-vs-original-medicare" className="text-teal-700 underline hover:text-teal-900">Original Medicare</Link>.
+                  You must continue paying your Part B premium ($209.40/month in 2027) in addition to any Medicare Advantage plan premium. Learn more about the <Link href="/medicare-part-c/medicare-advantage-costs" className="text-teal-700 underline hover:text-teal-900">full cost breakdown</Link> and how it compares to <Link href="/medicare-part-c/medicare-advantage-vs-original-medicare" className="text-teal-700 underline hover:text-teal-900">Original Medicare</Link>.
                 </p>
               </section>
 
@@ -436,7 +436,7 @@ export default function PageContent() {
                   ))}
                 </ul>
                 <p className="text-slate-600 leading-relaxed mb-4">
-                  The most popular Medigap plans in 2026 are <Link href="/medicare-supplement-plans/plan-g/" className="text-teal-700 underline hover:text-teal-900">Plan G</Link> and <Link href="/medicare-supplement-plans/plan-n/" className="text-teal-700 underline hover:text-teal-900">Plan N</Link>. Plan G covers everything except the Part B deductible ($283 in 2026), while Plan N has lower premiums but includes small copays for office visits.
+                  Two Medigap options are <Link href="/medicare-supplement-plans/plan-g/" className="text-teal-700 underline hover:text-teal-900">Plan G</Link> and <Link href="/medicare-supplement-plans/plan-n/" className="text-teal-700 underline hover:text-teal-900">Plan N</Link>. Standard Plan G covers most medical cost sharing after the $292 Part B deductible in 2027. Plan N may cost less per month but can require copays for some office and emergency visits.
                 </p>
                 <p className="text-slate-600 leading-relaxed">
                   Guaranteed issue rights for Medigap are strongest during your <Link href="/faqs/medicare-supplement-open-enrollment/" className="text-teal-700 underline hover:text-teal-900">Medigap Open Enrollment Period</Link> - the 6-month window starting when you turn 65 and enroll in Part B. After this window, insurers can use medical underwriting to deny coverage or charge higher premiums.
@@ -453,9 +453,9 @@ export default function PageContent() {
                 </p>
                 <div className="grid sm:grid-cols-2 md:grid-cols-4 gap-4 mb-6">
                   {[
-                    { icon: DollarSign, value: "$34.50", label: "Avg. monthly premium" },
-                    { icon: DollarSign, value: "$615", label: "Max annual deductible" },
-                    { icon: Shield, value: "$2,100", label: "Annual OOP cap" },
+                    { icon: DollarSign, value: "$36", label: "Projected standalone monthly average" },
+                    { icon: DollarSign, value: "$700", label: "Max annual deductible" },
+                    { icon: Shield, value: "$2,400", label: "Annual covered drug limit" },
                     { icon: Pill, value: "$35/mo", label: "Insulin cost cap" },
                   ].map((stat, i) => (
                     <div key={i} className="bg-red-50/50 rounded-xl p-4 border border-red-100 text-center">

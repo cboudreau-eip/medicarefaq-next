@@ -1009,15 +1009,15 @@ export const simpleFAQBatch4: SimpleFAQArticleData[] = [
   {
     slug: 'checklist-preparing-for-medicare-enrollment-in-2026',
     seo: {
-      title: 'Medicare Enrollment Checklist 2026: Step-by-Step Preparation Guide',
-      description: 'Use this 2026 Medicare enrollment checklist to confirm eligibility, understand enrollment windows, compare plan options, and avoid costly late penalties before your coverage begins.',
+      title: 'Medicare Enrollment Checklist 2027: Step-by-Step Preparation Guide',
+      description: 'Use this 2027 Medicare enrollment checklist to confirm eligibility, understand enrollment windows, compare plan options, and avoid costly late penalties before your coverage begins.',
       canonical: 'https://www.medicarefaq.com/faqs/checklist-preparing-for-medicare-enrollment-in-2026/',
       ogImage: '/images/medicarefaq-cover.jpg',
     },
-    title: 'Checklist: Preparing for Medicare Enrollment in 2026',
-    summary: 'Getting Medicare right the first time requires understanding your enrollment windows, confirming eligibility, comparing plan options, and gathering the right documents. This step-by-step checklist walks you through everything you need to do before your coverage begins in 2026.',
+    title: 'Checklist: Preparing for Medicare Enrollment in 2027',
+    summary: 'Getting Medicare right the first time requires understanding your enrollment windows, confirming eligibility, comparing plan options, and gathering the right documents. This step-by-step checklist walks you through everything you need to do before your coverage begins in 2027.',
     category: 'Enrollment',
-    dateUpdated: 'May 2025',
+    dateUpdated: "December 17, 2026",
     author: 'David Haass',
     reviewer: 'Ashlee Zareczny',
     readTime: '8 min read',
@@ -1030,8 +1030,8 @@ export const simpleFAQBatch4: SimpleFAQArticleData[] = [
       {
         type: 'callout',
         calloutType: 'info',
-        calloutTitle: '2026 Key Figures at a Glance',
-        calloutText: 'Part B premium: $202.90/month (standard) | Part A deductible: $1,736 | Part B deductible: $283 | Part D deductible max: $615 | Part D OOP cap: $2,100 | SNF coinsurance: $214.50/day (days 21-100)',
+        calloutTitle: '2027 Key Figures at a Glance',
+        calloutText: "Standard Part B premium $209.40 per month • Part B deductible $292 annually • Part A inpatient deductible $1,776 per benefit period • Skilled nursing coinsurance $222 per covered day for days 21–100 • Part D deductible up to $700 • Annual out-of-pocket limit $2,400 for covered Part D drugs",
       },
       {
         type: 'heading',
@@ -1065,12 +1065,12 @@ export const simpleFAQBatch4: SimpleFAQArticleData[] = [
       },
       {
         type: 'table',
-        title: 'Medicare Enrollment Periods (2026)',
+        title: 'Medicare Enrollment Periods (2027)',
         headers: ['Enrollment Period', 'When', 'Who It Is For'],
         rows: [
           ['Initial Enrollment Period (IEP)', '7-month window around your 65th birthday', 'Everyone turning 65; also applies to those newly qualifying due to disability'],
           ['Special Enrollment Period (SEP)', 'Up to 8 months after employer coverage ends', 'People with qualifying employer or union coverage at age 65'],
-          ['General Enrollment Period (GEP)', 'January 1 through March 31 each year', 'People who missed their IEP and do not qualify for a SEP; coverage starts July 1'],
+          ['General Enrollment Period (GEP)', 'January 1 through March 31 each year', 'People who missed their IEP and do not qualify for a SEP; coverage starts the month after enrollment'],
           ['Annual Enrollment Period (AEP)', 'October 15 through December 7 each year', 'Changing Medicare Advantage or Part D plans for the following year'],
           ['Medicare Advantage OEP (MAOEP)', 'January 1 through March 31 each year', 'Switching or dropping a Medicare Advantage plan'],
         ],
@@ -1090,13 +1090,13 @@ export const simpleFAQBatch4: SimpleFAQArticleData[] = [
       {
         type: 'table',
         title: 'What Each Medicare Part Covers',
-        headers: ['Part', 'What It Covers', '2026 Key Cost'],
+        headers: ['Part', 'What It Covers', '2027 Key Cost'],
         rows: [
-          ['Part A', 'Inpatient hospital, skilled nursing facility, hospice, some home health', 'Free for most; $1,736 deductible per benefit period'],
-          ['Part B', 'Doctor visits, outpatient services, preventive care, durable medical equipment', '$185/month premium; $257 deductible; 20% coinsurance'],
+          ['Part A', 'Inpatient hospital, skilled nursing facility, hospice, some home health', 'No premium for most. $1,776 deductible per benefit period'],
+          ['Part B', 'Doctor visits, outpatient services, preventive care, durable medical equipment', '$209.40 standard monthly premium, $292 annual deductible, generally 20% coinsurance after that'],
           ['Part C (Medicare Advantage)', 'Bundles A + B + usually D; offered by private insurers', 'Varies by plan; often $0 premium but network restrictions apply'],
-          ['Part D', 'Prescription drugs; standalone or bundled with MA', 'Avg $34.50/month; $615 max deductible; $2,000 OOP cap in 2026'],
-          ['Medigap', 'Fills cost gaps in Original Medicare (deductibles, coinsurance)', 'Varies by plan letter and carrier; Plan G most popular in 2026'],
+          ['Part D', 'Prescription drugs; standalone or bundled with MA', 'Projected standalone average $36/month, maximum deductible $700, covered drug limit $2,400 annually'],
+          ['Medigap', 'Fills cost gaps in Original Medicare (deductibles, coinsurance)', 'Varies by plan letter and carrier'],
         ],
       },
       {
@@ -1114,10 +1114,10 @@ export const simpleFAQBatch4: SimpleFAQArticleData[] = [
         headers: ['Factor', 'Original Medicare + Medigap', 'Medicare Advantage'],
         rows: [
           ['Provider network', 'Any doctor or hospital that accepts Medicare nationwide', 'Usually limited to plan network; referrals often required'],
-          ['Out-of-pocket maximum', 'Medigap Plan G: effectively $0 after deductibles', 'Set by plan; max $9,350 in-network (2026 federal limit)'],
+          ['Out-of-pocket maximum', 'Original Medicare alone has no annual limit. Medigap benefits vary.', 'Up to $9,850 for covered in-network Part A and B services in 2027'],
           ['Drug coverage', 'Requires separate Part D plan', 'Usually included in plan'],
           ['Extra benefits', 'None beyond Medicare', 'Often includes dental, vision, hearing, fitness'],
-          ['Monthly premium', 'Part B + Medigap + Part D (typically $250-$400+ total)', 'Part B + plan premium (often $0-$50)'],
+          ['Monthly premium', 'Part B plus any Medigap and Part D premiums', 'Part B plus any plan premium'],
           ['Best for', 'Frequent travelers, those with chronic conditions, people who want predictable costs', 'Those who prefer lower premiums and do not mind a network'],
         ],
       },
@@ -1145,7 +1145,7 @@ export const simpleFAQBatch4: SimpleFAQArticleData[] = [
       },
       {
         type: 'paragraph',
-        content: 'If you choose Original Medicare, you should enroll in a Part D plan during your IEP even if you currently take no prescription drugs. Going without creditable drug coverage for 63 or more days after your IEP ends triggers a permanent late enrollment penalty equal to 1% of the national base premium for every month you went without coverage. In 2026 the national base premium is $36.78, so a 12-month gap adds approximately $4.41 per month permanently to your premium.',
+        content: "If you have no other creditable drug coverage, consider Part D during your initial enrollment period. A gap of 63 consecutive days or more after that period may trigger a penalty. For 2027, multiply $41.33 by 1% for each full uncovered month and round the result to the nearest dime. A 12-month gap adds $5.00 a month in 2027. The amount can change annually. People with Extra Help do not pay this penalty.",
       },
       {
         type: 'heading',
@@ -1158,9 +1158,9 @@ export const simpleFAQBatch4: SimpleFAQArticleData[] = [
         title: 'Medicare Late Enrollment Penalties',
         headers: ['Part', 'Penalty', 'How Long It Lasts'],
         rows: [
-          ['Part A (if not premium-free)', '10% of premium for twice the number of years you delayed', 'Permanent'],
-          ['Part B', '10% of standard premium for each full 12-month period you delayed', 'Permanent (added to your monthly premium for as long as you have Part B)'],
-          ['Part D', '1% of national base premium x number of months without creditable coverage', 'Permanent'],
+          ['Part A (if not premium-free)', 'Usually 10% of the premium', 'Twice the number of years you delayed'],
+          ['Part B', 'Generally 10% per full 12 months of delay', 'Usually as long as you have Part B'],
+          ['Part D', '1% of the national base premium per full uncovered month if the penalty applies', 'Generally as long as you have drug coverage unless you qualify for Extra Help'],
         ],
         footnote: 'Penalties do not apply if you had qualifying employer or union coverage during the delay period.',
       },
@@ -1207,7 +1207,7 @@ export const simpleFAQBatch4: SimpleFAQArticleData[] = [
       },
       {
         type: 'paragraph',
-        content: 'If your income and resources are limited, you may qualify for programs that reduce your Medicare costs significantly. The Extra Help program (also called the Low Income Subsidy) helps pay Part D premiums, deductibles, and copays. In 2026, individuals with income up to approximately $22,590 and resources up to $17,220 may qualify. Dual eligibility for both Medicare and Medicaid provides the most comprehensive low-cost coverage available.',
+        content: "Extra Help can lower Part D premiums, deductibles and copays. Check current eligibility with Social Security. Ask your state Medicaid agency about Medicare Savings Programs, which can help with Medicare premiums and, in some cases, deductibles and coinsurance.",
       },
       {
         type: 'heading',
@@ -1236,7 +1236,7 @@ export const simpleFAQBatch4: SimpleFAQArticleData[] = [
           },
           {
             question: 'What happens if I miss my Initial Enrollment Period?',
-            answer: 'You can enroll during the General Enrollment Period (January 1 through March 31), but coverage does not start until July 1 and you may owe permanent late enrollment penalties for Part B and Part D.',
+            answer: "First check whether you qualify for a Special Enrollment Period. Otherwise, you can sign up for Part B during General Enrollment, January 1 through March 31. Coverage begins the month after you enroll. You may owe a Part B late penalty. Part D has separate enrollment rules.",
           },
         ],
       },
