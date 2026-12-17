@@ -3,11 +3,11 @@ import SiteLayout from "@/components/SiteLayout";
 import PageContent from "./PageContent";
 
 export const metadata: Metadata = {
-  title: "Medicare Part B (Medical Insurance) 2026 | Premiums, Coverage & Enrollment",
-  description: "Complete guide to Medicare Part B: 2026 premium of $202.90/month, what it covers, IRMAA surcharges, enrollment periods, and the late enrollment penalty.",
+  title: "Medicare Part B (Medical Insurance) 2027 | Premiums, Coverage & Enrollment",
+  description: "Complete guide to Medicare Part B: 2027 premium of $209.40/month, what it covers, IRMAA surcharges, enrollment periods, and the late enrollment penalty.",
   openGraph: {
-    title: "Medicare Part B (Medical Insurance) 2026 | Premiums, Coverage & Enrollment",
-    description: "Complete guide to Medicare Part B: 2026 premium of $202.90/month, what it covers, IRMAA surcharges, enrollment periods, and the late enrollment penalty.",
+    title: "Medicare Part B (Medical Insurance) 2027 | Premiums, Coverage & Enrollment",
+    description: "Complete guide to Medicare Part B: 2027 premium of $209.40/month, what it covers, IRMAA surcharges, enrollment periods, and the late enrollment penalty.",
     url: "https://www.medicarefaq.com/original-medicare/medicare-parts/medicare-part-b",
     type: "article",
   },
@@ -18,10 +18,10 @@ export default function Page() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    headline: "Medicare Part B (Medical Insurance) 2026 | Premiums, Coverage & Enrollment",
-    description: "Complete guide to Medicare Part B: 2026 premium of $202.90/month, what it covers, IRMAA surcharges, enrollment periods, and the late enrollment penalty.",
+    headline: "Medicare Part B (Medical Insurance) 2027 | Premiums, Coverage & Enrollment",
+    description: "Complete guide to Medicare Part B: 2027 premium of $209.40/month, what it covers, IRMAA surcharges, enrollment periods, and the late enrollment penalty.",
     url: "https://www.medicarefaq.com/original-medicare/medicare-parts/medicare-part-b",
-    dateModified: "2026-01-01",
+    dateModified: "2026-12-17",
     author: { "@type": "Organization", name: "MedicareFAQ" },
     publisher: {
       "@type": "Organization",
@@ -49,7 +49,7 @@ export default function Page() {
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "What Is Medicare Part B? Medical Insurance Coverage & Costs 2026",
+    "headline": "What Is Medicare Part B? Medical Insurance Coverage & Costs 2027",
     "description": "Medicare Part B covers doctor visits, outpatient care, preventive services, and medical equipment. Learn what Part B covers, what it costs, and how to enroll.",
     "url": "https://www.medicarefaq.com/original-medicare/medicare-parts/medicare-part-b/",
     "publisher": {

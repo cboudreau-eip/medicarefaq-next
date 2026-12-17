@@ -3,7 +3,7 @@ import GuideCta from "@/components/GuideCta";
 
 /**
  * Medicare Part B (Medical Insurance) Page
- * Design: Comprehensive guide covering outpatient coverage, 2026 premiums,
+ * Design: Comprehensive guide covering outpatient coverage, 2027 premiums,
  * eligibility, enrollment, and IRMAA surcharges.
  */
 
@@ -28,7 +28,7 @@ import {
 const tableOfContents = [
   { id: "overview", label: "What is Part B?" },
   { id: "coverage", label: "What Part B Covers" },
-  { id: "costs", label: "2026 Premiums & Costs" },
+  { id: "costs", label: "2027 Premiums & Costs" },
   { id: "irmaa", label: "IRMAA Income Surcharges" },
   { id: "eligibility", label: "Who Qualifies" },
   { id: "enrollment", label: "When to Enroll" },
@@ -54,30 +54,30 @@ const coverageItems = [
 ];
 
 const irmaaBrackets = [
-  { income: "$109,000 or less", mfj: "$218,000 or less", premium: "$202.90", surcharge: "$0" },
-  { income: "$109,001 – $137,000", mfj: "$218,001 – $274,000", premium: "$284.10", surcharge: "$81.20" },
-  { income: "$137,001 – $171,000", mfj: "$274,001 – $342,000", premium: "$405.80", surcharge: "$202.90" },
-  { income: "$171,001 – $205,000", mfj: "$342,001 – $410,000", premium: "$527.50", surcharge: "$324.60" },
-  { income: "$205,001 – $500,000", mfj: "$410,001 – $750,000", premium: "$649.20", surcharge: "$446.30" },
-  { income: "Above $500,000", mfj: "Above $750,000", premium: "$689.90", surcharge: "$487.00" },
+  {"income":"$112,000 or less","mfj":"$224,000 or less","premium":"$209.40","surcharge":"$0"},
+  {"income":"Over $112,000 to $141,000","mfj":"Over $224,000 to $282,000","premium":"$293.10","surcharge":"$83.70"},
+  {"income":"Over $141,000 to $177,000","mfj":"Over $282,000 to $354,000","premium":"$418.80","surcharge":"$209.40"},
+  {"income":"Over $177,000 to $212,000","mfj":"Over $354,000 to $424,000","premium":"$544.40","surcharge":"$335.00"},
+  {"income":"Over $212,000 but below $500,000","mfj":"Over $424,000 but below $750,000","premium":"$670.00","surcharge":"$460.60"},
+  {"income":"$500,000 or more","mfj":"$750,000 or more","premium":"$711.80","surcharge":"$502.40"},
 ];
 
 const faqs = [
   {
-    q: "What is the Medicare Part B premium in 2026?",
-    a: "The standard Medicare Part B premium in 2026 is $202.90 per month. Higher-income beneficiaries pay more through IRMAA surcharges, which are based on income reported two years prior (2024 income for 2026 premiums).",
+    q: "What is the Medicare Part B premium in 2027?",
+    a: "The standard Medicare Part B premium in 2027 is $209.40 per month. Higher-income beneficiaries pay more through IRMAA surcharges, which are based on income reported two years prior (2025 income for 2027 premiums).",
   },
   {
-    q: "What is the Part B deductible in 2026?",
-    a: "The Medicare Part B deductible in 2026 is $283. After you meet the deductible, Medicare typically pays 80% of approved costs and you pay the remaining 20% coinsurance — with no out-of-pocket cap.",
+    q: "What is the Part B deductible in 2027?",
+    a: "The Medicare Part B deductible in 2027 is $292. After you meet the deductible, Medicare typically pays 80% of approved costs and you pay the remaining 20% coinsurance — with no out-of-pocket cap.",
   },
   {
     q: "Can I delay Part B enrollment if I have employer coverage?",
-    a: "Yes. If you or your spouse is actively working and covered by an employer group health plan based on that current employment, you can delay Part B without penalty. You'll have a Special Enrollment Period (SEP) to sign up when that coverage ends.",
+    a: "You may qualify for a Special Enrollment Period through group coverage based on your current employment or your spouse’s. Check with Social Security and your benefits office before delaying Part B.",
   },
   {
     q: "What happens if I miss my Part B enrollment window?",
-    a: "If you don't enroll during your Initial Enrollment Period and don't qualify for a Special Enrollment Period, you'll face a late enrollment penalty. Your Part B premium increases 10% for each full 12-month period you were eligible but didn't enroll — and this penalty is permanent.",
+    a: "If no exception applies, each full 12 months of delay after your initial window generally adds 10% of the standard premium. You usually pay this penalty for as long as you have Part B.",
   },
   {
     q: "Does Part B cover preventive care at no cost?",
@@ -85,7 +85,7 @@ const faqs = [
   },
   {
     q: "What is the Part B 20% coinsurance?",
-    a: "After you meet the $283 deductible, Medicare Part B pays 80% of approved charges for covered services. You're responsible for the remaining 20%. There is no out-of-pocket maximum, so a serious illness can result in significant costs. A Medigap plan can cover this 20% coinsurance.",
+    a: "After you meet the $292 deductible, Medicare Part B pays 80% of approved charges for covered services. You're responsible for the remaining 20%. There is no out-of-pocket maximum, so a serious illness can result in significant costs. A Medigap plan can cover this 20% coinsurance.",
   },
 ];
 
@@ -121,7 +121,7 @@ export default function PageContent() {
             </div>
             <h1 className="text-4xl font-bold mb-4">Medicare Part B</h1>
             <p className="text-xl text-blue-100 max-w-2xl mb-6">
-              Outpatient medical insurance covering doctor visits, preventive care, lab tests, and durable medical equipment. The standard 2026 <strong>premium</strong> is $202.90/month.
+              Outpatient medical insurance covering doctor visits, preventive care, lab tests, and durable medical equipment. The standard 2027 <strong>premium</strong> is $209.40/month.
             </p>
             <div className="flex flex-wrap gap-4">
               <a href="tel:+18883358996"  data-invoca-phone-number="18883358996"
@@ -140,10 +140,10 @@ export default function PageContent() {
         <section className="bg-blue-50 border-b border-blue-100 py-6 px-4">
           <div className="container max-w-5xl grid grid-cols-2 md:grid-cols-4 gap-4">
             {[
-              { label: "2026 Monthly Premium", value: "$202.90", sub: "standard amount" },
-              { label: "2026 Deductible", value: "$283", sub: "annual" },
+              { label: "2027 Monthly Premium", value: "$209.40", sub: "standard amount" },
+              { label: "2027 Deductible", value: "$292", sub: "annual" },
               { label: "Your Coinsurance", value: "20%", sub: "after deductible" },
-              { label: "Late Penalty", value: "10%/year", sub: "permanent surcharge" },
+              { label: "Late Penalty", value: "10%/year", sub: "per full year of delay" },
             ].map((stat) => (
               <div key={stat.label} className="bg-white rounded-xl p-4 text-center shadow-sm">
                 <div className="text-2xl font-bold text-[#1B3A6B]">{stat.value}</div>
@@ -182,14 +182,14 @@ export default function PageContent() {
                 <strong>Medicare Part B</strong> is the medical insurance component of <strong>Original Medicare</strong>. While Part A covers inpatient hospital care, Part B covers outpatient services — everything from routine doctor visits and lab tests to preventive screenings and durable medical equipment. Part B is optional, but most people enroll because the <strong>late enrollment penalty</strong> is permanent and the coverage is essential.
               </p>
               <p className="text-gray-700 leading-relaxed mb-4">
-                Unlike Part A, Part B always has a monthly <strong>premium</strong>. The standard premium in 2026 is $202.90/month, though higher-income beneficiaries pay more through <strong>IRMAA (Income-Related Monthly Adjustment Amount)</strong> surcharges.
+                Unlike Part A, Part B always has a monthly <strong>premium</strong>. The standard premium in 2027 is $209.40/month, though higher-income beneficiaries pay more through <strong>IRMAA (Income-Related Monthly Adjustment Amount)</strong> surcharges.
               </p>
               <aside aria-label="Note: The 20% Gap" className="bg-blue-50 border border-blue-200 rounded-xl p-5">
                 <div className="flex items-start gap-3">
                   <Shield className="w-5 h-5 text-blue-600 mt-0.5 shrink-0" aria-hidden="true" />
                   <div>
                     <p className="font-semibold text-blue-900 mb-1">The 20% Gap</p>
-                    <p className="text-sm text-blue-800">After meeting the $283 <strong>deductible</strong>, Medicare pays 80% of approved costs. You pay the remaining 20% <strong>coinsurance</strong> with no annual cap. A <strong>Medigap</strong> supplement plan can cover this 20% coinsurance entirely.</p>
+                    <p className="text-sm text-blue-800">After meeting the $292 <strong>deductible</strong>, Medicare pays 80% of approved costs. You pay the remaining 20% <strong>coinsurance</strong> with no annual cap. A <strong>Medigap</strong> supplement plan can cover this 20% coinsurance entirely.</p>
                   </div>
                 </div>
               </aside>
@@ -215,11 +215,11 @@ export default function PageContent() {
 
             {/* Costs */}
             <section id="costs">
-              <h2 className="text-2xl font-bold text-[#1B3A6B] mb-4">2026 Medicare Part B Costs</h2>
+              <h2 className="text-2xl font-bold text-[#1B3A6B] mb-4">2027 Medicare Part B Costs</h2>
               <dl className="grid md:grid-cols-3 gap-4 mb-6">
                 {[
-                  { label: "Monthly Premium", value: "$202.90", note: "Standard amount; higher for high earners" },
-                  { label: "Annual Deductible", value: "$283", note: "You pay 100% of costs until this is met" },
+                  { label: "Monthly Premium", value: "$209.40", note: "Standard amount; higher for high earners" },
+                  { label: "Annual Deductible", value: "$292", note: "Applies to most services. Many preventive services are exempt." },
                   { label: "Coinsurance", value: "20%", note: "Your share after the deductible; no cap" },
                 ].map((item, i) => (
                   <div key={i} className="bg-gray-50 border border-gray-200 rounded-xl p-5 text-center">
@@ -244,13 +244,13 @@ export default function PageContent() {
             <section id="irmaa">
               <h2 className="text-2xl font-bold text-[#1B3A6B] mb-4">IRMAA: Income-Related Premium Surcharges</h2>
               <p className="text-gray-700 leading-relaxed mb-4">
-                If your modified adjusted gross income (MAGI) exceeds certain thresholds, you pay a higher Part B premium. These surcharges are called <strong>IRMAA (Income-Related Monthly Adjustment Amount)</strong>. Medicare uses your income from two years prior — so 2026 premiums are based on your 2024 tax return.
+                Social Security generally uses your 2025 modified adjusted gross income (MAGI) to determine your <strong>2027 income-related monthly adjustment amount (IRMAA)</strong>. The monthly premium already includes the surcharge. See the <a className="underline" href="https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles">CMS income tables</a> for special rules if you lived with your spouse and filed separately.
               </p>
               <div className="overflow-x-auto">
                 <table className="w-full border-collapse text-sm">
                   <thead>
                     <tr className="bg-[#1B3A6B] text-white">
-                      <th className="text-left p-3 rounded-tl-lg">Individual Income (2024)</th>
+                      <th className="text-left p-3 rounded-tl-lg">Individual Income (2025)</th>
                       <th className="text-left p-3">Married Filing Jointly</th>
                       <th className="text-left p-3">Monthly Premium</th>
                       <th className="text-left p-3 rounded-tr-lg">IRMAA Surcharge</th>
@@ -283,7 +283,7 @@ export default function PageContent() {
               </p>
               <aside aria-label="Note: Part B Is Optional" className="bg-blue-50 border border-blue-200 rounded-xl p-5">
                 <p className="font-semibold text-blue-900 mb-2">Part B Is Optional — But Declining Has Consequences</p>
-                <p className="text-sm text-blue-800">You can decline Part B when you first become eligible, but if you don't have other <strong>creditable coverage</strong> (like employer insurance), you'll face a permanent <strong>late enrollment penalty</strong> when you eventually enroll.</p>
+                <p className="text-sm text-blue-800">Before delaying Part B, check whether you qualify for a Special Enrollment Period. COBRA and retiree coverage generally do not extend the window for enrolling after active employment ends.</p>
               </aside>
             </section>
 
@@ -294,7 +294,7 @@ export default function PageContent() {
                 {[
                   { title: "Initial Enrollment Period (IEP)", desc: "A 7-month window: 3 months before your 65th birthday month, your birthday month, and 3 months after. Enroll early to avoid a gap in coverage." },
                   { title: "Special Enrollment Period (SEP)", desc: "If you have employer coverage through active employment, you can delay Part B and enroll during an 8-month SEP after that coverage ends or employment ends — whichever comes first." },
-                  { title: "General Enrollment Period (GEP)", desc: "If you miss your IEP and don't qualify for a SEP, you can enroll January 1 – March 31 each year. Coverage starts July 1. A late enrollment penalty applies." },
+                  { title: "General Enrollment Period (GEP)", desc: "You can sign up from January 1 to March 31 each year. Coverage starts the month after you sign up. A late enrollment penalty may apply." },
                 ].map((item, i) => (
                   <li key={i} className="flex items-start gap-4 p-5 bg-gray-50 rounded-xl border border-gray-200">
                     <div className="bg-[#1B3A6B] text-white rounded-full w-7 h-7 flex items-center justify-center text-sm font-bold shrink-0">{i + 1}</div>
@@ -319,18 +319,18 @@ export default function PageContent() {
                 <div className="flex items-start gap-3">
                   <AlertTriangle className="w-6 h-6 text-red-600 mt-0.5 shrink-0" aria-hidden="true" />
                   <div>
-                    <p className="font-bold text-red-900 text-lg mb-2">10% Per Year — Permanently</p>
+                    <p className="font-bold text-red-900 text-lg mb-2">10% for each full year of delay</p>
                     <p className="text-sm text-red-800 mb-3">
-                      For every 12-month period you were eligible for Part B but didn't enroll (without <strong>creditable coverage</strong>), your <strong>premium</strong> increases by 10%. This penalty is added to your monthly premium for as long as you have Part B.
+                      Without an exception, each full 12 months of delay generally adds 10% of the standard premium. The dollar amount can change each year.
                     </p>
                     <p className="text-sm text-red-800">
-                      <strong>Example:</strong> If you delayed Part B for 2 years without creditable coverage, your premium would be $202.90 × 1.20 = $243.48/month in 2026 — and this higher rate stays with you permanently.
+                      A two-year delay adds 20%. In 2027, $209.40 × 1.20 gives $251.28, which Medicare rounds to <strong>$251.30 per month</strong>. See <a className="underline" href="https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties">Medicare’s penalty examples</a>.
                     </p>
                   </div>
                 </div>
               </aside>
               <p className="text-sm text-gray-600">
-                The penalty does not apply if you had <strong>creditable coverage</strong> (like employer group health insurance based on active employment) during the delay period.
+                If you had group health coverage through current employment, ask Social Security which months count. Our <Link className="underline" href="/tools/part-b-penalty-calculator/">Part B penalty calculator</Link> estimates costs for first-time enrollment without exceptions.
               </p>
             </section>
 

@@ -11,8 +11,8 @@ import {
 
 const tableOfContents = [
   { id: "overview", label: "What is Part A?" },
-  { id: "coverage", label: "What Part a Covers" },
-  { id: "costs", label: "2026 Costs" },
+  { id: "coverage", label: "What Part A Covers" },
+  { id: "costs", label: "2027 Costs" },
   { id: "eligibility", label: "Who Qualifies" },
   { id: "enrollment", label: "When to Enroll" },
   { id: "not-covered", label: "What Part A Doesn't Cover" },
@@ -35,25 +35,25 @@ const coverageItems = [
 ];
 
 const benefitPeriods = [
-  { days: "Days 1–60", cost: "$0 (after $1,736 deductible)", label: "Full Coverage" },
-  { days: "Days 61–90", cost: "$434/day coinsurance", label: "Coinsurance Applies" },
-  { days: "Days 91–150", cost: "$868/day (lifetime reserve days)", label: "Reserve Days" },
-  { days: "Beyond 150 days", cost: "You pay all costs", label: "No Coverage" },
+  { days: "Days 1–60", cost: "$0 (after $1,776 deductible)", label: "Full Coverage" },
+  { days: "Days 61–90", cost: "$444/day coinsurance", label: "Coinsurance Applies" },
+  { days: "After day 90 with reserve days", cost: "$888 per lifetime reserve day used", label: "Up to 60 days over your lifetime" },
+  { days: "After day 90 without reserve days", cost: "All inpatient hospital costs", label: "No remaining Part A days for this stay" },
 ];
 
 const snfBenefits = [
   { days: "Days 1–20", cost: "$0", label: "Full Coverage" },
-  { days: "Days 21–100", cost: "$217/day coinsurance", label: "Coinsurance Applies" },
+  { days: "Days 21–100", cost: "$222/day coinsurance", label: "Coinsurance Applies" },
   { days: "Beyond 100 days", cost: "You pay all costs", label: "No Coverage" },
 ];
 
 const faqs = [
-  { q: "Is Medicare Part A free?", a: "Most people get Part A premium-free if they or their spouse worked and paid Medicare taxes for at least 10 years (40 quarters). If you have fewer than 30 quarters of work history, you pay $565/month in 2026. With 30–39 quarters, you pay $311/month." },
-  { q: "What is a benefit period under Part A?", a: "A benefit period begins the day you're admitted as an inpatient and ends when you've been out of the hospital or SNF for 60 consecutive days. There's no limit to the number of benefit periods you can have, but you pay a new deductible for each one." },
-  { q: "Does Part A cover skilled nursing facility care?", a: "Yes, but only after a qualifying inpatient hospital stay of at least 3 days. Part A covers SNF care for up to 100 days per benefit period — the first 20 days at no cost, then $217/day for days 21–100 in 2026." },
+  { q: "Is Medicare Part A free?", a: "Most people get Part A premium-free if they or their spouse worked and paid Medicare taxes for at least 10 years (40 quarters). If you have fewer than 30 quarters of work history, you pay $597/month in 2027. With 30–39 quarters, you pay $328/month." },
+  { q: "What is a benefit period under Part A?", a: "A benefit period starts with an inpatient admission and ends after 60 consecutive days without inpatient hospital care or skilled care in a skilled nursing facility. Each new benefit period can bring another deductible." },
+  { q: "Does Part A cover skilled nursing facility care?", a: "Generally, you need at least three consecutive inpatient hospital days and must meet Medicare’s skilled care requirements. Waivers can apply. For qualifying stays in 2027, days 1 to 20 cost $0 and days 21 to 100 cost $222 a day per benefit period." },
   { q: "What's the difference between inpatient and observation status?", a: "Inpatient status means you've been formally admitted to the hospital, which counts toward the 3-day qualifying stay for SNF coverage. Observation status means you're under outpatient care, even if you sleep in a hospital bed — and it does not count toward the SNF qualifying stay." },
   { q: "Can I get Part A if I'm under 65?", a: "Yes. You automatically qualify for Part A if you've received Social Security disability benefits for 24 months, or if you have End-Stage Renal Disease (ESRD) or ALS (Lou Gehrig's disease) at any age." },
-  { q: "What are lifetime reserve days?", a: "Lifetime reserve days are 60 additional hospital days beyond the standard 90-day benefit period. You can use them only once in your lifetime. In 2026, you pay $868/day for each reserve day used." },
+  { q: "What are lifetime reserve days?", a: "You have 60 extra inpatient hospital days available over your lifetime. Each reserve day you use after day 90 of a benefit period costs $888 in 2027. Used reserve days do not reset." },
 ];
 
 export default function PageContent() {
@@ -99,9 +99,9 @@ export default function PageContent() {
       <section className="bg-blue-50 border-b border-blue-100 py-6 px-4">
         <div className="container max-w-5xl grid grid-cols-2 md:grid-cols-4 gap-4">
           {[
-            { label: "2026 Deductible", value: "$1,736", sub: "per benefit period" },
+            { label: "2027 Deductible", value: "$1,776", sub: "per benefit period" },
             { label: "Premium-Free If", value: "40 Quarters", sub: "of Medicare taxes paid" },
-            { label: "SNF Coverage", value: "Up to 100 Days", sub: "after 3-day hospital stay" },
+            { label: "SNF Coverage", value: "Up to 100 Days", sub: "per qualifying benefit period" },
             { label: "Hospice Coverage", value: "Unlimited", sub: "with terminal diagnosis" },
           ].map((stat) => (
             <div key={stat.label} className="bg-white rounded-xl p-4 text-center shadow-sm">
@@ -162,8 +162,9 @@ export default function PageContent() {
           </section>
 
           <section id="costs">
-            <h2 className="text-2xl font-bold text-[#1B3A6B] mb-4">2026 Medicare Part A Costs</h2>
-            <h3 className="text-lg font-semibold text-gray-800 mb-3">Hospital Inpatient Costs (per Benefit Period)</h3>
+            <h2 className="text-2xl font-bold text-[#1B3A6B] mb-4">2027 Medicare Part A Costs</h2>
+            <p className="mb-4 text-gray-700">The <a className="underline" href="https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles">2027 Part A deductible</a> is $1,776 per benefit period. You may owe it more than once in a year. The daily amounts below apply to covered stays under Original Medicare.</p>
+<h3 className="text-lg font-semibold text-gray-800 mb-3">Hospital Inpatient Costs (per Benefit Period)</h3>
             <div className="overflow-x-auto mb-8">
               <table className="w-full border-collapse text-sm">
                 <thead><tr className="bg-[#1B3A6B] text-white"><th className="text-left p-3 rounded-tl-lg">Hospital Days</th><th className="text-left p-3">Your Cost</th><th className="text-left p-3 rounded-tr-lg">Coverage Status</th></tr></thead>
@@ -219,7 +220,7 @@ export default function PageContent() {
                 { icon: Clock, title: "Age 65 with Work History", desc: "You or your spouse worked and paid Medicare taxes for at least 10 years (40 quarters). You receive premium-free Part A." },
                 { icon: Heart, title: "Disability (under 65)", desc: "You've received Social Security Disability Insurance (SSDI) benefits for 24 consecutive months. Enrollment is automatic." },
                 { icon: Shield, title: "ESRD or ALS", desc: "You have End-Stage Renal Disease (permanent kidney failure requiring dialysis or transplant) or ALS (Lou Gehrig's disease) at any age." },
-                { icon: DollarSign, title: "Premium Part A (No Work History)", desc: "If you don't meet the work history requirement, you can buy Part A. In 2026: $311/month (30–39 quarters) or $565/month (fewer than 30 quarters)." },
+                { icon: DollarSign, title: "Buying Part A", desc: "If you qualify to buy Part A, the 2027 monthly premium is generally $328 with 30 to 39 qualifying quarters or $597 with fewer than 30." },
               ].map((item, i) => (
                 <li key={i} className="flex items-start gap-4 p-5 bg-gray-50 rounded-xl border border-gray-200">
                   <div className="bg-[#1B3A6B]/10 rounded-lg p-2 shrink-0"><item.icon className="w-5 h-5 text-[#1B3A6B]" aria-hidden="true" /></div>

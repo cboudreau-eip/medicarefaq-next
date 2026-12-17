@@ -3,11 +3,11 @@ import SiteLayout from "@/components/SiteLayout";
 import PageContent from "./PageContent";
 
 export const metadata: Metadata = {
-  title: "Medicare Part a (Hospital Insurance) 2026 | Coverage, Costs & Eligibility",
-  description: "Understand Medicare Part A hospital insurance: what it covers, 2026 deductibles and coinsurance, eligibility requirements, and how to enroll.",
+  title: "Medicare Part A (Hospital Insurance) 2027 | Coverage, Costs & Eligibility",
+  description: "Understand Medicare Part A hospital insurance: what it covers, 2027 deductibles and coinsurance, eligibility requirements, and how to enroll.",
   openGraph: {
-    title: "Medicare Part a (Hospital Insurance) 2026 | Coverage, Costs & Eligibility",
-    description: "Understand Medicare Part A hospital insurance: what it covers, 2026 deductibles and coinsurance, eligibility requirements, and how to enroll.",
+    title: "Medicare Part A (Hospital Insurance) 2027 | Coverage, Costs & Eligibility",
+    description: "Understand Medicare Part A hospital insurance: what it covers, 2027 deductibles and coinsurance, eligibility requirements, and how to enroll.",
     url: "https://www.medicarefaq.com/original-medicare/medicare-parts/medicare-part-a",
     type: "article",
   },
@@ -20,10 +20,10 @@ export default function Page() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    headline: "Medicare Part a (Hospital Insurance) 2026 | Coverage, Costs & Eligibility",
-    description: "Understand Medicare Part A hospital insurance: what it covers, 2026 deductibles and coinsurance, eligibility requirements, and how to enroll.",
+    headline: "Medicare Part A (Hospital Insurance) 2027 | Coverage, Costs & Eligibility",
+    description: "Understand Medicare Part A hospital insurance: what it covers, 2027 deductibles and coinsurance, eligibility requirements, and how to enroll.",
     url: "https://www.medicarefaq.com/original-medicare/medicare-parts/medicare-part-a",
-    dateModified: "2026-01-01",
+    dateModified: "2026-12-17",
     author: { "@type": "Organization", name: "MedicareFAQ" },
     publisher: {
       "@type": "Organization",

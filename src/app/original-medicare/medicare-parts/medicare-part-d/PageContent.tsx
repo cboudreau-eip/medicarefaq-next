@@ -28,7 +28,7 @@ const tableOfContents = [
   { id: "overview", label: "What is Part D?" },
   { id: "drug-tiers", label: "Drug Tiers Explained" },
   { id: "coverage-phases", label: "Coverage Phases" },
-  { id: "costs", label: "Costs in 2026" },
+  { id: "costs", label: "Costs in 2027" },
   { id: "enrollment", label: "When to Enroll" },
   { id: "penalty", label: "Late Enrollment Penalty" },
   { id: "faqs", label: "Frequently Asked Questions" },
@@ -44,16 +44,16 @@ const drugTiers = [
 ];
 
 const coveragePhases = [
-  { phase: "1", name: "Deductible Phase", threshold: "First $615", desc: "You pay 100% of drug costs until you reach the annual deductible. Some plans cover certain generics before you meet the deductible.", color: "bg-slate-100" },
-  { phase: "2", name: "Initial Coverage", threshold: "$615 – $2,000 total drug costs", desc: "You pay copays or coinsurance based on drug tier. The plan pays the rest. This is where most people spend most of the year.", color: "bg-blue-100" },
-  { phase: "3", name: "Coverage Gap (Donut Hole)", threshold: "$2,000 – $2,000 (eliminated in 2025)", desc: "Starting in 2025, the coverage gap has been eliminated. You continue paying no more than 25% for brand-name drugs in this phase thanks to the Inflation Reduction Act.", color: "bg-teal-100" },
-  { phase: "4", name: "Catastrophic Coverage", threshold: "After $2,000 out-of-pocket", desc: "Starting in 2025, there is a $2,000 annual out-of-pocket cap. Once reached, you pay $0 for covered drugs for the rest of the year.", color: "bg-green-100" },
+  { phase: "1", name: "Deductible", threshold: "Up to $700 in 2027", desc: "You pay for drugs subject to the deductible until you meet it. Some plans charge no deductible or waive it for certain tiers.", color: "bg-slate-100" },
+  { phase: "2", name: "Initial Coverage", threshold: "Until qualifying spending reaches $2,400", desc: "You generally pay a copay or coinsurance. Your deductible counts toward the annual limit. The full retail cost of your drugs is not the measure.", color: "bg-blue-100" },
+
+  { phase: "3", name: "Catastrophic Coverage", threshold: "After the $2,400 threshold", desc: "You pay $0 for covered Part D drugs for the remainder of the calendar year. Continue paying any monthly premiums.", color: "bg-green-100" },
 ];
 
 const faqs = [
   {
     q: "What is the Part D donut hole?",
-    a: "The 'donut hole' or coverage gap was a phase where you paid a higher share of drug costs. Thanks to the Inflation Reduction Act, the donut hole has been effectively eliminated starting in 2025. There is now a hard $2,000 annual out-of-pocket cap on Part D spending.",
+    a: "The coverage gap, sometimes called the donut hole, ended in 2025. In 2027 you enter catastrophic coverage once qualifying out-of-pocket spending reaches $2,400. You then pay $0 for covered Part D drugs through December.",
   },
   {
     q: "Can I change my Part D plan?",
@@ -69,7 +69,7 @@ const faqs = [
   },
   {
     q: "How much does Part D cost?",
-    a: "The national average Part D premium is about $46/month in 2026. Premiums vary widely by plan ($0 to $100+). You also pay a deductible (up to $615), copays/coinsurance for each prescription, and your total out-of-pocket is capped at $2,000/year.",
+    a: "CMS projects an average premium of $36 per month for stand-alone Part D plans in 2027. Your premium depends on your plan. The maximum deductible is $700 and the annual limit for covered Part D drugs is $2,400, excluding premiums.",
   },
   {
     q: "What is the Extra Help / Low-Income Subsidy program?",
@@ -134,7 +134,7 @@ export default function PartD() {
             Medicare Part D: Prescription Drug Coverage
           </h1>
           <p className="text-lg text-slate-300 max-w-2xl mb-8">
-            Understand how Medicare drug plans work, what they cost, and how the $2,000 out-of-pocket cap protects you from catastrophic drug expenses.
+            Compare 2027 prescription coverage, pharmacy costs and the $2,400 annual out-of-pocket limit for covered Part D drugs.
           </p>
           <div className="flex flex-wrap gap-4">
             <a href="#coverage-phases" className="inline-flex items-center gap-2 bg-teal-600 hover:bg-teal-500 text-white font-semibold px-6 py-3 rounded-lg transition-colors">
@@ -170,8 +170,8 @@ export default function PartD() {
                   </ul>
                 </nav>
                 <div className="mt-8 p-4 bg-green-50 rounded-xl border border-green-100">
-                  <p className="text-sm font-semibold text-green-900 mb-1">2026 Key Number</p>
-                  <p className="text-2xl font-bold text-green-700">$2,000</p>
+                  <p className="text-sm font-semibold text-green-900 mb-1">2027 Key Number</p>
+                  <p className="text-2xl font-bold text-green-700">$2,400</p>
                   <p className="text-xs text-green-700">Annual out-of-pocket cap on Part D drug costs</p>
                 </div>
                 <div className="mt-4 p-4 bg-blue-50 rounded-xl border border-blue-100">
@@ -211,10 +211,10 @@ export default function PartD() {
                 <p className="text-slate-600 leading-relaxed mb-8">
                   Each Part D plan has its own <strong>formulary</strong> (list of covered drugs), pharmacy network, and cost structure. Plans vary significantly in what drugs they cover and how much you pay — making it important to compare plans based on your specific medications.
                 </p>
-                <aside aria-label="Major change: $2,000 out-of-pocket cap" className="bg-teal-50 border-l-4 border-teal-400 p-5 rounded-r-xl mb-8">
-                  <p className="font-semibold text-teal-900 mb-1">Major Change: $2,000 Out-of-Pocket Cap</p>
+                <aside aria-label="Major change: $2,400 out-of-pocket cap" className="bg-teal-50 border-l-4 border-teal-400 p-5 rounded-r-xl mb-8">
+                  <p className="font-semibold text-teal-900 mb-1">Major Change: $2,400 Out-of-Pocket Cap</p>
                   <p className="text-sm text-teal-800">
-                    Thanks to the <strong>Inflation Reduction Act</strong>, starting in 2025 there is a hard $2,000 annual cap on out-of-pocket spending for Part D drugs. Once you hit $2,000, you pay $0 for the rest of the year. This is a significant improvement — previously, some beneficiaries paid $10,000+ annually for medications.
+                    The <a className="underline" href="https://www.cms.gov/files/document/2027-announcement.pdf#page=95">2027 Part D spending limit</a> includes your deductible and qualifying payments for covered prescriptions. Premiums and noncovered drugs are separate. Once you reach $2,400, you pay $0 for covered Part D drugs for the rest of the year.
                   </p>
                 </aside>
               </section>
@@ -226,7 +226,7 @@ export default function PartD() {
                   Drug Tiers Explained
                 </h2>
                 <p className="text-slate-600 leading-relaxed mb-6">
-                  Part D plans organize drugs into tiers, with lower tiers having lower costs. Your <strong>copay</strong> or <strong>coinsurance</strong> depends on which tier your medication falls into:
+                  Drug plans group prescriptions into tiers. These sample costs illustrate how tiers can differ. Check your own plan’s formulary and pharmacy prices for your exact medication.
                 </p>
                 <ul className="space-y-3 list-none">
                   {drugTiers.map((tier, i) => (
@@ -247,10 +247,10 @@ export default function PartD() {
               {/* Coverage Phases */}
               <section id="coverage-phases" className="mb-16">
                 <h2 className="text-3xl font-bold text-slate-900 mb-6" style={{ fontFamily: "'Merriweather', serif" }}>
-                  The 4 Phases of Part D Coverage
+                  The 3 Phases of Part D Coverage
                 </h2>
                 <p className="text-slate-600 leading-relaxed mb-6">
-                  Part D coverage works in phases. As your total drug spending increases throughout the year, you move through each phase:
+                  The former coverage gap ended in 2025. Follow your progress through these stages on your plan’s Explanation of Benefits.
                 </p>
                 <ol className="space-y-4 list-none">
                   {coveragePhases.map((phase, i) => (
@@ -271,23 +271,24 @@ export default function PartD() {
               {/* Costs */}
               <section id="costs" className="mb-16">
                 <h2 className="text-3xl font-bold text-slate-900 mb-6" style={{ fontFamily: "'Merriweather', serif" }}>
-                  Part D Costs in 2026
+                  Part D Costs in 2027
                 </h2>
+                <p className="mb-4">The <a className="underline" href="https://www.cms.gov/newsroom/press-releases/medicare-advantage-medicare-prescription-drug-programs-expected-remain-stable-2027">projected average premium</a> is a national estimate. Your local price may differ. For 2027, <a className="underline" href="https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles">income-related surcharges</a> generally start above $112,000 for individuals or $224,000 for joint filers, using 2025 income.</p>
                 <div className="overflow-x-auto rounded-xl border border-slate-200 mb-6">
                   <table className="w-full text-sm">
                     <thead className="bg-slate-50">
                       <tr>
                         <th className="text-left py-3 px-4 font-semibold text-slate-700">Cost Component</th>
-                        <th className="text-left py-3 px-4 font-semibold text-slate-700">2026 Amount</th>
+                        <th className="text-left py-3 px-4 font-semibold text-slate-700">2027 Amount</th>
                       </tr>
                     </thead>
                     <tbody className="divide-y divide-slate-100">
                       {[
-                        ["Monthly Premium (national average)", "~$46/month"],
-                        ["Annual Deductible (maximum)", "$615"],
-                        ["Annual Out-of-Pocket Cap", "$2,000"],
-                        ["Part B Premium (standard)", "$202.90/month"],
-                        ["IRMAA Surcharge (income > $106K)", "$13 – $81/month extra"],
+                        ["Stand-alone monthly premium (CMS projection)", "$36 national average"],
+                        ["Annual Deductible (maximum)", "$700"],
+                        ["Annual Out-of-Pocket Cap", "$2,400"],
+                        ["Standard Part B premium (separate from Part D)", "$209.40/month"],
+                        ["Part D income surcharge, if applicable", "$15.40 to $96.40/month extra"],
                       ].map(([item, amount], i) => (
                         <tr key={i} className={i % 2 === 0 ? "bg-white" : "bg-slate-50/50"}>
                           <td className="py-3 px-4 text-slate-700">{item}</td>
@@ -329,19 +330,19 @@ export default function PartD() {
                 <h2 className="text-3xl font-bold text-slate-900 mb-6" style={{ fontFamily: "'Merriweather', serif" }}>
                   Late Enrollment Penalty
                 </h2>
-                <aside aria-label="Warning: Late enrollment penalty is permanent" className="bg-red-50 rounded-xl p-6 border border-red-100">
+                <aside aria-label="Warning: Late enrollment penalty" className="bg-red-50 rounded-xl p-6 border border-red-100">
                   <div className="flex items-start gap-3">
                     <AlertTriangle className="w-6 h-6 text-red-600 mt-0.5 shrink-0" aria-hidden="true" />
                     <div>
-                      <h3 className="font-bold text-red-800 text-lg mb-2">This Penalty is Permanent</h3>
+                      <h3 className="font-bold text-red-800 text-lg mb-2">When a penalty may apply</h3>
                       <p className="text-sm text-red-800 mb-4">
-                        If you go <strong>63 or more continuous days</strong> without <strong>Part D</strong> or <strong>creditable coverage</strong> prescription drug coverage, you'll pay a <strong>late enrollment penalty</strong> when you do enroll. This penalty is added to your monthly <strong>premium</strong> <strong>for as long as you have Part D</strong>.
+                        If you go 63 consecutive days or more without Part D or other creditable drug coverage after your initial enrollment window, you may owe a penalty. It generally lasts while you have Part D. People receiving Extra Help do not pay it.
                       </p>
                       <div className="bg-white rounded-lg p-4 mb-4">
                         <p className="text-sm text-red-900 font-semibold mb-2">How the Penalty Is Calculated:</p>
                         <p className="text-sm text-red-800">
-                          1% of the national base premium ($38.99 in 2026) × number of months without coverage.<br />
-                          <strong>Example:</strong> 24 months without coverage = $0.35 × 24 = <strong>$8.33/month penalty forever</strong>.
+                          Multiply 1% of the <a className="underline" href="https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties">2027 national base beneficiary premium</a> ($41.33) by your number of full uncovered months. Round the result to the nearest dime.<br />
+                          For 24 full months, $41.33 × 0.24 is $9.9192, or <strong>$9.90 a month</strong> in 2027. The amount may change each year.
                         </p>
                       </div>
                       <div className="bg-white rounded-lg p-4">

@@ -26133,15 +26133,15 @@ export const coverageArticles: CoverageArticleData[] = [
   {
   slug: "medicare-part-b-premiums",
   seo: {
-    title: "Medicare Part B Premiums 2026: What You'll Pay & Save",
-    description: "Learn about 2026 Medicare Part B premiums, IRMAA surcharges, and strategies to reduce your monthly costs including Giveback plans and savings programs.",
+    title: "Medicare Part B Premiums 2027: What You'll Pay & Save",
+    description: "See the $209.40 standard Part B premium for 2027, income brackets, annual costs, late penalties and ways to get help paying your premium.",
     canonical: "https://www.medicarefaq.com/faqs/medicare-part-b-premiums/",
     ogImage: "https://images.pexels.com/photos/8439693/pexels-photo-8439693.jpeg?auto=compress&cs=tinysrgb&w=1200",
   },
-  title: "Medicare Part B Premiums 2026: What You'll Pay and How to Save",
-  subtitle: "How much is Medicare Part B? The standard Part B premium for 2026 is $202.90 per month. Higher earners pay more through IRMAA surcharges based on income from two years prior. Here is what Medicare Part B costs in 2026 and how to reduce your monthly premium.",
+  title: "Medicare Part B Premiums 2027: What You'll Pay and How to Save",
+  subtitle: "How much is Medicare Part B? The standard Part B premium for 2027 is $209.40 per month. Higher earners pay more through IRMAA surcharges based on income from two years prior. Here is what Medicare Part B costs in 2027 and how to reduce your monthly premium.",
   category: "Medicare Costs",
-  dateUpdated: "April 2026",
+  dateUpdated: "December 17, 2026",
   lastReviewed: "2026-05-18",
   author: {
     name: "David Haass",
@@ -26157,7 +26157,7 @@ export const coverageArticles: CoverageArticleData[] = [
   },
   readTime: "6 min read",
   quickAnswer: {
-    text: "The standard Medicare Part B premium for 2026 is $202.90 per month. Higher-income beneficiaries pay more through IRMAA surcharges. Some Medicare Advantage plans offer Part B Giveback benefits that can reduce your premium.",
+    text: "The standard Medicare Part B premium for 2027 is $209.40 per month. Higher-income beneficiaries pay more through IRMAA surcharges. Some Medicare Advantage plans offer Part B Giveback benefits that can reduce your premium.",
     badges: [
       {
         plan: "Standard Premium",
@@ -26175,7 +26175,7 @@ export const coverageArticles: CoverageArticleData[] = [
   },
   subNavLinks: [
     {
-      label: "2026 Premiums",
+      label: "2027 Premiums",
       href: "/faqs/medicare-part-b-premiums",
     },
     {
@@ -26193,40 +26193,40 @@ export const coverageArticles: CoverageArticleData[] = [
   ],
   comparisonTable: [
     {
-      planType: "Standard Part B Premium (2026)",
-      coverage: "$202.90/month",
+      planType: "Standard Part B Premium (2027)",
+      coverage: "$209.40/month",
       icon: "shield",
-      notes: "Applies to most beneficiaries with income ≤$109,000 (single) or ≤$218,000 (married)",
+      notes: "Individual income $112,000 or less / Joint income $224,000 or less",
     },
     {
-      planType: "IRMAA (>$109K–$137K)",
-      coverage: "$284.10/month",
+      planType: "IRMAA Tier 1",
+      coverage: "$293.10/month",
       icon: "dollar-sign",
-      notes: "Income >$109,000–$137,000 (single) or >$218,000–$274,000 (married)",
+      notes: "Individual income Over $112,000 to $141,000 / Joint income Over $224,000 to $282,000",
     },
     {
       planType: "IRMAA Tier 2",
-      coverage: "$405.80/month",
+      coverage: "$418.80/month",
       icon: "dollar-sign",
-      notes: "Income >$137,000–$171,000 (single) or >$274,000–$342,000 (married)",
+      notes: "Individual income Over $141,000 to $177,000 / Joint income Over $282,000 to $354,000",
     },
     {
       planType: "IRMAA Tier 3",
-      coverage: "$527.50/month",
+      coverage: "$544.40/month",
       icon: "dollar-sign",
-      notes: "Income >$171,000–$205,000 (single) or >$342,000–$410,000 (married). Based on 2024 tax return.",
+      notes: "Individual income Over $177,000 to $212,000 / Joint income Over $354,000 to $424,000",
     },
     {
       planType: "IRMAA Tier 4",
-      coverage: "$649.20/month",
+      coverage: "$670.00/month",
       icon: "dollar-sign",
-      notes: "Income >$205,000–$500,000 (single) or >$410,000–$750,000 (married). Based on 2024 tax return.",
+      notes: "Individual income Over $212,000 but below $500,000 / Joint income Over $424,000 but below $750,000",
     },
     {
-      planType: "IRMAA Tier 5 (highest)",
-      coverage: "$689.90/month",
+      planType: "IRMAA Tier 5",
+      coverage: "$711.80/month",
       icon: "dollar-sign",
-      notes: "Income above $500,000 (single) or $750,000 (married)",
+      notes: "Individual income $500,000 or more / Joint income $750,000 or more",
     },
   ],
   planBreakdowns: [
@@ -26234,12 +26234,12 @@ export const coverageArticles: CoverageArticleData[] = [
       planName: "Standard Part B Premium",
       icon: "shield",
       iconColor: "#1B2A4A",
-      coverageLabel: "$202.90/month",
+      coverageLabel: "$209.40/month",
       coverageType: "covered",
       paragraphs: [
-      "The standard [Medicare Part B](/original-medicare/medicare-parts/medicare-part-b/) premium for 2026 is $202.90 per month, an increase of $17.90 from the 2025 premium of $185.00. This premium is typically deducted directly from your Social Security check.",
+      "The standard [Medicare Part B](/original-medicare/medicare-parts/medicare-part-b/) premium is $209.40 a month for 2027, up $6.50 from $202.90 in 2026. That is $2,512.80 for 12 months at the standard rate, an increase of $78.",
       "If a payment was missed or you received a past-due notice, see our guide to [missed Medicare Part B premium payments](/faqs/missed-medicare-part-b-premium-payment/) for steps to check your bill, contact Medicare, and address a possible coverage lapse.",
-      "Part B covers outpatient services, doctor visits, preventive care, durable medical equipment, and some home health services. The 2026 annual deductible is $283 (up from $257 in 2025). If you are [new to Medicare](/medicare-enrollment/turning-65/), understanding your Part B cost is one of the first steps in planning your coverage.",
+      "The annual deductible rises from $283 in 2026 to $292 in 2027. After you meet it, you generally pay 20% of the Medicare-approved amount for covered Part B services. Many preventive services are exempt. If you’re [new to Medicare](/medicare-enrollment/turning-65/), budget separately for premiums and medical care.",
     ],
       whatItCovers: [
       "Doctor and outpatient services",
@@ -26254,7 +26254,7 @@ export const coverageArticles: CoverageArticleData[] = [
       "Long-term custodial care",
       "Cosmetic surgery",
     ],
-      costNote: "Most beneficiaries pay the standard $202.90/month. Premium is deducted from Social Security, Railroad Retirement, or Civil Service Retirement benefits.",
+      costNote: "Most beneficiaries pay the standard $209.40/month. Premium is deducted from Social Security, Railroad Retirement, or Civil Service Retirement benefits.",
     },
     {
       planName: "IRMAA Surcharges (Higher Income)",
@@ -26263,8 +26263,8 @@ export const coverageArticles: CoverageArticleData[] = [
       coverageLabel: "Income-Based",
       coverageType: "partial",
       paragraphs: [
-      "If your modified adjusted gross income (MAGI) from two years ago exceeds certain thresholds, you'll pay an Income-Related Monthly Adjustment Amount (IRMAA) on top of the standard premium. Social Security uses your tax return from 2 years prior to determine your bracket.",
-      "You can appeal IRMAA if you've experienced a life-changing event such as retirement, divorce, death of a spouse, or loss of income-producing property. File Form SSA-44 with supporting documentation.",
+      "Social Security generally uses your 2025 modified adjusted gross income to set your 2027 income-related monthly adjustment amount (IRMAA). The [CMS Part B income tables](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles) show what you pay including the surcharge. Special rules apply if you file separately and lived with your spouse.",
+      "If a qualifying life event such as retirement reduced your income, you can request a new determination from Social Security with Form SSA-44 and supporting documents.",
     ],
       whatItCovers: [
       "Same Part B benefits as standard premium",
@@ -26289,8 +26289,8 @@ export const coverageArticles: CoverageArticleData[] = [
       coverageLabel: "Reduces Premium",
       coverageType: "covered",
       paragraphs: [
-      "Some [Medicare Advantage plans](/blog/how-the-medicare-part-b-giveback-can-lower-your-monthly-costs) offer a Part B premium reduction (Giveback) benefit. These plans use a portion of their CMS rebate to reduce your monthly Part B premium by up to $202.90 per month.",
-      "Giveback amounts vary by plan and location, typically ranging from $50 to $175 per month. The reduction appears as a higher Social Security check since less is deducted for Part B.",
+      "Some [Medicare Advantage plans](/blog/how-the-medicare-part-b-giveback-can-lower-your-monthly-costs) offer a Part B premium reduction (Giveback) benefit. Check the plan’s Summary of Benefits for the amount available in your area.",
+      "Amounts depend on the plan and your location. If Social Security deducts your premiums, a reduction may increase your net benefit. Compare drug costs, provider access and medical copays before switching.",
     ],
       whatItCovers: [
       "Reduces your monthly Part B premium",
@@ -26307,80 +26307,80 @@ export const coverageArticles: CoverageArticleData[] = [
     },
   ],
   costTable: {
-    title: "2026 Part B Premium & IRMAA Brackets",
+    title: "2027 Part B Premium & IRMAA Brackets",
     headers: [
     "Income (Single)",
-    "Income (Married)",
+    "Income (Joint)",
     "Monthly Premium",
     "Annual Cost",
   ],
     rows: [
       {
-        "Income (Single)": "≤$109,000",
-        "Income (Married)": "≤$218,000",
-        "Monthly Premium": "$202.90",
-        "Annual Cost": "$2,434.80",
+        "Income (Single)": "$112,000 or less",
+        "Income (Joint)": "$224,000 or less",
+        "Monthly Premium": "$209.40",
+        "Annual Cost": "$2,512.80",
       },
       {
-        "Income (Single)": ">$109,000–$137,000",
-        "Income (Married)": ">$218,000–$274,000",
-        "Monthly Premium": "$284.10",
-        "Annual Cost": "$3,409.20",
+        "Income (Single)": "Over $112,000 to $141,000",
+        "Income (Joint)": "Over $224,000 to $282,000",
+        "Monthly Premium": "$293.10",
+        "Annual Cost": "$3,517.20",
       },
       {
-        "Income (Single)": ">$137,000–$171,000",
-        "Income (Married)": ">$274,000–$342,000",
-        "Monthly Premium": "$405.80",
-        "Annual Cost": "$4,869.60",
+        "Income (Single)": "Over $141,000 to $177,000",
+        "Income (Joint)": "Over $282,000 to $354,000",
+        "Monthly Premium": "$418.80",
+        "Annual Cost": "$5,025.60",
       },
       {
-        "Income (Single)": ">$171,000–$205,000",
-        "Income (Married)": ">$342,000–$410,000",
-        "Monthly Premium": "$527.50",
-        "Annual Cost": "$6,330.00",
+        "Income (Single)": "Over $177,000 to $212,000",
+        "Income (Joint)": "Over $354,000 to $424,000",
+        "Monthly Premium": "$544.40",
+        "Annual Cost": "$6,532.80",
       },
       {
-        "Income (Single)": ">$205,000–$500,000",
-        "Income (Married)": ">$410,000–$750,000",
-        "Monthly Premium": "$649.20",
-        "Annual Cost": "$7,790.40",
+        "Income (Single)": "Over $212,000 but below $500,000",
+        "Income (Joint)": "Over $424,000 but below $750,000",
+        "Monthly Premium": "$670.00",
+        "Annual Cost": "$8,040.00",
       },
       {
-        "Income (Single)": ">$500,000",
-        "Income (Married)": ">$750,000",
-        "Monthly Premium": "$689.90",
-        "Annual Cost": "$8,278.80",
+        "Income (Single)": "$500,000 or more",
+        "Income (Joint)": "$750,000 or more",
+        "Monthly Premium": "$711.80",
+        "Annual Cost": "$8,541.60",
       },
     ],
-    footnote: "IRMAA is based on your MAGI from 2 years prior (2024 tax return for 2026 premiums). Brackets are adjusted annually.",
+    footnote: "Monthly premiums include IRMAA. Annual totals assume the same premium for 12 months for one person. Joint thresholds refer to household income. Social Security generally uses 2025 income for 2027 premiums.",
   },
   exceptionsSection: {
     title: "Important: Late Enrollment Penalty",
     items: [
       {
         title: "Part B Late Enrollment Penalty (LEP)",
-        text: "If you do not sign up for Part B when first eligible and do not have creditable employer coverage, you will pay a 10% penalty for each full 12-month period you could have had Part B but did not. This penalty is added to your premium permanently. You can only enroll late during the [General Enrollment Period](/faqs/medicare-general-enrollment-period/) (January 1 through March 31 each year).",
-        highlight: "Example: If you delayed Part B for 3 years without creditable coverage, your premium increases by 30% for life - that's an extra $60.87/month in 2026.",
+        text: "If you miss your initial sign-up period and no exception applies, your premium generally increases by 10% of the standard amount for each full 12 months of delay. The penalty usually lasts while you have Part B.",
+        highlight: "A 24-month delay without an exception raises the 2027 standard premium by 20%. Medicare rounds $251.28 to $251.30 a month, an extra $41.90.",
       },
     ],
   },
   legislativeUpdate: {
-    title: "2026 Part B Premium Changes",
+    title: "2027 Part B Premium Changes",
     items: [
       {
-        title: "2026 Standard Premium Increase",
+        title: "2027 Standard Premium Increase",
         status: "Passed",
-        description: "CMS announced the 2026 Part B premium of $202.90/month, a $17.90 increase from 2025. The increase reflects rising healthcare costs and expanded coverage for obesity medications.",
+        description: "The standard premium rises $6.50 a month to $209.40 in 2027.",
       },
       {
         title: "Part B Deductible Increase",
         status: "Passed",
-        description: "The annual Part B deductible increased to $283 in 2026, up $26 from $257 in 2025.",
+        description: "The annual Part B deductible rises $9 to $292 in 2027.",
       },
       {
-        title: "Medicare Savings Programs Expansion",
-        status: "Pending",
-        description: "Proposed legislation would expand Medicare Savings Programs (MSP) income thresholds, allowing more beneficiaries to qualify for help paying Part B premiums.",
+        title: "Higher IRMAA thresholds",
+        status: "Passed",
+        description: "For 2027, surcharges generally begin above $112,000 for individuals or $224,000 for couples filing jointly.",
       },
     ],
   },
@@ -26394,10 +26394,10 @@ export const coverageArticles: CoverageArticleData[] = [
     items: [
     "Check if you qualify for a Medicare Savings Program (QMB, SLMB, or QI) - these programs pay your Part B premium partially or fully",
     "Consider a Medicare Advantage plan with Part B Giveback benefit to reduce your monthly premium",
-    "If you have IRMAA, file Form SSA-44 to appeal if you've had a life-changing event",
+    "Ask Social Security about Form SSA-44 if a qualifying life event reduced your income",
     "Manage your MAGI strategically - Roth conversions and capital gains timing affect your IRMAA bracket 2 years later",
-    "Enroll on time to avoid the permanent 10% per year late enrollment penalty",
-    "Review your income annually - if it drops, request a new IRMAA determination",
+    "Check enrollment deadlines and exceptions before delaying Part B",
+    "Check the tax year and income on your Social Security determination notice",
   ],
     type: "tip",
   },
@@ -26409,11 +26409,11 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     {
       question: "Can I Delay Part B if I Have Employer Coverage?",
-      answer: "Yes. If you or your spouse has employer coverage through a company with 20+ employees, you can delay Part B without penalty. You'll get a Special Enrollment Period (SEP) when that coverage ends.",
+      answer: "You may qualify for a Special Enrollment Period if you have group coverage through your current employment or your spouse’s. Check with Social Security before delaying. COBRA and retiree coverage generally do not extend that window.",
     },
     {
       question: "What is the Part B Giveback Benefit?",
-      answer: "Some Medicare Advantage plans reduce your Part B premium by giving back a portion of their CMS rebate. This appears as a higher Social Security check. Giveback amounts range from $50 to $202.90/month depending on the plan.",
+      answer: "Some Medicare Advantage plans reduce the Part B premium you pay. The amount depends on the plan and location. Check the plan’s Summary of Benefits for the exact reduction and any additional plan premium.",
     },
     {
       question: "How do I know if I'll pay IRMAA?",
@@ -26421,29 +26421,29 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     {
       question: "Does Everyone Pay the Same Part B Premium?",
-      answer: "No. While most beneficiaries pay the standard $202.90/month in 2026, higher-income individuals pay more through IRMAA surcharges, and some may pay less through Giveback plans or Medicare Savings Programs.",
+      answer: "No. While most beneficiaries pay the standard $209.40/month in 2027, higher-income individuals pay more through IRMAA surcharges, and some may pay less through Giveback plans or Medicare Savings Programs.",
     },
   ],
   quickReference: [
     {
       icon: "dollar",
-      text: "<strong>2026 Standard Premium:</strong> $202.90/month ($17.90 increase from 2025)",
+      text: "<strong>2027 standard premium</strong> $209.40 per month, up $6.50 from 2026",
     },
     {
       icon: "alert",
-      text: "<strong>IRMAA:</strong> Higher-income beneficiaries pay $284.10–$689.90/month based on income",
+      text: "<strong>With IRMAA</strong> $293.10 to $711.80 per month, including the surcharge",
     },
     {
       icon: "check",
-      text: "<strong>Giveback Plans:</strong> Some MA plans reduce your Part B premium by up to $202.90/month",
+      text: "<strong>Giveback plans</strong> Some Medicare Advantage plans lower your Part B premium.",
     },
     {
       icon: "info",
-      text: "<strong>Deductible:</strong> $283 annual Part B deductible in 2026",
+      text: "<strong>Deductible:</strong> $292 annual Part B deductible in 2027",
     },
     {
       icon: "alert",
-      text: "<strong>Late Penalty:</strong> 10% per year permanently if you don't enroll on time",
+      text: "<strong>Late penalty</strong> Generally 10% per full year of delay without an exception.",
     },
   ],
   relatedTopics: [
