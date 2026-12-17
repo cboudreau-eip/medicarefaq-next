@@ -4550,7 +4550,9 @@ export const coverageArticles: CoverageArticleData[] = [
         coverageLabel: "Covered",
         coverageType: "covered",
         paragraphs: [
-          "Every beneficiary gets an enrollment window called your [Initial Enrollment Period](/faqs/medicare-initial-enrollment-period). At this time, you can enroll in Medicare without any health questions. Once you enroll in Part B, you’ll have another enrollment window that allows you to enroll in a supplemental plan without pre-existing conditions impacting your chances of being accepted into the plan."],
+          "You can enroll during your [Initial Enrollment Period](/faqs/medicare-initial-enrollment-period/) without a health screening. A diagnosis before enrollment does not increase your Medicare premium.",
+          "For 2027, the standard Part B premium is $209.40 a month. After the $292 annual Part B deductible, you generally pay 20% of the Medicare-approved amount for outpatient care. The Part A inpatient deductible is $1,776 per benefit period.",
+          "If you add Part D, check whether your plan covers each prescription. In 2027, qualifying payments toward the deductible of up to $700 count toward the $2,400 annual out-of-pocket limit for covered drugs. Premiums and noncovered medicines are separate."],
       },
       {
         planName: "Medicare Advantage (Part C)",
