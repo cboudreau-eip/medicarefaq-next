@@ -22,7 +22,7 @@ export default function Page() {
     headline: "Original Medicare | What is Original Medicare?",
     description: "Original Medicare is the traditional fee-for-service health insurance program offered by the federal government. Learn about Parts A and B, what they cover, and how they work.",
     url: "https://www.medicarefaq.com/original-medicare/",
-    dateModified: "2026-01-01",
+    dateModified: "2026-12-17",
     author: { "@type": "Organization", name: "MedicareFAQ" },
     publisher: {
       "@type": "Organization",

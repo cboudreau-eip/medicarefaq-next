@@ -1246,15 +1246,15 @@ export const simpleFAQBatch4: SimpleFAQArticleData[] = [
   {
     slug: 'what-is-medicare',
     seo: {
-      title: 'What Is Medicare? A Complete Guide for 2026',
-      description: 'Medicare is the federal health insurance program for people 65 and older and certain younger people with disabilities. Learn what Medicare covers, what it costs in 2026, and how to enroll.',
+      title: 'What Is Medicare? A Complete Guide for 2027',
+      description: 'Medicare is the federal health insurance program for people 65 and older and certain younger people with disabilities. Learn what Medicare covers, what it costs in 2027, and how to enroll.',
       canonical: 'https://www.medicarefaq.com/faqs/what-is-medicare/',
       ogImage: '/images/medicarefaq-cover.jpg',
     },
     title: 'What Is Medicare?',
     summary: 'Medicare is the federal health insurance program for people 65 and older, as well as younger people with certain disabilities or conditions. It is divided into four parts that cover hospital care, medical services, prescription drugs, and private plan alternatives. Understanding how each part works is the foundation for making smart coverage decisions.',
     category: 'Medicare FAQ',
-    dateUpdated: 'May 2025',
+    dateUpdated: 'December 17, 2026',
     author: 'David Haass',
     reviewer: 'Ashlee Zareczny',
     readTime: '9 min read',
@@ -1267,8 +1267,8 @@ export const simpleFAQBatch4: SimpleFAQArticleData[] = [
       {
         type: 'callout',
         calloutType: 'info',
-        calloutTitle: '2026 Medicare at a Glance',
-        calloutText: 'Part B premium: $202.90/month | Part A deductible: $1,736 per benefit period | Part B deductible: $283 | Part D OOP cap: $2,100 | Medicare Advantage OOP max: $9,250 in-network',
+        calloutTitle: '2027 Medicare at a Glance',
+        calloutText: 'Standard Part B premium $209.40/month | Part A deductible $1,776 per benefit period | Part B deductible $292/year | Covered Part D drugs $2,400 out-of-pocket limit | Medicare Advantage in-network ceiling $9,850 for covered Part A and B care',
       },
       {
         type: 'heading',
@@ -1304,12 +1304,12 @@ export const simpleFAQBatch4: SimpleFAQArticleData[] = [
       {
         type: 'table',
         title: 'The Four Parts of Medicare',
-        headers: ['Part', 'Common Name', 'What It Covers', '2026 Key Cost'],
+        headers: ['Part', 'Common Name', 'What It Covers', '2027 Key Cost'],
         rows: [
-          ['Part A', 'Hospital Insurance', 'Inpatient hospital stays, skilled nursing facility care (days 1-100), hospice, and some home health care', 'Free for most; $1,736 deductible per benefit period; $0 premium if 40+ work quarters'],
-          ['Part B', 'Medical Insurance', 'Doctor visits, outpatient services, preventive care, lab tests, durable medical equipment, and most Part B drugs', '$185/month standard premium; $257 annual deductible; 20% coinsurance after deductible'],
-          ['Part C', 'Medicare Advantage', 'Bundles Part A and Part B (and usually Part D) into a single private plan; often includes extra benefits', 'Varies by plan; often $0 premium; OOP max $9,350 in-network (2026 federal limit)'],
-          ['Part D', 'Prescription Drug Coverage', 'Outpatient prescription drugs; available as a standalone plan or bundled with Medicare Advantage', 'Avg $34.50/month; $615 max deductible; $2,000 OOP cap in 2026'],
+          ['Part A', 'Hospital Insurance', 'Inpatient hospital stays, skilled nursing facility care (days 1-100), hospice, and some home health care', 'Premium-free for most people. $1,776 deductible per benefit period'],
+          ['Part B', 'Medical Insurance', 'Doctor visits, outpatient services, preventive care, lab tests, durable medical equipment, and most Part B drugs', '$209.40/month standard premium; $292 annual deductible; 20% coinsurance after deductible'],
+          ['Part C', 'Medicare Advantage', 'Bundles Part A and Part B (and usually Part D) into a single private plan; often includes extra benefits', 'Plan premium varies. In-network limit up to $9,850 for covered Part A and B services'],
+          ['Part D', 'Prescription Drug Coverage', 'Outpatient prescription drugs; available as a standalone plan or bundled with Medicare Advantage', 'CMS projects $36/month on average for stand-alone plans. Up to $700 deductible and a $2,400 limit for covered drugs'],
         ],
       },
       {
@@ -1320,14 +1320,14 @@ export const simpleFAQBatch4: SimpleFAQArticleData[] = [
       },
       {
         type: 'paragraph',
-        content: 'Part A covers inpatient care in hospitals, critical access hospitals, and skilled nursing facilities (SNFs). It also covers hospice care and some home health services. Most people do not pay a premium for Part A because they or their spouse paid Medicare taxes for at least 40 quarters (10 years) while working. In 2026, the Part A deductible is $1,736 per benefit period, which is not an annual deductible but resets each time you begin a new benefit period after being out of the hospital for 60 consecutive days.',
+        content: 'Part A covers inpatient care in hospitals, critical access hospitals, and skilled nursing facilities (SNFs). It also covers hospice care and some home health services. Most people do not pay a premium for Part A because they or their spouse paid Medicare taxes for at least 40 quarters (10 years) while working. In 2027, the Part A deductible is $1,776 per benefit period, which is not an annual deductible but resets each time you begin a new benefit period after 60 consecutive days without inpatient hospital care or skilled care in a skilled nursing facility.',
       },
       {
         type: 'list',
         ordered: false,
         items: [
-          'Inpatient hospital care: Days 1-60 covered after the $1,736 deductible; days 61-90 require a $436/day coinsurance; days 91+ draw from 60 lifetime reserve days at $872/day',
-          'Skilled nursing facility: Days 1-20 fully covered after a qualifying hospital stay; days 21-100 require $214.50/day coinsurance; day 101 and beyond not covered',
+          'Inpatient hospital care: Days 1-60 covered after the $1,776 deductible; days 61-90 require a $444/day coinsurance; days 91+ draw from 60 lifetime reserve days at $888/day',
+          'Skilled nursing facility: Days 1-20 fully covered after a qualifying hospital stay; days 21-100 require $222/day coinsurance; day 101 and beyond not covered',
           'Hospice care: Covered for terminally ill patients with a life expectancy of 6 months or less; small copays may apply for drugs and respite care',
           'Home health care: Covered when medically necessary and ordered by a physician; must be homebound and need skilled nursing or therapy',
         ],
@@ -1340,7 +1340,7 @@ export const simpleFAQBatch4: SimpleFAQArticleData[] = [
       },
       {
         type: 'paragraph',
-        content: 'Part B covers two broad categories: medically necessary services (doctor visits, outpatient procedures, lab tests, ambulance services, durable medical equipment) and preventive services (annual wellness visits, screenings, vaccines). In 2026, the standard Part B premium is $185 per month, though higher-income beneficiaries pay more through the Income-Related Monthly Adjustment Amount (IRMAA). After the $257 annual deductible, Medicare pays 80% of approved costs and you pay the remaining 20% with no annual out-of-pocket cap under Original Medicare alone.',
+        content: 'Part B covers two broad categories: medically necessary services (doctor visits, outpatient procedures, lab tests, ambulance services, durable medical equipment) and preventive services (annual wellness visits, screenings, vaccines). In 2027, the standard Part B premium is $209.40 per month, though higher-income beneficiaries pay more through the Income-Related Monthly Adjustment Amount (IRMAA). After the $292 annual deductible, Medicare generally pays 80% of the approved amount for most services and you pay the remaining 20% with no annual out-of-pocket cap under Original Medicare alone.',
       },
       {
         type: 'callout',
@@ -1360,7 +1360,7 @@ export const simpleFAQBatch4: SimpleFAQArticleData[] = [
       },
       {
         type: 'paragraph',
-        content: 'All Medicare Advantage plans must have an annual out-of-pocket maximum. In 2026, the federal limit is $9,350 for in-network services. Once you reach that cap, the plan pays 100% of covered costs for the rest of the year. You still pay your Part B premium even when enrolled in Medicare Advantage. For a detailed comparison, see our guide to [Medicare Advantage vs. Medicare Supplement](/faqs/medicare-advantage-vs-medicare-supplement).',
+        content: 'In 2027, Medicare Advantage plans can set an in-network out-of-pocket limit up to $9,850 for covered Part A and Part B services. Your plan may set a lower limit. After you reach it, the plan pays all covered in-network Part A and B costs for the rest of the year. Premiums and Part D drug costs are separate. For a detailed comparison, see our guide to [Medicare Advantage vs. Medicare Supplement](/faqs/medicare-advantage-vs-medicare-supplement).',
       },
       {
         type: 'heading',
@@ -1370,7 +1370,7 @@ export const simpleFAQBatch4: SimpleFAQArticleData[] = [
       },
       {
         type: 'paragraph',
-        content: 'Part D covers outpatient prescription drugs. It is available as a standalone Prescription Drug Plan (PDP) for people with Original Medicare, or bundled into a Medicare Advantage Prescription Drug (MAPD) plan. In 2026, the most significant change to Part D is the implementation of the $2,000 annual out-of-pocket cap, a result of the Inflation Reduction Act of 2022. Once your total drug costs reach $2,000, you pay nothing for covered drugs for the rest of the year. The coverage gap (donut hole) that previously existed has been eliminated.',
+        content: 'Part D covers outpatient prescription drugs. It is available as a standalone Prescription Drug Plan (PDP) for people with Original Medicare, or bundled into a Medicare Advantage Prescription Drug (MAPD) plan. In 2027, the maximum deductible is $700. Once qualifying out-of-pocket costs reach $2,400, you pay $0 for covered Part D drugs for the rest of the year. Eligible deductible payments count toward the limit. Premiums and noncovered prescriptions do not.',
       },
       {
         type: 'heading',
@@ -1380,7 +1380,7 @@ export const simpleFAQBatch4: SimpleFAQArticleData[] = [
       },
       {
         type: 'paragraph',
-        content: 'Medigap is not technically a part of Medicare, but it is an important component of many beneficiaries\' coverage strategy. Medigap plans are sold by private insurers and are designed to fill the cost-sharing gaps in Original Medicare, such as the Part A deductible, Part B coinsurance, and hospital costs beyond Medicare\'s limits. In 2026, the most popular Medigap plans are Plan G (which covers nearly all gaps after the Part B deductible) and Plan N (which has lower premiums but includes small copays). For more information, see our guide to [choosing a Medigap policy](/faqs/choosing-a-medigap-policy).',
+        content: 'Medigap is not technically a part of Medicare, but it is an important component of many beneficiaries\' coverage strategy. Medigap plans are sold by private insurers and are designed to fill the cost-sharing gaps in Original Medicare, such as the Part A deductible, Part B coinsurance, and hospital costs beyond Medicare\'s limits. Two options are Plan G and Plan N. Neither covers the Part B deductible. Plan N can also require copays for certain office and emergency room visits. For more information, see our guide to [choosing a Medigap policy](/faqs/choosing-a-medigap-policy).',
       },
       {
         type: 'heading',
@@ -1432,10 +1432,10 @@ export const simpleFAQBatch4: SimpleFAQArticleData[] = [
         headers: ['Factor', 'Original Medicare + Medigap', 'Medicare Advantage'],
         rows: [
           ['Provider access', 'Any provider that accepts Medicare nationwide', 'Usually limited to plan network'],
-          ['Out-of-pocket maximum', 'No cap (Medigap Plan G adds one effectively)', 'Required; $9,350 max in-network (2026)'],
+          ['Out-of-pocket maximum', 'No annual limit under Original Medicare alone', 'Up to $9,850 in network for covered Part A and B care in 2027'],
           ['Drug coverage', 'Requires separate Part D plan', 'Usually included'],
           ['Extra benefits', 'None (dental, vision, hearing require separate plans)', 'Often includes dental, vision, hearing, fitness'],
-          ['Monthly cost', 'Part B + Medigap + Part D (typically $250-$400+/month total)', 'Part B + plan premium (often $0-$50/month)'],
+          ['Monthly cost', 'Part B plus any Part A, Medigap and Part D premiums', 'Part B plus any Part A and Medicare Advantage premiums'],
           ['Referrals', 'Not required', 'Often required for specialists'],
           ['Best for', 'Frequent travelers, chronic conditions, predictable costs', 'Lower premiums, extra benefits, local network is acceptable'],
         ],
@@ -1451,7 +1451,7 @@ export const simpleFAQBatch4: SimpleFAQArticleData[] = [
         faqs: [
           {
             question: 'Is Medicare free?',
-            answer: 'Part A is free for most people who worked 40+ quarters. Part B has a $185/month standard premium in 2026. Part D and Medigap premiums vary. Medicare Advantage plans often have $0 premiums but you still pay the Part B premium.',
+            answer: 'Part A is premium-free for most people who worked 40+ quarters. Part B has a $209.40/month standard premium in 2027. Part D and Medigap premiums vary. Medicare Advantage plans often have $0 premiums but you still pay the Part B premium.',
           },
           {
             question: 'What is the difference between Medicare and Medicaid?',

@@ -34,7 +34,7 @@ const tableOfContents = [
   { id: "overview", label: "What is Original Medicare?" },
   { id: "part-a", label: "Part a: Hospital Insurance" },
   { id: "part-b", label: "Part B: Medical Insurance" },
-  { id: "costs", label: "2026 Costs at a Glance" },
+  { id: "costs", label: "2027 Costs at a Glance" },
   { id: "what-it-doesnt-cover", label: "What It Doesn't Cover" },
   { id: "supplementing", label: "Supplementing Original Medicare" },
   { id: "faqs", label: "Frequently Asked Questions" },
@@ -128,7 +128,7 @@ export default function OriginalMedicare() {  const [activeSection, setActiveSec
           </p>
           <div className="flex flex-wrap gap-4">
             <a href="#costs" className="inline-flex items-center gap-2 bg-teal-600 hover:bg-teal-500 text-white font-semibold px-6 py-3 rounded-lg transition-colors">
-              View 2026 Costs <ArrowRight className="w-4 h-4" aria-hidden="true" />
+              View 2027 Costs <ArrowRight className="w-4 h-4" aria-hidden="true" />
             </a>
             <a href="tel:+18883358996"  data-invoca-phone-number="18883358996"
               onClick={() => trackPhoneClick({ phone_number: "(888) 335-8996", page_section: "original_medicare" })} className="invoca-phone inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 text-white font-semibold px-6 py-3 rounded-lg transition-colors border border-white/20">
@@ -199,7 +199,7 @@ export default function OriginalMedicare() {  const [activeSection, setActiveSec
                   </div>
                   <div className="bg-slate-50 rounded-xl p-5 border border-slate-100">
                     <div className="text-3xl font-bold text-blue-600 mb-1">Since 1966</div>
-                    <p className="text-sm text-slate-600">Serving Americans for nearly 60 years</p>
+                    <p className="text-sm text-slate-600">Serving Americans for more than 60 years</p>
                   </div>
                 </div>
                 <aside aria-label="Important notice: No out-of-pocket maximum" className="bg-amber-50 border-l-4 border-amber-400 p-5 rounded-r-xl">
@@ -270,25 +270,25 @@ export default function OriginalMedicare() {  const [activeSection, setActiveSec
                     </ul>
                   </div>
                 </div>
-                <h3 className="text-xl font-bold text-slate-900 mb-4">Part A Costs in 2026</h3>
+                <h3 className="text-xl font-bold text-slate-900 mb-4">Part A Costs in 2027</h3>
                 <div className="overflow-x-auto rounded-xl border border-slate-200">
                   <table className="w-full text-sm">
                     <thead className="bg-slate-50">
                       <tr>
                         <th className="text-left py-3 px-4 font-semibold text-slate-700">Cost Item</th>
-                        <th className="text-left py-3 px-4 font-semibold text-slate-700">2026 Amount</th>
+                        <th className="text-left py-3 px-4 font-semibold text-slate-700">2027 Amount</th>
                         <th className="text-left py-3 px-4 font-semibold text-slate-700">Notes</th>
                       </tr>
                     </thead>
                     <tbody className="divide-y divide-slate-100">
                       {[
                         ["Premium", "$0 for most people", "Free if you/spouse paid Medicare taxes 10+ years"],
-                        ["Premium (no work history)", "$565/month", "If you don't qualify for premium-free Part A"],
-                        ["Hospital Deductible", "$1,736", "Per benefit period (not per calendar year)"],
+                        ["Premium if you buy Part A", "$328 or $597/month", "Reduced or full premium based on qualifying work history"],
+                        ["Hospital Deductible", "$1,776", "Per benefit period (not per calendar year)"],
                         ["Days 1–60 Coinsurance", "$0/day", "After meeting the deductible"],
-                        ["Days 61–90 Coinsurance", "$434/day", "For each day of inpatient hospital stay"],
-                        ["Lifetime Reserve Days (91+)", "$868/day", "60 lifetime reserve days total"],
-                        ["Skilled Nursing (Days 21–100)", "$217/day", "After first 20 days covered in full"],
+                        ["Days 61–90 Coinsurance", "$444/day", "For each day of inpatient hospital stay"],
+                        ["Lifetime Reserve Days (91+)", "$888/day", "60 lifetime reserve days total"],
+                        ["Skilled Nursing (Days 21–100)", "$222/day", "After first 20 days covered in full"],
                       ].map(([item, amount, note], i) => (
                         <tr key={i} className={i % 2 === 0 ? "bg-white" : "bg-slate-50/50"}>
                           <td className="py-3 px-4 text-slate-700 font-medium">{item}</td>
@@ -359,20 +359,20 @@ export default function OriginalMedicare() {  const [activeSection, setActiveSec
                     </ul>
                   </div>
                 </div>
-                <h3 className="text-xl font-bold text-slate-900 mb-4">Part B Costs in 2026</h3>
+                <h3 className="text-xl font-bold text-slate-900 mb-4">Part B Costs in 2027</h3>
                 <div className="overflow-x-auto rounded-xl border border-slate-200">
                   <table className="w-full text-sm">
                     <thead className="bg-slate-50">
                       <tr>
                         <th className="text-left py-3 px-4 font-semibold text-slate-700">Cost Item</th>
-                        <th className="text-left py-3 px-4 font-semibold text-slate-700">2026 Amount</th>
+                        <th className="text-left py-3 px-4 font-semibold text-slate-700">2027 Amount</th>
                         <th className="text-left py-3 px-4 font-semibold text-slate-700">Notes</th>
                       </tr>
                     </thead>
                     <tbody className="divide-y divide-slate-100">
                       {[
-                        ["Standard Monthly Premium", "$202.90/month", "Most beneficiaries pay this amount"],
-                        ["Annual Deductible", "$283", "Must be met before Medicare pays"],
+                        ["Standard Monthly Premium", "$209.40/month", "Most beneficiaries pay this amount"],
+                        ["Annual Deductible", "$292", "Applies to most covered services"],
                         ["Coinsurance", "20%", "You pay 20% of Medicare-approved amount — no cap"],
                         ["Outpatient Surgery", "20%", "After deductible, in Medicare-approved facilities"],
                         ["Doctor Visits", "20%", "After deductible for office and specialist visits"],
@@ -399,14 +399,14 @@ export default function OriginalMedicare() {  const [activeSection, setActiveSec
               {/* Costs at a Glance */}
               <section id="costs" className="mb-16">
                 <h2 className="text-3xl font-bold text-slate-900 mb-6" style={{ fontFamily: "'Merriweather', serif" }}>
-                  2026 Costs at a Glance
+                  2027 Costs at a Glance
                 </h2>
                 <dl className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
                   {[
                     { label: "Part A Premium", value: "$0", sub: "for most people" },
-                    { label: "Part B Premium", value: "$202.90/mo", sub: "standard amount" },
-                    { label: "Hospital Deductible", value: "$1,736", sub: "per benefit period" },
-                    { label: "Part B Deductible", value: "$283/yr", sub: "annual deductible" },
+                    { label: "Part B Premium", value: "$209.40/mo", sub: "standard amount" },
+                    { label: "Hospital Deductible", value: "$1,776", sub: "per benefit period" },
+                    { label: "Part B Deductible", value: "$292/yr", sub: "annual deductible" },
                   ].map((stat, i) => (
                     <div key={i} className="bg-gradient-to-br from-slate-50 to-white rounded-xl p-5 border border-slate-200">
                       <dt className="text-xs text-slate-500 uppercase tracking-wider mb-1">{stat.label}</dt>
@@ -577,7 +577,7 @@ export default function OriginalMedicare() {  const [activeSection, setActiveSec
                   <li>
                     <Link href="/new-to-medicare/costs/" className="group p-5 bg-slate-50 rounded-xl border border-slate-100 hover:border-blue-200 hover:bg-blue-50/50 transition-colors flex flex-col">
                       <DollarSign className="w-5 h-5 text-blue-600 mb-2" aria-hidden="true" />
-                      <h3 className="font-semibold text-slate-900 group-hover:text-blue-700 text-sm mb-1">Medicare Costs 2026</h3>
+                      <h3 className="font-semibold text-slate-900 group-hover:text-blue-700 text-sm mb-1">Medicare Costs 2027</h3>
                       <p className="text-xs text-slate-500">Complete cost breakdown</p>
                     </Link>
                   </li>

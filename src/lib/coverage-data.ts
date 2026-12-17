@@ -28841,15 +28841,15 @@ export const coverageArticles: CoverageArticleData[] = [
   {
   slug: "irmaa",
   seo: {
-    title: "IRMAA: What is IRMAA in Medicare? 2026 Brackets & How to Appeal | MedicareFAQ",
-    description: "Find out what IRMAA is, see the 2026 income brackets for Part B and Part D, and learn how to appeal or reduce your surcharge if your income has dropped.",
+    title: "IRMAA: What is IRMAA in Medicare? 2027 Brackets & How to Appeal | MedicareFAQ",
+    description: "Find out what IRMAA is, see the 2027 income brackets for Part B and Part D, and learn how to appeal or reduce your surcharge if your income has dropped.",
     canonical: "https://www.medicarefaq.com/faqs/irmaa/",
     ogImage: "/images/medicarefaq-cover.jpg",
   },
   title: "IRMAA: What is IRMAA in Medicare?",
-  subtitle: "IRMAA (Income-Related Monthly Adjustment Amount) is a surcharge added to your Medicare Part B and Part D premiums if your income exceeds certain thresholds. In 2026, it kicks in at $109,000 for single filers.",
+  subtitle: "IRMAA is an income-based surcharge for Medicare Part B and Part D. In 2027 it applies above $112,000 in modified adjusted gross income for single filers or $224,000 for joint filers.",
   category: "Medicare Costs",
-  dateUpdated: "April 29, 2026",
+  dateUpdated: "December 17, 2026",
   lastReviewed: "2026-05-18",
   author: {
     name: "David Haass",
@@ -28865,7 +28865,7 @@ export const coverageArticles: CoverageArticleData[] = [
   },
   readTime: "8 min read",
   quickAnswer: {
-    text: "IRMAA (Income-Related Monthly Adjustment Amount) is a surcharge added to your Medicare Part B and/or Part D premium if your income is above a set threshold. It's based on your Modified Adjusted Gross Income (MAGI) from two years prior, as reported on your tax return. In 2026, it applies once MAGI exceeds $109,000 for single filers, $218,000 for married couples filing jointly, or a separate lower threshold for married individuals filing separately. The higher your MAGI, the higher your surcharge tier, with separate add-on amounts for Part B and Part D.",
+    text: "Social Security generally uses your 2025 modified adjusted gross income (MAGI) to set your 2027 Income-Related Monthly Adjustment Amount (IRMAA). You owe no surcharge at or below $112,000 for single filers or $224,000 for joint filers. The amounts below apply per person. Special rules apply if you filed separately and lived with your spouse during the tax year.",
     badges: [
       {
         plan: "Part B",
@@ -28886,30 +28886,12 @@ export const coverageArticles: CoverageArticleData[] = [
     ],
   },
   comparisonTable: [
-    {
-      planType: "No IRMAA (Income ≤ $109,000 single / $218,000 joint)",
-      coverage: "Standard Part B premium only: $202.90/month",
-      icon: "shield-check",
-      notes: "No surcharge; pay standard premium",
-    },
-    {
-      planType: "IRMAA Bracket 1 ($109,001–$137,000 single)",
-      coverage: "$284.10/month Part B total (+$81.20 surcharge)",
-      icon: "info",
-      notes: "Part D surcharge: +$14.50/month",
-    },
-    {
-      planType: "IRMAA Bracket 3 ($137,001–$171,000 single)",
-      coverage: "$405.80/month Part B total (+$202.90 surcharge)",
-      icon: "alert-triangle",
-      notes: "Part D surcharge: +$37.50/month",
-    },
-    {
-      planType: "IRMAA Bracket 5 (≥$500,000 single / ≥$750,000 joint)",
-      coverage: "$689.90/month Part B total (+$487.00 surcharge)",
-      icon: "alert-triangle",
-      notes: "Part D surcharge: +$91.00/month; top bracket frozen until 2028",
-    },
+    { planType: "≤ $112,000 single / ≤ $224,000 joint", coverage: "Part B total $209.40/month", icon: "shield-check", notes: "Part D surcharge $0/month" },
+    { planType: "$112,001–$141,000 single / $224,001–$282,000 joint", coverage: "Part B total $293.10/month", icon: "info", notes: "Part D surcharge $15.40/month" },
+    { planType: "$141,001–$177,000 single / $282,001–$354,000 joint", coverage: "Part B total $418.80/month", icon: "info", notes: "Part D surcharge $39.70/month" },
+    { planType: "$177,001–$212,000 single / $354,001–$424,000 joint", coverage: "Part B total $544.40/month", icon: "info", notes: "Part D surcharge $64.00/month" },
+    { planType: "$212,001–$499,999 single / $424,001–$749,999 joint", coverage: "Part B total $670.00/month", icon: "info", notes: "Part D surcharge $88.30/month" },
+    { planType: "≥ $500,000 single / ≥ $750,000 joint", coverage: "Part B total $711.80/month", icon: "info", notes: "Part D surcharge $96.40/month" },
   ],
   planBreakdowns: [
     {
@@ -28920,7 +28902,7 @@ export const coverageArticles: CoverageArticleData[] = [
       coverageType: "partial",
       paragraphs: [
       "IRMAA is a surcharge — not a separate plan — added on top of your standard Medicare Part B and Part D premiums. It is calculated by the Social Security Administration (SSA) based on your Modified Adjusted Gross Income (MAGI) from two years prior.",
-      "For 2026, the SSA uses your 2024 tax return to determine if you owe IRMAA. This two-year lookback is important: a high-income year two years ago can trigger IRMAA even if your income is now lower.",
+      "For 2027, the SSA uses your 2025 tax return to determine if you owe IRMAA. This two-year lookback is important: a high-income year two years ago can trigger IRMAA even if your income is now lower.",
     ],
       whatItCovers: [
       "Applies to Medicare Part B (medical insurance) premiums",
@@ -28936,33 +28918,33 @@ export const coverageArticles: CoverageArticleData[] = [
       callout: {
       type: "warning",
       title: "The Cliff Effect",
-      text: "IRMAA uses cliff brackets: just $1 over a threshold triggers the full surcharge for that bracket. For example, earning $109,001 instead of $109,000 as a single filer adds $81.20/month to your Part B premium — $974.40 more per year.",
+      text: "For a single filer, moving from $112,000 to $112,001 in MAGI adds $83.70 per month to the standard 2027 Part B premium. That is $1,004.40 over 12 months, plus $15.40 each month if enrolled in Part D.",
     },
     },
     {
-      planName: "2026 IRMAA Brackets: Part B",
+      planName: "2027 IRMAA Brackets: Part B",
       icon: "dollar-sign",
       iconColor: "text-green-600",
       coverageLabel: "Part B Surcharge by Income",
       coverageType: "partial",
       paragraphs: [
-      "The standard 2026 Part B premium is $202.90/month. If your 2024 MAGI exceeded the threshold, you pay the standard premium plus the IRMAA surcharge shown below.",
-      "The brackets are adjusted annually for inflation (except the top bracket, which is frozen until 2028). Your 2026 IRMAA is based on your 2024 income.",
+      "The standard 2027 Part B premium is $209.40/month. If your 2025 MAGI exceeded the threshold, you pay the standard premium plus the IRMAA surcharge shown below.",
+      "Use the single or joint column for your filing status. Each enrolled spouse pays the applicable amount separately.",
     ],
       whatItCovers: [
-      "≤ $109,000 (single) / $218,000 (joint): $0 surcharge — pay $202.90/month",
-      "$109,001–$137,000 / $218,001–$274,000: +$81.20 — pay $284.10/month",
-      "$137,001–$171,000 / $274,001–$342,000: +$202.90 — pay $405.80/month",
-      "$171,001–$205,000 / $342,001–$410,000: +$324.60 — pay $527.50/month",
-      "$205,001–$499,999 / $410,001–$749,999: +$446.30 — pay $649.20/month",
-      "≥ $500,000 (single) / $750,000 (joint): +$487.00 — pay $689.90/month",
+      "≤ $112,000 single / ≤ $224,000 joint: $0 surcharge, $209.40 total per month",
+      "$112,001–$141,000 single / $224,001–$282,000 joint: $83.70 surcharge, $293.10 total per month",
+      "$141,001–$177,000 single / $282,001–$354,000 joint: $209.40 surcharge, $418.80 total per month",
+      "$177,001–$212,000 single / $354,001–$424,000 joint: $335.00 surcharge, $544.40 total per month",
+      "$212,001–$499,999 single / $424,001–$749,999 joint: $460.60 surcharge, $670.00 total per month",
+      "≥ $500,000 single / ≥ $750,000 joint: $502.40 surcharge, $711.80 total per month",
     ],
       whatItDoesntCover: [
-      "Married filing separately has narrower brackets — jumps directly from $0 to $446.30 surcharge at $109,001",
+      "If you filed separately and lived with your spouse during 2025, see the special brackets below.",
     ],
     },
     {
-      planName: "2026 IRMAA Brackets: Part D",
+      planName: "2027 IRMAA Brackets: Part D",
       icon: "pill",
       iconColor: "text-purple-600",
       coverageLabel: "Part D Surcharge by Income",
@@ -28971,12 +28953,12 @@ export const coverageArticles: CoverageArticleData[] = [
       "If you have a Medicare Part D drug plan (or a Medicare Advantage plan with drug coverage), you also pay a Part D IRMAA surcharge on top of your plan's premium. The Part D IRMAA is paid directly to Medicare, not to your plan.",
     ],
       whatItCovers: [
-      "≤ $109,000 (single) / $218,000 (joint): $0 Part D surcharge",
-      "$109,001–$137,000 / $218,001–$274,000: +$14.50/month",
-      "$137,001–$171,000 / $274,001–$342,000: +$37.50/month",
-      "$171,001–$205,000 / $342,001–$410,000: +$60.40/month",
-      "$205,001–$499,999 / $410,001–$749,999: +$83.30/month",
-      "≥ $500,000 (single) / $750,000 (joint): +$91.00/month",
+      "≤ $112,000 single / ≤ $224,000 joint: $0 monthly Part D surcharge",
+      "$112,001–$141,000 single / $224,001–$282,000 joint: $15.40 monthly Part D surcharge",
+      "$141,001–$177,000 single / $282,001–$354,000 joint: $39.70 monthly Part D surcharge",
+      "$177,001–$212,000 single / $354,001–$424,000 joint: $64.00 monthly Part D surcharge",
+      "$212,001–$499,999 single / $424,001–$749,999 joint: $88.30 monthly Part D surcharge",
+      "≥ $500,000 single / ≥ $750,000 joint: $96.40 monthly Part D surcharge",
     ],
       whatItDoesntCover: [
       "Part D IRMAA is in addition to your plan's monthly premium",
@@ -29043,7 +29025,7 @@ export const coverageArticles: CoverageArticleData[] = [
     },
   ],
   costTable: {
-    title: "2026 IRMAA Surcharges: Part B and Part D Combined",
+    title: "2027 IRMAA Surcharges: Part B and Part D Combined",
     headers: [
     "Income (Single Filer)",
     "Income (Joint Filer)",
@@ -29052,50 +29034,50 @@ export const coverageArticles: CoverageArticleData[] = [
   ],
     rows: [
       {
-        "Income (Single Filer)": "≤ $109,000",
-        "Income (Joint Filer)": "≤ $218,000",
-        "Part B Total Premium": "$202.90",
+        "Income (Single Filer)": "≤ $112,000",
+        "Income (Joint Filer)": "≤ $224,000",
+        "Part B Total Premium": "$209.40",
         "Part D Surcharge": "$0",
       },
       {
-        "Income (Single Filer)": "$109,001–$137,000",
-        "Income (Joint Filer)": "$218,001–$274,000",
-        "Part B Total Premium": "$284.10",
-        "Part D Surcharge": "+$14.50",
+        "Income (Single Filer)": "$112,001–$141,000",
+        "Income (Joint Filer)": "$224,001–$282,000",
+        "Part B Total Premium": "$293.10",
+        "Part D Surcharge": "$15.40",
       },
       {
-        "Income (Single Filer)": "$137,001–$171,000",
-        "Income (Joint Filer)": "$274,001–$342,000",
-        "Part B Total Premium": "$405.80",
-        "Part D Surcharge": "+$37.50",
+        "Income (Single Filer)": "$141,001–$177,000",
+        "Income (Joint Filer)": "$282,001–$354,000",
+        "Part B Total Premium": "$418.80",
+        "Part D Surcharge": "$39.70",
       },
       {
-        "Income (Single Filer)": "$171,001–$205,000",
-        "Income (Joint Filer)": "$342,001–$410,000",
-        "Part B Total Premium": "$527.50",
-        "Part D Surcharge": "+$60.40",
+        "Income (Single Filer)": "$177,001–$212,000",
+        "Income (Joint Filer)": "$354,001–$424,000",
+        "Part B Total Premium": "$544.40",
+        "Part D Surcharge": "$64.00",
       },
       {
-        "Income (Single Filer)": "$205,001–$499,999",
-        "Income (Joint Filer)": "$410,001–$749,999",
-        "Part B Total Premium": "$649.20",
-        "Part D Surcharge": "+$83.30",
+        "Income (Single Filer)": "$212,001–$499,999",
+        "Income (Joint Filer)": "$424,001–$749,999",
+        "Part B Total Premium": "$670.00",
+        "Part D Surcharge": "$88.30",
       },
       {
         "Income (Single Filer)": "≥ $500,000",
         "Income (Joint Filer)": "≥ $750,000",
-        "Part B Total Premium": "$689.90",
-        "Part D Surcharge": "+$91.00",
+        "Part B Total Premium": "$711.80",
+        "Part D Surcharge": "$96.40",
       },
     ],
-    footnote: "2026 IRMAA is based on 2024 MAGI. Part B standard premium is $202.90/month. Part D IRMAA is in addition to your plan's monthly premium. Married filing separately uses narrower brackets.",
+    footnote: "2027 amounts generally use 2025 MAGI. Part B totals include the standard $209.40 premium. Add Part D IRMAA to your plan premium. The Part B totals assume full Part B coverage.",
   },
   exceptionsSection: {
     title: "Important Exceptions & Special Situations",
     items: [
       {
         title: "Married Filing Separately",
-        text: "Couples who file taxes separately face much harsher IRMAA brackets. Income above $109,000 jumps directly to the 4th bracket ($446.30/month Part B surcharge), skipping brackets 1-3. Only the top bracket ($500,000+) is different.",
+        text: "If you filed separately and lived with your spouse at any point in 2025, there is no surcharge through $112,000. Above $112,000 but below $388,000, the monthly Part B total is $670.00 and the Part D surcharge is $88.30. At $388,000 or more, those amounts are $711.80 and $96.40.",
         highlight: "Filing separately can dramatically increase your IRMAA. Consider tax filing strategy carefully.",
       },
       {
@@ -29116,19 +29098,19 @@ export const coverageArticles: CoverageArticleData[] = [
     title: "Recent Policy Updates",
     items: [
       {
-        title: "2026 IRMAA Brackets Increased ~3%",
+        title: "2027 IRMAA Income Thresholds",
         status: "Passed",
-        description: "CMS announced 2026 IRMAA income thresholds increased approximately 3% due to inflation adjustments. The lowest IRMAA bracket now starts at $109,000 for single filers (up from $106,000 in 2025).",
+        description: "Surcharges begin above $112,000 for single filers and $224,000 for joint filers. Social Security generally uses your 2025 tax return.",
       },
       {
-        title: "Top IRMAA Bracket Frozen until 2028",
+        title: "Top IRMAA Bracket",
         status: "Passed",
-        description: "The 5th IRMAA bracket ($500,000+ single / $750,000+ joint) is currently frozen and cannot be indexed for inflation until 2028 under current law. All other brackets are inflation-adjusted annually.",
+        description: "The highest tier starts at $500,000 for single filers and $750,000 for joint filers. Each person enrolled in both parts pays $711.80 for Part B and $96.40 on top of the Part D premium each month.",
       },
       {
-        title: "Part B Premium Increased to $202.90 in 2026",
+        title: "Part B Premium Increased to $209.40 in 2027",
         status: "Passed",
-        description: "The standard Medicare Part B premium increased to $202.90/month in 2026 (from $185.00 in 2025). IRMAA surcharges are added on top of this standard amount.",
+        description: "The standard Part B premium rises by $6.50 to $209.40 per month in 2027. Income adjustments apply on top of this amount.",
       },
     ],
   },
@@ -29154,7 +29136,7 @@ export const coverageArticles: CoverageArticleData[] = [
   faqs: [
     {
       question: "What is IRMAA?",
-      answer: "IRMAA stands for Income-Related Monthly Adjustment Amount. It's a surcharge added to your Medicare Part B and Part D premiums if your income exceeds certain thresholds. In 2026, it applies to single filers with MAGI above $109,000.",
+      answer: "IRMAA stands for Income-Related Monthly Adjustment Amount. It's a surcharge added to your Medicare Part B and Part D premiums if your income exceeds certain thresholds. In 2027, it applies to single filers with MAGI above $112,000.",
     },
     {
       question: "How do I Know if I Owe IRMAA?",
@@ -29174,25 +29156,25 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     {
       question: "Does IRMAA Change Every Year?",
-      answer: "Yes. The income thresholds and surcharge amounts for IRMAA are reviewed and typically adjusted each year based on inflation and other federal cost calculations. Because of this, it's a good idea to ch",
+      answer: "Yes. Social Security reviews income information annually. Check your new determination notice for the tax year used, your income bracket and the monthly amounts that apply to you.",
     },
   ],
   quickReference: [
     {
       icon: "info",
-      text: "IRMAA applies to single filers with 2024 MAGI above $109,000 and joint filers above $218,000",
+      text: "IRMAA applies to single filers with 2025 MAGI above $112,000 and joint filers above $224,000",
     },
     {
       icon: "dollar",
-      text: "2026 Part B surcharges range from $81.20 to $487.00/month on top of the $202.90 standard premium",
+      text: "2027 Part B surcharges range from $83.70 to $502.40/month on top of the $209.40 standard premium",
     },
     {
       icon: "dollar",
-      text: "2026 Part D surcharges range from $14.50 to $91.00/month on top of your plan's premium",
+      text: "2027 Part D surcharges range from $15.40 to $96.40/month on top of your plan's premium",
     },
     {
       icon: "alert",
-      text: "IRMAA uses a 2-year lookback — your 2026 IRMAA is based on your 2024 tax return",
+      text: "IRMAA uses a 2-year lookback — your 2027 IRMAA is based on your 2025 tax return",
     },
     {
       icon: "check",
@@ -29201,14 +29183,14 @@ export const coverageArticles: CoverageArticleData[] = [
   ],
   relatedTopics: [
     {
-      title: "Medicare Costs 2025",
-      description: "Full breakdown of Medicare premiums, deductibles, and out-of-pocket costs.",
-      slug: "medicare-costs-2025",
+      title: "Medicare Part B Premiums",
+      description: "Compare standard and income-adjusted Part B premiums.",
+      slug: "medicare-part-b-premiums",
     },
     {
-      title: "Medicare Costs in 2026",
-      description: "Updated 2026 Medicare cost figures including Part B and Part D.",
-      slug: "medicare-costs-in-2026-premiums-deductibles-and-key-changes",
+      title: "Medicare Part A vs. Part B",
+      description: "Compare hospital and medical coverage costs for 2027.",
+      slug: "medicare-part-a-vs-part-b",
     },
     {
       title: "5 Ways to Reduce Your Medicare Premiums",
@@ -29222,8 +29204,8 @@ export const coverageArticles: CoverageArticleData[] = [
     },
   ],
   sidebarRelatedLinks: [
-    "Medicare Costs 2025",
-    "Medicare Costs 2026",
+    "Medicare Part B Premiums",
+    "Medicare Part A vs. Part B",
     "Reduce Medicare Premiums",
     "Medicare Extra Help",
   ],
@@ -29232,8 +29214,8 @@ export const coverageArticles: CoverageArticleData[] = [
     text: "Our licensed agents can help you understand how IRMAA affects your Medicare costs and explore plan options that minimize your out-of-pocket expenses.",
   },
   relatedSlugs: [
-    "medicare-costs-2025",
-    "medicare-costs-in-2026-premiums-deductibles-and-key-changes",
+    "medicare-part-b-premiums",
+    "medicare-part-a-vs-part-b",
     "reduce-medicare-premiums",
     "medicare-extra-help-program",
     "understanding-medicare-assignment-what-it-means-for-your-costs",
@@ -35387,14 +35369,14 @@ export const coverageArticles: CoverageArticleData[] = [
     slug: "deductible-copay-coinsurance-premium",
     seo: {
       title: "Medicare Deductible vs. Copay vs. Coinsurance vs. Premium",
-      description: "Understand the four types of Medicare out-of-pocket costs: premiums, deductibles, copays, and coinsurance - with 2026 figures for each Medicare part.",
+      description: "Understand the four types of Medicare out-of-pocket costs: premiums, deductibles, copays, and coinsurance - with 2027 figures for each Medicare part.",
       canonical: "https://www.medicarefaq.com/faqs/deductible-copay-coinsurance-premium/",
       ogImage: "/images/medicarefaq-cover.jpg",
     },
     title: "Medicare Deductible vs. Copay vs. Coinsurance vs. Premium",
     subtitle: "Medicare has four main types of out-of-pocket costs. Understanding the difference between premiums, deductibles, copays, and coinsurance helps you budget for healthcare.",
     category: "Costs & Savings",
-    dateUpdated: "April 28, 2026",
+    dateUpdated: "December 17, 2026",
     lastReviewed: "2026-05-18",
     author: {
       name: "David Haass",
@@ -35410,7 +35392,7 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     readTime: "6 min read",
     quickAnswer: {
-      text: "Medicare has four main types of out-of-pocket costs: premiums (monthly fee to have coverage), deductibles (amount you pay before Medicare starts), copays (fixed dollar amount per service), and coinsurance (percentage of the cost). In 2026, Part B coinsurance is 20% after a $283 deductible. Original Medicare has no out-of-pocket maximum.",
+      text: "Medicare has four main types of out-of-pocket costs: premiums (monthly fee to have coverage), deductibles (amount you pay before Medicare starts), copays (fixed dollar amount per service), and coinsurance (percentage of the cost). In 2027, Part B coinsurance is 20% after a $292 deductible. Original Medicare has no out-of-pocket maximum.",
       badges: [
         { plan: "Part A", status: "covered" },
         { plan: "Part B", status: "covered" },
@@ -35418,9 +35400,9 @@ export const coverageArticles: CoverageArticleData[] = [
         { plan: "Medigap", status: "partial" }],
     },
     comparisonTable: [
-      { planType: "Premium", coverage: "Monthly fee to maintain coverage", icon: "calendar", notes: "Part B: $202.90/month in 2026; deducted from SS check" },
-      { planType: "Deductible", coverage: "Amount you pay before Medicare pays", icon: "trending-up", notes: "Part B: $283/year; Part A: $1,736/benefit period in 2026" },
-      { planType: "Copay", coverage: "Fixed dollar amount per service", icon: "dollar-sign", notes: "Common in MA plans: $10–$50 per PCP visit" },
+      { planType: "Premium", coverage: "Monthly fee to maintain coverage", icon: "calendar", notes: "Part B: $209.40/month in 2027 (standard rate)" },
+      { planType: "Deductible", coverage: "Amount you pay before Medicare pays", icon: "trending-up", notes: "Part B: $292/year; Part A: $1,776/benefit period in 2027" },
+      { planType: "Copay", coverage: "Fixed dollar amount per service", icon: "dollar-sign", notes: "Example: $15 per primary care visit if your plan sets a $15 copay" },
       { planType: "Coinsurance", coverage: "Percentage of the cost you pay", icon: "percent", notes: "Part B: 20% after deductible; Medigap Plan G covers this" }],
     planBreakdowns: [
       {
@@ -35430,13 +35412,13 @@ export const coverageArticles: CoverageArticleData[] = [
         coverageLabel: "Monthly Fee",
         coverageType: "covered",
         paragraphs: [
-          "A premium is the monthly fee you pay to maintain Medicare coverage. Part A is free for most people (40+ quarters of Medicare taxes). Part B costs $202.90/month in 2026. Part D and Medigap premiums vary by plan."],
+          "A premium is the monthly fee you pay to maintain Medicare coverage. Part A is free for most people (40+ quarters of Medicare taxes). Part B costs $209.40/month in 2027. Part D and Medigap premiums vary by plan."],
         whatItCovers: [
           "Part A: $0/month if you have 40+ quarters of Medicare taxes",
-          "Part A: $311/month (30–39 quarters) or $565/month (under 30 quarters) in 2026",
-          "Part B: $202.90/month standard premium in 2026",
-          "Part D: Varies by plan; average ~$46/month in 2026",
-          "Medigap: Varies by plan and age; Plan G typically $100–$200/month",
+          "Part A: $328/month (30–39 quarters) or $597/month (under 30 quarters) in 2027",
+          "Part B: $209.40/month standard premium in 2027",
+          "Part D premiums vary. CMS projects a $36 monthly average for stand-alone plans in 2027.",
+          "Medigap premiums vary by insurer, location, policy and pricing method.",
           "IRMAA surcharges apply to Part B and Part D for higher-income beneficiaries"],
         whatItDoesntCover: [
           "Premiums do not count toward your deductible",
@@ -35445,7 +35427,7 @@ export const coverageArticles: CoverageArticleData[] = [
         callout: {
           type: "info",
           title: "Part B Giveback",
-          text: "Some Medicare Advantage plans offer a 'Part B Giveback' benefit that reduces your Part B premium by up to $202.90/month. About 25% of MA plans offered this in 2026.",
+          text: "Some Medicare Advantage plans reduce your monthly Part B premium. Check the amount in the plan’s Summary of Benefits alongside its copays and pharmacy costs.",
         },
       },
       {
@@ -35455,11 +35437,11 @@ export const coverageArticles: CoverageArticleData[] = [
         coverageLabel: "Annual Threshold",
         coverageType: "covered",
         paragraphs: [
-          "A deductible is the amount you pay out-of-pocket before Medicare starts paying. The Part B deductible is $283/year in 2026. The Part A deductible is $1,736 per benefit period - not per year."],
+          "A deductible is the amount you pay out-of-pocket before Medicare starts paying. The Part B deductible is $292/year in 2027. The Part A deductible is $1,776 per benefit period - not per year."],
         whatItCovers: [
-          "Part A deductible: $1,736 per benefit period in 2026 (not per year)",
-          "Part B deductible: $283 per year in 2026",
-          "Part D deductible: Up to $615/year in 2026 (varies by plan)",
+          "Part A deductible: $1,776 per benefit period in 2027 (not per year)",
+          "Part B deductible: $292 per year in 2027",
+          "Part D deductible: Up to $700/year in 2027 (varies by plan)",
           "After meeting the deductible, Medicare pays its share of covered services",
           "Medigap Plan G covers the Part A deductible; Plan F covers both A and B deductibles"],
         whatItDoesntCover: [
@@ -35469,7 +35451,7 @@ export const coverageArticles: CoverageArticleData[] = [
         callout: {
           type: "warning",
           title: "Part a Benefit Period Warning",
-          text: "The Part A deductible is per benefit period, not per year. If you're hospitalized, discharged for 60+ days, and then hospitalized again, a new $1,676 deductible applies. There is no limit to how many benefit periods you can have.",
+          text: "A benefit period ends after 60 consecutive days without inpatient hospital care or skilled care in a skilled nursing facility. A new inpatient stay after that starts a new benefit period and can mean another $1,776 deductible.",
         },
       },
       {
@@ -35481,15 +35463,15 @@ export const coverageArticles: CoverageArticleData[] = [
         paragraphs: [
           "Coinsurance is the percentage of the Medicare-approved amount you pay after meeting your deductible. Part B coinsurance is 20% - meaning Medicare pays 80% and you pay 20% of covered services."],
         whatItCovers: [
-          "Part B: 20% of the Medicare-approved amount after the $257 deductible",
+          "Part B: 20% of the Medicare-approved amount after the $292 deductible",
           "Part A hospital days 1–60: $0 coinsurance",
-          "Part A hospital days 61–90: $434/day coinsurance in 2026",
-          "Part A hospital days 91+: $868/day (lifetime reserve days) in 2026",
-          "Skilled nursing facility days 21–100: $217.00/day coinsurance in 2026"],
+          "Part A hospital days 61–90: $444/day coinsurance in 2027",
+          "Part A hospital days 91+: $888/day (lifetime reserve days) in 2027",
+          "Skilled nursing facility days 21–100: $222.00/day coinsurance in 2027"],
         whatItDoesntCover: [
           "Original Medicare has NO out-of-pocket maximum - coinsurance can be unlimited",
           "Medigap is the main way to cap coinsurance costs",
-          "Medicare Advantage plans have an annual OOP maximum ($9,350 in 2026)"],
+          "Medicare Advantage plans have an annual OOP maximum for covered Part A and Part B care (up to $9,850 in network in 2027)"],
       },
       {
         planName: "Copays",
@@ -35501,30 +35483,30 @@ export const coverageArticles: CoverageArticleData[] = [
           "A copay is a fixed dollar amount you pay for a specific service, regardless of the total cost. Copays are common in Medicare Advantage plans. Original Medicare uses coinsurance (20%), not copays."],
         whatItCovers: [
           "Common in Medicare Advantage plans: fixed amounts per visit or service",
-          "PCP visit: typically $0–$20 in MA plans",
-          "Specialist visit: typically $30–$50 in MA plans",
-          "Emergency room: typically $90–$120 in MA plans",
+          "Primary care visits may have a different copay from specialist visits.",
+          "Specialist visits may cost more outside the network.",
+          "Emergency room copays may be waived if you are admitted.",
           "Part D copays: vary by drug tier (generic, preferred brand, non-preferred, specialty)",
-          "[Urgent care](/faqs/does-medicare-cover-urgent-care/): typically $40–$65 in MA plans"],
+          "[Urgent care](/faqs/does-medicare-cover-urgent-care/): check your plan’s urgent care copay before a visit"],
         whatItDoesntCover: [
           "Original Medicare does not use copays - it uses coinsurance (20%)",
           "Copays count toward the MA plan's annual out-of-pocket maximum",
           "Copays do not apply to Original Medicare services"],
       }],
     costTable: {
-      title: "2026 Medicare Cost-Sharing Quick Reference",
-      headers: ["Cost Item", "Amount (2026)", "Type", "How to Reduce"],
+      title: "2027 Medicare Cost-Sharing Quick Reference",
+      headers: ["Cost Item", "Amount (2027)", "Type", "How to Reduce"],
       rows: [
-        { "Cost Item": "Part B Premium", "Amount (2026)": "$202.90/month", "Type": "Premium", "How to Reduce": "MSP, Part B Giveback, IRMAA appeal" },
-        { "Cost Item": "Part A Premium", "Amount (2026)": "$0 (40+ quarters)", "Type": "Premium", "How to Reduce": "N/A if premium-free" },
-        { "Cost Item": "Part B Deductible", "Amount (2026)": "$283/year", "Type": "Deductible", "How to Reduce": "Medigap Plan F (pre-2020 enrollees)" },
-        { "Cost Item": "Part A Deductible", "Amount (2026)": "$1,736/benefit period", "Type": "Deductible", "How to Reduce": "Medigap Plan G" },
-        { "Cost Item": "Part B Coinsurance", "Amount (2026)": "20% after deductible", "Type": "Coinsurance", "How to Reduce": "Medigap Plan G" },
-        { "Cost Item": "Part A Days 61–90", "Amount (2026)": "$434/day", "Type": "Coinsurance", "How to Reduce": "Medigap Plan G" },
-        { "Cost Item": "SNF Days 21–100", "Amount (2026)": "$217.00/day", "Type": "Coinsurance", "How to Reduce": "Medigap Plan G" },
-        { "Cost Item": "Part D Deductible", "Amount (2026)": "Up to $615/year", "Type": "Deductible", "How to Reduce": "Extra Help, low-deductible plans" },
-        { "Cost Item": "MA PCP Visit", "Amount (2026)": "$0–$20 typical", "Type": "Copay", "How to Reduce": "Choose $0 copay plans" },
-        { "Cost Item": "MA OOP Maximum", "Amount (2026)": "$9,350 in-network", "Type": "Annual Cap", "How to Reduce": "Choose lower OOP max plans" }],
+        { "Cost Item": "Part B Premium", "Amount (2027)": "$209.40/month", "Type": "Premium", "How to Reduce": "MSP, Part B Giveback, IRMAA appeal" },
+        { "Cost Item": "Part A Premium", "Amount (2027)": "$0 (40+ quarters)", "Type": "Premium", "How to Reduce": "N/A if premium-free" },
+        { "Cost Item": "Part B Deductible", "Amount (2027)": "$292/year", "Type": "Deductible", "How to Reduce": "Medigap Plan F (if eligible for Medicare before 2020)" },
+        { "Cost Item": "Part A Deductible", "Amount (2027)": "$1,776/benefit period", "Type": "Deductible", "How to Reduce": "Medigap Plan G" },
+        { "Cost Item": "Part B Coinsurance", "Amount (2027)": "20% after deductible", "Type": "Coinsurance", "How to Reduce": "Medigap Plan G" },
+        { "Cost Item": "Part A Days 61–90", "Amount (2027)": "$444/day", "Type": "Coinsurance", "How to Reduce": "Medigap Plan G" },
+        { "Cost Item": "SNF Days 21–100", "Amount (2027)": "$222.00/day", "Type": "Coinsurance", "How to Reduce": "Medigap Plan G" },
+        { "Cost Item": "Part D Deductible", "Amount (2027)": "Up to $700/year", "Type": "Deductible", "How to Reduce": "Extra Help, low-deductible plans" },
+        { "Cost Item": "MA PCP Visit", "Amount (2027)": "Varies by plan", "Type": "Copay", "How to Reduce": "Choose $0 copay plans" },
+        { "Cost Item": "MA OOP Maximum", "Amount (2027)": "Up to $9,850 in network for covered Parts A and B", "Type": "Annual Cap", "How to Reduce": "Choose lower OOP max plans" }],
     },
     exceptionsSection: {
       title: "Important Exceptions",
@@ -35538,8 +35520,8 @@ export const coverageArticles: CoverageArticleData[] = [
           text: "Many preventive services (Annual Wellness Visit, flu shots, mammograms, colonoscopies) are covered at $0 coinsurance under Part B when performed by a participating provider.",
         },
         {
-          title: "Part D $2,000 Out-of-Pocket Cap",
-          text: "Starting in 2025, Part D has a $2,000 annual out-of-pocket cap on drug costs. Once reached, you pay $0 for covered drugs for the rest of the year.",
+          title: "Part D $2,400 Out-of-Pocket Cap",
+          text: "In 2027 you pay $0 for covered Part D drugs after reaching $2,400 in qualifying out-of-pocket costs. Premiums and noncovered prescriptions are separate.",
         },
         {
           title: "Medigap Standardization",
@@ -35547,26 +35529,26 @@ export const coverageArticles: CoverageArticleData[] = [
         }],
     },
     legislativeUpdate: {
-      title: "2025–2026 Legislative Updates",
+      title: "2027 Medicare Cost Updates",
       items: [
         {
-          title: "Part D $2,000 OOP Cap",
-          description: "The Inflation Reduction Act capped Part D out-of-pocket drug costs at $2,000/year starting in 2025.",
+          title: "Part D $2,400 OOP Cap",
+          description: "The 2027 Part D limit rises by $300. Payments toward the deductible count toward the $2,400 limit.",
           status: "Passed",
         },
         {
-          title: "Part B Premium to $185",
-          description: "The 2026 Part B premium increased from $174.70 to $185/month.",
+          title: "Part B Premium to $209.40",
+          description: "The standard monthly Part B premium rises by $6.50 to $209.40 in 2027.",
           status: "Passed",
         },
         {
-          title: "Part B Deductible to $257",
-          description: "The 2026 Part B deductible increased from $240 to $257.",
+          title: "Part B Deductible to $292",
+          description: "The annual Part B deductible rises by $9 to $292 in 2027.",
           status: "Passed",
         },
         {
-          title: "Part a Deductible to $1,676",
-          description: "The 2026 Part A hospital deductible increased from $1,632 to $1,676 per benefit period.",
+          title: "Part A Deductible of $1,776",
+          description: "The hospital deductible rises by $40 to $1,776 per benefit period in 2027.",
           status: "Passed",
         }],
     },
@@ -35582,7 +35564,7 @@ export const coverageArticles: CoverageArticleData[] = [
           "Consider Medigap Plan G to cover the Part A deductible and 20% Part B coinsurance",
           "Compare Medicare Advantage plans with low copays and a low annual OOP maximum",
           "Appeal IRMAA surcharges if you had a qualifying life event (retirement, divorce, death of spouse)",
-          "Use the $2,000 Part D OOP cap to your advantage - high-cost drug users benefit most",
+          "Track your qualifying Part D costs on your Explanation of Benefits to see how close you are to the $2,400 limit.",
           "Take advantage of $0 preventive services under Part B"],
       },
     },
@@ -35593,15 +35575,15 @@ export const coverageArticles: CoverageArticleData[] = [
       },
       {
         question: "Does Medicare Have an Out-of-pocket Maximum?",
-        answer: "Original Medicare has no OOP maximum. Medicare Advantage plans have an annual OOP cap ($9,350 in-network in 2026). Medigap covers most OOP costs under Original Medicare.",
+        answer: "Original Medicare has no annual out-of-pocket maximum. For 2027, Medicare Advantage plans can set a lower in-network limit than the $9,850 federal ceiling for covered Part A and Part B services. Part D drug costs have a separate limit.",
       },
       {
-        question: "What is the Part B Deductible in 2026?",
-        answer: "The Part B deductible is $283 in 2026. After meeting it, Medicare pays 80% of covered outpatient services and you pay 20%.",
+        question: "What is the Part B Deductible in 2027?",
+        answer: "The Part B deductible is $292 in 2027. After meeting it, Medicare pays 80% of covered outpatient services and you pay 20%.",
       },
       {
         question: "How Does the Part a Deductible Work?",
-        answer: "The Part A deductible is $1,736 per benefit period in 2026 - not per year. A new benefit period begins if you're out of the hospital for 60 consecutive days.",
+        answer: "The 2027 deductible is $1,776 per benefit period. The period ends after 60 consecutive days without inpatient hospital care or skilled care in a skilled nursing facility.",
       },
       {
         question: "Can Medigap Cover My Deductibles and Coinsurance?",
@@ -35609,16 +35591,16 @@ export const coverageArticles: CoverageArticleData[] = [
       }],
     quickReference: [
       { icon: "dollar", text: "Premium = monthly fee; Deductible = annual threshold before coverage kicks in" },
-      { icon: "info", text: "Part B coinsurance = 20% after $283 deductible in 2026" },
+      { icon: "info", text: "Part B coinsurance = 20% after $292 deductible in 2027" },
       { icon: "alert", text: "Original Medicare has NO out-of-pocket maximum - Medigap fills this gap" },
-      { icon: "check", text: "Part D OOP cap = $2,000/year starting 2025" }],
+      { icon: "check", text: "Part D OOP cap = $2,400/year in 2027" }],
     relatedTopics: [
-      { title: "Medicare Costs in 2026", description: "See all 2026 Medicare premiums, deductibles, and key changes.", slug: "medicare-costs-in-2026-premiums-deductibles-and-key-changes" },
+      { title: "Medicare Part B Premiums", description: "See 2027 monthly premiums and income adjustments.", slug: "medicare-part-b-premiums" },
       { title: "What is Medicare Cost Sharing?", description: "Understand how Medicare cost sharing works across all parts.", slug: "what-is-medicare-cost-sharing" },
       { title: "Medicare Savings Programs", description: "Learn how Medicare Savings Programs can help pay your premiums.", slug: "medicare-savings-programs" },
       { title: "How to Reduce Medicare Premiums", description: "Discover strategies to lower your Medicare costs.", slug: "reduce-medicare-premiums" }],
     sidebarRelatedLinks: [
-      "Medicare Costs in 2026",
+      "Medicare Part B Premiums",
       "What Is Medicare Cost Sharing",
       "Medicare Savings Programs",
       "How to Reduce Medicare Premiums"],
@@ -35626,7 +35608,7 @@ export const coverageArticles: CoverageArticleData[] = [
       title: "Need Help Understanding Medicare Costs?",
       text: "Our licensed agents can help you find a plan that minimizes your premiums, deductibles, and out-of-pocket costs.",
     },
-    relatedSlugs: ["medicare-costs-2025", "medicare-part-b-annual-deductible-explained-what-youll-pay", "medicare-costs-in-2026-premiums-deductibles-and-key-changes", "what-is-medicare-cost-sharing"],
+    relatedSlugs: ["medicare-part-b-premiums", "medicare-part-b-annual-deductible-explained-what-youll-pay", "irmaa", "what-is-medicare-cost-sharing"],
   },
 
 {
@@ -39937,16 +39919,16 @@ export const coverageArticles: CoverageArticleData[] = [
   {
     slug: "medicare-part-a-vs-part-b",
     seo: {
-      title: "Medicare Part A vs Part B: Key Differences Explained (2026)",
-      description: "Medicare Part A covers hospital stays and inpatient care. Part B covers doctor visits and outpatient services. Learn the key differences, costs, and what each part pays for in 2026.",
+      title: "Medicare Part A vs Part B: Key Differences Explained (2027)",
+      description: "Medicare Part A covers hospital stays and inpatient care. Part B covers doctor visits and outpatient services. Learn the key differences, costs, and what each part pays for in 2027.",
       canonical: "https://www.medicarefaq.com/faqs/medicare-part-a-vs-part-b/",
       ogImage: "https://www.medicarefaq.com/images/medicarefaq-cover.jpg",
       focusKeyword: "medicare part a vs part b",
     },
     title: "Medicare Part A vs Part B",
-    subtitle: "Hospital Insurance vs. Medical Insurance: What Each Part Covers and What You Pay in 2026",
+    subtitle: "Hospital Insurance vs. Medical Insurance: What Each Part Covers and What You Pay in 2027",
     category: "Medicare Basics",
-    dateUpdated: "July 9, 2026",
+    dateUpdated: "December 17, 2026",
     lastReviewed: "2026-07-09",
     author: {
       name: "David Haass",
@@ -39962,19 +39944,19 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     readTime: "9 min read",
     quickAnswer: {
-      text: "<strong>Medicare Part A</strong> is hospital insurance. It covers inpatient hospital stays, skilled nursing facility care, hospice, and some home health care. The <strong>2026 Part A deductible is $1,736 per benefit period</strong>. <strong>Medicare Part B</strong> is medical insurance. It covers doctor visits, outpatient services, preventive care, and medically necessary services. The <strong>2026 Part B standard premium is $202.90/month</strong> and the <strong>Part B deductible is $283</strong>. Most people pay <strong>$0 for Part A</strong> if they or their spouse worked at least 10 years. Both parts together make up <strong>Original Medicare</strong>.",
+      text: "<strong>Medicare Part A</strong> is hospital insurance. It covers inpatient hospital stays, skilled nursing facility care, hospice, and some home health care. The <strong>2027 Part A deductible is $1,776 per benefit period</strong>. <strong>Medicare Part B</strong> is medical insurance. It covers doctor visits, outpatient services, preventive care, and medically necessary services. The <strong>2027 Part B standard premium is $209.40/month</strong> and the <strong>Part B deductible is $292</strong>. Most people pay <strong>$0 for Part A</strong> if they or their spouse worked at least 10 years. Both parts together make up <strong>Original Medicare</strong>.",
       badges: [
         { plan: "Part A: Hospital Insurance", status: "covered" },
         { plan: "Part B: Medical Insurance", status: "covered" },
         { plan: "Part A: $0 Premium for Most", status: "covered" },
-        { plan: "Part B: $185/mo Standard Premium", status: "partial" },
+        { plan: "Part B: $209.40/mo Standard Premium", status: "partial" },
       ],
     },
     comparisonTable: [
       { planType: "What It Covers", coverage: "Part A: Inpatient hospital, SNF, hospice, home health", icon: "building", notes: "Part B: Doctor visits, outpatient care, preventive services, DME" },
-      { planType: "2026 Premium", coverage: "Part A: $0 for most (40+ work quarters)", icon: "dollar-sign", notes: "Part B: $202.90/month standard; higher with IRMAA" },
-      { planType: "2026 Deductible", coverage: "Part A: $1,736 per benefit period", icon: "alert-circle", notes: "Part B: $283 per calendar year" },
-      { planType: "Coinsurance", coverage: "Part A: $0 days 1-60; $434/day days 61-90", icon: "percent", notes: "Part B: 20% after deductible for most services" },
+      { planType: "2027 Premium", coverage: "Part A: $0 for most (40+ work quarters)", icon: "dollar-sign", notes: "Part B: $209.40/month standard; higher with IRMAA" },
+      { planType: "2027 Deductible", coverage: "Part A: $1,776 per benefit period", icon: "alert-circle", notes: "Part B: $292 per calendar year" },
+      { planType: "Coinsurance", coverage: "Part A: $0 days 1-60; $444/day days 61-90", icon: "percent", notes: "Part B: 20% after deductible for most services" },
       { planType: "Late Penalty", coverage: "Part A: 10% premium increase per 12-month period", icon: "alert-triangle", notes: "Part B: 10% premium increase per 12-month period (permanent)" },
       { planType: "Funded By", coverage: "Part A: Medicare payroll taxes and Part A Trust Fund", icon: "landmark", notes: "Part B: Monthly premiums and general federal revenue" },
     ],
@@ -39987,11 +39969,11 @@ export const coverageArticles: CoverageArticleData[] = [
         coverageType: "covered",
         paragraphs: [
           "[Medicare Part A](/original-medicare/medicare-parts/medicare-part-a/) is often called hospital insurance because its primary function is covering inpatient care. When you are admitted to a hospital as an inpatient, Part A pays for your room, meals, nursing care, and most other hospital services. Part A also covers care in a skilled nursing facility (SNF) after a qualifying hospital stay of at least 3 days, hospice care for terminal illness, and some home health care when medically necessary.",
-          "The [2026 Part A deductible is $1,736 per benefit period](/faqs/medicare-costs-in-2026-premiums-deductibles-and-key-changes), not per year. A benefit period begins the day you are admitted as an inpatient and ends after you have been out of the hospital or SNF for 60 consecutive days. If you are readmitted after 60 days, a new benefit period begins and a new deductible applies. There is no limit to the number of benefit periods you can have in a year.",
-          "After the deductible, Part A pays 100% of covered hospital costs for days 1 through 60. From day 61 to day 90, you pay $434 per day in 2026. Beyond 90 days, you draw from a 60-day lifetime reserve at $868 per day. Once lifetime reserve days are exhausted, you pay all costs. This cost structure is one reason many beneficiaries choose a Medigap plan to cover the gaps.",
-          "Most people pay $0 for Part A because they or their spouse paid Medicare payroll taxes for at least 40 quarters (10 years). If you have 30 to 39 quarters, the 2026 premium is $284/month. With fewer than 30 quarters, the premium is $565/month.",
+          "The [2027 Part A deductible is $1,776 per benefit period](/original-medicare/medicare-parts/medicare-part-a/), not per year. A benefit period begins the day you are admitted as an inpatient and ends after you have been without inpatient hospital care or skilled care in a skilled nursing facility for 60 consecutive days. If you are readmitted after 60 days, a new benefit period begins and a new deductible applies. There is no limit to the number of benefit periods you can have in a year.",
+          "After the deductible, Part A pays 100% of covered hospital costs for days 1 through 60. From day 61 to day 90, you pay $444 per day in 2027. Beyond 90 days, you draw from a 60-day lifetime reserve at $888 per day. Once lifetime reserve days are exhausted, you pay all costs. This cost structure is one reason many beneficiaries choose a Medigap plan to cover the gaps.",
+          "Most people pay $0 for Part A because they or their spouse paid Medicare payroll taxes for at least 40 quarters (10 years). If you have 30 to 39 quarters, the 2027 premium is $328/month. With fewer than 30 quarters, the premium is $597/month.",
         ],
-        costNote: "$ 2026 Cost: $0 premium for most. $1,736 deductible per benefit period. $434/day coinsurance days 61-90.",
+        costNote: "$ 2027 Cost: $0 premium for most. $1,776 deductible per benefit period. $444/day coinsurance days 61-90.",
       },
       {
         planName: "Medicare Part B: Medical Insurance",
@@ -40000,12 +39982,12 @@ export const coverageArticles: CoverageArticleData[] = [
         coverageLabel: "Covered",
         coverageType: "covered",
         paragraphs: [
-          "[Medicare Part B](/faqs/does-medicare-cover-zepbound/) covers the medical services you receive outside of a hospital stay. This includes visits to your primary care doctor and specialists, outpatient surgery, emergency room visits when not admitted, lab tests, X-rays, physical therapy, mental health services, and durable medical equipment like wheelchairs and walkers. Part B also covers many preventive services at no cost, including an annual wellness visit, flu shots, mammograms, and colonoscopies.",
-          "Unlike Part A, Part B requires a monthly premium. The standard 2026 Part B premium is $202.90 per month. However, if your income exceeds certain thresholds, you pay an IRMAA surcharge on top of the standard premium. IRMAA is based on your tax return from two years prior. For 2026, IRMAA surcharges begin for individuals with income above $106,000 and couples above $212,000.",
-          "After meeting the $257 annual Part B deductible, Medicare pays 80% of approved costs and you pay the remaining 20% coinsurance. There is no out-of-pocket maximum under Original Medicare, which means a serious illness could result in significant costs. Many beneficiaries add a [Medigap plan](/faqs/what-is-a-medicare-supplement-plan-and-who-needs-one) to cover the 20% coinsurance and eliminate exposure to unlimited costs.",
+          "[Medicare Part B](/original-medicare/medicare-parts/medicare-part-b/) covers the medical services you receive outside of a hospital stay. This includes visits to your primary care doctor and specialists, outpatient surgery, emergency room visits when not admitted, lab tests, X-rays, physical therapy, mental health services, and durable medical equipment like wheelchairs and walkers. Part B also covers many preventive services at no cost, including an annual wellness visit, flu shots, mammograms, and colonoscopies.",
+          "Unlike Part A, Part B requires a monthly premium. The standard 2027 Part B premium is $209.40 per month. However, if your income exceeds certain thresholds, you pay an IRMAA surcharge on top of the standard premium. IRMAA is based on your tax return from two years prior. For 2027, IRMAA surcharges begin for individuals with income above $112,000 and joint filers above $224,000.",
+          "After meeting the $292 annual Part B deductible, Medicare generally pays 80% of the approved amount for most covered services and you pay the remaining 20% coinsurance. There is no out-of-pocket maximum under Original Medicare, which means a serious illness could result in significant costs. Many beneficiaries add a [Medigap plan](/faqs/what-is-a-medicare-supplement-plan-and-who-needs-one) to cover the 20% coinsurance and eliminate exposure to unlimited costs.",
           "Part B is optional, but most people should enroll when first eligible. If you delay Part B enrollment without qualifying coverage from an employer, you will face a permanent 10% premium penalty for each 12-month period you went without coverage.",
         ],
-        costNote: "$ 2026 Cost: $202.90/month standard premium. $283 annual deductible. 20% coinsurance after deductible.",
+        costNote: "$ 2027 Cost: $209.40/month standard premium. $292 annual deductible. 20% coinsurance after deductible.",
       },
       {
         planName: "How Part A and Part B Work Together",
@@ -40015,7 +39997,7 @@ export const coverageArticles: CoverageArticleData[] = [
         coverageType: "partial",
         paragraphs: [
           "Together, Part A and Part B form what is called [Original Medicare](/faqs/original-medicare-vs-medicare-advantage). Original Medicare is the federal health insurance program administered by CMS. It is a fee-for-service program, meaning you can see any doctor or hospital that accepts Medicare, anywhere in the country, without needing a referral.",
-          "Original Medicare does not cover everything. It does not include routine dental, vision, or hearing care. It does not cap your out-of-pocket costs. And it does not cover prescription drugs (that is what [Medicare Part D](/original-medicare/medicare-parts/medicare-part-d/) is for). Because of these gaps, most beneficiaries add either a Medigap plan to cover cost-sharing under Original Medicare or switch to a [Medicare Advantage plan](/medicare-part-c/medicare-advantage-plans/), which replaces Original Medicare and often includes dental, vision, hearing, and drug coverage.",
+          "Original Medicare does not cover everything. It does not include routine dental, vision, or hearing care. It does not cap your out-of-pocket costs. And it does not cover prescription drugs (that is what [Medicare Part D](/original-medicare/medicare-parts/medicare-part-d/) is for). Because of these gaps, most beneficiaries add either a Medigap plan to cover cost-sharing under Original Medicare or switch to a [Medicare Advantage plan](/medicare-advantage-plans/), which replaces Original Medicare and often includes dental, vision, hearing, and drug coverage.",
           "When you have both Part A and Part B, Medicare coordinates coverage based on where you receive care. If you are admitted to a hospital, Part A is the primary payer. If you see a doctor in an outpatient setting, Part B is the primary payer. Some services, like home health care, can be covered by either part depending on the circumstances.",
         ],
         costNote: "$ Original Medicare has no out-of-pocket maximum. Consider adding Medigap or Medicare Advantage to limit your exposure.",
@@ -40031,7 +40013,7 @@ export const coverageArticles: CoverageArticleData[] = [
           "If you are still working at 65 and covered by employer health insurance, you may be able to delay Part B without penalty. The key rule: the employer must have 20 or more employees for the employer plan to be considered primary coverage. If your employer has fewer than 20 employees, Medicare becomes primary and you should enroll in Part B on time to avoid penalties.",
           "If you miss your Initial Enrollment Period and do not have qualifying coverage, you can enroll during the [General Enrollment Period](/faqs/medicare-general-enrollment-period) (January 1 through March 31 each year), with coverage starting July 1. Late enrollment penalties will apply. A Special Enrollment Period is available if you are losing employer coverage, giving you 8 months to enroll in Part B without penalty.",
         ],
-        costNote: "$ Late enrollment penalty: 10% added to Part B premium for each 12-month period without coverage. This is permanent.",
+        costNote: "The Part B penalty generally adds 10% of the standard premium per full 12 months of delay unless an exception applies. It usually lasts as long as you have Part B.",
       },
     ],
     decisionSection: {
@@ -40045,7 +40027,7 @@ export const coverageArticles: CoverageArticleData[] = [
           "Enroll in Part A as soon as you are eligible since it is free for most people and there is no reason to delay",
           "If you are still working at 65 with employer coverage from a company with 20 or more employees, you can delay Part B without penalty until you retire",
           "If your employer has fewer than 20 employees, enroll in Part B on time because Medicare becomes primary and delays trigger permanent penalties",
-          "Check whether you owe IRMAA on Part B by reviewing your income from two years ago since high earners pay significantly more than the standard $185/month",
+          "Check whether you owe IRMAA on Part B by reviewing your income from two years ago since high earners pay significantly more than the standard $209.40/month",
           "Add a Medigap plan or Medicare Advantage plan to cover the 20% Part B coinsurance and the Part A deductible since Original Medicare alone has no out-of-pocket cap",
           "If you want prescription drug coverage, enroll in a standalone Part D plan alongside Original Medicare or choose a Medicare Advantage plan that includes drug coverage",
           "Keep your Medicare card in a safe place and bring it to every medical appointment since providers need both your Part A and Part B information",
@@ -40054,17 +40036,17 @@ export const coverageArticles: CoverageArticleData[] = [
       },
     },
     legislativeUpdate: {
-      title: "2026 Medicare Part A and Part B Cost Updates",
+      title: "2027 Medicare Part A and Part B Cost Updates",
       items: [
         {
-          title: "2026 Part B Premium Increase",
+          title: "2027 Part B Premium Increase",
           status: "Passed",
-          description: "CMS announced the 2026 standard Part B premium at $185/month, up from $174.70 in 2025. The increase reflects higher projected spending on physician services and outpatient care.",
+          description: "The standard Part B premium is $209.40 a month in 2027, an increase of $6.50. The annual deductible is $292.",
         },
         {
-          title: "2026 Part A Deductible Increase",
+          title: "2027 Part A Deductible Increase",
           status: "Passed",
-          description: "The 2026 Part A inpatient hospital deductible is $1,736 per benefit period, up from $1,676 in 2025. Daily coinsurance for days 61-90 increased to $434 and lifetime reserve days to $868.",
+          description: "The Part A inpatient deductible rises by $40 to $1,776 per benefit period in 2027. Daily coinsurance is $444 for days 61 through 90 and $888 for each lifetime reserve day used.",
         },
         {
           title: "Medicare Solvency and Part A Trust Fund",
@@ -40080,7 +40062,7 @@ export const coverageArticles: CoverageArticleData[] = [
       },
       {
         question: "Is Part A really free?",
-        answer: "Part A is premium-free for most people because they or their spouse paid Medicare payroll taxes for at least 40 quarters (10 years) while working. If you have 30 to 39 quarters of work history, the 2026 Part A premium is $284/month. With fewer than 30 quarters, it is $565/month. Even if you pay a premium, Part A is still worth enrolling in because it covers potentially catastrophic hospital costs.",
+        answer: "Part A is premium-free for most people because they or their spouse paid Medicare payroll taxes for at least 40 quarters (10 years) while working. If you have 30 to 39 quarters of work history, the 2027 Part A premium is $328/month. With fewer than 30 quarters, it is $597/month. Even if you pay a premium, Part A is still worth enrolling in because it covers potentially catastrophic hospital costs.",
       },
       {
         question: "What does Part A cover that Part B does not?",
@@ -40088,7 +40070,7 @@ export const coverageArticles: CoverageArticleData[] = [
       },
       {
         question: "What is the difference between the Part A and Part B deductibles?",
-        answer: "The Part A deductible is $1,736 per benefit period in 2026, not per year. A benefit period resets after you have been out of the hospital for 60 consecutive days, so you could owe the deductible multiple times in a year. The Part B deductible is $283 per calendar year in 2026, meaning you pay it once per year regardless of how many times you see a doctor.",
+        answer: "The Part A deductible is $1,776 per benefit period in 2027, not per year. A benefit period resets after you have been without inpatient hospital care or skilled care in a skilled nursing facility for 60 consecutive days, so you could owe the deductible multiple times in a year. The Part B deductible is $292 per calendar year in 2027, meaning you pay it once per year regardless of how many times you see a doctor.",
       },
       {
         question: "Can I have Part A without Part B?",
@@ -40100,7 +40082,7 @@ export const coverageArticles: CoverageArticleData[] = [
       },
       {
         question: "How does IRMAA affect my Part B premium?",
-        answer: "If your income exceeds certain thresholds, you pay an IRMAA surcharge in addition to the standard $185/month Part B premium. IRMAA is based on your modified adjusted gross income from two years prior. For 2026, surcharges begin for individuals with income above $106,000 and couples above $212,000. The surcharge can add anywhere from $74 to $443 per month depending on your income bracket.",
+        answer: "For 2027, Social Security generally checks your 2025 modified adjusted gross income. Above $112,000 for single filers or $224,000 for joint filers, Part B income surcharges range from $83.70 to $502.40 per month on top of the standard $209.40 premium.",
       },
       {
         question: "What happens to Part A and Part B if I join Medicare Advantage?",
@@ -40110,8 +40092,8 @@ export const coverageArticles: CoverageArticleData[] = [
     quickReference: [
       { icon: "check", text: "Part A = hospital insurance (inpatient, SNF, hospice, home health)" },
       { icon: "check", text: "Part B = medical insurance (doctors, outpatient, preventive, DME)" },
-      { icon: "check", text: "2026 Part A deductible: $1,736 per benefit period" },
-      { icon: "check", text: "2026 Part B premium: $202.90/month standard; $283 annual deductible" },
+      { icon: "check", text: "2027 Part A deductible: $1,776 per benefit period" },
+      { icon: "check", text: "2027 Part B premium: $209.40/month standard; $292 annual deductible" },
       { icon: "check", text: "Most people pay $0 for Part A (40+ quarters of work history)" },
       { icon: "info", text: "Original Medicare has no out-of-pocket maximum; consider adding Medigap or MA" },
       { icon: "alert", text: "Late Part B enrollment penalty: 10% per 12-month period without coverage, permanent" },
@@ -40120,14 +40102,14 @@ export const coverageArticles: CoverageArticleData[] = [
     relatedTopics: [
       { title: "What Does Medicare Part A Cover?", description: "Full breakdown of inpatient hospital, SNF, hospice, and home health benefits.", slug: "what-does-medicare-part-a-cover" },
       { title: "What Does Medicare Part B Cover?", description: "Complete guide to outpatient services, preventive care, and DME under Part B.", slug: "what-does-medicare-part-b-cover" },
-      { title: "Medicare Costs in 2026", description: "All 2026 premiums, deductibles, and coinsurance amounts for Parts A, B, C, and D.", slug: "medicare-costs-in-2026-premiums-deductibles-and-key-changes" },
+      { title: "Medicare Part B Premiums", description: "See 2027 monthly premiums and income adjustments.", slug: "medicare-part-b-premiums" },
       { title: "Original Medicare vs. Medicare Advantage", description: "Compare Original Medicare (Parts A and B) with Medicare Advantage plans.", slug: "original-medicare-vs-medicare-advantage" },
       { title: "Medicare Parts A, B, C, and D Explained", description: "Simple overview of all four parts of Medicare and what each covers.", slug: "medicare-parts-a-b-c-and-d-explained-simply" },
     ],
     sidebarRelatedLinks: [
       "what-does-medicare-part-a-cover",
       "what-does-medicare-part-b-cover",
-      "medicare-costs-in-2026-premiums-deductibles-and-key-changes",
+      "medicare-part-b-premiums",
       "original-medicare-vs-medicare-advantage",
       "what-is-a-medicare-supplement-plan-and-who-needs-one",
       "medicare-initial-enrollment-period",
@@ -40139,7 +40121,7 @@ export const coverageArticles: CoverageArticleData[] = [
     relatedSlugs: [
       "what-does-medicare-part-a-cover",
       "what-does-medicare-part-b-cover",
-      "medicare-costs-in-2026-premiums-deductibles-and-key-changes",
+      "medicare-part-b-premiums",
       "original-medicare-vs-medicare-advantage",
       "medicare-parts-a-b-c-and-d-explained-simply",
       "what-is-a-medicare-supplement-plan-and-who-needs-one",
