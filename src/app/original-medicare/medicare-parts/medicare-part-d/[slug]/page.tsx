@@ -46,7 +46,7 @@ export default async function Page({
     "headline": page.metaTitle,
     "description": page.metaDescription,
     "url": pageUrl,
-    "dateModified": "2026-06-15",
+    "dateModified": ["medicare-part-d-cost", "part-d-costs"].includes(slug) ? "2026-12-17" : "2026-06-15",
     "author": { "@type": "Organization", "name": "MedicareFAQ" },
     "publisher": {
       "@type": "Organization",
