@@ -4802,7 +4802,6 @@ export const blogArticles: BlogArticleData[] = [
   },
 
   {
-    dateUpdated: "2026-11-25",
     slug: "medicare-reverification-rule",
     seo: {
       focusKeyword: "",
