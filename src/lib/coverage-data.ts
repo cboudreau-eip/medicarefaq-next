@@ -4506,16 +4506,16 @@ export const coverageArticles: CoverageArticleData[] = [
   {
     slug: "does-medicare-cover-pre-existing-conditions",
     seo: {
-      title: "Does Medicare Cover Pre-Existing Conditions? (2026 Guide)",
-      description: "Medicare covers pre-existing conditions with no waiting periods or denials. Learn how Original Medicare, Medicare Advantage, and Medigap handle pre-existing conditions in 2026.",
+      title: "Does Medicare Cover Pre-Existing Conditions? (2027 Guide)",
+      description: "Learn how Medicare covers pre-existing conditions in 2027, what you pay for care and when a Medigap waiting period may apply.",
       canonical: "https://www.medicarefaq.com/faqs/does-medicare-cover-pre-existing-conditions/",
       ogImage: "/images/medicarefaq-cover.jpg",
       focusKeyword: "does medicare cover pre-existing conditions",
     },
     title: "Does Medicare Cover Pre-Existing Conditions?",
-    subtitle: "Yes. Original Medicare and Medicare Advantage cannot deny you coverage or charge higher premiums because of pre-existing health conditions. Medigap plans also cover pre-existing conditions if you enroll during your Open Enrollment Period. Here is how each part of Medicare handles pre-existing conditions in 2026.",
+    subtitle: "Original Medicare and Medicare Advantage cover eligible care for pre-existing conditions once coverage begins. Medigap has separate rules for enrollment and waiting periods.",
     category: "Medicare Coverage",
-    dateUpdated: "July 14, 2026",
+    dateUpdated: "December 17, 2026",
     lastReviewed: "2026-07-14",
     author: {
       name: "David Haass",
@@ -4531,16 +4531,16 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     readTime: "9 min read",
     quickAnswer: {
-      text: "Yes. Medicare covers pre-existing conditions without waiting periods, exclusions, or higher premiums. Original Medicare (Parts A and B) accepts all eligible beneficiaries regardless of health status. Medicare Advantage plans cannot deny enrollment based on pre-existing conditions. Medigap plans cover pre-existing conditions when you enroll during your 6-month Open Enrollment Period, which starts the month your Part B begins. Outside that window, insurers can use medical underwriting and may deny coverage or impose a waiting period of up to 6 months.",
+      text: "Yes. Original Medicare and Medicare Advantage do not impose a waiting period because of a pre-existing condition. The usual coverage rules and costs still apply. A Medigap insurer may have a waiting period for certain pre-existing conditions even during Medigap Open Enrollment.",
       badges: [
         { plan: "Original Medicare", status: "covered" },
         { plan: "Medicare Advantage", status: "covered" },
         { plan: "Medigap (during OEP)", status: "covered" }],
     },
     comparisonTable: [
-      { planType: "Original Medicare (Parts A & B)", coverage: "Fully Covered", icon: "check-circle", notes: "No health questions, no waiting periods, no denials based on health status" },
-      { planType: "Medicare Advantage (Part C)", coverage: "Fully Covered", icon: "check-circle", notes: "Cannot deny enrollment or charge more for pre-existing conditions" },
-      { planType: "Medigap (Medicare Supplement)", coverage: "Covered During OEP", icon: "check-circle", notes: "Guaranteed issue during 6-month OEP; underwriting applies outside OEP" },
+      { planType: "Original Medicare (Parts A & B)", coverage: "No health exclusion", icon: "check-circle", notes: "No health questions, no waiting periods, no denials based on health status" },
+      { planType: "Medicare Advantage (Part C)", coverage: "No health exclusion", icon: "check-circle", notes: "Cannot deny enrollment or charge more for pre-existing conditions" },
+      { planType: "Medigap (Medicare Supplement)", coverage: "Timing matters", icon: "check-circle", notes: "Open enrollment protects your right to buy. Check whether a waiting period applies." },
       { planType: "Medicare Part D", coverage: "Fully Covered", icon: "check-circle", notes: "Cannot deny enrollment; formulary determines which drugs are covered" }],
     planBreakdowns: [
       {
@@ -4559,7 +4559,7 @@ export const coverageArticles: CoverageArticleData[] = [
         coverageLabel: "Covered",
         coverageType: "covered",
         paragraphs: [
-          "Yes, [Medicare Advantage plans](/blog/key-questions-to-ask-when-comparing-medicare-advantage-plans) will cover pre-existing conditions. This is one of the features that attract beneficiaries to Advantage plans. However, they don’t consider all the out-of-pocket costs you have to pay when you go to the doctor. Those with a chronic condition will get better long-term benefits with a Medicare Supplement (Medigap) Plan."],
+          "[Medicare Advantage plans](/blog/key-questions-to-ask-when-comparing-medicare-advantage-plans/) cover eligible care for pre-existing conditions. Compare specialist copays, drug coverage, prior authorization and provider networks to estimate what you would pay for ongoing care."],
       },
       {
         planName: "Medicare Supplement (Medigap)",
@@ -4568,9 +4568,9 @@ export const coverageArticles: CoverageArticleData[] = [
         coverageLabel: "Varies",
         coverageType: "partial",
         paragraphs: [
-          "Yes, [Medicare Supplements cover pre-existing conditions](/blog/medicare-supplement-and-pre-existing-conditions-what-you-need-to-know) as long as you enroll at the right time. When purchasing a Medicare Supplement plan during your Medigap Open Enrollment Period, you’re automatically eligible for coverage.",
-          "During this period, you’re granted [Guaranteed Issue Rights](/faqs/medicare-supplement-open-enrollment). Private insurance companies offering Medigap plans cannot deny you coverage or increase your rates due to any pre-existing health conditions.",
-          "If you don’t enroll during your [Open Enrollment Period](/blog/your-guide-to-medicare-enrollment-periods-when-to-sign-up), you can be denied coverage or charges a higher premium due to pre-existing health conditions."],
+          "[Medigap and pre-existing conditions](/blog/medicare-supplement-and-pre-existing-conditions-what-you-need-to-know/) involve two separate questions. Can the insurer decline your application? When will it pay your share of costs for the condition?",
+          "Your federal [Medigap Open Enrollment Period](/faqs/medicare-supplement-open-enrollment/) lasts six months starting the first month you are at least 65 and enrolled in Part B. During this window, insurers cannot reject you or charge more because of your health. A policy can still delay payment for up to six months for a condition diagnosed or treated in the six months before coverage began.",
+          "During open enrollment, prior continuous creditable health coverage can shorten or eliminate the wait. Ask the insurer to review your coverage dates. Outside this window, underwriting may apply unless you have guaranteed issue rights or state protections."],
       }],
     faqs: [
       {
@@ -4579,7 +4579,7 @@ export const coverageArticles: CoverageArticleData[] = [
       },
       {
         question: "Is there a waiting period for pre-existing conditions with Medicare?",
-        answer: "No. Original Medicare and Medicare Advantage have no waiting periods for pre-existing conditions. Coverage begins on your effective date for all conditions. Medigap plans enrolled during your OEP also have no waiting period. However, if you enroll in Medigap outside your OEP and are accepted with underwriting, the insurer may impose a waiting period of up to 6 months for conditions treated in the 6 months before your policy start date.",
+        answer: "Original Medicare and Medicare Advantage have no special waiting period for pre-existing conditions. A Medigap waiting period can last up to six months. Original Medicare continues paying its share for covered care while you wait.",
       },
       {
         question: "What pre-existing conditions does Medicare cover?",
@@ -4591,11 +4591,11 @@ export const coverageArticles: CoverageArticleData[] = [
       },
       {
         question: "Can I get a Medigap plan with a pre-existing condition?",
-        answer: "Yes, if you apply during your 6-month Medigap Open Enrollment Period (starts the month your Part B begins). During this window, insurers must accept you at standard rates regardless of health. Outside this window, you may be denied or charged more. Some states (New York, Connecticut, Massachusetts, Maine, Vermont) offer year-round guaranteed issue protections.",
+        answer: "Yes. During your federal Medigap Open Enrollment Period, an insurer cannot decline you because of a health condition. Ask when the policy will begin paying for that condition. State protections and federal guaranteed issue rights can also apply.",
       },
       {
         question: "What happens if I miss my Medigap Open Enrollment Period?",
-        answer: "If you miss your OEP, Medigap insurers can use medical underwriting to evaluate your application. They may deny coverage, charge higher premiums, or impose a pre-existing condition waiting period. Your alternatives include staying on Original Medicare and paying the 20% coinsurance out of pocket, enrolling in a Medicare Advantage plan (which must accept you), or waiting for a Guaranteed Issue event.",
+        answer: "An insurer may ask health questions, charge more or decline your application. Check with your State Health Insurance Assistance Program about guaranteed issue rights and state rules before canceling existing coverage.",
       },
       {
         question: "Does Medicare cover pre-existing conditions for people under 65?",
@@ -4609,10 +4609,10 @@ export const coverageArticles: CoverageArticleData[] = [
     quickReference: [
       { icon: "check", text: "<strong>Original Medicare</strong> covers all pre-existing conditions with no waiting periods or denials" },
       { icon: "check", text: "<strong>Medicare Advantage</strong> must accept all eligible beneficiaries regardless of health status" },
-      { icon: "alert", text: "<strong>Medigap</strong> covers pre-existing conditions during your 6-month OEP; underwriting applies outside that window" },
+      { icon: "alert", text: "<strong>Medigap:</strong> Ask about waiting periods and how prior coverage affects them." },
       { icon: "check", text: "<strong>Part D</strong> cannot deny enrollment based on health; formulary determines drug coverage" },
-      { icon: "info", text: "<strong>2026 costs:</strong> Part A deductible $1,736, Part B deductible $283, Part B premium $202.90/month" },
-      { icon: "info", text: "<strong>Part D cap:</strong> $2,100 maximum out-of-pocket for prescription drugs in 2026" }],
+      { icon: "info", text: "<strong>2027 Original Medicare:</strong> $1,776 inpatient deductible per benefit period, $292 annual Part B deductible and $209.40 standard monthly Part B premium." },
+      { icon: "info", text: "<strong>2027 Part D:</strong> $2,400 annual out-of-pocket limit for covered drugs. Eligible payments toward the deductible of up to $700 count toward this limit." }],
     relatedTopics: [
       { title: "Can You Be Denied a Medicare Supplement Plan?", description: "Learn when Medigap insurers can deny your application and what your options are.", slug: "can-you-be-denied-a-medicare-supplement-plan" },
       { title: "Medicare Supplement Open Enrollment Period", description: "Understand your guaranteed issue rights during the Medigap OEP.", slug: "medicare-supplement-open-enrollment" },
@@ -22440,7 +22440,7 @@ export const coverageArticles: CoverageArticleData[] = [
     title: "Does Medicare Cover Alzheimer's Care?",
     subtitle: "Medicare covers a broad range of Alzheimer's-related services - from diagnosis and physician visits to home health care and skilled nursing - but does not cover long-term custodial care. Here's what you need to know.",
     category: "Medicare Coverage",
-    dateUpdated: "April 14, 2026",
+    dateUpdated: "December 17, 2026",
     lastReviewed: "2026-05-18",
     author: { name: "David Haass", initials: "DH", role: "Author", bio: "David Haass is a licensed Medicare insurance agent with years of experience helping beneficiaries understand their coverage options." },
     reviewer: {
@@ -22490,7 +22490,7 @@ export const coverageArticles: CoverageArticleData[] = [
           "Memory care facility room and board",
           "24-hour supervision or companion care",
           "Non-medical personal care services"],
-        costNote: "You pay 20% coinsurance after your $283 annual Part B deductible for most covered services. A Medigap plan can cover this 20%, significantly reducing your out-of-pocket costs.",
+        costNote: "In 2027, you generally pay 20% of the Medicare-approved amount after meeting the $292 annual Part B deductible. A Medigap policy may help with coinsurance.",
       },
       {
         planName: "Medicare Part a (Inpatient & Skilled Nursing)",
@@ -22500,9 +22500,9 @@ export const coverageArticles: CoverageArticleData[] = [
         coverageType: "partial",
         statusBadge: "Covered for acute hospital stays and short-term skilled nursing",
         paragraphs: [
-          "[Medicare Part A](/original-medicare/medicare-parts/medicare-part-a) covers inpatient hospital stays when an Alzheimer's patient requires acute medical treatment - for example, for a fall, infection, or behavioral crisis. Part A covers the first 60 days of a hospital stay after you pay the $1,736 per-benefit-period deductible.",
-          "Part A also covers short-term [skilled nursing facility (SNF) care](/faqs/medicare-coverage-for-skilled-nursing-facilities) following a qualifying hospital stay of at least 3 days. Medicare covers days 1–20 in full, and days 21–100 with a $217/day coinsurance. After 100 days, Medicare coverage ends.",
-          "This is a critical distinction for Alzheimer's families: Medicare covers skilled care (nursing, therapy, wound care) but does not cover custodial care (help with daily activities). Once a patient no longer needs skilled services, Medicare coverage ends - even if they still require 24-hour supervision."],
+          "[Medicare Part A](/original-medicare/medicare-parts/medicare-part-a) covers inpatient hospital stays when an Alzheimer's patient requires acute medical treatment - for example, for a fall, infection, or behavioral crisis. Part A covers the first 60 days of a hospital stay after you pay the $1,776 deductible per benefit period in 2027.",
+          "For [skilled nursing facility care](/faqs/medicare-coverage-for-skilled-nursing-facilities/), Original Medicare generally requires at least three consecutive inpatient days, excluding discharge day. Observation time does not count. You also need daily skilled care and must meet other requirements. Coverage can end before day 100 if you stop qualifying.",
+          "This is a critical distinction for Alzheimer's families: Medicare covers skilled care (nursing, therapy, wound care) but does not cover custodial care (help with daily activities). Once a patient no longer needs skilled services, Medicare coverage of the facility stay generally ends - even if they still require 24-hour supervision."],
         whatItCovers: [
           "Inpatient hospital stays for acute medical conditions",
           "Short-term skilled nursing facility care following a 3-day hospital stay (up to 100 days per benefit period)",
@@ -22515,9 +22515,9 @@ export const coverageArticles: CoverageArticleData[] = [
         callout: {
           type: "warning",
           title: "The Custodial Care Gap",
-          text: "Medicare's most significant limitation for Alzheimer's patients is that it does not cover custodial care - the ongoing help with daily activities that most Alzheimer's patients eventually need. This care can cost $5,000–$10,000+ per month in a memory care facility. Long-term care insurance or Medicaid (for those who qualify) are the primary options for covering these costs.",
+          text: "Medicare does not pay for long-term custodial care when help with daily activities is the only care needed. Ask facilities to separate room, board and personal care from medical services on their estimates. Check Medicaid eligibility and any long-term care policy separately.",
         },
-        costNote: "Part A deductible: $1,736 per benefit period. SNF coinsurance: $0 for days 1–20, $217/day for days 21–100. After day 100, you pay 100% of costs.",
+        costNote: "In 2027, Part A inpatient coinsurance is $0 for days 1–60 after the deductible and $444 daily for days 61–90. For covered skilled nursing facility care, daily coinsurance is $0 for days 1–20 and $222 for days 21–100 per benefit period. You pay all facility costs after those covered days run out.",
       },
       {
         planName: "Medicare Part D (Prescription Drugs)",
@@ -22539,7 +22539,7 @@ export const coverageArticles: CoverageArticleData[] = [
         whatItDoesntCover: [
           "Leqembi (lecanemab) - covered under Part B instead",
           "Medications not on your plan's formulary"],
-        costNote: "In 2026, the maximum out-of-pocket cap for Part D is $2,100, providing significant protection for those on expensive medications.",
+        costNote: "In 2027, Part D plans can have a deductible of up to $700. Qualifying payments count toward the $2,400 annual limit for covered Part D drugs. Premiums, noncovered prescriptions and medications billed under Part B do not count toward this limit.",
       },
       {
         planName: "Medicare Advantage (Part C)",
@@ -22573,12 +22573,12 @@ export const coverageArticles: CoverageArticleData[] = [
         statusBadge: "Covers cost-sharing gaps - not custodial care",
         paragraphs: [
           "[Medigap plans](/medicare-supplement-plans) cover the cost-sharing gaps left by Original Medicare - deductibles, coinsurance, and copays. For Alzheimer's patients who use significant medical services, this protection can be extremely valuable.",
-          "[Medigap Plan G](/medicare-supplement-plans/plan-g) is the most comprehensive option for new Medicare enrollees. It covers the Part A deductible ($1,736), Part A coinsurance for hospital stays and SNF care, and 100% of Part B coinsurance after the $283 annual deductible.",
+          "Standard [Medigap Plan G](/medicare-supplement-plans/plan-g/) pays the $1,776 Part A hospital deductible and coinsurance for covered inpatient and skilled nursing stays. It also pays Part B coinsurance for covered services after you meet the $292 annual deductible in 2027.",
           "Medigap does not cover long-term custodial care. Families planning for Alzheimer's care should consider long-term care insurance, Medicaid planning, or self-funding strategies for custodial care costs."],
         whatItCovers: [
-          "Part A hospital deductible ($1,736 per benefit period)",
+          "Part A hospital deductible ($1,776 per benefit period)",
           "Part A coinsurance for hospital stays beyond 60 days",
-          "Part A SNF coinsurance ($217/day for days 21–100)",
+          "Part A SNF coinsurance ($222 per covered day for days 21–100)",
           "Part B coinsurance (20%) for physician visits, therapy, and outpatient services",
           "Part B excess charges (Plan G and Plan F only)"],
         whatItDoesntCover: [
