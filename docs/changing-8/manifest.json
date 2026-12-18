@@ -1,0 +1,27 @@
+[
+  {
+    "key": "colorado-changing-coverage",
+    "slug": "colorado",
+    "path": "/medicare-by-state/colorado/changing-medicare-coverage/"
+  },
+  {
+    "key": "new-jersey-changing-coverage",
+    "slug": "new-jersey",
+    "path": "/medicare-by-state/new-jersey/changing-medicare-coverage/"
+  },
+  {
+    "key": "new-hampshire-changing-coverage",
+    "slug": "new-hampshire",
+    "path": "/medicare-by-state/new-hampshire/changing-medicare-coverage/"
+  },
+  {
+    "key": "north-carolina-changing-coverage",
+    "slug": "north-carolina",
+    "path": "/medicare-by-state/north-carolina/changing-medicare-coverage/"
+  },
+  {
+    "key": "louisiana-changing-coverage",
+    "slug": "louisiana",
+    "path": "/medicare-by-state/louisiana/changing-medicare-coverage/"
+  }
+]

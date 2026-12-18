@@ -4,28 +4,32 @@
   "name": "New Hampshire",
   "title": "Changing Medicare Coverage in New Hampshire",
   "seoTitle": "Changing Medicare Coverage in New Hampshire: Switching Guide",
-  "description": "Review New Hampshire Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.",
-  "checked": "December 11, 2026",
+  "description": "Check how to change a New Hampshire Medicare SELECT policy, compare issue-age premiums and protect your Medigap options when a health plan ends.",
+  "checked": "December 18, 2026",
   "date": "2026-12-11",
   "ship": "New Hampshire SHIP / Aging and Disability Resource Centers",
   "phone": "1-866-634-9412",
   "shipUrl": "https://www.shiphelp.org/ships/new-hampshire/",
   "path": "/medicare-by-state/new-hampshire/changing-medicare-coverage/",
   "keyTakeaways": [
-    "New Hampshire’s Medigap rules include initial Part B protections regardless of age and specific rights after qualifying coverage loss; document the event before switching.",
-    "A Medigap purchase right and a Medicare Advantage election period are separate checks.",
-    "Confirm replacement approval, providers, prescriptions and start dates before ending current coverage."
+    "Read the policy name before assuming a hospital network means you have Advantage.",
+    "After six months with SELECT, ask your issuer for comparable options without network restrictions.",
+    "Check which age each company used to set your new premium."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the coverage change you want",
-      "id": "start-here"
+      "id": "start-here",
+      "text": "Will your New Hampshire supplement pay at the hospital you want?"
     },
     {
       "type": "paragraph",
-      "content": "For a New Hampshire coverage change, begin with the current policy, Part B start date and any notice explaining why coverage is ending. A voluntary search for a lower premium, an Advantage nonrenewal and a Medicare SELECT replacement can involve different Medigap rules."
+      "content": "A patient near the Connecticut River gets a referral to a Vermont hospital. The office accepts Original Medicare, yet the patient’s secondary insurer asks her to use a different facility. Her policy says Medicare SELECT."
+    },
+    {
+      "type": "paragraph",
+      "content": "SELECT is a form of Medigap. It can require use of certain providers for full supplemental benefits. Before rescheduling, ask the company to check the specific hospital, type of care and any exceptions. If the restriction affects future treatment too, ask about removing it."
     },
     {
       "type": "table",
@@ -50,13 +54,13 @@
     },
     {
       "type": "paragraph",
-      "content": "For the broader coverage comparison, start with the [New Hampshire Medicare hub](/medicare-by-state/new-hampshire/). The optional comparison form below does not change or cancel your current coverage."
+      "content": "The [New Hampshire Medicare hub](/medicare-by-state/new-hampshire/) explains your coverage options. Using the comparison form below will not change your enrollment."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Match the change to a Medicare enrollment window",
-      "id": "timing"
+      "id": "timing",
+      "text": "When can you make the change?"
     },
     {
       "type": "table",
@@ -73,8 +77,8 @@
         ],
         [
           "January 1–March 31, for current Advantage enrollees",
-          "Make one Advantage change or return to Original Medicare and add Part D",
-          "Generally the first of the following month"
+          "Switch Advantage plans once or return to Original Medicare with the option to join Part D",
+          "Usually the first day of the month after the plan receives your request"
         ],
         [
           "A qualifying Special Enrollment Period",
@@ -85,29 +89,25 @@
     },
     {
       "type": "paragraph",
-      "content": "These are federal health and drug-plan rules. They do not independently guarantee acceptance into Medigap. See [Medicare’s enrollment guidance](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan) and our [Medicare enrollment-period guide](/original-medicare/medicare-enrollment-periods/)."
+      "content": "Find two start dates on your records. The Part B date helps determine your initial supplement rights. The date your SELECT coverage took effect tells you when you reach six months under that policy. Consult the [Medicare election calendar](/original-medicare/medicare-enrollment-periods/) if you also plan to change a private health or drug plan."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "New Hampshire rules for initial enrollment and replacement",
-      "id": "medigap"
+      "id": "medigap",
+      "text": "How to request a supplement without a restricted network"
     },
     {
       "type": "paragraph",
-      "content": "[New Hampshire rule Ins 1905.13](https://gc.nh.gov/rules/state_agencies/ins1900.html) protects applications before or during the six-month period beginning with the first month of Part B, without regard to age. Health status cannot be used to deny or condition the available policy or discriminate in its price during that protected period. Prior creditable coverage also matters for any permitted preexisting-condition waiting period."
+      "content": "New Hampshire rule Ins 1905.12(o) lets a SELECT member request a replacement from the same issuer. Once the contract has been in force for six months, the company must make its available comparable or lesser policies without network restrictions accessible without evidence of insurability."
     },
     {
       "type": "paragraph",
-      "content": "Ins 1905.14 addresses qualifying losses, including certain plan terminations and moves outside a service area. For covered involuntary terminations, the application period starts with the notice and generally ends 63 days after coverage ends. Save the notice and verify the exact protected designs for your circumstances. Federal restrictions on Plans C and F still apply to people newly eligible for Medicare in 2020 or later."
+      "content": "The rule identifies specific additions that can put a proposed switch outside this protection. Check whether the new policy adds coverage for the Part A deductible, at-home recovery services or Part B excess charges. Ask the issuer to mark any of those benefits missing from your current contract."
     },
     {
       "type": "paragraph",
-      "content": "Medicare SELECT has a specific replacement path under Ins 1905.12(o): after a SELECT policy has been in force for six months, the issuer must offer an available non-network Medigap policy with comparable or lesser benefits without evidence of insurability. This is a same-issuer right with benefit limits, not permission to choose any policy from any carrier. Ask the issuer to identify the eligible replacements in writing."
-    },
-    {
-      "type": "paragraph",
-      "content": "Ins 1905.17(j) requires issue-age rating for the policies governed by that provision. Issue-age does not mean a premium can never rise. When replacing a policy, compare the replacement’s issue-age basis, discounts and rate history with the existing contract; a lower first quote is not proof of lower lifetime cost."
+      "content": "Review [New Hampshire Medigap policies](/medicare-supplement-plans/new-hampshire/) before contacting a competitor. The SELECT conversion rule applies to your own insurer. A different company can ask health questions unless you qualify for open enrollment or [another guaranteed issue right](/faqs/medicare-guaranteed-issue/)."
     },
     {
       "type": "table",
@@ -135,71 +135,32 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Illustrative transition: a New Hampshire resident who has held SELECT for a year wants fewer network restrictions. The resident asks the current issuer for eligible non-network policies under the state’s SELECT provision, compares written benefits and premiums, and confirms the replacement date. A quote from an unrelated carrier needs a separate acceptance check."
+      "type": "heading",
+      "level": 2,
+      "id": "advantage-to-original",
+      "text": "If the network belongs to Medicare Advantage"
     },
     {
       "type": "paragraph",
-      "content": "For benefits and policy options, read the [New Hampshire Medicare Supplement guide](/medicare-supplement-plans/new-hampshire/). Our [national guaranteed-issue guide](/faqs/medicare-guaranteed-issue/) explains how other qualifying events can create protections. Confirm the rule and its deadline for your own application."
+      "content": "Look for HMO or PPO on the membership card and confirm your enrollment with Medicare. An Advantage member considering [a switch to Original Medicare](/faqs/switch-medicare-advantage-to-medicare-supplement/) needs permission to change plans at that time. The six-month SELECT rule cannot end an Advantage membership."
+    },
+    {
+      "type": "paragraph",
+      "content": "If the company withdraws your Advantage plan from your area, retain its letter. For covered involuntary terminations under Ins 1905.14(c)(2), the supplement period starts when you receive notice and runs through 63 days after coverage ends. Coordinate [New Hampshire prescription benefits](/medicare-part-d/new-hampshire/) separately so the pharmacy can process your next refill."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Leaving Medicare Advantage for Original Medicare",
-      "id": "advantage-to-original"
+      "id": "compare-plans",
+      "text": "What age did the insurer use for this price?"
     },
     {
       "type": "paragraph",
-      "content": "Treat this as three coordinated decisions: the Medicare election, any Medigap application and prescription coverage. Medicare’s [Open Enrollment guidance](https://www.medicare.gov/health-drug-plans/open-enrollment) notes that returning to Original Medicare may require a separate drug plan and that Medigap purchase opportunities are limited. Do not treat an agent’s estimate as an issued policy."
-    },
-    {
-      "type": "list",
-      "items": [
-        "Ask the prospective Medigap insurer to identify the applicable protection or underwriting requirements and confirm acceptance and the requested effective date.",
-        "Confirm how and when your Advantage enrollment will end under the election period you are using.",
-        "Compare a compatible stand-alone Part D plan if you need prescription coverage, and coordinate its start with the change.",
-        "Keep written confirmations and verify which coverage applies to appointments and refills around the transition."
-      ],
-      "ordered": true
+      "content": "New Hampshire’s rate filing rule Ins 1905.17(j) calls for issue-age pricing for new policies subject to that rule. Someone who bought coverage at 65 and shops again at 74 should ask what age the current company uses for a conversion and what age a competing company will use for a new sale."
     },
     {
       "type": "paragraph",
-      "content": "Read our [Advantage-to-Medicare-Supplement guide](/faqs/switch-medicare-advantage-to-medicare-supplement/) for the national process. If you have employer or retiree coverage, consult its benefits administrator before making changes."
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Compare plans and carriers before submitting applications",
-      "id": "compare-plans"
-    },
-    {
-      "type": "paragraph",
-      "content": "For New Hampshire residents who receive care in Maine, Vermont or Massachusetts, check the actual provider and policy terms. Compare a standard Medigap policy with SELECT network restrictions, and verify out-of-state providers in any Advantage plan under consideration. For carriers offering matching Medigap benefits, compare issue-age assumptions, discounts, renewal pricing and service separately from the standardized benefit package."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Comparison in New Hampshire",
-        "What to verify"
-      ],
-      "rows": [
-        [
-          "Existing SELECT versus same-issuer non-network replacement",
-          "Confirm six months in force, comparable-or-lesser benefits and the issuer’s eligible alternatives."
-        ],
-        [
-          "Same Medigap design from different carriers",
-          "Compare issue-age assumptions, discounts and acceptance requirements."
-        ],
-        [
-          "Plan G versus Plan N",
-          "Compare retained cost sharing and provider practices, including out-of-state care."
-        ]
-      ]
-    },
-    {
-      "type": "paragraph",
-      "content": "For standard benefits, Plan G covers Part B excess charges while Plan N does not; Plan N also has copays of up to $20 for some office visits and up to $50 for an emergency-room visit that does not lead to inpatient admission. Neither covers the Part B deductible. Use [Medicare’s benefit chart](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits) to compare costs you would retain. Federal restrictions on Plans C and F for people newly eligible for Medicare on or after January 1, 2020 still apply. A benefit comparison does not establish that a particular replacement qualifies for your state’s switching protection."
+      "content": "Compare the monthly amounts on the same payment schedule. Issue-age pricing still allows changes in the underlying rates. For the hospital example, ask what the old policy would leave unpaid at the referred facility and weigh that bill against the yearly premium difference."
     },
     {
       "type": "table",
@@ -227,18 +188,10 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Compare the full year’s expected costs, not just a monthly premium. Record each quote’s date, coverage year and assumptions. For an Advantage plan, include medical copays and the medical out-of-pocket limit; for drug coverage, price the same prescription list at the same pharmacies. This guide does not rank carriers or identify one best plan for every resident."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use the [New Hampshire Part D guide](/medicare-part-d/new-hampshire/) for drug-plan comparisons. If age or disability affects your choices, see [Medicare under 65 in New Hampshire](/medicare-by-state/new-hampshire/medicare-under-65/). Before dropping coverage because of cost, review [help paying Medicare costs in New Hampshire](/medicare-by-state/new-hampshire/help-paying-medicare-costs/)."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "What changes nationally, by state and by county",
-      "id": "differences"
+      "id": "differences",
+      "text": "Which rules depend on where you live?"
     },
     {
       "type": "table",
@@ -255,8 +208,8 @@
         ],
         [
           "New Hampshire",
-          "The state Medigap protections described above",
-          "Your age, coverage history, benefit choice or application date may determine access"
+          "SELECT conversions",
+          "Get the current issuer’s list of eligible policies without network restrictions."
         ],
         [
           "County, service area and local providers",
@@ -273,37 +226,38 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Moving, losing coverage or receiving a termination notice",
-      "id": "moving"
+      "id": "moving",
+      "text": "If Part B began less than six months ago"
     },
     {
       "type": "paragraph",
-      "content": "A qualifying move can create a Special Enrollment Period for Advantage or Part D. If you notify the plan before an eligible move, the opportunity generally begins the month before the move and lasts through two full months afterward. Medicare also describes other events with different deadlines, including Medicaid loss and plan termination. Check the [specific event on Medicare.gov](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods) rather than applying one deadline to every situation."
+      "content": "New Hampshire protects initial applications before or during the six months starting with the first Part B month, regardless of age. Someone whose Part B starts in August has an initial period running through January. You may have choices now even if you just joined SELECT."
     },
     {
       "type": "paragraph",
-      "content": "A Medigap replacement is a separate question. Tell your insurer about a permanent address change and ask whether the existing policy can continue and whether the rate changes. Before replacing it, confirm the destination state’s protections. Temporary travel and a permanent move should not be treated as the same event. Keep termination letters and other evidence needed to document a protected application."
+      "content": "Bring proof of prior insurance. For a qualifying initial applicant, six continuous months of creditable coverage as of application prevent a pre-existing condition exclusion. Less coverage reduces a permitted exclusion by the applicable credit."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Your coverage-change checklist",
-      "id": "checklist"
+      "id": "checklist",
+      "text": "Questions for the company before you change"
     },
     {
       "type": "list",
       "items": [
-        "Write down the current and proposed coverage, policy or plan IDs, and reason for switching.",
-        "Document the Medicare election period and any separate Medigap right, including all dates and eligibility evidence.",
-        "Compare exact benefits, providers, pharmacies and annual costs using the same assumptions.",
-        "Obtain written acceptance and effective dates, then coordinate the old coverage’s end date through the appropriate process.",
-        "Confirm cards and enrollment records; check the first refill or appointment after the transition."
-      ],
-      "ordered": true
+        "When will I complete six months under this particular SELECT contract?",
+        "Which of your policies removes the hospital restriction without adding a disqualifying benefit?",
+        "What will I pay each month, and when will my new policy cover the hospital visit?"
+      ]
     },
     {
       "type": "paragraph",
-      "content": "Ask about any applicable Medigap replacement free-look rights and premium obligations before canceling a policy; [Medicare explains switching and cancellation considerations](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies). For free, independent help in New Hampshire, contact [New Hampshire SHIP / Aging and Disability Resource Centers](https://www.shiphelp.org/ships/new-hampshire/) at **1-866-634-9412**. Medicare is available at **1-800-633-4227** (TTY **1-877-486-2048**)."
+      "content": "For individual counseling, call [New Hampshire SHIP / Aging and Disability Resource Centers](https://www.shiphelp.org/ships/new-hampshire/) at **1-866-634-9412**. You can also call Medicare at **1-800-633-4227** (TTY **1-877-486-2048**)."
+    },
+    {
+      "type": "paragraph",
+      "content": "Related guides include [Medicare before age 65 in New Hampshire](/medicare-by-state/new-hampshire/medicare-under-65/) and [help with Medicare costs in New Hampshire](/medicare-by-state/new-hampshire/help-paying-medicare-costs/)."
     },
     {
       "type": "heading",
@@ -313,7 +267,7 @@
     },
     {
       "type": "paragraph",
-      "content": "Reviewed December 11, 2026. State protections and implementation guidance can change. Plan availability, networks and drug details must be checked for the intended coverage year. Examples are illustrative and are not insurance quotes or individual eligibility decisions."
+      "content": "Reviewed December 18, 2026. Examples illustrate decisions and dates. Verify premiums, providers and prescription coverage for your address and plan year."
     },
     {
       "type": "list",
@@ -325,22 +279,21 @@
         "[Medicare: changing Medigap](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies)",
         "[New Hampshire SHIP / Aging and Disability Resource Centers](https://www.shiphelp.org/ships/new-hampshire/)",
         "[Medicare: Medigap benefit comparison](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)"
-      ],
-      "ordered": false
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Does New Hampshire’s initial Medigap protection include people under 65?",
-      "a": "Yes. Ins 1905.13 applies its initial Part B enrollment protection without regard to age. Confirm your application timing and any waiting-period credit for prior coverage."
+      "q": "Does a Vermont referral mean I need a new supplement?",
+      "a": "Check the facility against the actual terms of your policy. A state line alone does not tell you whether the network restriction applies."
     },
     {
-      "q": "Can I replace New Hampshire Medicare SELECT without health underwriting?",
-      "a": "After the policy has been in force for six months, the rule provides a same-issuer route to available non-network coverage with comparable or lesser benefits. Ask the issuer which policies qualify."
+      "q": "Can I use this rule to buy a competitor’s plan?",
+      "a": "The six-month SELECT conversion applies to offers from your current company. Ask a competing insurer to explain its acceptance rules separately."
     },
     {
-      "q": "Does issue-age pricing mean my premium will never increase?",
-      "a": "No. Issue-age describes the rating basis; it is not a promise of a permanently fixed premium. Compare the replacement’s pricing assumptions and future rate-change terms."
+      "q": "Do I have to change my prescription plan too?",
+      "a": "If you keep Original Medicare and only replace the supplement, your existing stand-alone drug plan can continue."
     }
   ],
   "sources": [
@@ -372,5 +325,6 @@
       "Medicare: Medigap benefit comparison",
       "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
     ]
-  ]
+  ],
+  "modified": "2026-12-18"
 }
