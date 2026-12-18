@@ -10109,7 +10109,7 @@ export const coverageArticles: CoverageArticleData[] = [
   title: "Does Medicare Cover Atrial Fibrillation (AFib)?",
   subtitle: "Yes - Medicare covers AFib treatments including cardioversion, catheter ablation, EKGs, and heart monitors when medically necessary. Learn what each part of Medicare covers and how to reduce your out-of-pocket costs.",
   category: "Medicare Coverage",
-  dateUpdated: "April 14, 2026",
+  dateUpdated: "December 18, 2027",
   lastReviewed: "2026-05-18",
   author: {
     name: "David Haass",
@@ -10194,7 +10194,7 @@ export const coverageArticles: CoverageArticleData[] = [
       "Routine checkups not related to AFib diagnosis",
       "Experimental or non-FDA-approved AFib treatments",
     ],
-      costNote: "Part B: You pay 20% coinsurance after the $283 annual deductible (2026). Part A: You pay $0 after the $1,736 per-benefit-period deductible for days 1–60 of a hospital stay.",
+      costNote: "In 2027, Part B generally leaves you 20% of the approved physician fees after the $292 annual deductible. For inpatient hospital care, the Part A deductible is $1,776 per benefit period with no hospital coinsurance for days 1–60.",
     },
     {
       planName: "Medicare Advantage (Part C)",
@@ -10205,7 +10205,7 @@ export const coverageArticles: CoverageArticleData[] = [
       statusBadge: "Covered - cost-sharing varies by plan",
       paragraphs: [
       "[Medicare Advantage plans](/faqs/medicare-advantage-extra-benefits-explained-whats-really-included) are required by law to cover everything that Original Medicare covers, including all AFib treatments. Many Advantage plans also include Part D drug coverage, which is critical for AFib patients who take daily blood thinners like Eliquis.",
-      "Without insurance, one month of Eliquis can cost $499. Most Medicare Advantage plans that include drug coverage (MAPD) cover Eliquis at a significantly lower cost. However, Advantage plans use provider networks - confirm your cardiologist and ablation specialist are in-network before scheduling procedures.",
+      "Check the 2027 plan formulary for your exact medication and dose. Compare pharmacy prices and confirm that your cardiologist, ablation specialist and hospital are in network.",
     ],
       whatItCovers: [
       "All Original Medicare AFib benefits (Parts A & B)",
@@ -10233,7 +10233,7 @@ export const coverageArticles: CoverageArticleData[] = [
       statusBadge: "Covers some or all of Original Medicare's cost-sharing",
       paragraphs: [
       "[Medicare Supplement (Medigap) plans](/faqs/what-is-a-medicare-supplement-plan-and-who-needs-one) pay the out-of-pocket costs that Original Medicare leaves behind - including the 20% Part B coinsurance and the Part A deductible. For AFib patients who may need multiple procedures and frequent specialist visits, Medigap can provide significant financial protection.",
-      "[Medigap Plan G](/medicare-supplement-plans/plan-g/) is the most popular option for AFib patients. It covers all Medicare-approved costs except the Part B deductible ($283 in 2026). Unlike Medicare Advantage, Medigap has no provider networks - any doctor who accepts Medicare will also accept your Medigap plan.",
+      "[Medigap Plan G](/medicare-supplement-plans/plan-g/) covers the Part A hospital deductible and Part B coinsurance. You still pay any remaining Part B deductible ($292 in 2027). Unlike Medicare Advantage, Medigap has no provider networks - any doctor who accepts Medicare will also accept your Medigap plan.",
       "**Important:** If you are diagnosed with AFib before enrolling in Medicare, you can still get a Medigap plan - but only during your Open Enrollment Period or when you have a guaranteed issue right. Outside these windows, insurers can deny coverage or charge higher premiums due to your pre-existing condition.",
     ],
       whatItCovers: [
@@ -10246,11 +10246,11 @@ export const coverageArticles: CoverageArticleData[] = [
       "Prescription drugs - you need a separate Part D plan",
       "Dental, vision, or hearing benefits",
     ],
-      costNote: "Plan G covers all Medicare-approved costs except the Part B deductible ($283 in 2026). Monthly premiums vary by age, location, and insurer.",
+      costNote: "Standard Plan G covers Medicare cost sharing such as Part B coinsurance. It does not cover the $292 annual Part B deductible or outpatient prescription drug copays.",
     },
   ],
   costTable: {
-    title: "Estimated AFib Treatment Costs with Medicare",
+    title: "2027 AFib Cost Examples After the Part B Deductible",
     headers: [
     "Procedure",
     "Medicare Part",
@@ -10261,32 +10261,32 @@ export const coverageArticles: CoverageArticleData[] = [
       {
         "Procedure": "EKG (outpatient)",
         "Medicare Part": "Part B",
-        "Without Supplement": "~$20–$40 (20% of approved amount)",
+        "Without Supplement": "$20 on a $100 approved fee",
         "With Plan G": "$0 after Part B deductible",
       },
       {
         "Procedure": "Cardioversion (outpatient)",
         "Medicare Part": "Part B",
-        "Without Supplement": "~$200–$400 (20% of approved amount)",
+        "Without Supplement": "$200 on a $1,000 approved fee",
         "With Plan G": "$0 after Part B deductible",
       },
       {
-        "Procedure": "Catheter ablation",
-        "Medicare Part": "Part A or B",
-        "Without Supplement": "$3,200–$4,400 (20% of $16K–$22K)",
+        "Procedure": "Catheter ablation (physician fee)",
+        "Medicare Part": "Part B",
+        "Without Supplement": "$400 on a $2,000 approved fee",
         "With Plan G": "$0 after Part B deductible",
       },
       {
-        "Procedure": "Inpatient hospital stay",
+        "Procedure": "Inpatient hospital charges, days 1–60",
         "Medicare Part": "Part A",
-        "Without Supplement": "$1,736 deductible per benefit period",
+        "Without Supplement": "$1,776 deductible per benefit period",
         "With Plan G": "$0",
       },
       {
         "Procedure": "Eliquis (monthly)",
         "Medicare Part": "Part D",
-        "Without Supplement": "$0–$47 (varies by plan tier)",
-        "With Plan G": "Part D plan required (separate)",
+        "Without Supplement": "Depends on drug coverage and pharmacy",
+        "With Plan G": "Separate drug coverage applies",
       },
     ],
   },
@@ -10336,7 +10336,7 @@ export const coverageArticles: CoverageArticleData[] = [
   faqs: [
     {
       question: "Does Medicare Cover Cardiac Ablation for AFib?",
-      answer: "Yes. Catheter ablation is covered under Part A for inpatient procedures and Part B for outpatient procedures. It is a minimally invasive procedure that blocks the abnormal electrical signals causing irregular heart rhythms. Costs can range from $16,000–$22,000, with Medicare covering 80% of the approved amount after your deductible.",
+      answer: "Yes, when medically necessary. Part A covers inpatient hospital care. Part B generally covers the physician fee in either setting. After the $292 deductible, a $2,000 approved physician fee would leave $400 in coinsurance. Facility charges are separate.",
     },
     {
       question: "Does Medicare Cover Cardioversion?",
@@ -10348,7 +10348,7 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     {
       question: "Does Medicare Cover Eliquis for AFib?",
-      answer: "Eliquis is not covered under Part A or Part B. It is covered under Medicare Part D prescription drug plans and Medicare Advantage plans that include drug coverage. Without insurance, a one-month supply of Eliquis can cost $499. Most Part D plans cover Eliquis, though your cost-sharing depends on the plan's formulary tier.",
+      answer: "For Eliquis taken at home, check your Part D or Medicare Advantage drug plan’s formulary. Your cost depends on the dose, deductible, coverage stage and pharmacy. Medigap does not pay Part D copays.",
     },
     {
       question: "Can I Get a Medigap Plan if I Have AFib?",
@@ -13418,16 +13418,16 @@ export const coverageArticles: CoverageArticleData[] = [
   {
   slug: "medicare-coverage-for-mammograms",
   seo: {
-    title: "Does Medicare Cover Mammograms? $0 Cost Rules & Age Limits (2026)",
+    title: "Does Medicare Cover Mammograms? $0 Cost Rules & Age Limits (2027)",
     description: "Medicare covers annual screening mammograms at $0 for women 40+, no upper age limit. See 3D mammogram, diagnostic, and breast MRI costs, plus when you pay nothing.",
     canonical: "https://www.medicarefaq.com/faqs/medicare-coverage-for-mammograms/",
     ogImage: "https://www.medicarefaq.com/images/medicarefaq-cover.jpg",
     focusKeyword: "does medicare cover mammograms",
   },
-  title: "Does Medicare Cover Mammograms? Complete 2026 Coverage Guide",
+  title: "Does Medicare Cover Mammograms? Complete 2027 Coverage Guide",
   subtitle: "Yes, Medicare Part B covers annual screening mammograms at $0 cost for women age 40 and older. Diagnostic mammograms, 3D mammograms (tomosynthesis), breast ultrasounds, and breast MRIs are also covered when medically necessary. There is no upper age limit for mammogram coverage under Medicare.",
   category: "Medicare Coverage",
-  dateUpdated: "July 14, 2026",
+  dateUpdated: "December 18, 2027",
   lastReviewed: "2026-07-14",
   author: {
     name: "David Haass",
@@ -13443,7 +13443,7 @@ export const coverageArticles: CoverageArticleData[] = [
   },
   readTime: "9 min read",
   quickAnswer: {
-    text: "Yes, Medicare Part B covers one screening mammogram every 12 months for women age 40 and older at $0 cost (no deductible, no coinsurance) when your provider accepts Medicare Assignment, with no upper age limit and no referral required. Diagnostic mammograms are covered at 80% after the Part B deductible ($283 in 2026). Medicare also covers 3D mammograms (digital breast tomosynthesis) at the same rates as 2D mammograms, breast ultrasounds, and breast MRIs when medically necessary. Medicare Advantage plans must cover the same mammogram benefits as Original Medicare, though plan rules on network ",
+    text: "Yes, Medicare Part B covers one screening mammogram every 12 months for women age 40 and older at $0 cost (no deductible, no coinsurance) when your provider accepts Medicare Assignment, with no upper age limit and no referral required. Diagnostic mammograms are covered at 80% after the Part B deductible ($292 in 2027). Screening and diagnostic rules also apply to covered 3D mammograms. Medicare Advantage network and cost-sharing rules vary by plan.",
     badges: [
       {
         plan: "Original Medicare",
@@ -13470,13 +13470,13 @@ export const coverageArticles: CoverageArticleData[] = [
       planType: "Original Medicare Part B (Diagnostic)",
       coverage: "80% Covered",
       icon: "check-circle",
-      notes: "20% coinsurance after $283 Part B deductible (2026)",
+      notes: "20% coinsurance after $292 Part B deductible (2027)",
     },
     {
       planType: "Medicare Advantage (Part C)",
       coverage: "Covered",
       icon: "check-circle",
-      notes: "Must cover all Original Medicare benefits; many plans offer $0 for both types",
+      notes: "Check the plan’s diagnostic imaging copay",
     },
     {
       planType: "Medicare Supplement (Medigap)",
@@ -13529,10 +13529,10 @@ export const coverageArticles: CoverageArticleData[] = [
       coverageLabel: "Covered (with cost-sharing)",
       coverageType: "partial",
       paragraphs: [
-      "When a screening mammogram detects an abnormality, or when you have symptoms such as a breast lump, nipple discharge, or breast pain, your doctor may order a diagnostic mammogram. Medicare Part B covers diagnostic mammograms at 80% of the Medicare-approved amount after you meet the annual [Part B deductible](/faqs/medicare-part-a-vs-part-b/) ($283 in 2026).",
-      "**Important:** If your screening mammogram is reclassified as diagnostic during the same visit (because the radiologist finds something that needs closer examination), you will be responsible for 20% coinsurance even though you came in for a routine screening. This is a common surprise for beneficiaries. A [Medigap plan](/faqs/what-is-a-medicare-supplement-plan-and-who-needs-one) or Medicare Advantage plan can eliminate this unexpected cost.",
+      "When a screening mammogram detects an abnormality, or when you have symptoms such as a breast lump, nipple discharge, or breast pain, your doctor may order a diagnostic mammogram. Medicare Part B covers diagnostic mammograms at 80% of the Medicare-approved amount after you meet the annual [Part B deductible](/faqs/medicare-part-a-vs-part-b/) ($292 in 2027).",
+      "**Important:** Additional diagnostic views can be billed separately, even on the day of your screening. A [Medigap plan](/faqs/what-is-a-medicare-supplement-plan-and-who-needs-one) may cover some or all of the coinsurance.",
       "Medicare also covers additional breast imaging when medically necessary, including breast ultrasounds (often used for women with dense breast tissue or to evaluate a specific area), breast MRI (for high-risk patients or to evaluate the extent of known cancer), and follow-up imaging at intervals shorter than 12 months when monitoring a previously detected abnormality.",
-      "The average total cost of a diagnostic mammogram under Medicare is approximately $170 to $250. Your 20% share would be approximately $34 to $50 without supplemental coverage. With a [Medigap Plan G](/medicare-supplement-plans/plan-g/) or similar comprehensive supplement, your 20% coinsurance is covered, making your out-of-pocket cost $0.",
+      "If Medicare approves $200 for a diagnostic mammogram and you have met your deductible, you pay $40. Standard [Medigap Plan G](/medicare-supplement-plans/plan-g/) pays that $40 coinsurance.",
     ],
       whatItCovers: [
       "Diagnostic mammograms (2D and 3D) when medically necessary",
@@ -13548,18 +13548,18 @@ export const coverageArticles: CoverageArticleData[] = [
     ],
       callout: {
       type: "warning",
-      title: "Screening Can Be Reclassified as Diagnostic",
-      text: "If your radiologist finds something during a routine screening mammogram that requires additional views, the visit may be reclassified and billed as a diagnostic mammogram. This means you could owe 20% coinsurance for a visit you expected to be free. A Medigap plan protects you from this unexpected cost.",
+      title: "Ask about additional imaging",
+      text: "If the radiologist needs additional views, ask which images are diagnostic and what your share of those charges will be.",
     },
     },
     {
       planName: "Medicare Advantage and Mammogram Coverage",
       icon: "heart",
       iconColor: "#7C3AED",
-      coverageLabel: "Covered (often $0 for both)",
+      coverageLabel: "Diagnostic costs vary by plan",
       coverageType: "covered",
       paragraphs: [
-      "[Medicare Advantage plans](/medicare-part-c/medicare-advantage-plans/) must cover all Original Medicare benefits, including screening and diagnostic mammograms. Many Medicare Advantage plans go further by covering diagnostic mammograms at $0 cost (no coinsurance), eliminating the 20% cost-sharing that applies under Original Medicare.",
+      "[Medicare Advantage plans](/medicare-part-c/medicare-advantage-plans/) must cover all Original Medicare benefits, including screening and diagnostic mammograms. Check your 2027 Evidence of Coverage for diagnostic copays and imaging network rules.",
       "When comparing Medicare Advantage plans for breast health coverage, look for plans that offer $0 copay for diagnostic mammograms and breast imaging, cover 3D mammograms at in-network imaging centers, include supplemental benefits like genetic counseling for high-risk patients, and have breast cancer centers of excellence in their network.",
       "Some Medicare Advantage plans also cover supplemental breast cancer screening for high-risk women, such as annual breast MRI in addition to mammography. These enhanced benefits vary by plan and are typically available in plans with higher premiums or in areas with strong competition between insurers.",
     ],
@@ -13579,52 +13579,52 @@ export const coverageArticles: CoverageArticleData[] = [
     },
   ],
   costTable: {
-    title: "Mammogram Costs Under Medicare (2026)",
+    title: "Mammogram Costs Under Medicare (2027)",
     headers: [
     "Service",
     "Medicare Covers",
     "Your Cost (No Supplement)",
-    "Your Cost (With Medigap)",
+    "Your Cost (Standard Plan G)",
   ],
     rows: [
       {
         "Service": "Annual Screening Mammogram (2D)",
         "Medicare Covers": "100%",
         "Your Cost (No Supplement)": "$0",
-        "Your Cost (With Medigap)": "$0",
+        "Your Cost (Standard Plan G)": "$0",
       },
       {
         "Service": "Annual Screening Mammogram (3D)",
         "Medicare Covers": "100%",
         "Your Cost (No Supplement)": "$0",
-        "Your Cost (With Medigap)": "$0",
+        "Your Cost (Standard Plan G)": "$0",
       },
       {
         "Service": "Diagnostic Mammogram",
         "Medicare Covers": "80% after deductible",
-        "Your Cost (No Supplement)": "~$34-$50 (20%)",
-        "Your Cost (With Medigap)": "$0",
+        "Your Cost (No Supplement)": "20% of the approved amount",
+        "Your Cost (Standard Plan G)": "$0",
       },
       {
         "Service": "Breast Ultrasound",
         "Medicare Covers": "80% after deductible",
-        "Your Cost (No Supplement)": "~$30-$80 (20%)",
-        "Your Cost (With Medigap)": "$0",
+        "Your Cost (No Supplement)": "20% of the approved amount",
+        "Your Cost (Standard Plan G)": "$0",
       },
       {
         "Service": "Breast MRI",
         "Medicare Covers": "80% after deductible",
-        "Your Cost (No Supplement)": "~$100-$300 (20%)",
-        "Your Cost (With Medigap)": "$0",
+        "Your Cost (No Supplement)": "20% of the approved amount",
+        "Your Cost (Standard Plan G)": "$0",
       },
       {
         "Service": "Biopsy (if needed)",
         "Medicare Covers": "80% after deductible",
-        "Your Cost (No Supplement)": "~$200-$600 (20%)",
-        "Your Cost (With Medigap)": "$0",
+        "Your Cost (No Supplement)": "20% of the approved amount",
+        "Your Cost (Standard Plan G)": "$0",
       },
     ],
-    footnote: "Screening mammograms have $0 cost-sharing as a Medicare preventive benefit. Diagnostic services require meeting the $283 Part B deductible (2026) first, then 20% coinsurance. Medigap plans (like Plan G) cover the 20% coinsurance.",
+    footnote: "2027 examples assume assignment, covered outpatient services and a fully met $292 Part B deductible for diagnostic care. Eligible screening mammograms have no deductible. Facility charges may apply.",
   },
   exceptionsSection: {
     title: "Special Mammogram Coverage Rules",
@@ -13638,8 +13638,8 @@ export const coverageArticles: CoverageArticleData[] = [
         text: "Medicare covers annual screening mammograms for as long as you are enrolled, regardless of age. There is no cutoff at 75 or any other age. About 6% of breast cancers are diagnosed in women aged 85 and older. The American Cancer Society recommends continuing screening as long as you are in good health with a life expectancy of 10+ years.",
       },
       {
-        title: "Screening Reclassified as Diagnostic",
-        text: "If your screening mammogram detects an abnormality requiring additional views during the same visit, it may be reclassified and billed as a diagnostic mammogram. This means you will owe 20% coinsurance (~$34-$50) even though you came in for a free screening. A Medigap plan or $0-diagnostic MA plan protects against this surprise cost.",
+        title: "When screening leads to diagnostic imaging",
+        text: "A covered screening mammogram can cost $0 while additional diagnostic images carry cost sharing. If you have $50 of your deductible left and Medicare approves $200 for diagnostic imaging, your share is $50 plus 20% of $150, or $80.",
       },
       {
         title: "Men and Mammograms",
@@ -13658,11 +13658,11 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     {
       question: "Does Medicare cover breast ultrasounds?",
-      answer: "Yes. Medicare Part B covers breast ultrasounds when ordered by your doctor as medically necessary, such as when a mammogram shows an abnormality or when you have dense breast tissue. You pay 20% coinsurance after the Part B deductible ($283 in 2026). Medigap plans cover this coinsurance.",
+      answer: "Yes. Medicare Part B covers breast ultrasounds when ordered by your doctor as medically necessary, such as when a mammogram shows an abnormality or when you have dense breast tissue. You pay 20% coinsurance after the Part B deductible ($292 in 2027). Medigap plans cover this coinsurance.",
     },
     {
       question: "What does a mammogram cost with Medicare?",
-      answer: "Annual screening mammograms cost $0 (no deductible, no coinsurance). Diagnostic mammograms cost approximately $34 to $50 out of pocket (your 20% share after the deductible). With a Medigap plan like Plan G, diagnostic mammograms also cost $0 because the plan covers your 20% coinsurance.",
+      answer: "Eligible screening mammograms cost $0 when the provider accepts assignment. For diagnostic mammograms, you generally pay 20% after the $292 annual Part B deductible in 2027. Standard Plan G covers the coinsurance, leaving any remaining deductible to you.",
     },
     {
       question: "How often does Medicare pay for mammograms?",
@@ -13678,7 +13678,7 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     {
       question: "What happens if my screening mammogram finds something?",
-      answer: "If your screening mammogram detects an abnormality, your doctor will order follow-up testing, which may include a diagnostic mammogram, breast ultrasound, or biopsy. These follow-up tests are covered by Medicare Part B at 80% (you pay 20% coinsurance). The screening visit itself may be reclassified as diagnostic, triggering cost-sharing.",
+      answer: "If a screening finds an abnormality, your doctor may order a diagnostic mammogram, ultrasound or biopsy. These services can have separate charges. Ask how much of the Part B deductible you have left.",
     },
     {
       question: "Does Medicare Advantage cover mammograms better than Original Medicare?",
@@ -13708,11 +13708,11 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     {
       icon: "dollar",
-      text: "<strong>Diagnostic mammograms:</strong> 20% coinsurance (~$34-$50) after $257 deductible",
+      text: "<strong>Diagnostic mammograms:</strong> Generally 20% after the $292 annual Part B deductible in 2027.",
     },
     {
       icon: "alert",
-      text: "<strong>Surprise cost:</strong> Screening reclassified as diagnostic triggers 20% coinsurance",
+      text: "<strong>Additional imaging:</strong> Diagnostic views may be billed separately from your screening.",
     },
     {
       icon: "info",
@@ -13720,7 +13720,7 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     {
       icon: "check",
-      text: "<strong>Medigap:</strong> Covers your 20% coinsurance, making diagnostic mammograms $0",
+      text: "<strong>Standard Plan G:</strong> Pays Part B coinsurance for covered diagnostic mammograms.",
     },
   ],
   relatedTopics: [
@@ -13752,8 +13752,8 @@ export const coverageArticles: CoverageArticleData[] = [
     "Does Medicare Cover a Biopsy",
   ],
   ctaBanner: {
-    title: "Want $0 Cost for All Your Preventive Care?",
-    text: "A Medicare Supplement or Medicare Advantage plan can eliminate your out-of-pocket costs for diagnostic mammograms and other medical services. Our licensed agents can help you compare options at no cost.",
+    title: "Compare Your Breast Imaging Costs",
+    text: "Our licensed agents can help you compare how plans cover diagnostic mammograms and other breast imaging.",
   },
   relatedSlugs: [
     "medicare-coverage-for-cancer",
@@ -14241,7 +14241,7 @@ export const coverageArticles: CoverageArticleData[] = [
   title: "Does Medicare Cover Stem Cell Therapy?",
   subtitle: "Medicare covers stem cell therapy only when it is FDA-approved and deemed medically necessary. Learn which conditions qualify, what Medicare pays, and why most stem cell therapies are not covered.",
   category: "Medicare Coverage",
-  dateUpdated: "April 14, 2026",
+  dateUpdated: "December 18, 2027",
   lastReviewed: "2026-05-18",
   author: {
     name: "David Haass",
@@ -14300,7 +14300,7 @@ export const coverageArticles: CoverageArticleData[] = [
       planType: "Medigap (Plan G)",
       coverage: "Covered - cost-sharing",
       icon: "users",
-      notes: "Covers Part A/B deductibles and coinsurance; reduces your cost to near $0",
+      notes: "Helps with cost sharing for Medicare-covered services",
     },
   ],
   planBreakdowns: [
@@ -14312,8 +14312,8 @@ export const coverageArticles: CoverageArticleData[] = [
       coverageType: "covered",
       statusBadge: "Covered - HSCT and AuSCT for qualifying conditions",
       paragraphs: [
-      "[Medicare Part A](/original-medicare/medicare-parts/medicare-part-a/) covers inpatient stem cell transplants during a hospital stay. The transplant process - which can last 3 to 4 weeks as an inpatient - is covered after you meet the Part A deductible ($1,736 in 2026). Part A also covers any [skilled nursing facility care](/faqs/medicare-coverage-for-skilled-nursing-facilities) needed after discharge.",
-      "[Medicare Part B](/original-medicare/medicare-parts/medicare-part-b/) covers outpatient stem cell therapy sessions. You pay 20% of the Medicare-approved amount after meeting the Part B deductible ($283 in 2026). Given the high cost of stem cell treatments ($5,000–$50,000+), this 20% can be substantial.",
+      "[Medicare Part A](/original-medicare/medicare-parts/medicare-part-a/) covers hospital care for a qualifying inpatient transplant. The 2027 hospital deductible is $1,776 per benefit period. Medicare may also cover [skilled nursing facility care](/faqs/medicare-coverage-for-skilled-nursing-facilities) after discharge if you meet the eligibility rules.",
+      "[Medicare Part B](/original-medicare/medicare-parts/medicare-part-b/) generally covers physician services for a qualifying transplant. In 2027, you usually pay 20% of approved fees after the $292 annual deductible. Ask your transplant center about separate outpatient facility charges.",
       "The critical requirement is FDA approval. Medicare only covers stem cell therapies approved by the FDA - specifically HSCT and AuSCT for certain cancers, blood disorders, and immune system conditions. Any non-FDA-approved therapy will be denied.",
     ],
       whatItCovers: [
@@ -14334,7 +14334,7 @@ export const coverageArticles: CoverageArticleData[] = [
       title: "Clinical Trials May Expand Coverage",
       text: "Medicare may also cover FDA-approved stem cell therapy through eligible clinical trials. Ask your oncologist if you qualify for a covered clinical trial.",
     },
-      costNote: "Stem cell therapy costs range from $5,000 to $50,000+. With Original Medicare only, you pay 20% of outpatient costs and the Part A deductible for inpatient stays.",
+      costNote: "If you have met the Part B deductible and Medicare approves a $1,000 physician fee, your coinsurance is $200. For a treatment Medicare excludes, you could owe the entire bill.",
     },
     {
       planName: "Medicare Advantage",
@@ -14364,10 +14364,10 @@ export const coverageArticles: CoverageArticleData[] = [
       statusBadge: "Covers Part A deductible and Part B coinsurance",
       paragraphs: [
       "A [Medigap Plan G](/medicare-supplement-plans/plan-g/) covers the Part A deductible and the 20% Part B coinsurance for Medicare-approved stem cell therapy. Given the high cost of these treatments, Medigap can save you thousands of dollars.",
-      "Medigap covers any service that Original Medicare approves - so if Medicare approves a stem cell therapy, your Medigap plan will cover your share of the cost. This provides significant financial protection for expensive cancer treatments.",
+      "Check that Medicare covers the transplant for your specific diagnosis. A Medigap policy generally will not pay for a treatment Medicare excludes.",
       "If you have a Medicare Advantage plan, you cannot use Medigap. Medigap only supplements Original Medicare (Parts A and B).",
     ],
-      costNote: "With Plan G: pay only the Part B deductible ($283 in 2026). Without Medigap: 20% of all outpatient costs plus the Part A deductible for inpatient stays.",
+      costNote: "Standard Plan G covers the Part A hospital deductible and Part B coinsurance for covered care. You pay any remaining Part B deductible, up to $292 in 2027.",
     },
   ],
   costTable: {
@@ -14376,47 +14376,47 @@ export const coverageArticles: CoverageArticleData[] = [
     "Condition/Application",
     "FDA Approved?",
     "Medicare Covers?",
-    "Estimated Cost Without Coverage",
+    "Without Medicare Coverage",
   ],
     rows: [
       {
         "Condition/Application": "Certain cancers (lymphoma, leukemia)",
         "FDA Approved?": "Yes (HSCT/AuSCT)",
-        "Medicare Covers?": "Yes",
-        "Estimated Cost Without Coverage": "$50,000–$200,000+",
+        "Medicare Covers?": "If Medicare criteria are met",
+        "Without Medicare Coverage": "Potentially the full charge",
       },
       {
         "Condition/Application": "Blood/immune disorders",
         "FDA Approved?": "Yes (HSCT)",
-        "Medicare Covers?": "Yes",
-        "Estimated Cost Without Coverage": "$50,000–$150,000+",
+        "Medicare Covers?": "If Medicare criteria are met",
+        "Without Medicare Coverage": "Potentially the full charge",
       },
       {
         "Condition/Application": "Knee/hip/joint pain",
         "FDA Approved?": "No",
         "Medicare Covers?": "No",
-        "Estimated Cost Without Coverage": "$3,000–$10,000 per joint",
+        "Without Medicare Coverage": "Potentially the full charge",
       },
       {
         "Condition/Application": "Back pain",
         "FDA Approved?": "No",
         "Medicare Covers?": "No",
-        "Estimated Cost Without Coverage": "$5,000–$7,000",
+        "Without Medicare Coverage": "Potentially the full charge",
       },
       {
         "Condition/Application": "COPD",
         "FDA Approved?": "No",
         "Medicare Covers?": "No",
-        "Estimated Cost Without Coverage": "$10,000–$35,000",
+        "Without Medicare Coverage": "Potentially the full charge",
       },
       {
         "Condition/Application": "Arthritis, neuropathy, shoulders",
         "FDA Approved?": "No",
         "Medicare Covers?": "No",
-        "Estimated Cost Without Coverage": "$1,500–$10,000",
+        "Without Medicare Coverage": "Potentially the full charge",
       },
     ],
-    footnote: "Only FDA-approved stem cell therapies are covered by Medicare. Non-approved therapies are entirely out-of-pocket and may carry legal and safety risks.",
+    footnote: "Eligibility depends on the diagnosis, transplant type and Medicare coverage criteria. Ask the facility for a written estimate and confirmation of coverage before treatment.",
   },
   exceptionsSection: {
     title: "Stem Cell Therapies Medicare Does not Cover",
@@ -14454,11 +14454,11 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     {
       question: "How Much Does Stem Cell Therapy Cost with Medicare?",
-      answer: "With Original Medicare, you pay the Part A deductible ($1,736 in 2026) for inpatient transplants and 20% of outpatient costs. A [Medigap Plan G](/medicare-supplement-plans/plan-g/) can reduce your share to just the annual Part B deductible ($283 in 2026).",
+      answer: "In 2027, Medicare’s Part A hospital deductible is $1,776 per benefit period. Part B generally leaves 20% coinsurance on approved physician charges after the $292 annual deductible. Standard [Medigap Plan G](/medicare-supplement-plans/plan-g/) pays the Part A deductible and covered Part B coinsurance.",
     },
     {
       question: "Does Medicare Cover Stem Cell Therapy for COPD?",
-      answer: "No. Stem cell therapy for COPD is not FDA-approved and is not covered by Medicare. Costs can range from $10,000 to $35,000 and the procedures may carry significant health risks.",
+      answer: "No. Stem cell therapy for COPD is not FDA-approved and is not covered by Medicare. You may owe the full cost of treatment.",
     },
     {
       question: "Can Medicare Cover Stem Cell Therapy through a Clinical Trial?",
@@ -18110,14 +18110,14 @@ export const coverageArticles: CoverageArticleData[] = [
     slug: "medicare-coverage-for-colonoscopy-screenings",
     seo: {
       title: "Does Medicare Cover Colonoscopy Screenings?",
-      description: "Medicare covers colonoscopy screenings at 100% - no deductible or coinsurance. Learn about screening frequency, what happens when a polyp is found, and what you'll pay.",
+      description: "Learn when Medicare covers a screening colonoscopy at no cost, what happens if a polyp is removed and how diagnostic costs differ in 2027.",
       canonical: "https://www.medicarefaq.com/faqs/medicare-coverage-for-colonoscopy-screenings/",
       ogImage: "/images/medicarefaq-cover.jpg",
     },
     title: "Does Medicare Cover Colonoscopy Screenings?",
-    subtitle: "Yes - Medicare covers colonoscopy screenings at 100% with no deductible or coinsurance. Learn about coverage frequency, what happens when a polyp is found, and what you'll pay for diagnostic colonoscopies.",
+    subtitle: "Medicare covers eligible screening colonoscopies. Your costs depend on why you have the procedure and whether the doctor removes tissue during screening.",
     category: "Medicare Coverage",
-    dateUpdated: "April 15, 2026",
+    dateUpdated: "December 18, 2027",
     lastReviewed: "2026-05-18",
     author: {
       name: "David Haass",
@@ -18133,7 +18133,7 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     readTime: "5 min read",
     quickAnswer: {
-      text: "Yes, Medicare Part B covers colonoscopy screenings at 100% - no deductible and no coinsurance - when performed within the approved frequency. If your doctor finds a polyp during a screening colonoscopy and removes it, the procedure changes from screening to diagnostic, and you may owe 20% coinsurance. Medicare Advantage plans must cover the same colonoscopy benefits as Original Medicare.",
+      text: "With Original Medicare, an eligible screening colonoscopy costs $0 when the provider accepts assignment and no tissue is removed. In 2027, if the doctor removes a polyp or other tissue during that screening, you generally pay 10% of the approved amount for qualifying services. The Part B deductible stays waived. Different rules apply if the test starts as a diagnostic procedure.",
       badges: [
         { plan: "Screening Colonoscopy", status: "covered" },
         { plan: "Diagnostic Colonoscopy", status: "partial" },
@@ -18142,8 +18142,8 @@ export const coverageArticles: CoverageArticleData[] = [
     comparisonTable: [
       { planType: "Screening colonoscopy (average risk)", coverage: "Covered at 100%", icon: "shield", notes: "Covered once every 10 years (120 months) for average-risk patients; no deductible or coinsurance" },
       { planType: "Screening colonoscopy (high risk)", coverage: "Covered at 100%", icon: "shield", notes: "Covered once every 2 years (24 months) for high-risk patients; no deductible or coinsurance" },
-      { planType: "Diagnostic colonoscopy", coverage: "Partial", icon: "shield", notes: "Covered at 80%; you pay 20% coinsurance; Part B deductible does not apply" },
-      { planType: "Polyp removal during colonoscopy", coverage: "Partial", icon: "shield", notes: "Covered but changes procedure to diagnostic; 20% coinsurance applies" },
+      { planType: "Diagnostic colonoscopy", coverage: "Partial", icon: "shield", notes: "Generally 20% after the Part B deductible for a test ordered to investigate symptoms" },
+      { planType: "Polyp removal during colonoscopy", coverage: "Partial", icon: "shield", notes: "10% coinsurance for qualifying removal during screening in 2027. No Part B deductible." },
       { planType: "Medicare Advantage (Part C)", coverage: "Covered", icon: "heart", notes: "Must cover same colonoscopy benefits as Original Medicare; cost-sharing varies" }],
     planBreakdowns: [
       {
@@ -18152,9 +18152,9 @@ export const coverageArticles: CoverageArticleData[] = [
         iconColor: "#1B2A4A",
         coverageLabel: "Covered at 100%",
         coverageType: "covered",
-        statusBadge: "Screening colonoscopies covered at $0 - no deductible or coinsurance",
+        statusBadge: "$0 with assignment when no tissue is removed",
         paragraphs: [
-          "[Medicare Part B](/original-medicare/medicare-parts/medicare-part-b/) covers colonoscopy screenings as [preventive services](/faqs/medicare-preventive-services), which means there is no deductible and no coinsurance when you receive a screening colonoscopy from a Medicare-participating provider. Medicare also covers the cost of anesthesia for a colonoscopy.",
+          "[Medicare Part B](/original-medicare/medicare-parts/medicare-part-b/) covers colonoscopy screenings as [preventive services](/faqs/medicare-preventive-services). With assignment, you generally pay nothing for the covered screening and related anesthesia if no tissue is removed.",
           "The frequency of coverage depends on your risk level. For average-risk patients, Medicare covers a screening colonoscopy once every 10 years (120 months). For high-risk patients - those with a personal or family history of colorectal cancer, or who have had polyps previously - Medicare covers a colonoscopy once every 2 years (24 months). Medicare also covers a colonoscopy once every 4 years (48 months) following a flexible sigmoidoscopy.",
           "There is no age limit for Medicare coverage of colonoscopies. Medicare will cover a colonoscopy at any age as long as it falls within the approved frequency."],
         whatItCovers: [
@@ -18165,31 +18165,31 @@ export const coverageArticles: CoverageArticleData[] = [
         whatItDoesntCover: [
           "Colonoscopies performed more frequently than the approved schedule",
           "Colonoscopies performed by providers who do not accept Medicare"],
-        costNote: "Screening colonoscopy: $0 (no deductible, no coinsurance). Anesthesia for screening colonoscopy: $0.",
+        costNote: "If a polyp is removed during a covered screening, the deductible remains waived. In 2027, 10% coinsurance generally applies to qualifying charges.",
       },
       {
         planName: "Original Medicare (Part B) - Diagnostic Colonoscopies",
         icon: "shield",
         iconColor: "#1B2A4A",
-        coverageLabel: "Partial - 80% Covered",
+        coverageLabel: "Costs depend on why the test was ordered",
         coverageType: "partial",
-        statusBadge: "Diagnostic colonoscopies covered at 80%; you pay 20% coinsurance",
+        statusBadge: "Screening with tissue removal and diagnostic tests have different costs",
         paragraphs: [
-          "If your doctor finds a polyp or other abnormality during a screening colonoscopy and removes it, the procedure changes from screening to diagnostic. When this happens, different coverage rules apply: Medicare covers 80% of the approved amount, and you are responsible for the remaining 20% coinsurance. The Part B deductible does not apply to colonoscopies.",
-          "A diagnostic colonoscopy may also be ordered when you have symptoms such as rectal bleeding, abdominal pain, or changes in bowel habits. In these cases, the colonoscopy is diagnostic from the start, and the 20% coinsurance applies.",
-          "If your screening colonoscopy becomes diagnostic, your doctor may ask you to return for another colonoscopy before your standard 10-year interval. That follow-up colonoscopy is also diagnostic, and the 20% coinsurance applies."],
+          "When a doctor removes a polyp or other tissue during a covered screening in 2027, you generally pay 10% of the Medicare-approved amount for qualifying services, including applicable facility charges. The $292 annual Part B deductible does not apply to those charges.",
+          "If your doctor orders a colonoscopy to investigate symptoms such as rectal bleeding, it starts as a diagnostic test. You generally owe 20% of the approved physician fees after the Part B deductible. A hospital outpatient copayment may also apply.",
+          "A follow-up colonoscopy after a positive Medicare-covered noninvasive colorectal screening test counts as part of the screening. Ask the ordering provider to confirm why the test is being scheduled."],
         whatItCovers: [
-          "Diagnostic colonoscopy - 80% of approved amount",
-          "Polyp removal during colonoscopy - 80% of approved amount",
-          "Laboratory testing of removed polyps - 80% of approved amount",
-          "Anesthesia for diagnostic colonoscopy - 80% of approved amount"],
+          "Medically necessary diagnostic colonoscopy",
+          "Removal of polyps or other tissue during screening",
+          "Medically necessary laboratory testing of tissue",
+          "Covered anesthesia services"],
         whatItDoesntCover: [
-          "The remaining 20% coinsurance (unless you have Medigap)"],
-        costNote: "Diagnostic colonoscopy: 20% coinsurance; Part B deductible does not apply. With Medigap Plan G, the 20% coinsurance is covered after your annual $283 deductible.",
+          "Cost sharing that applies to your procedure"],
+        costNote: "Example for 2027: If qualifying charges for a screening with polyp removal total $800, your 10% share is $80, even if you have not met your Part B deductible.",
         callout: {
           type: "warning",
-          title: "Screening to Diagnostic Conversion",
-          text: "If your doctor removes a polyp during what started as a screening colonoscopy, the procedure is reclassified as diagnostic. This means you will owe 20% coinsurance even though the procedure started as a free screening. Ask your doctor about this possibility before your procedure.",
+          title: "Check how the procedure starts",
+          text: "Ask whether your appointment is for routine screening, follow-up of a positive screening test or evaluation of symptoms. Ask the facility for an estimate that includes anesthesia and any tissue testing.",
         },
       },
       {
@@ -18216,7 +18216,7 @@ export const coverageArticles: CoverageArticleData[] = [
         },
       }],
     costTable: {
-      title: "Colonoscopy Costs under Medicare (2026)",
+      title: "Colonoscopy Costs under Medicare (2027)",
       headers: ["Colonoscopy Type", "Medicare Coverage", "Your Cost (No Supplement)", "Your Cost (With Plan G)"],
       rows: [
         {
@@ -18232,36 +18232,36 @@ export const coverageArticles: CoverageArticleData[] = [
           "Your Cost (With Plan G)": "$0",
         },
         {
-          "Colonoscopy Type": "Screening converted to diagnostic (polyp found)",
-          "Medicare Coverage": "80% - no Part B deductible",
-          "Your Cost (No Supplement)": "20% coinsurance (no deductible)",
-          "Your Cost (With Plan G)": "$0 after $283 annual deductible",
+          "Colonoscopy Type": "Polyp or tissue removed during screening",
+          "Medicare Coverage": "90% of qualifying charges",
+          "Your Cost (No Supplement)": "10% with no deductible",
+          "Your Cost (With Plan G)": "$0 for covered coinsurance",
         },
         {
           "Colonoscopy Type": "Diagnostic colonoscopy (ordered for symptoms)",
-          "Medicare Coverage": "80% - no Part B deductible",
-          "Your Cost (No Supplement)": "20% coinsurance (no deductible)",
-          "Your Cost (With Plan G)": "$0 after $283 annual deductible",
+          "Medicare Coverage": "Generally 80% of physician fees after deductible",
+          "Your Cost (No Supplement)": "Generally 20% after deductible, plus applicable facility charges",
+          "Your Cost (With Plan G)": "Any remaining Part B deductible, up to $292",
         },
         {
-          "Colonoscopy Type": "Anesthesia (screening)",
+          "Colonoscopy Type": "Screening anesthesia without tissue removal",
           "Medicare Coverage": "100%",
           "Your Cost (No Supplement)": "$0",
           "Your Cost (With Plan G)": "$0",
         }],
-      footnote: "Costs based on 2026 Medicare figures. The Part B deductible does not apply to colonoscopies. Actual costs vary by provider and location.",
+      footnote: "2027 Original Medicare examples assume assignment. The first two rows assume no tissue removal. Standard Plan G covers Part B coinsurance and leaves any applicable Part B deductible to you.",
     },
     exceptionsSection: {
       title: "Important Rules for Colonoscopy Coverage",
       items: [
         {
-          title: "The Part B Deductible Does not Apply to Colonoscopies",
-          text: "Unlike most Part B services, the annual Part B deductible ($283 in 2026) does not apply to colonoscopies - whether screening or diagnostic. For screening colonoscopies, you pay $0. For diagnostic colonoscopies, you pay only the 20% coinsurance, not the deductible. This is an important distinction that can save you money.",
-          highlight: "The Part B deductible does not apply to colonoscopies. For diagnostic colonoscopies, you owe only the 20% coinsurance - not the $283 deductible.",
+          title: "When does the Part B deductible apply?",
+          text: "The $292 annual Part B deductible for 2027 is waived for a covered screening colonoscopy, even if a polyp is removed. A test ordered from the outset to diagnose symptoms generally counts toward the deductible.",
+          highlight: "If you have already met the deductible, a diagnostic test can still have coinsurance.",
         },
         {
           title: "Cologuard as an Alternative to Colonoscopy",
-          text: "If you prefer a non-invasive colorectal cancer screening, Medicare covers Cologuard - a stool DNA test - once every three years for average-risk patients aged 45–85. Cologuard is covered at 100% as a preventive screening. However, if your Cologuard test is positive, you will need a diagnostic colonoscopy, and the 20% coinsurance will apply to that follow-up procedure.",
+          text: "Eligible adults at average risk can have a Medicare-covered stool DNA screening every three years. If the result is positive, Medicare treats the follow-up colonoscopy as a screening. Tissue removal may result in coinsurance.",
         }],
     },
     faqs: [
@@ -18271,7 +18271,7 @@ export const coverageArticles: CoverageArticleData[] = [
       },
       {
         question: "Does Medicare Cover Colonoscopy Anesthesia?",
-        answer: "Yes. Medicare covers the cost of anesthesia for a colonoscopy. For screening colonoscopies, anesthesia is covered at 100% with no cost to you. For diagnostic colonoscopies, anesthesia is covered at 80%, and you pay 20% coinsurance.",
+        answer: "Yes. With assignment, covered anesthesia generally costs $0 for an eligible screening without tissue removal. Ask about coinsurance if tissue is removed or the test is ordered to evaluate symptoms.",
       },
       {
         question: "Does Medicare Cover a Colonoscopy after Age 75?",
@@ -18279,23 +18279,23 @@ export const coverageArticles: CoverageArticleData[] = [
       },
       {
         question: "How Much Does a Colonoscopy Cost with Medicare?",
-        answer: "A screening colonoscopy is fully covered by Medicare at $0 - no deductible or coinsurance. If the colonoscopy becomes diagnostic (e.g., a polyp is found and removed), you pay 20% coinsurance with no deductible. With Medigap Plan G, the 20% coinsurance is covered after your annual $283 deductible.",
+        answer: "With assignment, an eligible screening generally costs $0 if no tissue is removed. In 2027, removal during screening generally means 10% coinsurance with no deductible. For a diagnostic test ordered for symptoms, you typically pay 20% of approved physician fees after the $292 Part B deductible.",
       },
       {
         question: "Does Medicare Cover Colon Polyp Removal?",
-        answer: "Yes. Medicare covers the removal of polyps found during a colonoscopy. However, when a polyp is removed, the procedure changes from screening to diagnostic, and you owe 20% coinsurance. The Part B deductible does not apply.",
+        answer: "Yes. If the doctor removes a polyp during a covered screening in 2027, you generally pay 10% of the approved amount for qualifying charges. The Part B deductible stays waived.",
       },
       {
         question: "Does Medicare Cover Cologuard?",
-        answer: "Yes. Medicare covers Cologuard (stool DNA test) as a colorectal cancer screening once every three years for average-risk patients aged 45–85. It is covered at 100% with no cost to you. If your Cologuard test is positive, a follow-up diagnostic colonoscopy is required, and the 20% coinsurance applies to that procedure.",
+        answer: "Yes. Medicare covers eligible stool DNA screening every three years for average-risk adults ages 45–85. After a positive covered test, the follow-up colonoscopy is a screening. If tissue is removed, the 2027 coinsurance is generally 10%.",
       }],
     quickReference: [
       { icon: "check", text: "<strong>Screening colonoscopy</strong> covered at $0 - no deductible or coinsurance" },
       { icon: "check", text: "Average-risk patients: covered <strong>once every 10 years</strong>; high-risk: once every 2 years" },
-      { icon: "alert", text: "If a polyp is found and removed, procedure becomes <strong>diagnostic</strong> - 20% coinsurance applies" },
-      { icon: "info", text: "The <strong>Part B deductible does not apply</strong> to colonoscopies (screening or diagnostic)" },
-      { icon: "check", text: "<strong>Anesthesia</strong> for screening colonoscopy covered at $0" },
-      { icon: "check", text: "<strong>Medigap Plan G</strong> covers the 20% coinsurance for diagnostic colonoscopies" }],
+      { icon: "alert", text: "<strong>Polyp removal during screening</strong> generally carries 10% coinsurance in 2027." },
+      { icon: "info", text: "The <strong>Part B deductible</strong> is waived for qualifying screening, including tissue removal." },
+      { icon: "check", text: "Covered screening anesthesia generally costs $0 with assignment if no tissue is removed." },
+      { icon: "check", text: "Standard <strong>Medigap Plan G</strong> pays covered Part B coinsurance." }],
     relatedTopics: [
       { title: "Medicare Preventive Services", description: "Explore the free preventive screenings and services available under Medicare Part B.", slug: "medicare-preventive-services" },
       { title: "Does Medicare Cover Cologuard?", description: "Learn about Medicare's coverage for the Cologuard stool DNA colorectal cancer screening test.", slug: "does-medicare-cover-cologuard" },
@@ -19824,7 +19824,7 @@ export const coverageArticles: CoverageArticleData[] = [
     title: "Medicare Coverage for Lung Transplants",
     subtitle: "Medicare partially covers lung transplants when medically necessary for progressive end-stage pulmonary disease. Learn about eligibility requirements, what Parts A and B cover, anti-rejection drug coverage, and how to get on the transplant list.",
     category: "Medicare Coverage",
-    dateUpdated: "April 15, 2026",
+    dateUpdated: "December 18, 2027",
     lastReviewed: "2026-05-18",
     author: {
       name: "David Haass",
@@ -19840,7 +19840,7 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     readTime: "5 min read",
     quickAnswer: {
-      text: "Medicare partially covers lung transplants when medically necessary. You must have a progressive end-stage cardiopulmonary or pulmonary diagnosis, all other options must be exhausted, and care must take place at a certified Medicare transplant facility. Part A covers hospital services, Part B covers doctors' services, and both may cover immunosuppressive drugs. A lung transplant can cost up to $1 million, making supplemental coverage critical.",
+      text: "Medicare partially covers lung transplants when medically necessary. You must have a progressive end-stage cardiopulmonary or pulmonary diagnosis, all other options must be exhausted, and care must take place at a certified Medicare transplant facility. Part A covers hospital services. Part B generally covers doctors’ services and qualifying anti-rejection drugs.",
       badges: [
         { plan: "Part A (Hospital)", status: "covered" },
         { plan: "Part B (Doctors)", status: "covered" },
@@ -19853,7 +19853,7 @@ export const coverageArticles: CoverageArticleData[] = [
       { planType: "Skilled nursing facility", coverage: "Covered", icon: "shield", notes: "Part A covers SNF stays following the hospital visit" },
       { planType: "Lung cancer screening", coverage: "Covered", icon: "heart", notes: "Part B covers annual screening for eligible beneficiaries at 100%" },
       { planType: "Medicare Advantage (Part C)", coverage: "Covered", icon: "heart", notes: "Coverage varies by plan; contact carrier before transplant" },
-      { planType: "Medicare Supplement (Medigap)", coverage: "Covered", icon: "users", notes: "Covers deductibles, coinsurance, and copayments left by Parts A and B" }],
+      { planType: "Medicare Supplement (Medigap)", coverage: "Covered", icon: "users", notes: "Benefits vary by policy and apply to covered Medicare services" }],
     planBreakdowns: [
       {
         planName: "Original Medicare (Part A)",
@@ -19875,10 +19875,10 @@ export const coverageArticles: CoverageArticleData[] = [
         coverageLabel: "Covered - Doctors' Services",
 
         coverageType: "covered",        paragraphs: [
-          "Covers doctors' services for the transplant in outpatient settings",
+          "Covers physician services during the hospital stay and at outpatient visits",
           "May cover immunosuppressive (anti-rejection) drugs in some circumstances",
           "Covers annual lung cancer screenings at 100% for eligible beneficiaries",
-          "You pay the Part B deductible ($283 in 2025) then 20% coinsurance"],
+          "In 2027, you generally pay 20% of approved physician fees after the $292 annual Part B deductible."],
       },
       {
         planName: "Medicare Advantage (Part C)",
@@ -19899,21 +19899,21 @@ export const coverageArticles: CoverageArticleData[] = [
         coverageLabel: "Covered - Fills Cost Gaps",
 
         coverageType: "covered",        paragraphs: [
-          "Covers deductibles, coinsurance, and copayments left by Original Medicare",
-          "Critical for a procedure that can cost up to $1 million",
+          "Helps with Medicare deductibles and coinsurance according to your policy",
+          "Standard Plan G covers the Part A deductible and Part B coinsurance",
           "No network restrictions or prior authorization requirements",
           "Provides financial protection for unexpected surgical complications"],
       }],
     costTable: {
-      title: "Lung Transplant Cost Estimates",
+      title: "Original Medicare Lung Transplant Costs in 2027",
       headers: ["Item", "Estimated Cost"],
       rows: [
-        { "Item": "Bilateral lung transplant (total cost)", "Estimated Cost": "Up to $1,000,000" },
-        { "Item": "Part A deductible (2025)", "Estimated Cost": "$1,736 per benefit period" },
-        { "Item": "Part B deductible (2025)", "Estimated Cost": "$283 annually" },
+        { "Item": "Inpatient hospital stay", "Estimated Cost": "No hospital coinsurance for days 1–60 after the Part A deductible" },
+        { "Item": "Part A deductible (2027)", "Estimated Cost": "$1,776 per benefit period" },
+        { "Item": "Part B deductible (2027)", "Estimated Cost": "$292 annually" },
         { "Item": "Part B coinsurance", "Estimated Cost": "20% of Medicare-approved amount" },
-        { "Item": "Anti-rejection drugs (Part D)", "Estimated Cost": "Varies by formulary tier" },
-        { "Item": "With Medigap Plan G", "Estimated Cost": "Part B deductible only ($283)" }],
+        { "Item": "Anti-rejection drugs", "Estimated Cost": "Usually 20% after the Part B deductible if eligible. Otherwise check Part D coverage." },
+        { "Item": "With Medigap Plan G", "Estimated Cost": "Remaining Part B deductible up to $292 for covered Part B services. Drug plan costs are separate." }],
     },
     exceptionsSection: {
       title: "Important Exceptions & Limitations",
@@ -19932,15 +19932,15 @@ export const coverageArticles: CoverageArticleData[] = [
       },
       {
         question: "How Much Does a Lung Transplant Cost with Medicare?",
-        answer: "A bilateral lung transplant can cost up to $1 million. With Original Medicare, you pay the Part A deductible ($1,736 in 2025) for the hospital stay and 20% coinsurance for Part B services. A Medigap plan can significantly reduce your out-of-pocket costs.",
+        answer: "In 2027, you pay a $1,776 Part A hospital deductible per benefit period and no hospital coinsurance for days 1–60. Part B generally leaves 20% of approved physician fees after the $292 annual deductible. Ask the transplant center to estimate surgery, follow-up and medication costs separately.",
       },
       {
         question: "Does Medicare Pay for Anti-rejection Drugs?",
-        answer: "Yes. Medicare pays for anti-rejection (immunosuppressive) drugs if it covers your transplant. If Medicare doesn't pay for your transplant, a Part D plan may still cover anti-rejection drugs. These drugs prevent the body from rejecting the transplanted organ.",
+        answer: "Part B covers qualifying anti-rejection drugs if Medicare helped pay for your transplant, you had Part A at the time of surgery and you have Part B when you get the drugs. If Part B does not cover them, check your Part D formulary.",
       },
       {
         question: "How Much Does Medicare Pay for Lung Cancer Screenings?",
-        answer: "If you qualify, Medicare pays 100% for an annual lung cancer screening. Eligible beneficiaries include those ages 55–77 who currently smoke or quit within the last 15 years and have a 30-pack-year smoking history.",
+        answer: "Medicare covers an annual low-dose CT screening for eligible people ages 50–77 with no symptoms, at least a 20 pack-year smoking history and who smoke now or quit within 15 years. You need an order and a counseling visit before the first screening. You pay nothing if your provider accepts assignment.",
       },
       {
         question: "How do I Get on the Lung Transplant List?",
@@ -19948,14 +19948,14 @@ export const coverageArticles: CoverageArticleData[] = [
       },
       {
         question: "Do Medicare Supplement Plans Cover Lung Transplants?",
-        answer: "Yes. When Medicare approves a lung transplant, Medigap covers the remaining deductibles, coinsurance, and copayments. This is critical given the high cost of transplant surgery, which can reach $1 million.",
+        answer: "Medigap can help with cost sharing for a Medicare-covered lung transplant. Standard Plan G covers the hospital deductible and Part B coinsurance. It leaves the annual Part B deductible and does not cover Part D copayments.",
       }],
     quickReference: [
       { icon: "check", text: "Medicare covers lung transplants when <strong>medically necessary</strong>" },
       { icon: "check", text: "Part A covers <strong>hospital services, exams, and the transplant</strong>" },
-      { icon: "check", text: "Part B covers <strong>doctors' services</strong> in outpatient settings" },
-      { icon: "check", text: "Anti-rejection drugs covered by <strong>Parts A, B, and D</strong>" },
-      { icon: "dollar", text: "Total cost can reach <strong>up to $1 million</strong> for both lungs" },
+      { icon: "check", text: "Part B generally covers <strong>physician fees</strong> in either setting." },
+      { icon: "check", text: "Check whether <strong>Part B or Part D</strong> covers your anti-rejection medication." },
+      { icon: "dollar", text: "The <strong>$1,776 hospital deductible</strong> applies per benefit period in 2027." },
       { icon: "info", text: "Must be at a <strong>certified Medicare transplant facility</strong>" }],
     relatedTopics: [
       { title: "Medicare Coverage for Cardiovascular Disease", description: "Learn about Medicare's coverage for heart-related conditions and treatments.", slug: "medicare-coverage-for-cardiovascular-disease" },
