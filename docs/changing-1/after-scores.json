@@ -1,0 +1,27 @@
+[
+  {
+    "key": "alabama-changing-coverage",
+    "peer": "kentucky-changing-coverage",
+    "pct": 6.310013717421125
+  },
+  {
+    "key": "alaska-changing-coverage",
+    "peer": "alabama-changing-coverage",
+    "pct": 5.47945205479452
+  },
+  {
+    "key": "kentucky-changing-coverage",
+    "peer": "alabama-changing-coverage",
+    "pct": 6.10079575596817
+  },
+  {
+    "key": "north-dakota-changing-coverage",
+    "peer": "alabama-changing-coverage",
+    "pct": 6.207827260458839
+  },
+  {
+    "key": "oregon-changing-coverage",
+    "peer": "alabama-changing-coverage",
+    "pct": 5.563282336578581
+  }
+]

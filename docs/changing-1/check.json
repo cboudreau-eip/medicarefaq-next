@@ -1,0 +1,3766 @@
+{
+  "limitExclusive": 40,
+  "pass": true,
+  "rows": [
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "arizona-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "arizona-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 1137,
+      "percent": 0.2638522427440633,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "arkansas-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "arkansas-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 1108,
+      "percent": 0.27075812274368233,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "california-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "california-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 1091,
+      "percent": 0.27497708524289644,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "colorado-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "colorado-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 1154,
+      "percent": 0.25996533795493937,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "connecticut-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "connecticut-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 1050,
+      "percent": 0.2857142857142857,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "delaware-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "delaware-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 1129,
+      "percent": 0.2657218777679362,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "florida-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "florida-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 1169,
+      "percent": 0.2566295979469632,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "georgia-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "georgia-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 1071,
+      "percent": 0.2801120448179272,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "hawaii-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "hawaii-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 1053,
+      "percent": 0.2849002849002849,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "idaho-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "idaho-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 1072,
+      "percent": 0.2798507462686567,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "indiana-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "indiana-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 952,
+      "percent": 0.31512605042016806,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "iowa-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "iowa-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 1105,
+      "percent": 0.27149321266968324,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "kansas-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "kansas-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 1090,
+      "percent": 0.27522935779816515,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "louisiana-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "louisiana-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 1176,
+      "percent": 0.25510204081632654,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "maine-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "maine-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 1030,
+      "percent": 0.2912621359223301,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "maryland-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "maryland-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 1202,
+      "percent": 0.24958402662229617,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "massachusetts-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 1037,
+      "percent": 0.2892960462873674,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "michigan-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "michigan-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 1126,
+      "percent": 0.2664298401420959,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "minnesota-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "minnesota-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 1054,
+      "percent": 0.2846299810246679,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "mississippi-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "mississippi-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 1115,
+      "percent": 0.26905829596412556,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "missouri-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "missouri-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 931,
+      "percent": 0.322234156820623,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "montana-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "montana-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 1097,
+      "percent": 0.27347310847766637,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "nebraska-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "nebraska-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 1122,
+      "percent": 0.26737967914438504,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "nevada-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "nevada-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 1060,
+      "percent": 0.2830188679245283,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "new-hampshire-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "new-hampshire-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 1170,
+      "percent": 0.2564102564102564,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "new-jersey-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "new-jersey-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 1180,
+      "percent": 0.2542372881355932,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "new-mexico-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "new-mexico-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 967,
+      "percent": 0.31023784901758017,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "new-york-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "new-york-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 1069,
+      "percent": 0.2806361085126286,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "north-carolina-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 1172,
+      "percent": 0.25597269624573377,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "ohio-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "ohio-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 1176,
+      "percent": 0.25510204081632654,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "oklahoma-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "oklahoma-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 1130,
+      "percent": 0.26548672566371684,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 40,
+      "total": 741,
+      "percent": 5.398110661268556,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 40,
+      "total": 719,
+      "percent": 5.563282336578581,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "pennsylvania-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 1131,
+      "percent": 0.26525198938992045,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "rhode-island-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "rhode-island-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 959,
+      "percent": 0.31282586027111575,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "south-carolina-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 1085,
+      "percent": 0.2764976958525346,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "south-dakota-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "south-dakota-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 1080,
+      "percent": 0.2777777777777778,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "tennessee-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "tennessee-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 1073,
+      "percent": 0.27958993476234856,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "texas-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "texas-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 1251,
+      "percent": 0.23980815347721823,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "utah-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "utah-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 1047,
+      "percent": 0.28653295128939826,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "vermont-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "vermont-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 966,
+      "percent": 0.3105590062111801,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "virginia-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "virginia-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 1155,
+      "percent": 0.2597402597402597,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "washington-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "washington-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 948,
+      "percent": 0.31645569620253167,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "west-virginia-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "west-virginia-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 989,
+      "percent": 0.3033367037411527,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "wisconsin-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 1174,
+      "percent": 0.2555366269165247,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "wyoming-changing-coverage",
+      "matched": 3,
+      "total": 741,
+      "percent": 0.4048582995951417,
+      "pass": true
+    },
+    {
+      "from": "wyoming-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 3,
+      "total": 959,
+      "percent": 0.31282586027111575,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "illinois-changing-coverage",
+      "matched": 2,
+      "total": 741,
+      "percent": 0.2699055330634278,
+      "pass": true
+    },
+    {
+      "from": "illinois-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 2,
+      "total": 1688,
+      "percent": 0.11848341232227488,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 40,
+      "total": 729,
+      "percent": 5.486968449931413,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 40,
+      "total": 730,
+      "percent": 5.47945205479452,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "arizona-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "arizona-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 1137,
+      "percent": 0.2638522427440633,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "arkansas-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "arkansas-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 1108,
+      "percent": 0.27075812274368233,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "california-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "california-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 1091,
+      "percent": 0.27497708524289644,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "colorado-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "colorado-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 1154,
+      "percent": 0.25996533795493937,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "connecticut-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "connecticut-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 1050,
+      "percent": 0.2857142857142857,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "delaware-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "delaware-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 1129,
+      "percent": 0.2657218777679362,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "florida-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "florida-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 1169,
+      "percent": 0.2566295979469632,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "georgia-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "georgia-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 1071,
+      "percent": 0.2801120448179272,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "hawaii-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "hawaii-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 1053,
+      "percent": 0.2849002849002849,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "idaho-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "idaho-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 1072,
+      "percent": 0.2798507462686567,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "indiana-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "indiana-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 952,
+      "percent": 0.31512605042016806,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "iowa-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "iowa-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 1105,
+      "percent": 0.27149321266968324,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "kansas-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "kansas-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 1090,
+      "percent": 0.27522935779816515,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 46,
+      "total": 729,
+      "percent": 6.310013717421125,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 46,
+      "total": 754,
+      "percent": 6.10079575596817,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "louisiana-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "louisiana-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 1176,
+      "percent": 0.25510204081632654,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "maine-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "maine-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 1030,
+      "percent": 0.2912621359223301,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "maryland-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "maryland-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 1202,
+      "percent": 0.24958402662229617,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "massachusetts-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 1037,
+      "percent": 0.2892960462873674,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "michigan-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "michigan-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 1126,
+      "percent": 0.2664298401420959,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "minnesota-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "minnesota-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 1054,
+      "percent": 0.2846299810246679,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "mississippi-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "mississippi-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 1115,
+      "percent": 0.26905829596412556,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "missouri-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "missouri-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 931,
+      "percent": 0.322234156820623,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "montana-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "montana-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 1097,
+      "percent": 0.27347310847766637,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "nebraska-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "nebraska-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 1122,
+      "percent": 0.26737967914438504,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "nevada-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "nevada-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 1060,
+      "percent": 0.2830188679245283,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "new-hampshire-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "new-hampshire-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 1170,
+      "percent": 0.2564102564102564,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "new-jersey-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "new-jersey-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 1180,
+      "percent": 0.2542372881355932,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "new-mexico-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "new-mexico-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 967,
+      "percent": 0.31023784901758017,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "new-york-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "new-york-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 1069,
+      "percent": 0.2806361085126286,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "north-carolina-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 1172,
+      "percent": 0.25597269624573377,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 46,
+      "total": 729,
+      "percent": 6.310013717421125,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 46,
+      "total": 741,
+      "percent": 6.207827260458839,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "ohio-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "ohio-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 1176,
+      "percent": 0.25510204081632654,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "oklahoma-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "oklahoma-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 1130,
+      "percent": 0.26548672566371684,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 40,
+      "total": 729,
+      "percent": 5.486968449931413,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 40,
+      "total": 719,
+      "percent": 5.563282336578581,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "pennsylvania-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 1131,
+      "percent": 0.26525198938992045,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "rhode-island-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "rhode-island-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 959,
+      "percent": 0.31282586027111575,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "south-carolina-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 1085,
+      "percent": 0.2764976958525346,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "south-dakota-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "south-dakota-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 1080,
+      "percent": 0.2777777777777778,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "tennessee-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "tennessee-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 1073,
+      "percent": 0.27958993476234856,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "texas-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "texas-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 1251,
+      "percent": 0.23980815347721823,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "utah-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "utah-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 1047,
+      "percent": 0.28653295128939826,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "vermont-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "vermont-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 966,
+      "percent": 0.3105590062111801,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "virginia-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "virginia-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 1155,
+      "percent": 0.2597402597402597,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "washington-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "washington-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 948,
+      "percent": 0.31645569620253167,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "west-virginia-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "west-virginia-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 989,
+      "percent": 0.3033367037411527,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "wisconsin-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 1174,
+      "percent": 0.2555366269165247,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "wyoming-changing-coverage",
+      "matched": 3,
+      "total": 729,
+      "percent": 0.411522633744856,
+      "pass": true
+    },
+    {
+      "from": "wyoming-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 3,
+      "total": 959,
+      "percent": 0.31282586027111575,
+      "pass": true
+    },
+    {
+      "from": "alabama-changing-coverage",
+      "to": "illinois-changing-coverage",
+      "matched": 2,
+      "total": 729,
+      "percent": 0.27434842249657065,
+      "pass": true
+    },
+    {
+      "from": "illinois-changing-coverage",
+      "to": "alabama-changing-coverage",
+      "matched": 2,
+      "total": 1688,
+      "percent": 0.11848341232227488,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "arizona-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "arizona-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 1137,
+      "percent": 0.2638522427440633,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "arkansas-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "arkansas-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 1108,
+      "percent": 0.27075812274368233,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "california-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "california-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 1091,
+      "percent": 0.27497708524289644,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "colorado-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "colorado-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 1154,
+      "percent": 0.25996533795493937,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "connecticut-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "connecticut-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 1050,
+      "percent": 0.2857142857142857,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "delaware-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "delaware-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 1129,
+      "percent": 0.2657218777679362,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "florida-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "florida-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 1169,
+      "percent": 0.2566295979469632,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "georgia-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "georgia-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 1071,
+      "percent": 0.2801120448179272,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "hawaii-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "hawaii-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 1053,
+      "percent": 0.2849002849002849,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "idaho-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "idaho-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 1072,
+      "percent": 0.2798507462686567,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "indiana-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "indiana-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 952,
+      "percent": 0.31512605042016806,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "iowa-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "iowa-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 1105,
+      "percent": 0.27149321266968324,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "kansas-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "kansas-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 1090,
+      "percent": 0.27522935779816515,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "louisiana-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "louisiana-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 1176,
+      "percent": 0.25510204081632654,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "maine-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "maine-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 1030,
+      "percent": 0.2912621359223301,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "maryland-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "maryland-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 1202,
+      "percent": 0.24958402662229617,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "massachusetts-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 1037,
+      "percent": 0.2892960462873674,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "michigan-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "michigan-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 1126,
+      "percent": 0.2664298401420959,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "minnesota-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "minnesota-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 1054,
+      "percent": 0.2846299810246679,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "mississippi-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "mississippi-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 1115,
+      "percent": 0.26905829596412556,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "missouri-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "missouri-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 931,
+      "percent": 0.322234156820623,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "montana-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "montana-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 1097,
+      "percent": 0.27347310847766637,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "nebraska-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "nebraska-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 1122,
+      "percent": 0.26737967914438504,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "nevada-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "nevada-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 1060,
+      "percent": 0.2830188679245283,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "new-hampshire-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "new-hampshire-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 1170,
+      "percent": 0.2564102564102564,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "new-jersey-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "new-jersey-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 1180,
+      "percent": 0.2542372881355932,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "new-mexico-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "new-mexico-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 967,
+      "percent": 0.31023784901758017,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "new-york-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "new-york-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 1069,
+      "percent": 0.2806361085126286,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "north-carolina-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 1172,
+      "percent": 0.25597269624573377,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "ohio-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "ohio-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 1176,
+      "percent": 0.25510204081632654,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "oklahoma-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "oklahoma-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 1130,
+      "percent": 0.26548672566371684,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "pennsylvania-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 1131,
+      "percent": 0.26525198938992045,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "rhode-island-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "rhode-island-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 959,
+      "percent": 0.31282586027111575,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "south-carolina-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 1085,
+      "percent": 0.2764976958525346,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "south-dakota-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "south-dakota-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 1080,
+      "percent": 0.2777777777777778,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "tennessee-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "tennessee-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 1073,
+      "percent": 0.27958993476234856,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "texas-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "texas-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 1251,
+      "percent": 0.23980815347721823,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "utah-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "utah-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 1047,
+      "percent": 0.28653295128939826,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "vermont-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "vermont-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 966,
+      "percent": 0.3105590062111801,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "virginia-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "virginia-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 1155,
+      "percent": 0.2597402597402597,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "washington-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "washington-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 948,
+      "percent": 0.31645569620253167,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "west-virginia-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "west-virginia-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 989,
+      "percent": 0.3033367037411527,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "wisconsin-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 1174,
+      "percent": 0.2555366269165247,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "wyoming-changing-coverage",
+      "matched": 3,
+      "total": 719,
+      "percent": 0.4172461752433936,
+      "pass": true
+    },
+    {
+      "from": "wyoming-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 3,
+      "total": 959,
+      "percent": 0.31282586027111575,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "illinois-changing-coverage",
+      "matched": 2,
+      "total": 719,
+      "percent": 0.27816411682892905,
+      "pass": true
+    },
+    {
+      "from": "illinois-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 2,
+      "total": 1688,
+      "percent": 0.11848341232227488,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "arizona-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "arizona-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 1137,
+      "percent": 0.2638522427440633,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "arkansas-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "arkansas-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 1108,
+      "percent": 0.27075812274368233,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "california-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "california-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 1091,
+      "percent": 0.27497708524289644,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "colorado-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "colorado-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 1154,
+      "percent": 0.25996533795493937,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "connecticut-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "connecticut-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 1050,
+      "percent": 0.2857142857142857,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "delaware-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "delaware-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 1129,
+      "percent": 0.2657218777679362,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "florida-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "florida-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 1169,
+      "percent": 0.2566295979469632,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "georgia-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "georgia-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 1071,
+      "percent": 0.2801120448179272,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "hawaii-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "hawaii-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 1053,
+      "percent": 0.2849002849002849,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "idaho-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "idaho-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 1072,
+      "percent": 0.2798507462686567,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "indiana-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "indiana-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 952,
+      "percent": 0.31512605042016806,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "iowa-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "iowa-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 1105,
+      "percent": 0.27149321266968324,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "kansas-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "kansas-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 1090,
+      "percent": 0.27522935779816515,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 40,
+      "total": 730,
+      "percent": 5.47945205479452,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 40,
+      "total": 754,
+      "percent": 5.305039787798409,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "louisiana-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "louisiana-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 1176,
+      "percent": 0.25510204081632654,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "maine-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "maine-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 1030,
+      "percent": 0.2912621359223301,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "maryland-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "maryland-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 1202,
+      "percent": 0.24958402662229617,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "massachusetts-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 1037,
+      "percent": 0.2892960462873674,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "michigan-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "michigan-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 1126,
+      "percent": 0.2664298401420959,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "minnesota-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "minnesota-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 1054,
+      "percent": 0.2846299810246679,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "mississippi-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "mississippi-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 1115,
+      "percent": 0.26905829596412556,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "missouri-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "missouri-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 931,
+      "percent": 0.322234156820623,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "montana-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "montana-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 1097,
+      "percent": 0.27347310847766637,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "nebraska-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "nebraska-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 1122,
+      "percent": 0.26737967914438504,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "nevada-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "nevada-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 1060,
+      "percent": 0.2830188679245283,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "new-hampshire-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "new-hampshire-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 1170,
+      "percent": 0.2564102564102564,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "new-jersey-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "new-jersey-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 1180,
+      "percent": 0.2542372881355932,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "new-mexico-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "new-mexico-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 967,
+      "percent": 0.31023784901758017,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "new-york-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "new-york-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 1069,
+      "percent": 0.2806361085126286,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "north-carolina-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 1172,
+      "percent": 0.25597269624573377,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 40,
+      "total": 730,
+      "percent": 5.47945205479452,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 40,
+      "total": 741,
+      "percent": 5.398110661268556,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "ohio-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "ohio-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 1176,
+      "percent": 0.25510204081632654,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "oklahoma-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "oklahoma-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 1130,
+      "percent": 0.26548672566371684,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 40,
+      "total": 730,
+      "percent": 5.47945205479452,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 40,
+      "total": 719,
+      "percent": 5.563282336578581,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "pennsylvania-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 1131,
+      "percent": 0.26525198938992045,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "rhode-island-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "rhode-island-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 959,
+      "percent": 0.31282586027111575,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "south-carolina-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 1085,
+      "percent": 0.2764976958525346,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "south-dakota-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "south-dakota-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 1080,
+      "percent": 0.2777777777777778,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "tennessee-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "tennessee-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 1073,
+      "percent": 0.27958993476234856,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "texas-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "texas-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 1251,
+      "percent": 0.23980815347721823,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "utah-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "utah-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 1047,
+      "percent": 0.28653295128939826,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "vermont-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "vermont-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 966,
+      "percent": 0.3105590062111801,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "virginia-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "virginia-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 1155,
+      "percent": 0.2597402597402597,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "washington-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "washington-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 948,
+      "percent": 0.31645569620253167,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "west-virginia-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "west-virginia-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 989,
+      "percent": 0.3033367037411527,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "wisconsin-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 1174,
+      "percent": 0.2555366269165247,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "wyoming-changing-coverage",
+      "matched": 3,
+      "total": 730,
+      "percent": 0.410958904109589,
+      "pass": true
+    },
+    {
+      "from": "wyoming-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 3,
+      "total": 959,
+      "percent": 0.31282586027111575,
+      "pass": true
+    },
+    {
+      "from": "alaska-changing-coverage",
+      "to": "illinois-changing-coverage",
+      "matched": 4,
+      "total": 730,
+      "percent": 0.547945205479452,
+      "pass": true
+    },
+    {
+      "from": "illinois-changing-coverage",
+      "to": "alaska-changing-coverage",
+      "matched": 4,
+      "total": 1688,
+      "percent": 0.23696682464454977,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "arizona-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "arizona-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 1137,
+      "percent": 0.2638522427440633,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "arkansas-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "arkansas-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 1108,
+      "percent": 0.27075812274368233,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "california-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "california-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 1091,
+      "percent": 0.27497708524289644,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "colorado-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "colorado-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 1154,
+      "percent": 0.25996533795493937,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "connecticut-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "connecticut-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 1050,
+      "percent": 0.2857142857142857,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "delaware-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "delaware-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 1129,
+      "percent": 0.2657218777679362,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "florida-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "florida-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 1169,
+      "percent": 0.2566295979469632,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "georgia-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "georgia-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 1071,
+      "percent": 0.2801120448179272,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "hawaii-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "hawaii-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 1053,
+      "percent": 0.2849002849002849,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "idaho-changing-coverage",
+      "matched": 9,
+      "total": 754,
+      "percent": 1.193633952254642,
+      "pass": true
+    },
+    {
+      "from": "idaho-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 9,
+      "total": 1072,
+      "percent": 0.8395522388059702,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "indiana-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "indiana-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 952,
+      "percent": 0.31512605042016806,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "iowa-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "iowa-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 1105,
+      "percent": 0.27149321266968324,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "kansas-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "kansas-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 1090,
+      "percent": 0.27522935779816515,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "louisiana-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "louisiana-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 1176,
+      "percent": 0.25510204081632654,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "maine-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "maine-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 1030,
+      "percent": 0.2912621359223301,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "maryland-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "maryland-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 1202,
+      "percent": 0.24958402662229617,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "massachusetts-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 1037,
+      "percent": 0.2892960462873674,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "michigan-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "michigan-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 1126,
+      "percent": 0.2664298401420959,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "minnesota-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "minnesota-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 1054,
+      "percent": 0.2846299810246679,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "mississippi-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "mississippi-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 1115,
+      "percent": 0.26905829596412556,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "missouri-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "missouri-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 931,
+      "percent": 0.322234156820623,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "montana-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "montana-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 1097,
+      "percent": 0.27347310847766637,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "nebraska-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "nebraska-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 1122,
+      "percent": 0.26737967914438504,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "nevada-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "nevada-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 1060,
+      "percent": 0.2830188679245283,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "new-hampshire-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "new-hampshire-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 1170,
+      "percent": 0.2564102564102564,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "new-jersey-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "new-jersey-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 1180,
+      "percent": 0.2542372881355932,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "new-mexico-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "new-mexico-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 967,
+      "percent": 0.31023784901758017,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "new-york-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "new-york-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 1069,
+      "percent": 0.2806361085126286,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "north-carolina-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 1172,
+      "percent": 0.25597269624573377,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "north-dakota-changing-coverage",
+      "matched": 46,
+      "total": 754,
+      "percent": 6.10079575596817,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 46,
+      "total": 741,
+      "percent": 6.207827260458839,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "ohio-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "ohio-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 1176,
+      "percent": 0.25510204081632654,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "oklahoma-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "oklahoma-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 1130,
+      "percent": 0.26548672566371684,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "oregon-changing-coverage",
+      "matched": 40,
+      "total": 754,
+      "percent": 5.305039787798409,
+      "pass": true
+    },
+    {
+      "from": "oregon-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 40,
+      "total": 719,
+      "percent": 5.563282336578581,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "pennsylvania-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 1131,
+      "percent": 0.26525198938992045,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "rhode-island-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "rhode-island-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 959,
+      "percent": 0.31282586027111575,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "south-carolina-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 1085,
+      "percent": 0.2764976958525346,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "south-dakota-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "south-dakota-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 1080,
+      "percent": 0.2777777777777778,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "tennessee-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "tennessee-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 1073,
+      "percent": 0.27958993476234856,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "texas-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "texas-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 1251,
+      "percent": 0.23980815347721823,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "utah-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "utah-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 1047,
+      "percent": 0.28653295128939826,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "vermont-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "vermont-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 966,
+      "percent": 0.3105590062111801,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "virginia-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "virginia-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 1155,
+      "percent": 0.2597402597402597,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "washington-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "washington-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 948,
+      "percent": 0.31645569620253167,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "west-virginia-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "west-virginia-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 989,
+      "percent": 0.3033367037411527,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "wisconsin-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 1174,
+      "percent": 0.2555366269165247,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "wyoming-changing-coverage",
+      "matched": 3,
+      "total": 754,
+      "percent": 0.3978779840848806,
+      "pass": true
+    },
+    {
+      "from": "wyoming-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 3,
+      "total": 959,
+      "percent": 0.31282586027111575,
+      "pass": true
+    },
+    {
+      "from": "kentucky-changing-coverage",
+      "to": "illinois-changing-coverage",
+      "matched": 2,
+      "total": 754,
+      "percent": 0.26525198938992045,
+      "pass": true
+    },
+    {
+      "from": "illinois-changing-coverage",
+      "to": "kentucky-changing-coverage",
+      "matched": 2,
+      "total": 1688,
+      "percent": 0.11848341232227488,
+      "pass": true
+    }
+  ]
+}

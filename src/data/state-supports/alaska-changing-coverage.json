@@ -4,28 +4,32 @@
   "name": "Alaska",
   "title": "Changing Medicare Coverage in Alaska",
   "seoTitle": "Changing Medicare Coverage in Alaska: Switching Guide",
-  "description": "Review Alaska Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.",
-  "checked": "December 12, 2026",
+  "description": "Moving to Alaska with Medicare? Check what happens to Advantage coverage, compare 2027 prescription options and plan for referrals, refills and Medigap.",
+  "checked": "December 18, 2026",
   "date": "2026-12-12",
   "ship": "Alaska Medicare Information Office",
   "phone": "1-800-478-6065",
   "shipUrl": "https://health.alaska.gov/en/education/medicare/",
   "path": "/medicare-by-state/alaska/changing-medicare-coverage/",
   "keyTakeaways": [
-    "Before moving or replacing coverage in Alaska, check Medigap acceptance, local treatment access and separate prescription coverage.",
-    "A Medigap purchase right and a Medicare Advantage election period are separate checks.",
-    "Confirm replacement approval, providers, prescriptions and start dates before ending current coverage."
+    "Report a permanent move to your plan before leaving if possible.",
+    "CMS lists nine stand-alone drug plans for Alaska in 2027. Check your own pharmacy and medications.",
+    "An out-of-state Advantage plan and a Medigap policy follow different rules when you move."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the coverage change you want",
+      "text": "Which parts of your coverage can come to Alaska?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "An Alaska coverage transition needs to account for where care is available as well as when an election is allowed. A permanent move, loss of coverage or supplement replacement can involve different Medicare and insurer deadlines."
+      "content": "Before you pack, pull out every insurance card. Someone moving from Seattle to Anchorage with a Medicare Advantage card has a different job from someone carrying an Original Medicare card, a supplement and separate drug insurance. Call each company with your permanent Alaska address."
+    },
+    {
+      "type": "paragraph",
+      "content": "Ask the old plan to send a service-area determination and final coverage date. If you are coming north for the summer only, ask how long you can be away and what happens if you need routine treatment during the trip."
     },
     {
       "type": "table",
@@ -50,12 +54,12 @@
     },
     {
       "type": "paragraph",
-      "content": "For the broader coverage comparison, start with the [Alaska Medicare hub](/medicare-by-state/alaska/). The optional comparison form below does not change or cancel your current coverage."
+      "content": "The [Alaska Medicare hub](/medicare-by-state/alaska/) explains your coverage options. Using the comparison form below will not change your enrollment."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Match the change to a Medicare enrollment window",
+      "text": "When can you make the change?",
       "id": "timing"
     },
     {
@@ -85,25 +89,29 @@
     },
     {
       "type": "paragraph",
-      "content": "These are federal health and drug-plan rules. They do not independently guarantee acceptance into Medigap. See [Medicare’s enrollment guidance](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan) and our [Medicare enrollment-period guide](/original-medicare/medicare-enrollment-periods/)."
+      "content": "If you notify your plan before an eligible move in April, your chance to change health or drug plans generally starts in March and runs through June. If you first tell the plan after you move, Medicare describes a window starting with the move and continuing for two full months afterward. Contact Medicare promptly if you reported late."
+    },
+    {
+      "type": "paragraph",
+      "content": "The [regular Medicare calendar](/original-medicare/medicare-enrollment-periods/) still applies to someone who stays at the same address and simply wants a different drug plan without a qualifying event."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Alaska supplement access and alternatives",
+      "text": "What to ask the Alaska supplement insurer",
       "id": "medigap"
     },
     {
       "type": "paragraph",
-      "content": "Alaska’s [2026 Medicare Supplement guide](https://www.commerce.alaska.gov/web/Portals/11/pub/Consumers/medicare-rate-guide.pdf) explains the initial six-month opportunity at 65 with Part B and the possibility of underwriting afterward. It also explains that most insurers do not sell supplements to beneficiaries under 65. Confirm current eligibility with the actual issuer."
+      "content": "An ordinary Medigap policy can generally stay with you if you keep Original Medicare. Confirm what the company will charge at the new ZIP code. With Medicare SELECT, check the hospital network and ask about rights that apply if you leave its service area."
     },
     {
       "type": "paragraph",
-      "content": "The guide identifies the Alaska Comprehensive Health Insurance Association (ACHIA) as a possible route for people who cannot obtain suitable private coverage, including some under-65 Medicare beneficiaries. Ask about current eligibility, premiums, benefits and coordination with Medicare. ACHIA is not a standardized Plan G or N and is not financial assistance."
+      "content": "The [Alaska supplement guide](/medicare-supplement-plans/alaska/) can help you compare benefit letters. Your six-month federal opportunity begins in the first month you have Part B at age 65 or older. Afterward a health review may be required unless you have another protection. Moving alone does not give every applicant access to every letter."
     },
     {
       "type": "paragraph",
-      "content": "The state guide discusses guaranteed-issue protections after qualifying coverage losses. Keep the termination notice and ask the Medicare Information Office to identify the applicable federal right and deadline. Do not apply a single deadline or historical list of policy letters to every event."
+      "content": "Below age 65, options may be limited. The [Alaska Comprehensive Health Insurance Association](https://achia.com/benefits/summary-of-coverage/) describes a Medicare carveout option that coordinates its own benefits with Medicare. Ask ACHIA whether you qualify, what premiums apply and how claims are paid. This is distinct from help paying your Medicare premiums."
     },
     {
       "type": "table",
@@ -127,71 +135,32 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Illustrative example: someone moving from another state expects to keep the same carrier name. The old Advantage contract may not serve the Alaska address. The person needs an address-specific coverage review and an independently confirmed supplement or alternative, not just a new mailing address on the old card."
-    },
-    {
-      "type": "paragraph",
-      "content": "For benefits and policy options, read the [Alaska Medicare Supplement guide](/medicare-supplement-plans/alaska/). Our [national guaranteed-issue guide](/faqs/medicare-guaranteed-issue/) explains how other qualifying events can create protections. Confirm the rule and its deadline for your own application."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Leaving Medicare Advantage for Original Medicare",
+      "text": "When your old Advantage plan ends",
       "id": "advantage-to-original"
     },
     {
       "type": "paragraph",
-      "content": "Treat this as three coordinated decisions: the Medicare election, any Medigap application and prescription coverage. Medicare’s [Open Enrollment guidance](https://www.medicare.gov/health-drug-plans/open-enrollment) notes that returning to Original Medicare may require a separate drug plan and that Medigap purchase opportunities are limited. Do not treat an agent’s estimate as an issued policy."
-    },
-    {
-      "type": "list",
-      "items": [
-        "Ask the prospective Medigap insurer to identify the applicable protection or underwriting requirements and confirm acceptance and the requested effective date.",
-        "Confirm how and when your Advantage enrollment will end under the election period you are using.",
-        "Compare a compatible stand-alone Part D plan if you need prescription coverage, and coordinate its start with the change.",
-        "Keep written confirmations and verify which coverage applies to appointments and refills around the transition."
-      ],
-      "ordered": true
+      "content": "If your permanent address falls outside the service area and you do not join another Advantage plan during the applicable move period, Medicare returns you to Original Medicare when the old plan drops you. Check your actual options with Medicare for the Alaska address rather than assuming another local Advantage product exists."
     },
     {
       "type": "paragraph",
-      "content": "Read our [Advantage-to-Medicare-Supplement guide](/faqs/switch-medicare-advantage-to-medicare-supplement/) for the national process. If you have employer or retiree coverage, consult its benefits administrator before making changes."
+      "content": "Keep the notice. Losing the plan because you moved outside its area can trigger [Medigap purchase rights](/faqs/medicare-guaranteed-issue/). Ask which policies qualify and the latest date the company must receive your application. The [transition to Original Medicare](/faqs/switch-medicare-advantage-to-medicare-supplement/) does not automatically issue a supplement or replace your old prescription benefit."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare plans and carriers before submitting applications",
+      "text": "A prescription comparison for an Alaska move",
       "id": "compare-plans"
     },
     {
       "type": "paragraph",
-      "content": "Compare benefits before comparing premiums: Plan G covers Part B excess charges; Plan N does not and has specified office and emergency-room copays. Neither pays the Part B deductible. Plan A leaves the Part A deductible and skilled-nursing coinsurance unpaid. Check [Medicare’s standardized benefit chart](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits), then confirm which designs an insurer will actually offer under your application rights."
+      "content": "CMS lists nine stand-alone Part D choices in Alaska for 2027. Start with [how Part D works](/medicare-part-d/), then price a full year of your prescriptions. A pharmacy near your former home may have given you preferred pricing that is unavailable in the new community."
     },
     {
       "type": "paragraph",
-      "content": "Compare access to the specific Alaska clinic, referral hospital and any scheduled out-of-state specialist. Ask separately about routine care, emergencies and transportation benefits. Do not assume an Advantage plan advertised elsewhere is available at your Alaska address."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "State comparison",
-        "What to verify"
-      ],
-      "rows": [
-        [
-          "Standard supplement versus ACHIA",
-          "Compare different eligibility, benefits and premiums; these are not interchangeable."
-        ],
-        [
-          "Permanent move versus temporary travel",
-          "Establish the relevant enrollment event and treatment arrangements."
-        ],
-        [
-          "Two carrier quotes",
-          "Use actual Alaska eligibility and written start dates, not out-of-state advertisements."
-        ]
-      ]
+      "content": "Imagine you fill a maintenance prescription locally but obtain a second drug from a specialist in Anchorage. Check both dispensing locations. Ask whether the specialty drug requires approval, whether home delivery serves your address and how to obtain a refill if weather delays a shipment. Arrange a transfer with the pharmacist before the bottle runs low."
     },
     {
       "type": "table",
@@ -219,13 +188,9 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Compare the full year’s expected costs, not just a monthly premium. Record each quote’s date, coverage year and assumptions. For an Advantage plan, include medical copays and the medical out-of-pocket limit; for drug coverage, price the same prescription list at the same pharmacies. This guide does not rank carriers or identify one best plan for every resident."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "What changes nationally, by state and by county",
+      "text": "Which rules depend on where you live?",
       "id": "differences"
     },
     {
@@ -261,45 +226,38 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Moving, losing coverage or receiving a termination notice",
+      "text": "A referral south is different from a change of residence",
       "id": "moving"
     },
     {
       "type": "paragraph",
-      "content": "A qualifying move can create a Special Enrollment Period for Advantage or Part D. If you notify the plan before an eligible move, the opportunity generally begins the month before the move and lasts through two full months afterward. Medicare also describes other events with different deadlines, including Medicaid loss and plan termination. Check the [specific event on Medicare.gov](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods) rather than applying one deadline to every situation."
+      "content": "For a scheduled procedure outside Alaska, call the receiving practice and hospital before booking airfare. Under Original Medicare, confirm Medicare participation. Under a network plan, ask who must authorize the referral and whether each clinician is covered."
     },
     {
       "type": "paragraph",
-      "content": "A Medigap replacement is a separate question. Tell your insurer about a permanent address change and ask whether the existing policy can continue and whether the rate changes. Before replacing it, confirm the destination state’s protections. Temporary travel and a permanent move should not be treated as the same event. Keep termination letters and other evidence needed to document a protected application."
+      "content": "Get a separate estimate for lodging and transportation. A covered procedure does not establish that your flight, hotel or companion’s travel will be reimbursed. Keep those expenses in the comparison even if they never appear on a medical claim."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Your coverage-change checklist",
+      "text": "Before the first appointment at your new address",
       "id": "checklist"
     },
     {
       "type": "list",
       "items": [
-        "Write down the current and proposed coverage, policy or plan IDs, and reason for switching.",
-        "Document the Medicare election period and any separate Medigap right, including all dates and eligibility evidence.",
-        "Compare exact benefits, providers, pharmacies and annual costs using the same assumptions.",
-        "Obtain written acceptance and effective dates, then coordinate the old coverage’s end date through the appropriate process.",
-        "Confirm cards and enrollment records; check the first refill or appointment after the transition."
-      ],
-      "ordered": true
+        "Update your Medicare address through Social Security or your applicable benefits agency.",
+        "Ask the new office to record the correct primary and secondary insurers for the service date.",
+        "Save prescription enrollment confirmation and the pharmacy’s instructions for transferring refills."
+      ]
     },
     {
       "type": "paragraph",
-      "content": "Ask about any applicable Medigap replacement free-look rights and premium obligations before canceling a policy; [Medicare explains switching and cancellation considerations](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies). For free, independent help in Alaska, contact [Alaska Medicare Information Office](https://health.alaska.gov/en/education/medicare/) at **1-800-478-6065**. Medicare is available at **1-800-633-4227** (TTY **1-877-486-2048**)."
+      "content": "For individual counseling, call [Alaska Medicare Information Office](https://health.alaska.gov/en/education/medicare/) at **1-800-478-6065**. You can also call Medicare at **1-800-633-4227** (TTY **1-877-486-2048**)."
     },
     {
       "type": "paragraph",
-      "content": "For a related coverage decision, read [Help Paying Medicare Costs in Alaska](/medicare-by-state/alaska/help-paying-medicare-costs/)."
-    },
-    {
-      "type": "paragraph",
-      "content": "Continue with [Medicare under 65 in Alaska](/medicare-by-state/alaska/medicare-under-65/) and [help paying Medicare costs in Alaska](/medicare-by-state/alaska/help-paying-medicare-costs/). For prescription comparisons, use the [national Part D guide](/medicare-part-d/). Eligibility, assistance and a coverage change are separate decisions."
+      "content": "Related guides include [Medicare before age 65 in Alaska](/medicare-by-state/alaska/medicare-under-65/) and [help with Medicare costs in Alaska](/medicare-by-state/alaska/help-paying-medicare-costs/)."
     },
     {
       "type": "heading",
@@ -309,7 +267,7 @@
     },
     {
       "type": "paragraph",
-      "content": "Reviewed December 12, 2026. State protections and implementation guidance can change. Plan availability, networks and drug details must be checked for the intended coverage year. Examples are illustrative and are not insurance quotes or individual eligibility decisions."
+      "content": "Reviewed December 18, 2026. Examples illustrate decisions and dates. Verify premiums, providers and prescription coverage for your address and plan year."
     },
     {
       "type": "list",
@@ -320,19 +278,20 @@
         "[Medicare Special Enrollment Periods](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods)",
         "[Medicare: changing Medigap](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies)",
         "[Alaska Medicare Information Office](https://health.alaska.gov/en/education/medicare/)",
-        "[Medicare standardized supplement benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)"
-      ],
-      "ordered": false
+        "[Medicare standardized supplement benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)",
+        "[ACHIA coverage options](https://achia.com/benefits/summary-of-coverage/)",
+        "[CMS 2027 state fact sheets, Alaska](https://www.cms.gov/files/document/2027-medicare-advantage-part-d-landscape-state-state-fact-sheets.pdf)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Does moving to Alaska guarantee any supplement I choose?",
-      "a": "No. A move may allow a Medicare plan change, while supplement protections depend on the coverage lost and the applicable rules. Confirm the specific right, policy choices and deadline."
+      "q": "Where can I get help in Anchorage?",
+      "a": "The Medicare Information Office lists 907-269-3680 for Anchorage. Have your move date and old plan notice available when calling."
     },
     {
-      "q": "Is ACHIA the same as Medigap or cost assistance?",
-      "a": "No. Review ACHIA’s own eligibility, coverage and premiums. A standardized supplement and an assistance program are separate products or benefits."
+      "q": "Does a mailing address change for the winter create a new election?",
+      "a": "A temporary forwarding address alone does not establish a qualifying move. Explain where you live and how long you will be away to the plan."
     }
   ],
   "sources": [
@@ -363,6 +322,15 @@
     [
       "Medicare standardized supplement benefits",
       "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+    ],
+    [
+      "ACHIA coverage options",
+      "https://achia.com/benefits/summary-of-coverage/"
+    ],
+    [
+      "CMS 2027 state fact sheets, Alaska",
+      "https://www.cms.gov/files/document/2027-medicare-advantage-part-d-landscape-state-state-fact-sheets.pdf"
     ]
-  ]
+  ],
+  "modified": "2026-12-18"
 }

@@ -28,6 +28,9 @@ function check(manifest, output, medigapPages) {
   if ([...targets].some(key => key.endsWith('-part-d'))) {
     docs.push({...JSON.parse(fs.readFileSync('src/data/illinois-part-d.json')),slug:'illinois',key:'illinois-part-d'});
   }
+  if (!medigapPages && [...targets].some(k=>k.endsWith('-changing-coverage')) && !docs.some(d=>d.key==='illinois-changing-coverage')) {
+    docs.push({...JSON.parse(fs.readFileSync('src/data/illinois-changing-coverage.json')),slug:'illinois',key:'illinois-changing-coverage'});
+  }
   const topics = new Set(docs.filter(x => targets.has(x.key)).map(x => x.key.slice(x.slug.length+1)));
   const peers = medigapPages
     ? docs.filter(x => /-plan-[gn]$/.test(x.key)).map(x => ({...profile(x),topic:'medigap-gn'}))

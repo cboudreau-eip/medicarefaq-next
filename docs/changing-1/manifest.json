@@ -1,0 +1,27 @@
+[
+  {
+    "key": "north-dakota-changing-coverage",
+    "slug": "north-dakota",
+    "path": "/medicare-by-state/north-dakota/changing-medicare-coverage/"
+  },
+  {
+    "key": "alabama-changing-coverage",
+    "slug": "alabama",
+    "path": "/medicare-by-state/alabama/changing-medicare-coverage/"
+  },
+  {
+    "key": "oregon-changing-coverage",
+    "slug": "oregon",
+    "path": "/medicare-by-state/oregon/changing-medicare-coverage/"
+  },
+  {
+    "key": "alaska-changing-coverage",
+    "slug": "alaska",
+    "path": "/medicare-by-state/alaska/changing-medicare-coverage/"
+  },
+  {
+    "key": "kentucky-changing-coverage",
+    "slug": "kentucky",
+    "path": "/medicare-by-state/kentucky/changing-medicare-coverage/"
+  }
+]
