@@ -4,28 +4,32 @@
   "name": "Pennsylvania",
   "title": "Changing Medicare Coverage in Pennsylvania",
   "seoTitle": "Changing Medicare Coverage in Pennsylvania: Switching Guide",
-  "description": "Review Pennsylvania Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.",
-  "checked": "December 11, 2026",
+  "description": "Find your Pennsylvania Medigap application dates after a backdated Part B decision and see how previous insurance can reduce a waiting period.",
+  "checked": "December 18, 2026",
   "date": "2026-12-11",
   "ship": "PA MEDI",
   "phone": "1-800-783-7067",
   "shipUrl": "https://www.pa.gov/agencies/aging/aging-programs-and-services/pa-medi-medicare-counseling",
   "path": "/medicare-by-state/pennsylvania/changing-medicare-coverage/",
   "keyTakeaways": [
-    "Pennsylvania’s initial Medigap protection includes eligible applicants under 65 and special timing for retroactive Part B decisions; later replacements need a separate rights check.",
-    "A Medigap purchase right and a Medicare Advantage election period are separate checks.",
-    "Confirm replacement approval, providers, prescriptions and start dates before ending current coverage."
+    "Pennsylvania protects initial Part B applicants regardless of age.",
+    "For a qualifying retroactive decision, count from the month you received Social Security’s notice.",
+    "Prior insurance can affect when the supplement pays for a pre-existing condition."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the coverage change you want",
+      "text": "When Social Security backdates your Part B coverage",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "A Pennsylvania coverage change may involve retiring from a group plan, leaving Medicare Advantage, replacing Medigap or receiving a delayed disability decision. Start with your Part B record and the coverage you are leaving. The date you received a retroactive eligibility notice can matter as much as the date printed on your Medicare card."
+      "content": "Imagine you receive a letter on November 18 confirming that your Medicare Part B coverage began in March. You have been waiting for the decision before buying a supplement. Is it too late?"
+    },
+    {
+      "type": "paragraph",
+      "content": "Pennsylvania has a specific rule for retroactive enrollment following a Social Security eligibility decision. Put the Medicare card and the notice side by side. The card gives the effective date. Record the day you received the letter too."
     },
     {
       "type": "table",
@@ -50,12 +54,12 @@
     },
     {
       "type": "paragraph",
-      "content": "For the broader coverage comparison, start with the [Pennsylvania Medicare hub](/medicare-by-state/pennsylvania/). The optional comparison form below does not change or cancel your current coverage."
+      "content": "The [Pennsylvania Medicare hub](/medicare-by-state/pennsylvania/) explains your coverage options. Using the comparison form below will not change your enrollment."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Match the change to a Medicare enrollment window",
+      "text": "When can you make the change?",
       "id": "timing"
     },
     {
@@ -73,8 +77,8 @@
         ],
         [
           "January 1–March 31, for current Advantage enrollees",
-          "Make one Advantage change or return to Original Medicare and add Part D",
-          "Generally the first of the following month"
+          "Switch Advantage plans once or return to Original Medicare with the option to join Part D",
+          "Usually the first day of the month after the plan receives your request"
         ],
         [
           "A qualifying Special Enrollment Period",
@@ -85,29 +89,25 @@
     },
     {
       "type": "paragraph",
-      "content": "These are federal health and drug-plan rules. They do not independently guarantee acceptance into Medigap. See [Medicare’s enrollment guidance](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan) and our [Medicare enrollment-period guide](/original-medicare/medicare-enrollment-periods/)."
+      "content": "Under Pennsylvania’s rule, the six months in this example begin November 1 and run through April 30 of the following year. A decision printed in October but received in November makes proof of delivery especially useful. For an Advantage or drug plan, ask Medicare which [election period](/original-medicare/medicare-enrollment-periods/) applies to the retroactive award."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Pennsylvania Medigap timing and replacement protections",
+      "text": "What Pennsylvania protects before and after 65",
       "id": "medigap"
     },
     {
       "type": "paragraph",
-      "content": "[Pennsylvania Code section 89.778](https://www.pacodeandbulletin.gov/secure/pacode/data/031/chapter89/s89.778.html) protects applications before or during the six-month period beginning with the first month of Part B enrollment, without regard to age. For a retroactive Social Security eligibility decision, the rule uses the month the applicant receives the notice. Keep the dated notice instead of assuming a backdated Part B start has already used up your opportunity."
+      "content": "Section 89.778 of the Pennsylvania Code protects applications submitted before or during the six months beginning with your first Part B month, subject to the special notice timing above. A company selling the policy cannot base acceptance or pricing on your health during this opportunity."
     },
     {
       "type": "paragraph",
-      "content": "The state’s [Medigap guide](https://www.pa.gov/content/dam/copapwp-pagov/en/insurance/documents/consumer-help-center/learn-about-insurance/medigap-guide.pdf) confirms access for qualifying people under 65 with disability or end-stage renal disease during open enrollment. Outside that period, identify an applicable guaranteed-issue event or obtain an underwriting decision before replacing coverage. Fall Medicare Open Enrollment is not a substitute for this Medigap check."
+      "content": "The Pennsylvania Insurance Department confirms that people under 65 with disability or end-stage renal disease can buy a supplement during their open enrollment. Ask for the [Pennsylvania Medigap policies](/medicare-supplement-plans/pennsylvania/) the company has available for sale and the premium that applies to you."
     },
     {
       "type": "paragraph",
-      "content": "Prior coverage can affect a waiting period. Under section 89.778, six months of continuous creditable coverage prevents a preexisting-condition exclusion for qualifying open-enrollment applicants; shorter creditable coverage reduces the exclusion period. This is separate from whether the insurer must accept an application. Provide prior policy dates and any gaps."
-    },
-    {
-      "type": "paragraph",
-      "content": "If you are leaving employer or retiree coverage, get the benefits administrator’s written explanation first. Ask PA MEDI to help distinguish the Part B enrollment deadline, any Medigap purchase right and the separate drug-plan election. Do not assume dropping a retiree plan is reversible or that a new Medigap policy includes prescriptions."
+      "content": "If you bought a supplement years ago and want a lower rate, look for a qualifying event under the [guaranteed issue rules](/faqs/medicare-guaranteed-issue/). Without a protection, a replacement company may ask medical questions. Keep the old policy until you know the result."
     },
     {
       "type": "table",
@@ -131,71 +131,36 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Illustrative transition: a Pennsylvania resident receives a disability award in December with an earlier Part B effective date. The resident brings both the Medicare record and the dated award notice to PA MEDI, asks the insurer to confirm the state enrollment window and compares matching Medigap offers. The earlier card date alone is not used to decide that protection has expired."
-    },
-    {
-      "type": "paragraph",
-      "content": "For benefits and policy options, read the [Pennsylvania Medicare Supplement guide](/medicare-supplement-plans/pennsylvania/). Our [national guaranteed-issue guide](/faqs/medicare-guaranteed-issue/) explains how other qualifying events can create protections. Confirm the rule and its deadline for your own application."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Leaving Medicare Advantage for Original Medicare",
+      "text": "Will the new policy cover your next treatment?",
       "id": "advantage-to-original"
     },
     {
       "type": "paragraph",
-      "content": "Treat this as three coordinated decisions: the Medicare election, any Medigap application and prescription coverage. Medicare’s [Open Enrollment guidance](https://www.medicare.gov/health-drug-plans/open-enrollment) notes that returning to Original Medicare may require a separate drug plan and that Medigap purchase opportunities are limited. Do not treat an agent’s estimate as an issued policy."
-    },
-    {
-      "type": "list",
-      "items": [
-        "Ask the prospective Medigap insurer to identify the applicable protection or underwriting requirements and confirm acceptance and the requested effective date.",
-        "Confirm how and when your Advantage enrollment will end under the election period you are using.",
-        "Compare a compatible stand-alone Part D plan if you need prescription coverage, and coordinate its start with the change.",
-        "Keep written confirmations and verify which coverage applies to appointments and refills around the transition."
-      ],
-      "ordered": true
+      "content": "If you are [leaving Medicare Advantage](/faqs/switch-medicare-advantage-to-medicare-supplement/) during a course of care, ask the billing office to divide the treatment schedule by date of service. Find out which claims go to the old insurer and which go to Original Medicare. Ask when the supplement begins covering your share."
     },
     {
       "type": "paragraph",
-      "content": "Read our [Advantage-to-Medicare-Supplement guide](/faqs/switch-medicare-advantage-to-medicare-supplement/) for the national process. If you have employer or retiree coverage, consult its benefits administrator before making changes."
+      "content": "Check the prescriptions you pick up yourself against [Pennsylvania Part D plans](/medicare-part-d/pennsylvania/). For medication administered at a clinic, ask the clinic how it bills that specific drug before including it in your pharmacy estimate."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare plans and carriers before submitting applications",
+      "text": "Ask every carrier two separate questions",
       "id": "compare-plans"
     },
     {
       "type": "paragraph",
-      "content": "For Pennsylvania carrier comparisons, match the policy letter, acceptance basis, effective date and discount assumptions. If care crosses into New Jersey, Ohio or another state, verify the exact Advantage network or SELECT restrictions. A carrier’s familiar brand name does not establish that a particular hospital or out-of-state specialist participates."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Comparison in Pennsylvania",
-        "What to verify"
-      ],
-      "rows": [
-        [
-          "Current policy versus same-letter replacement",
-          "Match the acceptance basis, prior-coverage credit, premium and effective date."
-        ],
-        [
-          "Two offers after retroactive Part B notice",
-          "Have both insurers use the documented notice date and the same benefit design."
-        ],
-        [
-          "Medigap plus Part D versus retiree coverage",
-          "Check lost employer benefits, separate drug costs and whether return to the retiree plan is allowed."
-        ]
-      ]
+      "content": "First, will the company issue the policy under Pennsylvania’s open enrollment rule? Second, will it apply a waiting period to any pre-existing condition? A letter accepting your application may answer only the first question."
     },
     {
       "type": "paragraph",
-      "content": "For standard benefits, Plan G covers Part B excess charges while Plan N does not; Plan N also has copays of up to $20 for some office visits and up to $50 for an emergency-room visit that does not lead to inpatient admission. Neither covers the Part B deductible. Use [Medicare’s benefit chart](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits) to compare costs you would retain. Federal restrictions on Plans C and F for people newly eligible for Medicare on or after January 1, 2020 still apply. Comparing benefits does not establish that a particular replacement is protected for your application."
+      "content": "For an eligible open enrollment applicant with at least six continuous months of creditable coverage as of the application, the issuer cannot exclude benefits for a pre-existing condition. With a shorter qualifying history, it must reduce any exclusion by the applicable coverage credit. For example, four months of applicable credit would reduce a six-month exclusion to two months."
+    },
+    {
+      "type": "paragraph",
+      "content": "Ask each company for the same benefit letter, monthly price and written calculation of any remaining wait. If you expect treatment soon, consider the bills you could face before the restriction ends."
     },
     {
       "type": "table",
@@ -223,17 +188,9 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Compare the full year’s expected costs, not just a monthly premium. Record each quote’s date, coverage year and assumptions. For an Advantage plan, include medical copays and the medical out-of-pocket limit; for drug coverage, price the same prescription list at the same pharmacies. This guide does not rank carriers or identify one best plan for every resident."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use the [Pennsylvania Part D guide](/medicare-part-d/pennsylvania/) for drug-plan comparisons. If age or disability affects your choices, see [Medicare under 65 in Pennsylvania](/medicare-by-state/pennsylvania/medicare-under-65/). Before dropping coverage because of cost, review [help paying Medicare costs in Pennsylvania](/medicare-by-state/pennsylvania/help-paying-medicare-costs/)."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "What changes nationally, by state and by county",
+      "text": "Which rules depend on where you live?",
       "id": "differences"
     },
     {
@@ -251,8 +208,8 @@
         ],
         [
           "Pennsylvania",
-          "The state Medigap protections described above",
-          "Your age, coverage history, benefit choice or application date may determine access"
+          "Initial and retroactive enrollment",
+          "Check when the Social Security notice arrived."
         ],
         [
           "County, service area and local providers",
@@ -269,37 +226,38 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Moving, losing coverage or receiving a termination notice",
+      "text": "Recover missing records after a job change",
       "id": "moving"
     },
     {
       "type": "paragraph",
-      "content": "A qualifying move can create a Special Enrollment Period for Advantage or Part D. If you notify the plan before an eligible move, the opportunity generally begins the month before the move and lasts through two full months afterward. Medicare also describes other events with different deadlines, including Medicaid loss and plan termination. Check the [specific event on Medicare.gov](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods) rather than applying one deadline to every situation."
+      "content": "If a former employer in Erie changed insurers midyear, the last carrier’s record may show only three months even though you never lost benefits. Request coverage dates from both administrators. Include any dependent coverage through a spouse."
     },
     {
       "type": "paragraph",
-      "content": "A Medigap replacement is a separate question. Tell your insurer about a permanent address change and ask whether the existing policy can continue and whether the rate changes. Before replacing it, confirm the destination state’s protections. Temporary travel and a permanent move should not be treated as the same event. Keep termination letters and other evidence needed to document a protected application."
+      "content": "When a carrier reports a break, compare its dates with the employer’s records. Ask PA MEDI to review discrepancies while you still have time to apply."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Your coverage-change checklist",
+      "text": "Prepare for the application call",
       "id": "checklist"
     },
     {
       "type": "list",
       "items": [
-        "Write down the current and proposed coverage, policy or plan IDs, and reason for switching.",
-        "Document the Medicare election period and any separate Medigap right, including all dates and eligibility evidence.",
-        "Compare exact benefits, providers, pharmacies and annual costs using the same assumptions.",
-        "Obtain written acceptance and effective dates, then coordinate the old coverage’s end date through the appropriate process.",
-        "Confirm cards and enrollment records; check the first refill or appointment after the transition."
-      ],
-      "ordered": true
+        "Keep the Social Security decision, envelope or electronic delivery record and Part B card together.",
+        "Ask prior insurers for the exact dates you were covered, including any continuation benefits.",
+        "Request a written effective date and the first day each relevant benefit will pay."
+      ]
     },
     {
       "type": "paragraph",
-      "content": "Ask about any applicable Medigap replacement free-look rights and premium obligations before canceling a policy; [Medicare explains switching and cancellation considerations](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies). For free, independent help in Pennsylvania, contact [PA MEDI](https://www.pa.gov/agencies/aging/aging-programs-and-services/pa-medi-medicare-counseling) at **1-800-783-7067**. Medicare is available at **1-800-633-4227** (TTY **1-877-486-2048**)."
+      "content": "For individual counseling, call [PA MEDI](https://www.pa.gov/agencies/aging/aging-programs-and-services/pa-medi-medicare-counseling) at **1-800-783-7067**. You can also call Medicare at **1-800-633-4227** (TTY **1-877-486-2048**)."
+    },
+    {
+      "type": "paragraph",
+      "content": "Related guides include [Medicare before age 65 in Pennsylvania](/medicare-by-state/pennsylvania/medicare-under-65/) and [help with Medicare costs in Pennsylvania](/medicare-by-state/pennsylvania/help-paying-medicare-costs/)."
     },
     {
       "type": "heading",
@@ -309,7 +267,7 @@
     },
     {
       "type": "paragraph",
-      "content": "Reviewed December 11, 2026. State protections and implementation guidance can change. Plan availability, networks and drug details must be checked for the intended coverage year. Examples are illustrative and are not insurance quotes or individual eligibility decisions."
+      "content": "Reviewed December 18, 2026. Examples illustrate decisions and dates. Verify premiums, providers and prescription coverage for your address and plan year."
     },
     {
       "type": "list",
@@ -323,22 +281,21 @@
         "[Medicare: changing Medigap](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies)",
         "[PA MEDI](https://www.pa.gov/agencies/aging/aging-programs-and-services/pa-medi-medicare-counseling)",
         "[Medicare: Medigap benefit comparison](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)"
-      ],
-      "ordered": false
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Can a retroactive Part B decision affect my Pennsylvania Medigap window?",
-      "a": "Yes. Pennsylvania’s rule addresses retroactive eligibility decisions using the month you receive notice. Keep the notice and have the insurer confirm the protected application dates."
+      "q": "Does sending the application in April make my policy retroactive to March of the previous year?",
+      "a": "The protected application period determines when you can apply. Ask the issuer when your new benefits actually start."
     },
     {
-      "q": "Does Pennsylvania protect initial Medigap applications under 65?",
-      "a": "The state’s initial Part B enrollment protection applies without regard to age. Timing and other eligibility conditions still matter; it is not an unrestricted lifetime switching right."
+      "q": "Will a prescription coverage letter prove my entire medical history?",
+      "a": "That letter addresses drug coverage. Request separate evidence of prior health insurance for the supplement review."
     },
     {
-      "q": "Should I cancel my old policy when I receive a quote?",
-      "a": "No. Confirm acceptance and the replacement’s effective date, review the issued policy and follow the applicable replacement and cancellation process."
+      "q": "Can a person with kidney failure apply before age 65?",
+      "a": "Pennsylvania’s consumer guide confirms access during Medigap open enrollment for people under 65 with end-stage renal disease."
     }
   ],
   "sources": [
@@ -378,5 +335,6 @@
       "Medicare: Medigap benefit comparison",
       "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
     ]
-  ]
+  ],
+  "modified": "2026-12-18"
 }

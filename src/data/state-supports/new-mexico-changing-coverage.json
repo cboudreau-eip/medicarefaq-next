@@ -4,28 +4,32 @@
   "name": "New Mexico",
   "title": "Changing Medicare Coverage in New Mexico",
   "seoTitle": "Changing Medicare Coverage in New Mexico: Switching Guide",
-  "description": "Review New Mexico Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.",
-  "checked": "December 4, 2026",
+  "description": "Plan for New Mexico’s Medigap birthday rule starting January 1, 2027. Find your window, read the insurer’s notice and compare qualifying policies.",
+  "checked": "December 18, 2026",
   "date": "2026-12-04",
   "ship": "New Mexico SHIP",
   "phone": "1-800-432-2080",
   "shipUrl": "https://www.aging.nm.gov/consumer-and-elder-rights/medicare/",
   "path": "/medicare-by-state/new-mexico/changing-medicare-coverage/",
   "keyTakeaways": [
-    "New Mexico’s new Medigap birthday protection starts January 1, 2027 and applies to eligible existing policyholders age 65 or older.",
-    "A Medigap purchase right and a Medicare Advantage election period are separate checks.",
-    "Confirm replacement approval, providers, prescriptions and start dates before ending current coverage."
+    "New Mexico’s new annual replacement right takes effect January 1, 2027.",
+    "It covers people age 65 or older who already have a Medicare supplement.",
+    "The window begins on the first day of the birthday month and stays open for at least 60 days."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the coverage change you want",
+      "text": "What changes for New Mexico policyholders in 2027?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "New Mexico has enacted a Medigap birthday rule that begins January 1, 2027. As of this guide’s December 4, 2026 review, it is not yet available. Planning ahead can help existing Medigap policyholders compare replacements, but someone leaving Medicare Advantage needs to check a different set of rights and Medicare enrollment dates."
+      "content": "Consider two neighbors in Santa Fe. Both turn 70 on May 29, 2027. One has Original Medicare with a supplement. The other uses Medicare Advantage. The first neighbor can start a protected supplement comparison on May 1. The second needs to look at Medicare election rules before making a change."
+    },
+    {
+      "type": "paragraph",
+      "content": "If your premium rises in December 2026, take time to review the notice. Senate Bill 21 takes effect January 1, 2027. You cannot use the new law to demand a protected switch in December."
     },
     {
       "type": "table",
@@ -50,12 +54,12 @@
     },
     {
       "type": "paragraph",
-      "content": "For the broader coverage comparison, start with the [New Mexico Medicare hub](/medicare-by-state/new-mexico/). The optional comparison form below does not change or cancel your current coverage."
+      "content": "The [New Mexico Medicare hub](/medicare-by-state/new-mexico/) explains your coverage options. Using the comparison form below will not change your enrollment."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Match the change to a Medicare enrollment window",
+      "text": "When can you make the change?",
       "id": "timing"
     },
     {
@@ -73,8 +77,8 @@
         ],
         [
           "January 1–March 31, for current Advantage enrollees",
-          "Make one Advantage change or return to Original Medicare and add Part D",
-          "Generally the first of the following month"
+          "Switch Advantage plans once or return to Original Medicare with the option to join Part D",
+          "Usually the first day of the month after the plan receives your request"
         ],
         [
           "A qualifying Special Enrollment Period",
@@ -85,25 +89,25 @@
     },
     {
       "type": "paragraph",
-      "content": "These are federal health and drug-plan rules. They do not independently guarantee acceptance into Medigap. See [Medicare’s enrollment guidance](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan) and our [Medicare enrollment-period guide](/original-medicare/medicare-enrollment-periods/)."
+      "content": "Use the [federal election dates](/original-medicare/medicare-enrollment-periods/) when choosing a health or prescription plan. For a supplement replacement under the new law, mark the first day of your birth month. January 1 is the law’s start date. It does not open a statewide application period for every birthday."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "New Mexico’s birthday rule starts January 1, 2027",
+      "text": "Read your New Mexico birthday notice",
       "id": "medigap"
     },
     {
       "type": "paragraph",
-      "content": "The [enacted Senate Bill 21](https://www.nmlegis.gov/Sessions/26%20Regular/final/SB0021.pdf) defines eligible policyholders as people age 65 or older already insured under Medigap. Beginning January 1, 2027, the annual window starts on the first day of the birthday month and stays open for at least 60 days thereafter. It permits purchase of an available Medigap policy of equal or lesser value and prohibits health-based denial or pricing discrimination for qualifying applications."
+      "content": "The law requires your current insurer to send notice 30 to 60 days before your annual period opens. Look for the beginning and ending dates, a description of your rights and any changes to your policy or premium. If you expect an early 2027 window and have no letter, call the issuer now and ask for written dates."
     },
     {
       "type": "paragraph",
-      "content": "The law is not limited to the current carrier. Compare the actual replacement benefits with the existing policy before assuming an offer qualifies. It does not guarantee a lower premium, create an initial Medigap right for someone with only Advantage, or extend this birthday provision to people under 65."
+      "content": "At 65 or older with an existing supplement, you can use the window to buy an available policy of equal or lesser value. Participating companies cannot use your health history or claims to delay or deny a qualifying application or discriminate in pricing. The new policy cannot exclude pre-existing conditions that the old policy would have covered."
     },
     {
       "type": "paragraph",
-      "content": "The state’s [enactment announcement](https://www.aging.nm.gov/2026/03/11/governor-signs-medigap-bill-into-law/) confirms the January 1, 2027 effective date. A December 2026 birthday does not make this protection available before that date. Ask the insurer or SHIP about current rights and, for a future birthday window, request written confirmation of its beginning, end and proposed policy start date. The law requires advance notices; keep the notice with your coverage records."
+      "content": "Review the [New Mexico Medigap options](/medicare-supplement-plans/new-mexico/) with both the current insurer and competitors. If you are under 65 or want to increase benefits, investigate [other guaranteed issue rights](/faqs/medicare-guaranteed-issue/) before relying on a quote."
     },
     {
       "type": "table",
@@ -127,46 +131,32 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Illustrative scenario: a 72-year-old Las Cruces resident with Medigap and a February birthday can prepare comparisons for a window beginning February 1, 2027. A same-age neighbor with Medicare Advantage does not acquire the same Medigap replacement right simply by sharing that birthday. The neighbors need different application and enrollment plans."
-    },
-    {
-      "type": "paragraph",
-      "content": "For benefits and policy options, read the [New Mexico Medicare Supplement guide](/medicare-supplement-plans/new-mexico/). Our [national guaranteed-issue guide](/faqs/medicare-guaranteed-issue/) explains how other qualifying events can create protections. Confirm the rule and its deadline for your own application."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Leaving Medicare Advantage for Original Medicare",
+      "text": "What the neighbor with Advantage needs to do",
       "id": "advantage-to-original"
     },
     {
       "type": "paragraph",
-      "content": "Treat this as three coordinated decisions: the Medicare election, any Medigap application and prescription coverage. Medicare’s [Open Enrollment guidance](https://www.medicare.gov/health-drug-plans/open-enrollment) notes that returning to Original Medicare may require a separate drug plan and that Medigap purchase opportunities are limited. Do not treat an agent’s estimate as an issued policy."
-    },
-    {
-      "type": "list",
-      "items": [
-        "Ask the prospective Medigap insurer to identify the applicable protection or underwriting requirements and confirm acceptance and the requested effective date.",
-        "Confirm how and when your Advantage enrollment will end under the election period you are using.",
-        "Compare a compatible stand-alone Part D plan if you need prescription coverage, and coordinate its start with the change.",
-        "Keep written confirmations and verify which coverage applies to appointments and refills around the transition."
-      ],
-      "ordered": true
+      "content": "First decide whether the problem is the plan’s local network or a preference for Original Medicare. A new Advantage plan might include the desired physician. Ask the office which specific plans it expects to accept for the coming year."
     },
     {
       "type": "paragraph",
-      "content": "Read our [Advantage-to-Medicare-Supplement guide](/faqs/switch-medicare-advantage-to-medicare-supplement/) for the national process. If you have employer or retiree coverage, consult its benefits administrator before making changes."
+      "content": "If you choose to [switch back to Original Medicare](/faqs/switch-medicare-advantage-to-medicare-supplement/), ask the supplement company to evaluate your first purchase before you commit. Check the federal opportunity to leave your plan and line up [New Mexico Part D coverage](/medicare-part-d/new-mexico/) if you will lose prescription benefits. A birthday notice sent to a family member cannot authorize either change."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare plans and carriers before submitting applications",
+      "text": "Compare what you keep and what you give up",
       "id": "compare-plans"
     },
     {
       "type": "paragraph",
-      "content": "For rural residents and people receiving care near the Texas or Arizona borders, check where routine care and specialist follow-ups would be covered. Ask pharmacies about the exact drug plan and preferred-network status. A carrier’s presence in New Mexico does not establish that a specific Advantage plan serves your county or includes an out-of-state clinic."
+      "content": "Ask each carrier to label the benefits that would change under its offer. Get a written decision on whether the company considers the replacement equal or lower in value. A cheaper monthly premium alone cannot establish that test."
+    },
+    {
+      "type": "paragraph",
+      "content": "For example, saving $25 a month gives you $300 a year toward additional bills. Use last year’s medical statements to estimate what the new design would have left unpaid. Ask whether moving back to your original benefits in a future year would count as an upgrade."
     },
     {
       "type": "table",
@@ -194,13 +184,9 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Compare the full year’s expected costs, not just a monthly premium. Record each quote’s date, coverage year and assumptions. For an Advantage plan, include medical copays and the medical out-of-pocket limit; for drug coverage, price the same prescription list at the same pharmacies. This guide does not rank carriers or identify one best plan for every resident."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "What changes nationally, by state and by county",
+      "text": "Which rules depend on where you live?",
       "id": "differences"
     },
     {
@@ -218,8 +204,8 @@
         ],
         [
           "New Mexico",
-          "The state Medigap protections described above",
-          "Your age, coverage history, benefit choice or application date may determine access"
+          "Birthday protection starting in 2027",
+          "Check your age, existing policy and the value of the replacement."
         ],
         [
           "County, service area and local providers",
@@ -236,41 +222,38 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Moving, losing coverage or receiving a termination notice",
+      "text": "Moving while a replacement is pending",
       "id": "moving"
     },
     {
       "type": "paragraph",
-      "content": "A qualifying move can create a Special Enrollment Period for Advantage or Part D. If you notify the plan before an eligible move, the opportunity generally begins the month before the move and lasts through two full months afterward. Medicare also describes other events with different deadlines, including Medicaid loss and plan termination. Check the [specific event on Medicare.gov](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods) rather than applying one deadline to every situation."
+      "content": "If you are moving from Albuquerque to Las Cruces in your birthday month, give both insurers the new address and the date you expect to live there. Ask where they will send the policy and whether the move changes the price. Save the old notice until the new company confirms your dates."
     },
     {
       "type": "paragraph",
-      "content": "A Medigap replacement is a separate question. Tell your insurer about a permanent address change and ask whether the existing policy can continue and whether the rate changes. Before replacing it, confirm the destination state’s protections. Temporary travel and a permanent move should not be treated as the same event. Keep termination letters and other evidence needed to document a protected application."
+      "content": "If you use Advantage, ask whether the Doña Ana County address falls inside your service area. A permanent move can create its own opportunity to change health plans regardless of when your birthday falls."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Your coverage-change checklist",
+      "text": "Build your 2027 calendar",
       "id": "checklist"
     },
     {
       "type": "list",
       "items": [
-        "Write down the current and proposed coverage, policy or plan IDs, and reason for switching.",
-        "Document the Medicare election period and any separate Medigap right, including all dates and eligibility evidence.",
-        "Compare exact benefits, providers, pharmacies and annual costs using the same assumptions.",
-        "Obtain written acceptance and effective dates, then coordinate the old coverage’s end date through the appropriate process.",
-        "Confirm cards and enrollment records; check the first refill or appointment after the transition."
-      ],
-      "ordered": true
+        "Set a reminder two months before the first day of your birthday month to watch for mail.",
+        "Send proof of current coverage with your application and save the submission receipt.",
+        "Verify the new start date and review the issued policy before arranging cancellation of the old one."
+      ]
     },
     {
       "type": "paragraph",
-      "content": "Ask about any applicable Medigap replacement free-look rights and premium obligations before canceling a policy; [Medicare explains switching and cancellation considerations](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies). For free, independent help in New Mexico, contact [New Mexico SHIP](https://www.aging.nm.gov/consumer-and-elder-rights/medicare/) at **1-800-432-2080**. Medicare is available at **1-800-633-4227** (TTY **1-877-486-2048**)."
+      "content": "For individual counseling, call [New Mexico SHIP](https://www.aging.nm.gov/consumer-and-elder-rights/medicare/) at **1-800-432-2080**. You can also call Medicare at **1-800-633-4227** (TTY **1-877-486-2048**)."
     },
     {
       "type": "paragraph",
-      "content": "For a separate comparison of prescription coverage, see our [New Mexico Part D guide](/medicare-part-d/new-mexico/), including 2027 plan IDs, premiums and pharmacy checks. Coordinate medical and prescription coverage effective dates separately."
+      "content": "Related guides include [Medicare before age 65 in New Mexico](/medicare-by-state/new-mexico/medicare-under-65/) and [help with Medicare costs in New Mexico](/medicare-by-state/new-mexico/help-paying-medicare-costs/)."
     },
     {
       "type": "heading",
@@ -280,7 +263,7 @@
     },
     {
       "type": "paragraph",
-      "content": "Reviewed December 4, 2026. State protections and implementation guidance can change. Plan availability, networks and drug details must be checked for the intended coverage year. Examples are illustrative and are not insurance quotes or individual eligibility decisions."
+      "content": "Reviewed December 18, 2026. Examples illustrate decisions and dates. Verify premiums, providers and prescription coverage for your address and plan year."
     },
     {
       "type": "list",
@@ -292,18 +275,21 @@
         "[Medicare Special Enrollment Periods](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods)",
         "[Medicare: changing Medigap](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies)",
         "[New Mexico SHIP](https://www.aging.nm.gov/consumer-and-elder-rights/medicare/)"
-      ],
-      "ordered": false
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Can I use New Mexico’s new birthday rule in December 2026?",
-      "a": "No. The law takes effect January 1, 2027. Check any existing initial enrollment or guaranteed-issue rights separately if you need coverage sooner."
+      "q": "Does a May 29 birthday mean I should wait until May 29?",
+      "a": "An eligible member’s period starts May 1. Waiting until the birthday would use up four weeks of the window."
     },
     {
-      "q": "Does the New Mexico birthday rule let me leave Medicare Advantage and buy Medigap?",
-      "a": "The new birthday provision is for eligible people age 65 or older who already have Medigap. An Advantage exit requires a permitted Medicare election and a separate review of Medigap eligibility."
+      "q": "Can I switch to a different insurance company?",
+      "a": "Yes. Compare available qualifying offers from other New Mexico issuers as well as your own."
+    },
+    {
+      "q": "Will the new law lower my current premium automatically?",
+      "a": "No. It creates a chance to shop for a qualifying replacement. Check the actual premium and effective date before making a decision."
     }
   ],
   "sources": [
@@ -335,5 +321,6 @@
       "New Mexico SHIP",
       "https://www.aging.nm.gov/consumer-and-elder-rights/medicare/"
     ]
-  ]
+  ],
+  "modified": "2026-12-18"
 }

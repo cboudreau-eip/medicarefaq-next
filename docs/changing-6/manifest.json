@@ -1,0 +1,27 @@
+[
+  {
+    "key": "arizona-changing-coverage",
+    "slug": "arizona",
+    "path": "/medicare-by-state/arizona/changing-medicare-coverage/"
+  },
+  {
+    "key": "rhode-island-changing-coverage",
+    "slug": "rhode-island",
+    "path": "/medicare-by-state/rhode-island/changing-medicare-coverage/"
+  },
+  {
+    "key": "pennsylvania-changing-coverage",
+    "slug": "pennsylvania",
+    "path": "/medicare-by-state/pennsylvania/changing-medicare-coverage/"
+  },
+  {
+    "key": "washington-changing-coverage",
+    "slug": "washington",
+    "path": "/medicare-by-state/washington/changing-medicare-coverage/"
+  },
+  {
+    "key": "new-mexico-changing-coverage",
+    "slug": "new-mexico",
+    "path": "/medicare-by-state/new-mexico/changing-medicare-coverage/"
+  }
+]
