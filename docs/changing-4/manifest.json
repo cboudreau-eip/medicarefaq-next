@@ -1,0 +1,27 @@
+[
+  {
+    "key": "missouri-changing-coverage",
+    "slug": "missouri",
+    "path": "/medicare-by-state/missouri/changing-medicare-coverage/"
+  },
+  {
+    "key": "arkansas-changing-coverage",
+    "slug": "arkansas",
+    "path": "/medicare-by-state/arkansas/changing-medicare-coverage/"
+  },
+  {
+    "key": "iowa-changing-coverage",
+    "slug": "iowa",
+    "path": "/medicare-by-state/iowa/changing-medicare-coverage/"
+  },
+  {
+    "key": "nevada-changing-coverage",
+    "slug": "nevada",
+    "path": "/medicare-by-state/nevada/changing-medicare-coverage/"
+  },
+  {
+    "key": "michigan-changing-coverage",
+    "slug": "michigan",
+    "path": "/medicare-by-state/michigan/changing-medicare-coverage/"
+  }
+]

@@ -4,28 +4,32 @@
   "name": "Arkansas",
   "title": "Changing Medicare Coverage in Arkansas",
   "seoTitle": "Changing Medicare Coverage in Arkansas: Switching Guide",
-  "description": "Review Arkansas Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.",
-  "checked": "December 12, 2026",
+  "description": "Leaving an employer plan in Arkansas? Check Medigap rights, document the end of benefits and coordinate Part B and drug coverage before you leave.",
+  "checked": "December 18, 2026",
   "date": "2026-12-12",
   "ship": "Arkansas SHIIP",
   "phone": "1-501-371-2782",
   "shipUrl": "https://insurance.arkansas.gov/consumer-assistance/medicare-resources/shiip/",
   "path": "/medicare-by-state/arkansas/changing-medicare-coverage/",
   "keyTakeaways": [
-    "Arkansas protects certain transitions out of employer coverage; document the event and application deadline before replacing coverage.",
-    "A Medigap purchase right and a Medicare Advantage election period are separate checks.",
-    "Confirm replacement approval, providers, prescriptions and start dates before ending current coverage."
+    "Arkansas includes some voluntary departures from employee health plans in its Medigap protections.",
+    "Keep both the notice receipt date and the final day of benefits.",
+    "Disability access rules have their own six-month clock."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the coverage change you want",
+      "text": "Leaving a job or retiree plan in Arkansas",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Changing Medicare coverage in Arkansas can mean leaving an employer plan, replacing Medigap, or moving between Advantage and Original Medicare. Start with the reason for the change: Arkansas rules treat some employer-plan transitions differently from an ordinary voluntary Medigap replacement."
+      "content": "Before signing a benefits waiver, ask the benefits office what the plan pays on a Medicare claim. Does it pay first, pick up costs after Medicare or only cover prescriptions? Ask for the answer on letterhead along with the last covered day for each family member."
+    },
+    {
+      "type": "paragraph",
+      "content": "That distinction matters in Arkansas. A person who chooses to leave an employee health plan may have a protected route to a Medicare supplement even when the employer continues offering the plan to others."
     },
     {
       "type": "table",
@@ -50,12 +54,12 @@
     },
     {
       "type": "paragraph",
-      "content": "For the broader coverage comparison, start with the [Arkansas Medicare hub](/medicare-by-state/arkansas/). The optional comparison form below does not change or cancel your current coverage."
+      "content": "The [Arkansas Medicare hub](/medicare-by-state/arkansas/) explains your coverage options. Using the comparison form below will not change your enrollment."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Match the change to a Medicare enrollment window",
+      "text": "When can you make the change?",
       "id": "timing"
     },
     {
@@ -73,8 +77,8 @@
         ],
         [
           "January 1–March 31, for current Advantage enrollees",
-          "Make one Advantage change or return to Original Medicare and add Part D",
-          "Generally the first of the following month"
+          "Switch Advantage plans once or return to Original Medicare with the option to join Part D",
+          "Usually the first day of the month after the plan receives your request"
         ],
         [
           "A qualifying Special Enrollment Period",
@@ -85,29 +89,25 @@
     },
     {
       "type": "paragraph",
-      "content": "These are federal health and drug-plan rules. They do not independently guarantee acceptance into Medigap. See [Medicare’s enrollment guidance](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan) and our [Medicare enrollment-period guide](/original-medicare/medicare-enrollment-periods/)."
+      "content": "Separate your Part B start date from the [dates for choosing a private Medicare plan](/original-medicare/medicare-enrollment-periods/). If you delayed Part B while working, ask Social Security to confirm your enrollment opportunity before your job ends. Retiree benefits and COBRA generally do not extend the Part B protection tied to current employment."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Arkansas employer-plan transitions and Medigap rights",
+      "text": "When does the Arkansas application period begin?",
       "id": "medigap"
     },
     {
       "type": "paragraph",
-      "content": "[Arkansas Rule 23 CAR §89-114](https://codeofarrules.arkansas.gov/Rules/Rule?chapterID=39&levelType=section&partID=1189&sectionID=43199&subChapterID=51&subPartID=6648&titleID=23) includes people leaving an employee welfare benefit plan, whether that plan is primary or secondary to Medicare, among its eligible-person categories. It also addresses qualifying plan terminations and service-area changes. Ask the insurer to identify the applicable category and eligible replacement designs before ending benefits."
+      "content": "Arkansas rule 23 CAR § 89-114(b)(1) covers specified losses of employee welfare benefits. It also includes leaving such a plan whether it pays before or after Medicare. Have the insurer confirm that your arrangement qualifies and which [Arkansas Medigap policies](/medicare-supplement-plans/arkansas/) you can buy under [guaranteed issue](/faqs/medicare-guaranteed-issue/)."
     },
     {
       "type": "paragraph",
-      "content": "The rule requires evidence of the relevant termination or disenrollment. Its application periods depend on the event, commonly extending 63 days after coverage ends; employer-plan timing also considers notices and certain claim denials. Save the letter, the last covered date and any denial. Do not apply one deadline to every circumstance or assume every desired plan letter is protected."
+      "content": "For this category, the state measures 63 days from the later of the applicable notice receipt date or the end of coverage. When no notice arrives, a claim denial due to the loss can serve as notice. If benefits end May 31 and you receive the termination letter June 8, preserve evidence of the June delivery. Ask the carrier for your exact deadline immediately. Waiting for a claim could leave you exposed to bills."
     },
     {
       "type": "paragraph",
-      "content": "A separate [Arkansas disability-access rule](https://codeofarrules.arkansas.gov/Rules/Rule?chapterID=39&levelType=section&partID=1189&sectionID=43212&subChapterID=51&subPartID=6648&titleID=23) requires at least one standardized option for qualifying disability applicants and protects the initial six-month Part B-linked period. This does not guarantee an under-65 applicant every advertised Plan G or Plan N option, or unrestricted later replacements."
-    },
-    {
-      "type": "paragraph",
-      "content": "If you are 65 or older and starting Part B, also check the [federal initial Medigap window](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy). Retirement, Part B enrollment and a new drug plan can involve different clocks. Ask the benefits administrator what you would lose, including dependent coverage and any ability to return to the employer plan."
+      "content": "A different rule, § 89-127, requires at least one standardized offering from an issuer for qualifying applicants entitled to Part A through disability. Ask about the six months beginning with your first Part B month. The minimum offering tells you little about whether a particular letter will be available later."
     },
     {
       "type": "table",
@@ -131,71 +131,32 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Illustrative example: a Little Rock retiree wants to leave a former employer’s supplemental plan. Before selecting Medigap, the retiree obtains the benefits termination date, asks which Arkansas protection applies and compares any lost family or prescription benefits. A state Medigap right does not itself authorize an Advantage or Part D election."
-    },
-    {
-      "type": "paragraph",
-      "content": "For benefits and policy options, read the [Arkansas Medicare Supplement guide](/medicare-supplement-plans/arkansas/). Our [national guaranteed-issue guide](/faqs/medicare-guaranteed-issue/) explains how other qualifying events can create protections. Confirm the rule and its deadline for your own application."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Leaving Medicare Advantage for Original Medicare",
+      "text": "Is your employer coverage a group Advantage plan?",
       "id": "advantage-to-original"
     },
     {
       "type": "paragraph",
-      "content": "Treat this as three coordinated decisions: the Medicare election, any Medigap application and prescription coverage. Medicare’s [Open Enrollment guidance](https://www.medicare.gov/health-drug-plans/open-enrollment) notes that returning to Original Medicare may require a separate drug plan and that Medigap purchase opportunities are limited. Do not treat an agent’s estimate as an issued policy."
-    },
-    {
-      "type": "list",
-      "items": [
-        "Ask the prospective Medigap insurer to identify the applicable protection or underwriting requirements and confirm acceptance and the requested effective date.",
-        "Confirm how and when your Advantage enrollment will end under the election period you are using.",
-        "Compare a compatible stand-alone Part D plan if you need prescription coverage, and coordinate its start with the change.",
-        "Keep written confirmations and verify which coverage applies to appointments and refills around the transition."
-      ],
-      "ordered": true
+      "content": "Ask the benefits office whether [leaving Medicare Advantage](/faqs/switch-medicare-advantage-to-medicare-supplement/) would also end a premium contribution or your spouse’s benefits. Some employers restrict reentry. Request a written explanation before joining an individual drug plan because that enrollment can end your current Advantage membership."
     },
     {
       "type": "paragraph",
-      "content": "Read our [Advantage-to-Medicare-Supplement guide](/faqs/switch-medicare-advantage-to-medicare-supplement/) for the national process. If you have employer or retiree coverage, consult its benefits administrator before making changes."
+      "content": "If you choose Original Medicare, identify who will cover prescriptions on the first day without job benefits. Compare [Arkansas Part D options](/medicare-part-d/arkansas/) using your pharmacy and save the employer’s creditable drug coverage letter."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare plans and carriers before submitting applications",
+      "text": "Compare the household cost of leaving",
       "id": "compare-plans"
     },
     {
       "type": "paragraph",
-      "content": "For Arkansas carrier comparisons, ask each insurer to quote the same plan letter using the same qualifying event and start date. Compare the legal issuer, underwriting status, discounts and retained cost sharing. For Advantage, enter your actual county and check the hospitals you use; a Little Rock-area network should not be assumed to serve a rural address on identical terms."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Comparison in Arkansas",
-        "What to verify"
-      ],
-      "rows": [
-        [
-          "Leaving employer coverage versus ordinary replacement",
-          "Document the eligible-person category and protected designs."
-        ],
-        [
-          "Under-65 offer versus advertised Plan G",
-          "Confirm the actual disability offering."
-        ],
-        [
-          "Matching carrier offers",
-          "Use identical start dates, acceptance protections and benefits."
-        ]
-      ]
+      "content": "Put the amount deducted from your retirement check beside the combined price of individual coverage for everyone affected. Include any new premium for a younger dependent. A cheaper supplement for one person can still raise the family’s monthly expenses."
     },
     {
       "type": "paragraph",
-      "content": "For standard benefits, Plan G covers Part B excess charges while Plan N does not; Plan N also has copays of up to $20 for some office visits and up to $50 for an emergency-room visit that does not lead to inpatient admission. Neither covers the Part B deductible. Use [Medicare’s benefit chart](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits) to compare costs you would retain. Federal restrictions on Plans C and F for people newly eligible for Medicare on or after January 1, 2020 still apply. Comparing benefits does not establish that a particular replacement is protected for your application."
+      "content": "For each carrier, ask which letter it will issue on your evidence and when benefits can start. Set aside any quote that assumes a discount you cannot document."
     },
     {
       "type": "table",
@@ -223,17 +184,9 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Compare the full year’s expected costs, not just a monthly premium. Record each quote’s date, coverage year and assumptions. For an Advantage plan, include medical copays and the medical out-of-pocket limit; for drug coverage, price the same prescription list at the same pharmacies. This guide does not rank carriers or identify one best plan for every resident."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use the [Arkansas Part D guide](/medicare-part-d/arkansas/) for drug-plan comparisons. If age or disability affects your choices, see [Medicare under 65 in Arkansas](/medicare-by-state/arkansas/medicare-under-65/). Before dropping coverage because of cost, review [help paying Medicare costs in Arkansas](/medicare-by-state/arkansas/help-paying-medicare-costs/)."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "What changes nationally, by state and by county",
+      "text": "Which rules depend on where you live?",
       "id": "differences"
     },
     {
@@ -251,8 +204,8 @@
         ],
         [
           "Arkansas",
-          "The state Medigap protections described above",
-          "Your age, coverage history, benefit choice or application date may determine access"
+          "Employee plan departures",
+          "Verify both the notice date and the end of benefits."
         ],
         [
           "County, service area and local providers",
@@ -269,37 +222,38 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Moving, losing coverage or receiving a termination notice",
+      "text": "Retiring and relocating at the same time",
       "id": "moving"
     },
     {
       "type": "paragraph",
-      "content": "A qualifying move can create a Special Enrollment Period for Advantage or Part D. If you notify the plan before an eligible move, the opportunity generally begins the month before the move and lasts through two full months afterward. Medicare also describes other events with different deadlines, including Medicaid loss and plan termination. Check the [specific event on Medicare.gov](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods) rather than applying one deadline to every situation."
+      "content": "Imagine leaving work in Little Rock and settling in Baxter County. Ask your current health plan whether the new address is inside its service area. If a move creates an election opportunity, get the deadline directly from the plan. Keep that answer separate from the Arkansas employee benefit deadline."
     },
     {
       "type": "paragraph",
-      "content": "A Medigap replacement is a separate question. Tell your insurer about a permanent address change and ask whether the existing policy can continue and whether the rate changes. Before replacing it, confirm the destination state’s protections. Temporary travel and a permanent move should not be treated as the same event. Keep termination letters and other evidence needed to document a protected application."
+      "content": "Check where you would go for specialist visits and whether your new plan covers those locations. A hospital system may participate at only some facilities."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Your coverage-change checklist",
+      "text": "Build a record before you waive benefits",
       "id": "checklist"
     },
     {
       "type": "list",
       "items": [
-        "Write down the current and proposed coverage, policy or plan IDs, and reason for switching.",
-        "Document the Medicare election period and any separate Medigap right, including all dates and eligibility evidence.",
-        "Compare exact benefits, providers, pharmacies and annual costs using the same assumptions.",
-        "Obtain written acceptance and effective dates, then coordinate the old coverage’s end date through the appropriate process.",
-        "Confirm cards and enrollment records; check the first refill or appointment after the transition."
-      ],
-      "ordered": true
+        "Collect the benefit summary, termination letter and proof of when you received it.",
+        "Confirm Part A and Part B dates and ask the supplement company to identify the applicable Arkansas rule.",
+        "Match each new effective date to the last day of employer medical and prescription benefits."
+      ]
     },
     {
       "type": "paragraph",
-      "content": "Ask about any applicable Medigap replacement free-look rights and premium obligations before canceling a policy; [Medicare explains switching and cancellation considerations](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies). For free, independent help in Arkansas, contact [Arkansas SHIIP](https://insurance.arkansas.gov/consumer-assistance/medicare-resources/shiip/) at **1-501-371-2782**. Medicare is available at **1-800-633-4227** (TTY **1-877-486-2048**)."
+      "content": "For individual counseling, call [Arkansas SHIIP](https://insurance.arkansas.gov/consumer-assistance/medicare-resources/shiip/) at **1-501-371-2782**. You can also call Medicare at **1-800-633-4227** (TTY **1-877-486-2048**)."
+    },
+    {
+      "type": "paragraph",
+      "content": "Related guides include [Medicare before age 65 in Arkansas](/medicare-by-state/arkansas/medicare-under-65/) and [help with Medicare costs in Arkansas](/medicare-by-state/arkansas/help-paying-medicare-costs/)."
     },
     {
       "type": "heading",
@@ -309,7 +263,7 @@
     },
     {
       "type": "paragraph",
-      "content": "Reviewed December 12, 2026. State protections and implementation guidance can change. Plan availability, networks and drug details must be checked for the intended coverage year. Examples are illustrative and are not insurance quotes or individual eligibility decisions."
+      "content": "Reviewed December 18, 2026. Examples illustrate decisions and dates. Verify premiums, providers and prescription coverage for your address and plan year."
     },
     {
       "type": "list",
@@ -322,23 +276,23 @@
         "[Medicare Special Enrollment Periods](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods)",
         "[Medicare: changing Medigap](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies)",
         "[Arkansas SHIIP](https://insurance.arkansas.gov/consumer-assistance/medicare-resources/shiip/)",
-        "[Medicare: Medigap benefit comparison](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)"
-      ],
-      "ordered": false
+        "[Medicare: Medigap benefit comparison](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)",
+        "[Medicare rules for job-based coverage and Part B](https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/working-past-65)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Can leaving employer coverage create Medigap rights in Arkansas?",
-      "a": "Arkansas’s rule includes qualifying employee-plan departures, whether the plan is primary or secondary to Medicare. Have SHIIP or the insurer confirm the category, protected designs, evidence and deadline before ending coverage."
+      "q": "Can I qualify if I resigned from the group plan myself?",
+      "a": "Arkansas includes leaving a qualifying employee welfare plan. Ask the insurer to review your plan documents before you give up benefits."
     },
     {
-      "q": "Does Arkansas require every Medigap letter for applicants under 65?",
-      "a": "The disability-access rule requires at least one standardized option. Confirm the issuer’s available policy and the protection applying to your application."
+      "q": "Does the 63-day period pay my claims?",
+      "a": "It gives eligible people time to apply. Ask when the policy will actually begin paying covered expenses."
     },
     {
-      "q": "Does a protected Medigap application let me change Part D at any time?",
-      "a": "No. You must separately qualify for a federal drug-plan election period and coordinate effective dates."
+      "q": "Can I use the employer rule to replace a costly individual supplement?",
+      "a": "A premium increase on an individual policy alone does not establish an employee coverage loss. Check whether another protection applies."
     }
   ],
   "sources": [
@@ -377,6 +331,11 @@
     [
       "Medicare: Medigap benefit comparison",
       "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+    ],
+    [
+      "Medicare rules for job-based coverage and Part B",
+      "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/working-past-65"
     ]
-  ]
+  ],
+  "modified": "2026-12-18"
 }

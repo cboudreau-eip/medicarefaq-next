@@ -1,0 +1,251 @@
+{
+  "checked": "2026-12-18T14:09:50.853Z",
+  "base": "http://localhost:3042",
+  "ok": true,
+  "results": [
+    {
+      "key": "missouri-changing-coverage",
+      "url": "http://localhost:3042/medicare-by-state/missouri/changing-medicare-coverage/",
+      "words": 1257,
+      "ctaFraction": 0.189,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "arkansas-changing-coverage",
+      "url": "http://localhost:3042/medicare-by-state/arkansas/changing-medicare-coverage/",
+      "words": 1294,
+      "ctaFraction": 0.185,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "iowa-changing-coverage",
+      "url": "http://localhost:3042/medicare-by-state/iowa/changing-medicare-coverage/",
+      "words": 1264,
+      "ctaFraction": 0.2,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "nevada-changing-coverage",
+      "url": "http://localhost:3042/medicare-by-state/nevada/changing-medicare-coverage/",
+      "words": 1285,
+      "ctaFraction": 0.191,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "michigan-changing-coverage",
+      "url": "http://localhost:3042/medicare-by-state/michigan/changing-medicare-coverage/",
+      "words": 1310,
+      "ctaFraction": 0.189,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/medicare-by-state/missouri/",
+      "status": 200
+    },
+    {
+      "path": "/original-medicare/medicare-enrollment-periods/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/missouri/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-guaranteed-issue/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/switch-medicare-advantage-to-medicare-supplement/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/missouri/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/missouri/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/missouri/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/arkansas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/arkansas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/arkansas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/arkansas/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/arkansas/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/iowa/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/iowa/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/iowa/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/iowa/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/iowa/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/nevada/",
+      "status": 200
+    },
+    {
+      "path": "/blog/nevada-birthday-rule/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/nevada/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/nevada/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/nevada/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/nevada/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/michigan/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/michigan/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/michigan/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/michigan/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/michigan/help-paying-medicare-costs/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}

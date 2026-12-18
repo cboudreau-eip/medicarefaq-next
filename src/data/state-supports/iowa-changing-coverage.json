@@ -4,28 +4,32 @@
   "name": "Iowa",
   "title": "Changing Medicare Coverage in Iowa",
   "seoTitle": "Changing Medicare Coverage in Iowa: Switching Guide",
-  "description": "Review Iowa Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.",
-  "checked": "December 12, 2026",
+  "description": "Check Iowa’s 2027 plan exits by county and plan ID. Learn when to replace Medicare Advantage or Part D and which notices to keep for Medigap.",
+  "checked": "December 18, 2026",
   "date": "2026-12-12",
   "ship": "Iowa SHIIP-SMP",
   "phone": "1-800-351-4664",
   "shipUrl": "https://shiip.iowa.gov/",
   "path": "/medicare-by-state/iowa/changing-medicare-coverage/",
   "keyTakeaways": [
-    "If an Iowa plan ends or leaves your county, retain the notice and verify separate Medicare election and Medigap deadlines.",
-    "A Medigap purchase right and a Medicare Advantage election period are separate checks.",
-    "Confirm replacement approval, providers, prescriptions and start dates before ending current coverage."
+    "Iowa’s 2027 list distinguishes plans ending entirely from plans leaving specific counties.",
+    "Select replacement coverage by December 31, 2026 to avoid a January gap after a year-end nonrenewal.",
+    "Keep your personal notice as evidence for a separate supplement application."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the coverage change you want",
+      "text": "Is your Iowa plan ending on December 31, 2026?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "An Iowa plan nonrenewal can create choices that differ from a voluntary switch for a lower premium. Identify the exact plan ID and whether coverage ends statewide or only in your county, then coordinate medical, supplemental and prescription coverage."
+      "content": "Look for the contract number and three-digit plan number on your card or renewal paperwork. Iowa SHIIP lists Humana Full Access PPO H5216-411 among canceled plans for 2027. It lists AARP Medicare Advantage Essentials from UHC NE-3 H2802-001 under service area reductions affecting Cass, Fremont, Harrison, Mills, Montgomery, Page and Shelby counties."
+    },
+    {
+      "type": "paragraph",
+      "content": "If you live in Cass County and recognize that UHC number, read your individual letter now. Another member of your household with the same insurer could have a different plan and a different outcome."
     },
     {
       "type": "table",
@@ -50,12 +54,12 @@
     },
     {
       "type": "paragraph",
-      "content": "For the broader coverage comparison, start with the [Iowa Medicare hub](/medicare-by-state/iowa/). The optional comparison form below does not change or cancel your current coverage."
+      "content": "The [Iowa Medicare hub](/medicare-by-state/iowa/) explains your coverage options. Using the comparison form below will not change your enrollment."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Match the change to a Medicare enrollment window",
+      "text": "When can you make the change?",
       "id": "timing"
     },
     {
@@ -73,8 +77,8 @@
         ],
         [
           "January 1–March 31, for current Advantage enrollees",
-          "Make one Advantage change or return to Original Medicare and add Part D",
-          "Generally the first of the following month"
+          "Switch Advantage plans once or return to Original Medicare with the option to join Part D",
+          "Usually the first day of the month after the plan receives your request"
         ],
         [
           "A qualifying Special Enrollment Period",
@@ -85,29 +89,21 @@
     },
     {
       "type": "paragraph",
-      "content": "These are federal health and drug-plan rules. They do not independently guarantee acceptance into Medigap. See [Medicare’s enrollment guidance](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan) and our [Medicare enrollment-period guide](/original-medicare/medicare-enrollment-periods/)."
+      "content": "When Medicare does not renew your plan’s contract, the special window runs December 8 through the last day of February of the following year. For a 2026 year-end nonrenewal, that means February 28, 2027. Choose by December 31 for January 1 coverage. A later election can leave weeks without drug benefits. For a partial withdrawal, confirm the [applicable election dates](/original-medicare/medicare-enrollment-periods/) in your notice."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Iowa plan exits, Medigap access and replacement timing",
+      "text": "Keep the letter if you want an Iowa supplement",
       "id": "medigap"
     },
     {
       "type": "paragraph",
-      "content": "[Iowa SHIIP’s current plan-change notice](https://shiip.iowa.gov/find-resources/whats-new-medicare) lists specific Advantage and Cost plans not renewing for 2027, plus plans reducing service areas. It advises affected residents to select replacement coverage by December 31, 2026 to avoid a gap. Check your own notice and plan ID; a listed carrier’s other plans are not necessarily ending."
+      "content": "If your Advantage plan stops serving you and you return to Original Medicare, you may qualify for [guaranteed issue](/faqs/medicare-guaranteed-issue/) for certain [Iowa Medicare supplements](/medicare-supplement-plans/iowa/). Send a copy of the nonrenewal letter with your application. Ask which letters you can purchase given your Medicare eligibility date and age."
     },
     {
       "type": "paragraph",
-      "content": "The [Iowa Medigap guide](https://shiip.iowa.gov/media/76/download) explains qualifying guaranteed-issue events and a 63-day application period after prior coverage ends. Protected designs depend on the event and Medicare eligibility date. Under-65 buyers are limited to companies selling to that age group. A premium increase alone is not the same as coverage termination."
-    },
-    {
-      "type": "paragraph",
-      "content": "Do not use an Advantage election deadline as the Medigap deadline. For a plan exit, ask SHIIP to document both clocks and the effective dates needed for uninterrupted coverage. A later application deadline does not ensure that insurance starts retroactively or that prescriptions remain covered during a gap."
-    },
-    {
-      "type": "paragraph",
-      "content": "Iowa’s guide also distinguishes replacement acceptance from waiting-period credit. An uninterrupted replacement of Medigap held at least six months can avoid a waiting period for existing benefits; added benefits may be treated differently. Ask about both acceptance and credit for prior coverage. The guide’s premium tables are dated examples, not a personalized quote."
+      "content": "For a qualifying Advantage plan withdrawal, you can generally apply as early as 60 days before coverage ends and up to 63 days afterward. An application after New Year’s Day may leave you responsible for Original Medicare cost sharing until the policy takes effect. Request the effective date in writing."
     },
     {
       "type": "table",
@@ -131,71 +127,32 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Illustrative example: a Council Bluffs resident hears that a carrier is leaving nearby counties. The resident compares the plan ID and county list with the mailed notice before acting. If their plan is affected, a replacement Advantage plan and Original Medicare with Medigap plus Part D should be compared using the same doctors and prescriptions."
-    },
-    {
-      "type": "paragraph",
-      "content": "For benefits and policy options, read the [Iowa Medicare Supplement guide](/medicare-supplement-plans/iowa/). Our [national guaranteed-issue guide](/faqs/medicare-guaranteed-issue/) explains how other qualifying events can create protections. Confirm the rule and its deadline for your own application."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Leaving Medicare Advantage for Original Medicare",
+      "text": "What happens if you make no election?",
       "id": "advantage-to-original"
     },
     {
       "type": "paragraph",
-      "content": "Treat this as three coordinated decisions: the Medicare election, any Medigap application and prescription coverage. Medicare’s [Open Enrollment guidance](https://www.medicare.gov/health-drug-plans/open-enrollment) notes that returning to Original Medicare may require a separate drug plan and that Medigap purchase opportunities are limited. Do not treat an agent’s estimate as an issued policy."
-    },
-    {
-      "type": "list",
-      "items": [
-        "Ask the prospective Medigap insurer to identify the applicable protection or underwriting requirements and confirm acceptance and the requested effective date.",
-        "Confirm how and when your Advantage enrollment will end under the election period you are using.",
-        "Compare a compatible stand-alone Part D plan if you need prescription coverage, and coordinate its start with the change.",
-        "Keep written confirmations and verify which coverage applies to appointments and refills around the transition."
-      ],
-      "ordered": true
+      "content": "If your Advantage coverage ends without a successor and you do not join another Advantage plan, you generally return to Original Medicare. Neither Medigap nor a stand-alone drug plan automatically comes with that change. Follow the [steps for leaving Advantage](/faqs/switch-medicare-advantage-to-medicare-supplement/) and make a prescription decision separately."
     },
     {
       "type": "paragraph",
-      "content": "Read our [Advantage-to-Medicare-Supplement guide](/faqs/switch-medicare-advantage-to-medicare-supplement/) for the national process. If you have employer or retiree coverage, consult its benefits administrator before making changes."
+      "content": "Already using Original Medicare? Iowa identifies Aetna SilverScript Choice S5601-050 as terminating December 31, 2026. If that is your only drug plan, check for any reassignment notice and arrange [replacement Part D coverage in Iowa](/medicare-part-d/iowa/) before year-end. Losing only a prescription plan does not establish a medical supplement right."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare plans and carriers before submitting applications",
+      "text": "Compare replacements around your January appointments",
       "id": "compare-plans"
     },
     {
       "type": "paragraph",
-      "content": "For Iowa carrier comparisons after a plan exit, start with SHIIP’s dated plan-ID list, then verify currently available replacements in Medicare Plan Finder. Compare the same Medigap design among eligible insurers and the same prescriptions among drug plans. Do not rank a carrier based on another plan’s nonrenewal."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Comparison in Iowa",
-        "What to verify"
-      ],
-      "rows": [
-        [
-          "Replacement options after nonrenewal",
-          "Match the terminated plan ID and affected county."
-        ],
-        [
-          "Same-letter Medigap offers",
-          "Confirm eligible designs and under-65 carrier availability."
-        ],
-        [
-          "Existing versus added benefits",
-          "Ask about prior-coverage credit and any added-benefit waiting period."
-        ]
-      ]
+      "content": "For a Shelby County member with a January outpatient procedure, start with the facility, surgeon and anesthesiology group. Ask each office about the candidate plan number. Ask the new carrier how it will handle an authorization issued by the departing plan."
     },
     {
       "type": "paragraph",
-      "content": "For standard benefits, Plan G covers Part B excess charges while Plan N does not; Plan N also has copays of up to $20 for some office visits and up to $50 for an emergency-room visit that does not lead to inpatient admission. Neither covers the Part B deductible. Use [Medicare’s benefit chart](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits) to compare costs you would retain. Federal restrictions on Plans C and F for people newly eligible for Medicare on or after January 1, 2020 still apply. Comparing benefits does not establish that a particular replacement is protected for your application."
+      "content": "Then compare what you would spend for that procedure under each network option against Original Medicare with an available supplement. Include the drug premium in the second calculation and check the first refill at your usual pharmacy."
     },
     {
       "type": "table",
@@ -223,17 +180,9 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Compare the full year’s expected costs, not just a monthly premium. Record each quote’s date, coverage year and assumptions. For an Advantage plan, include medical copays and the medical out-of-pocket limit; for drug coverage, price the same prescription list at the same pharmacies. This guide does not rank carriers or identify one best plan for every resident."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use the [Iowa Part D guide](/medicare-part-d/iowa/) for drug-plan comparisons. If age or disability affects your choices, see [Medicare under 65 in Iowa](/medicare-by-state/iowa/medicare-under-65/). Before dropping coverage because of cost, review [help paying Medicare costs in Iowa](/medicare-by-state/iowa/help-paying-medicare-costs/)."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "What changes nationally, by state and by county",
+      "text": "Which rules depend on where you live?",
       "id": "differences"
     },
     {
@@ -251,8 +200,8 @@
         ],
         [
           "Iowa",
-          "The state Medigap protections described above",
-          "Your age, coverage history, benefit choice or application date may determine access"
+          "Iowa SHIIP withdrawal lists",
+          "Match county and contract number to your individual notice."
         ],
         [
           "County, service area and local providers",
@@ -269,37 +218,38 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Moving, losing coverage or receiving a termination notice",
+      "text": "What if you also changed counties?",
       "id": "moving"
     },
     {
       "type": "paragraph",
-      "content": "A qualifying move can create a Special Enrollment Period for Advantage or Part D. If you notify the plan before an eligible move, the opportunity generally begins the month before the move and lasts through two full months afterward. Medicare also describes other events with different deadlines, including Medicaid loss and plan termination. Check the [specific event on Medicare.gov](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods) rather than applying one deadline to every situation."
+      "content": "A forwarding address can delay the letter that explains your choices. Report a permanent move directly to your plan and ask for a replacement copy. A move outside the service area can create a separate opportunity even if your old plan continues elsewhere."
     },
     {
       "type": "paragraph",
-      "content": "A Medigap replacement is a separate question. Tell your insurer about a permanent address change and ask whether the existing policy can continue and whether the rate changes. Before replacing it, confirm the destination state’s protections. Temporary travel and a permanent move should not be treated as the same event. Keep termination letters and other evidence needed to document a protected application."
+      "content": "If the plan learns after the move, the qualifying move window generally begins the month you tell it and continues for two more full months. Ask which election you are using and record the answer."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Your coverage-change checklist",
+      "text": "Before the year turns",
       "id": "checklist"
     },
     {
       "type": "list",
       "items": [
-        "Write down the current and proposed coverage, policy or plan IDs, and reason for switching.",
-        "Document the Medicare election period and any separate Medigap right, including all dates and eligibility evidence.",
-        "Compare exact benefits, providers, pharmacies and annual costs using the same assumptions.",
-        "Obtain written acceptance and effective dates, then coordinate the old coverage’s end date through the appropriate process.",
-        "Confirm cards and enrollment records; check the first refill or appointment after the transition."
-      ],
-      "ordered": true
+        "Circle the plan number, affected county and final day on the notice.",
+        "Call to confirm who will process both medical claims and pharmacy purchases on January 1.",
+        "Save enrollment receipts and provide the new details to anyone scheduling care."
+      ]
     },
     {
       "type": "paragraph",
-      "content": "Ask about any applicable Medigap replacement free-look rights and premium obligations before canceling a policy; [Medicare explains switching and cancellation considerations](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies). For free, independent help in Iowa, contact [Iowa SHIIP-SMP](https://shiip.iowa.gov/) at **1-800-351-4664**. Medicare is available at **1-800-633-4227** (TTY **1-877-486-2048**)."
+      "content": "For individual counseling, call [Iowa SHIIP-SMP](https://shiip.iowa.gov/) at **1-800-351-4664**. You can also call Medicare at **1-800-633-4227** (TTY **1-877-486-2048**)."
+    },
+    {
+      "type": "paragraph",
+      "content": "Related guides include [Medicare before age 65 in Iowa](/medicare-by-state/iowa/medicare-under-65/) and [help with Medicare costs in Iowa](/medicare-by-state/iowa/help-paying-medicare-costs/)."
     },
     {
       "type": "heading",
@@ -309,7 +259,7 @@
     },
     {
       "type": "paragraph",
-      "content": "Reviewed December 12, 2026. State protections and implementation guidance can change. Plan availability, networks and drug details must be checked for the intended coverage year. Examples are illustrative and are not insurance quotes or individual eligibility decisions."
+      "content": "Reviewed December 18, 2026. Examples illustrate decisions and dates. Verify premiums, providers and prescription coverage for your address and plan year."
     },
     {
       "type": "list",
@@ -321,23 +271,23 @@
         "[Medicare Special Enrollment Periods](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods)",
         "[Medicare: changing Medigap](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies)",
         "[Iowa SHIIP-SMP](https://shiip.iowa.gov/)",
-        "[Medicare: Medigap benefit comparison](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)"
-      ],
-      "ordered": false
+        "[Medicare: Medigap benefit comparison](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)",
+        "[Medicare’s guide to choosing a Medigap policy](https://www.medicare.gov/publications/02110-choosing-a-medigap-policy.pdf)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Does a carrier’s Iowa plan exit mean all of its plans are ending?",
-      "a": "No. Nonrenewals and service-area reductions apply to specified plan IDs and sometimes particular counties. Check the notice for your exact plan."
+      "q": "Do all Humana members in Iowa have to switch?",
+      "a": "The state list identifies specific contracts and plans. Check your full number and personal renewal packet before taking action."
     },
     {
-      "q": "Are Medicare election and Medigap deadlines identical after an Iowa plan exit?",
-      "a": "No. Verify each separately with SHIIP and the insurer. Arrange replacement effective dates that avoid a gap even when an application opportunity lasts beyond the old plan’s end."
+      "q": "Can I wait until February to replace an ending plan?",
+      "a": "The nonrenewal window may allow a February election. That choice generally will not pay for drugs you bought in January."
     },
     {
-      "q": "Does a Medigap price increase guarantee a replacement policy in Iowa?",
-      "a": "A premium increase alone does not establish the coverage-loss protection described in Iowa’s guide. Check for another applicable right or underwriting requirements."
+      "q": "Does a new pharmacy card prove I have medical coverage?",
+      "a": "A stand-alone Part D card documents prescription benefits. Check your medical enrollment separately with Medicare."
     }
   ],
   "sources": [
@@ -372,6 +322,11 @@
     [
       "Medicare: Medigap benefit comparison",
       "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+    ],
+    [
+      "Medicare’s guide to choosing a Medigap policy",
+      "https://www.medicare.gov/publications/02110-choosing-a-medigap-policy.pdf"
     ]
-  ]
+  ],
+  "modified": "2026-12-18"
 }
