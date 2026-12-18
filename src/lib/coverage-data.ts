@@ -4726,16 +4726,16 @@ export const coverageArticles: CoverageArticleData[] = [
   {
     slug: "does-medicare-cover-prosthetic-devices",
     seo: {
-      title: "Does Medicare Cover Prosthetic Devices? (2026 Coverage, Costs, and K-Levels)",
-      description: "Medicare Part B covers prosthetic devices that replace a body part or function when medically necessary. Learn about K-level classifications, costs, prior authorization, and what is covered in 2026.",
+      title: "Does Medicare Cover Prosthetic Devices? (2027 Coverage, Costs, and K-Levels)",
+      description: "Medicare Part B covers prosthetic devices that replace a body part or function when medically necessary. Learn about K-level classifications, costs, prior authorization, and what is covered in 2027.",
       canonical: "https://www.medicarefaq.com/faqs/does-medicare-cover-prosthetic-devices/",
       ogImage: "/images/medicarefaq-cover.jpg",
       focusKeyword: "does medicare cover prosthetic devices",
     },
     title: "Does Medicare Cover Prosthetic Devices?",
-    subtitle: "Yes, Medicare covers prosthetics and prosthetic devices through Part B when medically necessary. This includes artificial limbs, breast prostheses after mastectomy, cochlear implants, and more. Coverage is based on your functional classification (K-level), and you pay 20% coinsurance after the Part B deductible. Here is what you need to know about Medicare prosthetics coverage, durable medical equipment prosthetics costs, prior authorization, and replacements in 2026.",
+    subtitle: "Yes, Medicare covers prosthetics and prosthetic devices through Part B when medically necessary. This includes artificial limbs, breast prostheses after mastectomy, cochlear implants, and more. Coverage is based on your functional classification (K-level), and you pay 20% coinsurance after the Part B deductible. Here is what you need to know about Medicare prosthetics coverage, durable medical equipment prosthetics costs, prior authorization, and replacements in 2027.",
     category: "Medicare Coverage",
-    dateUpdated: "July 7, 2026",
+    dateUpdated: "December 18, 2027",
     lastReviewed: "2026-07-07",
     author: {
       name: "David Haass",
@@ -4751,7 +4751,7 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     readTime: "10 min read",
     quickAnswer: {
-      text: "Yes. Medicare Part B covers prosthetic devices that replace a body part or function when ordered by a doctor and deemed medically necessary. This includes artificial limbs (legs, arms, hands, feet), breast prostheses after mastectomy, cochlear implants, artificial eyes, ostomy supplies, and more. After meeting the $283 Part B deductible in 2026, you pay 20% of the Medicare-approved amount. For lower-limb prosthetics, Medicare uses a K-level classification system (K0 through K4) to determine which devices are appropriate based on your functional ability. Some states require prior authorization for certain lower-limb prosthetics.",
+      text: "Yes. Medicare Part B covers prosthetic devices that replace a body part or function when ordered by a doctor and deemed medically necessary. This includes artificial limbs (legs, arms, hands, feet), breast prostheses after mastectomy, cochlear implants, artificial eyes, ostomy supplies, and more. After meeting the $292 Part B deductible in 2027, you pay 20% of the Medicare-approved amount. For lower-limb prosthetics, Medicare uses a K-level classification system (K0 through K4) to determine which devices are appropriate based on your functional ability. Some states require prior authorization for certain lower-limb prosthetics.",
       badges: [
         { plan: "Original Medicare (Part B)", status: "covered" },
         { plan: "Medicare Advantage", status: "covered" },
@@ -4759,8 +4759,8 @@ export const coverageArticles: CoverageArticleData[] = [
       ],
     },
     comparisonTable: [
-      { planType: "Original Medicare (Part B)", coverage: "Covered when medically necessary", icon: "check-circle", notes: "20% coinsurance after $283 deductible; must use Medicare-enrolled supplier" },
-      { planType: "Medicare Part A", coverage: "Covered if surgically implanted during inpatient stay", icon: "check-circle", notes: "Part A covers implanted prosthetics during inpatient surgery; $1,736 deductible applies" },
+      { planType: "Original Medicare (Part B)", coverage: "Covered when medically necessary", icon: "check-circle", notes: "20% coinsurance after $292 deductible; must use Medicare-enrolled supplier" },
+      { planType: "Medicare Part A", coverage: "Covered if surgically implanted during inpatient stay", icon: "check-circle", notes: "Part A covers implanted prosthetics during inpatient surgery; $1,776 deductible applies" },
       { planType: "Medicare Advantage", coverage: "Covered (at least same as Original Medicare)", icon: "check-circle", notes: "Must cover what Original Medicare covers; cost-sharing and networks vary by plan" },
       { planType: "Medigap (Medicare Supplement)", coverage: "Covers cost-sharing", icon: "check-circle", notes: "Pays the 20% Part B coinsurance for Medicare-approved prosthetic devices" },
     ],
@@ -4773,7 +4773,7 @@ export const coverageArticles: CoverageArticleData[] = [
         coverageType: "covered",
         paragraphs: [
           "[Medicare Part B](/original-medicare/medicare-parts/medicare-part-b/) covers external prosthetic devices as part of the Durable Medical Equipment, Prosthetics, Orthotics, and Supplies (DMEPOS) benefit. Coverage requires a doctor's order confirming the device is medically necessary to replace a body part or function. You must obtain your prosthetic from a Medicare-enrolled supplier for coverage to apply.",
-          "After meeting the 2026 [Part B deductible](/faqs/deductible-copay-coinsurance-premium) of $283, Medicare pays 80% of the Medicare-approved amount and you pay 20% coinsurance. Prosthetic devices can be expensive. A basic below-knee prosthetic leg may cost $5,000 to $15,000, while advanced microprocessor-controlled limbs can exceed $50,000. Your 20% coinsurance on a $10,000 prosthetic would be $2,000, which is why many beneficiaries pair Original Medicare with a [Medigap plan](/faqs/what-is-a-medicare-supplement-plan-and-who-needs-one) to cover this cost-sharing.",
+          "After meeting the 2027 [Part B deductible](/faqs/deductible-copay-coinsurance-premium) of $292, Medicare pays 80% of the Medicare-approved amount and you pay 20% coinsurance. For example, a $10,000 Medicare-approved amount means $2,000 in coinsurance after the deductible, which is why many beneficiaries pair Original Medicare with a [Medigap plan](/faqs/what-is-a-medicare-supplement-plan-and-who-needs-one) to cover this cost-sharing.",
           "Medicare also covers necessary repairs, adjustments, and replacements for prosthetic devices. Replacements are covered when the device is lost, stolen, irreparably damaged, or no longer meets your medical needs due to a change in condition. Unlike standard DME, prosthetic limbs are not subject to the typical 5-year reasonable useful lifetime (RUL) restriction for replacements.",
         ],
         whatItCovers: [
@@ -4794,7 +4794,7 @@ export const coverageArticles: CoverageArticleData[] = [
           "Prosthetics for patients classified as K0 (non-ambulatory with no rehabilitation potential for lower-limb prosthetics)",
           "Dental prosthetics (dentures) under most circumstances",
         ],
-        costNote: "$ Cost: 20% coinsurance after $283 Part B deductible. For a $10,000 prosthetic limb, your cost would be approximately $2,000.",
+        costNote: "If you have met the $292 Part B deductible and the approved amount is $10,000, you typically pay $2,000 in coinsurance.",
       },
       {
         planName: "K-Level Classification System (Lower-Limb Prosthetics)",
@@ -4837,10 +4837,10 @@ export const coverageArticles: CoverageArticleData[] = [
         coverageLabel: "Covered during inpatient stays",
         coverageType: "covered",
         paragraphs: [
-          "When a prosthetic device is surgically implanted during an inpatient hospital stay, Medicare Part A covers the device as part of the hospital services. This includes cochlear implants, cardiac pacemakers, artificial joints (hip and knee replacements), intraocular lenses after cataract surgery, and other implanted devices. The 2026 Part A deductible of $1,736 per benefit period applies.",
-          "If the same device is implanted during an outpatient procedure, Medicare Part B covers it instead. The coverage is the same regardless of which part of Medicare pays, but your cost-sharing differs. Under Part A, you pay the inpatient deductible. Under Part B, you pay 20% coinsurance after the $283 deductible. Your doctor and hospital will determine whether the procedure is performed on an inpatient or outpatient basis.",
+          "When a prosthetic device is surgically implanted during an inpatient hospital stay, Medicare Part A covers the device as part of the hospital services. This includes cochlear implants, cardiac pacemakers, artificial joints (hip and knee replacements), intraocular lenses after cataract surgery, and other implanted devices. The 2027 Part A deductible of $1,776 per benefit period applies.",
+          "If the same device is implanted during an outpatient procedure, Medicare Part B covers it instead. The coverage is the same regardless of which part of Medicare pays, but your cost-sharing differs. Under Part A, you pay the inpatient deductible. Under Part B, you pay 20% coinsurance after the $292 deductible. Your doctor and hospital will determine whether the procedure is performed on an inpatient or outpatient basis.",
         ],
-        costNote: "$ Cost: Part A inpatient deductible of $1,736 per benefit period (covers days 1-60). Part B outpatient: 20% coinsurance after $283 deductible.",
+        costNote: "$ Cost: Part A inpatient deductible of $1,776 per benefit period (covers days 1-60). Part B outpatient: 20% coinsurance after $292 deductible.",
       },
       {
         planName: "Medicare Advantage Coverage",
@@ -4849,10 +4849,10 @@ export const coverageArticles: CoverageArticleData[] = [
         coverageLabel: "Covered (at minimum same as Original Medicare)",
         coverageType: "covered",
         paragraphs: [
-          "All [Medicare Advantage plans](/medicare-part-c/medicare-advantage-plans/) must cover prosthetic devices at least as comprehensively as Original Medicare. However, your cost-sharing (copays or coinsurance), network restrictions, and prior authorization requirements may differ. Many MA plans have a maximum out-of-pocket (MOOP) limit of $9,250 in 2026, which caps your total annual spending on covered services including prosthetics.",
-          "This MOOP cap can be a significant advantage for beneficiaries who need expensive prosthetic devices. Under Original Medicare with no Medigap plan, your 20% coinsurance on a $50,000 prosthetic limb would be $10,000. Under a Medicare Advantage plan, your costs would be capped at the plan's MOOP limit. However, MA plans may require you to use in-network suppliers, which could limit your choice of prosthetist.",
+          "All [Medicare Advantage plans](/medicare-part-c/medicare-advantage-plans/) must cover prosthetic devices at least as comprehensively as Original Medicare. However, your cost-sharing (copays or coinsurance), network restrictions, and prior authorization requirements may differ. Check your plan’s 2027 Evidence of Coverage for its annual out-of-pocket limit on covered Part A and Part B services. Your limit can depend on whether you use in-network suppliers.",
+          "This limit can help if you need an expensive prosthetic device. Under Original Medicare with no Medigap plan, after meeting your deductible, your 20% coinsurance on a prosthetic limb with a $50,000 approved amount would be $10,000. With Medicare Advantage, ask how much of your in-network limit you have already reached. However, MA plans may require you to use in-network suppliers, which could limit your choice of prosthetist.",
         ],
-        costNote: "$ Cost: Varies by plan. Annual out-of-pocket maximum capped at $9,250 in 2026.",
+        costNote: "Ask your plan how much of your annual out-of-pocket limit remains and whether your supplier is in network.",
       },
       {
         planName: "Medigap (Medicare Supplement) Coverage",
@@ -4861,10 +4861,10 @@ export const coverageArticles: CoverageArticleData[] = [
         coverageLabel: "Covers cost-sharing",
         coverageType: "partial",
         paragraphs: [
-          "A [Medicare Supplement (Medigap) plan](/faqs/what-is-a-medicare-supplement-plan-and-who-needs-one) helps pay the 20% Part B coinsurance for Medicare-approved prosthetic devices. Given the high cost of many prosthetics, this benefit can save you thousands of dollars. With a Medigap Plan G, you would pay the $283 Part B deductible and then owe $0 for the prosthetic device because Plan G covers 100% of Part B coinsurance.",
-          "For a $10,000 prosthetic limb, the difference is significant: without Medigap you would owe $2,000 in coinsurance; with Plan G you would owe $0 (after the $283 deductible). Medigap also has no provider networks, so you can use any Medicare-enrolled prosthetist or supplier nationwide. This flexibility can be important for beneficiaries who need specialized prosthetic services that may not be available locally.",
+          "A [Medicare Supplement (Medigap) plan](/faqs/what-is-a-medicare-supplement-plan-and-who-needs-one) helps pay the 20% Part B coinsurance for Medicare-approved prosthetic devices. Given the high cost of many prosthetics, this benefit can save you thousands of dollars. With a Medigap Plan G, you would pay the $292 Part B deductible and then owe $0 for the prosthetic device because Plan G covers 100% of Part B coinsurance.",
+          "If the Medicare-approved amount is $10,000 and you have met your annual Part B deductible, your coinsurance is $2,000. Standard Plan G pays that amount. Confirm that the supplier accepts Medicare assignment before ordering.",
         ],
-        costNote: "$ Cost with Plan G: $0 after $283 deductible (saves $2,000+ on a $10,000 prosthetic). Cost with Plan N: up to $20 copay for office visits.",
+        costNote: "Standard Plan G pays the Part B coinsurance for a covered prosthesis. You remain responsible for any unpaid portion of the $292 Part B deductible.",
       },
     ],
     legislativeUpdate: {
@@ -4887,7 +4887,7 @@ export const coverageArticles: CoverageArticleData[] = [
           "Use a Medicare-enrolled supplier. If you get a prosthetic from a non-enrolled supplier, Medicare will not pay anything",
           "Ask about prior authorization requirements before accepting delivery of any lower-limb prosthetic device",
           "If you have Original Medicare without Medigap, consider that your 20% coinsurance on a $10,000+ prosthetic could be $2,000 or more",
-          "A Medigap Plan G eliminates the 20% coinsurance entirely (after the $283 deductible), which can save thousands on expensive prosthetics",
+          "A Medigap Plan G eliminates the 20% coinsurance entirely (after the $292 deductible), which can save thousands on expensive prosthetics",
           "If your functional ability improves over time, request a K-level re-evaluation to potentially qualify for more advanced components",
           "Keep documentation of your prosthetic device (serial numbers, receipts, prescriptions) in case you need a replacement or repair",
           "If Medicare denies coverage, you have the right to appeal. Many initial denials are overturned on appeal with proper documentation",
@@ -4896,19 +4896,19 @@ export const coverageArticles: CoverageArticleData[] = [
       },
     },
     faqs: [
-      { question: "How much does a prosthetic leg cost with Medicare?", answer: "After meeting the $283 Part B deductible in 2026, you pay 20% of the Medicare-approved amount. A basic below-knee prosthetic may cost $5,000 to $15,000 (your share: $1,000 to $3,000). An advanced microprocessor knee can exceed $50,000 (your share: up to $10,000). A Medigap Plan G would reduce your coinsurance to $0 after the deductible." },
+      { question: "How much does a prosthetic leg cost with Medicare?", answer: "After meeting the $292 Part B deductible in 2027, you pay 20% of the Medicare-approved amount. For example, if the approved amount is $15,000 and you have already met your deductible, your share is $3,000. Standard Plan G covers that coinsurance." },
       { question: "What are K-levels and why do they matter?", answer: "K-levels (K0 through K4) are Medicare's functional classification system for lower-limb amputees. Your K-level determines which prosthetic components Medicare will cover. K0 means no ambulation potential (prosthetic generally not covered). K1 is household ambulation. K2 is limited community ambulation. K3 is full community ambulation. K4 is high-activity level. Higher K-levels qualify you for more advanced components." },
       { question: "Does Medicare cover prosthetic replacements?", answer: "Yes. Medicare covers replacement prosthetics when the device is lost, stolen, irreparably damaged, or no longer meets your medical needs due to a change in condition. Unlike standard DME, prosthetic limbs are not subject to the typical 5-year reasonable useful lifetime restriction. Your doctor must document why a replacement is medically necessary." },
       { question: "Does Medicare cover prosthetic repairs and adjustments?", answer: "Yes. Medicare covers medically necessary repairs and adjustments to prosthetic devices, provided the repair cost does not exceed the cost of replacing the item. Routine maintenance and adjustments to ensure proper fit are also covered." },
       { question: "Does Medicare require prior authorization for prosthetics?", answer: "For certain lower-limb prosthetics in select states, yes. CMS requires prior authorization before the device is provided. Your supplier must submit documentation to Medicare and receive approval. Upper-limb prosthetics, breast prostheses, and most other prosthetic devices do not require prior authorization." },
-      { question: "Does Medicare cover breast prostheses after mastectomy?", answer: "Yes. Medicare Part B covers external breast prostheses (including surgical bras) after a mastectomy. Coverage includes the initial prosthesis and replacements when medically necessary. You pay 20% coinsurance after the $283 Part B deductible. A Medigap plan would cover this coinsurance." },
+      { question: "Does Medicare cover breast prostheses after mastectomy?", answer: "Yes. Medicare Part B covers external breast prostheses (including surgical bras) after a mastectomy. Coverage includes the initial prosthesis and replacements when medically necessary. You pay 20% coinsurance after the $292 Part B deductible. A Medigap plan would cover this coinsurance." },
       { question: "Can I choose any prosthetist with Medicare?", answer: "With Original Medicare, you can use any Medicare-enrolled prosthetist or supplier nationwide. With Medicare Advantage, you may need to use an in-network provider to receive the lowest cost-sharing. Always verify that your prosthetist is enrolled in Medicare before receiving services." },
       { question: "What if Medicare denies my prosthetic claim?", answer: "You have the right to appeal. Start by asking your prosthetist and doctor to review the documentation for completeness. Many denials result from insufficient documentation of medical necessity or incorrect K-level classification. The appeals process has multiple levels, and many initial denials are overturned with proper supporting evidence." },
     ],
     quickReference: [
       { icon: "check", text: "Medicare Part B covers prosthetic devices that replace a body part or function when medically necessary" },
       { icon: "check", text: "Includes artificial limbs, breast prostheses, cochlear implants, artificial eyes, ostomy supplies" },
-      { icon: "check", text: "20% coinsurance after $283 Part B deductible; Medigap Plan G eliminates coinsurance" },
+      { icon: "check", text: "20% coinsurance after $292 Part B deductible; Medigap Plan G eliminates coinsurance" },
       { icon: "check", text: "Repairs, adjustments, and medically necessary replacements are covered" },
       { icon: "info", text: "K-level classification (K0-K4) determines which lower-limb prosthetic components are covered" },
       { icon: "alert", text: "Prior authorization may be required for certain lower-limb prosthetics in some states" },
@@ -4917,7 +4917,7 @@ export const coverageArticles: CoverageArticleData[] = [
     relatedTopics: [
       { title: "Durable Medical Equipment Covered by Medicare", description: "See the complete list of DME that Medicare Part B covers.", slug: "durable-medical-equipment" },
       { title: "Does Medicare Cover Wheelchairs and Scooters?", description: "Learn about Medicare coverage for power wheelchairs and mobility scooters.", slug: "medicare-coverage-for-wheelchairs-and-scooters" },
-      { title: "Medicare Costs in 2026", description: "See the current Part B deductible, premiums, and other cost-sharing amounts.", slug: "medicare-costs-in-2026-premiums-deductibles-and-key-changes" },
+      { title: "Medicare Costs in 2026", description: "Review the previous year’s premiums, deductibles and coinsurance for comparison.", slug: "medicare-costs-in-2026-premiums-deductibles-and-key-changes" },
       { title: "What Is Medicare Advantage?", description: "Learn how MA plans work and what supplemental benefits they may offer.", slug: "what-is-medicare-advantage" },
       { title: "Medicare Supplement vs. Medicare Advantage", description: "Compare the two main coverage paths to decide which is right for you.", slug: "the-essentials-medicare-supplement-vs-medicare-advantage-explained" },
     ],
@@ -11665,7 +11665,7 @@ export const coverageArticles: CoverageArticleData[] = [
   {
     slug: "does-medicare-cover-macular-degeneration",
     seo: {
-      title: "Does Medicare Cover Macular Degeneration? 2026 Guide",
+      title: "Does Medicare Cover Macular Degeneration? 2027 Guide",
       description: "Medicare Part B covers macular degeneration treatments including anti-VEGF injections (Eylea, Lucentis, Avastin), laser therapy, and photodynamic therapy. Learn about costs and coverage.",
       canonical: "https://www.medicarefaq.com/faqs/does-medicare-cover-macular-degeneration/",
       ogImage: "/images/medicarefaq-cover.jpg",
@@ -11673,7 +11673,7 @@ export const coverageArticles: CoverageArticleData[] = [
     title: "Does Medicare Cover Macular Degeneration?",
     subtitle: "Yes - Medicare Part B covers medically necessary macular degeneration treatments, including anti-VEGF injections, laser therapy, and photodynamic therapy. Learn what you'll pay and how supplemental coverage can help.",
     category: "Medicare Coverage",
-    dateUpdated: "April 14, 2026",
+    dateUpdated: "December 18, 2027",
     lastReviewed: "2026-05-18",
     author: {
       name: "David Haass",
@@ -11689,14 +11689,14 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     readTime: "6 min read",
     quickAnswer: {
-      text: "Yes, Medicare Part B covers medically necessary macular degeneration treatments. This includes anti-VEGF injections (such as Eylea, Lucentis, and Avastin), laser photocoagulation, and photodynamic therapy (PDT). Routine eye exams and eyeglasses are not covered by Original Medicare, but treatments for diagnosed eye diseases are. After the $283 Part B deductible, you pay 20% coinsurance of the <a href=\"https://www.medicare.gov/coverage/macular-degeneration-tests-treatment\">Medicare-approved amount</a>, and if you're treated in a hospital outpatient setting, you'll also owe a separate facility copayment.",
+      text: "Yes, Medicare Part B covers medically necessary macular degeneration treatments. This includes anti-VEGF injections (such as Eylea, Lucentis, and Avastin), laser photocoagulation, and photodynamic therapy (PDT). Routine eye exams and eyeglasses are not covered by Original Medicare, but treatments for diagnosed eye diseases are. After the $292 Part B deductible, you pay 20% coinsurance of the <a href=\"https://www.medicare.gov/coverage/macular-degeneration-tests-treatment\">Medicare-approved amount</a>, and if you're treated in a hospital outpatient setting, you'll also owe a separate facility copayment.",
       badges: [
         { plan: "Medicare Part B", status: "covered" },
         { plan: "Medicare Advantage", status: "covered" },
         { plan: "Medigap", status: "partial" }],
     },
     comparisonTable: [
-      { planType: "Medicare Part B (Outpatient)", coverage: "Covered", icon: "shield", notes: "Covers anti-VEGF injections, laser therapy, PDT - 80% after $283 deductible" },
+      { planType: "Medicare Part B (Outpatient)", coverage: "Covered", icon: "shield", notes: "Covers anti-VEGF injections, laser therapy, PDT - 80% after $292 deductible" },
       { planType: "Medicare Part A (Inpatient)", coverage: "Limited", icon: "shield", notes: "Covers treatment if performed during a qualifying hospital inpatient stay" },
       { planType: "Medicare Advantage (Part C)", coverage: "Covered", icon: "heart", notes: "Must cover same services as Original Medicare; may include extra vision benefits" },
       { planType: "Medicare Supplement (Medigap)", coverage: "Varies by Plan", icon: "users", notes: "Covers some or all of the 20% coinsurance left by Part B" }],
@@ -11725,7 +11725,7 @@ export const coverageArticles: CoverageArticleData[] = [
           "Eyeglasses or contact lenses (except after cataract surgery)",
           "Dry AMD treatments (no FDA-approved treatment currently exists)",
           "Vitamins or supplements (such as AREDS2 formula)"],
-        costNote: "Part B covers 80% of the Medicare-approved amount for anti-VEGF injections. You pay 20% coinsurance after the $283 annual deductible. Anti-VEGF injections can cost $1,000–$2,000 per injection, meaning your 20% share could be $200–$400 per injection without a supplement.",
+        costNote: "After you meet the $292 annual Part B deductible in 2027, your share is typically 20% of the approved amount. For example, if Medicare approves $1,000 for an injection, your coinsurance is $200. A hospital outpatient facility fee may also apply.",
       },
       {
         planName: "Medicare Advantage (Part C)",
@@ -11760,7 +11760,7 @@ export const coverageArticles: CoverageArticleData[] = [
         statusBadge: "Covers some or all of Original Medicare's cost-sharing",
         paragraphs: [
           "[Medigap plans](/faqs/what-is-a-medicare-supplement-plan-and-who-needs-one) can significantly reduce the cost of ongoing macular degeneration treatment. Because anti-VEGF injections can be needed every 4–8 weeks, the 20% Part B coinsurance adds up quickly over the course of a year.",
-          "With [Medigap Plan G](/medicare-supplement-plans/plan-g/), after paying the $283 annual Part B deductible, you pay nothing for covered macular degeneration treatments. This can save hundreds or even thousands of dollars per year for patients receiving regular injections."],
+          "With [Medigap Plan G](/medicare-supplement-plans/plan-g/), after paying the $292 annual Part B deductible, you pay nothing for covered macular degeneration treatments. This can save hundreds or even thousands of dollars per year for patients receiving regular injections."],
         whatItCovers: [
           "Part B coinsurance (20%) - covered by most Medigap plans",
           "Part B deductible - covered by Plan C and Plan F (for those eligible before Jan 1, 2020)",
@@ -11769,37 +11769,37 @@ export const coverageArticles: CoverageArticleData[] = [
           "Routine eye exams (not covered by Original Medicare, so not covered by Medigap)",
           "Eyeglasses or contact lenses",
           "Dry AMD supplements (AREDS2 vitamins)"],
-        costNote: "With Medigap Plan G, your only out-of-pocket cost for anti-VEGF injections is the $283 annual Part B deductible. Without a supplement, you could pay $200–$400 per injection in coinsurance.",
+        costNote: "Standard Plan G covers Part B coinsurance on covered injections after you meet your $292 annual deductible. You do not pay a new deductible for each injection.",
       }],
     costTable: {
-      title: "Estimated Macular Degeneration Treatment Costs under Medicare (2026)",
+      title: "Estimated Macular Degeneration Treatment Costs under Medicare (2027)",
       headers: ["Treatment", "Frequency", "Your Cost (No Supplement)", "Your Cost (With Plan G)"],
       rows: [
         {
           "Treatment": "Anti-VEGF injection (Eylea, Lucentis)",
           "Frequency": "Every 4–8 weeks",
-          "Your Cost (No Supplement)": "~$200–$400 per injection (20% coinsurance)",
-          "Your Cost (With Plan G)": "$0 after $283 annual deductible",
+          "Your Cost (No Supplement)": "$200 if the approved amount is $1,000",
+          "Your Cost (With Plan G)": "$0 after $292 annual deductible",
         },
         {
           "Treatment": "Anti-VEGF injection (Avastin, off-label)",
           "Frequency": "Every 4–8 weeks",
-          "Your Cost (No Supplement)": "~$10–$30 per injection (20% coinsurance)",
-          "Your Cost (With Plan G)": "$0 after $283 annual deductible",
+          "Your Cost (No Supplement)": "$20 if the approved amount is $100",
+          "Your Cost (With Plan G)": "$0 after $292 annual deductible",
         },
         {
           "Treatment": "OCT scan (monitoring)",
           "Frequency": "Every 1–3 months",
           "Your Cost (No Supplement)": "20% coinsurance after deductible",
-          "Your Cost (With Plan G)": "$0 after $283 annual deductible",
+          "Your Cost (With Plan G)": "$0 after $292 annual deductible",
         },
         {
           "Treatment": "Photodynamic therapy (PDT)",
           "Frequency": "As needed",
           "Your Cost (No Supplement)": "20% coinsurance after deductible",
-          "Your Cost (With Plan G)": "$0 after $283 annual deductible",
+          "Your Cost (With Plan G)": "$0 after $292 annual deductible",
         }],
-      footnote: "Costs based on 2026 Medicare figures. Part B deductible: $283/year. Anti-VEGF injection costs vary significantly by drug. Avastin is used off-label and costs significantly less than Eylea or Lucentis.",
+      footnote: "The 2027 examples assume you have met the $292 annual Part B deductible. The amounts illustrate 20% coinsurance. Actual costs depend on the drug, dose and treatment setting.",
     },
     exceptionsSection: {
       title: "What Medicare Does not Cover for Eye Conditions",
@@ -11811,13 +11811,13 @@ export const coverageArticles: CoverageArticleData[] = [
         },
         {
           title: "Dry AMD: No FDA-Approved Treatment Covered",
-          text: "Dry age-related macular degeneration (dry AMD) accounts for about 85–90% of all AMD cases. As of 2026, there is one FDA-approved treatment for geographic atrophy (an advanced form of dry AMD): Syfovre (pegcetacoplan) and Izervay (avacincaptad pegol). Medicare Part B covers these injections when medically necessary. AREDS2 vitamins, which may slow dry AMD progression, are not covered by Medicare.",
+          text: "Dry age-related macular degeneration (dry AMD) accounts for about 85–90% of all AMD cases. FDA-approved treatments for geographic atrophy (an advanced form of dry AMD) include Syfovre (pegcetacoplan) and Izervay (avacincaptad pegol). Medicare Part B covers these injections when medically necessary. AREDS2 vitamins, which may slow dry AMD progression, are not covered by Medicare.",
         }],
     },
     faqs: [
       {
         question: "Does Medicare Cover Eye Injections for Macular Degeneration?",
-        answer: "Yes. Medicare Part B covers anti-VEGF eye injections for wet macular degeneration, including Eylea, Lucentis, Avastin (off-label), Beovu, and Vabysmo. These are physician-administered drugs covered under Part B, not Part D. After the $283 annual deductible, you pay 20% coinsurance of the Medicare-approved amount, and you may owe an additional facility copayment if the injection is given in a hospital outpatient setting.",
+        answer: "Yes. Medicare Part B covers anti-VEGF eye injections for wet macular degeneration, including Eylea, Lucentis, Avastin (off-label), Beovu, and Vabysmo. These are physician-administered drugs covered under Part B, not Part D. After the $292 annual deductible, you pay 20% coinsurance of the Medicare-approved amount, and you may owe an additional facility copayment if the injection is given in a hospital outpatient setting.",
       },
       {
         question: "Does Medicare Cover Eylea Injections?",
@@ -11843,8 +11843,8 @@ export const coverageArticles: CoverageArticleData[] = [
       { icon: "check", text: "<strong>Medicare Part B</strong> covers anti-VEGF injections, laser therapy, and PDT for macular degeneration" },
       { icon: "check", text: "Diagnostic imaging (OCT scans, fluorescein angiography) is <strong>covered</strong> when medically necessary" },
       { icon: "x", text: "<strong>Routine eye exams</strong> and eyeglasses are NOT covered by Original Medicare" },
-      { icon: "dollar", text: "Anti-VEGF injections: you pay <strong>20% coinsurance</strong> after the $283 annual deductible" },
-      { icon: "dollar", text: "With <strong>Medigap Plan G</strong>, your cost is just the $283 deductible per year" },
+      { icon: "dollar", text: "Anti-VEGF injections: you pay <strong>20% coinsurance</strong> after the $292 annual deductible" },
+      { icon: "dollar", text: "With <strong>Medigap Plan G</strong>, you pay any remaining Part B deductible, up to $292 for covered services in 2027" },
       { icon: "info", text: "Medicare Advantage plans may include <strong>supplemental vision benefits</strong> for routine exams and glasses" }],
     relatedTopics: [
       { title: "Does Medicare Cover Cataract Surgery?", description: "Learn how Medicare covers cataract surgery, including lens implants and post-surgery eyeglasses.", slug: "does-medicare-cover-cataract-surgery" },
@@ -15124,7 +15124,7 @@ export const coverageArticles: CoverageArticleData[] = [
   title: "Does Medicare Cover Ambulance Services?",
   subtitle: "Medicare Part B covers emergency and some non-emergency ambulance transport when it is medically necessary. Learn what qualifies, what you pay, and how supplemental coverage can help.",
   category: "Medicare Coverage",
-  dateUpdated: "April 14, 2026",
+  dateUpdated: "December 18, 2027",
   lastReviewed: "2026-05-18",
   author: {
     name: "David Haass",
@@ -15161,7 +15161,7 @@ export const coverageArticles: CoverageArticleData[] = [
       planType: "Medicare Part B (Emergency)",
       coverage: "Covered",
       icon: "shield",
-      notes: "80% after $283 Part B deductible; you pay 20% coinsurance",
+      notes: "80% after $292 Part B deductible; you pay 20% coinsurance",
     },
     {
       planType: "Medicare Part B (Non-Emergency)",
@@ -15208,7 +15208,7 @@ export const coverageArticles: CoverageArticleData[] = [
       "Transport that is not to a Medicare-approved facility",
       "Ambulance services from a non-participating provider (unless emergency)",
     ],
-      costNote: "Part B: You pay 20% coinsurance after the $283 annual deductible (2026). Average ground ambulance cost is $400–$1,200; air ambulance can exceed $30,000 - making Medigap coverage especially valuable.",
+      costNote: "In 2027, you pay 20% of the Medicare-approved amount for covered ambulance transportation after the $292 annual Part B deductible.",
     },
     {
       planName: "Medicare Advantage (Part C)",
@@ -15244,8 +15244,8 @@ export const coverageArticles: CoverageArticleData[] = [
       coverageType: "partial",
       statusBadge: "Covers some or all of Original Medicare's cost-sharing",
       paragraphs: [
-      "[Medicare Supplement (Medigap) plans](/faqs/what-is-a-medicare-supplement-plan-and-who-needs-one) are designed to cover the out-of-pocket costs that Original Medicare leaves behind - including the 20% Part B coinsurance for ambulance services. Given that air ambulance bills can exceed $30,000, Medigap coverage can be particularly valuable.",
-      "[Medigap Plan G](/medicare-supplement-plans/plan-g/) covers the Part B coinsurance in full after you meet the annual Part B deductible. That means once you've paid your $283 deductible for the year, Plan G covers your 20% share of any covered ambulance bill - whether it's a $500 ground transport or a $25,000 air ambulance.",
+      "[Medicare Supplement (Medigap) plans](/faqs/what-is-a-medicare-supplement-plan-and-who-needs-one) are designed to cover the out-of-pocket costs that Original Medicare leaves behind - including the 20% Part B coinsurance for ambulance services. Check whether Medicare covers your trip before arranging non-emergency transportation.",
+      "[Medigap Plan G](/medicare-supplement-plans/plan-g/) covers the Part B coinsurance in full after you meet the annual Part B deductible. That means once you've paid your $292 deductible for the year, Plan G covers your 20% share of any covered ambulance bill - whether it's a $500 ground transport or a $25,000 air ambulance.",
     ],
       whatItCovers: [
       "Part B coinsurance (20%) - covered by most Medigap plans",
@@ -15256,14 +15256,14 @@ export const coverageArticles: CoverageArticleData[] = [
       "Services not covered by Original Medicare",
       "Non-emergency transport without physician certification",
     ],
-      costNote: "With Medigap Plan G, your only out-of-pocket cost for ambulance is the $283 Part B deductible (2026). After that, Plan G covers the 20% coinsurance - even for expensive air ambulance transport.",
+      costNote: "Standard Plan G pays the 20% coinsurance for a covered ambulance trip. You still pay any remaining Part B deductible, up to $292 in 2027.",
     },
   ],
   costTable: {
-    title: "Estimated Ambulance Costs under Medicare (2026)",
+    title: "Ambulance Cost Examples Under Medicare (2027)",
     headers: [
     "Transport Type",
-    "Typical Bill",
+    "Example Approved Amount",
     "Medicare Pays",
     "Your Cost (No Supplement)",
     "Your Cost (With Plan G)",
@@ -15271,27 +15271,27 @@ export const coverageArticles: CoverageArticleData[] = [
     rows: [
       {
         "Transport Type": "Ground ambulance (emergency)",
-        "Typical Bill": "$400 – $1,200",
-        "Medicare Pays": "80% of approved amount",
-        "Your Cost (No Supplement)": "20% + $283 deductible",
-        "Your Cost (With Plan G)": "$283 deductible only",
+        "Example Approved Amount": "$1,000",
+        "Medicare Pays": "$800",
+        "Your Cost (No Supplement)": "$200",
+        "Your Cost (With Plan G)": "$0 after deductible",
       },
       {
         "Transport Type": "Ground ambulance (non-emergency)",
-        "Typical Bill": "$300 – $800",
-        "Medicare Pays": "80% of approved amount",
-        "Your Cost (No Supplement)": "20% + $283 deductible",
-        "Your Cost (With Plan G)": "$283 deductible only",
+        "Example Approved Amount": "$500",
+        "Medicare Pays": "$400",
+        "Your Cost (No Supplement)": "$100",
+        "Your Cost (With Plan G)": "$0 after deductible",
       },
       {
         "Transport Type": "Air ambulance (helicopter)",
-        "Typical Bill": "$10,000 – $40,000+",
-        "Medicare Pays": "80% of approved amount",
-        "Your Cost (No Supplement)": "20% (potentially $2,000–$8,000+)",
-        "Your Cost (With Plan G)": "$283 deductible only",
+        "Example Approved Amount": "$25,000",
+        "Medicare Pays": "$20,000",
+        "Your Cost (No Supplement)": "$5,000",
+        "Your Cost (With Plan G)": "$0 after deductible",
       },
     ],
-    footnote: "Costs based on 2026 Medicare figures. Part B deductible: $283/year. Actual ambulance bills vary significantly by location, provider, and distance traveled.",
+    footnote: "These examples assume Medicare covers the trip and you have met your $292 Part B deductible for 2027. Actual approved amounts vary by transport type, mileage and location.",
   },
   exceptionsSection: {
     title: "When Medicare May not Cover Ambulance Transport",
@@ -15326,7 +15326,7 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     {
       question: "How Much Does an Ambulance Cost with Medicare?",
-      answer: "With Original Medicare, you pay 20% coinsurance after the $283 Part B deductible. Ground ambulance bills typically range from $400–$1,200, so your share could be $80–$240 after the deductible. Air ambulance bills can exceed $30,000, making your 20% share potentially $6,000 or more. Medigap Plan G covers the 20% coinsurance after the deductible.",
+      answer: "For a covered ambulance trip, you pay 20% of the approved amount after the $292 annual Part B deductible. If Medicare approves $1,000 and you have already met the deductible, you pay $200. If you still owe the full deductible, you pay $292 plus 20% of $708, or $433.60 total.",
     },
     {
       question: "Does Medicare Cover Ambulance Transport to Dialysis?",
@@ -15338,7 +15338,7 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     {
       question: "Does Medigap Cover Ambulance Costs?",
-      answer: "Yes - most Medigap plans cover the 20% Part B coinsurance for ambulance services. Medigap Plan G covers the coinsurance in full after you pay the $283 Part B deductible. This is especially valuable for air ambulance transport, where 20% of a $30,000 bill could be $6,000.",
+      answer: "Yes - most Medigap plans cover the 20% Part B coinsurance for ambulance services. Medigap Plan G covers the coinsurance in full after you pay the $292 Part B deductible. This is especially valuable for air ambulance transport, where 20% of a $30,000 approved amount could be $6,000.",
     },
   ],
   quickReference: [
@@ -15352,7 +15352,7 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     {
       icon: "dollar",
-      text: "You pay <strong>20% coinsurance</strong> after the $283 Part B deductible",
+      text: "You pay <strong>20% coinsurance</strong> after the $292 Part B deductible",
     },
     {
       icon: "alert",
@@ -16381,7 +16381,7 @@ export const coverageArticles: CoverageArticleData[] = [
     title: "Does Medicare Cover Ostomy Supplies?",
     subtitle: "Yes - Medicare Part B covers ostomy supplies as durable medical equipment when medically necessary. Learn what supplies are covered, what you'll pay, and how to reduce your costs.",
     category: "Medicare Coverage",
-    dateUpdated: "April 15, 2026",
+    dateUpdated: "December 18, 2027",
     lastReviewed: "2026-05-18",
     author: {
       name: "David Haass",
@@ -16397,14 +16397,14 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     readTime: "5 min read",
     quickAnswer: {
-      text: "Yes, Medicare Part B covers ostomy supplies as durable medical equipment (DME) when they are medically necessary following a colostomy, ileostomy, or urostomy. You pay 20% coinsurance after the $283 Part B deductible. Medicare Advantage plans must cover the same supplies, though cost-sharing varies. Medigap can significantly reduce or eliminate your out-of-pocket costs.",
+      text: "Yes, Medicare Part B covers ostomy supplies as durable medical equipment (DME) when they are medically necessary following a colostomy, ileostomy, or urostomy. You pay 20% coinsurance after the $292 Part B deductible. Medicare Advantage plans must cover the same supplies, though cost-sharing varies. Medigap can significantly reduce or eliminate your out-of-pocket costs.",
       badges: [
         { plan: "Medicare Part B", status: "covered" },
         { plan: "Medicare Advantage", status: "covered" },
         { plan: "Medigap", status: "partial" }],
     },
     comparisonTable: [
-      { planType: "Medicare Part B (Outpatient DME)", coverage: "Covered", icon: "shield", notes: "Covers 80% of approved amount after $283 Part B deductible; you pay 20%" },
+      { planType: "Medicare Part B (Outpatient DME)", coverage: "Covered", icon: "shield", notes: "Covers 80% of approved amount after $292 Part B deductible; you pay 20%" },
       { planType: "Medicare Part A (Inpatient)", coverage: "Covered", icon: "shield", notes: "Covers ostomy supplies provided during a covered inpatient hospital stay" },
       { planType: "Medicare Advantage (Part C)", coverage: "Covered", icon: "heart", notes: "Must cover same DME as Original Medicare; cost-sharing varies by plan" },
       { planType: "Medicare Supplement (Medigap)", coverage: "Varies by Plan", icon: "users", notes: "Covers some or all of the 20% coinsurance left by Original Medicare" }],
@@ -16419,7 +16419,7 @@ export const coverageArticles: CoverageArticleData[] = [
         paragraphs: [
           "[Medicare Part B](/original-medicare/medicare-parts/medicare-part-b/) covers ostomy supplies as [durable medical equipment (DME)](/faqs/does-medicare-cover-durable-medical-equipment/) when they are medically necessary. To qualify, your doctor must certify that you need the supplies due to a colostomy, ileostomy, or urostomy procedure. The supplies must be obtained from a Medicare-enrolled DME supplier.",
           "Ostomy supplies are considered a recurring DME benefit, meaning Medicare will continue to cover replacement supplies on an ongoing basis as long as they remain medically necessary. Your doctor must document the medical need, and you must use a Medicare-enrolled supplier.",
-          "The standard cost-sharing for Part B DME applies: Medicare pays 80% of the approved amount, and you are responsible for the remaining 20% after meeting your annual Part B deductible of $283 (2026)."],
+          "The standard cost-sharing for Part B DME applies: Medicare pays 80% of the approved amount, and you are responsible for the remaining 20% after meeting your annual Part B deductible of $292 (2027)."],
         whatItCovers: [
           "Colostomy pouches and bags",
           "Ileostomy pouches and bags",
@@ -16433,7 +16433,7 @@ export const coverageArticles: CoverageArticleData[] = [
           "Supplies purchased from non-Medicare-enrolled suppliers",
           "Supplies not certified as medically necessary by your doctor",
           "Cosmetic or non-medical accessories"],
-        costNote: "You pay 20% coinsurance after the $283 annual Part B deductible (2026). Costs vary depending on the type and quantity of supplies needed.",
+        costNote: "In 2027, you pay 20% of the Medicare-approved amount after the $292 annual Part B deductible. If you have met it and Medicare approves $100 for a month of covered supplies, you pay $20.",
       },
       {
         planName: "Medicare Advantage (Part C)",
@@ -16466,7 +16466,7 @@ export const coverageArticles: CoverageArticleData[] = [
         statusBadge: "Covers some or all of Original Medicare's cost-sharing",
         paragraphs: [
           "[Medicare Supplement (Medigap) plans](/faqs/what-is-a-medicare-supplement-plan-and-who-needs-one) pay the out-of-pocket costs that Original Medicare leaves behind - including the 20% Part B coinsurance for DME such as ostomy supplies. Because ostomy supplies are an ongoing need, Medigap can provide significant long-term savings.",
-          "[Medigap Plan G](/medicare-supplement-plans/plan-g/) covers the Part B coinsurance in full after you meet the annual $283 Part B deductible. That means once you've paid your deductible for the year, Plan G covers the remaining 20% of your ostomy supply costs for the rest of the year. Unlike Medicare Advantage, Medigap plans have no provider networks."],
+          "[Medigap Plan G](/medicare-supplement-plans/plan-g/) covers the Part B coinsurance in full after you meet the annual $292 Part B deductible. That means once you've paid your deductible for the year, Plan G covers the remaining 20% of your ostomy supply costs for the rest of the year. Unlike Medicare Advantage, Medigap plans have no provider networks."],
         whatItCovers: [
           "Part B coinsurance (20%) - covered by most Medigap plans",
           "Part A deductible - covered by Plans D, G, and others",
@@ -16474,41 +16474,41 @@ export const coverageArticles: CoverageArticleData[] = [
         whatItDoesntCover: [
           "Supplies not covered by Original Medicare",
           "Supplies from non-Medicare-enrolled suppliers"],
-        costNote: "With Medigap Plan G, your only annual out-of-pocket cost for ostomy supplies is the $283 Part B deductible. After that, Plan G covers the 20% coinsurance for the rest of the year.",
+        costNote: "Standard Medigap Plan G pays the 20% coinsurance on covered supplies. You pay any remaining Part B deductible. The $292 deductible applies once per year across Part B services, regardless of how often you reorder.",
       }],
     costTable: {
-      title: "Estimated Ostomy Supply Costs under Medicare (2026)",
+      title: "Estimated Ostomy Supply Costs under Medicare (2027)",
       headers: ["Supply Type", "Medicare Part", "What Medicare Pays", "Your Cost (No Supplement)", "Your Cost (With Plan G)"],
       rows: [
         {
           "Supply Type": "Colostomy/ileostomy pouches",
           "Medicare Part": "Part B (DME)",
           "What Medicare Pays": "80% of approved amount",
-          "Your Cost (No Supplement)": "20% coinsurance + $283 deductible",
-          "Your Cost (With Plan G)": "$283 deductible only (first time per year)",
+          "Your Cost (No Supplement)": "20% after the $292 annual Part B deductible",
+          "Your Cost (With Plan G)": "Any remaining Part B deductible, up to $292",
         },
         {
           "Supply Type": "Urostomy pouches",
           "Medicare Part": "Part B (DME)",
           "What Medicare Pays": "80% of approved amount",
-          "Your Cost (No Supplement)": "20% coinsurance + $283 deductible",
-          "Your Cost (With Plan G)": "$283 deductible only (first time per year)",
+          "Your Cost (No Supplement)": "20% after the $292 annual Part B deductible",
+          "Your Cost (With Plan G)": "Any remaining Part B deductible, up to $292",
         },
         {
           "Supply Type": "Wafers, skin barriers, accessories",
           "Medicare Part": "Part B (DME)",
           "What Medicare Pays": "80% of approved amount",
-          "Your Cost (No Supplement)": "20% coinsurance + $283 deductible",
-          "Your Cost (With Plan G)": "$283 deductible only (first time per year)",
+          "Your Cost (No Supplement)": "20% after the $292 annual Part B deductible",
+          "Your Cost (With Plan G)": "Any remaining Part B deductible, up to $292",
         },
         {
           "Supply Type": "Irrigation systems",
           "Medicare Part": "Part B (DME)",
           "What Medicare Pays": "80% of approved amount",
-          "Your Cost (No Supplement)": "20% coinsurance + $283 deductible",
-          "Your Cost (With Plan G)": "$283 deductible only (first time per year)",
+          "Your Cost (No Supplement)": "20% after the $292 annual Part B deductible",
+          "Your Cost (With Plan G)": "Any remaining Part B deductible, up to $292",
         }],
-      footnote: "Costs based on 2026 Medicare figures. Part B deductible: $283/year. Actual costs vary by supplier and quantity of supplies needed.",
+      footnote: "Costs based on 2027 Medicare figures. Part B deductible: $292/year. Actual costs vary by supplier and quantity of supplies needed.",
     },
     exceptionsSection: {
       title: "Important Rules for Ostomy Supply Coverage",
@@ -16526,7 +16526,7 @@ export const coverageArticles: CoverageArticleData[] = [
     faqs: [
       {
         question: "Does Medicare Cover Colostomy Bags?",
-        answer: "Yes. Medicare Part B covers colostomy bags as durable medical equipment (DME) when they are medically necessary. You must obtain them from a Medicare-enrolled DME supplier, and your doctor must certify the medical need. You pay 20% coinsurance after your annual Part B deductible of $283 (2026).",
+        answer: "Yes. Medicare Part B covers colostomy bags as durable medical equipment (DME) when they are medically necessary. You must obtain them from a Medicare-enrolled DME supplier, and your doctor must certify the medical need. You pay 20% coinsurance after your annual Part B deductible of $292 (2027).",
       },
       {
         question: "Does Medicare Cover Ileostomy Supplies?",
@@ -16546,13 +16546,13 @@ export const coverageArticles: CoverageArticleData[] = [
       },
       {
         question: "Does Medigap Cover Ostomy Supply Costs?",
-        answer: "Yes. Medigap plans cover some or all of the 20% coinsurance that Medicare Part B leaves behind for DME, including ostomy supplies. Medigap Plan G is one of the most popular options - it covers the Part B coinsurance in full after you meet the $283 annual deductible. This can result in significant savings for beneficiaries who need ongoing ostomy supplies.",
+        answer: "Yes. Medigap plans cover some or all of the 20% coinsurance that Medicare Part B leaves behind for DME, including ostomy supplies. Medigap Plan G is one of the most popular options - it covers the Part B coinsurance in full after you meet the $292 annual deductible. This can result in significant savings for beneficiaries who need ongoing ostomy supplies.",
       }],
     quickReference: [
       { icon: "check", text: "<strong>Medicare Part B</strong> covers ostomy supplies as durable medical equipment (DME)" },
       { icon: "check", text: "Covers colostomy, ileostomy, and urostomy pouches, wafers, and accessories" },
       { icon: "alert", text: "Must use a <strong>Medicare-enrolled DME supplier</strong> to receive coverage" },
-      { icon: "dollar", text: "You pay <strong>20% coinsurance</strong> after the $283 annual Part B deductible (2026)" },
+      { icon: "dollar", text: "You pay <strong>20% coinsurance</strong> after the $292 annual Part B deductible (2027)" },
       { icon: "info", text: "Doctor must certify medical necessity for ongoing coverage" },
       { icon: "check", text: "<strong>Medigap Plan G</strong> can cover the 20% coinsurance after your deductible" }],
     relatedTopics: [
@@ -18644,7 +18644,7 @@ export const coverageArticles: CoverageArticleData[] = [
   title: "Does Medicare Cover Diabetic Shoes?",
   subtitle: "Medicare Part B covers therapeutic shoes and inserts for beneficiaries with diabetes who meet specific eligibility requirements. Learn what's covered, how much you'll pay, and where to buy Medicare-approved diabetic shoes.",
   category: "Medicare Coverage",
-  dateUpdated: "April 15, 2026",
+  dateUpdated: "December 18, 2027",
   lastReviewed: "2026-05-18",
   author: {
     name: "David Haass",
@@ -18660,7 +18660,7 @@ export const coverageArticles: CoverageArticleData[] = [
   },
   readTime: "5 min read",
   quickAnswer: {
-    text: "Yes, Medicare Part B covers therapeutic shoes and inserts for beneficiaries with diabetes who have a qualifying foot condition and meet other eligibility requirements. Medicare covers one pair of custom-molded shoes with inserts or one pair of extra-depth shoes per calendar year, plus additional inserts. Your doctor must document medical necessity and certify your treatment plan, and you must get your shoes from a Medicare-enrolled supplier. You pay 20% coinsurance after your Part B deductible.",
+    text: "Yes, Medicare Part B covers therapeutic shoes and inserts for beneficiaries with diabetes who have a qualifying foot condition and meet other eligibility requirements. Medicare covers one pair of custom-molded shoes with inserts or one pair of extra-depth shoes per calendar year, plus additional inserts. Your doctor must document medical necessity and certify your treatment plan, and you must get your shoes from a Medicare-enrolled supplier. You pay 20% coinsurance after the $292 annual Part B deductible in 2027.",
     badges: [
       {
         plan: "Medicare Part B",
@@ -18712,7 +18712,7 @@ export const coverageArticles: CoverageArticleData[] = [
       statusBadge: "Covers therapeutic shoes and inserts for diabetic patients",
       paragraphs: [
       "[Medicare Part B](/original-medicare/medicare-parts/medicare-part-b/) covers both the fitting and the footwear for therapeutic diabetic shoes. The Therapeutic Shoe Bill (TSB) provides Part B reimbursement for therapeutic shoes, inserts, and modifications for beneficiaries with diabetes who meet specific eligibility requirements. Coverage includes one pair of custom-molded shoes with inserts or one pair of extra-depth shoes per calendar year.",
-      "Medicare also covers inserts separately: two extra pairs of inserts per calendar year for custom-molded shoes, or three pairs of inserts per calendar year for extra-depth shoes - for a total of up to five pairs of inserts per year. Medicare can also cover modifications to your shoes in place of inserts.",
+      "For custom-molded shoes, Medicare covers the inserts that come with the shoes and two additional pairs. For extra-depth shoes, Medicare covers three pairs of inserts. You receive one of these benefits per calendar year. In some cases, Medicare covers shoe modifications in place of inserts.",
       "To qualify, your doctor must verify that the shoes are [medically necessary](/faqs/what-does-medically-necessary-mean/). You must have diabetes and meet at least one additional condition: foot deformity, nerve damage caused by diabetes, foot ulcers, amputation of part or all of the foot, poor blood circulation, or a history of pre-ulcerative calluses. The doctor who treats your diabetes must certify your need, and a podiatrist or other qualified provider must prescribe the shoes.",
     ],
       whatItCovers: [
@@ -18729,7 +18729,7 @@ export const coverageArticles: CoverageArticleData[] = [
       "More than one pair of therapeutic shoes per calendar year",
       "Shoes for patients who do not meet the eligibility requirements",
     ],
-      costNote: "You pay 20% coinsurance after the $283 annual Part B deductible (2026). Diabetic shoes typically cost $50–$200 per pair before Medicare's share.",
+      costNote: "With a supplier who accepts assignment, you pay 20% of the Medicare-approved amount after the $292 annual Part B deductible in 2027. Ask your supplier for the approved amount before ordering.",
     },
     {
       planName: "Medicare Advantage (Part C)",
@@ -18764,7 +18764,7 @@ export const coverageArticles: CoverageArticleData[] = [
       coverageType: "partial",
       statusBadge: "Covers Part B coinsurance for diabetic shoes",
       paragraphs: [
-      "[Medicare Supplement (Medigap) plans](/faqs/what-is-a-medicare-supplement-plan-and-who-needs-one) cover the out-of-pocket costs that Original Medicare leaves behind. For diabetic shoes covered under Part B, Medigap can cover the 20% coinsurance. With Medigap Plan G, your only cost for diabetic shoes is the annual $283 Part B deductible.",
+      "[Medicare Supplement (Medigap) plans](/faqs/what-is-a-medicare-supplement-plan-and-who-needs-one) cover the out-of-pocket costs that Original Medicare leaves behind. For diabetic shoes covered under Part B, Medigap can cover the 20% coinsurance. Standard Plan G pays the coinsurance. You pay any portion of the approved amount that applies to your remaining $292 annual Part B deductible.",
       "Medigap plans are a valuable asset for covering the extra costs of diabetic shoes and other diabetes-related supplies. Because Medigap covers the balance of what Medicare pays, your out-of-pocket expenses for therapeutic footwear can be minimal.",
     ],
       whatItCovers: [
@@ -18775,11 +18775,11 @@ export const coverageArticles: CoverageArticleData[] = [
       "Shoes or inserts not covered by Original Medicare",
       "Non-therapeutic footwear",
     ],
-      costNote: "With Medigap Plan G, your only cost for diabetic shoes is the $283 annual Part B deductible.",
+      costNote: "Standard Plan G pays Part B coinsurance on covered shoes and inserts. Items outside Medicare’s coverage rules may cost extra.",
     },
   ],
   costTable: {
-    title: "Diabetic Shoe Costs under Medicare (2026)",
+    title: "Diabetic Shoe Costs under Medicare (2027)",
     headers: [
     "Item",
     "Medicare Coverage",
@@ -18790,35 +18790,35 @@ export const coverageArticles: CoverageArticleData[] = [
       {
         "Item": "Custom-molded shoes with inserts (1 pair/year)",
         "Medicare Coverage": "80% after deductible",
-        "Your Cost (No Supplement)": "20% + $283 deductible",
-        "Your Cost (With Plan G)": "$283 deductible only",
+        "Your Cost (No Supplement)": "20% after the $292 annual Part B deductible",
+        "Your Cost (With Plan G)": "Any remaining Part B deductible, up to $292",
       },
       {
         "Item": "Extra-depth shoes (1 pair/year)",
         "Medicare Coverage": "80% after deductible",
-        "Your Cost (No Supplement)": "20% + $283 deductible",
-        "Your Cost (With Plan G)": "$283 deductible only",
+        "Your Cost (No Supplement)": "20% after the $292 annual Part B deductible",
+        "Your Cost (With Plan G)": "Any remaining Part B deductible, up to $292",
       },
       {
-        "Item": "Inserts (up to 5 pairs/year)",
+        "Item": "Two extra pairs of inserts for custom shoes or three pairs for extra-depth shoes",
         "Medicare Coverage": "80% after deductible",
-        "Your Cost (No Supplement)": "20% + $283 deductible",
-        "Your Cost (With Plan G)": "$283 deductible only",
+        "Your Cost (No Supplement)": "20% after the $292 annual Part B deductible",
+        "Your Cost (With Plan G)": "Any remaining Part B deductible, up to $292",
       },
       {
         "Item": "Shoe modifications (in place of inserts)",
         "Medicare Coverage": "80% after deductible",
-        "Your Cost (No Supplement)": "20% + $283 deductible",
-        "Your Cost (With Plan G)": "$283 deductible only",
+        "Your Cost (No Supplement)": "20% after the $292 annual Part B deductible",
+        "Your Cost (With Plan G)": "Any remaining Part B deductible, up to $292",
       },
       {
         "Item": "Podiatrist fitting visit",
         "Medicare Coverage": "80% after deductible",
-        "Your Cost (No Supplement)": "20% + $283 deductible",
-        "Your Cost (With Plan G)": "$283 deductible only",
+        "Your Cost (No Supplement)": "20% after the $292 annual Part B deductible",
+        "Your Cost (With Plan G)": "Any remaining Part B deductible, up to $292",
       },
     ],
-    footnote: "Costs based on 2026 Medicare figures. Diabetic shoes typically cost $50–$200 per pair retail. Part B deductible: $283/year.",
+    footnote: "In 2027 the $292 Part B deductible applies across covered services. The table assumes your supplier accepts assignment. The shoe options are alternatives.",
   },
   exceptionsSection: {
     title: "Eligibility Requirements for Diabetic Shoe Coverage",
@@ -18849,11 +18849,11 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     {
       question: "How Much do Diabetic Shoes Cost with Medicare?",
-      answer: "Diabetic shoes typically cost $50–$200 per pair retail. With Medicare Part B, you pay 20% coinsurance after your annual $283 deductible (2026). With Medigap Plan G, your only cost is the $283 annual deductible. The exact amount depends on the type of shoe and your supplier's charges.",
+      answer: "Suppose the Medicare-approved amount is $200 and your supplier accepts assignment. If you have met the $292 annual Part B deductible for 2027, you pay $40. If you still owe $100 of the deductible, you pay that $100 plus 20% of the remaining $100, for a total of $120. Standard Plan G would pay the $20 coinsurance in the second example.",
     },
     {
       question: "How Many Pairs of Diabetic Shoes Does Medicare Cover per Year?",
-      answer: "Medicare covers one pair of custom-molded shoes with inserts or one pair of extra-depth shoes per calendar year. Medicare also covers up to five pairs of inserts per year (two extra pairs for custom-molded shoes, three pairs for extra-depth shoes). Shoe modifications may be covered in place of inserts.",
+      answer: "Each calendar year, Medicare covers either one pair of extra-depth shoes with three pairs of inserts or, if a foot deformity prevents you from wearing those shoes, one pair of custom-molded shoes with inserts and two additional pairs of inserts. Modifications may be covered instead of inserts.",
     },
     {
       question: "Does Medicare Advantage Cover Diabetic Shoes?",
@@ -18875,11 +18875,11 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     {
       icon: "check",
-      text: "<strong>Up to 5 pairs of inserts</strong> per calendar year",
+      text: "<strong>Insert allowance depends on shoe type.</strong> Two extra pairs for custom-molded shoes or three pairs for extra-depth shoes.",
     },
     {
       icon: "dollar",
-      text: "You pay <strong>20% coinsurance</strong> after $283 Part B deductible (2026)",
+      text: "You pay <strong>20% coinsurance</strong> after $292 Part B deductible (2027)",
     },
     {
       icon: "info",
