@@ -9403,7 +9403,7 @@ export const coverageArticles: CoverageArticleData[] = [
     title: "Does Medicare Cover an Echocardiogram?",
     subtitle: "Yes - Medicare Part B covers echocardiograms when your doctor deems them medically necessary. Learn about coverage rules, what you'll pay, how echocardiograms differ from EKGs, and which other heart tests Medicare covers.",
     category: "Medicare Coverage",
-    dateUpdated: "April 14, 2026",
+    dateUpdated: "December 18, 2027",
     lastReviewed: "2026-05-18",
     author: {
       name: "David Haass",
@@ -9419,14 +9419,14 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     readTime: "7 min read",
     quickAnswer: {
-      text: "Yes, Medicare Part B covers echocardiograms when a doctor orders them as medically necessary. Echocardiograms are not a routine preventive service under Medicare, so your doctor must document a clinical reason for the test. Once you meet your $283 Part B deductible, you pay 20% of the Medicare-approved amount. A Medigap plan can cover that 20%, leaving you with little or no out-of-pocket cost.",
+      text: "Yes, Medicare Part B covers echocardiograms when a doctor orders them as medically necessary. Echocardiograms are not a routine preventive service under Medicare, so your doctor must document a clinical reason for the test. Once you meet your $292 Part B deductible, you pay 20% of the Medicare-approved amount. A Medigap plan can cover that 20%, leaving you with little or no out-of-pocket cost.",
       badges: [
         { plan: "Original Medicare", status: "covered" },
         { plan: "Medicare Advantage", status: "covered" },
         { plan: "Medigap", status: "partial" }],
     },
     comparisonTable: [
-      { planType: "Medicare Part B (Outpatient)", coverage: "Covered", icon: "shield", notes: "Covers 80% after $283 Part B deductible; you pay 20% coinsurance" },
+      { planType: "Medicare Part B (Outpatient)", coverage: "Covered", icon: "shield", notes: "Covers 80% after $292 Part B deductible; you pay 20% coinsurance" },
       { planType: "Medicare Part A (Inpatient)", coverage: "Covered", icon: "shield", notes: "Covered when performed during a qualifying hospital inpatient stay" },
       { planType: "Medicare Advantage (Part C)", coverage: "Covered", icon: "heart", notes: "Must cover same services as Original Medicare; cost-sharing varies by plan" },
       { planType: "Medicare Supplement (Medigap)", coverage: "Varies by Plan", icon: "users", notes: "Covers some or all of the 20% coinsurance left by Part B" }],
@@ -9440,8 +9440,8 @@ export const coverageArticles: CoverageArticleData[] = [
         statusBadge: "Covered when medically necessary",
         paragraphs: [
           "[Original Medicare](/blog/medicare-parts-a-b-c-and-d-explained-simply) covers echocardiograms when a physician orders the test because it is [medically necessary](/faqs/what-does-medically-necessary-mean) \u2014 for example, to investigate chest pain, diagnose heart disease, or monitor a known cardiac condition. Echocardiograms are not included in the annual wellness visit and are not a preventive screening benefit.",
-          "**Medicare Part B** covers outpatient echocardiograms performed at a doctor's office, outpatient hospital department, or cardiac imaging center. After you meet the annual Part B deductible ($283 in 2026), Medicare pays 80% of the Medicare-approved amount and you pay the remaining 20%. If you are a hospital inpatient and receive an echocardiogram during that stay, **Medicare Part A** applies instead.",
-          "Medicare also covers one screening **EKG (electrocardiogram)** in your lifetime \u2014 but only when ordered as part of your [Welcome to Medicare preventive visit](/faqs/medicare-preventive-services) within the first 12 months of enrollment. Any additional EKGs must be medically necessary to receive Part B coverage."],
+          "**Medicare Part B** covers outpatient echocardiograms performed at a doctor's office, outpatient hospital department, or cardiac imaging center. After you meet the annual Part B deductible ($292 in 2027), Medicare pays 80% of the Medicare-approved amount and you pay the remaining 20%. If you are a hospital inpatient and receive an echocardiogram during that stay, **Medicare Part A** applies instead.",
+          "Medicare also covers one screening **EKG (electrocardiogram)** in your lifetime \u2014 but only when ordered as part of your [Welcome to Medicare preventive visit](/faqs/medicare-preventive-services) within your first 12 months of Part B coverage. Any additional EKGs must be medically necessary to receive Part B coverage."],
         whatItCovers: [
           "Transthoracic echocardiogram (TTE) \u2014 most common type",
           "Transesophageal echocardiogram (TEE) \u2014 used when TTE images are insufficient",
@@ -9454,7 +9454,7 @@ export const coverageArticles: CoverageArticleData[] = [
           "Routine echocardiograms without a documented medical reason",
           "Echocardiograms ordered by a provider who does not accept Medicare",
           "Repeated EKGs without medical necessity documentation"],
-        costNote: "Part B: You pay 20% coinsurance after the $283 annual deductible (2026). The average cost of an EKG is approximately $205; Medicare pays 80% after your deductible.",
+        costNote: "In 2027, the annual Part B deductible is $292. If you have met it and Medicare approves $300 for a diagnostic echocardiogram, your 20% share is $60. A hospital outpatient copayment may also apply.",
       },
       {
         planName: "Medicare Advantage (Part C)",
@@ -9488,13 +9488,13 @@ export const coverageArticles: CoverageArticleData[] = [
         statusBadge: "Covers some or all of Original Medicare's cost-sharing",
         paragraphs: [
           "[Medicare Supplement (Medigap) plans](/faqs/what-is-a-medicare-supplement-plan-and-who-needs-one) pay the out-of-pocket costs that Original Medicare leaves behind. Because Medicare Part B covers echocardiograms, a Medigap plan can cover the 20% coinsurance \u2014 and in some cases the Part B deductible as well \u2014 significantly reducing what you owe.",
-          "With [Medigap Plan G](/medicare-supplement-plans/plan-g/), for example, you pay only the $283 annual Part B deductible (2026). After that, Plan G covers the 20% coinsurance for all Medicare-approved services, including echocardiograms, EKGs, and other cardiac tests. Medigap plans have no provider networks, so any cardiologist who accepts Medicare will also accept your Medigap plan."],
+          "With [Medigap Plan G](/medicare-supplement-plans/plan-g/), you pay any remaining portion of the $292 annual Part B deductible (2027). After that, Plan G covers the 20% coinsurance for all Medicare-approved services, including echocardiograms, EKGs, and other cardiac tests. Medigap plans have no provider networks, so any cardiologist who accepts Medicare will also accept your Medigap plan."],
         whatItCovers: [
           "Part B coinsurance (20%) \u2014 covered by most Medigap plans",
           "Part A deductible \u2014 covered by Plans D, G, and others",
           "Part B deductible \u2014 covered by Plan C and Plan F (for those eligible before Jan 1, 2020)",
           "Excess charges \u2014 covered by Plans F and G"],
-        costNote: "With Medigap Plan G, your only out-of-pocket cost for an echocardiogram is the $283 Part B deductible per year (2026). After that, Plan G covers the 20% coinsurance.",
+        costNote: "Standard Plan G covers Part B coinsurance for a covered echocardiogram. The $292 deductible applies once across Part B services in 2027.",
       }],
     costTable: {
       title: "Echocardiogram vs. EKG: Key Differences",
@@ -9523,12 +9523,12 @@ export const coverageArticles: CoverageArticleData[] = [
         {
           "Feature": "Medicare coverage",
           "Echocardiogram": "Part B covers unlimited tests when medically necessary",
-          "EKG (Electrocardiogram)": "One free screening at Welcome to Medicare visit; unlimited diagnostic EKGs when medically necessary",
+          "EKG (Electrocardiogram)": "One screening EKG with a referral at the Welcome to Medicare visit, plus medically necessary diagnostic EKGs",
         },
         {
-          "Feature": "Typical Medicare cost (2026)",
-          "Echocardiogram": "20% coinsurance after $283 Part B deductible",
-          "EKG (Electrocardiogram)": "20% coinsurance after $283 Part B deductible (for diagnostic EKGs)",
+          "Feature": "Typical Medicare cost (2027)",
+          "Echocardiogram": "20% coinsurance after $292 Part B deductible",
+          "EKG (Electrocardiogram)": "20% after the $292 Part B deductible for screening and diagnostic EKGs",
         }],
       footnote: "Both tests are considered non-invasive cardiac testing. Your doctor may order one or both depending on your symptoms and clinical history.",
     },
@@ -9538,7 +9538,7 @@ export const coverageArticles: CoverageArticleData[] = [
         {
           title: "One-Time Screening EKG at Your Welcome to Medicare Visit",
           text: "Medicare Part B covers one screening EKG in your lifetime \u2014 but only when it is ordered as part of your Initial Preventive Physical Examination (IPPE), also known as the 'Welcome to Medicare' visit. You must attend this visit within the first 12 months of enrolling in Part B.",
-          highlight: "If you miss the Welcome to Medicare window, you will not receive a free routine EKG. Any future EKG must be medically necessary to receive Medicare coverage.",
+          highlight: "The Welcome to Medicare visit and the EKG have different costs. Even with a referral at that visit, you generally pay 20% of the approved amount for the EKG after the Part B deductible.",
         },
         {
           title: "Unlimited Diagnostic EKGs When Medically Necessary",
@@ -9570,11 +9570,11 @@ export const coverageArticles: CoverageArticleData[] = [
       },
       {
         question: "How Much Does an Echocardiogram Cost with Medicare?",
-        answer: "After you meet your $283 Part B deductible (2026), Medicare pays 80% of the Medicare-approved amount for the echocardiogram, and you pay the remaining 20%. The actual dollar amount depends on the type of echocardiogram and where it is performed. A Medigap plan (such as Plan G) can cover that 20%, leaving you responsible only for the annual deductible.",
+        answer: "After you meet your $292 Part B deductible (2027), Medicare pays 80% of the Medicare-approved amount for the echocardiogram, and you pay the remaining 20%. The actual dollar amount depends on the type of echocardiogram and where it is performed. A Medigap plan (such as Plan G) can cover that 20%, leaving you responsible only for the annual deductible.",
       },
       {
         question: "How Much Does an EKG Cost with Medicare?",
-        answer: "The average cost of an EKG is approximately $205. After meeting your $283 Part B deductible, Medicare covers 80% of the approved amount and you pay 20%. For the one-time screening EKG at your Welcome to Medicare visit, there is no cost to you \u2014 Medicare covers it in full.",
+        answer: "The 2027 Part B deductible is $292. After you meet it, you generally pay 20% of the Medicare-approved amount for an EKG, including a screening EKG ordered at your Welcome to Medicare visit. A hospital outpatient copayment may also apply.",
       },
       {
         question: "Does Medicare Cover Heart Scans?",
@@ -9594,9 +9594,9 @@ export const coverageArticles: CoverageArticleData[] = [
       }],
     quickReference: [
       { icon: "check", text: "<strong>Original Medicare Part B</strong> covers echocardiograms when medically necessary" },
-      { icon: "check", text: "One free <strong>screening EKG</strong> at your Welcome to Medicare visit" },
+      { icon: "check", text: "One <strong>screening EKG</strong> with a referral at your Welcome to Medicare visit. Part B cost sharing applies." },
       { icon: "alert", text: "Routine echocardiograms <strong>without medical necessity</strong> are not covered" },
-      { icon: "dollar", text: "Your cost: 20% coinsurance after <strong>$283 Part B deductible</strong> (2026)" },
+      { icon: "dollar", text: "Your cost: 20% coinsurance after <strong>$292 Part B deductible</strong> (2027)" },
       { icon: "check", text: "<strong>Medigap Plan G</strong> covers the 20% coinsurance \u2014 you pay only the deductible" },
       { icon: "info", text: "Medicare Advantage must cover the same cardiac tests as Original Medicare" }],
     relatedTopics: [
@@ -11372,7 +11372,7 @@ export const coverageArticles: CoverageArticleData[] = [
   {
   slug: "does-medicare-cover-leqembi",
   seo: {
-    title: "Does Medicare Cover Leqembi? 2026 Coverage & Cost Guide",
+    title: "Does Medicare Cover Leqembi? 2027 Coverage & Cost Guide",
     description: "Medicare covers Leqembi (lecanemab) for early Alzheimer's disease under Part B with a doctor-supervised infusion. Learn what Medigap covers.",
     canonical: "https://www.medicarefaq.com/faqs/does-medicare-cover-leqembi/",
     ogImage: "/images/medicarefaq-cover.jpg",
@@ -11380,7 +11380,7 @@ export const coverageArticles: CoverageArticleData[] = [
   title: "Does Medicare Cover Leqembi?",
   subtitle: "Yes - Medicare Part B covers Leqembi (lecanemab) for early-stage Alzheimer's disease when specific eligibility criteria are met. Learn what you need to qualify, what you'll pay, and how supplemental coverage can reduce your costs.",
   category: "Medicare Coverage",
-  dateUpdated: "April 14, 2026",
+  dateUpdated: "December 18, 2027",
   lastReviewed: "2026-05-18",
   author: {
     name: "David Haass",
@@ -11417,7 +11417,7 @@ export const coverageArticles: CoverageArticleData[] = [
       planType: "Medicare Part B (Outpatient)",
       coverage: "Covered",
       icon: "shield",
-      notes: "Covers 80% of infusion cost after $283 Part B deductible; you pay 20% coinsurance",
+      notes: "Covers 80% of infusion cost after $292 Part B deductible; you pay 20% coinsurance",
     },
     {
       planType: "Medicare Part A (Inpatient)",
@@ -11449,7 +11449,7 @@ export const coverageArticles: CoverageArticleData[] = [
       paragraphs: [
       "[Medicare Part B](/blog/medicare-parts-a-b-c-and-d-explained-simply) covers Leqembi as a physician-administered drug under its outpatient drug benefit. Because Leqembi is given as an intravenous infusion in a clinical setting, it falls under Part B rather than [Part D](/original-medicare/medicare-parts/medicare-part-d/) (which covers self-administered drugs).",
       "CMS expanded coverage for Leqembi in 2023 following its traditional FDA approval, requiring that treatment occur through a provider participating in a qualifying registry. Patients must have a confirmed diagnosis of mild cognitive impairment or mild dementia due to Alzheimer's disease, along with confirmed amyloid pathology (typically via PET scan or cerebrospinal fluid test).",
-      "Leqembi is administered as an IV infusion every two weeks. The drug's list price is approximately $26,500 per year, making the 20% Part B coinsurance a significant expense without supplemental coverage.",
+      "For Leqembi infusions, your share depends on the Medicare-approved amount. Ask the infusion center for separate estimates for the drug, administration and any imaging you need.",
     ],
       whatItCovers: [
       "Leqembi (lecanemab) infusions every two weeks",
@@ -11464,7 +11464,7 @@ export const coverageArticles: CoverageArticleData[] = [
       "Treatment outside of a qualifying registry or clinical study (prior to full CMS approval)",
       "Self-administered Alzheimer's medications (covered under Part D instead)",
     ],
-      costNote: "Leqembi costs approximately $26,500/year. With Part B, you pay 20% coinsurance (~$5,300/year) after the $283 annual deductible. Medigap Plan G would cover the 20%, leaving only the $283 deductible.",
+      costNote: "In 2027, the annual Part B deductible is $292. Once you meet it, your coinsurance for a covered Leqembi infusion is generally 20% of the Medicare-approved amount.",
     },
     {
       planName: "Medicare Advantage (Part C)",
@@ -11501,7 +11501,7 @@ export const coverageArticles: CoverageArticleData[] = [
       statusBadge: "Covers some or all of Original Medicare's cost-sharing",
       paragraphs: [
       "[Medigap plans](/faqs/what-is-a-medicare-supplement-plan-and-who-needs-one) can dramatically reduce the out-of-pocket cost of Leqembi treatment. Because Leqembi is covered by Part B, Medigap plans that cover Part B coinsurance will pay the 20% that Original Medicare leaves behind.",
-      "[Medigap Plan G](/medicare-supplement-plans/plan-g/) is the most comprehensive plan available to new Medicare enrollees. After you pay the $283 annual Part B deductible, Plan G covers 100% of the Part B coinsurance - meaning your annual Leqembi cost could be as low as $283 instead of over $5,000.",
+      "[Medigap Plan G](/medicare-supplement-plans/plan-g/) covers the 20% Part B coinsurance for Medicare-covered infusions. You pay any remaining portion of the $292 annual Part B deductible.",
     ],
       whatItCovers: [
       "Part B coinsurance (20%) - covered by most Medigap plans",
@@ -11512,44 +11512,44 @@ export const coverageArticles: CoverageArticleData[] = [
       "Services not covered by Original Medicare",
       "Part D prescription drugs (Medigap does not cover Part D)",
     ],
-      costNote: "With Medigap Plan G, your annual out-of-pocket cost for Leqembi infusions is just the $283 Part B deductible. Without a supplement, you could owe over $5,000 per year in coinsurance.",
+      costNote: "If you met the 2027 deductible through other Part B services, you do not pay it again when you start Leqembi treatment.",
     },
   ],
   costTable: {
-    title: "Estimated Leqembi Costs under Medicare (2026)",
+    title: "Leqembi Infusion and Monitoring Cost Examples for 2027",
     headers: [
     "Cost Item",
-    "Annual Amount",
+    "Example Approved Amount",
     "Your Cost (No Supplement)",
     "Your Cost (With Plan G)",
   ],
     rows: [
       {
-        "Cost Item": "Leqembi drug cost (list price)",
-        "Annual Amount": "~$26,500/year",
-        "Your Cost (No Supplement)": "20% coinsurance = ~$5,300/year",
-        "Your Cost (With Plan G)": "$283 deductible only",
+        "Cost Item": "Leqembi infusion drug charge",
+        "Example Approved Amount": "$1,000",
+        "Your Cost (No Supplement)": "$200 after deductible",
+        "Your Cost (With Plan G)": "$0 after deductible",
       },
       {
         "Cost Item": "Amyloid PET scan (initial diagnosis)",
-        "Annual Amount": "~$3,000–$5,000",
+        "Example Approved Amount": "Varies by facility",
         "Your Cost (No Supplement)": "20% coinsurance after deductible",
         "Your Cost (With Plan G)": "$0 after deductible",
       },
       {
         "Cost Item": "MRI monitoring scans (required during treatment)",
-        "Annual Amount": "~$500–$1,500/year",
+        "Example Approved Amount": "Varies by facility",
         "Your Cost (No Supplement)": "20% coinsurance after deductible",
         "Your Cost (With Plan G)": "$0 after deductible",
       },
       {
         "Cost Item": "Infusion administration fees",
-        "Annual Amount": "Varies by facility",
+        "Example Approved Amount": "Varies by facility",
         "Your Cost (No Supplement)": "20% coinsurance after deductible",
         "Your Cost (With Plan G)": "$0 after deductible",
       },
     ],
-    footnote: "Costs based on 2026 Medicare figures. Leqembi list price is approximately $26,500/year as of 2026. Part B deductible: $283/year. Actual costs vary by provider and location.",
+    footnote: "The $1,000 amount is hypothetical. The examples assume Original Medicare, a provider who accepts assignment and a fully met $292 Part B deductible. Hospital outpatient charges may apply.",
   },
   exceptionsSection: {
     title: "Eligibility Requirements for Medicare Coverage of Leqembi",
@@ -11568,11 +11568,11 @@ export const coverageArticles: CoverageArticleData[] = [
   faqs: [
     {
       question: "Does Medicare Cover Leqembi?",
-      answer: "Yes. Medicare Part B covers Leqembi for beneficiaries with early-stage Alzheimer's disease who meet CMS eligibility criteria, including confirmed amyloid pathology and treatment through a qualifying registry. You pay 20% coinsurance after the $283 Part B deductible.",
+      answer: "Yes. Medicare Part B covers Leqembi for beneficiaries with early-stage Alzheimer's disease who meet CMS eligibility criteria, including confirmed amyloid pathology and treatment through a qualifying registry. You pay 20% coinsurance after the $292 Part B deductible.",
     },
     {
       question: "How Much Does Leqembi Cost with Medicare?",
-      answer: "Leqembi's list price is approximately $26,500 per year. With Medicare Part B, you pay 20% coinsurance, which is about $5,300 per year, plus the $283 annual Part B deductible. With a Medigap Plan G, your cost drops to just the $283 deductible per year.",
+      answer: "Suppose Medicare approves $1,000 for the drug and you have no supplemental coverage. If you already met the $292 Part B deductible in 2027, you pay $200. If you still owe the full deductible, you pay $292 plus 20% of the remaining $708, or $433.60. Infusion administration and scans may cost extra.",
     },
     {
       question: "Does Medicare Cover the Amyloid PET Scan Needed to Qualify for Leqembi?",
@@ -11588,7 +11588,7 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     {
       question: "What is the Difference between Leqembi and Kisunla?",
-      answer: "Both Leqembi (lecanemab) and Kisunla (donanemab) are FDA-approved amyloid-targeting therapies for early Alzheimer's disease. As of 2026, Medicare covers Leqembi under Part B. Coverage for Kisunla may vary - check with your Medicare plan for the latest coverage status.",
+      answer: "Both Leqembi (lecanemab) and Kisunla (donanemab) are FDA-approved amyloid-targeting therapies for early Alzheimer's disease. Ask your clinician which treatment you qualify for and confirm Medicare coverage requirements before scheduling an infusion.",
     },
   ],
   quickReference: [
@@ -11606,11 +11606,11 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     {
       icon: "dollar",
-      text: "Drug costs ~$26,500/year; your 20% coinsurance = <strong>~$5,300/year</strong> without a supplement",
+      text: "After the deductible, your share is generally <strong>20% of the Medicare-approved amount</strong> for covered infusions.",
     },
     {
       icon: "dollar",
-      text: "With <strong>Medigap Plan G</strong>, your cost drops to just the $283 Part B deductible",
+      text: "Standard <strong>Medigap Plan G</strong> pays that coinsurance. You pay any remaining Part B deductible.",
     },
     {
       icon: "info",
@@ -15422,7 +15422,7 @@ export const coverageArticles: CoverageArticleData[] = [
     title: "Does Medicare Cover Robotic Surgery?",
     subtitle: "Yes - Medicare covers robotic-assisted surgery when it is medically necessary. The technology used does not change your coverage; what matters is whether the procedure itself is covered.",
     category: "Medicare Coverage",
-    dateUpdated: "April 14, 2026",
+    dateUpdated: "December 18, 2027",
     lastReviewed: "2026-05-18",
     author: {
       name: "David Haass",
@@ -15438,15 +15438,15 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     readTime: "5 min read",
     quickAnswer: {
-      text: "Yes - Medicare covers robotic-assisted surgery when the underlying procedure is medically necessary. Medicare does not distinguish between traditional open surgery, laparoscopic surgery, and robotic surgery. If the procedure is covered, the robotic technique is covered too. You pay the same cost-sharing as any other covered surgery: 20% coinsurance under Part B for outpatient procedures, or the Part A deductible for inpatient hospital stays.",
+      text: "Yes - Medicare covers robotic-assisted surgery when the underlying procedure is medically necessary. Medicare does not distinguish between traditional open surgery, laparoscopic surgery, and robotic surgery. If the procedure is covered, the robotic technique is covered too. Part B generally covers surgeon fees in either setting. Part A covers inpatient hospital charges, while Part B covers outpatient facility services.",
       badges: [
         { plan: "Medicare Part B", status: "covered" },
         { plan: "Medicare Part A", status: "covered" },
         { plan: "Medigap", status: "partial" }],
     },
     comparisonTable: [
-      { planType: "Medicare Part B (Outpatient)", coverage: "Covered", icon: "shield", notes: "80% of approved amount after $283 deductible; you pay 20% coinsurance" },
-      { planType: "Medicare Part A (Inpatient)", coverage: "Covered", icon: "shield", notes: "Covers 100% after $1,736 per-benefit-period deductible for days 1–60" },
+      { planType: "Medicare Part B (Outpatient)", coverage: "Covered", icon: "shield", notes: "80% of approved amount after $292 deductible; you pay 20% coinsurance" },
+      { planType: "Medicare Part A (Inpatient)", coverage: "Covered", icon: "shield", notes: "No inpatient hospital coinsurance for days 1–60 after the $1,776 deductible per benefit period" },
       { planType: "Medicare Advantage (Part C)", coverage: "Covered", icon: "heart", notes: "Must cover same services as Original Medicare; cost-sharing varies by plan" },
       { planType: "Medicare Supplement (Medigap)", coverage: "Varies by Plan", icon: "users", notes: "Covers some or all of the 20% coinsurance left by Original Medicare" }],
     planBreakdowns: [
@@ -15473,7 +15473,7 @@ export const coverageArticles: CoverageArticleData[] = [
           "Elective procedures without documented medical necessity",
           "Cosmetic surgery using robotic techniques",
           "Procedures performed by non-Medicare-participating providers"],
-        costNote: "Part B (outpatient): 20% coinsurance after $283 deductible. Part A (inpatient): $0 after $1,736 per-benefit-period deductible for days 1–60.",
+        costNote: "In 2027, the Part A hospital deductible is $1,776 per benefit period. You pay no hospital coinsurance for days 1–60. Surgeon fees generally fall under Part B, with 20% coinsurance after the $292 annual deductible.",
       },
       {
         planName: "Medicare Advantage (Part C)",
@@ -15510,12 +15510,12 @@ export const coverageArticles: CoverageArticleData[] = [
           "[Medigap Plan G](/medicare-supplement-plans/plan-g/) covers the Part B coinsurance in full after you meet the annual Part B deductible. For inpatient robotic surgery, Plan G also covers the Part A deductible. Unlike Medicare Advantage, Medigap has no provider networks - any surgeon who accepts Medicare will also accept your Medigap plan."],
         whatItCovers: [
           "Part B coinsurance (20%) - covered by most Medigap plans",
-          "Part A deductible ($1,736) - covered by Plans D, G, and others",
+          "Part A deductible ($1,776) - covered by Plans D, G, and others",
           "Excess charges - covered by Plans F and G"],
         whatItDoesntCover: [
           "Services not covered by Original Medicare",
           "Elective or cosmetic procedures"],
-        costNote: "With Medigap Plan G, your only out-of-pocket cost for outpatient robotic surgery is the $283 Part B deductible. For inpatient procedures, Plan G covers the $1,736 Part A deductible as well.",
+        costNote: "Standard Plan G covers the $1,776 Part A hospital deductible and Part B coinsurance for covered surgery. You pay any remaining portion of the $292 annual Part B deductible.",
       }],
     exceptionsSection: {
       title: "When Robotic Surgery May not be Covered",
@@ -15536,7 +15536,7 @@ export const coverageArticles: CoverageArticleData[] = [
       },
       {
         question: "Does Medicare Cover Robotic Knee Replacement?",
-        answer: "Yes - Medicare covers robotic-assisted knee replacement surgery when it is medically necessary. The robotic technique does not change your coverage or cost-sharing. You pay the same 20% coinsurance (Part B) or Part A deductible as with traditional knee replacement surgery.",
+        answer: "Yes - Medicare covers robotic-assisted knee replacement surgery when it is medically necessary. The robotic technique does not change your coverage or cost-sharing. Part B cost sharing generally applies to surgeon fees even when Part A covers the hospital stay.",
       },
       {
         question: "Does Medicare Cover Robotic Prostate Surgery?",
@@ -15544,7 +15544,7 @@ export const coverageArticles: CoverageArticleData[] = [
       },
       {
         question: "How Much Does Robotic Surgery Cost with Medicare?",
-        answer: "With Original Medicare, you pay 20% coinsurance after the $283 Part B deductible for outpatient robotic surgery. For inpatient procedures, you pay the $1,736 Part A deductible. Medigap Plan G covers the 20% coinsurance after the deductible, significantly reducing your out-of-pocket cost.",
+        answer: "For an inpatient stay in 2027, the Part A hospital deductible is $1,776 per benefit period. In either setting, you generally pay 20% of the Medicare-approved surgeon fee after the $292 annual Part B deductible. Outpatient facilities may charge a separate copayment. Ask for an estimate that includes anesthesia and facility fees.",
       },
       {
         question: "Does Medicare Advantage Cover Robotic Surgery?",
@@ -15553,8 +15553,8 @@ export const coverageArticles: CoverageArticleData[] = [
     quickReference: [
       { icon: "check", text: "<strong>Robotic surgery</strong> is covered the same as traditional surgery under Medicare" },
       { icon: "check", text: "Medicare covers <strong>da Vinci, robotic knee, and robotic prostate surgery</strong>" },
-      { icon: "dollar", text: "Outpatient: <strong>20% coinsurance</strong> after $283 Part B deductible" },
-      { icon: "dollar", text: "Inpatient: <strong>$1,736 deductible</strong> per benefit period (Part A)" },
+      { icon: "dollar", text: "Outpatient: <strong>20% coinsurance</strong> after $292 Part B deductible" },
+      { icon: "dollar", text: "Inpatient: <strong>$1,776 deductible</strong> per benefit period (Part A)" },
       { icon: "info", text: "The <strong>surgical technique</strong> does not change Medicare coverage" },
       { icon: "check", text: "<strong>Medigap Plan G</strong> covers the 20% coinsurance after the deductible" }],
     relatedTopics: [
@@ -15754,7 +15754,7 @@ export const coverageArticles: CoverageArticleData[] = [
     title: "Does Medicare Cover Urinary Catheters?",
     subtitle: "Yes - Medicare Part B covers urinary catheters as durable medical equipment (DME) when medically necessary. Learn how many Medicare covers per month, what you pay, and how to get them.",
     category: "Medicare Coverage",
-    dateUpdated: "April 14, 2026",
+    dateUpdated: "December 18, 2027",
     lastReviewed: "2026-05-18",
     author: {
       name: "David Haass",
@@ -15770,14 +15770,14 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     readTime: "5 min read",
     quickAnswer: {
-      text: "Yes - Medicare Part B covers urinary catheters as durable medical equipment (DME) when your doctor certifies they are medically necessary. Medicare covers up to 200 intermittent catheters per month (or 4 per day). You pay 20% coinsurance after the Part B deductible, and the supplier must be a Medicare-enrolled DME supplier. Foley (indwelling) catheters are also covered when medically necessary.",
+      text: "Yes - Medicare Part B covers urinary catheters as durable medical equipment (DME) when your doctor certifies they are medically necessary. Medicare generally covers up to 200 intermittent catheters per month based on documented need. You pay 20% coinsurance after the Part B deductible, and the supplier must be a Medicare-enrolled DME supplier. Foley (indwelling) catheters are also covered when medically necessary.",
       badges: [
         { plan: "Medicare Part B", status: "covered" },
         { plan: "Medicare Advantage", status: "covered" },
         { plan: "Medigap", status: "partial" }],
     },
     comparisonTable: [
-      { planType: "Medicare Part B (DME)", coverage: "Covered", icon: "shield", notes: "80% of approved amount after $283 deductible; up to 200 intermittent catheters/month" },
+      { planType: "Medicare Part B (DME)", coverage: "Covered", icon: "shield", notes: "80% of approved amount after $292 deductible; up to 200 intermittent catheters/month" },
       { planType: "Medicare Part A (Inpatient)", coverage: "Covered", icon: "shield", notes: "Catheters used during a hospital stay are covered under Part A" },
       { planType: "Medicare Advantage (Part C)", coverage: "Covered", icon: "heart", notes: "Must cover same DME as Original Medicare; cost-sharing varies by plan" },
       { planType: "Medicare Supplement (Medigap)", coverage: "Varies by Plan", icon: "users", notes: "Covers some or all of the 20% coinsurance left by Original Medicare" }],
@@ -15791,7 +15791,7 @@ export const coverageArticles: CoverageArticleData[] = [
         statusBadge: "Covered as durable medical equipment",
         paragraphs: [
           "[Medicare Part B](/blog/medicare-parts-a-b-c-and-d-explained-simply) covers urinary catheters as durable medical equipment (DME) when your doctor certifies they are medically necessary. Common reasons include urinary retention, neurogenic bladder, spinal cord injury, and post-surgical recovery.",
-          "For intermittent catheters (used and discarded after each use), Medicare covers up to 200 per month - approximately 4 per day. For closed system catheters (which include a collection bag and are used by people at high risk of urinary tract infections), Medicare may cover up to 200 per month as well.",
+          "Medicare generally covers up to 200 intermittent catheters per month when medically necessary. Sterile closed-system kits have additional eligibility rules. Your prescription and medical records determine the quantity you need.",
           "Foley catheters (indwelling catheters that remain in place) are also covered when medically necessary. You must obtain catheters from a Medicare-enrolled DME supplier to receive Medicare's pricing."],
         whatItCovers: [
           "Intermittent urinary catheters (up to 200 per month)",
@@ -15803,7 +15803,7 @@ export const coverageArticles: CoverageArticleData[] = [
           "Catheters purchased from non-Medicare-enrolled suppliers",
           "Catheters in excess of Medicare's monthly allowance without medical justification",
           "Catheters for conditions not certified as medically necessary"],
-        costNote: "Part B: You pay 20% coinsurance after the $283 annual deductible (2026). Medicare sets a fee schedule for DME, so costs are standardized across enrolled suppliers.",
+        costNote: "In 2027, after you meet the $292 annual Part B deductible, you generally pay 20% of the approved amount. For example, if a supplier accepts assignment and Medicare approves $150 for covered supplies, your share after the deductible is $30.",
       },
       {
         planName: "Medicare Advantage (Part C)",
@@ -15843,34 +15843,34 @@ export const coverageArticles: CoverageArticleData[] = [
         whatItDoesntCover: [
           "Supplies not covered by Original Medicare",
           "Non-Medicare-enrolled suppliers"],
-        costNote: "With Medigap Plan G, your only out-of-pocket cost for catheters is the $283 Part B deductible (2026). After that, Plan G covers the 20% coinsurance for all covered catheter supplies.",
+        costNote: "Standard Plan G pays the Part B coinsurance for covered catheters. You pay any remaining Part B deductible, up to $292 in 2027. The deductible does not restart each month.",
       }],
     costTable: {
-      title: "Medicare Catheter Coverage Allowances (2026)",
+      title: "Medicare Catheter Coverage Allowances (2027)",
       headers: ["Catheter Type", "Monthly Allowance", "Medicare Pays", "Your Cost (No Supplement)", "Your Cost (With Plan G)"],
       rows: [
         {
           "Catheter Type": "Intermittent catheter",
           "Monthly Allowance": "Up to 200/month",
           "Medicare Pays": "80% of approved amount",
-          "Your Cost (No Supplement)": "20% + $283 deductible",
-          "Your Cost (With Plan G)": "$283 deductible only",
+          "Your Cost (No Supplement)": "20% after the $292 annual Part B deductible",
+          "Your Cost (With Plan G)": "Any remaining Part B deductible, up to $292",
         },
         {
           "Catheter Type": "Closed system catheter",
           "Monthly Allowance": "Up to 200/month",
           "Medicare Pays": "80% of approved amount",
-          "Your Cost (No Supplement)": "20% + $283 deductible",
-          "Your Cost (With Plan G)": "$283 deductible only",
+          "Your Cost (No Supplement)": "20% after the $292 annual Part B deductible",
+          "Your Cost (With Plan G)": "Any remaining Part B deductible, up to $292",
         },
         {
           "Catheter Type": "Foley (indwelling) catheter",
-          "Monthly Allowance": "As medically necessary",
+          "Monthly Allowance": "One per month for routine maintenance",
           "Medicare Pays": "80% of approved amount",
-          "Your Cost (No Supplement)": "20% + $283 deductible",
-          "Your Cost (With Plan G)": "$283 deductible only",
+          "Your Cost (No Supplement)": "20% after the $292 annual Part B deductible",
+          "Your Cost (With Plan G)": "Any remaining Part B deductible, up to $292",
         }],
-      footnote: "Costs based on 2026 Medicare figures. Part B deductible: $283/year. Actual costs vary by supplier and catheter type.",
+      footnote: "The annual Part B deductible is $292 in 2027. Quantities depend on medical necessity. Additional indwelling catheter changes require documentation.",
     },
     exceptionsSection: {
       title: "Requirements for Medicare Catheter Coverage",
@@ -15887,7 +15887,7 @@ export const coverageArticles: CoverageArticleData[] = [
     faqs: [
       {
         question: "How Many Catheters Does Medicare Cover per Month?",
-        answer: "Medicare Part B covers up to 200 intermittent catheters per month (approximately 4 per day). For closed system catheters, Medicare also covers up to 200 per month. Foley (indwelling) catheters are covered as medically necessary.",
+        answer: "Medicare generally covers up to 200 medically necessary intermittent catheters a month. Sterile kits require additional documentation. For routine Foley catheter maintenance, Medicare covers one catheter per month. Additional changes require a documented medical reason.",
       },
       {
         question: "Does Medicare Cover Catheter Supplies?",
@@ -15908,7 +15908,7 @@ export const coverageArticles: CoverageArticleData[] = [
     quickReference: [
       { icon: "check", text: "<strong>Urinary catheters</strong> are covered by Medicare Part B as DME" },
       { icon: "check", text: "Up to <strong>200 intermittent catheters</strong> per month are covered" },
-      { icon: "dollar", text: "You pay <strong>20% coinsurance</strong> after the $283 Part B deductible" },
+      { icon: "dollar", text: "You pay <strong>20% coinsurance</strong> after the $292 Part B deductible" },
       { icon: "info", text: "Must use a <strong>Medicare-enrolled DME supplier</strong>" },
       { icon: "info", text: "Doctor must certify <strong>medical necessity</strong> in writing" },
       { icon: "check", text: "<strong>Medigap Plan G</strong> covers the 20% coinsurance after the deductible" }],
@@ -18317,7 +18317,7 @@ export const coverageArticles: CoverageArticleData[] = [
   {
   slug: "medicare-coverage-for-dermatology",
   seo: {
-    title: "Does Medicare Cover Dermatology? 2026 Coverage & Costs",
+    title: "Does Medicare Cover Dermatology? 2027 Coverage & Costs",
     description: "Medicare covers medically necessary dermatology services including skin cancer screenings, mole removal, and biopsies. Learn what's covered, what isn't, and what you'll pay.",
     canonical: "https://www.medicarefaq.com/faqs/medicare-coverage-for-dermatology/",
     ogImage: "/images/medicarefaq-cover.jpg",
@@ -18325,7 +18325,7 @@ export const coverageArticles: CoverageArticleData[] = [
   title: "Does Medicare Cover Dermatology Services?",
   subtitle: "Medicare covers medically necessary dermatology services including skin cancer screenings, mole removal, biopsies, and treatment of skin conditions. Cosmetic procedures and routine skin exams are not covered. Learn what's covered and what you'll pay.",
   category: "Medicare Coverage",
-  dateUpdated: "April 15, 2026",
+  dateUpdated: "December 18, 2027",
   lastReviewed: "2026-05-18",
   author: {
     name: "David Haass",
@@ -18427,7 +18427,7 @@ export const coverageArticles: CoverageArticleData[] = [
       "Hair loss treatment (unless related to a covered medical condition)",
       "Cosmetic scar treatment",
     ],
-      costNote: "You pay 20% coinsurance after the $283 annual Part B deductible (2026). Preventive services (if applicable) are covered at $0.",
+      costNote: "For a medically necessary visit in 2027, you generally pay 20% of the Medicare-approved amount after the $292 annual Part B deductible. If you have met it and Medicare approves $150 for the visit, your share is $30. A biopsy or lab test may be billed separately.",
     },
     {
       planName: "Medicare Advantage (Part C)",
@@ -18462,7 +18462,7 @@ export const coverageArticles: CoverageArticleData[] = [
       coverageType: "partial",
       statusBadge: "Covers Part B coinsurance for covered dermatology services",
       paragraphs: [
-      "[Medicare Supplement (Medigap) plans](/faqs/what-is-a-medicare-supplement-plan-and-who-needs-one) cover the 20% Part B coinsurance for medically necessary dermatology services. With Medigap Plan G, your only cost for covered dermatology services is the annual $283 Part B deductible. After that, Plan G covers the 20% coinsurance for the rest of the year.",
+      "[Medicare Supplement (Medigap) plans](/faqs/what-is-a-medicare-supplement-plan-and-who-needs-one) cover the 20% Part B coinsurance for medically necessary dermatology services. Standard Plan G pays the coinsurance on covered services. You remain responsible for any unpaid portion of the $292 annual Part B deductible.",
       "Medigap cannot cover cosmetic dermatology procedures or other services that Original Medicare excludes.",
     ],
       whatItCovers: [
@@ -18473,11 +18473,11 @@ export const coverageArticles: CoverageArticleData[] = [
       "Cosmetic dermatology procedures (not covered by Original Medicare)",
       "Routine skin exams without a clinical reason",
     ],
-      costNote: "With Medigap Plan G, your only annual cost for covered dermatology services is the $283 Part B deductible.",
+      costNote: "Standard Plan G covers the Part B coinsurance for covered visits. If Medicare excludes a cosmetic procedure, you generally pay its full cost.",
     },
   ],
   costTable: {
-    title: "Dermatology Service Costs under Medicare (2026)",
+    title: "Dermatology Service Costs under Medicare (2027)",
     headers: [
     "Service",
     "Medicare Coverage",
@@ -18488,35 +18488,35 @@ export const coverageArticles: CoverageArticleData[] = [
       {
         "Service": "Dermatologist visit (medically necessary)",
         "Medicare Coverage": "80% after deductible",
-        "Your Cost (No Supplement)": "20% + $283 deductible",
-        "Your Cost (With Plan G)": "$283 deductible only",
+        "Your Cost (No Supplement)": "20% after the $292 annual Part B deductible",
+        "Your Cost (With Plan G)": "Any remaining Part B deductible, up to $292",
       },
       {
         "Service": "Skin biopsy",
         "Medicare Coverage": "80% after deductible",
-        "Your Cost (No Supplement)": "20% + $283 deductible",
-        "Your Cost (With Plan G)": "$283 deductible only",
+        "Your Cost (No Supplement)": "20% after the $292 annual Part B deductible",
+        "Your Cost (With Plan G)": "Any remaining Part B deductible, up to $292",
       },
       {
         "Service": "Mole removal (cancerous)",
         "Medicare Coverage": "80% after deductible",
-        "Your Cost (No Supplement)": "20% + $283 deductible",
-        "Your Cost (With Plan G)": "$283 deductible only",
+        "Your Cost (No Supplement)": "20% after the $292 annual Part B deductible",
+        "Your Cost (With Plan G)": "Any remaining Part B deductible, up to $292",
       },
       {
         "Service": "Skin cancer treatment",
         "Medicare Coverage": "80% after deductible",
-        "Your Cost (No Supplement)": "20% + $283 deductible",
-        "Your Cost (With Plan G)": "$283 deductible only",
+        "Your Cost (No Supplement)": "20% after the $292 annual Part B deductible",
+        "Your Cost (With Plan G)": "Any remaining Part B deductible, up to $292",
       },
       {
         "Service": "Cosmetic Botox or wrinkle treatment",
         "Medicare Coverage": "Not covered",
-        "Your Cost (No Supplement)": "Full cost ($200–$600+)",
+        "Your Cost (No Supplement)": "Full provider charge",
         "Your Cost (With Plan G)": "Full cost (not covered)",
       },
     ],
-    footnote: "Costs based on 2026 Medicare figures. Part B deductible: $283/year. Actual costs vary by provider and location.",
+    footnote: "Costs based on 2027 Medicare figures. Part B deductible: $292/year. Actual costs vary by provider and location.",
   },
   exceptionsSection: {
     title: "When Cosmetic Procedures May be Covered",
@@ -18535,7 +18535,7 @@ export const coverageArticles: CoverageArticleData[] = [
   faqs: [
     {
       question: "Does Medicare Cover Dermatologist Visits?",
-      answer: "Yes. Medicare Part B covers visits to a dermatologist when they are medically necessary for the diagnosis or treatment of a skin condition. You pay 20% coinsurance after your annual $283 Part B deductible (2026). The dermatologist must accept Medicare assignment.",
+      answer: "Yes. Medicare Part B covers visits to a dermatologist when they are medically necessary for the diagnosis or treatment of a skin condition. You pay 20% coinsurance after your annual $292 Part B deductible (2027). Ask whether the dermatologist accepts Medicare assignment to avoid possible excess charges.",
     },
     {
       question: "Does Medicare Cover Skin Cancer Screenings?",
