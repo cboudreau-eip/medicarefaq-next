@@ -2758,16 +2758,16 @@ export const coverageArticles: CoverageArticleData[] = [
   {
   slug: "does-medicare-cover-chiropractic-care",
   seo: {
-    title: "Does Medicare Cover Chiropractic Care? (2026 Rules, Costs, and Limits)",
-    description: "Medicare Part B covers chiropractic spinal manipulation to correct a subluxation with no visit cap. Learn the 2026 costs, what is excluded, and how Medicare Advantage may expand your benefits.",
+    title: "Does Medicare Cover Chiropractic Care? (2027 Rules, Costs, and Limits)",
+    description: "Medicare Part B covers chiropractic spinal manipulation to correct a subluxation with no visit cap. Learn the 2027 costs, what is excluded, and how Medicare Advantage may expand your benefits.",
     canonical: "https://www.medicarefaq.com/faqs/does-medicare-cover-chiropractic-care/",
     ogImage: "/images/medicarefaq-cover.jpg",
     focusKeyword: "does medicare cover chiropractic care",
   },
   title: "Does Medicare Cover Chiropractic Care?",
-  subtitle: "Medicare Part B covers manual manipulation of the spine by a chiropractor to correct a vertebral subluxation, but nothing else. X-rays, massage, electrical stimulation, and maintenance care are all excluded. Here is what you need to know about eligibility, costs, visit limits, and how Medicare Advantage plans may offer expanded chiropractic benefits in 2026.",
+  subtitle: "Medicare Part B covers manual manipulation of the spine by a chiropractor to correct a vertebral subluxation, but nothing else. X-rays, massage, electrical stimulation, and maintenance care are all excluded. Here is what you need to know about eligibility, costs, visit limits, and how Medicare Advantage plans may offer expanded chiropractic benefits in 2027.",
   category: "Medicare Coverage",
-  dateUpdated: "July 7, 2026",
+  dateUpdated: "December 18, 2027",
   lastReviewed: "2026-07-07",
   author: {
     name: "David Haass",
@@ -2783,7 +2783,7 @@ export const coverageArticles: CoverageArticleData[] = [
   },
   readTime: "9 min read",
   quickAnswer: {
-    text: "Yes, but only for one specific service. Medicare Part B covers manual manipulation of the spine by a chiropractor to correct a vertebral subluxation (when one or more spinal joints are not moving properly). There is no annual cap on the number of covered visits as long as treatment remains medically necessary. After meeting the $283 Part B deductible, you pay 20% coinsurance. Medicare does not cover any other chiropractic service, including X-rays, massage, electrical stimulation, or maintenance care. Some Medicare Advantage plans offer expanded chiropractic benefits as a supplemental benefit.",
+    text: "Yes, but only for one specific service. Medicare Part B covers manual manipulation of the spine by a chiropractor to correct a vertebral subluxation (when one or more spinal joints are not moving properly). There is no annual cap on the number of covered visits as long as treatment remains medically necessary. After meeting the $292 Part B deductible, you pay 20% coinsurance. Medicare does not cover any other chiropractic service, including X-rays, massage, electrical stimulation, or maintenance care. Some Medicare Advantage plans offer expanded chiropractic benefits as a supplemental benefit.",
     badges: [
       {
         plan: "Part B (Subluxation Only)",
@@ -2804,7 +2804,7 @@ export const coverageArticles: CoverageArticleData[] = [
       planType: "Original Medicare (Part B)",
       coverage: "Covered for subluxation correction only",
       icon: "check-circle",
-      notes: "Manual spinal manipulation only; no visit cap; 20% coinsurance after $283 deductible",
+      notes: "Manual spinal manipulation only; no visit cap; 20% coinsurance after $292 deductible",
     },
     {
       planType: "Medicare Advantage",
@@ -2835,7 +2835,7 @@ export const coverageArticles: CoverageArticleData[] = [
       paragraphs: [
       "Medicare Part B covers manual manipulation of the spine performed by a chiropractor to correct a vertebral subluxation. A subluxation is defined as a condition in which one or more spinal joints are not moving properly, though contact between the joint surfaces remains intact. The treatment must be medically necessary and actively corrective, not maintenance or preventive in nature.",
       "There is no annual cap on the number of chiropractic visits Medicare will cover, as long as each visit is for active treatment of a documented subluxation. Your chiropractor must use the AT modifier on claims to indicate active/corrective treatment. Once the subluxation is corrected or you reach maximum therapeutic benefit, Medicare coverage ends for that episode of care.",
-      "After meeting the 2026 [Part B deductible](/faqs/deductible-copay-coinsurance-premium) of $283, Medicare pays 80% of the Medicare-approved amount and you pay 20% coinsurance. The Medicare-approved amount for a chiropractic spinal manipulation typically ranges from $30 to $50 per visit depending on your geographic area, meaning your 20% coinsurance is roughly $6 to $10 per adjustment.",
+      "After meeting the 2027 [Part B deductible](/faqs/deductible-copay-coinsurance-premium) of $292, Medicare pays 80% of the Medicare-approved amount and you pay 20% coinsurance. For example, if the approved amount for a covered adjustment is $40 and you have met the deductible, you pay $8 and Medicare pays $32.",
     ],
       whatItCovers: [
       "Manual manipulation of the spine to correct a documented vertebral subluxation",
@@ -2850,7 +2850,7 @@ export const coverageArticles: CoverageArticleData[] = [
       "Spinal manipulation for conditions other than subluxation",
       "Any non-manual manipulation service billed by a chiropractor",
     ],
-      costNote: "$ Cost: 20% coinsurance after $283 Part B deductible. Typical out-of-pocket per visit: $6-$10.",
+      costNote: "After your $292 annual Part B deductible, you pay 20% of the approved amount for covered spinal manipulation. Ask what other services the chiropractor plans to bill separately.",
     },
     {
       planName: "Understanding Subluxation Requirements",
@@ -2880,7 +2880,7 @@ export const coverageArticles: CoverageArticleData[] = [
       "Some Medicare Advantage plans go further by offering expanded chiropractic coverage as a supplemental benefit. This may include coverage for conditions beyond subluxation, maintenance care, X-rays ordered by a chiropractor, or additional therapies like electrical stimulation. These expanded benefits vary significantly by plan and region.",
       "If you have an HMO-type Medicare Advantage plan, you may need a referral from your primary care physician before seeing a chiropractor. PPO plans typically allow you to see any chiropractor without a referral, though you may pay less if you use an in-network provider. Always check your plan's Evidence of Coverage for specific chiropractic benefits and any visit limits that may apply to supplemental coverage.",
     ],
-      costNote: "$ Cost: Varies by plan. Copays typically $20-$50 per visit; some plans have visit limits on supplemental benefits.",
+      costNote: "Check your plan’s 2027 Evidence of Coverage for the copay, network and visit limits for supplemental chiropractic benefits.",
     },
     {
       planName: "Medigap (Medicare Supplement) Coverage",
@@ -2890,9 +2890,9 @@ export const coverageArticles: CoverageArticleData[] = [
       coverageType: "partial",
       paragraphs: [
       "A [Medicare Supplement (Medigap) plan](/faqs/what-is-a-medicare-supplement-plan-and-who-needs-one) does not expand the chiropractic services Medicare covers. It only helps pay the cost-sharing (the 20% coinsurance) for chiropractic manipulation that Medicare Part B has already approved. Since Medicare only approves spinal manipulation to correct a subluxation, that is the only chiropractic service a Medigap plan will help cover.",
-      "With a Medigap Plan G, you would pay the $283 Part B deductible and then owe $0 for each approved chiropractic visit because Plan G covers 100% of Part B coinsurance. With Plan N, you may owe a small copay (up to $20) for some office visits. Medigap policies have no provider networks, so you can see any Medicare-enrolled chiropractor nationwide without worrying about in-network versus out-of-network costs.",
+      "With a Medigap Plan G, you would pay the $292 Part B deductible and then owe $0 for each approved chiropractic visit because Plan G covers 100% of Part B coinsurance. With Plan N, you may owe a small copay (up to $20) for some office visits. Medigap policies have no provider networks, so you can see any Medicare-enrolled chiropractor nationwide without worrying about in-network versus out-of-network costs.",
     ],
-      costNote: "$ Cost with Plan G: $0 after $283 deductible. Cost with Plan N: up to $20 copay per visit.",
+      costNote: "Standard Plan G covers Part B coinsurance after the $292 annual deductible. Plan N may leave a copay of up to $20 for certain office visits.",
     },
     {
       planName: "Participating vs. Non-Participating Chiropractors",
@@ -2902,7 +2902,7 @@ export const coverageArticles: CoverageArticleData[] = [
       coverageType: "partial",
       paragraphs: [
       "Chiropractors enrolled in Medicare are either participating or non-participating providers. They cannot opt out of Medicare entirely. A participating chiropractor accepts Medicare's approved amount as full payment, bills Medicare directly, and charges you only the 20% coinsurance. This is the most straightforward and cost-effective option.",
-      "A non-participating chiropractor may charge up to 15% above the Medicare-approved amount (called the limiting charge). They may also require you to pay the full amount upfront and submit your own claim to Medicare for reimbursement. For example, if the Medicare-approved amount is $40, a non-participating chiropractor could charge up to $46. You would pay the full $46, then receive reimbursement from Medicare for 80% of the approved amount ($32), leaving you with $14 out of pocket instead of $8.",
+      "A nonparticipating chiropractor who does not accept assignment may ask for payment upfront. Where the 15% limiting charge applies, a $40 nonparticipating approved amount means a maximum charge of $46. After the deductible, Medicare pays $32. Your share would be $14, including the $6 excess charge.",
     ],
       callout: {
       type: "tip",
@@ -2972,7 +2972,7 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     {
       question: "How much does a chiropractic visit cost with Medicare?",
-      answer: "After meeting the $283 Part B deductible in 2026, you pay 20% of the Medicare-approved amount. The approved amount for spinal manipulation typically ranges from $30 to $50, so your coinsurance is roughly $6 to $10 per visit. With a Medigap Plan G, your coinsurance is $0 after the deductible.",
+      answer: "In 2027, the annual Part B deductible is $292. Once you meet it, you pay 20% of the approved amount for covered spinal manipulation. If Medicare approves $40, you owe $8. Standard Medigap Plan G pays that coinsurance. You generally pay the full price of maintenance care.",
     },
     {
       question: "Can a chiropractor opt out of Medicare?",
@@ -2990,7 +2990,7 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     {
       icon: "check",
-      text: "20% coinsurance after $283 Part B deductible (roughly $6-$10 per visit)",
+      text: "20% of the approved amount after the $292 annual Part B deductible in 2027",
     },
     {
       icon: "x",
@@ -3022,7 +3022,7 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     {
       title: "Medicare Costs in 2026",
-      description: "See the current Part B deductible, premiums, and other cost-sharing amounts.",
+      description: "Compare the previous year’s Medicare premiums and deductibles.",
       slug: "medicare-costs-in-2026-premiums-deductibles-and-key-changes",
     },
     {
@@ -3059,16 +3059,16 @@ export const coverageArticles: CoverageArticleData[] = [
   {
     slug: "does-medicare-cover-acupuncture",
     seo: {
-      title: "Does Medicare Cover Acupuncture? (2026 Rules, Costs, and Limits)",
-      description: "Medicare Part B covers acupuncture only for chronic lower back pain: up to 12 sessions in 90 days, with 8 more if you improve. Learn the 2026 costs, provider rules, and Medicare Advantage options.",
+      title: "Does Medicare Cover Acupuncture? (2027 Rules, Costs, and Limits)",
+      description: "Medicare Part B covers acupuncture only for chronic lower back pain: up to 12 sessions in 90 days, with 8 more if you improve. Learn the 2027 costs, provider rules, and Medicare Advantage options.",
       canonical: "https://www.medicarefaq.com/faqs/does-medicare-cover-acupuncture/",
       ogImage: "/images/medicarefaq-cover.jpg",
       focusKeyword: "does medicare cover acupuncture",
     },
     title: "Does Medicare Cover Acupuncture?",
-    subtitle: "Medicare Part B covers acupuncture only for chronic lower back pain lasting 12 weeks or longer. Coverage is limited to 12 sessions per 90-day period, with up to 8 additional sessions if you show improvement. Here is what you need to know about eligibility, provider requirements, costs, and how Medicare Advantage plans may expand your options in 2026.",
+    subtitle: "Medicare Part B covers acupuncture only for chronic lower back pain lasting 12 weeks or longer. Coverage is limited to 12 sessions per 90-day period, with up to 8 additional sessions if you show improvement. Here is what you need to know about eligibility, provider requirements, costs, and how Medicare Advantage plans may expand your options in 2027.",
     category: "Medicare Coverage",
-    dateUpdated: "July 7, 2026",
+    dateUpdated: "December 18, 2027",
     lastReviewed: "2026-07-07",
     author: {
       name: "David Haass",
@@ -3084,7 +3084,7 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     readTime: "9 min read",
     quickAnswer: {
-      text: "Yes, but only for one condition. Medicare Part B covers acupuncture exclusively for chronic lower back pain that has lasted 12 weeks or longer with no identifiable systemic cause. You receive up to 12 sessions in a 90-day period, with an additional 8 sessions (20 total per year) if your provider documents improvement. After meeting the $283 annual Part B deductible, you pay 20% coinsurance. Medicare does not cover acupuncture for any other condition. Some Medicare Advantage plans offer supplemental acupuncture coverage beyond what Original Medicare provides.",
+      text: "Yes, but only for one condition. Medicare Part B covers acupuncture exclusively for chronic lower back pain that has lasted 12 weeks or longer with no identifiable systemic cause. You receive up to 12 sessions in a 90-day period, with an additional 8 sessions (20 total per year) if your provider documents improvement. After meeting the $292 annual Part B deductible, you pay 20% coinsurance. Medicare does not cover acupuncture for any other condition. Some Medicare Advantage plans offer supplemental acupuncture coverage beyond what Original Medicare provides.",
       badges: [
         { plan: "Part B (Chronic Low Back Pain)", status: "covered" },
         { plan: "Medicare Advantage", status: "partial" },
@@ -3092,7 +3092,7 @@ export const coverageArticles: CoverageArticleData[] = [
       ],
     },
     comparisonTable: [
-      { planType: "Original Medicare (Part B)", coverage: "Covered for chronic low back pain only", icon: "check-circle", notes: "Up to 20 sessions/year; 20% coinsurance after $283 deductible" },
+      { planType: "Original Medicare (Part B)", coverage: "Covered for chronic low back pain only", icon: "check-circle", notes: "Up to 20 sessions/year; 20% coinsurance after $292 deductible" },
       { planType: "Medicare Advantage", coverage: "Varies by plan", icon: "check-circle", notes: "Must cover what Original Medicare covers; some plans add supplemental acupuncture for other conditions" },
       { planType: "Medigap (Medicare Supplement)", coverage: "Covers cost-sharing only", icon: "check-circle", notes: "Pays the 20% Part B coinsurance for Medicare-approved acupuncture; does not expand covered conditions" },
       { planType: "Medicare Part D", coverage: "Not applicable", icon: "x-circle", notes: "Acupuncture is a service, not a prescription drug" },
@@ -3107,7 +3107,7 @@ export const coverageArticles: CoverageArticleData[] = [
         paragraphs: [
           "Medicare Part B covers acupuncture exclusively for chronic lower back pain (cLBP). CMS finalized this coverage decision in January 2020, making acupuncture available to Medicare beneficiaries for the first time. The pain must have lasted 12 weeks or longer, must not be related to cancer, infection, or inflammatory disease, and must not be associated with surgery or pregnancy.",
           "Coverage includes up to 12 acupuncture sessions in a 90-day period. If your provider documents that you are showing improvement, Medicare will cover an additional 8 sessions, for a maximum of 20 treatments in a 12-month period. If you are not improving after the initial sessions, Medicare will not pay for additional treatments and you become responsible for 100% of the cost.",
-          "After meeting the 2026 [Part B deductible](/faqs/deductible-copay-coinsurance-premium) of $283, you pay 20% of the Medicare-approved amount for each session. The Medicare-approved amount for acupuncture typically ranges from $60 to $100 per session depending on your geographic area, meaning your 20% coinsurance is roughly $12 to $20 per visit. Medicare does not cover acupuncture for any other condition, including neck pain, migraines, arthritis, or general pain management.",
+          "After meeting the 2027 [Part B deductible](/faqs/deductible-copay-coinsurance-premium) of $292, you pay 20% of the Medicare-approved amount for each session. For example, if Medicare approves $80 for a covered session after you meet your deductible, your share is $16. Medicare does not cover acupuncture for any other condition, including neck pain, migraines, arthritis, or general pain management.",
         ],
         whatItCovers: [
           "Acupuncture for chronic lower back pain lasting 12+ weeks",
@@ -3121,7 +3121,7 @@ export const coverageArticles: CoverageArticleData[] = [
           "Treatments from providers who do not meet Medicare's credentialing requirements",
           "Acupuncture billed directly by licensed acupuncturists (must be under physician supervision)",
         ],
-        costNote: "$ Cost: 20% coinsurance after $283 Part B deductible. Typical out-of-pocket per session: $12-$20.",
+        costNote: "You pay 20% after the $292 Part B deductible in 2027. If $20 of your deductible remains and the approved amount is $80, you pay $20 plus 20% of $60, or $32 in total.",
       },
       {
         planName: "Provider Requirements",
@@ -3148,10 +3148,10 @@ export const coverageArticles: CoverageArticleData[] = [
         coverageType: "partial",
         paragraphs: [
           "All [Medicare Advantage plans](/medicare-part-c/medicare-advantage-plans/) must cover at least what Original Medicare covers, so every MA plan covers acupuncture for chronic lower back pain under the same rules. However, your cost-sharing (copays or coinsurance), network restrictions, and prior authorization requirements may differ from Original Medicare.",
-          "Some Medicare Advantage plans go further by offering supplemental acupuncture coverage for conditions beyond chronic lower back pain. According to KFF, approximately 34% of individual Medicare Advantage plans offered supplemental acupuncture benefits in 2026. These supplemental benefits may cover acupuncture for conditions like osteoarthritis, chronic pain in other areas, or general wellness. Coverage details, visit limits, and copays vary significantly by plan and region.",
+          "Some Medicare Advantage plans go further by offering supplemental acupuncture coverage for conditions beyond chronic lower back pain. These supplemental benefits may cover acupuncture for conditions like osteoarthritis, chronic pain in other areas, or general wellness. Coverage details, visit limits, and copays vary significantly by plan and region.",
           "If acupuncture coverage for conditions other than lower back pain is important to you, compare Medicare Advantage plans in your area during the [Annual Enrollment Period](/faqs/medicare-annual-enrollment-period) (October 15 to December 7). Look at the plan's Evidence of Coverage document for specific acupuncture benefits, visit limits, and cost-sharing.",
         ],
-        costNote: "$ Cost: Varies by plan. Copays typically $20-$50 per visit for supplemental acupuncture benefits.",
+        costNote: "Check your 2027 plan documents for the copay, provider network and visit limits. Supplemental acupuncture benefits can have different cost sharing.",
       },
       {
         planName: "Medigap (Medicare Supplement) Coverage",
@@ -3161,16 +3161,16 @@ export const coverageArticles: CoverageArticleData[] = [
         coverageType: "partial",
         paragraphs: [
           "A [Medicare Supplement (Medigap) plan](/faqs/what-is-a-medicare-supplement-plan-and-who-needs-one) does not expand the conditions Medicare covers for acupuncture. It only helps pay the cost-sharing (the 20% coinsurance) for acupuncture that Medicare Part B has already approved. Since Medicare only approves acupuncture for chronic lower back pain, that is the only acupuncture a Medigap plan will help cover.",
-          "With a Medigap Plan G, for example, you would pay the $283 Part B deductible and then owe $0 for each approved acupuncture session because Plan G covers 100% of Part B coinsurance. With Plan N, you may owe a small copay (up to $20) for some office visits. If you want acupuncture coverage for conditions beyond lower back pain, Medigap alone will not provide it. You would need to either pay out of pocket or consider a [Medicare Advantage plan with supplemental acupuncture benefits](/blog/the-essentials-medicare-supplement-vs-medicare-advantage-explained/).",
+          "With a Medigap Plan G, for example, you would pay the $292 Part B deductible and then owe $0 for each approved acupuncture session because Plan G covers 100% of Part B coinsurance. With Plan N, you may owe a small copay (up to $20) for some office visits. If you want acupuncture coverage for conditions beyond lower back pain, Medigap alone will not provide it. You would need to either pay out of pocket or consider a [Medicare Advantage plan with supplemental acupuncture benefits](/blog/the-essentials-medicare-supplement-vs-medicare-advantage-explained/).",
         ],
-        costNote: "$ Cost with Plan G: $0 after $283 deductible. Cost with Plan N: up to $20 copay per visit.",
+        costNote: "Standard Plan G pays Part B coinsurance after the $292 annual deductible. Plan N may leave a copay of up to $20 for certain office visits.",
       },
     ],
     legislativeUpdate: {
       title: "CMS Coverage History and Expansion Efforts",
       items: [
         { title: "CMS National Coverage Determination (NCD 30.3.3)", status: "Passed", description: "Finalized January 2020. Medicare Part B covers acupuncture for chronic lower back pain: up to 12 sessions per 90 days, 20 max per year. First-ever Medicare acupuncture coverage." },
-        { title: "Acupuncture for Our Seniors (AFOS) Act", status: "Pending", description: "Introduced multiple times in Congress to expand Medicare acupuncture coverage to additional conditions and allow licensed acupuncturists to bill Medicare directly. Has not passed as of 2026." },
+        { title: "Acupuncture for Our Seniors (AFOS) Act", status: "Pending", description: "Introduced multiple times in Congress to expand Medicare acupuncture coverage to additional conditions and allow licensed acupuncturists to bill Medicare directly." },
         { title: "State-Level Acupuncture Access Initiatives", status: "Pending", description: "Several states have introduced initiatives to expand acupuncture access for Medicare beneficiaries, but federal coverage remains limited to chronic lower back pain." },
       ],
     },
@@ -3194,18 +3194,18 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     faqs: [
       { question: "Does Medicare cover dry needling?", answer: "Yes, but only for chronic lower back pain. CMS confirmed in its 2020 coverage decision that dry needling falls under the same acupuncture coverage rules. It must be performed for chronic lower back pain lasting 12+ weeks, by a provider who meets Medicare's credentialing requirements, and is subject to the same 12-session and 20-session annual limits." },
-      { question: "How much does acupuncture cost without Medicare coverage?", answer: "Without insurance, acupuncture sessions typically cost $75 to $150 per session at a private practice, with initial consultations running $100 to $300. Community acupuncture clinics may offer sessions for $30 to $50. If Medicare does not cover your acupuncture (because it is for a condition other than chronic lower back pain), you are responsible for the full cost." },
+      { question: "How much does acupuncture cost without Medicare coverage?", answer: "Ask for a written self-pay price for the consultation and each follow-up visit. If Medicare does not cover your acupuncture (because it is for a condition other than chronic lower back pain), you are responsible for the full cost." },
       { question: "Can a licensed acupuncturist bill Medicare directly?", answer: "No. Medicare does not allow licensed acupuncturists to bill the program directly, regardless of their state licensure. Acupuncture must be billed by a physician (MD/DO), nurse practitioner, clinical nurse specialist, or physician assistant who meets CMS credentialing requirements. A licensed acupuncturist can perform the treatment under direct physician supervision, but the supervising physician submits the claim." },
       { question: "What happens after 12 acupuncture sessions?", answer: "If your provider documents that your chronic lower back pain is improving, Medicare will cover up to 8 additional sessions (20 total in a 12-month period). If you are not showing improvement, Medicare stops coverage and you pay 100% of the cost for any additional sessions. After the 12-month period resets, you can begin a new course of treatment." },
-      { question: "Does Medicare Advantage cover acupuncture for conditions other than back pain?", answer: "Some plans do. Approximately 34% of individual Medicare Advantage plans offered supplemental acupuncture benefits in 2026 that cover conditions beyond chronic lower back pain. These may include osteoarthritis, chronic pain in other areas, or general wellness. Check your plan's Evidence of Coverage or call member services to confirm what is covered." },
-      { question: "Does Medigap cover acupuncture?", answer: "Medigap covers the cost-sharing (20% coinsurance) for acupuncture that Medicare Part B has already approved. It does not expand coverage to additional conditions. With Plan G, you pay $0 coinsurance after the $283 Part B deductible. Medigap will not cover acupuncture that Medicare denies." },
+      { question: "Does Medicare Advantage cover acupuncture for conditions other than back pain?", answer: "Some plans do. Supplemental acupuncture benefits vary by plan and service area. These may include osteoarthritis, chronic pain in other areas, or general wellness. Check your plan's Evidence of Coverage or call member services to confirm what is covered." },
+      { question: "Does Medigap cover acupuncture?", answer: "Medigap covers the cost-sharing (20% coinsurance) for acupuncture that Medicare Part B has already approved. It does not expand coverage to additional conditions. With Plan G, you pay $0 coinsurance after the $292 Part B deductible. Medigap will not cover acupuncture that Medicare denies." },
       { question: "How do I find a Medicare-approved acupuncture provider?", answer: "Ask your doctor's office whether they have a provider who meets CMS credentialing requirements for acupuncture. You can also call 1-800-MEDICARE or search the Medicare provider directory. Integrative medicine clinics and academic medical centers are more likely to have credentialed providers who can bill Medicare for acupuncture." },
-      { question: "Will Medicare ever cover acupuncture for other conditions?", answer: "Legislation (the Acupuncture for Our Seniors Act) has been introduced in Congress multiple times to expand Medicare acupuncture coverage and allow licensed acupuncturists to bill directly. As of 2026, this has not passed. CMS could also issue a new National Coverage Determination to expand covered conditions, but no such action is currently pending." },
+      { question: "Will Medicare ever cover acupuncture for other conditions?", answer: "Legislation (the Acupuncture for Our Seniors Act) has been introduced in Congress multiple times to expand Medicare acupuncture coverage and allow licensed acupuncturists to bill directly. Check Medicare’s current coverage rules before scheduling treatment for another condition." },
     ],
     quickReference: [
       { icon: "check", text: "Medicare Part B covers acupuncture for chronic lower back pain (12+ weeks, no systemic cause)" },
       { icon: "check", text: "Up to 12 sessions per 90 days; 8 more if improving (20 max per year)" },
-      { icon: "check", text: "20% coinsurance after $283 Part B deductible (roughly $12-$20 per session)" },
+      { icon: "check", text: "20% of the approved amount after the $292 annual Part B deductible" },
       { icon: "x", text: "Not covered for neck pain, migraines, arthritis, or any condition other than chronic lower back pain" },
       { icon: "x", text: "Licensed acupuncturists cannot bill Medicare directly" },
       { icon: "info", text: "Some Medicare Advantage plans offer supplemental acupuncture for additional conditions" },
@@ -3214,7 +3214,7 @@ export const coverageArticles: CoverageArticleData[] = [
     relatedTopics: [
       { title: "Does Medicare Cover Chiropractic Care?", description: "Learn about Medicare's limited chiropractic coverage for spinal subluxation.", slug: "does-medicare-cover-chiropractic-care" },
       { title: "Medicare Coverage for Physical Therapy", description: "Understand how Medicare covers outpatient physical therapy with no annual spending cap.", slug: "medicare-coverage-for-physical-therapy" },
-      { title: "Medicare Costs in 2026", description: "See the current Part B deductible, premiums, and other cost-sharing amounts.", slug: "medicare-costs-in-2026-premiums-deductibles-and-key-changes" },
+      { title: "Medicare Costs in 2026", description: "Compare the previous year’s Medicare premiums and deductibles.", slug: "medicare-costs-in-2026-premiums-deductibles-and-key-changes" },
       { title: "What Is Medicare Advantage?", description: "Learn how MA plans work and what supplemental benefits they may offer.", slug: "what-is-medicare-advantage" },
       { title: "Medicare Supplement vs. Medicare Advantage", description: "Compare the two main coverage paths to decide which is right for you.", slug: "the-essentials-medicare-supplement-vs-medicare-advantage-explained" },
     ],
@@ -14932,7 +14932,7 @@ export const coverageArticles: CoverageArticleData[] = [
     title: "Medicare Coverage for Bariatric Weight Loss Surgeries",
     subtitle: "Medicare covers bariatric surgery including gastric bypass, sleeve gastrectomy, and lap-band surgery for beneficiaries who meet specific eligibility criteria. Learn the requirements, covered procedures, and what you will pay.",
     category: "Medicare Coverage",
-    dateUpdated: "April 14, 2026",
+    dateUpdated: "December 18, 2027",
     lastReviewed: "2026-05-18",
     author: {
       name: "David Haass",
@@ -14948,7 +14948,7 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     readTime: "7 min read",
     quickAnswer: {
-      text: "Medicare covers bariatric surgery (including gastric bypass, sleeve gastrectomy, laparoscopic adjustable gastric banding, and duodenal switch) when you meet specific eligibility criteria - including a BMI of 35 or greater, at least one obesity-related health condition, documented participation in a medically supervised weight loss program, and a psychological evaluation. The average cost of bariatric surgery is $25,000–$30,000; Medicare covers most of this for eligible beneficiaries.",
+      text: "Medicare covers bariatric surgery (including gastric bypass, sleeve gastrectomy, laparoscopic adjustable gastric banding, and duodenal switch) when you meet specific eligibility criteria - including a BMI of 35 or greater, at least one obesity-related health condition, documented participation in a medically supervised weight loss program, and a psychological evaluation. Your costs depend on whether you are admitted as an inpatient, how the surgeon bills Medicare and how much of each deductible you have already paid.",
       badges: [
         { plan: "Part A", status: "covered" },
         { plan: "Part B", status: "covered" },
@@ -14956,10 +14956,10 @@ export const coverageArticles: CoverageArticleData[] = [
         { plan: "Medigap", status: "covered" }],
     },
     comparisonTable: [
-      { planType: "Original Medicare (Part A)", coverage: "Covered - inpatient surgery", icon: "shield", notes: "Inpatient bariatric surgery hospital stay after Part A deductible ($1,736 in 2026)" },
+      { planType: "Original Medicare (Part A)", coverage: "Covered - inpatient surgery", icon: "shield", notes: "Inpatient bariatric surgery hospital stay after Part A deductible ($1,776 in 2027)" },
       { planType: "Original Medicare (Part B)", coverage: "Covered - outpatient surgery", icon: "activity", notes: "Outpatient bariatric surgery and follow-up visits at 80% after Part B deductible" },
       { planType: "Medicare Part D", coverage: "Partial - post-surgery drugs", icon: "pill", notes: "Prescription medications after surgery - copay/coinsurance by tier" },
-      { planType: "Medigap (Plan G)", coverage: "Covered - cost-sharing", icon: "users", notes: "Covers Part A deductible + Part B 20% coinsurance; reduces your cost to near $0" }],
+      { planType: "Medigap (Plan G)", coverage: "Covered - cost-sharing", icon: "users", notes: "Covers the Part A deductible and Part B coinsurance for Medicare-covered surgery" }],
     planBreakdowns: [
       {
         planName: "Original Medicare (Parts a & B)",
@@ -14969,8 +14969,8 @@ export const coverageArticles: CoverageArticleData[] = [
         coverageType: "covered",
         statusBadge: "Covered - BMI ≥ 35 with obesity-related condition required",
         paragraphs: [
-          "[Medicare Part A](/original-medicare/medicare-parts/medicare-part-a/) covers inpatient bariatric surgery - the hospital stay, operating room, [anesthesia](/faqs/does-medicare-cover-anesthesia), and recovery. You pay the Part A deductible ($1,736 in 2026) for each benefit period. If your surgery is performed as an outpatient procedure, [Medicare Part B](/original-medicare/medicare-parts/medicare-part-b/) covers 80% of the doctor's services and surgical supplies after the Part B deductible.",
-          "Medicare Part B also covers obesity counseling - up to 22 sessions in the first year for beneficiaries with a BMI over 30. This counseling is covered at 100% as a preventive service when provided by a primary care physician in a primary care setting.",
+          "[Medicare Part A](/original-medicare/medicare-parts/medicare-part-a/) covers inpatient bariatric surgery - the hospital stay, operating room, [anesthesia](/faqs/does-medicare-cover-anesthesia), and recovery. You pay the Part A deductible ($1,776 in 2027) for each benefit period. For both inpatient and outpatient surgery, [Medicare Part B](/original-medicare/medicare-parts/medicare-part-b/) generally covers the surgeon’s services. You typically pay 20% of the Medicare-approved professional fees after the $292 annual deductible. Outpatient facilities may charge a separate copayment.",
+          "Part B covers obesity screening and behavioral counseling for people with a BMI of 30 or higher. You pay nothing for covered counseling from a primary care provider who accepts assignment in a primary care setting.",
           "Medicare Part D covers prescription medications prescribed after bariatric surgery, such as vitamins, supplements, and any medications needed for post-surgical management. Coverage depends on your specific Part D plan's formulary."],
         whatItCovers: [
           "Gastric bypass (Roux-en-Y) surgery",
@@ -14979,7 +14979,7 @@ export const coverageArticles: CoverageArticleData[] = [
           "Duodenal switch (biliopancreatic diversion)",
           "Anesthesia during surgery",
           "Inpatient hospital stay and recovery",
-          "Obesity counseling (up to 22 sessions/year, 100% covered)",
+          "Obesity counseling for eligible patients in a primary care setting",
           "Follow-up outpatient visits"],
         whatItDoesntCover: [
           "Bariatric surgery for cosmetic weight loss (not medically necessary)",
@@ -14989,9 +14989,9 @@ export const coverageArticles: CoverageArticleData[] = [
         callout: {
           type: "tip",
           title: "Free Obesity Counseling Available",
-          text: "Medicare covers obesity screening and counseling as a preventive service at 100% - no cost to you. This is a valuable benefit even if you do not ultimately qualify for bariatric surgery.",
+          text: "Medicare’s obesity counseling and surgery benefits have different eligibility rules. You may qualify for counseling even if you do not qualify for surgery.",
         },
-        costNote: "Average bariatric surgery cost: $25,000–$30,000. With Medicare: you pay the Part A deductible ($1,736) for inpatient surgery. With Plan G: $0.",
+        costNote: "In 2027, the Part A inpatient hospital deductible is $1,776 per benefit period. Ask for separate estimates for the hospital, surgeon and anesthesia team.",
       },
       {
         planName: "Medicare Advantage",
@@ -15017,12 +15017,12 @@ export const coverageArticles: CoverageArticleData[] = [
         iconColor: "#7C3AED",
         coverageLabel: "Covers Part A deductible and Part B coinsurance",
         coverageType: "covered",
-        statusBadge: "Reduces your bariatric surgery cost to near $0",
+        statusBadge: "Helps pay Medicare deductibles and coinsurance",
         paragraphs: [
-          "A [Medigap Plan G](/medicare-supplement-plans/plan-g/) covers the Part A deductible for inpatient bariatric surgery and the 20% Part B coinsurance for outpatient procedures. Given the high cost of bariatric surgery ($25,000–$30,000), Medigap can save you thousands of dollars.",
-          "With Plan G, your only out-of-pocket cost for bariatric surgery is the annual Part B deductible ($283 in 2026), after which all Medicare-approved surgical costs are covered at 100%.",
+          "Standard [Medigap Plan G](/medicare-supplement-plans/plan-g/) covers the Part A inpatient deductible and Part B coinsurance for covered surgery. You still owe any remaining portion of your $292 annual Part B deductible in 2027.",
+          "For example, if you have met your Part B deductible and Medicare approves a $2,000 surgeon fee, your 20% share would be $400. Standard Plan G covers that $400. Hospital and anesthesia charges are separate.",
           "Medigap also covers any post-surgical hospital stays, [skilled nursing facility care](/faqs/medicare-coverage-for-skilled-nursing-facilities), and follow-up outpatient visits - providing comprehensive protection throughout your recovery."],
-        costNote: "With Plan G: $283 total out-of-pocket (Part B deductible only). Without Medigap: $1,736 (Part A deductible) + 20% of outpatient costs.",
+        costNote: "Ask whether Medicare covers the specific procedure before scheduling it. Medigap generally does not pay for surgery Medicare excludes.",
       }],
     costTable: {
       title: "Medicare Bariatric Surgery Eligibility Requirements",
@@ -15079,22 +15079,22 @@ export const coverageArticles: CoverageArticleData[] = [
       },
       {
         question: "How Much Does Bariatric Surgery Cost with Medicare?",
-        answer: "The average cost of bariatric surgery is $25,000–$30,000. With Original Medicare, you pay the Part A deductible ($1,736 in 2026) for an inpatient procedure. With a [Medigap Plan G](/medicare-supplement-plans/plan-g/), your out-of-pocket cost is just the annual Part B deductible ($283 in 2026).",
+        answer: "For a covered inpatient stay in 2027, the Part A hospital deductible is $1,776 per benefit period. Surgeon fees generally fall under Part B, with 20% coinsurance after the $292 annual deductible. Standard [Medigap Plan G](/medicare-supplement-plans/plan-g/) covers the Part A deductible and Part B coinsurance. Your final bill depends on the care you receive and your remaining deductible.",
       },
       {
         question: "Does Medicare Cover Obesity Counseling?",
-        answer: "Yes. Medicare covers obesity screening and counseling as a preventive service at 100% - no cost to you. Eligible beneficiaries with a BMI over 30 can receive up to 22 intensive behavioral therapy sessions in the first year, provided by a primary care physician in a primary care setting.",
+        answer: "Yes. Medicare covers obesity screening and behavioral counseling for people with a BMI of 30 or higher. You pay nothing for covered sessions with a primary care provider who accepts assignment in a primary care setting.",
       }],
     quickReference: [
       { icon: "check", text: "<strong>Medicare covers</strong> gastric bypass, sleeve gastrectomy, lap-band, and duodenal switch" },
       { icon: "alert", text: "Must meet all eligibility requirements: <strong>BMI ≥ 35</strong>, obesity-related condition, supervised program, psych eval" },
-      { icon: "dollar", text: "Average surgery cost: $25,000–$30,000. With Plan G: just <strong>$240 out-of-pocket</strong>" },
-      { icon: "check", text: "Obesity counseling (22 sessions/year) covered at <strong>100%</strong> as a preventive service" },
+      { icon: "dollar", text: "<strong>Standard Plan G</strong> covers Part A’s hospital deductible and Part B coinsurance for covered surgery." },
+      { icon: "check", text: "Eligible patients pay <strong>$0</strong> for covered obesity counseling when the provider accepts assignment." },
       { icon: "info", text: "Prior authorization is almost always required - start the process early" },
       { icon: "x", text: "Cosmetic weight loss surgery is <strong>NOT covered</strong>" }],
     relatedTopics: [
       { title: "Will Medicare Cover My Surgery?", description: "Understand the general rules for Medicare surgical coverage.", slug: "will-medicare-cover-my-surgery" },
-      { title: "Medicare Supplement Plan G", description: "See how Plan G can cover your bariatric surgery costs down to just $240.", slug: "plan-g" },
+      { title: "Medicare Supplement Plan G", description: "See which surgery costs Plan G covers and which deductible you still pay.", slug: "plan-g" },
       { title: "Does Medicare Cover Anesthesia?", description: "Learn how Medicare covers anesthesia for bariatric and other surgeries.", slug: "does-medicare-cover-anesthesia" },
       { title: "Medicare Coverage for Skilled Nursing Facilities", description: "Learn how Medicare covers SNF care after major surgery.", slug: "medicare-coverage-for-skilled-nursing-facilities" },
     
@@ -15107,7 +15107,7 @@ export const coverageArticles: CoverageArticleData[] = [
       "Medicare Coverage for Skilled Nursing Facilities"],
     ctaBanner: {
       title: "Planning Bariatric Surgery?",
-      text: "A Medigap Plan G can reduce your out-of-pocket bariatric surgery cost to just $240. Compare plans in your area today.",
+      text: "Compare plans in your area to see how they help pay for Medicare-covered bariatric surgery.",
     },
     relatedSlugs: ["will-medicare-cover-my-surgery", "plan-g", "does-medicare-cover-anesthesia", "medicare-coverage-for-skilled-nursing-facilities", "does-medicare-cover-robotic-surgery", "medicare-coverage-for-pacemakers"],
   },
@@ -17081,9 +17081,9 @@ export const coverageArticles: CoverageArticleData[] = [
       ogImage: "/images/medicarefaq-cover.jpg",
     },
     title: "Does Medicare Cover Alcohol Rehab and Misuse Screenings?",
-    subtitle: "Yes - Medicare Part B covers annual alcohol misuse screenings and up to four counseling sessions per year at no cost to you. Inpatient rehab is covered under Part A when medically necessary. Learn what's covered and what you'll pay.",
+    subtitle: "Yes - Medicare Part B covers annual alcohol misuse screenings and up to four counseling sessions per year at no cost if your provider accepts assignment. Inpatient rehab is covered under Part A when medically necessary. Learn what's covered and what you'll pay.",
     category: "Medicare Coverage",
-    dateUpdated: "April 15, 2026",
+    dateUpdated: "December 18, 2027",
     lastReviewed: "2026-05-18",
     author: {
       name: "David Haass",
@@ -17099,14 +17099,14 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     readTime: "6 min read",
     quickAnswer: {
-      text: "Yes, Medicare covers alcohol misuse screening and counseling. Medicare Part B covers one annual alcohol misuse screening and up to four brief counseling sessions per year at no cost to you (no deductible or coinsurance). Inpatient alcohol rehab and detox are covered under Medicare Part A when medically necessary, subject to the Part A deductible and coinsurance. Medicare Advantage plans must cover the same services, and Medigap can help cover inpatient rehab costs.",
+      text: "Yes, Medicare covers alcohol misuse screening and counseling. Medicare Part B covers one annual alcohol misuse screening and up to four brief counseling sessions per year at no cost if your provider accepts assignment (no deductible or coinsurance). Inpatient alcohol rehab and detox are covered under Medicare Part A when medically necessary, subject to the Part A deductible and coinsurance. Medicare Advantage plans must cover the same services, and Medigap can help cover inpatient rehab costs.",
       badges: [
         { plan: "Medicare Part B", status: "covered" },
         { plan: "Medicare Part A", status: "covered" },
         { plan: "Medicare Advantage", status: "covered" }],
     },
     comparisonTable: [
-      { planType: "Medicare Part B (Outpatient)", coverage: "Covered", icon: "shield", notes: "Annual screening + up to 4 counseling sessions/year at $0 cost; additional outpatient therapy covered at 80%" },
+      { planType: "Medicare Part B (Outpatient)", coverage: "Covered", icon: "shield", notes: "Annual screening + up to 4 counseling sessions/year at $0 with assignment; additional outpatient therapy covered at 80%" },
       { planType: "Medicare Part A (Inpatient)", coverage: "Covered", icon: "shield", notes: "Covers inpatient rehab and detox when medically necessary; subject to Part A deductible" },
       { planType: "Medicare Advantage (Part C)", coverage: "Covered", icon: "heart", notes: "Must cover same services as Original Medicare; cost-sharing varies by plan" },
       { planType: "Medicare Supplement (Medigap)", coverage: "Partial", icon: "users", notes: "Can cover Part A deductible and Part B coinsurance for additional therapy sessions" }],
@@ -17117,11 +17117,11 @@ export const coverageArticles: CoverageArticleData[] = [
         iconColor: "#1B2A4A",
         coverageLabel: "Covered",
         coverageType: "covered",
-        statusBadge: "Annual screening + counseling covered at $0",
+        statusBadge: "No charge for eligible preventive care with assignment",
         paragraphs: [
           "[Medicare Part B](/original-medicare/medicare-parts/medicare-part-b/) covers alcohol misuse screening and counseling as [preventive services](/faqs/medicare-preventive-services), which means there is no deductible or coinsurance when you receive these services from a Medicare-participating provider. Once per year, Medicare covers a screening for alcohol misuse, typically as part of your [Annual Wellness Visit](/faqs/what-is-the-medicare-annual-wellness-visit).",
-          "If the screening indicates you are misusing alcohol but do not meet the criteria for alcohol dependence, Medicare Part B covers up to four brief counseling sessions per year at no cost to you. These sessions are typically 15 minutes each and can be provided by your primary care doctor.",
-          "If you need additional counseling beyond the four free sessions, Medicare Part B covers individual and group psychotherapy at 80% of the approved amount after your $283 Part B deductible. Outpatient substance abuse treatment programs are also covered under Part B."],
+          "If the screening indicates you are misusing alcohol but do not meet the criteria for alcohol dependence, Medicare Part B covers up to four brief counseling sessions per year at no cost if your provider accepts assignment. These sessions are typically 15 minutes each and can be provided by your primary care doctor.",
+          "If you need additional counseling beyond the four free sessions, Medicare Part B covers individual and group psychotherapy at 80% of the approved amount after your $292 Part B deductible. Outpatient substance abuse treatment programs are also covered under Part B."],
         whatItCovers: [
           "One annual alcohol misuse screening (free preventive service)",
           "Up to four brief counseling sessions per year at $0 cost",
@@ -17133,7 +17133,7 @@ export const coverageArticles: CoverageArticleData[] = [
           "Services from providers who do not accept Medicare",
           "Treatment at non-Medicare-approved facilities",
           "Counseling beyond four free sessions without cost-sharing"],
-        costNote: "Annual screening and up to four counseling sessions: $0. Additional outpatient therapy: 20% coinsurance after the $283 Part B deductible (2026).",
+        costNote: "You pay $0 for a covered screening and up to four eligible counseling sessions with assignment. For additional medically necessary outpatient therapy, you generally pay 20% after the $292 annual Part B deductible in 2027.",
       },
       {
         planName: "Original Medicare (Part A - Inpatient)",
@@ -17155,7 +17155,7 @@ export const coverageArticles: CoverageArticleData[] = [
           "Treatment at facilities that do not accept Medicare",
           "Rehab that is not deemed medically necessary by your doctor",
           "Treatment beyond 190 lifetime days at a psychiatric hospital"],
-        costNote: "Part A inpatient: $1,736 deductible per benefit period; $0 coinsurance for days 1–60; $434/day for days 61–90 (2026).",
+        costNote: "Part A inpatient: $1,776 deductible per benefit period; $0 coinsurance for days 1–60; $444/day for days 61–90 (2027).",
       },
       {
         planName: "Medicare Advantage (Part C)",
@@ -17182,40 +17182,40 @@ export const coverageArticles: CoverageArticleData[] = [
         },
       }],
     costTable: {
-      title: "Alcohol Misuse Treatment Costs under Medicare (2026)",
+      title: "Alcohol Misuse Treatment Costs under Medicare (2027)",
       headers: ["Service", "Medicare Part", "What Medicare Pays", "Your Cost"],
       rows: [
         {
           "Service": "Annual alcohol misuse screening",
           "Medicare Part": "Part B (preventive)",
           "What Medicare Pays": "100%",
-          "Your Cost": "$0",
+          "Your Cost": "$0 with assignment",
         },
         {
           "Service": "Up to 4 brief counseling sessions/year",
           "Medicare Part": "Part B (preventive)",
           "What Medicare Pays": "100%",
-          "Your Cost": "$0",
+          "Your Cost": "$0 with assignment",
         },
         {
           "Service": "Additional outpatient therapy sessions",
           "Medicare Part": "Part B",
           "What Medicare Pays": "80% after deductible",
-          "Your Cost": "20% coinsurance + $283 deductible",
+          "Your Cost": "20% after the $292 annual Part B deductible",
         },
         {
           "Service": "Inpatient rehab (days 1–60)",
           "Medicare Part": "Part A",
           "What Medicare Pays": "100% after deductible",
-          "Your Cost": "$1,736 per benefit period",
+          "Your Cost": "$1,776 per benefit period",
         },
         {
           "Service": "Inpatient rehab (days 61–90)",
           "Medicare Part": "Part A",
-          "What Medicare Pays": "All but $434/day",
-          "Your Cost": "$434/day coinsurance",
+          "What Medicare Pays": "All but $444/day",
+          "Your Cost": "$444/day coinsurance",
         }],
-      footnote: "Costs based on 2026 Medicare figures. Medigap plans can cover the Part A deductible and Part B coinsurance, reducing your out-of-pocket costs significantly.",
+      footnote: "2027 Original Medicare costs. The $1,776 inpatient hospital deductible applies per benefit period. Doctors may bill Part B separately. Hospital outpatient copayments may also apply.",
     },
     exceptionsSection: {
       title: "Important Rules for Alcohol Misuse Coverage",
@@ -17237,15 +17237,15 @@ export const coverageArticles: CoverageArticleData[] = [
       },
       {
         question: "Does Medicare Cover Alcohol Detox?",
-        answer: "Yes. Medicare Part A covers alcohol detox when medically necessary. Detox is typically a 7-day inpatient program. You must receive treatment at a Medicare-approved facility. The same Part A cost-sharing applies as for other inpatient stays - $1,736 deductible per benefit period (2026).",
+        answer: "Yes. Medicare Part A covers alcohol detox when medically necessary. Detox is typically a 7-day inpatient program. You must receive treatment at a Medicare-approved facility. The same Part A cost-sharing applies as for other inpatient stays - $1,776 deductible per benefit period (2027).",
       },
       {
         question: "How Many Alcohol Counseling Sessions Does Medicare Cover for Free?",
-        answer: "Medicare Part B covers one annual alcohol misuse screening and up to four brief counseling sessions per year at no cost to you (no deductible or coinsurance). These are covered as preventive services. Additional counseling sessions beyond the four free ones are covered at 80% after your Part B deductible.",
+        answer: "Part B covers one screening each year and up to four brief counseling sessions if you qualify. You pay nothing when your provider accepts assignment. Additional medically necessary outpatient therapy generally costs 20% of the approved amount after the $292 annual Part B deductible.",
       },
       {
         question: "Does Medicare Cover Outpatient Alcohol Treatment?",
-        answer: "Yes. Medicare Part B covers outpatient alcohol treatment including individual and group psychotherapy, partial hospitalization programs, and intensive outpatient programs at Medicare-approved facilities. You pay 20% coinsurance after your $283 Part B deductible.",
+        answer: "Yes. Medicare Part B covers outpatient alcohol treatment including individual and group psychotherapy, partial hospitalization programs, and intensive outpatient programs at Medicare-approved facilities. You pay 20% coinsurance after your $292 Part B deductible.",
       },
       {
         question: "Why Did Medicare Deny My Alcohol Rehab Claim?",
@@ -17253,13 +17253,13 @@ export const coverageArticles: CoverageArticleData[] = [
       },
       {
         question: "Does Medigap Cover Alcohol Rehab Costs?",
-        answer: "Yes. Medigap plans can cover the Part A deductible ($1,736 per benefit period) and Part B coinsurance (20%) for alcohol treatment services. Medigap Plan G is a popular choice - it covers the Part A deductible and Part B coinsurance, leaving you responsible only for the annual $283 Part B deductible.",
+        answer: "Yes. Medigap plans can cover the Part A deductible ($1,776 per benefit period) and Part B coinsurance (20%) for alcohol treatment services. Medigap Plan G is a popular choice - it covers the Part A deductible and Part B coinsurance, leaving you responsible only for the annual $292 Part B deductible.",
       }],
     quickReference: [
-      { icon: "check", text: "<strong>Annual screening</strong> and up to 4 counseling sessions covered at <strong>$0</strong> under Part B" },
+      { icon: "check", text: "<strong>Annual screening</strong> and up to 4 counseling sessions covered at <strong>$0</strong> with assignment if you qualify" },
       { icon: "check", text: "<strong>Inpatient rehab and detox</strong> covered under Part A when medically necessary" },
       { icon: "alert", text: "Must use a <strong>Medicare-approved facility</strong> for inpatient rehab coverage" },
-      { icon: "dollar", text: "Inpatient rehab: <strong>$1,736 deductible</strong> per benefit period (2026)" },
+      { icon: "dollar", text: "Inpatient rehab: <strong>$1,776 deductible</strong> per benefit period (2027)" },
       { icon: "info", text: "<strong>190-day lifetime limit</strong> for inpatient treatment at specialty psychiatric hospitals" },
       { icon: "check", text: "<strong>Medigap Plan G</strong> can cover the Part A deductible and Part B coinsurance" }],
     relatedTopics: [
@@ -17291,7 +17291,7 @@ export const coverageArticles: CoverageArticleData[] = [
     title: "What Does Medicare Cover for ALS Patients?",
     subtitle: "ALS patients qualify for Medicare immediately upon receiving SSDI benefits - no 24-month waiting period. Medicare covers a wide range of services including home health care, DME, physical therapy, and prescription drugs. Learn what's covered and what you'll pay.",
     category: "Medicare Coverage",
-    dateUpdated: "April 15, 2026",
+    dateUpdated: "December 18, 2027",
     lastReviewed: "2026-05-18",
     author: {
       name: "David Haass",
@@ -17344,7 +17344,7 @@ export const coverageArticles: CoverageArticleData[] = [
           "24-hour home care",
           "Meals delivered to your home",
           "Homemaker services"],
-        costNote: "Part B: You pay 20% coinsurance after the $283 annual deductible (2026). Home health care covered by Medicare is $0 for approved services.",
+        costNote: "You pay $0 for covered home health services. For covered medical equipment, you generally pay 20% of the approved amount after the $292 annual Part B deductible. For example, a $500 approved amount would leave $100 in coinsurance if you have met the deductible.",
       },
       {
         planName: "Medicare Part a - Inpatient & Hospice",
@@ -17354,7 +17354,7 @@ export const coverageArticles: CoverageArticleData[] = [
         coverageType: "covered",
         statusBadge: "Covers inpatient hospital care and hospice",
         paragraphs: [
-          "[Medicare Part A](/original-medicare/medicare-parts/medicare-part-a/) covers inpatient hospital stays for ALS patients, including any hospitalizations related to ALS complications such as respiratory failure, pneumonia, or surgical procedures. The standard Part A cost-sharing applies: $1,736 deductible per benefit period, with $0 coinsurance for days 1–60.",
+          "[Medicare Part A](/original-medicare/medicare-parts/medicare-part-a/) covers inpatient hospital stays for ALS patients, including any hospitalizations related to ALS complications such as respiratory failure, pneumonia, or surgical procedures. The standard Part A cost-sharing applies: $1,776 deductible per benefit period, with $0 coinsurance for days 1–60.",
           "Hospice care is an important benefit for ALS patients. Medicare Part A covers hospice care when a doctor certifies that a patient has a terminal illness with a life expectancy of six months or less if the illness runs its normal course. ALS patients who choose hospice receive comfort-focused care rather than curative treatment, and Medicare covers nearly all hospice services."],
         whatItCovers: [
           "Inpatient hospital stays for ALS-related complications",
@@ -17364,7 +17364,7 @@ export const coverageArticles: CoverageArticleData[] = [
         whatItDoesntCover: [
           "Long-term custodial care (personal care without skilled nursing needs)",
           "Room and board at a nursing home (unless receiving skilled nursing care)"],
-        costNote: "Part A: $1,736 deductible per benefit period; $0 coinsurance for days 1–60; $434/day for days 61–90 (2026). Hospice care: $0 for most services.",
+        costNote: "In 2027, Part A has a $1,776 inpatient hospital deductible per benefit period. Hospital coinsurance is $0 for days 1–60 and $444 per day for days 61–90. Doctor fees may be billed under Part B.",
       },
       {
         planName: "Medicare Advantage (Part C)",
@@ -17389,7 +17389,7 @@ export const coverageArticles: CoverageArticleData[] = [
         },
       }],
     costTable: {
-      title: "Key Medicare Costs for ALS Patients (2026)",
+      title: "Key Medicare Costs for ALS Patients (2027)",
       headers: ["Service", "Medicare Part", "What Medicare Pays", "Your Cost"],
       rows: [
         {
@@ -17402,19 +17402,19 @@ export const coverageArticles: CoverageArticleData[] = [
           "Service": "Durable medical equipment (wheelchair, ventilator)",
           "Medicare Part": "Part B",
           "What Medicare Pays": "80% of approved amount",
-          "Your Cost": "20% coinsurance + $283 deductible",
+          "Your Cost": "20% after the $292 annual Part B deductible",
         },
         {
           "Service": "Outpatient therapy (PT, OT, speech)",
           "Medicare Part": "Part B",
           "What Medicare Pays": "80% after deductible",
-          "Your Cost": "20% coinsurance + $283 deductible",
+          "Your Cost": "20% after the $292 annual Part B deductible",
         },
         {
           "Service": "Inpatient hospital stay (days 1–60)",
           "Medicare Part": "Part A",
           "What Medicare Pays": "100% after deductible",
-          "Your Cost": "$1,736 per benefit period",
+          "Your Cost": "$1,776 per benefit period",
         },
         {
           "Service": "Hospice care",
@@ -17422,7 +17422,7 @@ export const coverageArticles: CoverageArticleData[] = [
           "What Medicare Pays": "Nearly 100%",
           "Your Cost": "$0 for most services",
         }],
-      footnote: "Costs based on 2026 Medicare figures. Medigap plans can cover the Part A deductible and Part B coinsurance, significantly reducing out-of-pocket costs for ALS patients.",
+      footnote: "2027 Original Medicare costs. The $292 Part B deductible applies across covered Part B services each year. The $1,776 Part A inpatient hospital deductible applies per benefit period.",
     },
     exceptionsSection: {
       title: "ALS and Medicare: Special Eligibility Rules",
@@ -17467,7 +17467,7 @@ export const coverageArticles: CoverageArticleData[] = [
       { icon: "check", text: "<strong>Home health care</strong> covered at $0 for approved services under Part B" },
       { icon: "check", text: "<strong>Wheelchairs, ventilators, and communication devices</strong> covered as DME under Part B" },
       { icon: "check", text: "<strong>Hospice care</strong> covered at $0 for most services under Part A" },
-      { icon: "dollar", text: "DME and outpatient therapy: <strong>20% coinsurance</strong> after $283 Part B deductible (2026)" },
+      { icon: "dollar", text: "DME and outpatient therapy: <strong>20% coinsurance</strong> after $292 Part B deductible (2027)" },
       { icon: "info", text: "<strong>Medigap</strong> can cover Part A deductible and Part B coinsurance for ALS patients" }],
     relatedTopics: [
       { title: "Does Medicare Cover End Stage Renal Disease?", description: "Learn about Medicare's special eligibility rules for ESRD patients, similar to ALS.", slug: "does-medicare-cover-end-stage-renal-disease" },
