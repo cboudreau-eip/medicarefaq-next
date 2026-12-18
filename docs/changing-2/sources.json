@@ -1,0 +1,111 @@
+[
+  {
+    "u": "https://www.shiphelp.org/ships/south-dakota/",
+    "status": 200,
+    "url": "https://www.shiphelp.org/ships/south-dakota/"
+  },
+  {
+    "u": "https://dlr.sd.gov/insurance/company_listings/medicare_supplement.aspx",
+    "status": 200,
+    "url": "https://dlr.sd.gov/insurance/company_listings/medicare_supplement.aspx"
+  },
+  {
+    "u": "https://dlr.sd.gov/insurance/medicare_supplement_policies.aspx",
+    "status": 200,
+    "url": "https://dlr.sd.gov/insurance/medicare_supplement_policies.aspx"
+  },
+  {
+    "u": "https://portal.ct.gov/ads/programs-and-services/choices",
+    "status": 200,
+    "url": "https://portal.ct.gov/ads/programs-and-services/choices"
+  },
+  {
+    "u": "https://portal.ct.gov/cid/consumer-resource-library/health-insurance/medicare-supplement",
+    "status": 200,
+    "url": "https://portal.ct.gov/cid/consumer-resource-library/health-insurance/medicare-supplement"
+  },
+  {
+    "u": "https://portal.ct.gov/ads/-/media/ads-beta/choices/ct-medigap-supplement-guide.pdf",
+    "status": 200,
+    "url": "https://portal.ct.gov/ads/-/media/ads-beta/choices/ct-medigap-supplement-guide.pdf"
+  },
+  {
+    "u": "https://daas.utah.gov/seniors/",
+    "status": 200,
+    "url": "https://daas.utah.gov/seniors/"
+  },
+  {
+    "u": "https://insurance.utah.gov/wp-content/uploads/146-11Amend8-1-2025.pdf",
+    "status": 200,
+    "url": "https://insurance.utah.gov/wp-content/uploads/146-11Amend8-1-2025.pdf"
+  },
+  {
+    "u": "https://www.tn.gov/disability-and-aging/disability-aging-programs/tn-ship.html",
+    "error": "fetch failed"
+  },
+  {
+    "u": "https://law.justia.com/codes/tennessee/title-56/chapter-7/part-15/section-56-7-1503/",
+    "status": 403,
+    "url": "https://law.justia.com/codes/tennessee/title-56/chapter-7/part-15/section-56-7-1503/"
+  },
+  {
+    "u": "https://www.tn.gov/news/2010/12/14/insurance-division-reminds-consumers-of-medigap-law-change.html",
+    "status": 200,
+    "url": "https://www.tn.gov/news/2010/12/14/insurance-division-reminds-consumers-of-medigap-law-change.html"
+  },
+  {
+    "u": "https://le.utah.gov/xcode/Title31A/Chapter22/C31A-22_1800010118000101.pdf",
+    "status": 200,
+    "url": "https://le.utah.gov/xcode/Title31A/Chapter22/C31A-22_1800010118000101.pdf"
+  },
+  {
+    "u": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies",
+    "status": 200,
+    "url": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies"
+  },
+  {
+    "u": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits",
+    "status": 200,
+    "url": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+  },
+  {
+    "u": "https://aging.georgia.gov/georgia-ship",
+    "status": 200,
+    "url": "https://aging.georgia.gov/georgia-ship"
+  },
+  {
+    "u": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods",
+    "status": 200,
+    "url": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods"
+  },
+  {
+    "u": "https://www.medicare.gov/health-drug-plans/open-enrollment",
+    "status": 200,
+    "url": "https://www.medicare.gov/health-drug-plans/open-enrollment"
+  },
+  {
+    "u": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan",
+    "status": 200,
+    "url": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan"
+  },
+  {
+    "u": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy",
+    "status": 200,
+    "url": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy"
+  },
+  {
+    "u": "https://law.justia.com/codes/georgia/title-33/chapter-43/section-33-43-3/",
+    "status": 403,
+    "url": "https://law.justia.com/codes/georgia/title-33/chapter-43/section-33-43-3/"
+  },
+  {
+    "u": "https://rules.sos.ga.gov/gac/120-2-8",
+    "status": 403,
+    "url": "https://rules.sos.ga.gov/gac/120-2-8"
+  },
+  {
+    "u": "https://gov.georgia.gov/document/signed-legislation/hb-99pdf/download",
+    "status": 200,
+    "url": "https://gov.georgia.gov/document/signed-legislation/hb-99pdf/download"
+  }
+]

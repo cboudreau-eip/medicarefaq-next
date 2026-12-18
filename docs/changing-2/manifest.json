@@ -1,0 +1,27 @@
+[
+  {
+    "key": "georgia-changing-coverage",
+    "slug": "georgia",
+    "path": "/medicare-by-state/georgia/changing-medicare-coverage/"
+  },
+  {
+    "key": "tennessee-changing-coverage",
+    "slug": "tennessee",
+    "path": "/medicare-by-state/tennessee/changing-medicare-coverage/"
+  },
+  {
+    "key": "utah-changing-coverage",
+    "slug": "utah",
+    "path": "/medicare-by-state/utah/changing-medicare-coverage/"
+  },
+  {
+    "key": "connecticut-changing-coverage",
+    "slug": "connecticut",
+    "path": "/medicare-by-state/connecticut/changing-medicare-coverage/"
+  },
+  {
+    "key": "south-dakota-changing-coverage",
+    "slug": "south-dakota",
+    "path": "/medicare-by-state/south-dakota/changing-medicare-coverage/"
+  }
+]

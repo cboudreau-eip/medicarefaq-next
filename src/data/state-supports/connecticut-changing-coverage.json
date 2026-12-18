@@ -4,28 +4,32 @@
   "name": "Connecticut",
   "title": "Changing Medicare Coverage in Connecticut",
   "seoTitle": "Changing Medicare Coverage in Connecticut: Switching Guide",
-  "description": "Review Connecticut Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.",
-  "checked": "December 11, 2026",
+  "description": "Compare Connecticut Medigap rates throughout the year, check the policies available before 65 and document previous coverage to avoid a surprise waiting period.",
+  "checked": "December 18, 2026",
   "date": "2026-12-11",
   "ship": "Connecticut CHOICES",
   "phone": "1-800-994-9422",
   "shipUrl": "https://portal.ct.gov/ads/programs-and-services/choices",
   "path": "/medicare-by-state/connecticut/changing-medicare-coverage/",
   "keyTakeaways": [
-    "Connecticut has ongoing Medigap enrollment for eligible policies, but under-65 offerings and pre-existing-condition waiting-period questions require separate checks.",
-    "A Medigap purchase right and a Medicare Advantage election period are separate checks.",
-    "Confirm replacement approval, providers, prescriptions and start dates before ending current coverage."
+    "Connecticut allows ongoing Medigap enrollment, but available policy letters can differ by age and eligibility.",
+    "Ask how much prior insurance credit the new company will apply to a preexisting condition.",
+    "You still need a Medicare election to leave an Advantage plan."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the coverage change you want",
+      "text": "Can you act on a rate increase in the middle of the year?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Connecticut residents with Original Medicare can compare eligible Medigap policies throughout the year. The practical work is identifying the plans available to someone your age, comparing benefits and premiums, and keeping coverage continuous. A move from Medicare Advantage also requires a separate review of the Medicare election and prescription coverage."
+      "content": "A Hartford resident who opens a higher Medigap bill in June can compare replacement policies right away. Connecticut allows ongoing enrollment for eligible applicants. There is no need to hold a supplement application until the fall simply because that is when Medicare advertises plan changes."
+    },
+    {
+      "type": "paragraph",
+      "content": "If you have treatment scheduled, get the proposed insurer to answer two questions. On what day will the contract take effect? On what day will it start paying for the condition you are treating? Your prior insurance can affect the second answer."
     },
     {
       "type": "table",
@@ -50,12 +54,12 @@
     },
     {
       "type": "paragraph",
-      "content": "For the broader coverage comparison, start with the [Connecticut Medicare hub](/medicare-by-state/connecticut/). The optional comparison form below does not change or cancel your current coverage."
+      "content": "The [Connecticut Medicare hub](/medicare-by-state/connecticut/) explains your coverage options. Using the comparison form below will not change your enrollment."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Match the change to a Medicare enrollment window",
+      "text": "When can you make the change?",
       "id": "timing"
     },
     {
@@ -73,8 +77,8 @@
         ],
         [
           "January 1–March 31, for current Advantage enrollees",
-          "Make one Advantage change or return to Original Medicare and add Part D",
-          "Generally the first of the following month"
+          "Switch Advantage plans once or return to Original Medicare with the option to join Part D",
+          "Usually the first day of the month after the plan receives your request"
         ],
         [
           "A qualifying Special Enrollment Period",
@@ -85,25 +89,25 @@
     },
     {
       "type": "paragraph",
-      "content": "These are federal health and drug-plan rules. They do not independently guarantee acceptance into Medigap. See [Medicare’s enrollment guidance](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan) and our [Medicare enrollment-period guide](/original-medicare/medicare-enrollment-periods/)."
+      "content": "A June supplement change is very different from a June request to leave Medicare Advantage. The latter requires a valid federal election. Check the [Medicare enrollment rules](/original-medicare/medicare-enrollment-periods/) before assuming that another company’s willingness to issue Medigap lets you end Advantage."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Connecticut: verify the eligible plan before comparing premiums",
+      "text": "Read the Connecticut rate list for your eligibility group",
       "id": "medigap"
     },
     {
       "type": "paragraph",
-      "content": "The [CHOICES Medigap guide, updated November 9, 2026](https://portal.ct.gov/ads/-/media/ads-beta/choices/ct-medigap-supplement-guide.pdf), describes ongoing enrollment and community rating. Health or age does not by itself determine a different community-rated premium, but approved rate increases can still occur. Compare current offers rather than assuming community rating freezes the price."
+      "content": "The Connecticut Insurance Department publishes approved policies and rates. Look for the proposed effective month and the section that matches your eligibility. For two companies selling the same standard letter, ask for prices that include any required membership charge. Confirm the offer is open to new applicants."
     },
     {
       "type": "paragraph",
-      "content": "The guide distinguishes age-65-and-older access from under-65 access. It identifies Plans A, B and D as ongoing guaranteed-issue choices for beneficiaries under 65, with Plan C also available to those eligible for Medicare before 2020. Do not assume an under-65 applicant can obtain every policy listed in an advertisement. Check the [Insurance Department’s approved offerings and rates](https://portal.ct.gov/cid/consumer-resource-library/health-insurance/medicare-supplement) for the intended applicant and effective date."
+      "content": "Community rating means that a birthday alone does not push you into a higher age band for that policy. Companies can still have different approved rates and may increase premiums over time. Ask whether the number on your renewal is already reflected in the state table."
     },
     {
       "type": "paragraph",
-      "content": "A pre-existing-condition waiting period of up to six months may apply without sufficient prior creditable coverage. CHOICES explains that many forms of prior insurance can waive this wait. Supply coverage records and obtain a written explanation of any remaining limitation. When changing from Advantage, confirm the applicable Medicare election and Part D opportunity with Medicare or CHOICES before ending the existing plan."
+      "content": "Connecticut CHOICES lists A, B and D for Medicare beneficiaries with disabilities under age 65. C may also be available if Medicare eligibility began before 2020. A Plan G price shown for an older applicant does not establish that you can buy it now. Check the [Connecticut policy guide](/medicare-supplement-plans/connecticut/) again at 65."
     },
     {
       "type": "table",
@@ -127,71 +131,36 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Illustrative example: a Hartford resident compares two offers for the same standard Medigap plan. One quote assumes a membership or a particular payment method. The resident asks for the total cost under matching assumptions, submits prior coverage records and confirms the replacement start date before cancelling the old policy."
-    },
-    {
-      "type": "paragraph",
-      "content": "For benefits and policy options, read the [Connecticut Medicare Supplement guide](/medicare-supplement-plans/connecticut/). Our [national guaranteed-issue guide](/faqs/medicare-guaranteed-issue/) explains how other qualifying events can create protections. Confirm the rule and its deadline for your own application."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Leaving Medicare Advantage for Original Medicare",
+      "text": "Proving prior coverage when you leave Advantage",
       "id": "advantage-to-original"
     },
     {
       "type": "paragraph",
-      "content": "Treat this as three coordinated decisions: the Medicare election, any Medigap application and prescription coverage. Medicare’s [Open Enrollment guidance](https://www.medicare.gov/health-drug-plans/open-enrollment) notes that returning to Original Medicare may require a separate drug plan and that Medigap purchase opportunities are limited. Do not treat an agent’s estimate as an issued policy."
-    },
-    {
-      "type": "list",
-      "items": [
-        "Ask the prospective Medigap insurer to identify the applicable protection or underwriting requirements and confirm acceptance and the requested effective date.",
-        "Confirm how and when your Advantage enrollment will end under the election period you are using.",
-        "Compare a compatible stand-alone Part D plan if you need prescription coverage, and coordinate its start with the change.",
-        "Keep written confirmations and verify which coverage applies to appointments and refills around the transition."
-      ],
-      "ordered": true
+      "content": "A preexisting condition waiting period can last up to six months without enough qualifying prior coverage. Ask the insurer to evaluate the exact days you were covered and any breaks. Have a group coverage certificate, Advantage termination notice or old Medigap records available. Ask CHOICES for help if dates are missing."
     },
     {
       "type": "paragraph",
-      "content": "Read our [Advantage-to-Medicare-Supplement guide](/faqs/switch-medicare-advantage-to-medicare-supplement/) for the national process. If you have employer or retiree coverage, consult its benefits administrator before making changes."
+      "content": "For example, someone receiving cancer treatment might plan to return to Original Medicare on January 1 with another infusion booked for January 6. Ask the supplement insurer for written confirmation of how it will handle the January claim. Give the clinic the new billing information before the visit."
+    },
+    {
+      "type": "paragraph",
+      "content": "Use the [steps for returning to Original Medicare](/faqs/switch-medicare-advantage-to-medicare-supplement/) to coordinate the transition. Have Medicare verify the election date and compare [Connecticut prescription plans](/medicare-part-d/connecticut/) if you need to replace drug coverage. Your supplement does not enroll you in Part D."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare plans and carriers before submitting applications",
+      "text": "Compare the bill after the switch",
       "id": "compare-plans"
     },
     {
       "type": "paragraph",
-      "content": "Fairfield County residents using New York specialists should verify those offices under each proposed Advantage plan. In eastern Connecticut, include referral care in Rhode Island or Massachusetts if that is part of your actual care pattern. Medigap comparisons should hold the benefit design constant; Advantage comparisons must also include the specific network and service area."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Comparison in Connecticut",
-        "What to verify"
-      ],
-      "rows": [
-        [
-          "Same eligible plan across issuers",
-          "Match benefits, payment frequency, membership assumptions and effective dates."
-        ],
-        [
-          "An under-65 offer versus an age-65-and-older offer",
-          "Use the applicant’s actual eligibility; an advertised plan may not be available to both."
-        ],
-        [
-          "Lower premium after a coverage gap",
-          "Consider any remaining pre-existing-condition limitation as well as monthly cost."
-        ]
-      ]
+      "content": "Imagine your monthly premium goes from $255 to $235 for the same standardized plan. Over twelve months the difference would be $240. If the new carrier requires a $30 annual membership, that leaves $210. Ask if the premium is due in advance and budget for overlapping bills during the 30-day replacement review."
     },
     {
       "type": "paragraph",
-      "content": "For standard benefits, Plan G covers Part B excess charges while Plan N does not; Plan N also has copays of up to $20 for some office visits and up to $50 for an emergency-room visit that does not lead to inpatient admission. Neither covers the Part B deductible. Compare [Medicare’s benefit chart](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits) before trading benefits for a lower premium. Federal restrictions on Plans C and F for people newly eligible for Medicare on or after January 1, 2020 still apply."
+      "content": "If you are changing letters too, compare more than the premiums. Standard Plan G covers Part B excess charges. Plan N can leave those charges and certain office and emergency copays to you. Neither pays the annual Part B deductible."
     },
     {
       "type": "table",
@@ -219,17 +188,9 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Compare the full year’s expected costs, not just a monthly premium. Record each quote’s date, coverage year and assumptions. For an Advantage plan, include medical copays and the medical out-of-pocket limit; for drug coverage, price the same prescription list at the same pharmacies. This guide does not rank carriers or identify one best plan for every resident."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use the [Connecticut Part D guide](/medicare-part-d/connecticut/) for drug-plan comparisons. If age or disability affects your Medigap choices, see [Medicare under 65 in Connecticut](/medicare-by-state/connecticut/medicare-under-65/). Before dropping coverage because of cost, review [help paying Medicare costs in Connecticut](/medicare-by-state/connecticut/help-paying-medicare-costs/)."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "What changes nationally, by state and by county",
+      "text": "Which rules depend on where you live?",
       "id": "differences"
     },
     {
@@ -247,8 +208,8 @@
         ],
         [
           "Connecticut",
-          "The state Medigap protections described above",
-          "Your age, coverage history, benefit choice or application date may determine access"
+          "Ongoing supplement enrollment",
+          "Check available letters and any credit for previous coverage."
         ],
         [
           "County, service area and local providers",
@@ -265,37 +226,38 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Moving, losing coverage or receiving a termination notice",
+      "text": "What if you are moving out of Connecticut?",
       "id": "moving"
     },
     {
       "type": "paragraph",
-      "content": "A qualifying move can create a Special Enrollment Period for Advantage or Part D. If you notify the plan before an eligible move, the opportunity generally begins the month before the move and lasts through two full months afterward. Medicare also describes other events with different deadlines, including Medicaid loss and plan termination. Check the [specific event on Medicare.gov](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods) rather than applying one deadline to every situation."
+      "content": "Before a permanent move, ask whether your current supplement can continue at the destination and what the company will charge. Connecticut’s year-round rules may differ from the protections where you are going. Review [federal purchase rights](/faqs/medicare-guaranteed-issue/) before canceling a contract that you could keep."
     },
     {
       "type": "paragraph",
-      "content": "A Medigap replacement is a separate question. Tell your insurer about a permanent address change and ask whether the existing policy can continue and whether the rate changes. Before replacing it, confirm the destination state’s protections. Temporary travel and a permanent move should not be treated as the same event. Keep termination letters and other evidence needed to document a protected application."
+      "content": "For medical or drug plans tied to a service area, use the new address to check which options remain. Someone moving from Stamford to New York should verify each prescription and pharmacy even if the same carrier operates in both states."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Your coverage-change checklist",
+      "text": "Documents for a CHOICES counselor",
       "id": "checklist"
     },
     {
       "type": "list",
       "items": [
-        "Write down the current and proposed coverage, policy or plan IDs, and reason for switching.",
-        "Document the Medicare election period and any separate Medigap right, including all dates and eligibility evidence.",
-        "Compare exact benefits, providers, pharmacies and annual costs using the same assumptions.",
-        "Obtain written acceptance and effective dates, then coordinate the old coverage’s end date through the appropriate process.",
-        "Confirm cards and enrollment records; check the first refill or appointment after the transition."
-      ],
-      "ordered": true
+        "Bring the rate notice and the page of the state rate list showing each proposed policy.",
+        "Write down the last covered day under each prior contract and identify any gaps.",
+        "Request a dated explanation of how the new insurer will handle care already in progress."
+      ]
     },
     {
       "type": "paragraph",
-      "content": "Ask about any applicable Medigap replacement free-look rights and premium obligations before canceling a policy; [Medicare explains switching and cancellation considerations](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies). For free, independent help in Connecticut, contact [Connecticut CHOICES](https://portal.ct.gov/ads/programs-and-services/choices) at **1-800-994-9422**. Medicare is available at **1-800-633-4227** (TTY **1-877-486-2048**)."
+      "content": "For individual counseling, call [Connecticut CHOICES](https://portal.ct.gov/ads/programs-and-services/choices) at **1-800-994-9422**. You can also call Medicare at **1-800-633-4227** (TTY **1-877-486-2048**)."
+    },
+    {
+      "type": "paragraph",
+      "content": "Related guides include [Medicare before age 65 in Connecticut](/medicare-by-state/connecticut/medicare-under-65/) and [help with Medicare costs in Connecticut](/medicare-by-state/connecticut/help-paying-medicare-costs/)."
     },
     {
       "type": "heading",
@@ -305,7 +267,7 @@
     },
     {
       "type": "paragraph",
-      "content": "Reviewed December 11, 2026. State protections and implementation guidance can change. Plan availability, networks and drug details must be checked for the intended coverage year. Examples are illustrative and are not insurance quotes or individual eligibility decisions."
+      "content": "Reviewed December 18, 2026. Examples illustrate decisions and dates. Verify premiums, providers and prescription coverage for your address and plan year."
     },
     {
       "type": "list",
@@ -318,18 +280,17 @@
         "[Medicare: changing Medigap](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies)",
         "[Connecticut CHOICES](https://portal.ct.gov/ads/programs-and-services/choices)",
         "[Medicare: standardized Medigap benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)"
-      ],
-      "ordered": false
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Does Connecticut community rating prevent all premium increases?",
-      "a": "No. Community rating is different from a rate guarantee. Approved increases can affect policyholders, so compare the current premium and effective date."
+      "q": "Does guaranteed acceptance mean immediate payment for every condition?",
+      "a": "Acceptance establishes that you can obtain the eligible policy. Ask the insurer whether it will apply any waiting period and how it credited previous insurance."
     },
     {
-      "q": "Can someone under 65 choose every Medigap policy in Connecticut?",
-      "a": "Do not assume so. CHOICES identifies ongoing under-65 access to Plans A, B and D, plus Plan C for people eligible for Medicare before 2020. Confirm current eligible offerings with the insurer or CHOICES."
+      "q": "Will a different drug plan reduce my Medigap rate?",
+      "a": "These are separately priced contracts. Compare the drug plan using a full year of pharmacy costs and compare supplements using their own premiums and medical benefits."
     }
   ],
   "sources": [
@@ -365,5 +326,6 @@
       "Medicare: standardized Medigap benefits",
       "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
     ]
-  ]
+  ],
+  "modified": "2026-12-18"
 }

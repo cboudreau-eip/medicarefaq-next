@@ -4,28 +4,32 @@
   "name": "South Dakota",
   "title": "Changing Medicare Coverage in South Dakota",
   "seoTitle": "Changing Medicare Coverage in South Dakota: Switching Guide",
-  "description": "Review South Dakota Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.",
-  "checked": "December 12, 2026",
+  "description": "Check South Dakota Medicare SELECT hospital rules, understand deductible notices and compare replacement coverage before a planned referral or permanent move.",
+  "checked": "December 18, 2026",
   "date": "2026-12-12",
   "ship": "South Dakota SHIINE",
   "phone": "1-888-854-5321",
   "shipUrl": "https://www.shiphelp.org/ships/south-dakota/",
   "path": "/medicare-by-state/south-dakota/changing-medicare-coverage/",
   "keyTakeaways": [
-    "South Dakota distinguishes standard Medigap from network-based SELECT; changes to Medicare deductibles alone do not require replacing a policy.",
-    "A Medigap purchase right and a Medicare Advantage election period are separate checks.",
-    "Confirm replacement approval, providers, prescriptions and start dates before ending current coverage."
+    "A change in a Medicare deductible does not force you to replace your supplement.",
+    "For a SELECT policy, check the hospital that will admit you for planned treatment.",
+    "If you qualify for Medicare through disability, ask about South Dakota’s six-month opportunity when Part B starts."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the coverage change you want",
+      "text": "Does the letter about your deductible mean you have to switch?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "In South Dakota, review what a proposed replacement changes beyond the premium. A Medicare SELECT offer may restrict hospital access, and an annual Medicare deductible update does not by itself mean your existing supplement needs replacing."
+      "content": "If a notice says Medicare is changing its deductibles, take out the benefit chart for your current supplement. South Dakota’s Division of Insurance explains that a change in the Medicare amount alone does not require a new policy. If your supplement covers the deductible, its benefit adjusts with the amount."
+    },
+    {
+      "type": "paragraph",
+      "content": "That is different from adding a benefit. Standard Plan G covers the Part A inpatient deductible but leaves the Part B deductible to you. An annual Medicare update will not turn G into a contract that pays both. Ask the company to separate the benefit update from any change in the premium."
     },
     {
       "type": "table",
@@ -50,12 +54,12 @@
     },
     {
       "type": "paragraph",
-      "content": "For the broader coverage comparison, start with the [South Dakota Medicare hub](/medicare-by-state/south-dakota/). The optional comparison form below does not change or cancel your current coverage."
+      "content": "The [South Dakota Medicare hub](/medicare-by-state/south-dakota/) explains your coverage options. Using the comparison form below will not change your enrollment."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Match the change to a Medicare enrollment window",
+      "text": "When can you make the change?",
       "id": "timing"
     },
     {
@@ -73,8 +77,8 @@
         ],
         [
           "January 1–March 31, for current Advantage enrollees",
-          "Make one Advantage change or return to Original Medicare and add Part D",
-          "Generally the first of the following month"
+          "Switch Advantage plans once or return to Original Medicare with the option to join Part D",
+          "Usually the first day of the month after the plan receives your request"
         ],
         [
           "A qualifying Special Enrollment Period",
@@ -85,29 +89,25 @@
     },
     {
       "type": "paragraph",
-      "content": "These are federal health and drug-plan rules. They do not independently guarantee acceptance into Medigap. See [Medicare’s enrollment guidance](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan) and our [Medicare enrollment-period guide](/original-medicare/medicare-enrollment-periods/)."
+      "content": "A letter announcing new Medicare costs does not give you a new election for a health or prescription plan. If you want to switch those benefits, consult the [federal enrollment schedule](/original-medicare/medicare-enrollment-periods/). A Medigap application follows its own rules and can involve a medical review."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "South Dakota: SELECT networks and reasons to replace coverage",
+      "text": "When a lower supplement price comes with a hospital network",
       "id": "medigap"
     },
     {
       "type": "paragraph",
-      "content": "[South Dakota’s Division of Insurance](https://dlr.sd.gov/insurance/medicare_supplement_policies.aspx) explains that Medicare SELECT requires network hospitals and restricts non-network payments except in emergencies. Before replacing standard Medigap with SELECT, check the hospitals used for scheduled care, including referral destinations outside your immediate community."
+      "content": "South Dakota describes Medicare SELECT as a form of supplement insurance that requires participating hospitals for full benefits and restricts payment at other hospitals outside emergencies. Before signing, ask the carrier to check each facility where you receive scheduled care."
     },
     {
       "type": "paragraph",
-      "content": "The division also says Medicare deductible changes do not require a supplement replacement. Your policy’s coverage adjusts where the policy covers that deductible; this does not add a deductible benefit your chosen letter never included. Ask the insurer to explain the annual benefit update before responding to a sales claim that you must switch."
+      "content": "Consider someone in Pierre whose surgeon operates in Sioux Falls. It is possible to confirm that the surgeon accepts Medicare and still have an unanswered question about the hospital. Ask for the facility name, street address and network status in writing. Check where rehabilitation would take place too."
     },
     {
       "type": "paragraph",
-      "content": "South Dakota describes six-month Medigap enrollment opportunities at age 65 and for under-65 residents qualifying through disability when Part B begins. Initial enrollment is separate from a later replacement application. Confirm a specific guaranteed-issue event or underwriting approval when changing after the protected period."
-    },
-    {
-      "type": "paragraph",
-      "content": "The state’s [actively marketing company directory](https://dlr.sd.gov/insurance/company_listings/medicare_supplement.aspx) labels its individual-company list May 2025. It includes Avera Health Plans and Mutual of Omaha, among others. Use it to identify companies to contact, then verify current products, eligible applicants and rates. A directory listing does not prove a particular offer is available today."
+      "content": "The state gives people under 65 who qualify through disability a six-month enrollment period starting with Part B. Federal Medigap open enrollment lasts six months from the first month you are both 65 or older and enrolled in Part B. A later replacement can require underwriting. Compare the [South Dakota supplement options](/medicare-supplement-plans/south-dakota/) while your protection is active."
     },
     {
       "type": "table",
@@ -131,71 +131,32 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Illustrative example: a Rapid City resident is offered a lower-priced SELECT policy but receives planned treatment at a distant hospital. The resident confirms that hospital’s network status and payment rules before deciding whether the premium difference is worthwhile. Emergency exceptions do not establish coverage for planned out-of-network care."
-    },
-    {
-      "type": "paragraph",
-      "content": "For benefits and policy options, read the [South Dakota Medicare Supplement guide](/medicare-supplement-plans/south-dakota/). Our [national guaranteed-issue guide](/faqs/medicare-guaranteed-issue/) explains how other qualifying events can create protections. Confirm the rule and its deadline for your own application."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Leaving Medicare Advantage for Original Medicare",
+      "text": "Keeping your treatment schedule when leaving Advantage",
       "id": "advantage-to-original"
     },
     {
       "type": "paragraph",
-      "content": "Treat this as three coordinated decisions: the Medicare election, any Medigap application and prescription coverage. Medicare’s [Open Enrollment guidance](https://www.medicare.gov/health-drug-plans/open-enrollment) notes that returning to Original Medicare may require a separate drug plan and that Medigap purchase opportunities are limited. Do not treat an agent’s estimate as an issued policy."
-    },
-    {
-      "type": "list",
-      "items": [
-        "Ask the prospective Medigap insurer to identify the applicable protection or underwriting requirements and confirm acceptance and the requested effective date.",
-        "Confirm how and when your Advantage enrollment will end under the election period you are using.",
-        "Compare a compatible stand-alone Part D plan if you need prescription coverage, and coordinate its start with the change.",
-        "Keep written confirmations and verify which coverage applies to appointments and refills around the transition."
-      ],
-      "ordered": true
+      "content": "A Medicare SELECT policy works alongside Original Medicare. It will not pay the copays on an existing Advantage plan. If your goal is to [switch from Advantage to a supplement](/faqs/switch-medicare-advantage-to-medicare-supplement/), establish when you can return to Original Medicare and whether your application is protected by a [guaranteed issue right](/faqs/medicare-guaranteed-issue/)."
     },
     {
       "type": "paragraph",
-      "content": "Read our [Advantage-to-Medicare-Supplement guide](/faqs/switch-medicare-advantage-to-medicare-supplement/) for the national process. If you have employer or retiree coverage, consult its benefits administrator before making changes."
+      "content": "Ask the hospital which insurer it will bill on the surgery date. Check any previous authorization with the new coverage and give the admissions office updated cards. If you need separate drug insurance, compare [South Dakota Part D plans](/medicare-part-d/south-dakota/) before the old pharmacy benefit ends."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare plans and carriers before submitting applications",
+      "text": "How to use the state insurer directory",
       "id": "compare-plans"
     },
     {
       "type": "paragraph",
-      "content": "For South Dakota, compare current written offers from directory-listed insurers such as Avera Health Plans and Mutual of Omaha only after confirming that each offers the desired design to you. Separate standard Medigap from SELECT and high-deductible versions. For Advantage, verify the exact plan and county rather than assuming all products under a carrier name share a network."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Comparison in South Dakota",
-        "What to verify"
-      ],
-      "rows": [
-        [
-          "Standard Medigap versus SELECT",
-          "Check planned-care hospitals and non-network payment rules."
-        ],
-        [
-          "Avera versus Mutual of Omaha directory starting points",
-          "Confirm current available designs and equivalent written offers."
-        ],
-        [
-          "Existing policy versus a deductible-change sales pitch",
-          "Verify the existing benefit adjustment before replacing."
-        ]
-      ]
+      "content": "The state directory gives you companies to contact. A listing does not confirm the company currently sells a particular plan in your ZIP code. Ask for the policy form, whether it is SELECT or regular coverage and the premium for your planned effective date."
     },
     {
       "type": "paragraph",
-      "content": "For standard benefits, Plan G covers Part B excess charges while Plan N does not; Plan N also has copays of up to $20 for some office visits and up to $50 for an emergency-room visit that does not lead to inpatient admission. Neither covers the Part B deductible. Use [Medicare’s benefit chart](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits) to compare costs you would retain. Federal restrictions on Plans C and F for people newly eligible for Medicare on or after January 1, 2020 still apply. Comparing benefits does not establish that a particular replacement is protected for your application."
+      "content": "A proposed $28 monthly reduction saves $336 over a year at unchanged rates. If the cheaper option would add four trips costing you $95 each for transportation and lodging, that is $380 in travel alone. Ask about the charge for a planned admission outside the network before making the trade."
     },
     {
       "type": "table",
@@ -223,17 +184,9 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Compare the full year’s expected costs, not just a monthly premium. Record each quote’s date, coverage year and assumptions. For an Advantage plan, include medical copays and the medical out-of-pocket limit; for drug coverage, price the same prescription list at the same pharmacies. This guide does not rank carriers or identify one best plan for every resident."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use the [South Dakota Part D guide](/medicare-part-d/south-dakota/) for drug-plan comparisons. If age or disability affects your choices, see [Medicare under 65 in South Dakota](/medicare-by-state/south-dakota/medicare-under-65/). Before dropping coverage because of cost, review [help paying Medicare costs in South Dakota](/medicare-by-state/south-dakota/help-paying-medicare-costs/)."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "What changes nationally, by state and by county",
+      "text": "Which rules depend on where you live?",
       "id": "differences"
     },
     {
@@ -251,8 +204,8 @@
         ],
         [
           "South Dakota",
-          "The state Medigap protections described above",
-          "Your age, coverage history, benefit choice or application date may determine access"
+          "Disability enrollment and SELECT policies",
+          "Confirm when your enrollment protection ends and which hospitals participate."
         ],
         [
           "County, service area and local providers",
@@ -269,37 +222,38 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Moving, losing coverage or receiving a termination notice",
+      "text": "A trip to a referral center or a permanent move?",
       "id": "moving"
     },
     {
       "type": "paragraph",
-      "content": "A qualifying move can create a Special Enrollment Period for Advantage or Part D. If you notify the plan before an eligible move, the opportunity generally begins the month before the move and lasts through two full months afterward. Medicare also describes other events with different deadlines, including Medicaid loss and plan termination. Check the [specific event on Medicare.gov](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods) rather than applying one deadline to every situation."
+      "content": "An appointment in another state generally leaves your home address unchanged. If you relocate permanently and can no longer use a SELECT network, ask the company about replacement rights before you cancel. Keep its service-area letter."
     },
     {
       "type": "paragraph",
-      "content": "A Medigap replacement is a separate question. Tell your insurer about a permanent address change and ask whether the existing policy can continue and whether the rate changes. Before replacing it, confirm the destination state’s protections. Temporary travel and a permanent move should not be treated as the same event. Keep termination letters and other evidence needed to document a protected application."
+      "content": "With Advantage or Part D, a qualifying move reported before departure can open an election the month before you move and keep it open for two full months afterward. Give Medicare the date of the move and the new ZIP code. Ask which day the new coverage will begin."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Your coverage-change checklist",
+      "text": "A final check before the hospital books your admission",
       "id": "checklist"
     },
     {
       "type": "list",
       "items": [
-        "Write down the current and proposed coverage, policy or plan IDs, and reason for switching.",
-        "Document the Medicare election period and any separate Medigap right, including all dates and eligibility evidence.",
-        "Compare exact benefits, providers, pharmacies and annual costs using the same assumptions.",
-        "Obtain written acceptance and effective dates, then coordinate the old coverage’s end date through the appropriate process.",
-        "Confirm cards and enrollment records; check the first refill or appointment after the transition."
-      ],
-      "ordered": true
+        "Have the surgeon’s scheduler confirm the exact facility and planned service date.",
+        "Have the carrier identify the hospital network used by the proposed policy.",
+        "Keep the old supplement during the replacement review and account for both premiums until you decide which to keep."
+      ]
     },
     {
       "type": "paragraph",
-      "content": "Ask about any applicable Medigap replacement free-look rights and premium obligations before canceling a policy; [Medicare explains switching and cancellation considerations](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies). For free, independent help in South Dakota, contact [South Dakota SHIINE](https://www.shiphelp.org/ships/south-dakota/) at **1-888-854-5321**. Medicare is available at **1-800-633-4227** (TTY **1-877-486-2048**)."
+      "content": "For individual counseling, call [South Dakota SHIINE](https://www.shiphelp.org/ships/south-dakota/) at **1-888-854-5321**. You can also call Medicare at **1-800-633-4227** (TTY **1-877-486-2048**)."
+    },
+    {
+      "type": "paragraph",
+      "content": "Related guides include [Medicare before age 65 in South Dakota](/medicare-by-state/south-dakota/medicare-under-65/) and [help with Medicare costs in South Dakota](/medicare-by-state/south-dakota/help-paying-medicare-costs/)."
     },
     {
       "type": "heading",
@@ -309,7 +263,7 @@
     },
     {
       "type": "paragraph",
-      "content": "Reviewed December 12, 2026. State protections and implementation guidance can change. Plan availability, networks and drug details must be checked for the intended coverage year. Examples are illustrative and are not insurance quotes or individual eligibility decisions."
+      "content": "Reviewed December 18, 2026. Examples illustrate decisions and dates. Verify premiums, providers and prescription coverage for your address and plan year."
     },
     {
       "type": "list",
@@ -322,22 +276,17 @@
         "[Medicare: changing Medigap](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies)",
         "[South Dakota SHIINE](https://www.shiphelp.org/ships/south-dakota/)",
         "[Medicare: Medigap benefit comparison](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)"
-      ],
-      "ordered": false
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Must I replace South Dakota Medigap when Medicare deductibles change?",
-      "a": "No. The regulator says deductible changes alone do not require replacement. Ask how your existing letter covers the updated deductible; it does not gain benefits that were never included."
+      "q": "If my local emergency room is covered, is planned surgery there covered too?",
+      "a": "The emergency exception does not establish network status for elective services. Ask the SELECT insurer to confirm scheduled admissions separately."
     },
     {
-      "q": "Is Medicare SELECT identical to standard Medigap for hospital access?",
-      "a": "No. SELECT can require network hospitals and restrict non-network payments except in emergencies. Check planned-care locations before switching."
-    },
-    {
-      "q": "Does the state’s company list guarantee a current quote?",
-      "a": "No. The individual-company list is dated May 2025. Confirm current availability, eligibility and price directly with the insurer."
+      "q": "Can SHIINE help me check a sales letter?",
+      "a": "Yes. Have the notice and policy schedule ready so a counselor can help distinguish a Medicare benefit update from an offer to replace your insurance."
     }
   ],
   "sources": [
@@ -373,5 +322,6 @@
       "Medicare: Medigap benefit comparison",
       "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
     ]
-  ]
+  ],
+  "modified": "2026-12-18"
 }

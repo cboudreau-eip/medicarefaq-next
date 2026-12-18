@@ -1,0 +1,247 @@
+{
+  "checked": "2026-12-18T13:27:41.031Z",
+  "base": "http://localhost:3042",
+  "ok": true,
+  "results": [
+    {
+      "key": "georgia-changing-coverage",
+      "url": "http://localhost:3042/medicare-by-state/georgia/changing-medicare-coverage/",
+      "words": 1358,
+      "ctaFraction": 0.186,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "tennessee-changing-coverage",
+      "url": "http://localhost:3042/medicare-by-state/tennessee/changing-medicare-coverage/",
+      "words": 1353,
+      "ctaFraction": 0.191,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "utah-changing-coverage",
+      "url": "http://localhost:3042/medicare-by-state/utah/changing-medicare-coverage/",
+      "words": 1384,
+      "ctaFraction": 0.186,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "connecticut-changing-coverage",
+      "url": "http://localhost:3042/medicare-by-state/connecticut/changing-medicare-coverage/",
+      "words": 1356,
+      "ctaFraction": 0.192,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "south-dakota-changing-coverage",
+      "url": "http://localhost:3042/medicare-by-state/south-dakota/changing-medicare-coverage/",
+      "words": 1329,
+      "ctaFraction": 0.209,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/medicare-by-state/georgia/",
+      "status": 200
+    },
+    {
+      "path": "/original-medicare/medicare-enrollment-periods/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/georgia/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-guaranteed-issue/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/switch-medicare-advantage-to-medicare-supplement/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/georgia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/georgia/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/georgia/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/tennessee/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/tennessee/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/tennessee/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/tennessee/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/tennessee/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/utah/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/utah/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/utah/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/utah/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/utah/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/connecticut/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/connecticut/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/connecticut/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/connecticut/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/connecticut/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/south-dakota/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/south-dakota/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/south-dakota/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/south-dakota/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/south-dakota/help-paying-medicare-costs/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}
