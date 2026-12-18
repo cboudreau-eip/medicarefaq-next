@@ -4,28 +4,32 @@
   "name": "Wyoming",
   "title": "Changing Medicare Coverage in Wyoming",
   "seoTitle": "Changing Medicare Coverage in Wyoming: Switching Guide",
-  "description": "Review Wyoming Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.",
-  "checked": "December 7, 2026",
+  "description": "Check Wyoming’s Medigap birthday deadline, compare Plan N and high-deductible G replacements and plan a switch if you travel across state lines for care.",
+  "checked": "December 18, 2026",
   "date": "2026-12-07",
   "ship": "Wyoming State Health Insurance Information Program (WSHIIP)",
   "phone": "1-800-856-4398",
   "shipUrl": "https://www.wyomingseniors.com/services/wyoming-state-health-insurance-information-program",
   "path": "/medicare-by-state/wyoming/changing-medicare-coverage/",
   "keyTakeaways": [
-    "Wyoming’s protected replacement window starts on the birthday and ends 63 days afterward; use the state’s benefit chart to compare designs.",
-    "A Medigap purchase right and a Medicare Advantage election period are separate checks.",
-    "Confirm replacement approval, providers, prescriptions and start dates before ending current coverage."
+    "Wyoming opens its protected supplement window on your actual birthday and closes it 63 days later.",
+    "A qualifying replacement offers comparable or lesser benefits.",
+    "Check the direction of a plan change before giving up a benefit you may want back."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the coverage change you want",
+      "text": "Could you switch back to your old Wyoming supplement?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Wyoming’s birthday rule can protect a qualifying Medigap replacement, but comparing premiums alone is not enough. The old and new benefits must fit the state’s replacement rules. Rural residents should also consider where they obtain specialty care before switching between Original Medicare and Medicare Advantage."
+      "content": "A Cheyenne resident with standard Plan G is offered a much lower price for high-deductible G. The question worth asking now is whether next year’s birthday would let her reverse the change if her medical bills rise."
+    },
+    {
+      "type": "paragraph",
+      "content": "Wyoming evaluates what the proposed policy adds to the one you hold at the time of application. The direction of a switch matters. Keep the complete benefit schedule for each offer, including the page that explains when the insurer starts paying."
     },
     {
       "type": "table",
@@ -50,12 +54,12 @@
     },
     {
       "type": "paragraph",
-      "content": "For the broader coverage comparison, start with the [Wyoming Medicare hub](/medicare-by-state/wyoming/). The optional comparison form below does not change or cancel your current coverage."
+      "content": "The [Wyoming Medicare hub](/medicare-by-state/wyoming/) explains your coverage options. Using the comparison form below will not change your enrollment."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Match the change to a Medicare enrollment window",
+      "text": "When can you make the change?",
       "id": "timing"
     },
     {
@@ -73,8 +77,8 @@
         ],
         [
           "January 1–March 31, for current Advantage enrollees",
-          "Make one Advantage change or return to Original Medicare and add Part D",
-          "Generally the first of the following month"
+          "Switch Advantage plans once or return to Original Medicare with the option to join Part D",
+          "Usually the first day of the month after the plan receives your request"
         ],
         [
           "A qualifying Special Enrollment Period",
@@ -85,25 +89,25 @@
     },
     {
       "type": "paragraph",
-      "content": "These are federal health and drug-plan rules. They do not independently guarantee acceptance into Medigap. See [Medicare’s enrollment guidance](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan) and our [Medicare enrollment-period guide](/original-medicare/medicare-enrollment-periods/)."
+      "content": "For a birthday on April 20, the Wyoming window begins April 20 and ends June 22, 63 days later. Someone applying on April 1 would be early. This calendar applies to eligible supplement replacements. Use [Medicare’s election periods](/original-medicare/medicare-enrollment-periods/) for health and prescription plan changes."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Wyoming’s birthday window and replacement-benefit limits",
+      "text": "Read the Wyoming replacement chart from your current plan",
       "id": "medigap"
     },
     {
       "type": "paragraph",
-      "content": "Wyoming’s current [Chapter 35 rule](https://rules.wyo.gov/AjaxHandler.ashx?RULE_VERSION_ID=24713&handler=GetRuleVersionHTML), effective June 4, 2025, protects qualifying voluntary Medigap replacements with comparable or lesser benefits. The application window begins on the birthday and ends 63 days afterward. It is not a window starting on the first day of the birthday month."
+      "content": "Chapter 35 protects a voluntary change from an existing supplement to one with comparable or lesser benefits. A significant benefit missing from the current policy can take the new offer outside that protection. You can shop with other issuers."
     },
     {
       "type": "paragraph",
-      "content": "Use the Department of Insurance’s [Birthday Rule Resource Sheet](https://doi.wyo.gov/consumers) to check the exact pairing. Its chart lists Plan N to Plan N, and high-deductible G to high-deductible G. Standard Plan G has a broader listed set of replacements. A high deductible is a substantive benefit difference, not just a cheaper version that can always be reversed."
+      "content": "Find your starting policy in the Department of Insurance’s Birthday Rule Resource Sheet. For Plan N, the chart shows another Plan N. For high-deductible G, look for high-deductible G. Moving up to regular G would give you benefits before meeting the high deductible."
     },
     {
       "type": "paragraph",
-      "content": "Confirm the current letter, any high-deductible or SELECT feature, and the proposed policy in writing. Ask the receiving insurer to confirm protected acceptance and the start date before canceling. This replacement opportunity requires existing Medigap; it should not be treated as a first-time purchase right for an Advantage member or someone under 65 without a supplement."
+      "content": "If you start with standard G, ask the new company to identify the chart entry for the proposed policy and explain what you would lose. Review [Wyoming supplement options](/medicare-supplement-plans/wyoming/) together with the chart. A change outside the chart may require medical review unless another [guaranteed issue opportunity](/faqs/medicare-guaranteed-issue/) applies."
     },
     {
       "type": "table",
@@ -127,46 +131,32 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Illustrative scenario: a Casper resident is offered a much lower premium for high-deductible G than for the current standard G. Compare the extra out-of-pocket exposure, not just the savings. Ask what future replacement rights would be available after taking the high-deductible policy; the state chart does not list an automatic birthday upgrade back to standard G."
-    },
-    {
-      "type": "paragraph",
-      "content": "For benefits and policy options, read the [Wyoming Medicare Supplement guide](/medicare-supplement-plans/wyoming/). Our [national guaranteed-issue guide](/faqs/medicare-guaranteed-issue/) explains how other qualifying events can create protections. Confirm the rule and its deadline for your own application."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Leaving Medicare Advantage for Original Medicare",
+      "text": "Planning care outside Wyoming",
       "id": "advantage-to-original"
     },
     {
       "type": "paragraph",
-      "content": "Treat this as three coordinated decisions: the Medicare election, any Medigap application and prescription coverage. Medicare’s [Open Enrollment guidance](https://www.medicare.gov/health-drug-plans/open-enrollment) notes that returning to Original Medicare may require a separate drug plan and that Medigap purchase opportunities are limited. Do not treat an agent’s estimate as an issued policy."
-    },
-    {
-      "type": "list",
-      "items": [
-        "Ask the prospective Medigap insurer to identify the applicable protection or underwriting requirements and confirm acceptance and the requested effective date.",
-        "Confirm how and when your Advantage enrollment will end under the election period you are using.",
-        "Compare a compatible stand-alone Part D plan if you need prescription coverage, and coordinate its start with the change.",
-        "Keep written confirmations and verify which coverage applies to appointments and refills around the transition."
-      ],
-      "ordered": true
+      "content": "A person traveling from Cheyenne to Fort Collins for follow-up visits should ask the Colorado practice about the exact insurance it accepts. For an Advantage plan, have the insurer check the physician, testing facility and hospital separately, including rules for a planned out-of-state visit."
     },
     {
       "type": "paragraph",
-      "content": "Read our [Advantage-to-Medicare-Supplement guide](/faqs/switch-medicare-advantage-to-medicare-supplement/) for the national process. If you have employer or retiree coverage, consult its benefits administrator before making changes."
+      "content": "If you decide to [return to Original Medicare](/faqs/switch-medicare-advantage-to-medicare-supplement/), check your right to buy a first supplement before leaving your network. The birthday provision requires an existing supplement. Compare [Wyoming Part D coverage](/medicare-part-d/wyoming/) for refills at home and ask how you could obtain medicine during a longer stay in Colorado."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare plans and carriers before submitting applications",
+      "text": "How much would a higher deductible save?",
       "id": "compare-plans"
     },
     {
       "type": "paragraph",
-      "content": "For a Cheyenne resident using Colorado specialists or a western Wyoming resident traveling to Utah or Idaho, compare access to the actual treatment facilities. Under an Advantage replacement, check routine follow-up care and referral requirements as well as emergencies. With Medigap, compare the same policy design across insurers and verify whether any SELECT network affects the facilities you use."
+      "content": "Suppose the high-deductible quote costs $80 less each month. At unchanged rates, that leaves $960 over a year to cover more of your own bills. Go through last year’s Medicare Summary Notices and mark the amounts the regular supplement paid."
+    },
+    {
+      "type": "paragraph",
+      "content": "Ask both insurers to walk through one expensive month using the proposed deductible. Which charges count toward it? How much would you need on hand if the hospital stay happened in January, before you had saved more than one month of premium differences?"
     },
     {
       "type": "table",
@@ -194,13 +184,9 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Compare the full year’s expected costs, not just a monthly premium. Record each quote’s date, coverage year and assumptions. For an Advantage plan, include medical copays and the medical out-of-pocket limit; for drug coverage, price the same prescription list at the same pharmacies. This guide does not rank carriers or identify one best plan for every resident."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "What changes nationally, by state and by county",
+      "text": "Which rules depend on where you live?",
       "id": "differences"
     },
     {
@@ -218,8 +204,8 @@
         ],
         [
           "Wyoming",
-          "The state Medigap protections described above",
-          "Your age, coverage history, benefit choice or application date may determine access"
+          "Birthday replacement chart",
+          "Compare the current policy with the proposed one in that order."
         ],
         [
           "County, service area and local providers",
@@ -236,41 +222,38 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Moving, losing coverage or receiving a termination notice",
+      "text": "If you move during your birthday window",
       "id": "moving"
     },
     {
       "type": "paragraph",
-      "content": "A qualifying move can create a Special Enrollment Period for Advantage or Part D. If you notify the plan before an eligible move, the opportunity generally begins the month before the move and lasts through two full months afterward. Medicare also describes other events with different deadlines, including Medicaid loss and plan termination. Check the [specific event on Medicare.gov](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods) rather than applying one deadline to every situation."
+      "content": "A new permanent address in Casper can affect the price you were quoted in Cheyenne. Give the issuing company both the move date and the new ZIP code. Confirm where it will deliver the policy so you have time to review it."
     },
     {
       "type": "paragraph",
-      "content": "A Medigap replacement is a separate question. Tell your insurer about a permanent address change and ask whether the existing policy can continue and whether the rate changes. Before replacing it, confirm the destination state’s protections. Temporary travel and a permanent move should not be treated as the same event. Keep termination letters and other evidence needed to document a protected application."
+      "content": "If an Advantage plan stops serving your new home, ask about the federal move election. A regular trip for treatment across the state line is a different situation from changing your residence."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Your coverage-change checklist",
+      "text": "Before you authorize a replacement",
       "id": "checklist"
     },
     {
       "type": "list",
       "items": [
-        "Write down the current and proposed coverage, policy or plan IDs, and reason for switching.",
-        "Document the Medicare election period and any separate Medigap right, including all dates and eligibility evidence.",
-        "Compare exact benefits, providers, pharmacies and annual costs using the same assumptions.",
-        "Obtain written acceptance and effective dates, then coordinate the old coverage’s end date through the appropriate process.",
-        "Confirm cards and enrollment records; check the first refill or appointment after the transition."
-      ],
-      "ordered": true
+        "Ask the current carrier for the full policy name, deductible and any SELECT designation.",
+        "Save a copy of the state chart and the company’s written explanation of the proposed pairing.",
+        "Keep proof that you applied on time and check the new effective date before canceling your existing benefits."
+      ]
     },
     {
       "type": "paragraph",
-      "content": "Ask about any applicable Medigap replacement free-look rights and premium obligations before canceling a policy; [Medicare explains switching and cancellation considerations](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies). For free, independent help in Wyoming, contact [Wyoming State Health Insurance Information Program (WSHIIP)](https://www.wyomingseniors.com/services/wyoming-state-health-insurance-information-program) at **1-800-856-4398**. Medicare is available at **1-800-633-4227** (TTY **1-877-486-2048**)."
+      "content": "For individual counseling, call [Wyoming State Health Insurance Information Program (WSHIIP)](https://www.wyomingseniors.com/services/wyoming-state-health-insurance-information-program) at **1-800-856-4398**. You can also call Medicare at **1-800-633-4227** (TTY **1-877-486-2048**)."
     },
     {
       "type": "paragraph",
-      "content": "For a separate comparison of prescription coverage, see our [Wyoming Part D guide](/medicare-part-d/wyoming/), including 2027 plan IDs, premiums and pharmacy checks. Coordinate medical and prescription coverage effective dates separately."
+      "content": "Related guides include [Medicare before age 65 in Wyoming](/medicare-by-state/wyoming/medicare-under-65/) and [help with Medicare costs in Wyoming](/medicare-by-state/wyoming/help-paying-medicare-costs/)."
     },
     {
       "type": "heading",
@@ -280,7 +263,7 @@
     },
     {
       "type": "paragraph",
-      "content": "Reviewed December 7, 2026. State protections and implementation guidance can change. Plan availability, networks and drug details must be checked for the intended coverage year. Examples are illustrative and are not insurance quotes or individual eligibility decisions."
+      "content": "Reviewed December 18, 2026. Examples illustrate decisions and dates. Verify premiums, providers and prescription coverage for your address and plan year."
     },
     {
       "type": "list",
@@ -293,18 +276,21 @@
         "[Medicare Special Enrollment Periods](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods)",
         "[Medicare: changing Medigap](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies)",
         "[Wyoming State Health Insurance Information Program (WSHIIP)](https://www.wyomingseniors.com/services/wyoming-state-health-insurance-information-program)"
-      ],
-      "ordered": false
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Does Wyoming’s window start on the first day of my birthday month?",
-      "a": "No. The rule starts the application window on your birthday and ends it 63 days afterward. Confirm both dates and the insurer’s receipt requirements."
+      "q": "Can I apply at the start of my birthday month?",
+      "a": "Only if your window has opened. In Wyoming it starts on the birthday itself."
     },
     {
-      "q": "Can I automatically upgrade high-deductible G to standard G under the birthday rule?",
-      "a": "The state replacement chart lists high-deductible G to high-deductible G. Do not assume an upgrade is protected; ask about any separate right or underwriting before changing coverage."
+      "q": "Does a lower premium prove that the benefits are lower?",
+      "a": "No. Companies can offer the same benefits at different prices. Compare the covered expenses and deductible first."
+    },
+    {
+      "q": "If I already have Plan N, can I shop for another insurer?",
+      "a": "Yes. Ask for Plan N offers and confirm that the company is handling your application under the birthday provision."
     }
   ],
   "sources": [
@@ -340,5 +326,6 @@
       "Wyoming State Health Insurance Information Program (WSHIIP)",
       "https://www.wyomingseniors.com/services/wyoming-state-health-insurance-information-program"
     ]
-  ]
+  ],
+  "modified": "2026-12-18"
 }

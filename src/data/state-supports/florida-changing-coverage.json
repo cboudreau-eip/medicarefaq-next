@@ -4,28 +4,32 @@
   "name": "Florida",
   "title": "Changing Medicare Coverage in Florida",
   "seoTitle": "Changing Medicare Coverage in Florida: Switching Guide",
-  "description": "Review Florida Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.",
-  "checked": "December 11, 2026",
+  "description": "Leaving Florida group health insurance? Check the two-month Medigap rule, document prior benefits and compare new quotes if you had Medicare before age 65.",
+  "checked": "December 18, 2026",
   "date": "2026-12-11",
   "ship": "SHINE",
   "phone": "1-800-963-5337",
   "shipUrl": "https://elderaffairs.org/contact-us/",
   "path": "/medicare-by-state/florida/changing-medicare-coverage/",
   "keyTakeaways": [
-    "Florida provides a two-month Medigap application opportunity after qualifying group health coverage ends; keep the termination notice and confirm your eligibility.",
-    "A Medigap purchase right and a Medicare Advantage election period are separate checks.",
-    "Confirm replacement approval, providers, prescriptions and start dates before ending current coverage."
+    "Use the day group insurance ends to check Florida’s two-month supplement opportunity.",
+    "A Florida resident with Part B before 65 may get another six months to shop at 65.",
+    "Ask the insurer to calculate prior coverage credit for any waiting period."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the coverage change you want",
+      "text": "Which day does your Florida group coverage end?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "A Florida coverage change can start with retirement, the end of employer insurance, a move or a premium increase. Identify what is ending and what you want to replace before comparing prices. A seasonal visit to Florida is different from a permanent move that changes a plan’s service area."
+      "content": "A teacher in Tampa retires in May but stays on the school district’s health policy through June 30. Her last paycheck, final day in the classroom and last insured day all differ. The group insurance end date is the date to give a supplement company when asking about Florida’s two-month rule."
+    },
+    {
+      "type": "paragraph",
+      "content": "Request a letter from the benefits office identifying the type of contract, who was insured and when each person’s coverage terminates. A spouse continuing on a different schedule needs a separate review."
     },
     {
       "type": "table",
@@ -50,12 +54,12 @@
     },
     {
       "type": "paragraph",
-      "content": "For the broader coverage comparison, start with the [Florida Medicare hub](/medicare-by-state/florida/). The optional comparison form below does not change or cancel your current coverage."
+      "content": "The [Florida Medicare hub](/medicare-by-state/florida/) explains your coverage options. Using the comparison form below will not change your enrollment."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Match the change to a Medicare enrollment window",
+      "text": "When can you make the change?",
       "id": "timing"
     },
     {
@@ -73,8 +77,8 @@
         ],
         [
           "January 1–March 31, for current Advantage enrollees",
-          "Make one Advantage change or return to Original Medicare and add Part D",
-          "Generally the first of the following month"
+          "Switch Advantage plans once or return to Original Medicare with the option to join Part D",
+          "Usually the first day of the month after the plan receives your request"
         ],
         [
           "A qualifying Special Enrollment Period",
@@ -85,29 +89,25 @@
     },
     {
       "type": "paragraph",
-      "content": "These are federal health and drug-plan rules. They do not independently guarantee acceptance into Medigap. See [Medicare’s enrollment guidance](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan) and our [Medicare enrollment-period guide](/original-medicare/medicare-enrollment-periods/)."
+      "content": "If Part B is already active, contact the supplement carrier before the group benefits stop. If you delayed Part B while employed, confirm its start with Social Security first. Use the [Medicare enrollment guide](/original-medicare/medicare-enrollment-periods/) to check the separate dates for private medical and prescription plans."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Florida Medigap rights after group coverage ends",
+      "text": "Florida gives qualifying group members a two-month opportunity",
       "id": "medigap"
     },
     {
       "type": "paragraph",
-      "content": "[Florida Statutes section 627.6741](https://www.flsenate.gov/Laws/Statutes/2026/627.6741) provides a two-month application period after termination of group health insurance coverage for Florida residents enrolled in Part B who are 65 or older, or under 65 with Medicare due to disability or end-stage renal disease. Confirm how your group coverage ended and the application deadline with the prospective insurer; a voluntary change of an individual policy is not the same event."
+      "content": "Florida Statutes § 627.6741 protects a request made during the two months following termination of coverage under a group health insurance policy. You must live in Florida, be enrolled in Part B and be at least 65 or qualify for Medicare before 65 because of disability or end-stage renal disease."
     },
     {
       "type": "paragraph",
-      "content": "The statute also protects the initial six-month period tied to Part B for eligible beneficiaries, including those under 65. Someone who had Medicare before 65 gets another Medigap open-enrollment opportunity at 65. The [Florida insurance regulator’s 2026 FAQ](https://www.floir.gov/docs-sf/life-health-libraries/medicare-supplement/medigap-faqs-2026.pdf) explains why reviewing coverage again at 65 can matter for premiums."
+      "content": "Ask the insurer to verify that your former arrangement meets the group policy requirement. Get the last application date in writing. If you are replacing personal insurance after a price increase, look for another basis for [guaranteed acceptance](/faqs/medicare-guaranteed-issue/)."
     },
     {
       "type": "paragraph",
-      "content": "Acceptance and waiting periods are separate questions. Under the Florida statute, at least six months of continuous creditable coverage as of application prevents a preexisting-condition exclusion for the specified protected applicants. A replacement must credit time already served under the original policy for similar benefits against applicable waiting periods. Supply coverage dates rather than assuming a new policy starts every clock again."
-    },
-    {
-      "type": "paragraph",
-      "content": "Outside an applicable enrollment or guaranteed-issue right, ask whether medical underwriting applies before canceling Medigap. Florida’s [consumer overview](https://www.myfloridacfo.com/division/consumers/understanding-insurance/medicare-supplement-insurance-overview) distinguishes protected applications from ordinary shopping. A lower premium quote alone is not acceptance."
+      "content": "Florida also protects a six-month initial enrollment period tied to Part B. If you already had Medicare because of disability and reach 65 with Part B, get fresh [Florida supplement quotes](/medicare-supplement-plans/florida/) during the new six months. Ask what your existing company will charge at 65 before assuming you must switch to get a different price."
     },
     {
       "type": "table",
@@ -131,71 +131,32 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Illustrative transition: a Florida retiree with Part B learns that group coverage will end. Before that date, the retiree obtains the written termination notice, asks two Medigap carriers to confirm the protected application window and compares identical benefits. The retiree then coordinates a Part D start date. The group-coverage deadline does not itself enroll the retiree in any replacement."
-    },
-    {
-      "type": "paragraph",
-      "content": "For benefits and policy options, read the [Florida Medicare Supplement guide](/medicare-supplement-plans/florida/). Our [national guaranteed-issue guide](/faqs/medicare-guaranteed-issue/) explains how other qualifying events can create protections. Confirm the rule and its deadline for your own application."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Leaving Medicare Advantage for Original Medicare",
+      "text": "Is your retirement benefit a group Advantage plan?",
       "id": "advantage-to-original"
     },
     {
       "type": "paragraph",
-      "content": "Treat this as three coordinated decisions: the Medicare election, any Medigap application and prescription coverage. Medicare’s [Open Enrollment guidance](https://www.medicare.gov/health-drug-plans/open-enrollment) notes that returning to Original Medicare may require a separate drug plan and that Medigap purchase opportunities are limited. Do not treat an agent’s estimate as an issued policy."
-    },
-    {
-      "type": "list",
-      "items": [
-        "Ask the prospective Medigap insurer to identify the applicable protection or underwriting requirements and confirm acceptance and the requested effective date.",
-        "Confirm how and when your Advantage enrollment will end under the election period you are using.",
-        "Compare a compatible stand-alone Part D plan if you need prescription coverage, and coordinate its start with the change.",
-        "Keep written confirmations and verify which coverage applies to appointments and refills around the transition."
-      ],
-      "ordered": true
+      "content": "Check the plan card with the benefits administrator. Ask whether enrolling in an individual [Florida Medicare Advantage plan](/medicare-part-c/medicare-advantage-plans/florida/) would end a retiree contribution or change dependent coverage. Find out whether you could ever return."
     },
     {
       "type": "paragraph",
-      "content": "Read our [Advantage-to-Medicare-Supplement guide](/faqs/switch-medicare-advantage-to-medicare-supplement/) for the national process. If you have employer or retiree coverage, consult its benefits administrator before making changes."
+      "content": "If you expect to [leave Advantage for Original Medicare](/faqs/switch-medicare-advantage-to-medicare-supplement/), confirm the effective date and ask who pays for drugs the following month. Compare [Florida Part D plans](/medicare-part-d/florida/) before taking action that could end the employer’s prescription benefits."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare plans and carriers before submitting applications",
+      "text": "Test the quote against an upcoming medical bill",
       "id": "compare-plans"
     },
     {
       "type": "paragraph",
-      "content": "For a Florida resident who spends part of the year elsewhere, compare access at both locations. For Advantage, confirm the exact plan’s routine out-of-area care rules and provider network. For Medigap, distinguish a standard policy from Medicare SELECT and check the treating providers’ Medicare participation. Carrier names alone do not establish that a seasonal address or specialist is covered."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Comparison in Florida",
-        "What to verify"
-      ],
-      "rows": [
-        [
-          "Same Medigap design from two carriers",
-          "Match benefits, application rights, waiting-period credit and discount conditions."
-        ],
-        [
-          "Plan G versus Plan N",
-          "Compare premiums with copays and excess-charge exposure; confirm both offers are available under your acceptance basis."
-        ],
-        [
-          "Standard Medigap versus SELECT",
-          "Check network restrictions, including care during seasonal travel."
-        ]
-      ]
+      "content": "Suppose you have a specialist visit booked for July 10. Ask each insurer both when the policy starts and whether an exclusion could affect that visit. For the protected Florida enrollment situations above, at least six months of continuous creditable coverage as of application prevents a pre-existing condition exclusion."
     },
     {
       "type": "paragraph",
-      "content": "For standard benefits, Plan G covers Part B excess charges while Plan N does not; Plan N also has copays of up to $20 for some office visits and up to $50 for an emergency-room visit that does not lead to inpatient admission. Neither covers the Part B deductible. Use [Medicare’s benefit chart](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits) to compare costs you would retain. Federal restrictions on Plans C and F for people newly eligible for Medicare on or after January 1, 2020 still apply. A benefit comparison does not establish that a particular replacement qualifies for your state’s switching protection."
+      "content": "Florida also requires credit for time previously covered when an eligible replacement provides similar benefits. If the quote includes a waiting period, request the calculation showing which prior months and benefits the carrier recognized. Compare the revised answers along with the monthly premiums."
     },
     {
       "type": "table",
@@ -223,17 +184,9 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Compare the full year’s expected costs, not just a monthly premium. Record each quote’s date, coverage year and assumptions. For an Advantage plan, include medical copays and the medical out-of-pocket limit; for drug coverage, price the same prescription list at the same pharmacies. This guide does not rank carriers or identify one best plan for every resident."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use the [Florida Part D guide](/medicare-part-d/florida/) for drug-plan comparisons. If age or disability affects your choices, see [Medicare under 65 in Florida](/medicare-by-state/florida/medicare-under-65/). Before dropping coverage because of cost, review [help paying Medicare costs in Florida](/medicare-by-state/florida/help-paying-medicare-costs/)."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "What changes nationally, by state and by county",
+      "text": "Which rules depend on where you live?",
       "id": "differences"
     },
     {
@@ -251,8 +204,8 @@
         ],
         [
           "Florida",
-          "The state Medigap protections described above",
-          "Your age, coverage history, benefit choice or application date may determine access"
+          "Group insurance termination",
+          "Document Part B enrollment and the last day of group benefits."
         ],
         [
           "County, service area and local providers",
@@ -269,41 +222,38 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Moving, losing coverage or receiving a termination notice",
+      "text": "When retirement includes a move to Florida",
       "id": "moving"
     },
     {
       "type": "paragraph",
-      "content": "A qualifying move can create a Special Enrollment Period for Advantage or Part D. If you notify the plan before an eligible move, the opportunity generally begins the month before the move and lasts through two full months afterward. Medicare also describes other events with different deadlines, including Medicaid loss and plan termination. Check the [specific event on Medicare.gov](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods) rather than applying one deadline to every situation."
+      "content": "Someone leaving an out-of-state employer may move to Sarasota before the group policy expires. Give the prospective insurer the date Florida residency began and proof of the last covered day. Ask how any overlap affects eligibility."
     },
     {
       "type": "paragraph",
-      "content": "A Medigap replacement is a separate question. Tell your insurer about a permanent address change and ask whether the existing policy can continue and whether the rate changes. Before replacing it, confirm the destination state’s protections. Temporary travel and a permanent move should not be treated as the same event. Keep termination letters and other evidence needed to document a protected application."
+      "content": "For an existing Advantage member, a move outside the service area can open a separate election. Verify local doctors by office address and confirm the hospital where scheduled procedures will take place."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Your coverage-change checklist",
+      "text": "Get answers before the last group deduction",
       "id": "checklist"
     },
     {
       "type": "list",
       "items": [
-        "Write down the current and proposed coverage, policy or plan IDs, and reason for switching.",
-        "Document the Medicare election period and any separate Medigap right, including all dates and eligibility evidence.",
-        "Compare exact benefits, providers, pharmacies and annual costs using the same assumptions.",
-        "Obtain written acceptance and effective dates, then coordinate the old coverage’s end date through the appropriate process.",
-        "Confirm cards and enrollment records; check the first refill or appointment after the transition."
-      ],
-      "ordered": true
+        "Ask the benefits office for written medical and drug termination dates.",
+        "Send prior insurance records to the supplement issuer and request its waiting period determination.",
+        "Match the first day of each new benefit to your medication refills and appointments."
+      ]
     },
     {
       "type": "paragraph",
-      "content": "Ask about any applicable Medigap replacement free-look rights and premium obligations before canceling a policy; [Medicare explains switching and cancellation considerations](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies). For free, independent help in Florida, contact [SHINE](https://elderaffairs.org/contact-us/) at **1-800-963-5337**. Medicare is available at **1-800-633-4227** (TTY **1-877-486-2048**)."
+      "content": "For individual counseling, call [SHINE](https://elderaffairs.org/contact-us/) at **1-800-963-5337**. You can also call Medicare at **1-800-633-4227** (TTY **1-877-486-2048**)."
     },
     {
       "type": "paragraph",
-      "content": "Compare [2027 Medicare Advantage plans in Florida by county](/medicare-part-c/medicare-advantage-plans/florida/) using plan IDs, premiums, medical limits and drug deductibles."
+      "content": "Related guides include [Medicare before age 65 in Florida](/medicare-by-state/florida/medicare-under-65/) and [help with Medicare costs in Florida](/medicare-by-state/florida/help-paying-medicare-costs/)."
     },
     {
       "type": "heading",
@@ -313,7 +263,7 @@
     },
     {
       "type": "paragraph",
-      "content": "Reviewed December 11, 2026. State protections and implementation guidance can change. Plan availability, networks and drug details must be checked for the intended coverage year. Examples are illustrative and are not insurance quotes or individual eligibility decisions."
+      "content": "Reviewed December 18, 2026. Examples illustrate decisions and dates. Verify premiums, providers and prescription coverage for your address and plan year."
     },
     {
       "type": "list",
@@ -327,22 +277,21 @@
         "[Medicare: changing Medigap](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies)",
         "[SHINE](https://elderaffairs.org/contact-us/)",
         "[Medicare: Medigap benefit comparison](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)"
-      ],
-      "ordered": false
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Does Florida give everyone a Medigap switching period every fall?",
-      "a": "No. Fall Medicare Open Enrollment concerns Medicare Advantage and Part D. A Florida Medigap application needs its own open-enrollment, guaranteed-issue or underwriting basis."
+      "q": "Do I count two months from my retirement ceremony?",
+      "a": "Use the termination of coverage under the qualifying group health policy. Employment and insurance can end on different days."
     },
     {
-      "q": "What should I keep when group coverage ends in Florida?",
-      "a": "Keep the termination notice, the coverage end date, Part B effective date and records of prior creditable coverage. Ask the insurer to confirm your eligibility and deadline under Florida’s two-month application rule."
+      "q": "Should I shop again if I bought a supplement at 61?",
+      "a": "With Part B already in force, review the new enrollment opportunity at 65. Compare current premiums and the benefits you would keep."
     },
     {
-      "q": "Can turning 65 help if I already had Medicare?",
-      "a": "Yes. Beneficiaries with Medicare before 65 have another Medigap open-enrollment opportunity at 65. Compare premiums and benefits before deciding whether to retain or replace the old policy."
+      "q": "Does my own group coverage end date apply to my spouse?",
+      "a": "Check the dependent record. A spouse who continues on the group plan may have a later termination date."
     }
   ],
   "sources": [
@@ -382,5 +331,6 @@
       "Medicare: Medigap benefit comparison",
       "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
     ]
-  ]
+  ],
+  "modified": "2026-12-18"
 }

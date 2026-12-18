@@ -1,0 +1,27 @@
+[
+  {
+    "key": "vermont-changing-coverage",
+    "slug": "vermont",
+    "path": "/medicare-by-state/vermont/changing-medicare-coverage/"
+  },
+  {
+    "key": "florida-changing-coverage",
+    "slug": "florida",
+    "path": "/medicare-by-state/florida/changing-medicare-coverage/"
+  },
+  {
+    "key": "wyoming-changing-coverage",
+    "slug": "wyoming",
+    "path": "/medicare-by-state/wyoming/changing-medicare-coverage/"
+  },
+  {
+    "key": "ohio-changing-coverage",
+    "slug": "ohio",
+    "path": "/medicare-by-state/ohio/changing-medicare-coverage/"
+  },
+  {
+    "key": "virginia-changing-coverage",
+    "slug": "virginia",
+    "path": "/medicare-by-state/virginia/changing-medicare-coverage/"
+  }
+]

@@ -4,28 +4,32 @@
   "name": "Vermont",
   "title": "Changing Medicare Coverage in Vermont",
   "seoTitle": "Changing Medicare Coverage in Vermont: Switching Guide",
-  "description": "Review Vermont Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.",
-  "checked": "December 7, 2026",
+  "description": "Read a Vermont Medicare Advantage nonrenewal letter, check which Medigap plans have guaranteed issue and compare a proposed premium increase with actual offers.",
+  "checked": "December 18, 2026",
   "date": "2026-12-07",
   "ship": "Vermont SHIP",
   "phone": "1-800-642-5119",
   "shipUrl": "https://ddsd.vermont.gov/get-help/information-referral-assistance",
   "path": "/medicare-by-state/vermont/changing-medicare-coverage/",
   "keyTakeaways": [
-    "Vermont separates community-rated premiums from guaranteed acceptance; a termination-related Medigap right depends on the event and eligibility date.",
-    "A Medigap purchase right and a Medicare Advantage election period are separate checks.",
-    "Confirm replacement approval, providers, prescriptions and start dates before ending current coverage."
+    "A plan leaving your area can give you different rights than choosing to leave it yourself.",
+    "Your first Medicare eligibility date helps determine which supplements are protected.",
+    "Vermont publishes proposed rate changes by plan type so you can check a renewal quote."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the coverage change you want",
+      "text": "What kind of letter did your Vermont insurer send?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "In Vermont, a community-rated Medigap premium does not settle whether an insurer must accept your application. The reason for changing coverage and your original Medicare eligibility date can determine which policies are protected. This is especially important when an Advantage plan sends a termination notice or you want to return to Original Medicare voluntarily."
+      "content": "A notice that your Medicare Advantage plan will end December 31 calls for a different response than a letter proposing a higher Medigap premium. Look for the last date of coverage, the year and your plan number before calling insurers."
+    },
+    {
+      "type": "paragraph",
+      "content": "If the plan is leaving your area, keep every page of the letter. A supplement company may need it to confirm why you are returning to Original Medicare. If the policy will continue at a new price, start with the rate filing instead."
     },
     {
       "type": "table",
@@ -50,12 +54,12 @@
     },
     {
       "type": "paragraph",
-      "content": "For the broader coverage comparison, start with the [Vermont Medicare hub](/medicare-by-state/vermont/). The optional comparison form below does not change or cancel your current coverage."
+      "content": "The [Vermont Medicare hub](/medicare-by-state/vermont/) explains your coverage options. Using the comparison form below will not change your enrollment."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Match the change to a Medicare enrollment window",
+      "text": "When can you make the change?",
       "id": "timing"
     },
     {
@@ -73,8 +77,8 @@
         ],
         [
           "January 1–March 31, for current Advantage enrollees",
-          "Make one Advantage change or return to Original Medicare and add Part D",
-          "Generally the first of the following month"
+          "Switch Advantage plans once or return to Original Medicare with the option to join Part D",
+          "Usually the first day of the month after the plan receives your request"
         ],
         [
           "A qualifying Special Enrollment Period",
@@ -85,25 +89,25 @@
     },
     {
       "type": "paragraph",
-      "content": "These are federal health and drug-plan rules. They do not independently guarantee acceptance into Medigap. See [Medicare’s enrollment guidance](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan) and our [Medicare enrollment-period guide](/original-medicare/medicare-enrollment-periods/)."
+      "content": "For a Medicare contract nonrenewal at the end of 2026, the special election period runs December 8, 2026 through February 28, 2027. Choose replacement coverage by December 31 for a January 1 start. Check your notice against the [Medicare enrollment calendar](/original-medicare/medicare-enrollment-periods/) because a different type of termination can have different dates."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Vermont: confirm acceptance separately from the premium",
+      "text": "Which supplements must accept an application after a plan exit?",
       "id": "medigap"
     },
     {
       "type": "paragraph",
-      "content": "[Vermont law](https://legislature.vermont.gov/statutes/section/08/107/04051) requires community rating for Medicare Supplement premiums. That pricing framework should not be read as an unconditional year-round right to every policy. The Department of Financial Regulation’s [guaranteed-issue information sheet](https://dfr.vermont.gov/sites/finreg/files/documents/Medicare-Supplement-Guaranteed-Issue-Info-Sheet.pdf) explains that applications outside a protected situation may face pass/fail health underwriting."
+      "content": "Vermont’s Department of Financial Regulation groups protected offers by when you first qualified for Medicare. For an eligible Advantage termination and return to Original Medicare, its examples list A, B, C, F including high-deductible F, K and L for people eligible before 2020. For those first eligible in 2020 or later, the list is A, B, D, G including high-deductible G, K and L."
     },
     {
       "type": "paragraph",
-      "content": "For an Advantage plan termination, DFR identifies protected choices based on when Medicare eligibility began: generally A, B, C, F including high-deductible F, K and L for pre-2020 eligibility, versus A, B, D, G including high-deductible G, K and L for eligibility beginning in 2020 or later. The termination-related Medigap deadline extends to 63 days after coverage ends; apply early enough to avoid a gap."
+      "content": "If you first qualified in 2021 and want Plan N, ask how the company would evaluate the application. N falls outside that termination list. Compare the available [Vermont supplements](/medicare-supplement-plans/vermont/) and ask about other [guaranteed issue rights](/faqs/medicare-guaranteed-issue/) before relying on a quote."
     },
     {
       "type": "paragraph",
-      "content": "A voluntary change and an involuntary plan termination are different events. Keep the actual notice, coverage-end date and Medicare eligibility record. Ask the insurer which right it is using and whether the specific letter you want is protected. An old notice about an earlier year’s market exit is not evidence that your current plan is terminating."
+      "content": "Apply promptly. For this qualifying loss the deadline extends to 63 days after Advantage coverage ends. A timely application can still leave you paying for care during a gap if the policy starts late."
     },
     {
       "type": "table",
@@ -127,46 +131,32 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Illustrative scenario: a Rutland resident receives a genuine plan termination notice and wants Plan N. The useful first step is to ask whether Plan N is available without underwriting in that person’s circumstances; it is not automatically included in the termination lists described by DFR. Compare any protected alternative with the desired policy before making the Medicare election."
-    },
-    {
-      "type": "paragraph",
-      "content": "For benefits and policy options, read the [Vermont Medicare Supplement guide](/medicare-supplement-plans/vermont/). Our [national guaranteed-issue guide](/faqs/medicare-guaranteed-issue/) explains how other qualifying events can create protections. Confirm the rule and its deadline for your own application."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Leaving Medicare Advantage for Original Medicare",
+      "text": "Who pays for your first January visit?",
       "id": "advantage-to-original"
     },
     {
       "type": "paragraph",
-      "content": "Treat this as three coordinated decisions: the Medicare election, any Medigap application and prescription coverage. Medicare’s [Open Enrollment guidance](https://www.medicare.gov/health-drug-plans/open-enrollment) notes that returning to Original Medicare may require a separate drug plan and that Medigap purchase opportunities are limited. Do not treat an agent’s estimate as an issued policy."
-    },
-    {
-      "type": "list",
-      "items": [
-        "Ask the prospective Medigap insurer to identify the applicable protection or underwriting requirements and confirm acceptance and the requested effective date.",
-        "Confirm how and when your Advantage enrollment will end under the election period you are using.",
-        "Compare a compatible stand-alone Part D plan if you need prescription coverage, and coordinate its start with the change.",
-        "Keep written confirmations and verify which coverage applies to appointments and refills around the transition."
-      ],
-      "ordered": true
+      "content": "For a Burlington patient with an appointment on January 4, ask the practice to confirm that it accepts Original Medicare. Follow the [steps for leaving Advantage](/faqs/switch-medicare-advantage-to-medicare-supplement/) and get a separate confirmation of the supplement effective date."
     },
     {
       "type": "paragraph",
-      "content": "Read our [Advantage-to-Medicare-Supplement guide](/faqs/switch-medicare-advantage-to-medicare-supplement/) for the national process. If you have employer or retiree coverage, consult its benefits administrator before making changes."
+      "content": "If your former plan included drugs, price the first refill under [Vermont Part D options](/medicare-part-d/vermont/). Keep the enrollment confirmation handy in case the pharmacy needs billing details before your new card arrives."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare plans and carriers before submitting applications",
+      "text": "Look up the proposed rate before replacing a policy",
       "id": "compare-plans"
     },
     {
       "type": "paragraph",
-      "content": "If your treatment involves Burlington and a New Hampshire referral center, list both locations when comparing Advantage networks. Verify the next coverage year rather than relying on last year’s carrier announcements. For Medigap carrier comparisons, distinguish the acceptance decision from the community-rated premium, and request the effective date and any pending rate change in the written quote."
+      "content": "Vermont law requires the department to post rate request details within five business days of receipt. Find your insurer, the requested change for your specific plan type and the proposed effective date. The filing also lists a tracking number and a deadline for public comments."
+    },
+    {
+      "type": "paragraph",
+      "content": "An overall average can obscure what the company requested for your plan. Compare the final renewal amount with written offers for the same benefits. Community rating controls pricing, and Vermont permits separate rates for age-based and disability-based eligibility. Outside a protected event, the department explains that an insurer may still accept or decline an application based on health questions."
     },
     {
       "type": "table",
@@ -194,13 +184,9 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Compare the full year’s expected costs, not just a monthly premium. Record each quote’s date, coverage year and assumptions. For an Advantage plan, include medical copays and the medical out-of-pocket limit; for drug coverage, price the same prescription list at the same pharmacies. This guide does not rank carriers or identify one best plan for every resident."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "What changes nationally, by state and by county",
+      "text": "Which rules depend on where you live?",
       "id": "differences"
     },
     {
@@ -218,8 +204,8 @@
         ],
         [
           "Vermont",
-          "The state Medigap protections described above",
-          "Your age, coverage history, benefit choice or application date may determine access"
+          "Community rates and filings",
+          "Check the requested change for your specific benefit letter."
         ],
         [
           "County, service area and local providers",
@@ -236,41 +222,38 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Moving, losing coverage or receiving a termination notice",
+      "text": "If a move happens around renewal time",
       "id": "moving"
     },
     {
       "type": "paragraph",
-      "content": "A qualifying move can create a Special Enrollment Period for Advantage or Part D. If you notify the plan before an eligible move, the opportunity generally begins the month before the move and lasts through two full months afterward. Medicare also describes other events with different deadlines, including Medicaid loss and plan termination. Check the [specific event on Medicare.gov](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods) rather than applying one deadline to every situation."
+      "content": "Suppose you move from Rutland to Bennington just as the annual notice arrives. Ask whether your exact plan serves the new address and whether you have a separate opportunity to change coverage because of the move. Save the response with the relocation date."
     },
     {
       "type": "paragraph",
-      "content": "A Medigap replacement is a separate question. Tell your insurer about a permanent address change and ask whether the existing policy can continue and whether the rate changes. Before replacing it, confirm the destination state’s protections. Temporary travel and a permanent move should not be treated as the same event. Keep termination letters and other evidence needed to document a protected application."
+      "content": "If your current plan continues and you simply prefer another network, check the consequences of leaving voluntarily before claiming a termination right."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Your coverage-change checklist",
+      "text": "Have these details ready for Vermont SHIP",
       "id": "checklist"
     },
     {
       "type": "list",
       "items": [
-        "Write down the current and proposed coverage, policy or plan IDs, and reason for switching.",
-        "Document the Medicare election period and any separate Medigap right, including all dates and eligibility evidence.",
-        "Compare exact benefits, providers, pharmacies and annual costs using the same assumptions.",
-        "Obtain written acceptance and effective dates, then coordinate the old coverage’s end date through the appropriate process.",
-        "Confirm cards and enrollment records; check the first refill or appointment after the transition."
-      ],
-      "ordered": true
+        "Identify the contract number and whether the letter changes the price or ends the plan.",
+        "Find the date you first became eligible for Medicare, including any years before age 65.",
+        "Ask for written medical and prescription start dates and check them against your first scheduled care."
+      ]
     },
     {
       "type": "paragraph",
-      "content": "Ask about any applicable Medigap replacement free-look rights and premium obligations before canceling a policy; [Medicare explains switching and cancellation considerations](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies). For free, independent help in Vermont, contact [Vermont SHIP](https://ddsd.vermont.gov/get-help/information-referral-assistance) at **1-800-642-5119**. Medicare is available at **1-800-633-4227** (TTY **1-877-486-2048**)."
+      "content": "For individual counseling, call [Vermont SHIP](https://ddsd.vermont.gov/get-help/information-referral-assistance) at **1-800-642-5119**. You can also call Medicare at **1-800-633-4227** (TTY **1-877-486-2048**)."
     },
     {
       "type": "paragraph",
-      "content": "For a separate comparison of prescription coverage, see our [Vermont Part D guide](/medicare-part-d/vermont/), including 2027 plan IDs, premiums and pharmacy checks. Apply any assistance eligibility to your own comparison."
+      "content": "Related guides include [Medicare before age 65 in Vermont](/medicare-by-state/vermont/medicare-under-65/) and [help with Medicare costs in Vermont](/medicare-by-state/vermont/help-paying-medicare-costs/)."
     },
     {
       "type": "heading",
@@ -280,7 +263,7 @@
     },
     {
       "type": "paragraph",
-      "content": "Reviewed December 7, 2026. State protections and implementation guidance can change. Plan availability, networks and drug details must be checked for the intended coverage year. Examples are illustrative and are not insurance quotes or individual eligibility decisions."
+      "content": "Reviewed December 18, 2026. Examples illustrate decisions and dates. Verify premiums, providers and prescription coverage for your address and plan year."
     },
     {
       "type": "list",
@@ -292,18 +275,21 @@
         "[Medicare Special Enrollment Periods](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods)",
         "[Medicare: changing Medigap](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies)",
         "[Vermont SHIP](https://ddsd.vermont.gov/get-help/information-referral-assistance)"
-      ],
-      "ordered": false
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Does Vermont community rating mean every Medigap application must be accepted?",
-      "a": "No. DFR distinguishes protected guaranteed-issue applications from applications that may face pass/fail underwriting. Confirm the enrollment right and the specific policy separately from its price."
+      "q": "Does a requested increase tell me what I will pay?",
+      "a": "The request is a proposal. Check the final premium notice for your policy before using the figure in your budget."
     },
     {
-      "q": "Can I use an old Vermont Advantage exit announcement to establish a right today?",
-      "a": "Use your own current termination notice and coverage dates. A past market exit does not automatically establish a new protected enrollment opportunity."
+      "q": "Can I pick any supplement after an Advantage nonrenewal?",
+      "a": "The protected selection depends on your Medicare eligibility date and the circumstances of your loss. A company may ask health questions for other designs."
+    },
+    {
+      "q": "Will waiting until February leave me without Medicare?",
+      "a": "If your Advantage plan ends without a successor, you generally return to Original Medicare. You could still lack prescription coverage or a supplement in January."
     }
   ],
   "sources": [
@@ -335,5 +321,6 @@
       "Vermont SHIP",
       "https://ddsd.vermont.gov/get-help/information-referral-assistance"
     ]
-  ]
+  ],
+  "modified": "2026-12-18"
 }
