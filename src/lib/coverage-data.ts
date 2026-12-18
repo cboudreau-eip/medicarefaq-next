@@ -15584,9 +15584,9 @@ export const coverageArticles: CoverageArticleData[] = [
       ogImage: "/images/medicarefaq-cover.jpg",
     },
     title: "Does Medicare Cover Second Opinions?",
-    subtitle: "Yes - Medicare Part B covers second opinions before surgery and for major diagnoses. You pay the same 20% coinsurance as any other outpatient visit. Learn when to get one and how to find a specialist.",
+    subtitle: "Medicare Part B can cover a second opinion before medically necessary, non-emergency surgery. Learn how much you may pay and when Medicare covers a third opinion.",
     category: "Medicare Coverage",
-    dateUpdated: "April 14, 2026",
+    dateUpdated: "December 18, 2027",
     lastReviewed: "2026-05-18",
     author: {
       name: "David Haass",
@@ -15602,14 +15602,14 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     readTime: "5 min read",
     quickAnswer: {
-      text: "Yes - Medicare Part B covers second opinions before surgery and for major diagnoses. The second opinion is treated like any other outpatient doctor visit: Medicare pays 80% of the approved amount after your Part B deductible, and you pay 20% coinsurance. If the second opinion differs from the first, Medicare may also cover a third opinion. Medicare Advantage plans cover second opinions at the same level, though cost-sharing varies.",
+      text: "Medicare Part B can cover a second opinion about medically necessary, non-emergency surgery. If the first two doctors disagree, Medicare also covers a third surgical opinion. With Original Medicare, you generally pay 20% of the approved amount after the $292 annual Part B deductible in 2027. Medicare Advantage costs vary by plan.",
       badges: [
         { plan: "Medicare Part B", status: "covered" },
         { plan: "Medicare Advantage", status: "covered" },
         { plan: "Medigap", status: "partial" }],
     },
     comparisonTable: [
-      { planType: "Medicare Part B (Second Opinion)", coverage: "Covered", icon: "shield", notes: "80% after $283 Part B deductible; you pay 20% coinsurance" },
+      { planType: "Medicare Part B (Second Opinion)", coverage: "Covered", icon: "shield", notes: "80% after $292 Part B deductible; you pay 20% coinsurance" },
       { planType: "Medicare Part B (Third Opinion)", coverage: "Covered if Opinions Differ", icon: "shield", notes: "Covered when first and second opinions conflict" },
       { planType: "Medicare Advantage (Part C)", coverage: "Covered", icon: "heart", notes: "Must cover same services as Original Medicare; cost-sharing varies by plan" },
       { planType: "Medicare Supplement (Medigap)", coverage: "Varies by Plan", icon: "users", notes: "Covers some or all of the 20% coinsurance left by Original Medicare" }],
@@ -15622,7 +15622,7 @@ export const coverageArticles: CoverageArticleData[] = [
         coverageType: "covered",
         statusBadge: "Covered before surgery and for major diagnoses",
         paragraphs: [
-          "[Medicare Part B](/blog/medicare-parts-a-b-c-and-d-explained-simply) covers second opinions before surgery and for major diagnoses. A second opinion is treated the same as any other outpatient doctor visit - Medicare pays 80% of the approved amount after your Part B deductible, and you pay 20% coinsurance.",
+          "[Medicare Part B](/blog/medicare-parts-a-b-c-and-d-explained-simply) can cover a second opinion about medically necessary, non-emergency surgery. For a nonsurgical diagnosis, ask whether the additional consultation qualifies as a medically necessary visit. A second opinion is treated the same as any other outpatient doctor visit - Medicare pays 80% of the approved amount after your Part B deductible, and you pay 20% coinsurance.",
           "If the second opinion differs from the first, Medicare will also cover a third opinion to help you make an informed decision. You have the right to seek a second opinion from any Medicare-participating specialist, even if they are not in your primary doctor's practice or hospital system.",
           "Getting a second opinion is especially important before elective surgery, when facing a new cancer diagnosis, or when your doctor recommends a major treatment change. Studies show that second opinions change the diagnosis or treatment plan in a significant percentage of cases."],
         whatItCovers: [
@@ -15635,7 +15635,7 @@ export const coverageArticles: CoverageArticleData[] = [
         whatItDoesntCover: [
           "Second opinions from non-Medicare-participating providers",
           "Opinions sought purely for personal reassurance without a clinical basis"],
-        costNote: "Part B: You pay 20% coinsurance after the $283 annual deductible (2026). A specialist consultation typically costs $150–$400, so your 20% share is $30–$80 after the deductible.",
+        costNote: "If Medicare approves $200 for a covered second opinion and you have met the $292 annual Part B deductible for 2027, you pay $40. Additional tests may have separate charges.",
       },
       {
         planName: "Medicare Advantage (Part C)",
@@ -15675,7 +15675,7 @@ export const coverageArticles: CoverageArticleData[] = [
         whatItDoesntCover: [
           "Services not covered by Original Medicare",
           "Non-Medicare-participating specialists"],
-        costNote: "With Medigap Plan G, your only out-of-pocket cost for a second opinion is the $283 Part B deductible (2026). After that, Plan G covers the 20% coinsurance.",
+        costNote: "Standard Medigap Plan G pays Part B coinsurance for covered consultations. You pay any remaining portion of your $292 annual deductible.",
       }],
     alternativesSection: {
       title: "When Should You Get a Second Opinion?",
@@ -15698,11 +15698,11 @@ export const coverageArticles: CoverageArticleData[] = [
     faqs: [
       {
         question: "Does Medicare Pay for a Second Opinion before Surgery?",
-        answer: "Yes - Medicare Part B covers second opinions before surgery. The visit is treated like any other outpatient doctor visit: Medicare pays 80% after your Part B deductible, and you pay 20% coinsurance. If the second opinion conflicts with the first, Medicare also covers a third opinion.",
+        answer: "Yes - Medicare Part B covers second opinions before medically necessary, non-emergency surgery. The visit is treated like any other outpatient doctor visit: Medicare pays 80% after your Part B deductible, and you pay 20% coinsurance. If the second opinion conflicts with the first, Medicare also covers a third opinion.",
       },
       {
         question: "Does Medicare Cover a Third Opinion?",
-        answer: "Yes - if your first and second opinions conflict, Medicare Part B will cover a third opinion. The same cost-sharing applies: 20% coinsurance after the $283 Part B deductible.",
+        answer: "Yes - if your first and second covered surgical opinions conflict, Medicare Part B will cover a third opinion. The same cost-sharing applies: 20% coinsurance after the $292 Part B deductible.",
       },
       {
         question: "Can I See Any Doctor for a Second Opinion with Medicare?",
@@ -15710,16 +15710,16 @@ export const coverageArticles: CoverageArticleData[] = [
       },
       {
         question: "How Much Does a Second Opinion Cost with Medicare?",
-        answer: "With Original Medicare, you pay 20% coinsurance after the $283 Part B deductible. A specialist consultation typically costs $150–$400, so your 20% share is $30–$80 after the deductible. Medigap Plan G covers the 20% coinsurance after the deductible.",
+        answer: "For a covered consultation with a Medicare-approved amount of $200, your share is $40 after you meet the $292 Part B deductible. If $50 of the deductible remains, you pay that $50 plus 20% of $150, or $80. Standard Plan G would cover the $30 coinsurance in the second example.",
       },
       {
         question: "Does Medicare Advantage Cover Second Opinions?",
         answer: "Yes - Medicare Advantage plans are required to cover second opinions at the same level as Original Medicare. However, you may need a referral or prior authorization, and you should use in-network specialists to minimize costs.",
       }],
     quickReference: [
-      { icon: "check", text: "<strong>Second opinions</strong> are covered by Medicare Part B" },
-      { icon: "check", text: "<strong>Third opinions</strong> are covered when first and second opinions conflict" },
-      { icon: "dollar", text: "You pay <strong>20% coinsurance</strong> after the $283 Part B deductible" },
+      { icon: "check", text: "Part B can cover a <strong>second opinion</strong> before medically necessary, non-emergency surgery." },
+      { icon: "check", text: "Medicare covers a <strong>third surgical opinion</strong> if the first two opinions differ." },
+      { icon: "dollar", text: "You pay <strong>20% coinsurance</strong> after the $292 Part B deductible" },
       { icon: "info", text: "You can see <strong>any Medicare-participating specialist</strong> - no network restrictions with Original Medicare" },
       { icon: "alert", text: "Medicare Advantage may require a <strong>referral</strong> before seeing a specialist" },
       { icon: "check", text: "<strong>Medigap Plan G</strong> covers the 20% coinsurance after the deductible" }],
@@ -15941,7 +15941,7 @@ export const coverageArticles: CoverageArticleData[] = [
   title: "Does Medicare Cover Varicose Vein Treatment?",
   subtitle: "Medicare covers varicose vein treatment only when it is medically necessary - not for cosmetic reasons. Learn which procedures qualify, what you pay, and how to document medical necessity.",
   category: "Medicare Coverage",
-  dateUpdated: "April 14, 2026",
+  dateUpdated: "December 18, 2027",
   lastReviewed: "2026-05-18",
   author: {
     name: "David Haass",
@@ -15957,7 +15957,7 @@ export const coverageArticles: CoverageArticleData[] = [
   },
   readTime: "5 min read",
   quickAnswer: {
-    text: "Yes, Medicare covers varicose vein treatment, but only when it is medically necessary - meaning your veins are causing symptoms such as pain, swelling, skin ulcers, or blood clots. Cosmetic treatment of varicose veins (to improve appearance only) is not covered. When medically necessary, treatment falls under Medicare Part B: Medicare pays 80% after your $283 deductible, and you pay 20% coinsurance.",
+    text: "Yes, Medicare covers varicose vein treatment, but only when it is medically necessary - meaning your veins are causing symptoms such as pain, swelling, skin ulcers, or blood clots. Cosmetic treatment of varicose veins (to improve appearance only) is not covered. When medically necessary, treatment falls under Medicare Part B: Medicare pays 80% after your $292 deductible, and you pay 20% coinsurance.",
     badges: [
       {
         plan: "Medicare Part B",
@@ -15978,7 +15978,7 @@ export const coverageArticles: CoverageArticleData[] = [
       planType: "Medicare Part B (Medically Necessary)",
       coverage: "Covered",
       icon: "shield",
-      notes: "80% after $283 deductible; symptoms like pain, ulcers, or clots required",
+      notes: "80% after $292 deductible; symptoms like pain, ulcers, or clots required",
     },
     {
       planType: "Medicare Part B (Cosmetic)",
@@ -16026,7 +16026,7 @@ export const coverageArticles: CoverageArticleData[] = [
       "Treatment without documented symptoms or failed conservative therapy",
       "Procedures by non-Medicare-participating providers",
     ],
-      costNote: "Part B: You pay 20% coinsurance after the $283 annual deductible (2026). Varicose vein procedures typically cost $1,500–$5,000, so your 20% share could be $300–$1,000.",
+      costNote: "In 2027, you generally pay 20% of the approved amount for covered outpatient physician services after the $292 Part B deductible. A hospital outpatient department may also charge a facility copayment.",
     },
     {
       planName: "Medicare Advantage (Part C)",
@@ -16073,7 +16073,7 @@ export const coverageArticles: CoverageArticleData[] = [
       "Cosmetic treatment not covered by Original Medicare",
       "Treatment without documented medical necessity",
     ],
-      costNote: "With Medigap Plan G, your only out-of-pocket cost for covered varicose vein treatment is the $283 Part B deductible (2026). After that, Plan G covers the 20% coinsurance.",
+      costNote: "Standard Plan G covers the Part B coinsurance on covered treatment. You pay any remaining Part B deductible. Cosmetic treatment is generally your responsibility.",
     },
   ],
   exceptionsSection: {
@@ -16105,7 +16105,7 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     {
       question: "How Much Does Varicose Vein Treatment Cost with Medicare?",
-      answer: "With Original Medicare, you pay 20% coinsurance after the $283 Part B deductible. Varicose vein procedures typically cost $1,500–$5,000, so your 20% share could be $300–$1,000. Medigap Plan G covers the 20% coinsurance after the deductible.",
+      answer: "If Medicare approves $1,500 for a covered procedure and you have met your $292 annual Part B deductible, your 20% share is $300. Standard Plan G would pay that coinsurance. Ask the provider about separate ultrasound, facility and follow-up charges.",
     },
     {
       question: "Will Medicare Pay for Laser Vein Treatment?",
@@ -16127,7 +16127,7 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     {
       icon: "dollar",
-      text: "You pay <strong>20% coinsurance</strong> after the $283 Part B deductible",
+      text: "You pay <strong>20% coinsurance</strong> after the $292 Part B deductible",
     },
     {
       icon: "info",
@@ -17498,7 +17498,7 @@ export const coverageArticles: CoverageArticleData[] = [
     title: "Does Medicare Cover Bathroom Safety Devices?",
     subtitle: "Medicare covers commode chairs and certain medically necessary bathroom equipment as durable medical equipment. Grab bars, shower chairs, and walk-in tubs are generally not covered - but some Medicare Advantage plans may help. Learn what's covered and what you'll pay.",
     category: "Medicare Coverage",
-    dateUpdated: "April 15, 2026",
+    dateUpdated: "December 18, 2027",
     lastReviewed: "2026-05-18",
     author: {
       name: "David Haass",
@@ -17538,7 +17538,7 @@ export const coverageArticles: CoverageArticleData[] = [
         paragraphs: [
           "[Medicare Part B](/original-medicare/medicare-parts/medicare-part-b/) covers bathroom safety devices that qualify as [durable medical equipment (DME)](/faqs/does-medicare-cover-durable-medical-equipment/) and are medically necessary. The primary bathroom safety item covered by Medicare is the commode chair - a portable toilet that can be used at the bedside or in the bathroom. Medicare will cover a commode chair when your doctor orders it for home use because you cannot use a regular toilet.",
           "Medicare also covers crutches, walkers, and other mobility aids that help reduce the risk of falls - but the standard bathroom accessories such as grab bars, shower chairs, and raised toilet seats are not covered. Medicare classifies these items as comfort or convenience items rather than medically necessary DME.",
-          "For items Medicare does cover, you pay 20% coinsurance after your annual $283 Part B deductible (2026), and you must use a Medicare-enrolled DME supplier."],
+          "For items Medicare does cover, you pay 20% coinsurance after your annual $292 Part B deductible (2027), and you must use a Medicare-enrolled DME supplier."],
         whatItCovers: [
           "Commode chairs (when medically necessary and ordered by a doctor)",
           "Crutches, walkers, and rollators (fall prevention)",
@@ -17552,7 +17552,7 @@ export const coverageArticles: CoverageArticleData[] = [
           "Transfer benches",
           "Handheld showerheads",
           "Bathroom home modifications"],
-        costNote: "Covered DME (e.g., commode chairs): 20% coinsurance after $283 Part B deductible (2026). Non-covered items: full cost out of pocket.",
+        costNote: "If Medicare approves $150 for a covered commode chair, your supplier accepts assignment and you have met your $292 annual Part B deductible, your share is $30. You pay the full price of noncovered items.",
       },
       {
         planName: "Medicare Advantage (Part C)",
@@ -17563,7 +17563,7 @@ export const coverageArticles: CoverageArticleData[] = [
         statusBadge: "Some plans include OTC benefits covering bathroom safety items",
         paragraphs: [
           "[Medicare Advantage plans](/faqs/medicare-advantage-extra-benefits-explained-whats-really-included) must cover all DME that Original Medicare covers, including commode chairs. But many Medicare Advantage plans go further by offering over-the-counter (OTC) benefits or home safety benefits that may cover bathroom safety items not covered by Original Medicare.",
-          "Some Medicare Advantage plans include an annual OTC allowance - typically $100 to $500 per year - that can be used to purchase items like shower chairs, grab bars, raised toilet seats, and other safety equipment. These benefits vary widely by plan and location. Check your plan's Evidence of Coverage or call your plan to see if bathroom safety items are included."],
+          "Some Medicare Advantage plans offer an over-the-counter allowance for bathroom safety items. Before ordering, check your 2027 benefit catalog for eligible products, participating retailers and the amount you have left to spend."],
         whatItCovers: [
           "All DME covered by Original Medicare (commode chairs, walkers, etc.)",
           "Shower chairs, grab bars, raised toilet seats - if your plan includes OTC or home safety benefits",
@@ -17586,56 +17586,56 @@ export const coverageArticles: CoverageArticleData[] = [
         statusBadge: "Covers Part B coinsurance for covered DME items",
         paragraphs: [
           "[Medicare Supplement (Medigap) plans](/faqs/what-is-a-medicare-supplement-plan-and-who-needs-one) cover the out-of-pocket costs that Original Medicare leaves behind - including the 20% Part B coinsurance for covered DME such as commode chairs. However, Medigap only covers items that Original Medicare covers. It cannot cover grab bars, shower chairs, or other items that Original Medicare excludes.",
-          "If your doctor orders a commode chair or another covered DME item, Medigap Plan G will cover the 20% coinsurance after you meet the annual $283 Part B deductible."],
+          "If your doctor orders a commode chair or another covered DME item, Medigap Plan G will cover the 20% coinsurance after you meet the annual $292 Part B deductible."],
         whatItCovers: [
           "Part B coinsurance (20%) for covered DME items",
           "Part A deductible for inpatient stays"],
         whatItDoesntCover: [
           "Grab bars, shower chairs, or other items not covered by Original Medicare",
           "Home modifications"],
-        costNote: "With Medigap Plan G, your only cost for covered DME is the $283 annual Part B deductible. Medigap cannot cover non-covered items like grab bars.",
+        costNote: "Standard Plan G pays Part B coinsurance on covered equipment. You pay any remaining annual deductible and the full cost of items Medicare excludes.",
       }],
     costTable: {
-      title: "Bathroom Safety Device Coverage under Medicare (2026)",
+      title: "Bathroom Safety Device Coverage under Medicare (2027)",
       headers: ["Device", "Original Medicare", "Medicare Advantage OTC", "Estimated Out-of-Pocket Cost"],
       rows: [
         {
           "Device": "Commode chair",
           "Original Medicare": "Covered (DME)",
-          "Medicare Advantage OTC": "Covered",
-          "Estimated Out-of-Pocket Cost": "20% coinsurance after $283 deductible",
+          "Medicare Advantage OTC": "Check the plan’s DME benefit",
+          "Estimated Out-of-Pocket Cost": "20% coinsurance after $292 deductible",
         },
         {
           "Device": "Grab bars",
           "Original Medicare": "Not covered",
           "Medicare Advantage OTC": "Some plans cover",
-          "Estimated Out-of-Pocket Cost": "$75–$200+ (full cost)",
+          "Estimated Out-of-Pocket Cost": "Full retail price",
         },
         {
           "Device": "Shower chair / bath seat",
           "Original Medicare": "Not covered",
           "Medicare Advantage OTC": "Some plans cover",
-          "Estimated Out-of-Pocket Cost": "$15–$300 (full cost)",
+          "Estimated Out-of-Pocket Cost": "Full retail price",
         },
         {
           "Device": "Raised toilet seat",
           "Original Medicare": "Not covered",
           "Medicare Advantage OTC": "Some plans cover",
-          "Estimated Out-of-Pocket Cost": "$20–$80 (full cost)",
+          "Estimated Out-of-Pocket Cost": "Full retail price",
         },
         {
           "Device": "Walk-in tub",
           "Original Medicare": "Not covered",
           "Medicare Advantage OTC": "Rarely covered",
-          "Estimated Out-of-Pocket Cost": "$2,000–$10,000+ (full cost)",
+          "Estimated Out-of-Pocket Cost": "Full retail price",
         },
         {
           "Device": "Transfer bench",
           "Original Medicare": "Not covered",
           "Medicare Advantage OTC": "Some plans cover",
-          "Estimated Out-of-Pocket Cost": "$30–$150 (full cost)",
+          "Estimated Out-of-Pocket Cost": "Full retail price",
         }],
-      footnote: "Costs based on 2026 Medicare figures. OTC benefit coverage varies by Medicare Advantage plan and location.",
+      footnote: "Costs shown are for Original Medicare in 2027. The $292 annual Part B deductible applies to covered equipment. Medicare Advantage allowances and eligible products vary by plan.",
     },
     exceptionsSection: {
       title: "Other Programs that May Help with Bathroom Safety Costs",
@@ -17653,7 +17653,7 @@ export const coverageArticles: CoverageArticleData[] = [
     faqs: [
       {
         question: "Does Medicare Cover Commode Chairs?",
-        answer: "Yes. Medicare Part B covers commode chairs as durable medical equipment (DME) when your doctor orders them for home use because you cannot use a regular toilet. You pay 20% coinsurance after your annual $283 Part B deductible (2026). You must use a Medicare-enrolled DME supplier.",
+        answer: "Yes. Medicare Part B covers commode chairs as durable medical equipment (DME) when your doctor orders them for home use because you cannot use a regular toilet. You pay 20% coinsurance after your annual $292 Part B deductible (2027). You must use a Medicare-enrolled DME supplier.",
       },
       {
         question: "Does Medicare Cover Grab Bars?",
@@ -17661,7 +17661,7 @@ export const coverageArticles: CoverageArticleData[] = [
       },
       {
         question: "Does Medicare Cover Shower Chairs?",
-        answer: "No. Original Medicare does not cover shower chairs or bath seats because they are not considered medically necessary DME. Some Medicare Advantage plans include over-the-counter (OTC) benefits that may cover shower chairs. You can also purchase a basic shower chair online for $15–$50.",
+        answer: "No. Original Medicare does not cover shower chairs or bath seats because they are not considered medically necessary DME. Some Medicare Advantage plans include over-the-counter (OTC) benefits that may cover shower chairs.",
       },
       {
         question: "Does Medicare Cover Walk-in Tubs?",
@@ -17669,7 +17669,7 @@ export const coverageArticles: CoverageArticleData[] = [
       },
       {
         question: "Does Medicare Cover Raised Toilet Seats?",
-        answer: "No. Original Medicare considers raised toilet seats a convenience item and does not cover them. Some Medicare Advantage plans with OTC benefits may cover raised toilet seats. They are generally affordable to purchase out of pocket, ranging from $20 to $80.",
+        answer: "No. Original Medicare considers raised toilet seats a convenience item and does not cover them. Some Medicare Advantage plans with OTC benefits may cover raised toilet seats.",
       },
       {
         question: "Do Medigap Plans Cover Bathroom Safety Equipment?",
@@ -17711,7 +17711,7 @@ export const coverageArticles: CoverageArticleData[] = [
     title: "Does Medicare Cover Blood Pressure Monitors?",
     subtitle: "Medicare covers ambulatory blood pressure monitors once per year and home monitors for dialysis patients. Standard home blood pressure monitors are not covered. Learn what's covered, what you'll pay, and your options.",
     category: "Medicare Coverage",
-    dateUpdated: "April 15, 2026",
+    dateUpdated: "December 18, 2027",
     lastReviewed: "2026-05-18",
     author: {
       name: "David Haass",
@@ -17760,7 +17760,7 @@ export const coverageArticles: CoverageArticleData[] = [
           "Blood pressure cuffs purchased at a pharmacy",
           "Wrist or finger blood pressure monitors",
           "Smart blood pressure monitors that sync with phones"],
-        costNote: "Ambulatory monitor: covered under Part B; you pay 20% coinsurance after the $283 deductible (2026). Standard home monitors: full cost out of pocket ($25–$100).",
+        costNote: "For covered ambulatory monitoring in 2027, you generally pay 20% of the approved amount after your $292 Part B deductible. A $200 approved amount would leave $40 in coinsurance after the deductible.",
       },
       {
         planName: "Medicare Advantage (Part C)",
@@ -17782,7 +17782,7 @@ export const coverageArticles: CoverageArticleData[] = [
         callout: {
           type: "tip",
           title: "Use Your OTC Benefit for a Home Blood Pressure Monitor",
-          text: "Many Medicare Advantage plans include an annual OTC allowance of $100–$500. A quality home blood pressure monitor costs $25–$100 and may be eligible for purchase using your OTC benefit. Check your plan's OTC catalog or member portal.",
+          text: "Check your Medicare Advantage plan’s 2027 over-the-counter catalog for eligible monitors. Confirm the model, retailer and remaining allowance before you buy.",
         },
       },
       {
@@ -17799,37 +17799,37 @@ export const coverageArticles: CoverageArticleData[] = [
           "Part B coinsurance (20%) for home dialysis blood pressure monitors"],
         whatItDoesntCover: [
           "Standard home blood pressure monitors (not covered by Original Medicare)"],
-        costNote: "With Medigap Plan G, your only cost for covered blood pressure monitoring is the $283 annual Part B deductible.",
+        costNote: "Standard Plan G covers Part B coinsurance on covered monitoring after your $292 annual deductible. It does not pay for a standard home monitor that Medicare excludes.",
       }],
     costTable: {
-      title: "Blood Pressure Monitor Costs under Medicare (2026)",
+      title: "Blood Pressure Monitor Costs under Medicare (2027)",
       headers: ["Monitor Type", "Medicare Coverage", "Your Cost (No Supplement)", "Your Cost (With Plan G)"],
       rows: [
         {
           "Monitor Type": "Ambulatory monitor (24-hour, once/year)",
           "Medicare Coverage": "Covered (Part B)",
-          "Your Cost (No Supplement)": "20% coinsurance + $283 deductible",
-          "Your Cost (With Plan G)": "$283 deductible only",
+          "Your Cost (No Supplement)": "20% after the $292 annual Part B deductible",
+          "Your Cost (With Plan G)": "Any remaining Part B deductible, up to $292",
         },
         {
-          "Monitor Type": "Home monitor for dialysis patients",
+          "Monitor Type": "Blood pressure monitor supplied through covered home dialysis",
           "Medicare Coverage": "Covered (Part B)",
-          "Your Cost (No Supplement)": "20% coinsurance + $283 deductible",
-          "Your Cost (With Plan G)": "$283 deductible only",
+          "Your Cost (No Supplement)": "20% of approved dialysis costs after deductible",
+          "Your Cost (With Plan G)": "Remaining Part B deductible, if any",
         },
         {
           "Monitor Type": "Standard home monitor (arm cuff)",
           "Medicare Coverage": "Not covered",
-          "Your Cost (No Supplement)": "$25–$35 (full cost)",
-          "Your Cost (With Plan G)": "$25–$35 (full cost - not covered)",
+          "Your Cost (No Supplement)": "Full retail price",
+          "Your Cost (With Plan G)": "Full retail price",
         },
         {
           "Monitor Type": "Smart home monitor (phone sync)",
           "Medicare Coverage": "Not covered",
-          "Your Cost (No Supplement)": "$80–$100 (full cost)",
-          "Your Cost (With Plan G)": "$80–$100 (full cost - not covered)",
+          "Your Cost (No Supplement)": "Full retail price",
+          "Your Cost (With Plan G)": "Full retail price",
         }],
-      footnote: "Costs based on 2026 Medicare figures. Standard home monitors are not covered by Medicare or Medigap. Retail prices are approximate.",
+      footnote: "In 2027, the $292 deductible applies across Part B services. Ask your dialysis facility which supplies it provides. Original Medicare generally does not pay for a retail monitor for routine home use.",
     },
     exceptionsSection: {
       title: "Free Ways to Monitor Your Blood Pressure",
@@ -17841,7 +17841,7 @@ export const coverageArticles: CoverageArticleData[] = [
         },
         {
           title: "Blood Pressure Monitoring at Your Annual Wellness Visit",
-          text: "Medicare Part B covers an Annual Wellness Visit (AWV) at no cost to you. During your AWV, your doctor will check your blood pressure and review your cardiovascular risk factors. If your doctor identifies hypertension or suspects white coat hypertension, they can order an ambulatory blood pressure monitor - which Medicare will cover once per year.",
+          text: "A blood pressure check is part of your Medicare Annual Wellness Visit. You pay nothing for the visit if your provider accepts assignment. Separately ordered ambulatory monitoring has its own coverage criteria and cost sharing.",
         }],
     },
     faqs: [
@@ -17855,7 +17855,7 @@ export const coverageArticles: CoverageArticleData[] = [
       },
       {
         question: "How Much Does a Home Blood Pressure Monitor Cost?",
-        answer: "A basic home blood pressure monitor with an arm cuff and digital display typically costs $25–$35. Smart monitors that store data or sync with smartphones cost $80–$100. You can purchase them at pharmacies, big box stores, or online without a prescription.",
+        answer: "Prices vary by model and retailer. Compare the full price, including the correct cuff size, and ask your plan whether an over-the-counter allowance applies to the model you want.",
       },
       {
         question: "Can I Get a Blood Pressure Monitor through Medicare Advantage?",
@@ -17874,7 +17874,7 @@ export const coverageArticles: CoverageArticleData[] = [
       { icon: "check", text: "<strong>Home dialysis monitors</strong> covered under Part B for ESRD patients" },
       { icon: "x", text: "<strong>Standard home blood pressure monitors</strong> are NOT covered by Original Medicare" },
       { icon: "info", text: "Many pharmacies offer <strong>free blood pressure checks</strong> using public machines" },
-      { icon: "check", text: "Some <strong>Medicare Advantage OTC benefits</strong> may cover home monitors ($25–$100)" },
+      { icon: "check", text: "Some <strong>Medicare Advantage OTC benefits</strong> help pay for an eligible home monitor." },
       { icon: "check", text: "<strong>Blood pressure medications</strong> are covered by Medicare Part D" }],
     relatedTopics: [
       { title: "Does Medicare Cover Cardiovascular Disease?", description: "Learn about Medicare's coverage for heart disease, cardiac tests, and cardiac rehabilitation.", slug: "medicare-coverage-for-cardiovascular-disease" },
@@ -17888,7 +17888,7 @@ export const coverageArticles: CoverageArticleData[] = [
       "Medicare Advantage Extra Benefits Explained"],
     ctaBanner: {
       title: "Need Help Managing Hypertension Costs with Medicare?",
-      text: "Our licensed Medicare agents can help you find a Medicare Advantage or Part D plan that covers your blood pressure medications and provides OTC benefits for home monitoring. Compare plans in your area for free.",
+      text: "Our licensed Medicare agents can help you compare Medicare Advantage plans in your area and check whether they offer an allowance for home blood pressure monitors.",
     },
     relatedSlugs: ["medicare-coverage-for-cardiovascular-disease", "does-medicare-cover-atrial-fibrillation", "what-is-the-medicare-annual-wellness-visit", "medicare-advantage-extra-benefits-explained-whats-really-included", "medicare-coverage-for-prostate-specific-antigen-psa-test"],
   },
@@ -19470,7 +19470,7 @@ export const coverageArticles: CoverageArticleData[] = [
     title: "Does Medicare Cover Lift Chairs?",
     subtitle: "Medicare Part B covers the lifting mechanism of a lift chair when medically necessary - but not the chair itself. Learn about coverage rules, costs, types of lift chairs, and how Medigap can help cover the remaining costs.",
     category: "Medicare Coverage",
-    dateUpdated: "April 15, 2026",
+    dateUpdated: "December 18, 2027",
     lastReviewed: "2026-05-18",
     author: {
       name: "David Haass",
@@ -19486,7 +19486,7 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     readTime: "5 min read",
     quickAnswer: {
-      text: "Medicare Part B covers the lifting mechanism of a lift chair when it is medically necessary - but Medicare does not cover the chair itself. Your doctor must prescribe the lift chair and complete Form CMS-849 (Certification of Medical Necessity). Medicare covers 80% of the lifting mechanism, and you pay the remaining 20% plus the cost of the seat portion. You must purchase from a Medicare-approved supplier.",
+      text: "Medicare Part B may cover the lifting mechanism of a medically necessary lift chair. You pay for the chair itself. After the $292 annual Part B deductible in 2027, you generally pay 20% of the approved amount for the mechanism if your supplier accepts assignment.",
       badges: [
         { plan: "Lifting Mechanism (Part B)", status: "covered" },
         { plan: "Chair / Seat Portion", status: "not-covered" },
@@ -19507,8 +19507,8 @@ export const coverageArticles: CoverageArticleData[] = [
         coverageType: "partial",
         statusBadge: "Covers 80% of the lifting mechanism; not the chair itself",
         paragraphs: [
-          "[Medicare Part B](/original-medicare/medicare-parts/medicare-part-b/) covers the seat-lift mechanism of a lift chair when it is deemed [medically necessary](/faqs/what-does-medically-necessary-mean/). To qualify, your doctor must indicate the lift chair for your specific health condition and complete Form CMS-849 (Certification of Medical Necessity for Seat Lift Mechanisms). Once approved, Medicare covers 80% of the lifting mechanism, and you pay the remaining 20% plus the full cost of the seat portion of the chair.",
-          "To be considered medically necessary, you must meet specific criteria: you cannot stand on your own from a regular chair, you can operate the lift chair independently, you can walk independently or with a walker, you suffer from severe arthritis or a similar condition, or without the chair you would be confined to a bed. If you can transfer directly from the lift chair to a wheelchair, Medicare may not approve the lifting mechanism.",
+          "[Medicare Part B](/original-medicare/medicare-parts/medicare-part-b/) covers the seat-lift mechanism of a lift chair when it is deemed [medically necessary](/faqs/what-does-medically-necessary-mean/). Your treating practitioner must order the mechanism and document why you need it. Ask a Medicare-enrolled supplier who accepts assignment to quote the mechanism and the chair separately.",
+          "To qualify, you must have severe hip or knee arthritis or a severe neuromuscular disease. You must be unable to stand up from a regular armchair or any chair at home but able to walk once standing. Your practitioner must prescribe the lift as part of a treatment plan to improve your condition or slow its decline.",
           "The lift chair mechanism is not covered if you reside in a skilled nursing facility, hospice, or nursing home. You must purchase the lift chair from a Medicare-approved supplier. If you purchase from a non-approved supplier, Medicare will not cover any portion of the cost."],
         whatItCovers: [
           "Seat-lift mechanism (80% of approved amount)",
@@ -19518,7 +19518,7 @@ export const coverageArticles: CoverageArticleData[] = [
           "Reclining mechanism or other chair features",
           "Lift chairs purchased from non-Medicare-approved suppliers",
           "Lift chairs for patients in SNFs, hospice, or nursing homes"],
-        costNote: "Lifting mechanism: you pay 20% coinsurance after $283 Part B deductible (2026). Typical out-of-pocket for the mechanism: ~$350. Chair/seat portion: full cost out of pocket.",
+        costNote: "Suppose Medicare approves $400 for the mechanism and you have met your $292 deductible. Your 20% share is $80. The price of the chair is separate.",
       },
       {
         planName: "Medicare Advantage (Part C)",
@@ -19543,30 +19543,30 @@ export const coverageArticles: CoverageArticleData[] = [
         coverageType: "partial",
         statusBadge: "Covers the 20% Part B coinsurance for the lifting mechanism",
         paragraphs: [
-          "[Medicare Supplement (Medigap) plans](/faqs/what-is-a-medicare-supplement-plan-and-who-needs-one) cover the 20% Part B coinsurance for the lifting mechanism, potentially leaving you with zero out-of-pocket costs for the mechanism itself. With Medigap Plan G, your only cost for the lifting mechanism is the $283 annual Part B deductible.",
+          "[Medicare Supplement (Medigap) plans](/faqs/what-is-a-medicare-supplement-plan-and-who-needs-one) can help with cost sharing for a covered lift mechanism. Standard Plan G pays the Part B coinsurance after you meet the annual deductible.",
           "Medigap cannot cover the chair/seat portion of the lift chair, as Original Medicare does not cover it. You will still pay the full cost of the chair itself out of pocket."],
         whatItCovers: [
           "Part B coinsurance (20%) for the lifting mechanism"],
         whatItDoesntCover: [
           "The chair / seat portion (not covered by Original Medicare)",
           "Reclining features"],
-        costNote: "With Medigap Plan G, your cost for the lifting mechanism is the $283 annual Part B deductible only. The chair/seat portion is full cost out of pocket.",
+        costNote: "Standard Plan G leaves any unpaid portion of the $292 Part B deductible to you. You also pay the full price of the chair and any noncovered features.",
       }],
     costTable: {
-      title: "Lift Chair Costs under Medicare (2026)",
+      title: "Lift Chair Costs under Medicare (2027)",
       headers: ["Component", "Medicare Coverage", "Your Cost (No Supplement)", "Your Cost (With Plan G)"],
       rows: [
         {
           "Component": "Lifting mechanism",
           "Medicare Coverage": "80% after deductible",
-          "Your Cost (No Supplement)": "~$350 (20% + $283 deductible)",
-          "Your Cost (With Plan G)": "$283 deductible only",
+          "Your Cost (No Supplement)": "$80",
+          "Your Cost (With Plan G)": "$0",
         },
         {
           "Component": "Chair / seat portion",
           "Medicare Coverage": "Not covered",
-          "Your Cost (No Supplement)": "$400–$2,000+ (full cost)",
-          "Your Cost (With Plan G)": "$400–$2,000+ (full cost - not covered)",
+          "Your Cost (No Supplement)": "$800",
+          "Your Cost (With Plan G)": "$800",
         },
         {
           "Component": "Reclining features",
@@ -19577,10 +19577,10 @@ export const coverageArticles: CoverageArticleData[] = [
         {
           "Component": "Total lift chair (mechanism + chair)",
           "Medicare Coverage": "Partial",
-          "Your Cost (No Supplement)": "$750–$2,350+",
-          "Your Cost (With Plan G)": "$657–$2,257+",
+          "Your Cost (No Supplement)": "$880",
+          "Your Cost (With Plan G)": "$800",
         }],
-      footnote: "Costs based on 2026 Medicare figures and industry estimates. Actual costs vary by chair type, brand, and supplier. Part B deductible: $283/year.",
+      footnote: "2027 example with a $400 approved mechanism and an $800 chair, including reclining features. The supplier accepts assignment and you have met the $292 annual Part B deductible. Ask for an itemized quote.",
     },
     exceptionsSection: {
       title: "Types of Lift Chairs and How to Get Approved",
@@ -19592,7 +19592,7 @@ export const coverageArticles: CoverageArticleData[] = [
         },
         {
           title: "How to Get Your Lift Chair Approved by Medicare",
-          text: "To get Medicare approval for a lift chair: (1) Your primary care physician must provide a prescription for the lift chair. (2) Your doctor must complete Form CMS-849 (Certification of Medical Necessity for Seat Lift Mechanisms) and submit it to CMS. (3) You must purchase the lift chair from a Medicare-approved supplier. You can find approved suppliers through your healthcare provider, your local Social Security office, or the [Medicare.gov](https://www.medicare.gov/) supplier directory.",
+          text: "Ask your treating practitioner for a written order and documentation of medical necessity. Use the supplier directory at [Medicare.gov](https://www.medicare.gov/) to find an enrolled supplier. Confirm that the supplier accepts assignment before you buy.",
         }],
     },
     faqs: [
@@ -19602,7 +19602,7 @@ export const coverageArticles: CoverageArticleData[] = [
       },
       {
         question: "How Much Does a Lift Chair Cost after Medicare Pays?",
-        answer: "After Medicare pays its share of the lifting mechanism, you typically pay around $350 for the mechanism (20% coinsurance + deductible) plus the full cost of the chair portion ($400–$2,000+). With Medigap Plan G, your mechanism cost drops to the $283 annual deductible only.",
+        answer: "If you have met your deductible and Medicare approves $400 for the lift mechanism, your share is $80 plus the chair price. If you still owe the full $292 deductible, you pay $292 plus 20% of the remaining $108, or $313.60 for the mechanism. Standard Plan G pays the $21.60 coinsurance in that example.",
       },
       {
         question: "Does Medicare Cover Sleep Chairs?",
@@ -19623,9 +19623,9 @@ export const coverageArticles: CoverageArticleData[] = [
     quickReference: [
       { icon: "check", text: "Medicare covers <strong>80% of the lifting mechanism</strong> when medically necessary" },
       { icon: "x", text: "Medicare does <strong>NOT cover the chair/seat</strong> itself" },
-      { icon: "info", text: "Doctor must complete <strong>Form CMS-849</strong> for medical necessity certification" },
+      { icon: "info", text: "Ask your practitioner for a <strong>written order</strong> documenting why you need the lift." },
       { icon: "info", text: "Must purchase from a <strong>Medicare-approved supplier</strong>" },
-      { icon: "dollar", text: "Typical out-of-pocket for mechanism: <strong>~$350</strong> (without Medigap)" },
+      { icon: "dollar", text: "You generally pay <strong>20% of the approved amount</strong> for the mechanism after the Part B deductible." },
       { icon: "info", text: "<strong>Medigap Plan G</strong> covers the 20% coinsurance for the lifting mechanism" }],
     relatedTopics: [
       { title: "What is Durable Medical Equipment (DME)?", description: "Learn how Medicare defines and covers durable medical equipment.", slug: "durable-medical-equipment" },
