@@ -559,16 +559,16 @@ export const coverageArticles: CoverageArticleData[] = [
   {
   slug: "does-medicare-cover-hip-replacement",
   seo: {
-    title: "Does Medicare Cover Hip Replacement Surgery? (2026 Costs)",
-    description: "Does Medicare Cover Hip Replacement Surgery? Yes, when medically necessary. See what Part A and Part B pay, 2026 out-of-pocket costs, and how Medigap helps.",
+    title: "Does Medicare Cover Hip Replacement Surgery? (2027 Costs)",
+    description: "Does Medicare Cover Hip Replacement Surgery? Yes, when medically necessary. See what Part A and Part B pay, 2027 out-of-pocket costs, and how Medigap helps.",
     canonical: "https://www.medicarefaq.com/faqs/does-medicare-cover-hip-replacement/",
     ogImage: "/images/medicarefaq-cover.jpg",
     focusKeyword: "Does Medicare Cover Hip Replacement Surgery",
   },
   title: "Does Medicare Cover Hip Replacement Surgery?",
-  subtitle: "How much does a hip replacement cost with Medicare? Medicare covers hip replacement surgery when your doctor determines it is medically necessary. Whether your procedure is performed as an inpatient or outpatient determines which part of Medicare pays and what you owe. Here is what you need to know about Medicare joint replacement coverage, recovery costs, and how to minimize your out-of-pocket expenses in 2026.",
+  subtitle: "How much does a hip replacement cost with Medicare? Medicare covers hip replacement surgery when your doctor determines it is medically necessary. Whether your procedure is performed as an inpatient or outpatient determines which part of Medicare pays and what you owe. Here is what you need to know about Medicare joint replacement coverage, recovery costs, and how to minimize your out-of-pocket expenses in 2027.",
   category: "Medicare Coverage",
-  dateUpdated: "July 6, 2026",
+  dateUpdated: "December 18, 2027",
   lastReviewed: "2026-07-06",
   author: {
     name: "David Haass",
@@ -584,7 +584,7 @@ export const coverageArticles: CoverageArticleData[] = [
   },
   readTime: "8 min read",
   quickAnswer: {
-    text: "Yes. Medicare covers hip replacement surgery (total, partial, and revision) when medically necessary. Medicare Part A covers inpatient hip replacement at a cost of $1,736 (the 2026 Part A deductible). Medicare Part B covers outpatient hip replacement at 20% coinsurance after your $283 annual deductible. More than half of all hip replacements are now performed as outpatient procedures. Medicare also covers physical therapy, skilled nursing facility stays, home health care, and durable medical equipment needed for recovery.",
+    text: "Yes. Medicare covers hip replacement surgery (total, partial, and revision) when medically necessary. In 2027, Part A has a $1,776 deductible per benefit period for inpatient hospital care. Part B generally covers your surgeon’s services in either setting. You typically pay 20% of the Medicare-approved amount after the $292 annual Part B deductible. Outpatient facility charges may apply separately. Medicare also covers physical therapy, skilled nursing facility stays, home health care, and durable medical equipment needed for recovery.",
     badges: [
       {
         plan: "Part A (Inpatient)",
@@ -605,13 +605,13 @@ export const coverageArticles: CoverageArticleData[] = [
       planType: "Inpatient hip replacement (Part A)",
       coverage: "Covered",
       icon: "shield",
-      notes: "$1,736 deductible per benefit period; $0 coinsurance for days 1-60 (2026)",
+      notes: "$1,776 deductible per benefit period; $0 coinsurance for days 1-60 (2027)",
     },
     {
       planType: "Outpatient hip replacement (Part B)",
       coverage: "Covered",
       icon: "shield",
-      notes: "20% coinsurance after $283 annual deductible; average patient cost $1,927-$2,154",
+      notes: "20% coinsurance after $292 annual deductible. Facility charges vary.",
     },
     {
       planType: "Physical therapy and rehabilitation",
@@ -623,7 +623,7 @@ export const coverageArticles: CoverageArticleData[] = [
       planType: "Skilled nursing facility (post-surgery)",
       coverage: "Covered",
       icon: "shield",
-      notes: "Days 1-20: $0; Days 21-100: $218/day coinsurance (2026); requires qualifying hospital stay",
+      notes: "Days 1-20: $0; Days 21-100: $222/day coinsurance (2027); requires qualifying hospital stay",
     },
     {
       planType: "Home health care (post-surgery)",
@@ -647,10 +647,10 @@ export const coverageArticles: CoverageArticleData[] = [
       coverageType: "covered",
       paragraphs: [
       "If your surgeon determines that your hip replacement requires an inpatient hospital stay, [Medicare Part A](/original-medicare/medicare-parts/medicare-part-a/) covers the surgery, hospital room, nursing care, meals, medications administered during your stay, and any necessary lab work or imaging.",
-      "In 2026, you pay the Part A deductible of $1,736 per benefit period. After that, you pay $0 coinsurance for days 1 through 60. If your stay extends beyond 60 days (rare for hip replacement), you pay $434 per day for days 61-90. Most inpatient hip replacements involve a 1-3 day hospital stay.",
+      "In 2027, you pay the Part A deductible of $1,776 per benefit period. After that, you pay $0 coinsurance for days 1 through 60. If your stay extends beyond 60 days (rare for hip replacement), you pay $444 per day for days 61-90. Most inpatient hip replacements involve a 1-3 day hospital stay.",
       "There is no limit on the number of hip replacements Medicare will cover over your lifetime, as long as each is medically necessary. Medicare also covers a second opinion from another surgeon under Part B if you want one before proceeding.",
     ],
-      costNote: "$ Cost: $1,736 Part A deductible per benefit period. $0 coinsurance for days 1-60.",
+      costNote: "$ Cost: $1,776 Part A deductible per benefit period. $0 coinsurance for days 1-60.",
     },
     {
       planName: "Medicare Part B (Outpatient Hip Replacement)",
@@ -660,10 +660,10 @@ export const coverageArticles: CoverageArticleData[] = [
       coverageType: "covered",
       paragraphs: [
       "More than half of all hip replacements in the United States are now performed as outpatient procedures, meaning you go home the same day or within 23 hours. CMS removed total hip arthroplasty from the Inpatient-Only list in 2020, making outpatient hip surgery under Medicare widely available.",
-      "Under [Part B](/original-medicare/medicare-parts/medicare-part-b/), you pay 20% of the Medicare-approved amount after meeting your $283 annual deductible. According to Medicare's Procedure Price Lookup tool, the average patient cost for outpatient total hip replacement (CPT 27130) is approximately $2,154 at an ambulatory surgical center and $1,927 at a hospital outpatient department.",
+      "Under [Part B](/original-medicare/medicare-parts/medicare-part-b/), you pay 20% of the Medicare-approved amount after meeting your $292 annual deductible. Ask the facility for an estimate for total hip replacement (CPT 27130). Check whether it includes the surgeon, anesthesia and the facility fee.",
       "Your surgeon's fees, anesthesia, implant costs, and facility fees are all included in the Medicare-approved amount. You do not need a qualifying hospital stay to access outpatient rehabilitation services afterward.",
     ],
-      costNote: "$ Cost: 20% coinsurance after $283 deductible. Average out-of-pocket: $1,927-$2,154.",
+      costNote: "For example, if you have met your deductible, 20% of a $2,000 Medicare-approved surgeon fee is $400. Facility and anesthesia charges are separate.",
     },
     {
       planName: "Recovery and Rehabilitation Coverage",
@@ -673,7 +673,7 @@ export const coverageArticles: CoverageArticleData[] = [
       coverageType: "covered",
       paragraphs: [
       "Medicare covers a comprehensive range of recovery services after hip replacement surgery. Outpatient physical therapy is covered under Part B with no annual spending cap, meaning Medicare will continue paying for medically necessary PT sessions as long as your doctor prescribes them. Most patients need 6-12 weeks of physical therapy after hip replacement.",
-      "If you need short-term skilled nursing facility (SNF) care after a qualifying 3-day inpatient hospital stay, Part A covers days 1-20 at $0 coinsurance and days 21-100 at $218 per day in 2026. Home health services are covered at $0 cost if you are homebound and need skilled care, including physical therapy, occupational therapy, and medical social services.",
+      "If you need short-term skilled nursing facility (SNF) care after a qualifying 3-day inpatient hospital stay, Part A covers days 1-20 at $0 coinsurance and days 21-100 at $222 per day in 2027. Home health services are covered at $0 cost if you are homebound and need skilled care, including physical therapy, occupational therapy, and medical social services.",
       "Medicare Part B also covers [durable medical equipment](/faqs/durable-medical-equipment) like walkers, crutches, and canes at 80% of the Medicare-approved amount. Your doctor must certify that the equipment is medically necessary.",
     ],
       whatItCovers: [
@@ -692,16 +692,16 @@ export const coverageArticles: CoverageArticleData[] = [
       coverageLabel: "Covered",
       coverageType: "covered",
       paragraphs: [
-      "A Medicare Supplement (Medigap) plan can dramatically reduce your out-of-pocket costs for hip replacement surgery. With Medigap Plan G, your maximum cost for an inpatient hip replacement is $283 (the Part B deductible) because Plan G covers the Part A deductible, all Part A coinsurance, and all Part B coinsurance.",
-      "For an outpatient hip replacement, Plan G covers the 20% coinsurance, so you only pay the $283 Part B deductible instead of $1,927-$2,154. Plan G also covers SNF coinsurance for days 21-100, meaning your rehabilitation stay costs $0. There are no network restrictions with Medigap, so you can see any surgeon who accepts Medicare.",
-      "Compare this to Original Medicare alone, where an inpatient surgery costs $1,736 and outpatient costs $1,927-$2,154. [Compare Medigap plans in your area](https://demographics.medicarecompared.com/ms/) to see what options are available. For a comparison of how Medigap protects you during major medical events, see our guide on [how Medigap covers major surgery compared to Medicare Advantage](/faqs/how-medigap-covers-cancer-compared-to-ma).",
+      "Standard Medigap Plan G covers the Part A hospital deductible and coinsurance. It also covers Part B coinsurance for Medicare-covered surgeon and anesthesia services. You still pay any remaining portion of the $292 annual Part B deductible.",
+      "For outpatient surgery, standard Plan G covers the Part B coinsurance after you meet your deductible. If you qualify for a covered skilled nursing facility stay, Plan G also covers the $222 daily coinsurance for days 21 through 100 in 2027.",
+      "[Compare Medigap plans in your area](https://demographics.medicarecompared.com/ms/) to see what options are available. For a comparison of how Medigap protects you during major medical events, see our guide on [how Medigap covers major surgery compared to Medicare Advantage](/faqs/how-medigap-covers-cancer-compared-to-ma).",
     ],
       callout: {
       type: "tip",
       title: "Cost Comparison",
-      text: "Inpatient hip replacement: Original Medicare = $1,736 | Plan G = $283. Outpatient hip replacement: Original Medicare = $1,927-$2,154 | Plan G = $283.",
+      text: "The $1,776 inpatient deductible applies per benefit period. The $292 Part B deductible applies once per calendar year, even if you have more than one procedure.",
     },
-      costNote: "$ Cost: Plan G = $283/year max out-of-pocket for hip replacement surgery.",
+      costNote: "Standard Plan G leaves you responsible for any remaining Part B deductible and services Medicare does not cover.",
     },
   ],
   legislativeUpdate: {
@@ -726,8 +726,8 @@ export const coverageArticles: CoverageArticleData[] = [
   },
   faqs: [
     {
-      question: "How much does a hip replacement cost with Medicare in 2026?",
-      answer: "Your cost depends on the setting. Inpatient: $1,736 (Part A deductible). Outpatient at a hospital: approximately $1,927. Outpatient at an ambulatory surgical center: approximately $2,154. With Medigap Plan G, your cost drops to $283 regardless of setting.",
+      question: "How much does a hip replacement cost with Medicare in 2027?",
+      answer: "For a covered inpatient stay, the 2027 Part A deductible is $1,776 per benefit period. Your surgeon generally bills Part B separately. For outpatient surgery, you typically pay 20% of the Medicare-approved professional fees after the $292 annual deductible, plus any facility copayment. Ask for an estimate for your specific setting.",
     },
     {
       question: "Does Medicare require prior authorization for hip replacement?",
@@ -757,7 +757,7 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     {
       icon: "dollar",
-      text: "Inpatient cost: $1,736 Part A deductible; Outpatient cost: approximately $1,927-$2,154 (20% coinsurance)",
+      text: "Inpatient hospital deductible of $1,776 per benefit period. Outpatient facility costs vary by location.",
     },
     {
       icon: "info",
@@ -769,7 +769,7 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     {
       icon: "dollar",
-      text: "Medigap Plan G reduces your maximum cost to $283 (the Part B deductible) regardless of setting",
+      text: "Standard Medigap Plan G covers Part A’s deductible and Part B coinsurance, leaving any unpaid portion of the $292 Part B deductible.",
     },
     {
       icon: "check",
@@ -9203,7 +9203,7 @@ export const coverageArticles: CoverageArticleData[] = [
     title: "Does Medicare Cover a Biopsy?",
     subtitle: "Yes - Medicare covers medically necessary biopsies. Whether your biopsy is performed in a doctor's office, outpatient center, or hospital, Part A or Part B will apply. Learn what you'll pay and how supplemental coverage can help.",
     category: "Medicare Coverage",
-    dateUpdated: "April 14, 2026",
+    dateUpdated: "December 18, 2027",
     lastReviewed: "2026-05-18",
     author: {
       name: "David Haass",
@@ -9219,15 +9219,15 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     readTime: "6 min read",
     quickAnswer: {
-      text: "Yes, Medicare covers biopsies that are medically necessary to diagnose or treat a health condition. Outpatient biopsies fall under Medicare Part B (you pay 20% coinsurance after the $283 deductible). Hospital inpatient biopsies fall under Medicare Part A (you pay nothing after the $1,736 deductible). Medicare Advantage plans cover biopsies at the same level as Original Medicare, though your cost-sharing depends on your specific plan.",
+      text: "Yes, Medicare covers biopsies that are medically necessary to diagnose or treat a health condition. Outpatient biopsies fall under Medicare Part B (you pay 20% coinsurance after the $292 deductible). For an inpatient biopsy, Part A covers hospital charges with a $1,776 deductible per benefit period in 2027. Part B can still apply to physician fees. Medicare Advantage plans cover biopsies at the same level as Original Medicare, though your cost-sharing depends on your specific plan.",
       badges: [
         { plan: "Original Medicare", status: "covered" },
         { plan: "Medicare Advantage", status: "covered" },
         { plan: "Medigap", status: "partial" }],
     },
     comparisonTable: [
-      { planType: "Medicare Part B (Outpatient)", coverage: "Covered", icon: "shield", notes: "Covers 80% after $283 Part B deductible; you pay 20% coinsurance" },
-      { planType: "Medicare Part A (Inpatient)", coverage: "Covered", icon: "shield", notes: "Covers 100% after $1,736 Part A deductible for the benefit period" },
+      { planType: "Medicare Part B (Outpatient)", coverage: "Covered", icon: "shield", notes: "Covers 80% after $292 Part B deductible; you pay 20% coinsurance" },
+      { planType: "Medicare Part A (Inpatient)", coverage: "Covered", icon: "shield", notes: "No hospital coinsurance for days 1–60 after the $1,776 deductible per benefit period" },
       { planType: "Medicare Advantage (Part C)", coverage: "Covered", icon: "heart", notes: "Must cover same services as Original Medicare; cost-sharing varies by plan" },
       { planType: "Medicare Supplement (Medigap)", coverage: "Varies by Plan", icon: "users", notes: "Covers some or all of the 20% coinsurance left by Original Medicare" }],
     planBreakdowns: [
@@ -9240,7 +9240,7 @@ export const coverageArticles: CoverageArticleData[] = [
         statusBadge: "Covered when medically necessary",
         paragraphs: [
           "[Original Medicare](/blog/medicare-parts-a-b-c-and-d-explained-simply) covers biopsies that are [medically necessary](/faqs/what-does-medically-necessary-mean) - meaning your doctor has ordered the procedure to diagnose or treat a specific health condition. Biopsies are commonly associated with cancer screening, but they can also identify infections, inflammation, and other conditions.",
-          "The part of Medicare that applies depends on where you receive the biopsy. Most biopsies are performed on an outpatient basis at a doctor's office, clinic, or ambulatory surgery center - these fall under **Medicare Part B**. If you are admitted as a hospital inpatient and receive a biopsy during that stay, **Medicare Part A** applies instead.",
+          "The part of Medicare that applies depends on where you receive the biopsy. Most biopsies are performed on an outpatient basis at a doctor's office, clinic, or ambulatory surgery center - these fall under **Medicare Part B**. If you are admitted as a hospital inpatient and receive a biopsy during that stay, **Medicare Part A** covers hospital charges. Part B may cover separately billed physician services.",
           "Medicare also covers related services that may be part of the biopsy procedure, including anesthesia, imaging guidance (such as CT scans or ultrasound), and laboratory analysis of the tissue sample."],
         whatItCovers: [
           "Needle biopsies (fine needle aspiration and core needle biopsy)",
@@ -9257,7 +9257,7 @@ export const coverageArticles: CoverageArticleData[] = [
           "Biopsies not ordered by a Medicare-participating provider",
           "Biopsies performed at a dentist's office (dental services are excluded)",
           "Elective biopsies with no documented medical necessity"],
-        costNote: "Part B: You pay 20% coinsurance after the $283 annual deductible (2026). Part A: You pay $0 after the $1,736 per-benefit-period deductible for days 1\u201360 of a hospital stay.",
+        costNote: "Part B: You pay 20% coinsurance after the $292 annual deductible (2027). Part A: You pay $0 after the $1,776 per-benefit-period deductible for days 1\u201360 of a hospital stay.",
       },
       {
         planName: "Medicare Advantage (Part C)",
@@ -9291,7 +9291,7 @@ export const coverageArticles: CoverageArticleData[] = [
         statusBadge: "Covers some or all of Original Medicare's cost-sharing",
         paragraphs: [
           "[Medicare Supplement (Medigap) plans](/faqs/what-is-a-medicare-supplement-plan-and-who-needs-one) are designed to pay the out-of-pocket costs that Original Medicare leaves behind \u2014 including the 20% Part B coinsurance and the Part A deductible. Because Medicare covers biopsies, Medigap can significantly reduce or eliminate what you owe.",
-          "For example, [Medigap Plan G](/medicare-supplement-plans/plan-g/) covers the Part B coinsurance in full after you meet the annual Part B deductible. That means once you've paid your $283 deductible for the year, Plan G would cover the remaining 20% of your biopsy costs. Unlike Medicare Advantage, Medigap plans have no provider networks \u2014 any doctor who accepts Medicare will also accept your Medigap plan."],
+          "For example, [Medigap Plan G](/medicare-supplement-plans/plan-g/) covers the Part B coinsurance in full after you meet the annual Part B deductible. That means once you've paid your $292 deductible for the year, Plan G would cover the remaining 20% of your biopsy costs. Unlike Medicare Advantage, Medigap plans have no provider networks \u2014 any doctor who accepts Medicare will also accept your Medigap plan."],
         whatItCovers: [
           "Part B coinsurance (20%) \u2014 covered by most Medigap plans",
           "Part A deductible \u2014 covered by Plans D, G, and others",
@@ -9300,34 +9300,34 @@ export const coverageArticles: CoverageArticleData[] = [
         whatItDoesntCover: [
           "Services not covered by Original Medicare",
           "Dental biopsies performed at a dentist's office"],
-        costNote: "With Medigap Plan G, your only out-of-pocket cost for a biopsy is the $283 Part B deductible (2026). After that, Plan G covers the 20% coinsurance.",
+        costNote: "With Medigap Plan G, your only out-of-pocket cost for a biopsy is the $292 Part B deductible (2027). After that, Plan G covers the 20% coinsurance.",
       }],
     costTable: {
-      title: "Estimated Biopsy Costs under Medicare (2026)",
+      title: "Estimated Biopsy Costs under Medicare (2027)",
       headers: ["Biopsy Setting", "Medicare Part", "What Medicare Pays", "Your Cost (No Supplement)", "Your Cost (With Plan G)"],
       rows: [
         {
           "Biopsy Setting": "Doctor's office / outpatient clinic",
           "Medicare Part": "Part B",
           "What Medicare Pays": "80% of approved amount",
-          "Your Cost (No Supplement)": "20% coinsurance + $283 deductible",
-          "Your Cost (With Plan G)": "$283 deductible only (first time per year)",
+          "Your Cost (No Supplement)": "20% after the $292 annual Part B deductible",
+          "Your Cost (With Plan G)": "Remaining Part B deductible, up to $292",
         },
         {
           "Biopsy Setting": "Ambulatory surgery center",
           "Medicare Part": "Part B",
           "What Medicare Pays": "80% of approved amount",
-          "Your Cost (No Supplement)": "20% coinsurance + $283 deductible",
-          "Your Cost (With Plan G)": "$283 deductible only (first time per year)",
+          "Your Cost (No Supplement)": "20% after the $292 annual Part B deductible",
+          "Your Cost (With Plan G)": "Remaining Part B deductible, up to $292",
         },
         {
-          "Biopsy Setting": "Hospital inpatient (days 1\u201360)",
+          "Biopsy Setting": "Hospital inpatient (hospital charges, days 1\u201360)",
           "Medicare Part": "Part A",
           "What Medicare Pays": "100% after deductible",
-          "Your Cost (No Supplement)": "$1,736 per benefit period",
+          "Your Cost (No Supplement)": "$1,776 per benefit period",
           "Your Cost (With Plan G)": "$0 (Plan G covers Part A deductible)",
         }],
-      footnote: "Costs based on 2026 Medicare figures. Part B deductible: $283/year. Part A deductible: $1,736 per benefit period. Actual costs vary by provider and location.",
+      footnote: "2027 amounts for Original Medicare. Inpatient rows cover hospital charges only. Doctors may bill Part B separately. Part B deductible: $292/year. Part A deductible: $1,776 per benefit period. Actual costs vary by provider and location.",
     },
     exceptionsSection: {
       title: "Important: Biopsies Must be Medically Necessary",
@@ -9371,8 +9371,8 @@ export const coverageArticles: CoverageArticleData[] = [
       { icon: "check", text: "<strong>Original Medicare</strong> covers medically necessary biopsies under Part A or Part B" },
       { icon: "check", text: "<strong>Medicare Advantage</strong> must cover the same biopsies as Original Medicare" },
       { icon: "alert", text: "<strong>Medigap</strong> can cover the 20% coinsurance \u2014 Plan G is a popular choice" },
-      { icon: "dollar", text: "Part B cost: 20% coinsurance after <strong>$283 deductible</strong> (2026)" },
-      { icon: "dollar", text: "Part A cost: <strong>$0</strong> after $1,736 per-benefit-period deductible (days 1\u201360)" },
+      { icon: "dollar", text: "Part B cost: 20% coinsurance after <strong>$292 deductible</strong> (2027)" },
+      { icon: "dollar", text: "Part A cost: <strong>$0</strong> after $1,776 per-benefit-period deductible (days 1\u201360)" },
       { icon: "info", text: "Biopsy must be ordered by a Medicare-participating provider to be covered" }],
     relatedTopics: [
       { title: "Does Medicare Cover Cancer Treatment?", description: "Learn about Medicare's coverage for chemotherapy, radiation, and other cancer treatments.", slug: "medicare-coverage-for-cancer" },
@@ -9628,7 +9628,7 @@ export const coverageArticles: CoverageArticleData[] = [
     title: "Does Medicare Cover Anesthesia?",
     subtitle: "Yes \u2014 Medicare covers anesthesia for medically necessary surgeries, diagnostic tests, and screening procedures. Part A covers anesthesia during inpatient hospital stays, while Part B covers outpatient anesthesia services. Learn what you'll pay and when supplemental coverage can help.",
     category: "Medicare Coverage",
-    dateUpdated: "April 14, 2026",
+    dateUpdated: "December 18, 2027",
     lastReviewed: "2026-05-18",
     author: {
       name: "David Haass",
@@ -9644,15 +9644,15 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     readTime: "8 min read",
     quickAnswer: {
-      text: "Yes, Medicare covers anesthesia for medically necessary procedures. Medicare Part B covers most anesthesia services, including general anesthesia, local anesthetics, and sedation for outpatient procedures (you pay 20% coinsurance after the $283 deductible). Medicare Part A covers anesthesia during inpatient hospital stays (you pay nothing after the $1,736 deductible for days 1\u201360). Medicare pays 100% for anesthesia during preventive screening colonoscopies with no cost to you.",
+      text: "Yes, Medicare covers anesthesia for medically necessary procedures. Medicare Part B covers most anesthesia services, including general anesthesia, local anesthetics, and sedation for outpatient procedures (you pay 20% coinsurance after the $292 deductible). For inpatient hospital charges, the 2027 Part A deductible is $1,776 per benefit period. Separately billed anesthesia professionals generally fall under Part B.",
       badges: [
         { plan: "Original Medicare", status: "covered" },
         { plan: "Medicare Advantage", status: "covered" },
         { plan: "Medigap", status: "partial" }],
     },
     comparisonTable: [
-      { planType: "Medicare Part B (Outpatient)", coverage: "Covered", icon: "shield", notes: "Covers 80% of anesthesia costs after $283 Part B deductible; you pay 20% coinsurance" },
-      { planType: "Medicare Part A (Inpatient)", coverage: "Covered", icon: "shield", notes: "Covers anesthesia during hospital stays after $1,736 Part A deductible for the benefit period" },
+      { planType: "Medicare Part B (Outpatient)", coverage: "Covered", icon: "shield", notes: "Covers 80% of anesthesia costs after $292 Part B deductible; you pay 20% coinsurance" },
+      { planType: "Medicare Part A (Inpatient)", coverage: "Covered", icon: "shield", notes: "Covers anesthesia during hospital stays after $1,776 Part A deductible for the benefit period" },
       { planType: "Medicare Advantage (Part C)", coverage: "Covered", icon: "heart", notes: "Must cover same anesthesia services as Original Medicare; cost-sharing varies by plan and network" },
       { planType: "Medicare Supplement (Medigap)", coverage: "Varies by Plan", icon: "users", notes: "Covers some or all of the 20% coinsurance left by Original Medicare" }],
     planBreakdowns: [
@@ -9665,14 +9665,14 @@ export const coverageArticles: CoverageArticleData[] = [
         statusBadge: "Covered when medically necessary",
         paragraphs: [
           "[Original Medicare](/blog/medicare-parts-a-b-c-and-d-explained-simply) covers anesthesia for [medically necessary](/faqs/what-does-medically-necessary-mean) procedures, including surgeries, diagnostic tests, and screening procedures. This includes general anesthesia, local anesthetics, regional anesthesia (such as nerve blocks), and sedation depending on what is required for your procedure.",
-          "The part of Medicare that applies depends on where you receive the procedure. Most anesthesia services are provided on an outpatient basis and fall under **Medicare Part B**. This includes anesthesia for [colonoscopies](/faqs/medicare-coverage-for-colonoscopy-screenings), [cataract surgery](/faqs/does-medicare-cover-cataract-surgery), endoscopies, and outpatient surgeries. If you are admitted as a hospital inpatient, **Medicare Part A** covers the anesthesia as part of your hospital stay.",
-          "For preventive screening colonoscopies, Medicare pays 100% of the anesthesia cost with no deductible or coinsurance. For other outpatient procedures, Part B covers 80% after your annual deductible, and you pay the remaining 20% coinsurance."],
+          "The part of Medicare that applies depends on where you receive the procedure. Most anesthesia services are provided on an outpatient basis and fall under **Medicare Part B**. This includes anesthesia for [colonoscopies](/faqs/medicare-coverage-for-colonoscopy-screenings), [cataract surgery](/faqs/does-medicare-cover-cataract-surgery), endoscopies, and outpatient surgeries. If you are admitted as a hospital inpatient, **Medicare Part A** covers the anesthesia as part of your hospital stay. Part B can still apply to the anesthesiologist’s fee.",
+          "You generally pay nothing for anesthesia during a covered screening colonoscopy if the provider accepts assignment. Removing a polyp or other tissue can change what you owe. For other outpatient procedures, Part B covers 80% after your annual deductible, and you pay the remaining 20% coinsurance."],
         whatItCovers: [
           "General anesthesia for medically necessary surgeries",
           "Local anesthetics for outpatient procedures",
           "Regional anesthesia and nerve blocks",
           "Sedation for diagnostic and screening tests",
-          "Anesthesia for [colonoscopies](/faqs/medicare-coverage-for-colonoscopy-screenings) (100% covered for screening)",
+          "Anesthesia for [colonoscopies](/faqs/medicare-coverage-for-colonoscopy-screenings)",
           "Anesthesia for [cataract surgery](/faqs/does-medicare-cover-cataract-surgery)",
           "Anesthesia for endoscopy procedures",
           "Anesthesia for [biopsies](/faqs/does-medicare-cover-a-biopsy)",
@@ -9685,9 +9685,9 @@ export const coverageArticles: CoverageArticleData[] = [
         callout: {
           type: "info",
           title: "Screening Colonoscopy Anesthesia is Free",
-          text: "Medicare pays 100% of anesthesia costs for preventive screening colonoscopies. There is no deductible or coinsurance for this service.",
+          text: "Ask whether your anesthesia provider accepts Medicare assignment and how your bill could change if your doctor removes tissue during screening.",
         },
-        costNote: "For most outpatient procedures, you pay 20% of the Medicare-approved amount for anesthesia after your $283 Part B deductible (2026). For inpatient procedures, anesthesia is included in your Part A hospital coverage.",
+        costNote: "For most outpatient procedures, you pay 20% of the Medicare-approved amount for anesthesia after your $292 Part B deductible (2027). For inpatient care, Part A covers hospital charges. Your anesthesia professional may bill Part B separately.",
       },
       {
         planName: "Medicare Advantage (Part C)",
@@ -9721,7 +9721,7 @@ export const coverageArticles: CoverageArticleData[] = [
         statusBadge: "Covers your share of anesthesia costs",
         paragraphs: [
           "A [Medicare Supplement (Medigap) plan](/faqs/what-is-a-medicare-supplement-plan-and-who-needs-one) works alongside Original Medicare to cover some or all of your out-of-pocket costs for anesthesia. Since anesthesia billing can be complex and expensive, especially for lengthy surgeries, Medigap can provide significant financial protection.",
-          "For example, if your anesthesiologist bills $1,000 for a procedure, Medicare Part B pays 80% ($800). Without supplemental coverage, you owe the remaining $200. With a Medigap plan like Plan G, your plan covers that 20% coinsurance, so your only cost is the $283 annual Part B deductible."],
+          "For example, if you have already met the $292 annual Part B deductible and the Medicare-approved fee is $1,000, Medicare typically pays $800. You owe $200 in coinsurance unless supplemental coverage, such as standard Plan G, pays it for you."],
         whatItCovers: [
           "Part B coinsurance (20%) for outpatient anesthesia",
           "Part A deductible for inpatient hospital stays",
@@ -9730,14 +9730,14 @@ export const coverageArticles: CoverageArticleData[] = [
         whatItDoesntCover: [
           "Services not covered by Original Medicare",
           "Anesthesia for cosmetic or elective procedures"],
-        costNote: "With Medigap Plan G, your only out-of-pocket cost for anesthesia is the $283 Part B deductible (2026). After that, Plan G covers the 20% coinsurance for all Medicare-approved anesthesia services.",
+        costNote: "With Medigap Plan G, your only out-of-pocket cost for anesthesia is the $292 Part B deductible (2027). After that, Plan G covers the 20% coinsurance for all Medicare-approved anesthesia services.",
       }],
     costTable: {
-      title: "Estimated Anesthesia Costs under Medicare (2026)",
+      title: "Estimated Anesthesia Costs under Medicare (2027)",
       headers: ["Procedure Type", "Medicare Part", "What Medicare Pays", "Your Cost (No Supplement)", "Your Cost (With Plan G)"],
       rows: [
         {
-          "Procedure Type": "Screening colonoscopy",
+          "Procedure Type": "Covered screening colonoscopy with assignment and no tissue removal",
           "Medicare Part": "Part B",
           "What Medicare Pays": "100% of approved amount",
           "Your Cost (No Supplement)": "$0",
@@ -9747,24 +9747,24 @@ export const coverageArticles: CoverageArticleData[] = [
           "Procedure Type": "Outpatient surgery (e.g., cataract, biopsy)",
           "Medicare Part": "Part B",
           "What Medicare Pays": "80% of approved amount",
-          "Your Cost (No Supplement)": "20% coinsurance + $283 deductible",
-          "Your Cost (With Plan G)": "$283 deductible only (first time per year)",
+          "Your Cost (No Supplement)": "20% after the $292 annual Part B deductible",
+          "Your Cost (With Plan G)": "Remaining Part B deductible, up to $292",
         },
         {
           "Procedure Type": "Endoscopy / diagnostic procedure",
           "Medicare Part": "Part B",
           "What Medicare Pays": "80% of approved amount",
-          "Your Cost (No Supplement)": "20% coinsurance + $283 deductible",
-          "Your Cost (With Plan G)": "$283 deductible only (first time per year)",
+          "Your Cost (No Supplement)": "20% after the $292 annual Part B deductible",
+          "Your Cost (With Plan G)": "Remaining Part B deductible, up to $292",
         },
         {
-          "Procedure Type": "Inpatient hospital surgery (days 1\u201360)",
+          "Procedure Type": "Inpatient hospital surgery (hospital charges, days 1\u201360)",
           "Medicare Part": "Part A",
           "What Medicare Pays": "100% after deductible",
-          "Your Cost (No Supplement)": "$1,736 per benefit period",
+          "Your Cost (No Supplement)": "$1,776 per benefit period",
           "Your Cost (With Plan G)": "$0 (Plan G covers Part A deductible)",
         }],
-      footnote: "Costs based on 2026 Medicare figures. Part B deductible: $283/year. Part A deductible: $1,736 per benefit period. Anesthesia billing uses a conversion factor formula based on procedure complexity, time, and location.",
+      footnote: "2027 amounts for Original Medicare. Inpatient rows cover hospital charges only. Doctors may bill Part B separately. Part B deductible: $292/year. Part A deductible: $1,776 per benefit period. Anesthesia billing uses a conversion factor formula based on procedure complexity, time, and location.",
     },
     exceptionsSection: {
       title: "Important: When Medicare Does not Cover Anesthesia",
@@ -9805,7 +9805,7 @@ export const coverageArticles: CoverageArticleData[] = [
     faqs: [
       {
         question: "Does Medicare Cover Anesthesia for Colonoscopy?",
-        answer: "Yes. Medicare pays 100% of anesthesia costs for preventive screening [colonoscopies](/faqs/medicare-coverage-for-colonoscopy-screenings) with no deductible or coinsurance. For diagnostic colonoscopies (when you have symptoms or a history of polyps), standard Part B cost-sharing applies: Medicare pays 80% and you pay 20% after your $283 deductible.",
+        answer: "Yes. You generally pay nothing for anesthesia during covered screening [colonoscopies](/faqs/medicare-coverage-for-colonoscopy-screenings) with assignment. If a polyp or other tissue is removed, coinsurance may apply. For a diagnostic colonoscopy to investigate symptoms, standard Part B cost-sharing applies: Medicare pays 80% and you pay 20% after your $292 deductible.",
       },
       {
         question: "Does Medicare Cover Anesthesia for Cataract Surgery?",
@@ -9817,7 +9817,7 @@ export const coverageArticles: CoverageArticleData[] = [
       },
       {
         question: "Does Medicare Cover Anesthesia for Endoscopy?",
-        answer: "Yes. Medicare Part B covers anesthesia for medically necessary endoscopy procedures. You pay 20% coinsurance after your $283 Part B deductible. For further coverage, a Medigap plan can cover the remaining coinsurance.",
+        answer: "Yes. Medicare Part B covers anesthesia for medically necessary endoscopy procedures. You pay 20% coinsurance after your $292 Part B deductible. For further coverage, a Medigap plan can cover the remaining coinsurance.",
       },
       {
         question: "Does Medicare Cover Anesthesia for Pain Management?",
@@ -9829,15 +9829,15 @@ export const coverageArticles: CoverageArticleData[] = [
       },
       {
         question: "How Much Does General Anesthesia Cost with Medicare?",
-        answer: "Anesthesia costs vary based on the procedure's complexity, duration, and your location. With Original Medicare alone, you pay 20% of the Medicare-approved amount after your $283 Part B deductible. With a Medigap Plan G, your only cost is the annual deductible. For example, if anesthesia is billed at $1,000, Medicare pays $800 and Plan G covers the remaining $200.",
+        answer: "Anesthesia costs vary based on the procedure's complexity, duration, and your location. With Original Medicare alone, you pay 20% of the Medicare-approved amount after your $292 Part B deductible. With a Medigap Plan G, your only cost is the annual deductible. For example, if you have met the deductible and the approved anesthesia fee is $1,000, Medicare pays $800 and Plan G covers the remaining $200.",
       }],
     quickReference: [
       { icon: "check", text: "<strong>Original Medicare</strong> covers anesthesia for medically necessary procedures under Part A or Part B" },
-      { icon: "check", text: "<strong>Screening colonoscopy</strong> anesthesia is covered at 100% with no cost to you" },
+      { icon: "check", text: "<strong>Screening colonoscopy</strong> anesthesia generally costs $0 with assignment if no tissue is removed" },
       { icon: "check", text: "<strong>Medicare Advantage</strong> must cover the same anesthesia services as Original Medicare" },
       { icon: "alert", text: "<strong>Medigap</strong> can cover the 20% coinsurance for outpatient anesthesia" },
       { icon: "x", text: "Medicare does <strong>not</strong> cover anesthesia for cosmetic, elective, or most dental procedures" },
-      { icon: "dollar", text: "Part B cost: 20% coinsurance after <strong>$283 deductible</strong> (2026)" }],
+      { icon: "dollar", text: "Part B cost: 20% coinsurance after <strong>$292 deductible</strong> (2027)" }],
     relatedTopics: [
       { title: "Does Medicare Cover Surgery?", description: "Learn which surgeries Medicare covers and what you can expect to pay.", slug: "will-medicare-cover-my-surgery" },
       { title: "Does Medicare Cover Cataract Surgery?", description: "Find out how Medicare covers cataract surgery, including anesthesia and lens replacement.", slug: "does-medicare-cover-cataract-surgery" },
@@ -18948,7 +18948,7 @@ export const coverageArticles: CoverageArticleData[] = [
     title: "Does Medicare Cover Hip Injections and Hip Replacement?",
     subtitle: "Medicare covers hip injections and hip replacement surgery when medically necessary. Learn about cortisone shots, PRP injections, hip replacement costs, and how Medigap can help reduce your out-of-pocket expenses.",
     category: "Medicare Coverage",
-    dateUpdated: "April 15, 2026",
+    dateUpdated: "December 18, 2027",
     lastReviewed: "2026-05-18",
     author: {
       name: "David Haass",
@@ -18974,7 +18974,7 @@ export const coverageArticles: CoverageArticleData[] = [
       { planType: "Cortisone injections", coverage: "Covered", icon: "shield", notes: "Covered under Part B; typically up to 3 per year per joint" },
       { planType: "PRP injections", coverage: "Covered", icon: "shield", notes: "Covered under Part B when medically necessary" },
       { planType: "Stem cell injections", coverage: "Not Covered", icon: "x", notes: "Not FDA-approved for orthopedic use; not covered by Medicare" },
-      { planType: "Hip replacement surgery (inpatient)", coverage: "Covered", icon: "shield", notes: "Covered under Part A; $1,736 deductible per benefit period (2026)" },
+      { planType: "Hip replacement surgery (inpatient)", coverage: "Covered", icon: "shield", notes: "Covered under Part A; $1,776 deductible per benefit period (2027)" },
       { planType: "Hip replacement surgery (outpatient)", coverage: "Covered", icon: "shield", notes: "Covered under Part B; 20% coinsurance after deductible" },
       { planType: "Viscosupplementation injections", coverage: "Varies", icon: "shield", notes: "Coverage varies; may be covered when medically necessary" }],
     planBreakdowns: [
@@ -18999,7 +18999,7 @@ export const coverageArticles: CoverageArticleData[] = [
           "Stem cell injections (not FDA-approved for orthopedic use)",
           "Experimental or investigational treatments",
           "Injections from providers who do not accept Medicare"],
-        costNote: "You pay 20% coinsurance after the $283 annual Part B deductible (2026) for covered hip injections.",
+        costNote: "You pay 20% coinsurance after the $292 annual Part B deductible (2027) for covered hip injections.",
       },
       {
         planName: "Original Medicare (Part a - Hip Replacement)",
@@ -19010,7 +19010,7 @@ export const coverageArticles: CoverageArticleData[] = [
         statusBadge: "Covers inpatient hip replacement surgery",
         paragraphs: [
           "[Medicare Part A](/original-medicare/medicare-parts/medicare-part-a/) covers inpatient hip replacement surgery when it is medically necessary. Hip replacement surgery involves replacing the hip joint with an artificial joint made of ceramics, hard plastic, and metal. There is no limit on the number of hip replacements Medicare will cover - if your doctor determines another replacement is medically necessary, Medicare will cover it.",
-          "The average cost of a hip replacement is $32,000–$44,000, but Medicare covers the majority of this cost. Under Part A, you pay the $1,736 deductible per benefit period (2026), with $0 coinsurance for days 1–60. After a qualifying hospital stay, Medicare also covers skilled nursing facility care and inpatient rehabilitation.",
+          "For a covered inpatient stay under Part A, you pay the $1,776 deductible per benefit period (2027), with $0 coinsurance for days 1–60. After a qualifying hospital stay, Medicare also covers skilled nursing facility care and inpatient rehabilitation.",
           "Hip replacement surgery may also be performed as an outpatient procedure. When performed outpatient, the surgery is covered under [Medicare Part B](/original-medicare/medicare-parts/medicare-part-b/) at 80%, and you pay 20% coinsurance after your Part B deductible."],
         whatItCovers: [
           "Inpatient hip replacement surgery (no limit on number of replacements)",
@@ -19022,7 +19022,7 @@ export const coverageArticles: CoverageArticleData[] = [
           "Private hospital room (unless medically necessary)",
           "Long-term custodial care after recovery",
           "Treatment at non-Medicare-approved facilities"],
-        costNote: "Part A: $1,736 deductible per benefit period; $0 coinsurance for days 1–60 (2026). Outpatient: 20% coinsurance after $283 Part B deductible.",
+        costNote: "Part A: $1,776 deductible per benefit period; $0 coinsurance for days 1–60 (2027). Outpatient: 20% coinsurance after $292 Part B deductible.",
       },
       {
         planName: "Medicare Supplement (Medigap)",
@@ -19032,44 +19032,44 @@ export const coverageArticles: CoverageArticleData[] = [
         coverageType: "partial",
         statusBadge: "Covers Part A deductible and Part B coinsurance",
         paragraphs: [
-          "[Medicare Supplement (Medigap) plans](/faqs/what-is-a-medicare-supplement-plan-and-who-needs-one) can significantly reduce your out-of-pocket costs for hip injections and hip replacement surgery. [Medigap Plan G](/medicare-supplement-plans/plan-g/) covers the $1,736 Part A deductible for inpatient hip replacement surgery, leaving you with $0 out of pocket for the hospital stay. Plan G also covers the 20% Part B coinsurance for outpatient hip injections and outpatient hip replacement.",
-          "With Medigap Plan G, your only annual cost for covered hip services is the $283 Part B deductible. After that, Plan G covers all remaining cost-sharing for the rest of the year."],
+          "[Medicare Supplement (Medigap) plans](/faqs/what-is-a-medicare-supplement-plan-and-who-needs-one) can significantly reduce your out-of-pocket costs for hip injections and hip replacement surgery. [Medigap Plan G](/medicare-supplement-plans/plan-g/) covers the $1,776 Part A deductible for inpatient hip replacement surgery, leaving you with $0 out of pocket for the hospital stay. Plan G also covers the 20% Part B coinsurance for outpatient hip injections and outpatient hip replacement.",
+          "With Medigap Plan G, your only annual cost for covered hip services is the $292 Part B deductible. After that, Plan G covers all remaining cost-sharing for the rest of the year."],
         whatItCovers: [
-          "Part A deductible ($1,736) for inpatient hip replacement surgery",
+          "Part A deductible ($1,776) for inpatient hip replacement surgery",
           "Part B coinsurance (20%) for hip injections and outpatient procedures",
           "Part A coinsurance for extended hospital stays (days 61–90)"],
         whatItDoesntCover: [
           "Stem cell injections (not covered by Original Medicare)",
           "Services not covered by Original Medicare"],
-        costNote: "With Medigap Plan G, inpatient hip replacement: $0 out of pocket. Outpatient hip injections: $283 annual deductible only.",
+        costNote: "Standard Plan G covers the inpatient hospital deductible and Part B coinsurance. You pay any remaining annual Part B deductible, up to $292.",
       }],
     costTable: {
-      title: "Hip Injection and Hip Replacement Costs under Medicare (2026)",
+      title: "Hip Injection and Hip Replacement Costs under Medicare (2027)",
       headers: ["Service", "Medicare Part", "Your Cost (No Supplement)", "Your Cost (With Plan G)"],
       rows: [
         {
           "Service": "Cortisone injection (up to 3/year)",
           "Medicare Part": "Part B",
-          "Your Cost (No Supplement)": "20% coinsurance + $283 deductible",
-          "Your Cost (With Plan G)": "$283 deductible only",
+          "Your Cost (No Supplement)": "20% after the $292 annual Part B deductible",
+          "Your Cost (With Plan G)": "Remaining Part B deductible, up to $292",
         },
         {
           "Service": "PRP injection",
           "Medicare Part": "Part B",
-          "Your Cost (No Supplement)": "20% coinsurance + $283 deductible",
-          "Your Cost (With Plan G)": "$283 deductible only",
+          "Your Cost (No Supplement)": "20% after the $292 annual Part B deductible",
+          "Your Cost (With Plan G)": "Remaining Part B deductible, up to $292",
         },
         {
-          "Service": "Hip replacement (inpatient, days 1–60)",
+          "Service": "Hip replacement (inpatient, hospital charges, days 1–60)",
           "Medicare Part": "Part A",
-          "Your Cost (No Supplement)": "$1,736 deductible per benefit period",
+          "Your Cost (No Supplement)": "$1,776 deductible per benefit period",
           "Your Cost (With Plan G)": "$0 (Plan G covers Part A deductible)",
         },
         {
           "Service": "Hip replacement (outpatient)",
           "Medicare Part": "Part B",
-          "Your Cost (No Supplement)": "20% coinsurance + $283 deductible",
-          "Your Cost (With Plan G)": "$283 deductible only",
+          "Your Cost (No Supplement)": "20% after the $292 annual Part B deductible",
+          "Your Cost (With Plan G)": "Remaining Part B deductible, up to $292",
         },
         {
           "Service": "Stem cell injection",
@@ -19077,7 +19077,7 @@ export const coverageArticles: CoverageArticleData[] = [
           "Your Cost (No Supplement)": "Full cost ($5,000–$10,000+)",
           "Your Cost (With Plan G)": "Full cost (not covered)",
         }],
-      footnote: "Costs based on 2026 Medicare figures. Average hip replacement cost: $32,000–$44,000 (Medicare pays the majority). Part B deductible: $283/year. Part A deductible: $1,736 per benefit period.",
+      footnote: "2027 amounts for Original Medicare. Inpatient rows cover hospital charges only. Doctors may bill Part B separately. Part B deductible: $292/year. Part A deductible: $1,776 per benefit period.",
     },
     exceptionsSection: {
       title: "Important Rules for Hip Treatment Coverage",
@@ -19089,17 +19089,17 @@ export const coverageArticles: CoverageArticleData[] = [
         },
         {
           title: "Outpatient vs. Inpatient Hip Replacement",
-          text: "Hip replacement surgery can be performed as either an inpatient or outpatient procedure. Inpatient surgery is covered under Part A with the $1,736 deductible. Outpatient surgery is covered under Part B with 20% coinsurance. Your surgeon will determine whether inpatient or outpatient is appropriate based on your health status and the complexity of the procedure.",
+          text: "Hip replacement surgery can be performed as either an inpatient or outpatient procedure. Inpatient surgery is covered under Part A with the $1,776 deductible. Outpatient surgery is covered under Part B with 20% coinsurance. Your surgeon will determine whether inpatient or outpatient is appropriate based on your health status and the complexity of the procedure.",
         }],
     },
     faqs: [
       {
         question: "Does Medicare Cover Cortisone Shots for Hip Pain?",
-        answer: "Yes. Medicare Part B covers cortisone injections for hip pain when medically necessary. Coverage is typically limited to three cortisone shots per year per joint. You pay 20% coinsurance after your annual $283 Part B deductible (2026).",
+        answer: "Yes. Medicare Part B covers cortisone injections for hip pain when medically necessary. Coverage is typically limited to three cortisone shots per year per joint. You pay 20% coinsurance after your annual $292 Part B deductible (2027).",
       },
       {
         question: "Does Medicare Cover Hip Replacement Surgery?",
-        answer: "Yes. Medicare covers hip replacement surgery when medically necessary. Inpatient hip replacement is covered under Part A with a $1,736 deductible per benefit period (2026). Outpatient hip replacement is covered under Part B at 80%. There is no limit on the number of hip replacements Medicare will cover.",
+        answer: "Yes. Medicare covers hip replacement surgery when medically necessary. Inpatient hip replacement is covered under Part A with a $1,776 deductible per benefit period (2027). Outpatient hip replacement is covered under Part B at 80%. There is no limit on the number of hip replacements Medicare will cover.",
       },
       {
         question: "Does Medicare Cover Stem Cell Injections for Hips?",
@@ -19107,7 +19107,7 @@ export const coverageArticles: CoverageArticleData[] = [
       },
       {
         question: "How Much Does a Hip Replacement Cost with Medicare?",
-        answer: "The average cost of a hip replacement is $32,000–$44,000, but Medicare covers the majority. Under Part A, you pay the $1,736 deductible per benefit period with $0 coinsurance for days 1–60. With Medigap Plan G, you pay $0 out of pocket for inpatient hip replacement.",
+        answer: "Your cost depends on the setting. For an inpatient stay, Part A has a $1,776 deductible per benefit period in 2027 and no hospital coinsurance for days 1–60. Surgeon fees generally fall under Part B. Standard Plan G covers the Part A deductible and Part B coinsurance, but you still pay any remaining Part B deductible.",
       },
       {
         question: "Is There a Limit on How Many Hip Replacements Medicare Will Cover?",
@@ -19122,7 +19122,7 @@ export const coverageArticles: CoverageArticleData[] = [
       { icon: "check", text: "<strong>Hip replacement surgery</strong> covered under Part A (inpatient) or Part B (outpatient)" },
       { icon: "x", text: "<strong>Stem cell injections</strong> are NOT covered (not FDA-approved)" },
       { icon: "info", text: "<strong>No limit</strong> on the number of hip replacements Medicare will cover" },
-      { icon: "dollar", text: "Inpatient hip replacement: <strong>$1,736 Part A deductible</strong> per benefit period (2026)" },
+      { icon: "dollar", text: "Inpatient hip replacement: <strong>$1,776 Part A deductible</strong> per benefit period (2027)" },
       { icon: "info", text: "<strong>Medigap Plan G</strong> covers Part A deductible and Part B coinsurance for hip procedures" }],
     relatedTopics: [
       { title: "Does Medicare Cover Physical Therapy?", description: "Learn about Medicare's coverage for physical therapy after hip surgery.", slug: "medicare-coverage-for-physical-therapy" },
@@ -40609,15 +40609,15 @@ export const coverageArticles: CoverageArticleData[] = [
   {
     slug: "does-medicare-cover-mri-ct-scans",
     seo: {
-      title: "Does Medicare Cover MRI & CT Scans? (2026 Costs & Rules)",
-      description: "Medicare Part B covers MRI, CT, and PET scans when medically necessary. Learn 2026 costs, prior authorization rules, how to save, and what Medicare Advantage covers.",
+      title: "Does Medicare Cover MRI & CT Scans? (2027 Costs & Rules)",
+      description: "Medicare Part B covers MRI, CT, and PET scans when medically necessary. Learn 2027 costs, prior authorization rules, how to save, and what Medicare Advantage covers.",
       canonical: "https://www.medicarefaq.com/faqs/does-medicare-cover-mri-ct-scans/",
       ogImage: "/images/medicarefaq-cover.jpg",
     },
     title: "Does Medicare Cover MRI & CT Scans?",
-    subtitle: "Yes. Medicare Part B covers MRI, CT, and PET scans when your doctor orders them as medically necessary. You pay 20% coinsurance after meeting the $283 annual deductible (2026). Learn about coverage rules, costs at different facilities, prior authorization for Medicare Advantage, and how Medigap can eliminate your out-of-pocket expenses.",
+    subtitle: "Yes. Medicare Part B covers MRI, CT, and PET scans when your doctor orders them as medically necessary. You pay 20% coinsurance after meeting the $292 annual deductible (2027). Learn about coverage rules, costs at different facilities, prior authorization for Medicare Advantage, and how Medigap can eliminate your out-of-pocket expenses.",
     category: "Medicare Coverage",
-    dateUpdated: "July 20, 2026",
+    dateUpdated: "December 18, 2027",
     lastReviewed: "2026-07-20",
     author: {
       name: "David Haass",
@@ -40633,9 +40633,9 @@ export const coverageArticles: CoverageArticleData[] = [
     },
     readTime: "9 min read",
     youtubeVideoId: "goVFdW0SfyQ",
-    youtubeVideoTitle: "Your Medicare MRI Is Covered | So Why the Huge Bill? (2026)",
+    youtubeVideoTitle: "Your Medicare MRI Is Covered | So Why the Huge Bill? (2027)",
     quickAnswer: {
-      text: "Yes, Medicare covers MRI, CT, and PET scans when medically necessary. Medicare Part B pays 80% of the Medicare-approved amount for outpatient imaging after you meet the $283 annual deductible (2026). Medicare Part A covers scans performed during an inpatient hospital stay after the $1,736 deductible. Advanced imaging must be performed at an accredited facility. Medicare Advantage plans must cover the same imaging services but may require prior authorization.",
+      text: "Yes, Medicare covers MRI, CT, and PET scans when medically necessary. Medicare Part B pays 80% of the Medicare-approved amount for outpatient imaging after you meet the $292 annual deductible (2027). Medicare Part A covers scans performed during an inpatient hospital stay after the $1,776 deductible. Advanced imaging must be performed at an accredited facility. Medicare Advantage plans must cover the same imaging services but may require prior authorization.",
       badges: [
         { plan: "Original Medicare", status: "covered" },
         { plan: "Medicare Advantage", status: "covered" },
@@ -40643,8 +40643,8 @@ export const coverageArticles: CoverageArticleData[] = [
       ],
     },
     comparisonTable: [
-      { planType: "Medicare Part B (Outpatient)", coverage: "Covered", icon: "shield", notes: "Covers 80% after $283 deductible; you pay 20% coinsurance" },
-      { planType: "Medicare Part A (Inpatient)", coverage: "Covered", icon: "shield", notes: "Covered during qualifying hospital stay after $1,736 deductible" },
+      { planType: "Medicare Part B (Outpatient)", coverage: "Covered", icon: "shield", notes: "Covers 80% after $292 deductible; you pay 20% coinsurance" },
+      { planType: "Medicare Part A (Inpatient)", coverage: "Covered", icon: "shield", notes: "Covered during qualifying hospital stay after $1,776 deductible" },
       { planType: "Medicare Advantage (Part C)", coverage: "Covered", icon: "heart", notes: "Must cover same services; may require prior authorization and have fixed copays" },
       { planType: "Medicare Supplement (Medigap)", coverage: "Varies by Plan", icon: "users", notes: "Covers some or all of the 20% coinsurance left by Part B" },
     ],
@@ -40658,7 +40658,7 @@ export const coverageArticles: CoverageArticleData[] = [
         statusBadge: "Covered when medically necessary",
         paragraphs: [
           "[Original Medicare](/blog/medicare-parts-a-b-c-and-d-explained-simply) covers MRI, CT, and PET scans when a physician orders the test because it is [medically necessary](/faqs/what-does-medically-necessary-mean). This means your doctor must document a clinical reason for the scan, such as diagnosing a suspected condition, monitoring disease progression, or planning a surgical procedure.",
-          "**Medicare Part B** covers outpatient imaging performed at a doctor's office, hospital outpatient department, or freestanding imaging center. After you meet the annual Part B deductible ($283 in 2026), Medicare pays 80% of the Medicare-approved amount and you pay the remaining 20%. If you are a hospital inpatient, **Medicare Part A** covers imaging during that stay after the $1,736 deductible.",
+          "**Medicare Part B** covers outpatient imaging performed at a doctor's office, hospital outpatient department, or freestanding imaging center. After you meet the annual Part B deductible ($292 in 2027), Medicare pays 80% of the Medicare-approved amount and you pay the remaining 20%. If you are a hospital inpatient, **Medicare Part A** covers imaging during that stay after the $1,776 deductible.",
           "**Important:** For advanced diagnostic imaging (MRI, CT, nuclear medicine, and PET scans) performed outside a hospital, the facility must be accredited by an approved organization. If the facility is not accredited, Medicare will not pay for the scan and the provider cannot bill you for it.",
           "The only imaging scan covered as a **preventive service** is a low-dose CT scan for lung cancer screening. Medicare covers this annually for adults aged 50 to 77 who have a 20 pack-year smoking history and currently smoke or quit within the past 15 years. This preventive scan has no deductible or coinsurance."],
         whatItCovers: [
@@ -40676,7 +40676,7 @@ export const coverageArticles: CoverageArticleData[] = [
           "Scans performed at a non-accredited freestanding imaging facility",
           "Whole-body screening scans marketed directly to consumers",
           "Experimental or investigational imaging not approved by CMS"],
-        costNote: "Part B: You pay 20% coinsurance after the $283 annual deductible (2026). For a brain MRI with a Medicare-approved amount of ~$500, your cost would be approximately $100 after meeting the deductible.",
+        costNote: "Part B: You pay 20% coinsurance after the $292 annual deductible (2027). For a brain MRI with a Medicare-approved amount of ~$500, your cost would be approximately $100 after meeting the deductible.",
       },
       {
         planName: "Medicare Advantage (Part C)",
@@ -40689,7 +40689,7 @@ export const coverageArticles: CoverageArticleData[] = [
           "[Medicare Advantage](/medicare-part-c/medicare-advantage-plans/) plans must cover all imaging services that Original Medicare covers, including MRI, CT, and PET scans. However, your cost-sharing and access rules may differ significantly from Original Medicare.",
           "Many Medicare Advantage plans use **prior authorization** for advanced imaging. This means your doctor must get approval from the plan before scheduling an MRI, CT, or PET scan. Some plans contract with radiology benefit managers (such as eviCore or Carelon) to review imaging requests. If prior authorization is not obtained, the plan may deny coverage.",
           "The good news: some major insurers, including UnitedHealthcare, have eliminated prior authorization requirements for CT, MRI, and MRA scans on their Medicare Advantage plans. Check your plan's Evidence of Coverage document for specific rules.",
-          "Cost-sharing on Medicare Advantage plans often uses **fixed copays** rather than percentage-based coinsurance. For example, your plan might charge a $150 copay for an outpatient MRI versus the 20% coinsurance under Original Medicare. Plans also have an annual out-of-pocket maximum (typically $3,500 to $9,250 in 2026), after which the plan pays 100%."],
+          "Cost-sharing on Medicare Advantage plans often uses **fixed copays** rather than percentage-based coinsurance. For example, your plan might charge a $150 copay for an outpatient MRI versus the 20% coinsurance under Original Medicare. Check your plan’s 2027 Evidence of Coverage for its in-network out-of-pocket limit. Once you reach it, your plan pays the full cost of covered in-network Part A and Part B services for the rest of the year."],
         whatItCovers: [
           "All imaging services covered by Original Medicare",
           "May include additional imaging benefits not covered by Original Medicare",
@@ -40710,10 +40710,10 @@ export const coverageArticles: CoverageArticleData[] = [
         statusBadge: "Covers Part B cost-sharing",
         paragraphs: [
           "[Medigap plans](/faqs/what-is-a-medicare-supplement-plan-and-who-needs-one) do not cover imaging directly. Instead, they pay some or all of the out-of-pocket costs that Original Medicare leaves behind. Since Medicare Part B pays 80% of approved imaging costs, you are responsible for the remaining 20% coinsurance unless you have supplemental coverage.",
-          "**Medigap Plan G** (the most popular plan) covers 100% of Part B coinsurance, meaning you pay nothing for an MRI or CT scan after meeting the $283 annual Part B deductible. Plan G also covers the Part A deductible ($1,736 in 2026), so inpatient imaging is fully covered as well.",
+          "**Medigap Plan G** (the most popular plan) covers 100% of Part B coinsurance, meaning you pay nothing for an MRI or CT scan after meeting the $292 annual Part B deductible. Plan G also covers the Part A deductible ($1,776 in 2027), so inpatient imaging is fully covered as well.",
           "If you anticipate needing multiple imaging studies (for example, ongoing cancer monitoring or chronic pain management), a Medigap plan can save you hundreds or thousands of dollars per year compared to paying 20% coinsurance on each scan."],
         whatItCovers: [
-          "Plan G: 100% of Part B coinsurance after $283 deductible",
+          "Plan G: 100% of Part B coinsurance after $292 deductible",
           "Plan N: Part B coinsurance minus up to $20 copay per office visit",
           "Plan F (closed to new enrollees after 2020): 100% of Part B coinsurance with no deductible",
           "Part A deductible coverage (Plans C, D, F, G, M, N)"],
@@ -40721,21 +40721,21 @@ export const coverageArticles: CoverageArticleData[] = [
           "Does not replace Original Medicare; works alongside it",
           "Does not cover services Original Medicare does not cover",
           "Does not apply to Medicare Advantage plan cost-sharing"],
-        costNote: "Medigap Plan G: After the $283 Part B deductible, your MRI/CT scan cost is $0. Monthly premiums vary by age, location, and insurer (typically $100 to $300/month).",
+        costNote: "Medigap Plan G: After the $292 Part B deductible, your MRI/CT scan cost is $0. Monthly premiums vary by age, location, and insurer (typically $100 to $300/month).",
       },
     ],
     costTable: {
-      title: "What You'll Pay for Imaging Scans Under Medicare (2026)",
-      headers: ["Scan Type", "Avg. Total Cost", "Medicare Pays (80%)", "You Pay (20%)", "With Medigap Plan G"],
+      title: "What You'll Pay for Imaging Scans Under Medicare (2027)",
+      headers: ["Scan Type", "Example Approved Amount", "Medicare Pays", "You Pay", "With Medigap Plan G"],
       rows: [
-        { "Scan Type": "Brain MRI (CPT 70553)", "Avg. Total Cost": "$500 - $700", "Medicare Pays (80%)": "$400 - $560", "You Pay (20%)": "$100 - $140", "With Medigap Plan G": "$0 (after deductible)" },
-        { "Scan Type": "Knee/Shoulder MRI", "Avg. Total Cost": "$500 - $1,000", "Medicare Pays (80%)": "$400 - $800", "You Pay (20%)": "$100 - $200", "With Medigap Plan G": "$0 (after deductible)" },
-        { "Scan Type": "Abdominal CT Scan", "Avg. Total Cost": "$300 - $600", "Medicare Pays (80%)": "$240 - $480", "You Pay (20%)": "$60 - $120", "With Medigap Plan G": "$0 (after deductible)" },
-        { "Scan Type": "Chest CT Scan", "Avg. Total Cost": "$300 - $500", "Medicare Pays (80%)": "$240 - $400", "You Pay (20%)": "$60 - $100", "With Medigap Plan G": "$0 (after deductible)" },
-        { "Scan Type": "PET Scan", "Avg. Total Cost": "$1,000 - $2,000", "Medicare Pays (80%)": "$800 - $1,600", "You Pay (20%)": "$200 - $400", "With Medigap Plan G": "$0 (after deductible)" },
-        { "Scan Type": "Low-Dose CT (Lung Screening)", "Avg. Total Cost": "$0", "Medicare Pays (80%)": "$0 (preventive)", "You Pay (20%)": "$0", "With Medigap Plan G": "$0" },
+        { "Scan Type": "Brain MRI (CPT 70553)", "Example Approved Amount": "$500 - $700", "Medicare Pays": "$400 - $560", "You Pay": "$100 - $140", "With Medigap Plan G": "$0 (after deductible)" },
+        { "Scan Type": "Knee/Shoulder MRI", "Example Approved Amount": "$500 - $1,000", "Medicare Pays": "$400 - $800", "You Pay": "$100 - $200", "With Medigap Plan G": "$0 (after deductible)" },
+        { "Scan Type": "Abdominal CT Scan", "Example Approved Amount": "$300 - $600", "Medicare Pays": "$240 - $480", "You Pay": "$60 - $120", "With Medigap Plan G": "$0 (after deductible)" },
+        { "Scan Type": "Chest CT Scan", "Example Approved Amount": "$300 - $500", "Medicare Pays": "$240 - $400", "You Pay": "$60 - $100", "With Medigap Plan G": "$0 (after deductible)" },
+        { "Scan Type": "PET Scan", "Example Approved Amount": "$1,000 - $2,000", "Medicare Pays": "$800 - $1,600", "You Pay": "$200 - $400", "With Medigap Plan G": "$0 (after deductible)" },
+        { "Scan Type": "Low-Dose CT (Lung Screening)", "Example Approved Amount": "Varies", "Medicare Pays": "100% for eligible screening with assignment", "You Pay": "$0", "With Medigap Plan G": "$0" },
       ],
-      footnote: "Costs are based on Medicare-approved amounts at outpatient facilities. Hospital outpatient departments may charge additional facility fees. All costs assume the $283 Part B deductible has been met.",
+      footnote: "These examples illustrate outpatient costs after you meet the $292 annual Part B deductible in 2027. Your approved amount may differ. Hospital outpatient departments may charge a separate facility fee.",
     },
     exceptionsSection: {
       title: "When Medicare May Deny Imaging Coverage",
@@ -40788,11 +40788,11 @@ export const coverageArticles: CoverageArticleData[] = [
     faqs: [
       {
         question: "Does Medicare Cover MRI Scans?",
-        answer: "Yes. Medicare Part B covers MRI scans when your doctor orders them as medically necessary to diagnose or monitor a medical condition. You pay 20% of the Medicare-approved amount after meeting the $283 annual deductible (2026). The scan must be performed at a Medicare-approved, accredited facility.",
+        answer: "Yes. Medicare Part B covers MRI scans when your doctor orders them as medically necessary to diagnose or monitor a medical condition. You pay 20% of the Medicare-approved amount after meeting the $292 annual deductible (2027). The scan must be performed at a Medicare-approved, accredited facility.",
       },
       {
         question: "Does Medicare Cover CT Scans?",
-        answer: "Yes. Medicare Part B covers CT scans when medically necessary. The same cost-sharing applies: 20% coinsurance after the $283 deductible. Medicare also covers a low-dose CT scan for lung cancer screening at $0 cost for eligible beneficiaries aged 50 to 77 with a qualifying smoking history.",
+        answer: "Yes. Medicare Part B covers CT scans when medically necessary. The same cost-sharing applies: 20% coinsurance after the $292 deductible. Medicare also covers a low-dose CT scan for lung cancer screening at $0 cost for eligible beneficiaries aged 50 to 77 with a qualifying smoking history.",
       },
       {
         question: "Does Medicare Cover PET Scans?",
@@ -40800,7 +40800,7 @@ export const coverageArticles: CoverageArticleData[] = [
       },
       {
         question: "How Much Does an MRI Cost with Medicare?",
-        answer: "After meeting your $283 Part B deductible, you pay 20% of the Medicare-approved amount. For a typical outpatient MRI, this ranges from $60 to $200 depending on the body part and facility type. Freestanding imaging centers are generally cheaper than hospital outpatient departments. A Medigap Plan G eliminates this cost entirely.",
+        answer: "After meeting your $292 Part B deductible, you pay 20% of the Medicare-approved amount. For a typical outpatient MRI, this ranges from $60 to $200 depending on the body part and facility type. Freestanding imaging centers are generally cheaper than hospital outpatient departments. A Medigap Plan G eliminates this cost entirely.",
       },
       {
         question: "Do I Need Prior Authorization for an MRI with Medicare?",
@@ -40829,7 +40829,7 @@ export const coverageArticles: CoverageArticleData[] = [
     ],
     quickReference: [
       { icon: "check", text: "<strong>Medicare Part B</strong> covers MRI, CT, and PET scans when medically necessary" },
-      { icon: "dollar", text: "Your cost: <strong>20% coinsurance</strong> after the $283 Part B deductible (2026)" },
+      { icon: "dollar", text: "Your cost: <strong>20% coinsurance</strong> after the $292 Part B deductible (2027)" },
       { icon: "check", text: "<strong>Lung cancer CT screening</strong> is covered at $0 for eligible beneficiaries" },
       { icon: "alert", text: "Advanced imaging outside hospitals <strong>must be at an accredited facility</strong>" },
       { icon: "info", text: "<strong>Medicare Advantage</strong> may require prior authorization for imaging" },
