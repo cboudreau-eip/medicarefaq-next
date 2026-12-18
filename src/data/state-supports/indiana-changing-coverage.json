@@ -4,28 +4,32 @@
   "name": "Indiana",
   "title": "Changing Medicare Coverage in Indiana",
   "seoTitle": "Changing Medicare Coverage in Indiana: Switching Guide",
-  "description": "Review Indiana Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.",
-  "checked": "December 7, 2026",
+  "description": "Learn when Indiana’s Medigap birthday rule lets you change insurers, which plan letter qualifies and what to check before leaving Medicare Advantage.",
+  "checked": "December 18, 2026",
   "date": "2026-12-07",
   "ship": "Indiana SHIP",
   "phone": "1-800-452-4800",
   "shipUrl": "https://www.in.gov/ship/",
   "path": "/medicare-by-state/indiana/changing-medicare-coverage/",
   "keyTakeaways": [
-    "Indiana’s current birthday window runs from one month before to one month after the birthday for qualifying policyholders age 65 or older.",
-    "A Medigap purchase right and a Medicare Advantage election period are separate checks.",
-    "Confirm replacement approval, providers, prescriptions and start dates before ending current coverage."
+    "Indiana’s annual protection is for existing Medigap members age 65 or older changing companies.",
+    "The window extends one month on either side of your birthday.",
+    "Ask for the same plan letter before you compare premiums."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the coverage change you want",
+      "text": "Would Indiana protect the switch you want?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "An Indiana resident shopping after a Medigap rate increase should start with the policy letter and birthday, not the fall Medicare calendar. The current birthday window can protect a move to a different insurer, but it does not provide a first Medigap policy to someone leaving Medicare Advantage. Build a written timeline before choosing the replacement."
+      "content": "A 72-year-old in Fort Wayne receives two offers. One would move her standard Plan G to another insurer. The other would lower her monthly bill by moving her to Plan N. Both arrive just before her birthday, but only the first matches Indiana’s birthday guarantee."
+    },
+    {
+      "type": "paragraph",
+      "content": "Find the letter on the policy schedule and the legal name of the issuing company. Those two details can help you separate a protected offer from one that may require a medical review."
     },
     {
       "type": "table",
@@ -50,12 +54,12 @@
     },
     {
       "type": "paragraph",
-      "content": "For the broader coverage comparison, start with the [Indiana Medicare hub](/medicare-by-state/indiana/). The optional comparison form below does not change or cancel your current coverage."
+      "content": "The [Indiana Medicare hub](/medicare-by-state/indiana/) explains your coverage options. Using the comparison form below will not change your enrollment."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Match the change to a Medicare enrollment window",
+      "text": "When can you make the change?",
       "id": "timing"
     },
     {
@@ -73,8 +77,8 @@
         ],
         [
           "January 1–March 31, for current Advantage enrollees",
-          "Make one Advantage change or return to Original Medicare and add Part D",
-          "Generally the first of the following month"
+          "Switch Advantage plans once or return to Original Medicare with the option to join Part D",
+          "Usually the first day of the month after the plan receives your request"
         ],
         [
           "A qualifying Special Enrollment Period",
@@ -85,25 +89,25 @@
     },
     {
       "type": "paragraph",
-      "content": "These are federal health and drug-plan rules. They do not independently guarantee acceptance into Medigap. See [Medicare’s enrollment guidance](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan) and our [Medicare enrollment-period guide](/original-medicare/medicare-enrollment-periods/)."
+      "content": "For a May 14 birthday, Indiana SHIP’s one-month rule gives an April 14 through June 14 application window. If you also want a different drug plan, consult the [federal enrollment dates](/original-medicare/medicare-enrollment-periods/). The April opening in this example only applies to the qualifying supplement change."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Indiana’s current birthday rule: keep the same plan letter",
+      "text": "What the new insurer must offer",
       "id": "medigap"
     },
     {
       "type": "paragraph",
-      "content": "[Indiana SHIP’s July 2026 explanation](https://secure.in.gov/ship/files/AskSHIP%207-26.pdf) describes a window beginning one month before the birthday and ending one month afterward. It protects existing Medigap policyholders age 65 or older who change to another insurer’s same lettered plan. Use this current calendar-month guidance rather than an older 60-day summary."
+      "content": "Indiana’s rule took effect January 1, 2026. SHIP’s July explanation says someone at least 65 who already has Medigap can move to another company selling the same letter during the window. The company must accept a qualifying applicant regardless of pre-existing conditions."
     },
     {
       "type": "paragraph",
-      "content": "The birthday protection does not cover a first Medigap purchase after Medicare Advantage or an under-65 replacement. Changing Plan G to Plan N is also a separate eligibility question. A protected same-letter application cannot be rejected because of pre-existing medical conditions, but a lower premium is not guaranteed."
+      "content": "Start with the [Indiana Medigap guide](/medicare-supplement-plans/indiana/) and ask for the same version of your policy. If an agent quotes high-deductible G against your regular G, request a matching quote and ask SHIP how the proposed change would be treated. The shared letter can hide a substantial difference in what you pay before benefits start."
     },
     {
       "type": "paragraph",
-      "content": "Collect the current policy, proof of its plan letter, birthday and proposed start date. Ask the receiving insurer to confirm the application deadline and effective date in writing. Do not substitute a lower-price high-deductible or SELECT design without confirming both its benefits and the applicable replacement right. Keep the signed application and delivery receipt."
+      "content": "For a different letter, check [guaranteed issue eligibility](/faqs/medicare-guaranteed-issue/) independently. Even a move to a policy with fewer benefits can involve health questions outside a protected right."
     },
     {
       "type": "table",
@@ -127,46 +131,32 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Illustrative timeline: for a September 15 birthday, the current month-based window runs from August 15 through October 15. Start comparing before August 15 so there is time to confirm the receiving insurer’s requirements. A quote collected in August is not itself an application or proof of acceptance."
-    },
-    {
-      "type": "paragraph",
-      "content": "For benefits and policy options, read the [Indiana Medicare Supplement guide](/medicare-supplement-plans/indiana/). Our [national guaranteed-issue guide](/faqs/medicare-guaranteed-issue/) explains how other qualifying events can create protections. Confirm the rule and its deadline for your own application."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Leaving Medicare Advantage for Original Medicare",
+      "text": "If the card says HMO or PPO",
       "id": "advantage-to-original"
     },
     {
       "type": "paragraph",
-      "content": "Treat this as three coordinated decisions: the Medicare election, any Medigap application and prescription coverage. Medicare’s [Open Enrollment guidance](https://www.medicare.gov/health-drug-plans/open-enrollment) notes that returning to Original Medicare may require a separate drug plan and that Medigap purchase opportunities are limited. Do not treat an agent’s estimate as an issued policy."
-    },
-    {
-      "type": "list",
-      "items": [
-        "Ask the prospective Medigap insurer to identify the applicable protection or underwriting requirements and confirm acceptance and the requested effective date.",
-        "Confirm how and when your Advantage enrollment will end under the election period you are using.",
-        "Compare a compatible stand-alone Part D plan if you need prescription coverage, and coordinate its start with the change.",
-        "Keep written confirmations and verify which coverage applies to appointments and refills around the transition."
-      ],
-      "ordered": true
+      "content": "Check whether you are enrolled in Medicare Advantage. An Advantage member shopping for a first supplement at age 72 cannot use the Indiana birthday provision to guarantee acceptance. Ask the supplement carrier for a decision before arranging your [return to Original Medicare](/faqs/switch-medicare-advantage-to-medicare-supplement/)."
     },
     {
       "type": "paragraph",
-      "content": "Read our [Advantage-to-Medicare-Supplement guide](/faqs/switch-medicare-advantage-to-medicare-supplement/) for the national process. If you have employer or retiree coverage, consult its benefits administrator before making changes."
+      "content": "If a plan change will end your prescription coverage, review [Indiana Part D choices](/medicare-part-d/indiana/) and arrange a start date that follows your last covered day. Check whether a scheduled refill will require approval from the new plan."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare plans and carriers before submitting applications",
+      "text": "How to compare two same-letter offers",
       "id": "compare-plans"
     },
     {
       "type": "paragraph",
-      "content": "For a northwest Indiana resident receiving specialty care in Chicago, compare the exact physician office and hospital under each proposed Advantage plan. For a southern Indiana resident using Louisville facilities, do the same cross-border check. A carrier name shared by two states does not establish a shared network. A standard Medigap policy and a SELECT policy can have different provider-use conditions."
+      "content": "Give both carriers the same ZIP code, tobacco history and intended start date. Indiana SHIP explains that factors such as age can still affect price even when health screening is off the table. Ask for monthly costs with and without household discounts."
+    },
+    {
+      "type": "paragraph",
+      "content": "Suppose the cheapest quote requires another household member to enroll. Calculate what both of you would pay after the switch. Each person should use their own birthday and confirm individual eligibility before counting on that price."
     },
     {
       "type": "table",
@@ -194,13 +184,9 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Compare the full year’s expected costs, not just a monthly premium. Record each quote’s date, coverage year and assumptions. For an Advantage plan, include medical copays and the medical out-of-pocket limit; for drug coverage, price the same prescription list at the same pharmacies. This guide does not rank carriers or identify one best plan for every resident."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "What changes nationally, by state and by county",
+      "text": "Which rules depend on where you live?",
       "id": "differences"
     },
     {
@@ -218,8 +204,8 @@
         ],
         [
           "Indiana",
-          "The state Medigap protections described above",
-          "Your age, coverage history, benefit choice or application date may determine access"
+          "Same-letter company changes",
+          "Count one month before and after your birthday."
         ],
         [
           "County, service area and local providers",
@@ -236,41 +222,38 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Moving, losing coverage or receiving a termination notice",
+      "text": "When your insurer changes or you relocate",
       "id": "moving"
     },
     {
       "type": "paragraph",
-      "content": "A qualifying move can create a Special Enrollment Period for Advantage or Part D. If you notify the plan before an eligible move, the opportunity generally begins the month before the move and lasts through two full months afterward. Medicare also describes other events with different deadlines, including Medicaid loss and plan termination. Check the [specific event on Medicare.gov](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods) rather than applying one deadline to every situation."
+      "content": "A company name change on a premium draft may reflect a billing change. Ask who holds the contract before assuming the new offer comes from a different insurer."
     },
     {
       "type": "paragraph",
-      "content": "A Medigap replacement is a separate question. Tell your insurer about a permanent address change and ask whether the existing policy can continue and whether the rate changes. Before replacing it, confirm the destination state’s protections. Temporary travel and a permanent move should not be treated as the same event. Keep termination letters and other evidence needed to document a protected application."
+      "content": "If you move from Fort Wayne to Indianapolis, update your address with the supplement company and request a revised rate. For Advantage coverage, check the new county’s service area and the hospitals in the proposed network. A qualifying move can open a separate opportunity to enroll."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Your coverage-change checklist",
+      "text": "Take these questions to the new company",
       "id": "checklist"
     },
     {
       "type": "list",
       "items": [
-        "Write down the current and proposed coverage, policy or plan IDs, and reason for switching.",
-        "Document the Medicare election period and any separate Medigap right, including all dates and eligibility evidence.",
-        "Compare exact benefits, providers, pharmacies and annual costs using the same assumptions.",
-        "Obtain written acceptance and effective dates, then coordinate the old coverage’s end date through the appropriate process.",
-        "Confirm cards and enrollment records; check the first refill or appointment after the transition."
-      ],
-      "ordered": true
+        "Will you process this as an Indiana birthday application for my current letter?",
+        "What proof of coverage do you need, and when must you receive it?",
+        "When will I get the policy to review, and what will both companies charge during the 30-day free look?"
+      ]
     },
     {
       "type": "paragraph",
-      "content": "Ask about any applicable Medigap replacement free-look rights and premium obligations before canceling a policy; [Medicare explains switching and cancellation considerations](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies). For free, independent help in Indiana, contact [Indiana SHIP](https://www.in.gov/ship/) at **1-800-452-4800**. Medicare is available at **1-800-633-4227** (TTY **1-877-486-2048**)."
+      "content": "For individual counseling, call [Indiana SHIP](https://www.in.gov/ship/) at **1-800-452-4800**. You can also call Medicare at **1-800-633-4227** (TTY **1-877-486-2048**)."
     },
     {
       "type": "paragraph",
-      "content": "For a separate comparison of prescription coverage, see our [Indiana Part D guide](/medicare-part-d/indiana/), including 2027 plan IDs, premiums and pharmacy checks. Coordinate medical and prescription coverage effective dates separately."
+      "content": "Related guides include [Medicare before age 65 in Indiana](/medicare-by-state/indiana/medicare-under-65/) and [help with Medicare costs in Indiana](/medicare-by-state/indiana/help-paying-medicare-costs/)."
     },
     {
       "type": "heading",
@@ -280,7 +263,7 @@
     },
     {
       "type": "paragraph",
-      "content": "Reviewed December 7, 2026. State protections and implementation guidance can change. Plan availability, networks and drug details must be checked for the intended coverage year. Examples are illustrative and are not insurance quotes or individual eligibility decisions."
+      "content": "Reviewed December 18, 2026. Examples illustrate decisions and dates. Verify premiums, providers and prescription coverage for your address and plan year."
     },
     {
       "type": "list",
@@ -292,18 +275,21 @@
         "[Medicare Special Enrollment Periods](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods)",
         "[Medicare: changing Medigap](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies)",
         "[Indiana SHIP](https://www.in.gov/ship/)"
-      ],
-      "ordered": false
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Can Indiana’s birthday rule protect a change from Plan G to Plan N?",
-      "a": "The current rule protects a qualifying change to a different insurer’s same lettered plan. Changing the plan letter requires a separate review of enrollment protections and underwriting."
+      "q": "Is this always a fixed 60-day period?",
+      "a": "Indiana SHIP uses one month before and one month after the birthday. Ask for exact dates if your birthday falls at the end of a month."
     },
     {
-      "q": "Should I use the old 60-day Indiana birthday wording?",
-      "a": "Use current Indiana SHIP guidance: the window begins one month before the birthday and ends one month after it. Confirm the exact calendar dates with the receiving insurer."
+      "q": "I am 62 and already have Medigap. Can I switch this way?",
+      "a": "Indiana limits this birthday protection to people 65 and older. Ask SHIP to check any other rights tied to your coverage history."
+    },
+    {
+      "q": "Does a lower quote guarantee future savings?",
+      "a": "Rates and discount eligibility can change. Request the premium schedule in writing before replacing your policy."
     }
   ],
   "sources": [
@@ -335,5 +321,6 @@
       "Indiana SHIP",
       "https://www.in.gov/ship/"
     ]
-  ]
+  ],
+  "modified": "2026-12-18"
 }

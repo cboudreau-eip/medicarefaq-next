@@ -4,28 +4,32 @@
   "name": "Nebraska",
   "title": "Changing Medicare Coverage in Nebraska",
   "seoTitle": "Changing Medicare Coverage in Nebraska: Switching Guide",
-  "description": "Review Nebraska Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.",
-  "checked": "December 12, 2026",
+  "description": "Explore Nebraska Medigap options on disability Medicare and at age 65. Compare Plan A, Plan G deductibles and how insurers adjust premiums with age.",
+  "checked": "December 18, 2026",
   "date": "2026-12-12",
   "ship": "Nebraska SHIP/SMP",
   "phone": "1-800-234-7119",
   "shipUrl": "https://doi.nebraska.gov/consumer/nebraska-ship-smp",
   "path": "/medicare-by-state/nebraska/changing-medicare-coverage/",
   "keyTakeaways": [
-    "Nebraska’s disability access expansion does not guarantee every plan letter; turning 65 creates a separate opportunity to review coverage.",
-    "A Medigap purchase right and a Medicare Advantage election period are separate checks.",
-    "Confirm replacement approval, providers, prescriptions and start dates before ending current coverage."
+    "Nebraska expanded supplement access for Medicare beneficiaries with disabilities in 2025.",
+    "A new six-month shopping period starts at 65 for people already enrolled in Part B.",
+    "Compare the carrier’s age rating and deductible alongside the first monthly bill."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the coverage change you want",
+      "text": "Two chances to shop for a Nebraska supplement",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "A Nebraska coverage change may involve moving from an under-65 supplement to an age-65 policy, replacing an attained-age policy, or leaving Advantage. Confirm the benefit design you can actually buy before treating an advertised premium as an available replacement."
+      "content": "A Nebraskan who started Medicare through disability at 63 may have chosen Plan A because it was the only offer available. At 65, the same person can revisit the whole decision. Keeping the policy is one option. Applying for a design that pays more of the hospital bill is another."
+    },
+    {
+      "type": "paragraph",
+      "content": "Check the Part B date on your Medicare card and the basis for your Medicare entitlement. Those details tell a counselor which Nebraska enrollment opportunity to review first."
     },
     {
       "type": "table",
@@ -50,12 +54,12 @@
     },
     {
       "type": "paragraph",
-      "content": "For the broader coverage comparison, start with the [Nebraska Medicare hub](/medicare-by-state/nebraska/). The optional comparison form below does not change or cancel your current coverage."
+      "content": "The [Nebraska Medicare hub](/medicare-by-state/nebraska/) explains your coverage options. Using the comparison form below will not change your enrollment."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Match the change to a Medicare enrollment window",
+      "text": "When can you make the change?",
       "id": "timing"
     },
     {
@@ -73,8 +77,8 @@
         ],
         [
           "January 1–March 31, for current Advantage enrollees",
-          "Make one Advantage change or return to Original Medicare and add Part D",
-          "Generally the first of the following month"
+          "Switch Advantage plans once or return to Original Medicare with the option to join Part D",
+          "Usually the first day of the month after the plan receives your request"
         ],
         [
           "A qualifying Special Enrollment Period",
@@ -85,29 +89,25 @@
     },
     {
       "type": "paragraph",
-      "content": "These are federal health and drug-plan rules. They do not independently guarantee acceptance into Medigap. See [Medicare’s enrollment guidance](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan) and our [Medicare enrollment-period guide](/original-medicare/medicare-enrollment-periods/)."
+      "content": "Someone already on Part B who turns 65 in October has an October through March Medigap window. The overlap with [Medicare’s fall elections](/original-medicare/medicare-enrollment-periods/) can be confusing. A March supplement application alone cannot move an Advantage member back to Original Medicare."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Nebraska disability access, turning 65 and rate comparisons",
+      "text": "What changed for Nebraskans with disabilities?",
       "id": "medigap"
     },
     {
       "type": "paragraph",
-      "content": "Nebraska’s [2025 expansion announcement](https://doi.nebraska.gov/medicare-supplement-coverage-expands-people-under-65-2025) explains protected supplement access for people qualifying through disability. The announcement identified Plan A as the under-65 offering. The [2026 fact sheet](https://doi.nebraska.gov/sites/default/files/doc/Supplement%20Fact%20Sheet%202026.pdf) confirms a six-month Part B-linked opportunity while warning that insurers may not offer every letter. Verify today’s available design rather than assuming Plan G is guaranteed."
+      "content": "Nebraska’s expansion under LB 852 took effect January 1, 2025. It gives qualifying people under 65 with disability-based Medicare a six-month opportunity tied to the start of Part B. The state named Plan A when it announced the expansion. Its 2026 fact sheet cautions that the full range of letters may be unavailable."
     },
     {
       "type": "paragraph",
-      "content": "The department distinguishes disability-based access from ESRD-only eligibility and describes a new six-month Medigap opportunity at age 65 for those already on disability Medicare. Someone who accepted limited under-65 benefits should review the age-65 choices rather than assuming the policy upgrades automatically. Have SHIP review the entitlement record if more than one eligibility basis applies."
+      "content": "Ask each company for its current under-65 offering. If end-stage renal disease is your only basis for Medicare, the state’s disability expansion does not give you the same early access. Have SHIP review any separate disability entitlement before assuming you are excluded."
     },
     {
       "type": "paragraph",
-      "content": "The 2026 fact sheet says most Nebraska Medigap policies use attained-age pricing. Ask whether each quote is attained-age, issue-age or community-rated and how discounts work. Issue-age pricing does not mean premiums can never rise. Compare the same benefit design and start date; a high-deductible policy should be labeled separately from standard coverage."
-    },
-    {
-      "type": "paragraph",
-      "content": "Nebraska warns that applications after the initial protected period may be declined for health reasons. A price increase does not itself establish a new acceptance right. Before replacing a policy, document any qualifying loss or trial right, or obtain underwriting approval and the requested effective date."
+      "content": "Once you reach 65 with Part B, you can shop again without health underwriting during the new six months. Compare [Nebraska supplement designs](/medicare-supplement-plans/nebraska/) then. If you wait until later, a carrier may review your health unless you have a separate [guaranteed issue right](/faqs/medicare-guaranteed-issue/)."
     },
     {
       "type": "table",
@@ -131,71 +131,32 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Illustrative example: a Lincoln resident bought an under-65 Plan A policy and is approaching 65. The resident compares age-65 Plan G and Plan N offers, including remaining cost sharing and Part D, before deciding whether to replace Plan A. An Advantage election still requires its own valid window."
-    },
-    {
-      "type": "paragraph",
-      "content": "For benefits and policy options, read the [Nebraska Medicare Supplement guide](/medicare-supplement-plans/nebraska/). Our [national guaranteed-issue guide](/faqs/medicare-guaranteed-issue/) explains how other qualifying events can create protections. Confirm the rule and its deadline for your own application."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Leaving Medicare Advantage for Original Medicare",
+      "text": "How to plan for the first month back on Original Medicare",
       "id": "advantage-to-original"
     },
     {
       "type": "paragraph",
-      "content": "Treat this as three coordinated decisions: the Medicare election, any Medigap application and prescription coverage. Medicare’s [Open Enrollment guidance](https://www.medicare.gov/health-drug-plans/open-enrollment) notes that returning to Original Medicare may require a separate drug plan and that Medigap purchase opportunities are limited. Do not treat an agent’s estimate as an issued policy."
-    },
-    {
-      "type": "list",
-      "items": [
-        "Ask the prospective Medigap insurer to identify the applicable protection or underwriting requirements and confirm acceptance and the requested effective date.",
-        "Confirm how and when your Advantage enrollment will end under the election period you are using.",
-        "Compare a compatible stand-alone Part D plan if you need prescription coverage, and coordinate its start with the change.",
-        "Keep written confirmations and verify which coverage applies to appointments and refills around the transition."
-      ],
-      "ordered": true
+      "content": "For someone in an Advantage plan with regular visits to an Omaha clinic, ask the clinic how it bills Original Medicare and confirm which month the change can occur. Use the [Advantage exit guide](/faqs/switch-medicare-advantage-to-medicare-supplement/) to coordinate your medical benefits with the supplement start date."
     },
     {
       "type": "paragraph",
-      "content": "Read our [Advantage-to-Medicare-Supplement guide](/faqs/switch-medicare-advantage-to-medicare-supplement/) for the national process. If you have employer or retiree coverage, consult its benefits administrator before making changes."
+      "content": "If you travel for care, run a second check closer to home. Price [Nebraska prescription coverage](/medicare-part-d/nebraska/) using the retail pharmacy you use between appointments. Include the cost of any medicines that cannot conveniently be filled by mail."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare plans and carriers before submitting applications",
+      "text": "What the Nebraska price ranges actually tell you",
       "id": "compare-plans"
     },
     {
       "type": "paragraph",
-      "content": "Nebraska’s SHIP can help produce supplement comparisons. Ask each carrier for the same age, ZIP code, tobacco status, design and effective date, then record its rating method and discounts. A carrier’s Nebraska headquarters or familiar brand does not prove the lowest rate or guarantee acceptance. For Advantage, compare the exact county and providers."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Comparison in Nebraska",
-        "What to verify"
-      ],
-      "rows": [
-        [
-          "Under-65 Plan A versus age-65 alternatives",
-          "Compare actual eligibility and retained cost sharing."
-        ],
-        [
-          "Standard versus high-deductible Plan G",
-          "Include the deductible exposure, not just the monthly premium."
-        ],
-        [
-          "Attained-age versus issue-age offers",
-          "Ask how aging, other increases and discounts affect the rate."
-        ]
-      ]
+      "content": "The Department of Insurance’s 2026 fact sheet illustrates monthly Plan G premiums at age 65 of $135 to $766 for the standard version and $38 to $75 for the high-deductible version. These statewide figures describe different levels of upfront expense. Ask for a personal quote before using either range in a budget."
     },
     {
       "type": "paragraph",
-      "content": "For standard benefits, Plan G covers Part B excess charges while Plan N does not; Plan N also has copays of up to $20 for some office visits and up to $50 for an emergency-room visit that does not lead to inpatient admission. Neither covers the Part B deductible. Use [Medicare’s benefit chart](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits) to compare costs you would retain. Federal restrictions on Plans C and F for people newly eligible for Medicare on or after January 1, 2020 still apply. Comparing benefits does not establish that a particular replacement is protected for your application."
+      "content": "Most Nebraska policies use attained-age pricing, according to the department. Request the rate at your present age and the rate a person five years older pays today. That comparison illustrates the age effect, though future prices can change. With issue-age pricing, growing older alone does not raise your rate, but other rate increases are possible."
     },
     {
       "type": "table",
@@ -223,17 +184,9 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Compare the full year’s expected costs, not just a monthly premium. Record each quote’s date, coverage year and assumptions. For an Advantage plan, include medical copays and the medical out-of-pocket limit; for drug coverage, price the same prescription list at the same pharmacies. This guide does not rank carriers or identify one best plan for every resident."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use the [Nebraska Part D guide](/medicare-part-d/nebraska/) for drug-plan comparisons. If age or disability affects your choices, see [Medicare under 65 in Nebraska](/medicare-by-state/nebraska/medicare-under-65/). Before dropping coverage because of cost, review [help paying Medicare costs in Nebraska](/medicare-by-state/nebraska/help-paying-medicare-costs/)."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "What changes nationally, by state and by county",
+      "text": "Which rules depend on where you live?",
       "id": "differences"
     },
     {
@@ -251,8 +204,8 @@
         ],
         [
           "Nebraska",
-          "The state Medigap protections described above",
-          "Your age, coverage history, benefit choice or application date may determine access"
+          "Disability access before 65",
+          "Confirm the insurer’s current offering and Part B start date."
         ],
         [
           "County, service area and local providers",
@@ -269,37 +222,38 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Moving, losing coverage or receiving a termination notice",
+      "text": "If you move or your rate rises",
       "id": "moving"
     },
     {
       "type": "paragraph",
-      "content": "A qualifying move can create a Special Enrollment Period for Advantage or Part D. If you notify the plan before an eligible move, the opportunity generally begins the month before the move and lasts through two full months afterward. Medicare also describes other events with different deadlines, including Medicaid loss and plan termination. Check the [specific event on Medicare.gov](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods) rather than applying one deadline to every situation."
+      "content": "An address change from Omaha to Scottsbluff calls for a fresh price check. Ask whether the current company will adjust your rate and when. For Advantage members, verify that the western Nebraska address falls within the plan’s territory and identify the nearest hospital in network."
     },
     {
       "type": "paragraph",
-      "content": "A Medigap replacement is a separate question. Tell your insurer about a permanent address change and ask whether the existing policy can continue and whether the rate changes. Before replacing it, confirm the destination state’s protections. Temporary travel and a permanent move should not be treated as the same event. Keep termination letters and other evidence needed to document a protected application."
+      "content": "A higher premium on its own does not create a new six-month period. Keep the old insurance while a replacement company considers your application."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Your coverage-change checklist",
+      "text": "Plan your age-65 review",
       "id": "checklist"
     },
     {
       "type": "list",
       "items": [
-        "Write down the current and proposed coverage, policy or plan IDs, and reason for switching.",
-        "Document the Medicare election period and any separate Medigap right, including all dates and eligibility evidence.",
-        "Compare exact benefits, providers, pharmacies and annual costs using the same assumptions.",
-        "Obtain written acceptance and effective dates, then coordinate the old coverage’s end date through the appropriate process.",
-        "Confirm cards and enrollment records; check the first refill or appointment after the transition."
-      ],
-      "ordered": true
+        "Ask your current carrier to explain how it will price your existing coverage at 65.",
+        "Compare the hospital deductible and outpatient cost sharing across the available letters.",
+        "Set a reminder well before the sixth month ends so you have time to resolve application questions."
+      ]
     },
     {
       "type": "paragraph",
-      "content": "Ask about any applicable Medigap replacement free-look rights and premium obligations before canceling a policy; [Medicare explains switching and cancellation considerations](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies). For free, independent help in Nebraska, contact [Nebraska SHIP/SMP](https://doi.nebraska.gov/consumer/nebraska-ship-smp) at **1-800-234-7119**. Medicare is available at **1-800-633-4227** (TTY **1-877-486-2048**)."
+      "content": "For individual counseling, call [Nebraska SHIP/SMP](https://doi.nebraska.gov/consumer/nebraska-ship-smp) at **1-800-234-7119**. You can also call Medicare at **1-800-633-4227** (TTY **1-877-486-2048**)."
+    },
+    {
+      "type": "paragraph",
+      "content": "Related guides include [Medicare before age 65 in Nebraska](/medicare-by-state/nebraska/medicare-under-65/) and [help with Medicare costs in Nebraska](/medicare-by-state/nebraska/help-paying-medicare-costs/)."
     },
     {
       "type": "heading",
@@ -309,7 +263,7 @@
     },
     {
       "type": "paragraph",
-      "content": "Reviewed December 12, 2026. State protections and implementation guidance can change. Plan availability, networks and drug details must be checked for the intended coverage year. Examples are illustrative and are not insurance quotes or individual eligibility decisions."
+      "content": "Reviewed December 18, 2026. Examples illustrate decisions and dates. Verify premiums, providers and prescription coverage for your address and plan year."
     },
     {
       "type": "list",
@@ -322,22 +276,21 @@
         "[Medicare: changing Medigap](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies)",
         "[Nebraska SHIP/SMP](https://doi.nebraska.gov/consumer/nebraska-ship-smp)",
         "[Medicare: Medigap benefit comparison](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)"
-      ],
-      "ordered": false
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Does Nebraska’s under-65 expansion guarantee Plan G?",
-      "a": "No. The state announcement identified Plan A, and its 2026 fact sheet warns that not all letters are offered. Confirm the current protected option with the insurer or SHIP."
+      "q": "Is supplement Plan A the same as Medicare Part A?",
+      "a": "Medicare Part A provides hospital insurance. Medigap Plan A is a private supplement that helps with certain remaining costs."
     },
     {
-      "q": "Can a Nebraska resident on disability Medicare review Medigap again at 65?",
-      "a": "Yes. With Part B, the age-65 Medigap enrollment opportunity is a separate chance to compare available policies. Coordinate the replacement rather than assuming an automatic upgrade."
+      "q": "Will Plan A automatically become Plan G at age 65?",
+      "a": "You need to select and apply for the different policy. Ask the carrier when it can take effect."
     },
     {
-      "q": "Does issue-age pricing prevent every future premium increase?",
-      "a": "No. It prevents increases based on getting older, but other rate increases may still apply. Compare the carrier’s rating method and discount terms."
+      "q": "Can I change carriers if I missed my six months?",
+      "a": "You can request quotes and apply. Check the underwriting decision and any protected rights before ending existing coverage."
     }
   ],
   "sources": [
@@ -373,5 +326,6 @@
       "Medicare: Medigap benefit comparison",
       "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
     ]
-  ]
+  ],
+  "modified": "2026-12-18"
 }

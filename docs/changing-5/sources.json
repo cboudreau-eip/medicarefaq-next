@@ -1,0 +1,102 @@
+[
+  {
+    "u": "https://www.oid.ok.gov/wp-content/uploads/2022/11/Chapter-10-Permanent-Rule-Text_Final.pdf",
+    "status": 200,
+    "url": "https://www.oid.ok.gov/wp-content/uploads/2022/11/Chapter-10-Permanent-Rule-Text_Final.pdf"
+  },
+  {
+    "u": "https://www.oid.ok.gov/medicare-supplement-open-enrollment-faqs/",
+    "status": 200,
+    "url": "https://www.oid.ok.gov/medicare-supplement-open-enrollment-faqs/"
+  },
+  {
+    "u": "https://www.oid.ok.gov/consumers/information-for-seniors/",
+    "status": 200,
+    "url": "https://www.oid.ok.gov/consumers/information-for-seniors/"
+  },
+  {
+    "u": "https://doi.nebraska.gov/sites/default/files/doc/Supplement%20Fact%20Sheet%202026.pdf",
+    "status": 200,
+    "url": "https://doi.nebraska.gov/sites/default/files/doc/Supplement%20Fact%20Sheet%202026.pdf"
+  },
+  {
+    "u": "https://doi.nebraska.gov/medicare-supplement-coverage-expands-people-under-65-2025",
+    "status": 200,
+    "url": "https://doi.nebraska.gov/medicare-supplement-coverage-expands-people-under-65-2025"
+  },
+  {
+    "u": "https://doi.nebraska.gov/consumer/nebraska-ship-smp",
+    "status": 200,
+    "url": "https://doi.nebraska.gov/nebraska-ship-smp"
+  },
+  {
+    "u": "https://california.public.law/codes/insurance_code_section_10192.11",
+    "status": 403,
+    "url": "https://california.public.law/codes/insurance_code_section_10192.11"
+  },
+  {
+    "u": "https://www.aging.ca.gov/programs_and_services/Medicare_Counseling/",
+    "status": 200,
+    "url": "https://www.aging.ca.gov/programs_and_services/Medicare_Counseling/"
+  },
+  {
+    "u": "https://www.insurance.ca.gov/0150-seniors/0100alerts/SA-01-10B.cfm",
+    "status": 200,
+    "url": "https://www.insurance.ca.gov/0150-seniors/0100alerts/SA-01-10B.cfm"
+  },
+  {
+    "u": "https://www.in.gov/ship/",
+    "status": 200,
+    "url": "https://www.in.gov/ship/"
+  },
+  {
+    "u": "https://secure.in.gov/ship/files/AskSHIP%207-26.pdf",
+    "status": 200,
+    "url": "https://secure.in.gov/ship/files/AskSHIP%207-26.pdf"
+  },
+  {
+    "u": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits",
+    "status": 200,
+    "url": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+  },
+  {
+    "u": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies",
+    "status": 200,
+    "url": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies"
+  },
+  {
+    "u": "https://www.in.gov/ship/medicare-supplement-plans/",
+    "status": 200,
+    "url": "https://www.in.gov/ship/medicare-supplement-plans/"
+  },
+  {
+    "u": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods",
+    "status": 200,
+    "url": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods"
+  },
+  {
+    "u": "https://www.medicare.gov/health-drug-plans/open-enrollment",
+    "status": 200,
+    "url": "https://www.medicare.gov/health-drug-plans/open-enrollment"
+  },
+  {
+    "u": "https://www.mdhs.ms.gov/aging/finding-services-for-older-adults/",
+    "status": 200,
+    "url": "https://www.mdhs.ms.gov/aging/finding-services-for-older-adults/"
+  },
+  {
+    "u": "https://www.mid.ms.gov/wp-content/uploads/2024/07/2023MedicareSupplementGuide.pdf",
+    "status": 200,
+    "url": "https://www.mid.ms.gov/wp-content/uploads/2024/07/2023MedicareSupplementGuide.pdf"
+  },
+  {
+    "u": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan",
+    "status": 200,
+    "url": "https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan"
+  },
+  {
+    "u": "https://www.cms.gov/Medicare/Health-Plans/Medigap/downloads/mdgp0103.pdf",
+    "status": 200,
+    "url": "https://www.cms.gov/medicare/health-plans/medigap/downloads/mdgp0103.pdf"
+  }
+]

@@ -4,28 +4,32 @@
   "name": "California",
   "title": "Changing Medicare Coverage in California",
   "seoTitle": "Changing Medicare Coverage in California: Switching Guide",
-  "description": "Review California Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.",
-  "checked": "December 11, 2026",
+  "description": "Check California’s Medigap birthday window, compare older and newer policy benefits and plan a return from Medicare Advantage with help from HICAP.",
+  "checked": "December 18, 2026",
   "date": "2026-12-11",
   "ship": "California HICAP",
   "phone": "1-800-434-0222",
   "shipUrl": "https://www.aging.ca.gov/programs_and_services/Medicare_Counseling/",
   "path": "/medicare-by-state/california/changing-medicare-coverage/",
   "keyTakeaways": [
-    "California’s annual Medigap birthday protection is for existing policyholders replacing coverage with the same or fewer benefits; it is separate from Advantage and Part D enrollment.",
-    "A Medigap purchase right and a Medicare Advantage election period are separate checks.",
-    "Confirm replacement approval, providers, prescriptions and start dates before ending current coverage."
+    "California’s protected replacement period starts on your birthday and lasts at least 60 days.",
+    "The state has specific comparisons for older policies, including Plan E.",
+    "A switch out of Medicare Advantage requires a separate enrollment decision."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the coverage change you want",
+      "text": "What can you do with a California rate notice?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "A California Medigap rate increase and a Medicare Advantage network change call for different decisions. First identify which coverage you have and which part you want to replace. California’s birthday protection helps existing Medigap policyholders shop, but it does not by itself let an Advantage enrollee buy a first Medigap policy or change health plans midyear."
+      "content": "Pull out your current outline of coverage when the renewal price arrives. Look for the policy letter, the deductible version and the date the policy was issued. Older contracts deserve particular attention because a plan you bought years ago may have disappeared from today’s sales brochures."
+    },
+    {
+      "type": "paragraph",
+      "content": "California requires notice of your birthday rights 30 to 60 days before the window opens and on notices about premium adjustments or benefit changes. A rate letter in January can explain a right you will exercise in June."
     },
     {
       "type": "table",
@@ -50,12 +54,12 @@
     },
     {
       "type": "paragraph",
-      "content": "For the broader coverage comparison, start with the [California Medicare hub](/medicare-by-state/california/). The optional comparison form below does not change or cancel your current coverage."
+      "content": "The [California Medicare hub](/medicare-by-state/california/) explains your coverage options. Using the comparison form below will not change your enrollment."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Match the change to a Medicare enrollment window",
+      "text": "When can you make the change?",
       "id": "timing"
     },
     {
@@ -73,8 +77,8 @@
         ],
         [
           "January 1–March 31, for current Advantage enrollees",
-          "Make one Advantage change or return to Original Medicare and add Part D",
-          "Generally the first of the following month"
+          "Switch Advantage plans once or return to Original Medicare with the option to join Part D",
+          "Usually the first day of the month after the plan receives your request"
         ],
         [
           "A qualifying Special Enrollment Period",
@@ -85,25 +89,25 @@
     },
     {
       "type": "paragraph",
-      "content": "These are federal health and drug-plan rules. They do not independently guarantee acceptance into Medigap. See [Medicare’s enrollment guidance](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan) and our [Medicare enrollment-period guide](/original-medicare/medicare-enrollment-periods/)."
+      "content": "For a June 20 birthday, start counting on June 20. The California supplement window lasts at least 60 days. Your [Medicare health and drug plan election dates](/original-medicare/medicare-enrollment-periods/) run on their own schedule, even if your insurer sends both mailings together."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "California: use the birthday protection for an existing Medigap policy",
+      "text": "How California compares an older policy with a new one",
       "id": "medigap"
     },
     {
       "type": "paragraph",
-      "content": "The [California Department of Insurance’s current online Medigap advisory](https://www.insurance.ca.gov/0150-seniors/0100alerts/SA-01-10B.cfm) describes 60 days of open enrollment following your birthday each year. An existing Medigap policyholder can buy replacement coverage with the same or lesser benefits without medical screening or a new waiting period. Ask the receiving insurer to confirm the precise application dates and how it classifies the proposed benefits."
+      "content": "Existing Medigap members can use the birthday period to replace coverage with equal or lesser benefits without medical screening or a new waiting period. The current insurer and competing companies are both worth checking. Ask each to explain how it classified the proposed policy."
     },
     {
       "type": "paragraph",
-      "content": "Compare other insurers as well as the current one, using the actual policy design rather than an alphabetical ranking of plan letters. A lower premium does not prove that two policies have identical benefits. Standard Plan G, high-deductible Plan G and a SELECT policy need separate comparisons. Keep the existing policy’s outline of coverage and the proposed replacement’s outline together."
+      "content": "California Insurance Code § 10192.11(h) gives a useful example. For this test, a Plan E under the 1990 standards is treated as equivalent to a Plan D under the 2010 standards. If you still carry E, ask for that specific comparison. Medigap Plan D here means a supplement that helps with medical bills. Medicare Part D covers prescriptions."
     },
     {
       "type": "paragraph",
-      "content": "Someone currently in Medicare Advantage has a different starting point: check the federal election period and a separate Medigap purchase right, such as initial enrollment or a qualifying guaranteed-issue event. Do not assume a birthday alone supplies either. HICAP can help identify the protection and documents that fit your coverage history."
+      "content": "Compare the actual [California supplement benefits](/medicare-supplement-plans/california/) you would use. A legal match for enrollment purposes can still change what the policy pays. For a benefit increase, investigate [other guaranteed issue rights](/faqs/medicare-guaranteed-issue/) before submitting an application."
     },
     {
       "type": "table",
@@ -127,71 +131,32 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Illustrative example: a Sacramento resident with Medigap wants a less expensive policy after a renewal increase. The resident can collect quotes before the birthday, then ask each insurer to identify the protected application dates and replacement benefits. Changing Medigap alone does not replace the person’s separate Part D plan; that plan needs its own review and enrollment opportunity."
-    },
-    {
-      "type": "paragraph",
-      "content": "For benefits and policy options, read the [California Medicare Supplement guide](/medicare-supplement-plans/california/). Our [national guaranteed-issue guide](/faqs/medicare-guaranteed-issue/) explains how other qualifying events can create protections. Confirm the rule and its deadline for your own application."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Leaving Medicare Advantage for Original Medicare",
+      "text": "When you want to leave an Advantage medical group",
       "id": "advantage-to-original"
     },
     {
       "type": "paragraph",
-      "content": "Treat this as three coordinated decisions: the Medicare election, any Medigap application and prescription coverage. Medicare’s [Open Enrollment guidance](https://www.medicare.gov/health-drug-plans/open-enrollment) notes that returning to Original Medicare may require a separate drug plan and that Medigap purchase opportunities are limited. Do not treat an agent’s estimate as an issued policy."
-    },
-    {
-      "type": "list",
-      "items": [
-        "Ask the prospective Medigap insurer to identify the applicable protection or underwriting requirements and confirm acceptance and the requested effective date.",
-        "Confirm how and when your Advantage enrollment will end under the election period you are using.",
-        "Compare a compatible stand-alone Part D plan if you need prescription coverage, and coordinate its start with the change.",
-        "Keep written confirmations and verify which coverage applies to appointments and refills around the transition."
-      ],
-      "ordered": true
+      "content": "Suppose your specialist moves to a different group in Orange County. First ask the [California Advantage plan](/medicare-part-c/medicare-advantage-plans/california/) whether you can change your assigned group and keep the specialist. Check the hospital where the doctor admits patients too."
     },
     {
       "type": "paragraph",
-      "content": "Read our [Advantage-to-Medicare-Supplement guide](/faqs/switch-medicare-advantage-to-medicare-supplement/) for the national process. If you have employer or retiree coverage, consult its benefits administrator before making changes."
+      "content": "If you prefer to [return to Original Medicare](/faqs/switch-medicare-advantage-to-medicare-supplement/), confirm that the practice takes it and ask HICAP to review your supplement rights. A birthday alone cannot convert an Advantage membership into a protected first Medigap purchase. Include [California Part D costs](/medicare-part-d/california/) in your estimate if your current plan supplies medications."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare plans and carriers before submitting applications",
+      "text": "Put the benefit outlines next to each other",
       "id": "compare-plans"
     },
     {
       "type": "paragraph",
-      "content": "For a Los Angeles County resident considering Advantage, compare the exact medical group, hospital and specialist under each plan ID. A move to a rural county may change available plans and travel distances. A carrier’s familiar brand or a statewide advertisement does not establish access to a particular clinic. When comparing Medigap, use the California address and the same effective date for every written quote."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Comparison to make in California",
-        "What changes the decision"
-      ],
-      "rows": [
-        [
-          "Standard Plan G versus standard Plan G",
-          "Compare premiums, discounts and service with matching standardized benefits."
-        ],
-        [
-          "Standard Plan G versus Plan N",
-          "Compare the premium saving with Plan N copays and lack of Part B excess-charge coverage; confirm replacement eligibility."
-        ],
-        [
-          "Medigap plus Part D versus Advantage",
-          "Compare the full coverage package and provider access; a birthday replacement right is not an Advantage election."
-        ]
-      ]
+      "content": "For a standard Plan G quote and a high-deductible G quote, write down what each policy would pay after an early hospital stay. Calculate how much cash you could need before the second policy starts contributing. Then compare the full year’s premiums."
     },
     {
       "type": "paragraph",
-      "content": "For standard benefits, Plan G covers Part B excess charges while Plan N does not; Plan N also has copays of up to $20 for some office visits and up to $50 for an emergency-room visit that does not lead to inpatient admission. Neither covers the Part B deductible. Compare [Medicare’s benefit chart](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits) before trading benefits for a lower premium. A protected purchase right does not remove federal restrictions on Plans C and F for people newly eligible for Medicare on or after January 1, 2020."
+      "content": "If one carrier offers a SELECT contract, locate the participating hospitals before you sign. If another includes an extra wellness service, ask for the price and the core medical benefits separately. California excludes qualifying innovative benefits from the birthday comparison."
     },
     {
       "type": "table",
@@ -219,17 +184,9 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Compare the full year’s expected costs, not just a monthly premium. Record each quote’s date, coverage year and assumptions. For an Advantage plan, include medical copays and the medical out-of-pocket limit; for drug coverage, price the same prescription list at the same pharmacies. This guide does not rank carriers or identify one best plan for every resident."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use the [California Part D guide](/medicare-part-d/california/) for drug-plan comparisons. If age or disability affects your Medigap choices, see [Medicare under 65 in California](/medicare-by-state/california/medicare-under-65/). Before dropping coverage because of cost, review [help paying Medicare costs in California](/medicare-by-state/california/help-paying-medicare-costs/)."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "What changes nationally, by state and by county",
+      "text": "Which rules depend on where you live?",
       "id": "differences"
     },
     {
@@ -247,8 +204,8 @@
         ],
         [
           "California",
-          "The state Medigap protections described above",
-          "Your age, coverage history, benefit choice or application date may determine access"
+          "Older benefit designs",
+          "Use the state comparison for the existing contract."
         ],
         [
           "County, service area and local providers",
@@ -265,41 +222,38 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Moving, losing coverage or receiving a termination notice",
+      "text": "If a move takes you beyond your network",
       "id": "moving"
     },
     {
       "type": "paragraph",
-      "content": "A qualifying move can create a Special Enrollment Period for Advantage or Part D. If you notify the plan before an eligible move, the opportunity generally begins the month before the move and lasts through two full months afterward. Medicare also describes other events with different deadlines, including Medicaid loss and plan termination. Check the [specific event on Medicare.gov](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods) rather than applying one deadline to every situation."
+      "content": "Moving from Los Angeles County to Riverside County may change which Advantage plans you can join. Give the current carrier your new address and move date before relocating. Ask about the election window for your new service area and obtain a copy of any termination notice."
     },
     {
       "type": "paragraph",
-      "content": "A Medigap replacement is a separate question. Tell your insurer about a permanent address change and ask whether the existing policy can continue and whether the rate changes. Before replacing it, confirm the destination state’s protections. Temporary travel and a permanent move should not be treated as the same event. Keep termination letters and other evidence needed to document a protected application."
+      "content": "If you have a SELECT supplement, ask the issuer to check the new address against its own service area. Take that answer to HICAP to see which policies you can buy after the move."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Your coverage-change checklist",
+      "text": "Bring these documents to your HICAP appointment",
       "id": "checklist"
     },
     {
       "type": "list",
       "items": [
-        "Write down the current and proposed coverage, policy or plan IDs, and reason for switching.",
-        "Document the Medicare election period and any separate Medigap right, including all dates and eligibility evidence.",
-        "Compare exact benefits, providers, pharmacies and annual costs using the same assumptions.",
-        "Obtain written acceptance and effective dates, then coordinate the old coverage’s end date through the appropriate process.",
-        "Confirm cards and enrollment records; check the first refill or appointment after the transition."
-      ],
-      "ordered": true
+        "Include the policy schedule and latest notice of a benefit or premium change.",
+        "Attach both outlines and mark any new deductible or hospital restriction.",
+        "Request written acceptance and coordinate the old policy’s end with the replacement review period."
+      ]
     },
     {
       "type": "paragraph",
-      "content": "Ask about any applicable Medigap replacement free-look rights and premium obligations before canceling a policy; [Medicare explains switching and cancellation considerations](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies). For free, independent help in California, contact [California HICAP](https://www.aging.ca.gov/programs_and_services/Medicare_Counseling/) at **1-800-434-0222**. Medicare is available at **1-800-633-4227** (TTY **1-877-486-2048**)."
+      "content": "For individual counseling, call [California HICAP](https://www.aging.ca.gov/programs_and_services/Medicare_Counseling/) at **1-800-434-0222**. You can also call Medicare at **1-800-633-4227** (TTY **1-877-486-2048**)."
     },
     {
       "type": "paragraph",
-      "content": "Compare [2027 Medicare Advantage plans in California by county](/medicare-part-c/medicare-advantage-plans/california/) using plan IDs, premiums, medical limits and drug deductibles."
+      "content": "Related guides include [Medicare before age 65 in California](/medicare-by-state/california/medicare-under-65/) and [help with Medicare costs in California](/medicare-by-state/california/help-paying-medicare-costs/)."
     },
     {
       "type": "heading",
@@ -309,7 +263,7 @@
     },
     {
       "type": "paragraph",
-      "content": "Reviewed December 11, 2026. State protections and implementation guidance can change. Plan availability, networks and drug details must be checked for the intended coverage year. Examples are illustrative and are not insurance quotes or individual eligibility decisions."
+      "content": "Reviewed December 18, 2026. Examples illustrate decisions and dates. Verify premiums, providers and prescription coverage for your address and plan year."
     },
     {
       "type": "list",
@@ -320,19 +274,23 @@
         "[Medicare Special Enrollment Periods](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods)",
         "[Medicare: changing Medigap](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies)",
         "[California HICAP](https://www.aging.ca.gov/programs_and_services/Medicare_Counseling/)",
-        "[Medicare: standardized Medigap benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)"
-      ],
-      "ordered": false
+        "[Medicare: standardized Medigap benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)",
+        "[California Insurance Code § 10192.11, including birthday comparisons](https://california.public.law/codes/insurance_code_section_10192.11)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Does California’s birthday rule let me leave Medicare Advantage at any time?",
-      "a": "No. It addresses replacement of an existing Medigap policy. Leaving Advantage requires an applicable Medicare election period, and buying Medigap requires a separate acceptance review."
+      "q": "My policy letter is missing from the quote list. Do I have to drop it?",
+      "a": "You can ask about renewal and replacement separately. Request the state comparison for your older design before making a choice."
     },
     {
-      "q": "Does changing my California Medigap policy change my Part D plan?",
-      "a": "No. A Medigap replacement and a stand-alone prescription plan are separate coverage decisions. Review the drug plan’s prescriptions, pharmacies and enrollment dates independently."
+      "q": "Does a higher premium move my birthday window forward?",
+      "a": "The premium notice describes your rights. The annual period still starts on your birthday."
+    },
+    {
+      "q": "Will a change to Medigap Plan D cover pharmacy bills?",
+      "a": "Plan D helps with certain costs under Original Medicare. Check your prescription coverage through Medicare Part D separately."
     }
   ],
   "sources": [
@@ -363,6 +321,11 @@
     [
       "Medicare: standardized Medigap benefits",
       "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+    ],
+    [
+      "California Insurance Code § 10192.11, including birthday comparisons",
+      "https://california.public.law/codes/insurance_code_section_10192.11"
     ]
-  ]
+  ],
+  "modified": "2026-12-18"
 }

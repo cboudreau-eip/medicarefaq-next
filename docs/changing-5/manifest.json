@@ -1,0 +1,27 @@
+[
+  {
+    "key": "mississippi-changing-coverage",
+    "slug": "mississippi",
+    "path": "/medicare-by-state/mississippi/changing-medicare-coverage/"
+  },
+  {
+    "key": "indiana-changing-coverage",
+    "slug": "indiana",
+    "path": "/medicare-by-state/indiana/changing-medicare-coverage/"
+  },
+  {
+    "key": "california-changing-coverage",
+    "slug": "california",
+    "path": "/medicare-by-state/california/changing-medicare-coverage/"
+  },
+  {
+    "key": "nebraska-changing-coverage",
+    "slug": "nebraska",
+    "path": "/medicare-by-state/nebraska/changing-medicare-coverage/"
+  },
+  {
+    "key": "oklahoma-changing-coverage",
+    "slug": "oklahoma",
+    "path": "/medicare-by-state/oklahoma/changing-medicare-coverage/"
+  }
+]

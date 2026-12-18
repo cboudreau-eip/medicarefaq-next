@@ -4,28 +4,32 @@
   "name": "Mississippi",
   "title": "Changing Medicare Coverage in Mississippi",
   "seoTitle": "Changing Medicare Coverage in Mississippi: Switching Guide",
-  "description": "Review Mississippi Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.",
-  "checked": "December 12, 2026",
+  "description": "Check Mississippi Medigap deadlines after retroactive Part B approval, when to suspend a policy for Medicaid and how to avoid paying twice for coverage.",
+  "checked": "December 18, 2026",
   "date": "2026-12-12",
   "ship": "Mississippi SHIP",
   "phone": "1-844-822-4622",
   "shipUrl": "https://www.mdhs.ms.gov/aging/finding-services-for-older-adults/",
   "path": "/medicare-by-state/mississippi/changing-medicare-coverage/",
   "keyTakeaways": [
-    "Mississippi replacement decisions should distinguish a new policy, a retroactive disability enrollment window and suspension of existing Medigap after Medicaid eligibility.",
-    "A Medigap purchase right and a Medicare Advantage election period are separate checks.",
-    "Confirm replacement approval, providers, prescriptions and start dates before ending current coverage."
+    "A backdated Part B award can make the approval date important for a Mississippi supplement application.",
+    "If you gain Medicaid, ask about suspending your existing Medigap policy within 90 days of the determination.",
+    "Check how the old insurer handles unused premiums before you pay a replacement company."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the coverage change you want",
+      "text": "Which date matters on a Mississippi benefits letter?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Before changing coverage in Mississippi, identify whether you need a new policy at all. A new disability decision, Medicaid eligibility or a lower-priced Medigap offer can lead to very different next steps. Keep the current coverage documents and confirm replacement terms before signing a cancellation."
+      "content": "Imagine opening a Medicare award in August and discovering Part B began in February. You might think the six months to buy a supplement are gone. Mississippi’s disability enrollment guidance gives you a reason to look at the approval date before you draw that conclusion."
+    },
+    {
+      "type": "paragraph",
+      "content": "A separate Medicaid approval raises a different question. If you already pay for a supplement, you may be able to pause those payments and keep a way back into the policy."
     },
     {
       "type": "table",
@@ -50,12 +54,12 @@
     },
     {
       "type": "paragraph",
-      "content": "For the broader coverage comparison, start with the [Mississippi Medicare hub](/medicare-by-state/mississippi/). The optional comparison form below does not change or cancel your current coverage."
+      "content": "The [Mississippi Medicare hub](/medicare-by-state/mississippi/) explains your coverage options. Using the comparison form below will not change your enrollment."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Match the change to a Medicare enrollment window",
+      "text": "When can you make the change?",
       "id": "timing"
     },
     {
@@ -73,8 +77,8 @@
         ],
         [
           "January 1–March 31, for current Advantage enrollees",
-          "Make one Advantage change or return to Original Medicare and add Part D",
-          "Generally the first of the following month"
+          "Switch Advantage plans once or return to Original Medicare with the option to join Part D",
+          "Usually the first day of the month after the plan receives your request"
         ],
         [
           "A qualifying Special Enrollment Period",
@@ -85,29 +89,21 @@
     },
     {
       "type": "paragraph",
-      "content": "These are federal health and drug-plan rules. They do not independently guarantee acceptance into Medigap. See [Medicare’s enrollment guidance](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan) and our [Medicare enrollment-period guide](/original-medicare/medicare-enrollment-periods/)."
+      "content": "Use the [Medicare election calendar](/original-medicare/medicare-enrollment-periods/) for decisions about private health and drug plans. For a supplement, keep the full determination letter. Your Medicare card alone may leave out the date the agency approved your benefits."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Mississippi: replacement, retroactive enrollment and suspension",
+      "text": "How to document a retroactive disability award",
       "id": "medigap"
     },
     {
       "type": "paragraph",
-      "content": "The [Mississippi Insurance Department’s shopper’s guide](https://www.mid.ms.gov/wp-content/uploads/2024/07/2023MedicareSupplementGuide.pdf), published in 2023, describes a protected six-month under-65 disability enrollment period and a retroactive-approval provision. Keep the determination date as well as the Part B effective date. The guide’s historical premium examples are not current quotes."
+      "content": "The Mississippi Insurance Department’s shopper’s guide describes a six-month protection for people under 65 who qualify through disability. The starting point is the later of the first day of your Part B enrollment month or, for retroactive approval, the approval date. In the February example, submit the August decision with your application and ask the insurer to calculate the final day in writing."
     },
     {
       "type": "paragraph",
-      "content": "The guide also emphasizes reviewing a replacement policy before canceling the old one. Ask whether prepaid premiums will be refunded or whether existing coverage continues through the paid term. A quoted monthly saving can be offset by overlap, different benefits or lost discounts. A company stopping new sales is not automatically termination of your existing policy."
-    },
-    {
-      "type": "paragraph",
-      "content": "If you already have Medigap and become eligible for Medicaid, ask about suspension instead of permanent cancellation. [CMS guidance](https://www.cms.gov/Medicare/Health-Plans/Medigap/downloads/mdgp0103.pdf) describes suspension for up to 24 months for qualifying policies, with a request within 90 days of the Medicaid determination. If Medicaid eligibility ends during suspension, request reinstatement within 90 days of that loss. Have the insurer confirm the dates and terms in writing."
-    },
-    {
-      "type": "paragraph",
-      "content": "Suspension is a federal protection explained in Mississippi’s guide, not a special annual Mississippi switching window. During suspension the policy does not pay benefits and premiums are suspended. Ask Mississippi SHIP to review your Medicaid category, benefits and notice dates before deciding whether suspension, keeping coverage or a new application is appropriate."
+      "content": "Review [Mississippi Medigap options](/medicare-supplement-plans/mississippi/) using current prices. The state guide’s 2023 premium illustrations cannot tell you today’s cost. If the carrier treats your application as late, request its calculation and ask SHIP to check the dates and any [other protected purchase rights](/faqs/medicare-guaranteed-issue/)."
     },
     {
       "type": "table",
@@ -131,71 +127,32 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Illustrative example: a Jackson resident with Medigap receives a Medicaid approval notice. Instead of immediately canceling, the resident asks the insurer whether suspension applies and records the request deadline. This can preserve a route back to the existing policy if Medicaid ends within the protected period."
-    },
-    {
-      "type": "paragraph",
-      "content": "For benefits and policy options, read the [Mississippi Medicare Supplement guide](/medicare-supplement-plans/mississippi/). Our [national guaranteed-issue guide](/faqs/medicare-guaranteed-issue/) explains how other qualifying events can create protections. Confirm the rule and its deadline for your own application."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Leaving Medicare Advantage for Original Medicare",
+      "text": "What if your prescriptions came with Advantage?",
       "id": "advantage-to-original"
     },
     {
       "type": "paragraph",
-      "content": "Treat this as three coordinated decisions: the Medicare election, any Medigap application and prescription coverage. Medicare’s [Open Enrollment guidance](https://www.medicare.gov/health-drug-plans/open-enrollment) notes that returning to Original Medicare may require a separate drug plan and that Medigap purchase opportunities are limited. Do not treat an agent’s estimate as an issued policy."
-    },
-    {
-      "type": "list",
-      "items": [
-        "Ask the prospective Medigap insurer to identify the applicable protection or underwriting requirements and confirm acceptance and the requested effective date.",
-        "Confirm how and when your Advantage enrollment will end under the election period you are using.",
-        "Compare a compatible stand-alone Part D plan if you need prescription coverage, and coordinate its start with the change.",
-        "Keep written confirmations and verify which coverage applies to appointments and refills around the transition."
-      ],
-      "ordered": true
+      "content": "Before [returning to Original Medicare](/faqs/switch-medicare-advantage-to-medicare-supplement/), ask which plan will pay for the next prescription you pick up. Check your Medicare record for a drug plan assignment if you recently gained Medicaid. A supplement by itself will not replace an Advantage plan’s current pharmacy benefit."
     },
     {
       "type": "paragraph",
-      "content": "Read our [Advantage-to-Medicare-Supplement guide](/faqs/switch-medicare-advantage-to-medicare-supplement/) for the national process. If you have employer or retiree coverage, consult its benefits administrator before making changes."
+      "content": "Compare [Mississippi drug plans](/medicare-part-d/mississippi/) using the pharmacy you can reach and the quantities you actually fill. Ask Medicare which changes your current assistance status permits and when the new card will work."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare plans and carriers before submitting applications",
+      "text": "Will changing insurers save money this year?",
       "id": "compare-plans"
     },
     {
       "type": "paragraph",
-      "content": "Compare Mississippi carriers using matching benefit letters, acceptance terms and effective dates. Request an under-65 quote when applicable rather than relying on an age-65 advertisement. Include any premium refund, overlapping premiums and discount conditions in the first-year comparison. The lowest advertised premium alone does not establish a suitable replacement."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Comparison in Mississippi",
-        "What to verify"
-      ],
-      "rows": [
-        [
-          "Keeping, suspending or replacing Medigap",
-          "Compare continuity and reinstatement rights before canceling."
-        ],
-        [
-          "Two quotes with different payment schedules",
-          "Include prepaid-premium refunds and overlap."
-        ],
-        [
-          "Disability-rated versus age-65 offer",
-          "Use the correct age category and enrollment opportunity."
-        ]
-      ]
+      "content": "A $15 monthly premium reduction is worth $180 over twelve months at those rates. If you have already paid through December and the old carrier keeps the unused balance, starting another policy in October could cost more than you save."
     },
     {
       "type": "paragraph",
-      "content": "For standard benefits, Plan G covers Part B excess charges while Plan N does not; Plan N also has copays of up to $20 for some office visits and up to $50 for an emergency-room visit that does not lead to inpatient admission. Neither covers the Part B deductible. Use [Medicare’s benefit chart](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits) to compare costs you would retain. Federal restrictions on Plans C and F for people newly eligible for Medicare on or after January 1, 2020 still apply. Comparing benefits does not establish that a particular replacement is protected for your application."
+      "content": "Ask the existing company for a cancellation calculation for two possible dates. Then get matching effective dates and benefit letters from the competing company. During a 30-day replacement review, allow for both premiums until you decide which policy to keep."
     },
     {
       "type": "table",
@@ -223,17 +180,9 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Compare the full year’s expected costs, not just a monthly premium. Record each quote’s date, coverage year and assumptions. For an Advantage plan, include medical copays and the medical out-of-pocket limit; for drug coverage, price the same prescription list at the same pharmacies. This guide does not rank carriers or identify one best plan for every resident."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use the [Mississippi Part D guide](/medicare-part-d/mississippi/) for drug-plan comparisons. If age or disability affects your choices, see [Medicare under 65 in Mississippi](/medicare-by-state/mississippi/medicare-under-65/). Before dropping coverage because of cost, review [help paying Medicare costs in Mississippi](/medicare-by-state/mississippi/help-paying-medicare-costs/)."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "What changes nationally, by state and by county",
+      "text": "Which rules depend on where you live?",
       "id": "differences"
     },
     {
@@ -251,8 +200,8 @@
         ],
         [
           "Mississippi",
-          "The state Medigap protections described above",
-          "Your age, coverage history, benefit choice or application date may determine access"
+          "Disability enrollment dates",
+          "Document retroactive approval and Part B enrollment."
         ],
         [
           "County, service area and local providers",
@@ -269,37 +218,38 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Moving, losing coverage or receiving a termination notice",
+      "text": "Pausing Medigap when Medicaid begins",
       "id": "moving"
     },
     {
       "type": "paragraph",
-      "content": "A qualifying move can create a Special Enrollment Period for Advantage or Part D. If you notify the plan before an eligible move, the opportunity generally begins the month before the move and lasts through two full months afterward. Medicare also describes other events with different deadlines, including Medicaid loss and plan termination. Check the [specific event on Medicare.gov](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods) rather than applying one deadline to every situation."
+      "content": "CMS describes a suspension right for policies sold on or after November 5, 1990. Contact the issuer within 90 days of the Medicaid eligibility determination to request suspension. The clock for up to 24 months of suspension starts with your request. Ask for a receipt showing the date."
     },
     {
       "type": "paragraph",
-      "content": "A Medigap replacement is a separate question. Tell your insurer about a permanent address change and ask whether the existing policy can continue and whether the rate changes. Before replacing it, confirm the destination state’s protections. Temporary travel and a permanent move should not be treated as the same event. Keep termination letters and other evidence needed to document a protected application."
+      "content": "If you lose Medicaid during that period, notify the insurer and request reinstatement within 90 days of the loss. Coverage resumes as of the loss date if you qualify and meet the requirements. Premiums resume from that date too, so ask for the balance even if your first bill arrives later."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Your coverage-change checklist",
+      "text": "Keep three records together",
       "id": "checklist"
     },
     {
       "type": "list",
       "items": [
-        "Write down the current and proposed coverage, policy or plan IDs, and reason for switching.",
-        "Document the Medicare election period and any separate Medigap right, including all dates and eligibility evidence.",
-        "Compare exact benefits, providers, pharmacies and annual costs using the same assumptions.",
-        "Obtain written acceptance and effective dates, then coordinate the old coverage’s end date through the appropriate process.",
-        "Confirm cards and enrollment records; check the first refill or appointment after the transition."
-      ],
-      "ordered": true
+        "Save the original disability decision and the page showing when Part B began.",
+        "File the suspension agreement with the Medicaid decision and set a reminder before the suspension expires.",
+        "When benefits change, record who will pay each outstanding claim and where to send any bill that was denied."
+      ]
     },
     {
       "type": "paragraph",
-      "content": "Ask about any applicable Medigap replacement free-look rights and premium obligations before canceling a policy; [Medicare explains switching and cancellation considerations](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies). For free, independent help in Mississippi, contact [Mississippi SHIP](https://www.mdhs.ms.gov/aging/finding-services-for-older-adults/) at **1-844-822-4622**. Medicare is available at **1-800-633-4227** (TTY **1-877-486-2048**)."
+      "content": "For individual counseling, call [Mississippi SHIP](https://www.mdhs.ms.gov/aging/finding-services-for-older-adults/) at **1-844-822-4622**. You can also call Medicare at **1-800-633-4227** (TTY **1-877-486-2048**)."
+    },
+    {
+      "type": "paragraph",
+      "content": "Related guides include [Medicare before age 65 in Mississippi](/medicare-by-state/mississippi/medicare-under-65/) and [help with Medicare costs in Mississippi](/medicare-by-state/mississippi/help-paying-medicare-costs/)."
     },
     {
       "type": "heading",
@@ -309,7 +259,7 @@
     },
     {
       "type": "paragraph",
-      "content": "Reviewed December 12, 2026. State protections and implementation guidance can change. Plan availability, networks and drug details must be checked for the intended coverage year. Examples are illustrative and are not insurance quotes or individual eligibility decisions."
+      "content": "Reviewed December 18, 2026. Examples illustrate decisions and dates. Verify premiums, providers and prescription coverage for your address and plan year."
     },
     {
       "type": "list",
@@ -322,22 +272,21 @@
         "[Medicare: changing Medigap](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies)",
         "[Mississippi SHIP](https://www.mdhs.ms.gov/aging/finding-services-for-older-adults/)",
         "[Medicare: Medigap benefit comparison](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)"
-      ],
-      "ordered": false
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Should I cancel Medigap immediately after qualifying for Medicaid in Mississippi?",
-      "a": "Ask about suspension first. Federal rules provide a time-limited suspension option for qualifying policies, with notice requirements. Have the insurer and SHIP review your dates and benefits before acting."
+      "q": "What if Medicaid was approved retroactively?",
+      "a": "CMS uses the determination date for the suspension request deadline. Keep the letter that shows when the decision was made."
     },
     {
-      "q": "Does a company stopping new Medigap sales mean my policy ends?",
-      "a": "Not necessarily. Mississippi’s guide distinguishes stopping new sales from terminating existing policies. Read the notice and ask your insurer what changes for your coverage."
+      "q": "Should I cancel my supplement if my carrier stops selling it?",
+      "a": "A halt to new sales alone does not end your policy. Ask for your renewal terms before giving up coverage."
     },
     {
-      "q": "Can I use old Mississippi guide premiums as current quotes?",
-      "a": "No. The guide’s dated examples do not establish your present premium. Obtain current written offers for matching benefits and your eligibility category."
+      "q": "Does a suspension change my Advantage enrollment?",
+      "a": "Suspension concerns an existing supplement. Check your actual health and drug plan enrollment with Medicare separately."
     }
   ],
   "sources": [
@@ -373,5 +322,6 @@
       "Medicare: Medigap benefit comparison",
       "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
     ]
-  ]
+  ],
+  "modified": "2026-12-18"
 }

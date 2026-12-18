@@ -4,28 +4,32 @@
   "name": "Oklahoma",
   "title": "Changing Medicare Coverage in Oklahoma",
   "seoTitle": "Changing Medicare Coverage in Oklahoma: Switching Guide",
-  "description": "Review Oklahoma Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.",
-  "checked": "December 11, 2026",
+  "description": "Count Oklahoma’s Medigap birthday window, check how a recent coverage gap affects eligibility and compare individual, group and under-65 options.",
+  "checked": "December 18, 2026",
   "date": "2026-12-11",
   "ship": "Oklahoma Medicare Assistance Program (MAP/SHIP)",
   "phone": "1-800-763-2828",
   "shipUrl": "https://www.oid.ok.gov/consumers/information-for-seniors/",
   "path": "/medicare-by-state/oklahoma/changing-medicare-coverage/",
   "keyTakeaways": [
-    "Oklahoma requires at least a 60-day birthday application window for eligible equal-or-lower-benefit Medigap replacements, with the same or another carrier.",
-    "A Medigap purchase right and a Medicare Advantage election period are separate checks.",
-    "Confirm replacement approval, providers, prescriptions and start dates before ending current coverage."
+    "Oklahoma counts your birthday as day one of a minimum 60-day application period.",
+    "The state’s 90-day coverage gap test gives you no extra days to apply.",
+    "Individual supplement owners under 65 can qualify, while employer-sponsored group plans are excluded."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the coverage change you want",
+      "text": "Count two dates before replacing an Oklahoma policy",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Oklahoma residents changing coverage should check both their birthday dates and recent Medigap coverage history. The state’s replacement rule permits cross-carrier shopping, but it does not make every plan upgrade or employer-group transition eligible. A separate federal election is still needed to change Advantage or Part D."
+      "content": "Suppose your individual supplement ended March 31 and your birthday was April 10. You call a new insurer on May 5. The insurer needs both dates to evaluate the switch. One shows how long you have been without coverage. The other places your application inside or outside the annual window."
+    },
+    {
+      "type": "paragraph",
+      "content": "If you still have an active policy, leave it in force while shopping. Even a short break can leave you paying Medicare cost sharing yourself."
     },
     {
       "type": "table",
@@ -50,12 +54,12 @@
     },
     {
       "type": "paragraph",
-      "content": "For the broader coverage comparison, start with the [Oklahoma Medicare hub](/medicare-by-state/oklahoma/). The optional comparison form below does not change or cancel your current coverage."
+      "content": "The [Oklahoma Medicare hub](/medicare-by-state/oklahoma/) explains your coverage options. Using the comparison form below will not change your enrollment."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Match the change to a Medicare enrollment window",
+      "text": "When can you make the change?",
       "id": "timing"
     },
     {
@@ -73,8 +77,8 @@
         ],
         [
           "January 1–March 31, for current Advantage enrollees",
-          "Make one Advantage change or return to Original Medicare and add Part D",
-          "Generally the first of the following month"
+          "Switch Advantage plans once or return to Original Medicare with the option to join Part D",
+          "Usually the first day of the month after the plan receives your request"
         ],
         [
           "A qualifying Special Enrollment Period",
@@ -85,29 +89,25 @@
     },
     {
       "type": "paragraph",
-      "content": "These are federal health and drug-plan rules. They do not independently guarantee acceptance into Medigap. See [Medicare’s enrollment guidance](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan) and our [Medicare enrollment-period guide](/original-medicare/medicare-enrollment-periods/)."
+      "content": "Oklahoma’s birthday provision sets a deadline for submitting a supplement application. A carrier may start the policy later. Check [Medicare enrollment periods](/original-medicare/medicare-enrollment-periods/) separately if your shopping list includes a health plan or stand-alone prescription benefits."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Oklahoma: check the birthday window and coverage history",
+      "text": "How the 60-day and 90-day tests fit together",
       "id": "medigap"
     },
     {
       "type": "paragraph",
-      "content": "The [Oklahoma Insurance Department’s enrollment FAQs](https://www.oid.ok.gov/medicare-supplement-open-enrollment-faqs/) explain that issuers must provide at least 60 days beginning on the birthday for eligible equal-or-lesser-benefit replacements. The birthday counts as the first day. A replacement may be with the current company or a different insurer. This is an application window; the new policy’s effective date does not have to fall inside it."
+      "content": "Oklahoma requires a window of at least 60 days, counting the birthday itself. In the April 10 example, day 60 is June 8. Confirm whether the receiving company grants additional time and keep a receipt for your application."
     },
     {
       "type": "paragraph",
-      "content": "The department’s guidance describes eligibility with no Medigap coverage gap longer than 90 days. That condition does not give you 90 extra days after the birthday deadline. If coverage recently ended, provide the exact end date and birthday to the department or prospective insurer before relying on this protection. Keep existing coverage until replacement acceptance and dates are settled."
+      "content": "The Insurance Department also addresses people who recently lost or dropped a policy. Its guidance allows no more than 90 days without supplement coverage for this route. A June 15 application in the example could still meet the gap test while missing the minimum birthday window. Ask the department to verify your case before counting on acceptance."
     },
     {
       "type": "paragraph",
-      "content": "Oklahoma’s FAQs say the birthday rule applies to eligible policyholders under 65 as well, including a person with disability-based Medicare changing from Plan A to another Plan A. They exclude employer-sponsored group Medicare Supplement plans from this birthday opportunity. A group plan’s termination may create a different right; it should not be treated as a birthday replacement."
-    },
-    {
-      "type": "paragraph",
-      "content": "Ask the insurer to confirm your current birthday application dates and the replacement’s effective date in writing. The department’s guidance distinguishes submitting an application from the date coverage begins. The governing provision is [OAC 365:10-5-129](https://www.oid.ok.gov/wp-content/uploads/2022/11/Chapter-10-Permanent-Rule-Text_Final.pdf)."
+      "content": "Eligible members can stay with the same insurer or use another one for equal or lesser benefits without underwriting. Review [Oklahoma supplement choices](/medicare-supplement-plans/oklahoma/) for the exact version you own. If your coverage came through an employer-sponsored group supplement, check for [separate rights after a coverage loss](/faqs/medicare-guaranteed-issue/) with the benefits office."
     },
     {
       "type": "table",
@@ -135,71 +135,32 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Illustrative example: a policy ended 70 days ago, but the birthday application window has also ended. Being within 90 days of prior coverage does not independently create a new birthday window. Ask MAP to examine any other qualifying event rather than canceling or applying on that assumption."
-    },
-    {
-      "type": "paragraph",
-      "content": "For benefits and policy options, read the [Oklahoma Medicare Supplement guide](/medicare-supplement-plans/oklahoma/). Our [national guaranteed-issue guide](/faqs/medicare-guaranteed-issue/) explains how other qualifying events can create protections. Confirm the rule and its deadline for your own application."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Leaving Medicare Advantage for Original Medicare",
+      "text": "What if you tried Medicare Advantage instead?",
       "id": "advantage-to-original"
     },
     {
       "type": "paragraph",
-      "content": "Treat this as three coordinated decisions: the Medicare election, any Medigap application and prescription coverage. Medicare’s [Open Enrollment guidance](https://www.medicare.gov/health-drug-plans/open-enrollment) notes that returning to Original Medicare may require a separate drug plan and that Medigap purchase opportunities are limited. Do not treat an agent’s estimate as an issued policy."
-    },
-    {
-      "type": "list",
-      "items": [
-        "Ask the prospective Medigap insurer to identify the applicable protection or underwriting requirements and confirm acceptance and the requested effective date.",
-        "Confirm how and when your Advantage enrollment will end under the election period you are using.",
-        "Compare a compatible stand-alone Part D plan if you need prescription coverage, and coordinate its start with the change.",
-        "Keep written confirmations and verify which coverage applies to appointments and refills around the transition."
-      ],
-      "ordered": true
+      "content": "Switching into Advantage creates a different situation from simply missing a premium payment. Ask Medicare whether you can leave now and ask your former supplement company whether a trial right lets you recover the earlier contract. Have your original termination date and the date Advantage began handy."
     },
     {
       "type": "paragraph",
-      "content": "Read our [Advantage-to-Medicare-Supplement guide](/faqs/switch-medicare-advantage-to-medicare-supplement/) for the national process. If you have employer or retiree coverage, consult its benefits administrator before making changes."
+      "content": "When [moving back to Original Medicare](/faqs/switch-medicare-advantage-to-medicare-supplement/), decide how you will cover prescriptions before you file the election. Check [Oklahoma Part D plans](/medicare-part-d/oklahoma/) for the exact dose and pharmacy you use. Enrolling in a stand-alone plan can itself end membership in many Advantage plans."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare plans and carriers before submitting applications",
+      "text": "Two comparisons for younger Oklahomans",
       "id": "compare-plans"
     },
     {
       "type": "paragraph",
-      "content": "Oklahoma permits eligible birthday comparisons across carriers. Request the same standardized design, effective date and discount assumptions from each issuer. Compare your current policy with an equal-benefit offer before considering lower benefits. Ask the receiving carrier to document the protected application basis; an advertisement promising an immediate effective date is not confirmation of coverage."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Comparison in Oklahoma",
-        "What to verify"
-      ],
-      "rows": [
-        [
-          "Same design from different carriers",
-          "Match benefits, application window, start date and discount terms."
-        ],
-        [
-          "Lower-benefit replacement",
-          "Price the extra cost sharing rather than comparing premiums alone."
-        ],
-        [
-          "Recent coverage gap",
-          "Ask each issuer to confirm documented dates and the protected application basis."
-        ]
-      ]
+      "content": "The department gives an example of a person on disability Medicare with individual Plan A. That person can use the birthday opportunity to seek another available Plan A. Ask each company for its under-65 price, including any fees for paying monthly."
     },
     {
       "type": "paragraph",
-      "content": "For standard benefits, Plan G covers Part B excess charges while Plan N does not; Plan N also has copays of up to $20 for some office visits and up to $50 for an emergency-room visit that does not lead to inpatient admission. Neither covers the Part B deductible. Use [Medicare’s benefit chart](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits) to compare costs you would retain. Federal restrictions on Plans C and F for people newly eligible for Medicare on or after January 1, 2020 still apply. A benefit comparison does not establish that a particular replacement qualifies for your state’s switching protection."
+      "content": "A younger member with high-deductible G faces a different calculation. Standard G pays sooner, so Oklahoma treats it as an increase in benefits. The birthday guarantee does not cover that upgrade. Ask which carriers actually sell the high-deductible version to people under 65 before comparing premiums."
     },
     {
       "type": "table",
@@ -227,17 +188,9 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Compare the full year’s expected costs, not just a monthly premium. Record each quote’s date, coverage year and assumptions. For an Advantage plan, include medical copays and the medical out-of-pocket limit; for drug coverage, price the same prescription list at the same pharmacies. This guide does not rank carriers or identify one best plan for every resident."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use the [Oklahoma Part D guide](/medicare-part-d/oklahoma/) for drug-plan comparisons. If age or disability affects your choices, see [Medicare under 65 in Oklahoma](/medicare-by-state/oklahoma/medicare-under-65/). Before dropping coverage because of cost, review [help paying Medicare costs in Oklahoma](/medicare-by-state/oklahoma/help-paying-medicare-costs/)."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "What changes nationally, by state and by county",
+      "text": "Which rules depend on where you live?",
       "id": "differences"
     },
     {
@@ -255,8 +208,8 @@
         ],
         [
           "Oklahoma",
-          "The state Medigap protections described above",
-          "Your age, coverage history, benefit choice or application date may determine access"
+          "Individual birthday replacements",
+          "Review residency, any coverage gap and the application date."
         ],
         [
           "County, service area and local providers",
@@ -273,37 +226,38 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Moving, losing coverage or receiving a termination notice",
+      "text": "Did you bring a policy from another state?",
       "id": "moving"
     },
     {
       "type": "paragraph",
-      "content": "A qualifying move can create a Special Enrollment Period for Advantage or Part D. If you notify the plan before an eligible move, the opportunity generally begins the month before the move and lasts through two full months afterward. Medicare also describes other events with different deadlines, including Medicaid loss and plan termination. Check the [specific event on Medicare.gov](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods) rather than applying one deadline to every situation."
+      "content": "A new Tulsa resident with a supplement originally purchased in Kansas can ask for the Oklahoma birthday protection. The department looks at current Oklahoma residency and the other eligibility conditions. Have your address updated and obtain a coverage history from the previous insurer."
     },
     {
       "type": "paragraph",
-      "content": "A Medigap replacement is a separate question. Tell your insurer about a permanent address change and ask whether the existing policy can continue and whether the rate changes. Before replacing it, confirm the destination state’s protections. Temporary travel and a permanent move should not be treated as the same event. Keep termination letters and other evidence needed to document a protected application."
+      "content": "An Advantage member moving across that border should check the plan’s geographic limits immediately. Ask about a move-related election and keep the plan’s written response in case you need to document a loss of coverage."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Your coverage-change checklist",
+      "text": "Get the dates in writing",
       "id": "checklist"
     },
     {
       "type": "list",
       "items": [
-        "Write down the current and proposed coverage, policy or plan IDs, and reason for switching.",
-        "Document the Medicare election period and any separate Medigap right, including all dates and eligibility evidence.",
-        "Compare exact benefits, providers, pharmacies and annual costs using the same assumptions.",
-        "Obtain written acceptance and effective dates, then coordinate the old coverage’s end date through the appropriate process.",
-        "Confirm cards and enrollment records; check the first refill or appointment after the transition."
-      ],
-      "ordered": true
+        "Request the coverage end date from the prior insurer. A payment for an earlier claim can arrive after the policy ends.",
+        "Have the new insurer identify the final application day and confirm how it evaluated the proposed benefit level.",
+        "Request the effective date and first premium amount before stopping payments to any existing carrier."
+      ]
     },
     {
       "type": "paragraph",
-      "content": "Ask about any applicable Medigap replacement free-look rights and premium obligations before canceling a policy; [Medicare explains switching and cancellation considerations](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies). For free, independent help in Oklahoma, contact [Oklahoma Medicare Assistance Program (MAP/SHIP)](https://www.oid.ok.gov/consumers/information-for-seniors/) at **1-800-763-2828**. Medicare is available at **1-800-633-4227** (TTY **1-877-486-2048**)."
+      "content": "For individual counseling, call [Oklahoma Medicare Assistance Program (MAP/SHIP)](https://www.oid.ok.gov/consumers/information-for-seniors/) at **1-800-763-2828**. You can also call Medicare at **1-800-633-4227** (TTY **1-877-486-2048**)."
+    },
+    {
+      "type": "paragraph",
+      "content": "Related guides include [Medicare before age 65 in Oklahoma](/medicare-by-state/oklahoma/medicare-under-65/) and [help with Medicare costs in Oklahoma](/medicare-by-state/oklahoma/help-paying-medicare-costs/)."
     },
     {
       "type": "heading",
@@ -313,7 +267,7 @@
     },
     {
       "type": "paragraph",
-      "content": "Reviewed December 11, 2026. State protections and implementation guidance can change. Plan availability, networks and drug details must be checked for the intended coverage year. Examples are illustrative and are not insurance quotes or individual eligibility decisions."
+      "content": "Reviewed December 18, 2026. Examples illustrate decisions and dates. Verify premiums, providers and prescription coverage for your address and plan year."
     },
     {
       "type": "list",
@@ -326,22 +280,21 @@
         "[Medicare: changing Medigap](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies)",
         "[Oklahoma Medicare Assistance Program (MAP/SHIP)](https://www.oid.ok.gov/consumers/information-for-seniors/)",
         "[Medicare: Medigap benefit comparison](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)"
-      ],
-      "ordered": false
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Is Oklahoma’s birthday window limited to my birthday month?",
-      "a": "No. The insurance department describes at least 60 days beginning on your birthday, with the birthday as day one. Confirm the insurer’s exact application deadline."
+      "q": "Can I wait 90 days after my birthday to apply?",
+      "a": "The gap test measures time without Medigap. Your company only has to offer a birthday window of at least 60 days."
     },
     {
-      "q": "Does the 90-day coverage-gap rule extend my birthday deadline?",
-      "a": "No. Coverage history and the birthday application window are separate conditions. Have MAP or the insurer review both if your previous policy ended."
+      "q": "Must the new policy start by day 60?",
+      "a": "Oklahoma applies the window to the application. Ask for separate confirmation of when claims will be covered."
     },
     {
-      "q": "Can an employer-sponsored group Medigap member use the birthday rule?",
-      "a": "Oklahoma’s official FAQs exclude employer-sponsored group Medicare Supplement plans from this birthday opportunity. Ask about separate rights if that group coverage ends."
+      "q": "Can I shop with my current insurer?",
+      "a": "Yes. Ask for its eligible alternatives and compare them with outside offers using the same deductible and payment schedule."
     }
   ],
   "sources": [
@@ -377,5 +330,6 @@
       "Medicare: Medigap benefit comparison",
       "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
     ]
-  ]
+  ],
+  "modified": "2026-12-18"
 }
