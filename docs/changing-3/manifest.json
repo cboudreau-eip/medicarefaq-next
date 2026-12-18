@@ -1,0 +1,27 @@
+[
+  {
+    "key": "new-york-changing-coverage",
+    "slug": "new-york",
+    "path": "/medicare-by-state/new-york/changing-medicare-coverage/"
+  },
+  {
+    "key": "south-carolina-changing-coverage",
+    "slug": "south-carolina",
+    "path": "/medicare-by-state/south-carolina/changing-medicare-coverage/"
+  },
+  {
+    "key": "montana-changing-coverage",
+    "slug": "montana",
+    "path": "/medicare-by-state/montana/changing-medicare-coverage/"
+  },
+  {
+    "key": "kansas-changing-coverage",
+    "slug": "kansas",
+    "path": "/medicare-by-state/kansas/changing-medicare-coverage/"
+  },
+  {
+    "key": "idaho-changing-coverage",
+    "slug": "idaho",
+    "path": "/medicare-by-state/idaho/changing-medicare-coverage/"
+  }
+]

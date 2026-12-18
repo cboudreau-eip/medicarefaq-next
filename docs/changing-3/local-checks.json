@@ -1,0 +1,251 @@
+{
+  "checked": "2026-12-18T13:52:02.271Z",
+  "base": "http://localhost:3042",
+  "ok": true,
+  "results": [
+    {
+      "key": "new-york-changing-coverage",
+      "url": "http://localhost:3042/medicare-by-state/new-york/changing-medicare-coverage/",
+      "words": 1346,
+      "ctaFraction": 0.202,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "south-carolina-changing-coverage",
+      "url": "http://localhost:3042/medicare-by-state/south-carolina/changing-medicare-coverage/",
+      "words": 1360,
+      "ctaFraction": 0.185,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "montana-changing-coverage",
+      "url": "http://localhost:3042/medicare-by-state/montana/changing-medicare-coverage/",
+      "words": 1375,
+      "ctaFraction": 0.198,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "kansas-changing-coverage",
+      "url": "http://localhost:3042/medicare-by-state/kansas/changing-medicare-coverage/",
+      "words": 1349,
+      "ctaFraction": 0.187,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "idaho-changing-coverage",
+      "url": "http://localhost:3042/medicare-by-state/idaho/changing-medicare-coverage/",
+      "words": 1348,
+      "ctaFraction": 0.191,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/medicare-by-state/new-york/",
+      "status": 200
+    },
+    {
+      "path": "/original-medicare/medicare-enrollment-periods/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/new-york/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/switch-medicare-advantage-to-medicare-supplement/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-guaranteed-issue/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/new-york/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-c/medicare-advantage-plans/new-york/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-york/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-york/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/south-carolina/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/south-carolina/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/south-carolina/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/south-carolina/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/south-carolina/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/montana/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/montana/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/montana/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/montana/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/montana/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/kansas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/kansas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/kansas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/kansas/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/kansas/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/idaho/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/idaho/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/idaho/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/idaho/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/idaho/help-paying-medicare-costs/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}

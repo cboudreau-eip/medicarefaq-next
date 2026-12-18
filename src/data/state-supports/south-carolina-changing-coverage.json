@@ -4,28 +4,32 @@
   "name": "South Carolina",
   "title": "Changing Medicare Coverage in South Carolina",
   "seoTitle": "Changing Medicare Coverage in South Carolina: Switching Guide",
-  "description": "Review South Carolina Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.",
-  "checked": "December 12, 2026",
+  "description": "Check South Carolina’s insurance pool for disability Medicare, compare private supplements at 65 and plan a switch from Medicare Advantage without a drug coverage gap.",
+  "checked": "December 18, 2026",
   "date": "2026-12-12",
   "ship": "South Carolina SHIP / I-CARE",
   "phone": "1-800-868-9095",
   "shipUrl": "https://aging.sc.gov/programs-initiatives/medicare-and-medicare-fraud",
   "path": "/medicare-by-state/south-carolina/changing-medicare-coverage/",
   "keyTakeaways": [
-    "South Carolina’s under-65 safety-net option is the state Health Insurance Pool; it is separate from ordinary private-carrier Medigap coverage.",
-    "A Medigap purchase right and a Medicare Advantage election period are separate checks.",
-    "Confirm replacement approval, providers, prescriptions and start dates before ending current coverage."
+    "The state insurance pool serves qualifying applicants who cannot obtain private Medigap coverage.",
+    "BlueCross BlueShield of South Carolina administers the pool. Ask for the pool’s own policy terms.",
+    "Revisit private supplement prices at 65 even if you began Medicare years earlier."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the coverage change you want",
+      "text": "What if a private company declined your application?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Before leaving Medicare Advantage or replacing a supplement in South Carolina, confirm that the replacement is actually available to you. This is particularly important under age 65, when the state’s Health Insurance Pool may be relevant and private-market choices can be limited."
+      "content": "A South Carolina resident who gets Medicare through disability at 58 may have a different set of choices from a spouse who enrolled at 65. If an insurer declines to sell you a supplement, save the response. The South Carolina Health Insurance Pool, also called SCHIP, may be an option."
+    },
+    {
+      "type": "paragraph",
+      "content": "Before leaving an Advantage plan, find out whether you can obtain replacement coverage and what you would pay each month. An application for the pool does not change how you receive Medicare."
     },
     {
       "type": "table",
@@ -50,12 +54,12 @@
     },
     {
       "type": "paragraph",
-      "content": "For the broader coverage comparison, start with the [South Carolina Medicare hub](/medicare-by-state/south-carolina/). The optional comparison form below does not change or cancel your current coverage."
+      "content": "The [South Carolina Medicare hub](/medicare-by-state/south-carolina/) explains your coverage options. Using the comparison form below will not change your enrollment."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Match the change to a Medicare enrollment window",
+      "text": "When can you make the change?",
       "id": "timing"
     },
     {
@@ -73,8 +77,8 @@
         ],
         [
           "January 1–March 31, for current Advantage enrollees",
-          "Make one Advantage change or return to Original Medicare and add Part D",
-          "Generally the first of the following month"
+          "Switch Advantage plans once or return to Original Medicare with the option to join Part D",
+          "Usually the first day of the month after the plan receives your request"
         ],
         [
           "A qualifying Special Enrollment Period",
@@ -85,29 +89,25 @@
     },
     {
       "type": "paragraph",
-      "content": "These are federal health and drug-plan rules. They do not independently guarantee acceptance into Medigap. See [Medicare’s enrollment guidance](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan) and our [Medicare enrollment-period guide](/original-medicare/medicare-enrollment-periods/)."
+      "content": "Use the [Medicare enrollment calendar](/original-medicare/medicare-enrollment-periods/) to establish when a switch to Original Medicare is possible. The pool administrator can explain its own application requirements and effective dates. Ask each office about its part of the change before setting a target month."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "South Carolina: distinguish private Medigap from the state pool",
+      "text": "How the South Carolina pool works",
       "id": "medigap"
     },
     {
       "type": "paragraph",
-      "content": "The [2026 South Carolina Medigap shopper’s guide](https://doi.sc.gov/DocumentCenter/View/14582/2026-Medicare-Supplement-Shoppers-Guide) identifies the South Carolina Health Insurance Pool, or SCHIP, as the guaranteed Medigap route for residents under 65 on Medicare because of disability. Do not translate that into a requirement that every commercial insurer accept every younger applicant."
+      "content": "The state insurance department identifies SCHIP as the guaranteed Medigap route for people under 65 who have Medicare because of disability. The department says the pool accepts new applicants who need supplement coverage and cannot secure it privately. Ask which records establish that you qualify and whether you need evidence of an insurer’s decision."
     },
     {
       "type": "paragraph",
-      "content": "The [Department of Insurance’s pool page](https://doi.sc.gov/703/South-Carolina-Health-Insurance-Pool) says SCHIP is open to new applicants who need Medicare Supplement coverage and cannot secure it in the private market. Eligibility, available benefits, premiums and start dates require an individual review. Get the current application and coverage documents before making a cancellation decision."
+      "content": "You may reach a BlueCross BlueShield representative when calling about SCHIP. The company administers the state program. A brochure describing the company’s private products will not tell you the benefits or price of pool coverage. Request a current pool application, premium schedule and outline of coverage."
     },
     {
       "type": "paragraph",
-      "content": "Blue Cross Blue Shield of South Carolina administers SCHIP, but the department expressly distinguishes pool coverage from a Blue Cross Blue Shield policy. Compare the pool’s actual coverage terms with any private-carrier offer. An administrator’s brand name is not evidence that two products have the same eligibility or benefits."
-    },
-    {
-      "type": "paragraph",
-      "content": "At age 65, a resident with Part B has a separate [federal initial Medigap opportunity](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy). If you already have pool coverage, use that opportunity to compare private policies and coordinate dates rather than assuming the old coverage changes automatically. For other replacements, establish a protected application or underwriting approval first."
+      "content": "The state’s 2026 shopper’s guide lists A and D, plus C for people first eligible for Medicare before 2020. These letters refer to supplements. Medigap D does not cover your pharmacy prescriptions. Confirm the available letters and rates for your start date before comparing them with [private South Carolina policies](/medicare-supplement-plans/south-carolina/)."
     },
     {
       "type": "table",
@@ -131,71 +131,40 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Illustrative example: a Greenville resident under 65 wants to return to Original Medicare. A Medicare election alone does not settle the supplement question. The resident should confirm whether a private policy or SCHIP is available, what it costs and when it starts, then coordinate drug coverage."
-    },
-    {
-      "type": "paragraph",
-      "content": "For benefits and policy options, read the [South Carolina Medicare Supplement guide](/medicare-supplement-plans/south-carolina/). Our [national guaranteed-issue guide](/faqs/medicare-guaranteed-issue/) explains how other qualifying events can create protections. Confirm the rule and its deadline for your own application."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Leaving Medicare Advantage for Original Medicare",
+      "text": "Who pays while you wait for a decision?",
       "id": "advantage-to-original"
     },
     {
       "type": "paragraph",
-      "content": "Treat this as three coordinated decisions: the Medicare election, any Medigap application and prescription coverage. Medicare’s [Open Enrollment guidance](https://www.medicare.gov/health-drug-plans/open-enrollment) notes that returning to Original Medicare may require a separate drug plan and that Medigap purchase opportunities are limited. Do not treat an agent’s estimate as an issued policy."
-    },
-    {
-      "type": "list",
-      "items": [
-        "Ask the prospective Medigap insurer to identify the applicable protection or underwriting requirements and confirm acceptance and the requested effective date.",
-        "Confirm how and when your Advantage enrollment will end under the election period you are using.",
-        "Compare a compatible stand-alone Part D plan if you need prescription coverage, and coordinate its start with the change.",
-        "Keep written confirmations and verify which coverage applies to appointments and refills around the transition."
-      ],
-      "ordered": true
+      "content": "Suppose a Columbia resident is considering leaving an Advantage plan before a course of outpatient therapy. Ask the therapist whether the practice takes Original Medicare and how it would bill each session. Until a supplement takes effect, you may owe your share of those Medicare bills yourself."
     },
     {
       "type": "paragraph",
-      "content": "Read our [Advantage-to-Medicare-Supplement guide](/faqs/switch-medicare-advantage-to-medicare-supplement/) for the national process. If you have employer or retiree coverage, consult its benefits administrator before making changes."
+      "content": "Before a [return from Advantage](/faqs/switch-medicare-advantage-to-medicare-supplement/), check for a separate [guaranteed issue opportunity](/faqs/medicare-guaranteed-issue/) tied to your coverage history. If a former employer helps pay the premium, ask the benefits office whether you could rejoin after leaving and what would happen to a dependent."
+    },
+    {
+      "type": "paragraph",
+      "content": "For someone losing bundled prescriptions, check [South Carolina Part D options](/medicare-part-d/south-carolina/) at the pharmacy that actually fills the medications. Ask the pharmacist how soon a refill will be due after the transition."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare plans and carriers before submitting applications",
+      "text": "Compare the cost of a hospital stay at 65",
       "id": "compare-plans"
     },
     {
       "type": "paragraph",
-      "content": "Compare South Carolina private-carrier offers separately from SCHIP. Record the legal issuer or pool, benefit design, approval conditions, premium and start date. For an Advantage alternative, compare the exact plan serving your county and the hospitals you use; do not infer Charleston and rural-county networks from the same carrier name."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Comparison in South Carolina",
-        "What to verify"
-      ],
-      "rows": [
-        [
-          "SCHIP versus private Medigap",
-          "Separate pool eligibility and coverage from private-carrier offers."
-        ],
-        [
-          "Pool coverage versus an age-65 replacement",
-          "Compare premiums and benefits during the applicable enrollment window."
-        ],
-        [
-          "Administrator versus legal issuer",
-          "Do not treat a shared brand as identical coverage."
-        ]
-      ]
+      "content": "If Part B is active when you turn 65, federal Medigap open enrollment gives you six months starting in your birthday month to shop without health-based rejection. If Part B starts later, count from that month instead. Outside an applicable protection, a carrier may review your health."
     },
     {
       "type": "paragraph",
-      "content": "For standard benefits, Plan G covers Part B excess charges while Plan N does not; Plan N also has copays of up to $20 for some office visits and up to $50 for an emergency-room visit that does not lead to inpatient admission. Neither covers the Part B deductible. Use [Medicare’s benefit chart](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits) to compare costs you would retain. Federal restrictions on Plans C and F for people newly eligible for Medicare on or after January 1, 2020 still apply. Comparing benefits does not establish that a particular replacement is protected for your application."
+      "content": "Ask two private insurers for the same letter and payment schedule. Then compare benefit differences. Standard Medigap A leaves the inpatient Part A deductible and skilled nursing facility coinsurance to you. Medigap D covers both for eligible care. Neither pays the annual Part B deductible."
+    },
+    {
+      "type": "paragraph",
+      "content": "A hypothetical $45 monthly premium difference amounts to $540 a year. Look at what a single covered admission would cost under each policy and whether you could comfortably pay that amount at short notice."
     },
     {
       "type": "table",
@@ -223,17 +192,9 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Compare the full year’s expected costs, not just a monthly premium. Record each quote’s date, coverage year and assumptions. For an Advantage plan, include medical copays and the medical out-of-pocket limit; for drug coverage, price the same prescription list at the same pharmacies. This guide does not rank carriers or identify one best plan for every resident."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use the [South Carolina Part D guide](/medicare-part-d/south-carolina/) for drug-plan comparisons. If age or disability affects your choices, see [Medicare under 65 in South Carolina](/medicare-by-state/south-carolina/medicare-under-65/). Before dropping coverage because of cost, review [help paying Medicare costs in South Carolina](/medicare-by-state/south-carolina/help-paying-medicare-costs/)."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "What changes nationally, by state and by county",
+      "text": "Which rules depend on where you live?",
       "id": "differences"
     },
     {
@@ -251,8 +212,8 @@
         ],
         [
           "South Carolina",
-          "The state Medigap protections described above",
-          "Your age, coverage history, benefit choice or application date may determine access"
+          "Insurance pool access",
+          "Check disability eligibility and confirm whether private insurance is available."
         ],
         [
           "County, service area and local providers",
@@ -269,37 +230,38 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Moving, losing coverage or receiving a termination notice",
+      "text": "When the move is across the state line",
       "id": "moving"
     },
     {
       "type": "paragraph",
-      "content": "A qualifying move can create a Special Enrollment Period for Advantage or Part D. If you notify the plan before an eligible move, the opportunity generally begins the month before the move and lasts through two full months afterward. Medicare also describes other events with different deadlines, including Medicaid loss and plan termination. Check the [specific event on Medicare.gov](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods) rather than applying one deadline to every situation."
+      "content": "If you leave South Carolina permanently, contact SCHIP about continued eligibility before the move. Get the answer in writing and ask the new state’s counseling program what evidence it needs if coverage ends. Do not assume that another state runs an equivalent pool."
     },
     {
       "type": "paragraph",
-      "content": "A Medigap replacement is a separate question. Tell your insurer about a permanent address change and ask whether the existing policy can continue and whether the rate changes. Before replacing it, confirm the destination state’s protections. Temporary travel and a permanent move should not be treated as the same event. Keep termination letters and other evidence needed to document a protected application."
+      "content": "An Advantage or drug plan may also have different options at the destination. Tell the plan about the move in advance and ask for the first and last dates you can enroll at your new address."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Your coverage-change checklist",
+      "text": "Questions for South Carolina I-CARE",
       "id": "checklist"
     },
     {
       "type": "list",
       "items": [
-        "Write down the current and proposed coverage, policy or plan IDs, and reason for switching.",
-        "Document the Medicare election period and any separate Medigap right, including all dates and eligibility evidence.",
-        "Compare exact benefits, providers, pharmacies and annual costs using the same assumptions.",
-        "Obtain written acceptance and effective dates, then coordinate the old coverage’s end date through the appropriate process.",
-        "Confirm cards and enrollment records; check the first refill or appointment after the transition."
-      ],
-      "ordered": true
+        "What documents should I send the pool after an unsuccessful private application?",
+        "Which charges would be mine if Original Medicare starts paying before the supplement does?",
+        "When should I request age-65 offers, and how do I end my old policy once I accept one?"
+      ]
     },
     {
       "type": "paragraph",
-      "content": "Ask about any applicable Medigap replacement free-look rights and premium obligations before canceling a policy; [Medicare explains switching and cancellation considerations](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies). For free, independent help in South Carolina, contact [South Carolina SHIP / I-CARE](https://aging.sc.gov/programs-initiatives/medicare-and-medicare-fraud) at **1-800-868-9095**. Medicare is available at **1-800-633-4227** (TTY **1-877-486-2048**)."
+      "content": "For individual counseling, call [South Carolina SHIP / I-CARE](https://aging.sc.gov/programs-initiatives/medicare-and-medicare-fraud) at **1-800-868-9095**. You can also call Medicare at **1-800-633-4227** (TTY **1-877-486-2048**)."
+    },
+    {
+      "type": "paragraph",
+      "content": "Related guides include [Medicare before age 65 in South Carolina](/medicare-by-state/south-carolina/medicare-under-65/) and [help with Medicare costs in South Carolina](/medicare-by-state/south-carolina/help-paying-medicare-costs/)."
     },
     {
       "type": "heading",
@@ -309,7 +271,7 @@
     },
     {
       "type": "paragraph",
-      "content": "Reviewed December 12, 2026. State protections and implementation guidance can change. Plan availability, networks and drug details must be checked for the intended coverage year. Examples are illustrative and are not insurance quotes or individual eligibility decisions."
+      "content": "Reviewed December 18, 2026. Examples illustrate decisions and dates. Verify premiums, providers and prescription coverage for your address and plan year."
     },
     {
       "type": "list",
@@ -323,22 +285,17 @@
         "[Medicare: changing Medigap](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies)",
         "[South Carolina SHIP / I-CARE](https://aging.sc.gov/programs-initiatives/medicare-and-medicare-fraud)",
         "[Medicare: Medigap benefit comparison](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)"
-      ],
-      "ordered": false
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Is SCHIP the same as a Blue Cross Blue Shield policy?",
-      "a": "No. South Carolina’s Department of Insurance says Blue Cross Blue Shield of South Carolina administers the pool, but SCHIP coverage is not that company’s insurance policy."
+      "q": "Does SCHIP pay my Medicare premiums for me?",
+      "a": "The pool provides an insurance option and charges premiums. Ask I-CARE about Medicare Savings Programs if you need help with Medicare costs."
     },
     {
-      "q": "Can I cancel existing coverage to qualify for the pool?",
-      "a": "Do not cancel based on an assumption. Ask SCHIP to determine eligibility and explain the application, coverage terms and effective date before ending existing coverage."
-    },
-    {
-      "q": "What should a pool enrollee review when turning 65?",
-      "a": "Review the federal Medigap enrollment opportunity, compare private-carrier benefits and premiums, and coordinate any replacement and drug coverage before ending the pool coverage."
+      "q": "Can I keep an Advantage plan and use a pool supplement for its copays?",
+      "a": "No. A Medicare supplement works alongside Original Medicare. Review the Advantage plan’s own cost sharing if you intend to keep it."
     }
   ],
   "sources": [
@@ -378,5 +335,6 @@
       "Medicare: Medigap benefit comparison",
       "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
     ]
-  ]
+  ],
+  "modified": "2026-12-18"
 }

@@ -4,28 +4,32 @@
   "name": "Montana",
   "title": "Changing Medicare Coverage in Montana",
   "seoTitle": "Changing Medicare Coverage in Montana: Switching Guide",
-  "description": "Review Montana Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.",
-  "checked": "December 12, 2026",
+  "description": "Read a Montana Medicare renewal or termination notice, check the 63-day Medigap deadline when a company leaves and compare access to regional referral hospitals.",
+  "checked": "December 18, 2026",
   "date": "2026-12-12",
   "ship": "Montana SHIP",
   "phone": "1-800-551-3191",
   "shipUrl": "https://dphhs.mt.gov/SLTC/aging/SHIP",
   "path": "/medicare-by-state/montana/changing-medicare-coverage/",
   "keyTakeaways": [
-    "Montana distinguishes an ordinary carrier replacement from loss of coverage when an insurer leaves; confirm acceptance and preserve termination notices.",
-    "A Medigap purchase right and a Medicare Advantage election period are separate checks.",
-    "Confirm replacement approval, providers, prescriptions and start dates before ending current coverage."
+    "Distinguish a price increase from an insurer leaving Montana and ending your policy.",
+    "When an insurer stops operating in Montana, state guidance gives you up to 63 calendar days after coverage ends to apply for protected replacement coverage.",
+    "Check the receiving hospital as well as the local clinic before changing networks."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the coverage change you want",
+      "text": "Three letters that call for different responses",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "In Montana, a lower premium or a carrier change should be evaluated alongside access to care and replacement eligibility. Someone keeping a renewable Medigap policy faces a different decision from someone whose insurer is ending coverage in the state."
+      "content": "A renewal letter shows the premium you will pay if you stay. A notice that a product is closed to new buyers may leave your own contract intact. A termination notice gives a date when the company will stop covering you. Read the last paragraph and look for the date benefits actually end."
+    },
+    {
+      "type": "paragraph",
+      "content": "If the wording is unclear, call the number on your current policy. Ask whether the company will continue paying claims if you keep paying premiums. Your answer determines whether you have time to compare voluntary replacements or need to protect a deadline."
     },
     {
       "type": "table",
@@ -50,12 +54,12 @@
     },
     {
       "type": "paragraph",
-      "content": "For the broader coverage comparison, start with the [Montana Medicare hub](/medicare-by-state/montana/). The optional comparison form below does not change or cancel your current coverage."
+      "content": "The [Montana Medicare hub](/medicare-by-state/montana/) explains your coverage options. Using the comparison form below will not change your enrollment."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Match the change to a Medicare enrollment window",
+      "text": "When can you make the change?",
       "id": "timing"
     },
     {
@@ -73,8 +77,8 @@
         ],
         [
           "January 1–March 31, for current Advantage enrollees",
-          "Make one Advantage change or return to Original Medicare and add Part D",
-          "Generally the first of the following month"
+          "Switch Advantage plans once or return to Original Medicare with the option to join Part D",
+          "Usually the first day of the month after the plan receives your request"
         ],
         [
           "A qualifying Special Enrollment Period",
@@ -85,29 +89,25 @@
     },
     {
       "type": "paragraph",
-      "content": "These are federal health and drug-plan rules. They do not independently guarantee acceptance into Medigap. See [Medicare’s enrollment guidance](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan) and our [Medicare enrollment-period guide](/original-medicare/medicare-enrollment-periods/)."
+      "content": "The fall Medicare election applies to health and prescription plans. It does not turn a Medigap price increase into a right to change insurers without health questions. Use the [enrollment calendar](/original-medicare/medicare-enrollment-periods/) for the plan you intend to leave, then check any separate supplement deadline."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Montana carrier changes and loss-of-coverage protections",
+      "text": "If your supplement insurer leaves Montana",
       "id": "medigap"
     },
     {
       "type": "paragraph",
-      "content": "[Montana’s Commissioner of Securities and Insurance](https://csimt.gov/your-insurance/medicare/) warns that a new Medigap company may decline an ordinary replacement application because of health conditions. Obtain written acceptance before surrendering a policy you can keep. The fall Medicare election period does not independently guarantee a supplement."
+      "content": "Montana’s Commissioner of Securities and Insurance says that when your insurer no longer operates in the state, you must apply for a protected replacement no later than 63 calendar days after your coverage ends. Keep the original notice. Ask potential insurers to review it now so you can arrange coverage before the first unpaid bill."
     },
     {
       "type": "paragraph",
-      "content": "CSI separately describes a right to buy replacement Medigap when an insurer no longer operates in Montana, with application no later than 63 calendar days after coverage ends. Protected designs depend on Medicare eligibility date; federal restrictions on C and F still apply. Confirm that the notice actually ends your coverage, rather than only closing a product to new sales."
+      "content": "The state identifies a selection of protected letters. A, B, K and L appear on its list. Your first Medicare eligibility date matters for the other options. People first eligible on or after January 1, 2020 cannot buy C or F. The regulator identifies D and G instead for that group. Do not count on a guaranteed offer of N just because another company advertises it."
     },
     {
       "type": "paragraph",
-      "content": "CSI notes that premiums can change during the year and generally apply to a policy at renewal. Compare the date a new quote starts against the date your existing premium changes. A comparison using different months or temporary discounts can exaggerate savings. Request the issuer’s written rate basis and discount schedule."
-    },
-    {
-      "type": "paragraph",
-      "content": "Montana also provides under-65 supplement access, but the regulator’s general page does not establish every applicant’s deadline or available letter. Have CSI or SHIP review the actual application. An issuer’s eligibility information, such as [Blue Cross and Blue Shield of Montana’s guidance](https://www.bcbsmt.com/medicare/shop-plans/medicare-supplement/eligibility-and-enrollment), is a starting point for that issuer, not proof that all carriers use identical terms."
+      "content": "Review the [Montana supplement guide](/medicare-supplement-plans/montana/) and ask the receiving insurer to identify the [guaranteed issue provision](/faqs/medicare-guaranteed-issue/) it will use. An ordinary application for a better rate may be declined after a medical review. Retain any policy you can keep until you have an approved replacement and understand the dates."
     },
     {
       "type": "table",
@@ -131,71 +131,36 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Illustrative example: a resident outside Billings sees a lower Advantage premium but travels regularly for specialty care. Compare the specialist, hospital, referral requirements and medical cost sharing before comparing that premium with Medigap plus Part D. Geographic convenience can matter as much as the monthly payment."
-    },
-    {
-      "type": "paragraph",
-      "content": "For benefits and policy options, read the [Montana Medicare Supplement guide](/medicare-supplement-plans/montana/). Our [national guaranteed-issue guide](/faqs/medicare-guaranteed-issue/) explains how other qualifying events can create protections. Confirm the rule and its deadline for your own application."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Leaving Medicare Advantage for Original Medicare",
+      "text": "If the notice came from an Advantage plan",
       "id": "advantage-to-original"
     },
     {
       "type": "paragraph",
-      "content": "Treat this as three coordinated decisions: the Medicare election, any Medigap application and prescription coverage. Medicare’s [Open Enrollment guidance](https://www.medicare.gov/health-drug-plans/open-enrollment) notes that returning to Original Medicare may require a separate drug plan and that Medigap purchase opportunities are limited. Do not treat an agent’s estimate as an issued policy."
-    },
-    {
-      "type": "list",
-      "items": [
-        "Ask the prospective Medigap insurer to identify the applicable protection or underwriting requirements and confirm acceptance and the requested effective date.",
-        "Confirm how and when your Advantage enrollment will end under the election period you are using.",
-        "Compare a compatible stand-alone Part D plan if you need prescription coverage, and coordinate its start with the change.",
-        "Keep written confirmations and verify which coverage applies to appointments and refills around the transition."
-      ],
-      "ordered": true
+      "content": "A nonrenewal of Medicare Advantage has its own election instructions. The 63-day example above concerns a supplement company leaving the state. Follow the health plan’s letter to determine when you can choose another local plan or [go back to Original Medicare](/faqs/switch-medicare-advantage-to-medicare-supplement/)."
     },
     {
       "type": "paragraph",
-      "content": "Read our [Advantage-to-Medicare-Supplement guide](/faqs/switch-medicare-advantage-to-medicare-supplement/) for the national process. If you have employer or retiree coverage, consult its benefits administrator before making changes."
+      "content": "For a patient referred from a small town to Billings, check the clinic, the hospital campus and the group billing for imaging. Confirm where each referral can be filled under the proposed plan. A previous approval for scheduled care may need to be revisited."
+    },
+    {
+      "type": "paragraph",
+      "content": "If your old card included drug insurance, price the next refill under [Montana Part D coverage](/medicare-part-d/montana/). Ask about the pharmacy you use at home and the one near the treating hospital."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare plans and carriers before submitting applications",
+      "text": "Compare renewals on a common date",
       "id": "compare-plans"
     },
     {
       "type": "paragraph",
-      "content": "Start a Montana Medigap comparison with the same letter and effective date. BCBS Montana provides one issuer-specific eligibility resource; obtain equivalent written terms from other authorized carriers before comparing. For Advantage, verify your permanent address and the specific plan’s access to the providers you travel to, including any out-of-state care."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Comparison in Montana",
-        "What to verify"
-      ],
-      "rows": [
-        [
-          "Ordinary rate shopping versus insurer departure",
-          "Establish whether acceptance is protected."
-        ],
-        [
-          "Current premium versus renewal quote",
-          "Align dates and discount schedules."
-        ],
-        [
-          "Medigap plus Part D versus Advantage",
-          "Include travel to specialists and exact network access."
-        ]
-      ]
+      "content": "Montana’s regulator explains that companies can change premiums throughout the year and generally apply the change at renewal. Ask each company when its quote takes effect. A current premium from February and a new price for September can give a misleading impression."
     },
     {
       "type": "paragraph",
-      "content": "For standard benefits, Plan G covers Part B excess charges while Plan N does not; Plan N also has copays of up to $20 for some office visits and up to $50 for an emergency-room visit that does not lead to inpatient admission. Neither covers the Part B deductible. Use [Medicare’s benefit chart](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits) to compare costs you would retain. Federal restrictions on Plans C and F for people newly eligible for Medicare on or after January 1, 2020 still apply. Comparing benefits does not establish that a particular replacement is protected for your application."
+      "content": "Suppose your rate rises from $155 to $180 in September. A competitor quotes $165 for September. The potential difference is $15 a month, or $180 across twelve months if prices hold. Verify that both policies use the same letter, deductible and discounts. Ask how much premium you would owe during the 30-day period for reviewing a replacement."
     },
     {
       "type": "table",
@@ -223,17 +188,9 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Compare the full year’s expected costs, not just a monthly premium. Record each quote’s date, coverage year and assumptions. For an Advantage plan, include medical copays and the medical out-of-pocket limit; for drug coverage, price the same prescription list at the same pharmacies. This guide does not rank carriers or identify one best plan for every resident."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use the [Montana Part D guide](/medicare-part-d/montana/) for drug-plan comparisons. If age or disability affects your choices, see [Medicare under 65 in Montana](/medicare-by-state/montana/medicare-under-65/). Before dropping coverage because of cost, review [help paying Medicare costs in Montana](/medicare-by-state/montana/help-paying-medicare-costs/)."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "What changes nationally, by state and by county",
+      "text": "Which rules depend on where you live?",
       "id": "differences"
     },
     {
@@ -251,8 +208,8 @@
         ],
         [
           "Montana",
-          "The state Medigap protections described above",
-          "Your age, coverage history, benefit choice or application date may determine access"
+          "Insurer leaving the state",
+          "Check the final coverage date and apply within the 63-day limit."
         ],
         [
           "County, service area and local providers",
@@ -269,37 +226,38 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Moving, losing coverage or receiving a termination notice",
+      "text": "When travel becomes a permanent move",
       "id": "moving"
     },
     {
       "type": "paragraph",
-      "content": "A qualifying move can create a Special Enrollment Period for Advantage or Part D. If you notify the plan before an eligible move, the opportunity generally begins the month before the move and lasts through two full months afterward. Medicare also describes other events with different deadlines, including Medicaid loss and plan termination. Check the [specific event on Medicare.gov](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods) rather than applying one deadline to every situation."
+      "content": "Going to Missoula for treatment does not by itself give you a move-related election. A new permanent address can qualify if you leave the old service area or gain new choices. For a qualifying November move you report in advance, the usual election spans October through January."
     },
     {
       "type": "paragraph",
-      "content": "A Medigap replacement is a separate question. Tell your insurer about a permanent address change and ask whether the existing policy can continue and whether the rate changes. Before replacing it, confirm the destination state’s protections. Temporary travel and a permanent move should not be treated as the same event. Keep termination letters and other evidence needed to document a protected application."
+      "content": "If you have Original Medicare and an ordinary supplement, request a quote for keeping it at the new address before applying elsewhere. Ask whether the hospital restrictions would change if the policy is Medicare SELECT."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Your coverage-change checklist",
+      "text": "Keep a file for Montana SHIP",
       "id": "checklist"
     },
     {
       "type": "list",
       "items": [
-        "Write down the current and proposed coverage, policy or plan IDs, and reason for switching.",
-        "Document the Medicare election period and any separate Medigap right, including all dates and eligibility evidence.",
-        "Compare exact benefits, providers, pharmacies and annual costs using the same assumptions.",
-        "Obtain written acceptance and effective dates, then coordinate the old coverage’s end date through the appropriate process.",
-        "Confirm cards and enrollment records; check the first refill or appointment after the transition."
-      ],
-      "ordered": true
+        "Put the envelope and notice together and highlight the last covered day.",
+        "Record the date the new company received your application, including its confirmation number.",
+        "Verify who will pay for the first visit that follows the change and give the clinic the correct card."
+      ]
     },
     {
       "type": "paragraph",
-      "content": "Ask about any applicable Medigap replacement free-look rights and premium obligations before canceling a policy; [Medicare explains switching and cancellation considerations](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies). For free, independent help in Montana, contact [Montana SHIP](https://dphhs.mt.gov/SLTC/aging/SHIP) at **1-800-551-3191**. Medicare is available at **1-800-633-4227** (TTY **1-877-486-2048**)."
+      "content": "For individual counseling, call [Montana SHIP](https://dphhs.mt.gov/SLTC/aging/SHIP) at **1-800-551-3191**. You can also call Medicare at **1-800-633-4227** (TTY **1-877-486-2048**)."
+    },
+    {
+      "type": "paragraph",
+      "content": "Related guides include [Medicare before age 65 in Montana](/medicare-by-state/montana/medicare-under-65/) and [help with Medicare costs in Montana](/medicare-by-state/montana/help-paying-medicare-costs/)."
     },
     {
       "type": "heading",
@@ -309,7 +267,7 @@
     },
     {
       "type": "paragraph",
-      "content": "Reviewed December 12, 2026. State protections and implementation guidance can change. Plan availability, networks and drug details must be checked for the intended coverage year. Examples are illustrative and are not insurance quotes or individual eligibility decisions."
+      "content": "Reviewed December 18, 2026. Examples illustrate decisions and dates. Verify premiums, providers and prescription coverage for your address and plan year."
     },
     {
       "type": "list",
@@ -321,23 +279,19 @@
         "[Medicare Special Enrollment Periods](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods)",
         "[Medicare: changing Medigap](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies)",
         "[Montana SHIP](https://dphhs.mt.gov/SLTC/aging/SHIP)",
-        "[Medicare: Medigap benefit comparison](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)"
-      ],
-      "ordered": false
+        "[Medicare: Medigap benefit comparison](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)",
+        "[Medicare initial Medigap enrollment](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Can a new Montana Medigap insurer decline an ordinary replacement?",
-      "a": "Yes. CSI warns that health conditions can affect acceptance outside a protected opportunity. Secure approval before canceling existing coverage."
+      "q": "Does every company on the state price list have to accept me?",
+      "a": "A rate listing is a starting point. Eligibility depends on whether you have an enrollment protection or qualify under the company’s application rules."
     },
     {
-      "q": "What should I keep if my insurer leaves Montana?",
-      "a": "Keep the termination notice, last covered date and correspondence. CSI describes a replacement opportunity with a deadline no later than 63 days after coverage ends; confirm your eligible designs."
-    },
-    {
-      "q": "Should I compare a current premium with a future renewal quote?",
-      "a": "Use matching effective dates and account for discounts. Otherwise the comparison may not reflect what you will actually pay."
+      "q": "Can I switch just my prescription plan at renewal?",
+      "a": "With Original Medicare and separate Part D coverage, you can use an eligible drug election without replacing Medigap. Check with Medicare before adding a separate drug plan to Advantage."
     }
   ],
   "sources": [
@@ -372,6 +326,11 @@
     [
       "Medicare: Medigap benefit comparison",
       "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+    ],
+    [
+      "Medicare initial Medigap enrollment",
+      "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy"
     ]
-  ]
+  ],
+  "modified": "2026-12-18"
 }

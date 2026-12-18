@@ -4,28 +4,32 @@
   "name": "Kansas",
   "title": "Changing Medicare Coverage in Kansas",
   "seoTitle": "Changing Medicare Coverage in Kansas: Switching Guide",
-  "description": "Review Kansas Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.",
-  "checked": "December 12, 2026",
+  "description": "Check Kansas Medigap price protections for disability beneficiaries, calculate the initial Part B window and compare coverage for appointments on both sides of Kansas City.",
+  "checked": "December 18, 2026",
   "date": "2026-12-12",
   "ship": "Kansas SHICK",
   "phone": "1-800-860-5260",
   "shipUrl": "https://www.kdads.ks.gov/services-programs/aging/medicare-programs/senior-health-insurance-counseling-for-kansas-shick",
   "path": "/medicare-by-state/kansas/changing-medicare-coverage/",
   "keyTakeaways": [
-    "Kansas protects disability-based under-65 Medigap access and caps those premiums at the issuer’s age-65 rate; replacement eligibility still needs review.",
-    "A Medigap purchase right and a Medicare Advantage election period are separate checks.",
-    "Confirm replacement approval, providers, prescriptions and start dates before ending current coverage."
+    "Kansas gives disability beneficiaries under 65 a protected opportunity tied to first enrolling in Part B.",
+    "Compare your premium with the same insurer’s age-65 rate for the same plan.",
+    "For care across the Kansas–Missouri line, check each location where you receive services."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the coverage change you want",
+      "text": "What if the price on your letter is higher than the age-65 quote?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "A Kansas resident comparing replacement coverage should separate benefit design, acceptance and price. State law gives important protections to people who qualify for Medicare because of disability, but that does not make every later policy change an open-enrollment application."
+      "content": "A Kansan who qualifies for Medicare through disability before 65 has a specific comparison to make. Ask the insurance company for its age-65 premium for the exact Medicare supplement it quoted to you. Put both offers side by side before paying a deposit or dropping other insurance."
+    },
+    {
+      "type": "paragraph",
+      "content": "The Kansas protection is specific to the insurer and plan. A different company’s advertisement or the price of a high-deductible policy will not establish whether your standard policy was priced correctly."
     },
     {
       "type": "table",
@@ -50,12 +54,12 @@
     },
     {
       "type": "paragraph",
-      "content": "For the broader coverage comparison, start with the [Kansas Medicare hub](/medicare-by-state/kansas/). The optional comparison form below does not change or cancel your current coverage."
+      "content": "The [Kansas Medicare hub](/medicare-by-state/kansas/) explains your coverage options. Using the comparison form below will not change your enrollment."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Match the change to a Medicare enrollment window",
+      "text": "When can you make the change?",
       "id": "timing"
     },
     {
@@ -73,8 +77,8 @@
         ],
         [
           "January 1–March 31, for current Advantage enrollees",
-          "Make one Advantage change or return to Original Medicare and add Part D",
-          "Generally the first of the following month"
+          "Switch Advantage plans once or return to Original Medicare with the option to join Part D",
+          "Usually the first day of the month after the plan receives your request"
         ],
         [
           "A qualifying Special Enrollment Period",
@@ -85,29 +89,29 @@
     },
     {
       "type": "paragraph",
-      "content": "These are federal health and drug-plan rules. They do not independently guarantee acceptance into Medigap. See [Medicare’s enrollment guidance](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan) and our [Medicare enrollment-period guide](/original-medicare/medicare-enrollment-periods/)."
+      "content": "Start with the effective month shown for Part B. A change to your Medicare Advantage or prescription coverage may follow a different [federal enrollment period](/original-medicare/medicare-enrollment-periods/). If the dates overlap, mark the last day to apply for each product rather than assuming a single application handles both."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Kansas disability protections and replacement safeguards",
+      "text": "How Kansas protects a first application before 65",
       "id": "medigap"
     },
     {
       "type": "paragraph",
-      "content": "[Kansas statute 40-2221](https://kslegislature.gov/b2025_26/laws///040_000_0000_chapter/040_022_0000_article/040_022_0021_section/040_022_0021_k/) protects disability-based applicants under 65 during the six-month period tied to initial Part B enrollment. Issuers must make available the policy types they offer to people eligible by age. Document the Part B start date when establishing the protected application period."
+      "content": "Kansas statute 40-2221 requires a Medigap issuer to offer people eligible through disability the types of policies it offers people eligible by age. During the initial six-month Part B enrollment opportunity, the company cannot use your medical history or past claims to deny or condition coverage under this provision."
     },
     {
       "type": "paragraph",
-      "content": "The same statute prohibits charging these under-65 disability beneficiaries more than the issuer charges age-65 individuals for that plan. This compares rates within the same issuer and benefit plan; it does not mean every carrier charges the same premium or that a different benefit design has the same cost."
+      "content": "If your first Part B effective date is April 1, the six months run through September. Submit the application while the protection applies and save proof of receipt. Asking for a rate does not reserve an enrollment date."
     },
     {
       "type": "paragraph",
-      "content": "For a later replacement, use the [Kansas Medicare Supplement shopper’s guide](https://insurance.ks.gov/documents/department/publications/medicare-supplement-ins-shoppers-guide.pdf) to review qualifying guaranteed-issue events and required evidence. A right to buy initially and a price protection are not blanket permission to replace coverage without underwriting at any time. Keep the current policy until replacement acceptance and dates are confirmed."
+      "content": "The statute also caps the premium for a qualifying under-65 applicant at the amount that company charges a 65-year-old for the same plan. Keep the two written rates. If a difference remains after matching the policy and pricing details, ask Kansas SHICK to help you request an explanation."
     },
     {
       "type": "paragraph",
-      "content": "The state guide distinguishes standard supplements from Medicare SELECT, which can involve provider restrictions. Compare those terms before changing for a lower premium. If you move across the Kansas–Missouri border, have the destination-state rules and service area checked; a neighboring state’s protections do not automatically govern a Kansas application."
+      "content": "Years later, wanting to replace the policy is a different question. Review [Kansas supplement choices](/medicare-supplement-plans/kansas/) and check whether a [guaranteed issue event](/faqs/medicare-guaranteed-issue/) applies. A rate limit alone does not guarantee acceptance on a later application."
     },
     {
       "type": "table",
@@ -131,71 +135,36 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Illustrative example: a Wichita resident under 65 compares two insurers offering the same Medigap design. The resident asks each for its applicable age-65 rate and written enrollment determination. A lower price from one company does not establish that the other company violated the rate ceiling."
-    },
-    {
-      "type": "paragraph",
-      "content": "For benefits and policy options, read the [Kansas Medicare Supplement guide](/medicare-supplement-plans/kansas/). Our [national guaranteed-issue guide](/faqs/medicare-guaranteed-issue/) explains how other qualifying events can create protections. Confirm the rule and its deadline for your own application."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Leaving Medicare Advantage for Original Medicare",
+      "text": "Switching while you have a referral in Kansas City",
       "id": "advantage-to-original"
     },
     {
       "type": "paragraph",
-      "content": "Treat this as three coordinated decisions: the Medicare election, any Medigap application and prescription coverage. Medicare’s [Open Enrollment guidance](https://www.medicare.gov/health-drug-plans/open-enrollment) notes that returning to Original Medicare may require a separate drug plan and that Medigap purchase opportunities are limited. Do not treat an agent’s estimate as an issued policy."
-    },
-    {
-      "type": "list",
-      "items": [
-        "Ask the prospective Medigap insurer to identify the applicable protection or underwriting requirements and confirm acceptance and the requested effective date.",
-        "Confirm how and when your Advantage enrollment will end under the election period you are using.",
-        "Compare a compatible stand-alone Part D plan if you need prescription coverage, and coordinate its start with the change.",
-        "Keep written confirmations and verify which coverage applies to appointments and refills around the transition."
-      ],
-      "ordered": true
+      "content": "Suppose your primary care office is in Overland Park and your surgeon operates in Kansas City, Missouri. Ask the surgeon’s office for the hospital name and the address where follow-up visits will take place. For each Advantage offer, have the plan verify both locations and any required referrals."
     },
     {
       "type": "paragraph",
-      "content": "Read our [Advantage-to-Medicare-Supplement guide](/faqs/switch-medicare-advantage-to-medicare-supplement/) for the national process. If you have employer or retiree coverage, consult its benefits administrator before making changes."
+      "content": "If you [return to Original Medicare](/faqs/switch-medicare-advantage-to-medicare-supplement/), confirm that the providers accept it and check the date the supplement takes effect. Find out whether your first postoperative appointment would fall before that date. Original Medicare alone can leave you responsible for outpatient coinsurance."
+    },
+    {
+      "type": "paragraph",
+      "content": "For pain medication or other prescriptions you take home, compare [Kansas Part D plans](/medicare-part-d/kansas/) with the pharmacy you expect to use after discharge. Ask the plan to check the actual dosage and quantity."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare plans and carriers before submitting applications",
+      "text": "Compare two offers without mixing benefit designs",
       "id": "compare-plans"
     },
     {
       "type": "paragraph",
-      "content": "Use the Kansas guide’s carrier information as a starting point, then obtain current offers for the same design. Identify standard versus high-deductible benefits and any SELECT restrictions. For an Advantage comparison in the Kansas City area, verify the state, county and exact plan rather than assuming a network crosses the state line."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Comparison in Kansas",
-        "What to verify"
-      ],
-      "rows": [
-        [
-          "Under-65 quote versus age-65 rate",
-          "Compare the same issuer and benefit plan."
-        ],
-        [
-          "Standard Medigap versus SELECT",
-          "Check provider restrictions as well as premium."
-        ],
-        [
-          "Kansas versus Missouri address",
-          "Apply the correct state rules and local service area."
-        ]
-      ]
+      "content": "Imagine a carrier quotes $160 for standard Plan G at age 65 and $180 for the same policy to a qualifying applicant with disability. Ask it to account for the $20 difference. Check the address, billing frequency and any discount shown on only one proposal before escalating a pricing concern."
     },
     {
       "type": "paragraph",
-      "content": "For standard benefits, Plan G covers Part B excess charges while Plan N does not; Plan N also has copays of up to $20 for some office visits and up to $50 for an emergency-room visit that does not lead to inpatient admission. Neither covers the Part B deductible. Use [Medicare’s benefit chart](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits) to compare costs you would retain. Federal restrictions on Plans C and F for people newly eligible for Medicare on or after January 1, 2020 still apply. Comparing benefits does not establish that a particular replacement is protected for your application."
+      "content": "A second insurer’s $140 quote for Plan N is a separate decision. N may leave you with office and emergency visit copays and does not pay Part B excess charges. Standard G covers those charges. Use your own specialist schedule to decide what the difference might cost."
     },
     {
       "type": "table",
@@ -223,17 +192,9 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Compare the full year’s expected costs, not just a monthly premium. Record each quote’s date, coverage year and assumptions. For an Advantage plan, include medical copays and the medical out-of-pocket limit; for drug coverage, price the same prescription list at the same pharmacies. This guide does not rank carriers or identify one best plan for every resident."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use the [Kansas Part D guide](/medicare-part-d/kansas/) for drug-plan comparisons. If age or disability affects your choices, see [Medicare under 65 in Kansas](/medicare-by-state/kansas/medicare-under-65/). Before dropping coverage because of cost, review [help paying Medicare costs in Kansas](/medicare-by-state/kansas/help-paying-medicare-costs/)."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "What changes nationally, by state and by county",
+      "text": "Which rules depend on where you live?",
       "id": "differences"
     },
     {
@@ -251,8 +212,8 @@
         ],
         [
           "Kansas",
-          "The state Medigap protections described above",
-          "Your age, coverage history, benefit choice or application date may determine access"
+          "Disability-based purchase protection",
+          "Request the same company’s age-65 rate for the identical plan."
         ],
         [
           "County, service area and local providers",
@@ -269,37 +230,38 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Moving, losing coverage or receiving a termination notice",
+      "text": "Before changing your state of residence",
       "id": "moving"
     },
     {
       "type": "paragraph",
-      "content": "A qualifying move can create a Special Enrollment Period for Advantage or Part D. If you notify the plan before an eligible move, the opportunity generally begins the month before the move and lasts through two full months afterward. Medicare also describes other events with different deadlines, including Medicaid loss and plan termination. Check the [specific event on Medicare.gov](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods) rather than applying one deadline to every situation."
+      "content": "A permanent move into Missouri can change the state rules for a new application. Find out whether your existing supplement can continue and what the revised premium would be. Keep the answer with your current contract."
     },
     {
       "type": "paragraph",
-      "content": "A Medigap replacement is a separate question. Tell your insurer about a permanent address change and ask whether the existing policy can continue and whether the rate changes. Before replacing it, confirm the destination state’s protections. Temporary travel and a permanent move should not be treated as the same event. Keep termination letters and other evidence needed to document a protected application."
+      "content": "For a health or drug plan, ask whether you are leaving its service area or gaining new choices. Reporting an eligible move ahead of time generally opens the election the month before you move and keeps it open for two full months afterward."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Your coverage-change checklist",
+      "text": "Bring these records to a SHICK appointment",
       "id": "checklist"
     },
     {
       "type": "list",
       "items": [
-        "Write down the current and proposed coverage, policy or plan IDs, and reason for switching.",
-        "Document the Medicare election period and any separate Medigap right, including all dates and eligibility evidence.",
-        "Compare exact benefits, providers, pharmacies and annual costs using the same assumptions.",
-        "Obtain written acceptance and effective dates, then coordinate the old coverage’s end date through the appropriate process.",
-        "Confirm cards and enrollment records; check the first refill or appointment after the transition."
-      ],
-      "ordered": true
+        "Your Medicare card showing the initial Part B month and any letter establishing disability eligibility.",
+        "Two quotes with the same insurer, benefit letter, effective date and premium assumptions.",
+        "The provider addresses and prescription list you need checked before confirming a plan."
+      ]
     },
     {
       "type": "paragraph",
-      "content": "Ask about any applicable Medigap replacement free-look rights and premium obligations before canceling a policy; [Medicare explains switching and cancellation considerations](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies). For free, independent help in Kansas, contact [Kansas SHICK](https://www.kdads.ks.gov/services-programs/aging/medicare-programs/senior-health-insurance-counseling-for-kansas-shick) at **1-800-860-5260**. Medicare is available at **1-800-633-4227** (TTY **1-877-486-2048**)."
+      "content": "For individual counseling, call [Kansas SHICK](https://www.kdads.ks.gov/services-programs/aging/medicare-programs/senior-health-insurance-counseling-for-kansas-shick) at **1-800-860-5260**. You can also call Medicare at **1-800-633-4227** (TTY **1-877-486-2048**)."
+    },
+    {
+      "type": "paragraph",
+      "content": "Related guides include [Medicare before age 65 in Kansas](/medicare-by-state/kansas/medicare-under-65/) and [help with Medicare costs in Kansas](/medicare-by-state/kansas/help-paying-medicare-costs/)."
     },
     {
       "type": "heading",
@@ -309,7 +271,7 @@
     },
     {
       "type": "paragraph",
-      "content": "Reviewed December 12, 2026. State protections and implementation guidance can change. Plan availability, networks and drug details must be checked for the intended coverage year. Examples are illustrative and are not insurance quotes or individual eligibility decisions."
+      "content": "Reviewed December 18, 2026. Examples illustrate decisions and dates. Verify premiums, providers and prescription coverage for your address and plan year."
     },
     {
       "type": "list",
@@ -321,23 +283,19 @@
         "[Medicare Special Enrollment Periods](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods)",
         "[Medicare: changing Medigap](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies)",
         "[Kansas SHICK](https://www.kdads.ks.gov/services-programs/aging/medicare-programs/senior-health-insurance-counseling-for-kansas-shick)",
-        "[Medicare: Medigap benefit comparison](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)"
-      ],
-      "ordered": false
+        "[Medicare: Medigap benefit comparison](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)",
+        "[Medicare initial Medigap enrollment](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Can Kansas charge an under-65 disability beneficiary more than an age-65 buyer for the same Medigap plan?",
-      "a": "Kansas statute 40-2221 prohibits the issuer from charging these beneficiaries more than its age-65 rate for that plan. Compare matching issuer and benefit design."
+      "q": "What happens when I reach 65 after starting Medicare earlier?",
+      "a": "If Part B is active, your birthday month begins another six months of Medigap open enrollment. Ask for current offers even if you already bought a policy."
     },
     {
-      "q": "Does Kansas’s disability protection allow any later replacement without underwriting?",
-      "a": "The initial six-month protection is tied to Part B enrollment. A later replacement requires a separate enrollment right or acceptance under the insurer’s requirements."
-    },
-    {
-      "q": "Should I compare Medicare SELECT separately?",
-      "a": "Yes. Check the policy’s provider restrictions and how they affect your hospitals and planned care, as well as premiums and benefits."
+      "q": "Can I choose a new drug plan and keep my supplement?",
+      "a": "Yes, if you have Original Medicare and a separate drug plan. Use an available Part D election and keep paying your existing supplement premium."
     }
   ],
   "sources": [
@@ -372,6 +330,11 @@
     [
       "Medicare: Medigap benefit comparison",
       "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+    ],
+    [
+      "Medicare initial Medigap enrollment",
+      "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy"
     ]
-  ]
+  ],
+  "modified": "2026-12-18"
 }
