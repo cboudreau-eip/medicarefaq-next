@@ -4,28 +4,32 @@
   "name": "Michigan",
   "title": "Medicare Under 65 in Michigan: Eligibility and Coverage",
   "seoTitle": "Medicare Under 65 in Michigan: Eligibility and Coverage",
-  "description": "Compare Medicare before 65 in Michigan, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
-  "checked": "December 9, 2026",
+  "description": "Find Michigan insurers that write Medigap before 65, check whether Plan C or D fits your eligibility date and compare costs after a hospital stay.",
+  "checked": "December 21, 2026",
   "date": "2026-12-09",
   "ship": "Michigan SHIP",
   "phone": "1-800-803-7174",
   "shipUrl": "https://www.michigan.gov/mdhhs/adult-child-serv/adults-and-seniors/acls/state-health-insurance-assistance-program",
   "path": "/medicare-by-state/michigan/medicare-under-65/",
   "keyTakeaways": [
-    "Federal eligibility rules determine when Medicare starts; state supplement rights are a separate question.",
-    "Michigan DIFS describes limited under-65 options, generally Plan A and Plan C, with D replacing C for newly eligible beneficiaries from 2020 onward.",
-    "Compare doctors, prescriptions and total costs, then review your options again at 65."
+    "Your first Medicare eligibility date helps determine which supplement letters to ask about.",
+    "Michigan flags companies that write coverage before 65 in its insurer directory.",
+    "A general online plan list can include letters you cannot buy. Request an individual offer."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Medicare before 65 works in Michigan",
+      "text": "In Michigan, start with the year you first qualified",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Michigan residents starting Medicare before 65 should verify which insurers accept their age and eligibility category before comparing premiums. The state insurance department describes a limited under-65 supplement market, so a Plan G advertisement for someone turning 65 may not represent an option available to you now."
+      "content": "Two people in Grand Rapids are 61 and comparing supplements this winter. One first qualified for Medicare in 2019 and the other in 2022. They may see different letters even on the same insurer’s website. Before comparing premiums, find your earliest Medicare eligibility date, including any period before a return to work."
+    },
+    {
+      "type": "paragraph",
+      "content": "Michigan’s Department of Insurance and Financial Services (DIFS) says younger buyers generally have a limited choice. Use the dates below to check how you entered Medicare, then ask about the letters for that group."
     },
     {
       "type": "table",
@@ -50,39 +54,49 @@
     },
     {
       "type": "paragraph",
-      "content": "Review [Medicare’s eligibility pathways](https://www.medicare.gov/basics/get-started-with-medicare/other-paths). For free local counseling, contact [Michigan SHIP](https://www.michigan.gov/mdhhs/adult-child-serv/adults-and-seniors/acls/state-health-insurance-assistance-program) at **1-800-803-7174**. The optional coverage-comparison form below does not apply for Social Security benefits or determine Medicare eligibility."
+      "content": "For free counseling, call [Michigan SHIP](https://www.michigan.gov/mdhhs/adult-child-serv/adults-and-seniors/acls/state-health-insurance-assistance-program) at **1-800-803-7174**. The comparison form below cannot enroll you in Medicare or establish eligibility."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Michigan under-65 choices are limited by insurer and plan",
+      "text": "Should I ask for Plan A, C or D?",
       "id": "michigan-medigap-rights"
     },
     {
-      "type": "paragraph",
-      "content": "Michigan DIFS says under-65 supplement choices are generally limited to Plan A or C, with Plan D replacing C for people newly eligible for Medicare on or after January 1, 2020. Only a limited group of insurers must offer under-65 coverage; do not assume every licensed Medigap company offers every letter to younger applicants."
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "*First eligible before January 1, 2020.** Michigan identifies Plans A and C as typical under-65 options. Ask whether a company is currently accepting applications for C in your circumstances. Eligibility before the cutoff alone does not assure acceptance."
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "*First eligible on or after January 1, 2020.** Ask about A and D. For newly eligible people, D replaces C in this comparison. D covers the hospital deductible and skilled nursing facility coinsurance, but you pay the Part B deductible. C includes that deductible."
+      ]
     },
     {
       "type": "paragraph",
-      "content": "The department says under-65 coverage may cost more. Ask each company which application protections and policy terms apply to you. The DIFS description of the broad six-month age-65-and-Part-B enrollment period should not be mistaken for a promise that every policy is available before 65."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use a current eligibility check alongside the state insurer directory. Its revision date is January 15, 2026, but the introduction references companies writing in 2024. Treat its under-65 markers as a starting point, then confirm current offerings directly."
-    },
-    {
-      "type": "paragraph",
-      "content": "State and issuer sources: [Michigan DIFS Medicare supplement guidance](https://www.michigan.gov/difs/consumers/insurance/health-insurance/seniors/medicare-supp); [Michigan DIFS authorized supplement companies, revised January 2026](https://www.michigan.gov/difs/industry/insurance/regulated-insurance-entities/authorized-medicare-supplement-companies); [Blue Cross Blue Shield of Michigan supplement plan information](https://www.bcbsm.com/content/microsites/medicare/en/plans/supplement/)."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: a 60-year-old compares a Plan G advertisement with a Plan A offer. First establish whether Plan G is actually available at age 60. If the obtainable offers use different letters, compare the uncovered benefits before treating the premium difference as savings."
+      "content": "Only a limited group of Michigan companies must sell supplements before age 65. Ask the insurer to identify your protected application dates, any health questions and the rate for someone your age. If coverage is ending, keep the termination notice so Michigan SHIP can check for a guaranteed purchase right."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare coverage and carriers using the same facts",
+      "text": "How to use the Michigan company directory",
       "id": "plan-comparisons"
+    },
+    {
+      "type": "paragraph",
+      "content": "Look for an asterisk beside the insurer’s name. The DIFS directory marks Blue Cross Blue Shield of Michigan, Humana Insurance Company, Priority Health and UnitedHealthcare/AARP for younger customers. The list was revised in January 2026, but the introduction refers to 2024 sales. Confirm the current offerings with each company you contact."
+    },
+    {
+      "type": "paragraph",
+      "content": "Blue Cross warns that its unfiltered view may show plans a visitor cannot enroll in. Enter your birth date, then confirm your original Medicare eligibility year with a representative. Get a matching quote from a second company and ask if a membership or household discount changes the price."
+    },
+    {
+      "type": "paragraph",
+      "content": "Use the [Michigan supplement comparison](/medicare-supplement-plans/michigan/) to estimate the cost of one hospital admission followed by skilled rehabilitation. Plan A helps with hospital coinsurance but leaves both the hospital deductible and skilled nursing coinsurance to you. If D costs $40 more per month in a hypothetical quote, weigh that $480 yearly difference against the additional benefits."
     },
     {
       "type": "table",
@@ -93,101 +107,88 @@
       ],
       "rows": [
         [
-          "Original Medicare + Medigap (if available and eligible) + Part D",
-          "Medigap access, premium and uncovered cost sharing; separate prescription coverage",
-          "Will you issue this exact letter under my eligibility category and start date?"
+          "Plan A",
+          "Core benefits",
+          "What remains unpaid after admission?"
         ],
         [
-          "Medicare Advantage, often with Part D",
-          "County service area, specialist/hospital network, prior authorization, medical annual limit and drug coverage",
-          "Are my treating clinicians and facilities in this specific plan’s network?"
+          "Plan C",
+          "Eligibility before 2020",
+          "Will you issue C to me now?"
         ],
         [
-          "Original Medicare with other coverage",
-          "Employer, retiree, Medicaid or other benefits and coordination",
-          "Which payer is primary, and what changes if I enroll or leave?"
+          "Plan D",
+          "Hospital and rehabilitation bills",
+          "How much is the under-65 rate?"
         ]
       ]
     },
     {
-      "type": "paragraph",
-      "content": "For a fair Medigap carrier comparison, request written quotes using the same plan letter, age, ZIP code, eligibility reason, tobacco status and effective date. Ask about discounts, rate changes and whether a pre-existing-condition waiting period applies to your circumstances. Compare the actual insurer and policy, not just a familiar brand."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use our [Michigan Medigap guide](/medicare-supplement-plans/michigan/) and [Michigan Medicare hub](/medicare-by-state/michigan/) for the broader choice. A carrier’s presence in Michigan does not prove it offers your desired policy under your enrollment circumstances. This guide does not rank insurers or supply personalized quotes."
-    },
-    {
-      "type": "paragraph",
-      "content": "Compare Part D plans with the same prescriptions, doses, quantities and pharmacies. Check restrictions and annual costs after any assistance. For Advantage, include expected medical copays and the medical out-of-pocket limit. Record the coverage year and quote date. Medigap cannot pay an Advantage plan’s cost sharing."
-    },
-    {
-      "type": "paragraph",
-      "content": "The DIFS directory marks Blue Cross Blue Shield of Michigan, Humana Insurance Company, Priority Health and UnitedHealthcare/AARP as writing under-65 policies. These are dated directory entries, not rankings or acceptance guarantees. Request current letters and written quotes from the relevant companies. Blue Cross’s plan tool asks for age and Medicare eligibility and warns that an unfiltered list can show plans the visitor cannot buy. Compare only offers that match your own circumstances."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Local treatment and referral checks",
+      "text": "An Upper Peninsula referral into Wisconsin",
       "id": "local-care"
     },
     {
       "type": "paragraph",
-      "content": "For an Upper Peninsula resident referred to a regional center or a southeast Michigan resident using several hospital systems, check every office and treatment site. Include Wisconsin or Ohio providers if they are part of your care. Under Advantage, verify the exact plan network and authorization terms; under Original Medicare, confirm participation and any additional policy restrictions."
+      "content": "If your regular office is in Menominee and you go to Green Bay for surgery, check whether the hospital and surgeon accept Original Medicare and assignment. Ask where your rehabilitation will take place and who provides the equipment at home."
+    },
+    {
+      "type": "paragraph",
+      "content": "With a Medicare Advantage plan offered in your Michigan county, ask the carrier about planned treatment across the border, authorization and the maximum you could pay for covered medical care. Seeing the same insurer’s logo in both states tells you little about the network for your plan."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "ESRD, treatment access and existing insurance",
+      "text": "If kidney failure determined your eligibility year",
       "id": "esrd"
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s [ESRD guide](https://www.medicare.gov/basics/end-stage-renal-disease) explains that dialysis coverage commonly starts in the fourth month, with exceptions such as qualifying home-dialysis training. Transplant timing follows different rules. Ask Social Security to confirm your exact entitlement date."
+      "content": "Ask Social Security to confirm your first eligibility date before using the 2020 cutoff. Regular dialysis generally brings Medicare in the fourth month. Qualifying home training and transplant admissions can change the timeline. Check the dates on your record even if an employer plan paid first."
     },
     {
       "type": "paragraph",
-      "content": "An employer plan may remain primary during an ESRD coordination period. For disability-based Medicare, employer size and the type of coverage can also affect payment order. Use [Medicare’s who-pays-first guidance](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first) and your benefits administrator before dropping coverage. Review dialysis facilities, transplant centers, specialists and medication administration separately from the monthly premium."
+      "content": "Ask each insurer whether its younger applicant policy includes your end-stage renal disease category. For Advantage, check the dialysis unit, nephrologist and transplant hospital separately. A plan can include the facility while leaving a particular specialist outside its network."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prepare before changing your coverage",
+      "text": "What to write down during each call",
       "id": "apply"
     },
     {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Confirm your Medicare eligibility reason and Part A/B effective dates. Save Social Security notices.",
-        "Ask Michigan SHIP and the insurer whether a protected Medigap application right applies, which letter is offered, and whether there is a deadline or waiting period. Keep retroactive award notices and proof of prior coverage.",
-        "Compare your doctors, treatment facilities and prescriptions under each coverage route. Get written plan documents and an effective date.",
-        "Keep current coverage until replacement approval and coordination are confirmed. Review again when you reach 65."
-      ],
-      "ordered": true
+        "Record the legal insurer name and exact letter offered to someone with your Medicare history. Ask when the application must arrive.",
+        "Request a written premium, any initial coverage limits and the earliest effective date. Keep a copy of the benefit outline.",
+        "Compare offers for the same letter first. If switching away from Advantage, confirm when you can return to Original Medicare before ending the plan."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prescription costs and financial help",
+      "text": "A Medigap D quote still leaves prescriptions to price",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "Medigap does not provide modern Part D prescription coverage. With Original Medicare, compare a separate drug plan; most Medicare Advantage plans include drug coverage. Ask Michigan SHIP about Medicaid, [MSPs](/faqs/medicare-savings-programs/) and [Extra Help applications](https://www.ssa.gov/medicare/part-d-extra-help) if premiums or prescriptions are difficult to afford."
+      "content": "A medical supplement called Plan D will not pay a retail drug bill as a Part D plan would. Compare [Michigan Part D options](/medicare-part-d/michigan/) for your doses and pharmacies. If an Advantage plan includes prescriptions, look up those same drugs in its formulary."
     },
     {
       "type": "paragraph",
-      "content": "For state application routes, see [help paying Medicare costs in Michigan](/medicare-by-state/michigan/help-paying-medicare-costs/). Assistance eligibility is separate from Medigap acceptance."
+      "content": "Ask about Extra Help for prescriptions and [Medicare Savings Programs](/faqs/medicare-savings-programs/) for medical premiums. The [Michigan cost assistance guide](/medicare-by-state/michigan/help-paying-medicare-costs/) explains where to apply."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What changes at age 65?",
+      "text": "When the broader buying period opens",
       "id": "turning-65"
     },
     {
       "type": "paragraph",
-      "content": "If you have Part B, reaching 65 starts a new federal Medigap open enrollment opportunity. [Medicare’s Medigap buying guidance](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy) describes this six-month period. Recheck available letters and prices rather than assuming an under-65 policy remains your best fit. Changing Medigap and changing Medicare Advantage or Part D involve separate rules."
+      "content": "The first month you are at least 65 and enrolled in Part B starts six months of federal Medigap open enrollment. You can compare eligible letters beyond your under-65 choices without a health-based denial. Turning 65 does not reset the original Medicare eligibility year used for Plans C and F."
     },
     {
       "type": "heading",
@@ -218,21 +219,13 @@
     },
     {
       "type": "paragraph",
-      "content": "For prescription comparisons, see our [Michigan Part D guide](/medicare-part-d/michigan/). Use the coverage year and plan IDs shown there, then verify current details and apply your own assistance status."
-    },
-    {
-      "type": "paragraph",
-      "content": "Already have coverage and considering a replacement? Read [Changing Medicare Coverage in Michigan](/medicare-by-state/michigan/changing-medicare-coverage/) for state Medigap protections, federal election windows and steps to coordinate the transition."
+      "content": "Explore the [Michigan Medicare hub](/medicare-by-state/michigan/) or review [how to change coverage](/medicare-by-state/michigan/changing-medicare-coverage/) before ending a policy."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review notes",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 9, 2026. Older agency guides are identified by edition; their historical premiums are not presented as current quotes. Verify the coverage year, current premium, application protection and personal eligibility before enrolling."
     },
     {
       "type": "list",
@@ -246,23 +239,23 @@
         "[Coordination of benefits](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first)",
         "[Medigap at 65](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)",
         "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
-        "[Michigan SHIP](https://www.michigan.gov/mdhhs/adult-child-serv/adults-and-seniors/acls/state-health-insurance-assistance-program)"
-      ],
-      "ordered": false
+        "[Michigan SHIP](https://www.michigan.gov/mdhhs/adult-child-serv/adults-and-seniors/acls/state-health-insurance-assistance-program)",
+        "[Original Medicare and Medicare Advantage compared](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Does Michigan require every Medigap carrier to sell me Plan G before 65?",
-      "a": "No. Michigan DIFS describes a limited group of under-65 insurers and generally limited plan choices. Confirm the available letter, application protection and current price before relying on a Plan G advertisement."
+      "q": "Can I buy Plan C at 65 if my Medicare started in 2022?",
+      "a": "No. You were first eligible after the cutoff. Ask about Plan D and compare other eligible letters at 65."
     },
     {
-      "q": "Is Medigap Plan A the same as Medicare Part A?",
-      "a": "No. Part A is Medicare hospital insurance. Medigap Plan A is a private supplemental policy with standardized benefits."
+      "q": "Do all Michigan Medigap companies have to offer me Plan A before 65?",
+      "a": "No. Use the state directory’s under-65 designation and confirm the application terms with that company."
     },
     {
-      "q": "Will I have another Medigap opportunity at 65?",
-      "a": "Yes. Having Part B when you turn 65 gives you a new age-65 Medigap open enrollment opportunity. Review your policy options and prices during that window."
+      "q": "Will a group membership automatically qualify me for a supplement?",
+      "a": "Membership and insurance eligibility are separate. Verify both before paying a fee or replacing coverage."
     }
   ],
   "sources": [
@@ -305,6 +298,11 @@
     [
       "Michigan SHIP",
       "https://www.michigan.gov/mdhhs/adult-child-serv/adults-and-seniors/acls/state-health-insurance-assistance-program"
+    ],
+    [
+      "Original Medicare and Medicare Advantage compared",
+      "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
     ]
-  ]
+  ],
+  "modified": "2026-12-21"
 }

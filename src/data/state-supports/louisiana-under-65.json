@@ -4,28 +4,32 @@
   "name": "Louisiana",
   "title": "Medicare Under 65 in Louisiana: Eligibility and Coverage",
   "seoTitle": "Medicare Under 65 in Louisiana: Eligibility and Coverage",
-  "description": "Compare Medicare before 65 in Louisiana, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
-  "checked": "December 9, 2026",
+  "description": "Check Louisiana’s first Part B window and two separate 63-day Medigap rules for birthdays and changes to coverage through your employer.",
+  "checked": "December 21, 2026",
   "date": "2026-12-09",
   "ship": "Louisiana Senior Health Information Program (LaSHIP)",
   "phone": "1-800-259-5300",
-  "shipUrl": "https://www.ldi.la.gov/SHIIP/",
+  "shipUrl": "https://www.shiphelp.org/ships/louisiana/",
   "path": "/medicare-by-state/louisiana/medicare-under-65/",
   "keyTakeaways": [
-    "Federal eligibility rules determine when Medicare starts; state supplement rights are a separate question.",
-    "Louisiana protects the initial six-month Part B application period regardless of age; birthday rights concern an existing supplement.",
-    "Compare doctors, prescriptions and total costs, then review your options again at 65."
+    "Initial Louisiana supplement enrollment follows Part B even if you are younger than 65.",
+    "Two 63-day periods serve different people. One requires a current supplement and the other requires qualifying employer coverage history.",
+    "Bring earlier insurance records to check whether a wait for preexisting-condition benefits applies."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Medicare before 65 works in Louisiana",
+      "text": "Which Louisiana deadline should you put on the calendar?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Louisiana residents receiving Medicare before 65 should check the initial Part B supplement window before looking at birthday switching options. The state protects initial applications regardless of age, while prior coverage can affect when benefits for a preexisting condition begin. These are separate parts of the comparison."
+      "content": "Suppose you had insurance through your employer when Medicare began at 58. Two years later, you leave the company plan and want a supplement for the first time. Your birthday may be months away. Louisiana gives you a reason to check the date your job benefits change right now."
+    },
+    {
+      "type": "paragraph",
+      "content": "Start by writing down your first Part B month, whether you already have Medigap and when your employer coverage changed. These facts point to different application rights."
     },
     {
       "type": "table",
@@ -50,39 +54,49 @@
     },
     {
       "type": "paragraph",
-      "content": "Review [Medicare’s eligibility pathways](https://www.medicare.gov/basics/get-started-with-medicare/other-paths). For free local counseling, contact [Louisiana Senior Health Information Program (LaSHIP)](https://www.ldi.la.gov/SHIIP/) at **1-800-259-5300**. The optional coverage-comparison form below does not apply for Social Security benefits or determine Medicare eligibility."
+      "content": "For free counseling, call [Louisiana Senior Health Information Program (LaSHIP)](https://www.shiphelp.org/ships/louisiana/) at **1-800-259-5300**. The comparison form below cannot enroll you in Medicare or establish eligibility."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Louisiana extends initial supplement enrollment regardless of age",
+      "text": "Your first six months and the employer coverage exception",
       "id": "louisiana-medigap-rights"
     },
     {
-      "type": "paragraph",
-      "content": "Louisiana Administrative Code 37:XIII.530 protects applications made before or during the six months beginning with the first Part B enrollment month. Each policy an insurer currently offers must be available to qualifying applicants regardless of age, without health-based denial or pricing discrimination."
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "*Starting Part B.** Louisiana Administrative Code 37:XIII.530 protects applications submitted before or during the six months beginning with the first month enrolled in Part B. Qualifying applicants of any age can choose among eligible policies the insurer currently offers. Your medical history cannot be used to turn you down or raise the price for health reasons."
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "*Leaving an employer plan.** Under Louisiana Revised Statutes 22:1112(B), check for a separate 63-calendar-day period if you have no existing supplement and carried health insurance through your employer when you became eligible for Medicare. The period can begin when the plan ends, stops providing some or all health benefits to you, or you leave the plan."
+      ]
     },
     {
       "type": "paragraph",
-      "content": "The rule treats acceptance and preexisting-condition exclusions separately. Six months of continuous creditable coverage removes the exclusion for a qualifying timely applicant; shorter qualifying coverage reduces it. Without an applicable exception, an exclusion can affect the first six months of benefits. Ask the issuer to evaluate your records in writing."
-    },
-    {
-      "type": "paragraph",
-      "content": "Louisiana's birthday provision is a later replacement right for people who already hold a supplement. It does not create an unrestricted initial purchase opportunity from any carrier. First establish your initial application protection, current premium and effective date; use the birthday guide when considering a later policy change."
-    },
-    {
-      "type": "paragraph",
-      "content": "State and issuer sources: [Louisiana open enrollment rule, LAC 37:XIII.530](https://www.law.cornell.edu/regulations/louisiana/La-Admin-Code-tit-37-SS-XIII-530); [Louisiana supplement replacement law, RS 22:1112](https://legis.la.gov/legis/LawPrint.aspx?d=1296623); [Louisiana insurance department: Advantage versus Medigap](https://www.ldi.la.gov/docs/default-source/documents/shiip/ma-plans-vs-medigap.pdf)."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: a 60-year-old applies during the initial Part B period after leaving other coverage. Send proof of that coverage and ask whether any preexisting-condition exclusion remains. A policy acceptance notice alone does not answer that benefits question."
+      "content": "During that employer-related window you may seek any supplement offered in Louisiana. The specific protection against health-based denial or pricing applies to standardized letters with a federal guaranteed issue right at your initial Medicare eligibility. Have LaSHIP identify those letters and the applicable event date before relying on an offer."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare coverage and carriers using the same facts",
+      "text": "What will the company pay for treatment already underway?",
       "id": "plan-comparisons"
+    },
+    {
+      "type": "paragraph",
+      "content": "If you apply under the initial Part B rule with six continuous months of creditable coverage, the insurer cannot exclude benefits for a preexisting condition. A shorter qualifying period reduces the wait. Ask the benefits office for written evidence of coverage dates, including any gap between jobs."
+    },
+    {
+      "type": "paragraph",
+      "content": "For example, a company that credits five months against a six-month exclusion would have one month left. Ask how that affects an infusion scheduled soon after the policy starts. A billing estimate for that visit can matter more than a small difference in monthly premiums."
+    },
+    {
+      "type": "paragraph",
+      "content": "Use the [Louisiana Medigap guide](/medicare-supplement-plans/louisiana/) to request prices for the same letter from two insurers. Specify the parish, ZIP code, age and start date. Check whether one quote is for Medicare SELECT, which may restrict the hospitals you can use for full benefits."
     },
     {
       "type": "table",
@@ -110,109 +124,71 @@
       ]
     },
     {
-      "type": "table",
-      "headers": [
-        "Coverage route",
-        "What to compare",
-        "Question for the carrier"
-      ],
-      "rows": [
-        [
-          "Original Medicare + Medigap (if available and eligible) + Part D",
-          "Medigap access, premium and uncovered cost sharing; separate prescription coverage",
-          "Will you issue this exact letter under my eligibility category and start date?"
-        ],
-        [
-          "Medicare Advantage, often with Part D",
-          "County service area, specialist/hospital network, prior authorization, medical annual limit and drug coverage",
-          "Are my treating clinicians and facilities in this specific plan’s network?"
-        ],
-        [
-          "Original Medicare with other coverage",
-          "Employer, retiree, Medicaid or other benefits and coordination",
-          "Which payer is primary, and what changes if I enroll or leave?"
-        ]
-      ]
-    },
-    {
-      "type": "paragraph",
-      "content": "For a fair Medigap carrier comparison, request written quotes using the same plan letter, age, ZIP code, eligibility reason, tobacco status and effective date. Ask about discounts, rate changes and whether a pre-existing-condition waiting period applies to your circumstances. Compare the actual insurer and policy, not just a familiar brand."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use our [Louisiana Medigap guide](/medicare-supplement-plans/louisiana/) and [Louisiana Medicare hub](/medicare-by-state/louisiana/) for the broader choice. A carrier’s presence in Louisiana does not prove it offers your desired policy under your enrollment circumstances. This guide does not rank insurers or supply personalized quotes."
-    },
-    {
-      "type": "paragraph",
-      "content": "Compare Part D plans with the same prescriptions, doses, quantities and pharmacies. Check restrictions and annual costs after any assistance. For Advantage, include expected medical copays and the medical out-of-pocket limit. Record the coverage year and quote date. Medigap cannot pay an Advantage plan’s cost sharing."
-    },
-    {
-      "type": "paragraph",
-      "content": "Compare the same supplement letter across issuers using the actual under-65 premium, effective date and coverage history. Ask whether the product is conventional Medigap or Medicare SELECT; a SELECT hospital restriction can change the practical comparison. The Louisiana insurance department recommends comparing these terms separately from Advantage. Use parish-specific Advantage plan details and your prescriptions rather than a statewide carrier ranking."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Local treatment and referral checks",
+      "text": "Care in Baton Rouge and New Orleans",
       "id": "local-care"
     },
     {
       "type": "paragraph",
-      "content": "For someone referred from a rural parish to Baton Rouge, New Orleans or Shreveport, check the specialist, hospital and treatment facility separately. Include care in Mississippi, Arkansas or Texas where relevant. Under Advantage, confirm the exact plan's network and authorizations; for a SELECT supplement, check its hospital restrictions as well."
+      "content": "If the initial consultation is in Baton Rouge and the procedure is in New Orleans, verify Medicare participation at both locations. For SELECT, check the procedure hospital against the supplement network. For Medicare Advantage, use the plan available in your home parish and ask about approval for the referral and follow-up visits."
+    },
+    {
+      "type": "paragraph",
+      "content": "Compare the Advantage medical limit with the annual cost of Original Medicare plus the supplement you can obtain. Include travel for each follow-up. Medigap cannot reimburse an Advantage plan’s cost sharing."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "ESRD, treatment access and existing insurance",
+      "text": "When dialysis and work benefits overlap",
       "id": "esrd"
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s [ESRD guide](https://www.medicare.gov/basics/end-stage-renal-disease) explains that dialysis coverage commonly starts in the fourth month, with exceptions such as qualifying home-dialysis training. Transplant timing follows different rules. Ask Social Security to confirm your exact entitlement date."
+      "content": "Medicare based on end-stage renal disease usually begins in the fourth month of regular dialysis. Qualifying home training can allow an earlier date. Ask Social Security to check transplant admission and surgery dates if applicable."
     },
     {
       "type": "paragraph",
-      "content": "An employer plan may remain primary during an ESRD coordination period. For disability-based Medicare, employer size and the type of coverage can also affect payment order. Use [Medicare’s who-pays-first guidance](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first) and your benefits administrator before dropping coverage. Review dialysis facilities, transplant centers, specialists and medication administration separately from the monthly premium."
+      "content": "A group health plan may pay first during the 30-month ESRD coordination period. If your employer cuts benefits before that period ends, ask the treatment center to update payment order and have LaSHIP check whether the reduction starts a 63-day application period."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prepare before changing your coverage",
+      "text": "Already have Medigap? Use the birthday provision",
       "id": "apply"
     },
     {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Confirm your Medicare eligibility reason and Part A/B effective dates. Save Social Security notices.",
-        "Ask Louisiana Senior Health Information Program (LaSHIP) and the insurer whether a protected Medigap application right applies, which letter is offered, and whether there is a deadline or waiting period. Keep retroactive award notices and proof of prior coverage.",
-        "Compare your doctors, treatment facilities and prescriptions under each coverage route. Get written plan documents and an effective date.",
-        "Keep current coverage until replacement approval and coordination are confirmed. Review again when you reach 65."
-      ],
-      "ordered": true
+        "Confirm that you hold a supplement on your birthday. Louisiana’s [birthday rule](/blog/louisiana-birthday-rule/) runs for 63 calendar days beginning that day.",
+        "Ask your current issuer which policies it and its authorized affiliates sell. This right does not extend to every unrelated insurer in Louisiana.",
+        "Compare standardized benefits. Equal or lesser benefits carry the state’s protection against health-based denial and discriminatory pricing. Request written terms for any upgrade before canceling an existing policy."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prescription costs and financial help",
+      "text": "What happens to workplace prescription coverage?",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "Medigap does not provide modern Part D prescription coverage. With Original Medicare, compare a separate drug plan; most Medicare Advantage plans include drug coverage. Ask Louisiana Senior Health Information Program (LaSHIP) about Medicaid, [MSPs](/faqs/medicare-savings-programs/) and [Extra Help applications](https://www.ssa.gov/medicare/part-d-extra-help) if premiums or prescriptions are difficult to afford."
+      "content": "Before leaving the job plan, ask when pharmacy benefits end and whether your family’s insurance will change. Keep the notice showing whether your drug coverage was creditable. Check [Louisiana Part D options](/medicare-part-d/louisiana/) and coordinate a drug plan with your return to Original Medicare if needed."
     },
     {
       "type": "paragraph",
-      "content": "For state application routes, see [help paying Medicare costs in Louisiana](/medicare-by-state/louisiana/help-paying-medicare-costs/). Assistance eligibility is separate from Medigap acceptance."
+      "content": "For financial assistance, use the [Louisiana cost guide](/medicare-by-state/louisiana/help-paying-medicare-costs/) and ask about [Medicare Savings Programs](/faqs/medicare-savings-programs/) and Extra Help. Bring your expected monthly premiums to the appointment."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What changes at age 65?",
+      "text": "At 65, compare beyond the current company",
       "id": "turning-65"
     },
     {
       "type": "paragraph",
-      "content": "If you have Part B, reaching 65 starts a new federal Medigap open enrollment opportunity. [Medicare’s Medigap buying guidance](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy) describes this six-month period. Recheck available letters and prices rather than assuming an under-65 policy remains your best fit. Changing Medigap and changing Medicare Advantage or Part D involve separate rules."
+      "content": "If you have Part B, a new six-month federal Medigap opportunity begins the month you reach 65. Use it to request other eligible letters from competing companies. The same-issuer or affiliate condition belongs to the state birthday provision."
     },
     {
       "type": "heading",
@@ -243,25 +219,13 @@
     },
     {
       "type": "paragraph",
-      "content": "For prescription comparisons, see our [Louisiana Part D guide](/medicare-part-d/louisiana/). Use the coverage year and plan IDs shown there, then verify current details and apply your own assistance status."
-    },
-    {
-      "type": "paragraph",
-      "content": "For later policy replacement, see the [Louisiana birthday rule guide](/blog/louisiana-birthday-rule/). Confirm its conditions before canceling existing coverage."
-    },
-    {
-      "type": "paragraph",
-      "content": "Already have coverage and considering a replacement? Read [Changing Medicare Coverage in Louisiana](/medicare-by-state/louisiana/changing-medicare-coverage/) for state Medigap protections, federal election windows and steps to coordinate the transition."
+      "content": "Explore the [Louisiana Medicare hub](/medicare-by-state/louisiana/) or review [how to change coverage](/medicare-by-state/louisiana/changing-medicare-coverage/) before ending a policy."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review notes",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 9, 2026. Older agency guides are identified by edition; their historical premiums are not presented as current quotes. Verify the coverage year, current premium, application protection and personal eligibility before enrolling."
     },
     {
       "type": "list",
@@ -275,23 +239,23 @@
         "[Coordination of benefits](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first)",
         "[Medigap at 65](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)",
         "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
-        "[Louisiana Senior Health Information Program (LaSHIP)](https://www.ldi.la.gov/SHIIP/)"
-      ],
-      "ordered": false
+        "[Louisiana Senior Health Information Program (LaSHIP)](https://www.shiphelp.org/ships/louisiana/)",
+        "[Original Medicare and Medicare Advantage compared](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Does Louisiana’s initial Medigap protection always remove a preexisting-condition exclusion?",
-      "a": "No. Acceptance and benefit exclusions are separate. Prior continuous creditable coverage can remove or reduce an exclusion for a timely qualifying applicant. Ask the issuer to review your coverage records and explain any remaining exclusion."
+      "q": "Can losing only part of my employer benefits matter?",
+      "a": "Yes. The Louisiana employer provision includes a plan ceasing some benefits. Ask LaSHIP to confirm your prior coverage and whether the change qualifies."
     },
     {
-      "q": "Is Medigap Plan A the same as Medicare Part A?",
-      "a": "No. Part A is Medicare hospital insurance. Medigap Plan A is a private supplemental policy with standardized benefits."
+      "q": "Are both of Louisiana’s 63-day rights tied to birthdays?",
+      "a": "Only the existing-policy exchange starts on your birthday. A qualifying employer plan change has its own timeline."
     },
     {
-      "q": "Will I have another Medigap opportunity at 65?",
-      "a": "Yes. Having Part B when you turn 65 gives you a new age-65 Medigap open enrollment opportunity. Review your policy options and prices during that window."
+      "q": "Can I move to a richer policy without health questions on my birthday?",
+      "a": "The law specifically protects equal or lesser standardized benefits. Get a separate decision for increased benefits."
     }
   ],
   "sources": [
@@ -333,7 +297,12 @@
     ],
     [
       "Louisiana Senior Health Information Program (LaSHIP)",
-      "https://www.ldi.la.gov/SHIIP/"
+      "https://www.shiphelp.org/ships/louisiana/"
+    ],
+    [
+      "Original Medicare and Medicare Advantage compared",
+      "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
     ]
-  ]
+  ],
+  "modified": "2026-12-21"
 }

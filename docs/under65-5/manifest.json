@@ -1,0 +1,27 @@
+[
+  {
+    "key": "south-dakota-under-65",
+    "slug": "south-dakota",
+    "path": "/medicare-by-state/south-dakota/medicare-under-65/"
+  },
+  {
+    "key": "oklahoma-under-65",
+    "slug": "oklahoma",
+    "path": "/medicare-by-state/oklahoma/medicare-under-65/"
+  },
+  {
+    "key": "michigan-under-65",
+    "slug": "michigan",
+    "path": "/medicare-by-state/michigan/medicare-under-65/"
+  },
+  {
+    "key": "louisiana-under-65",
+    "slug": "louisiana",
+    "path": "/medicare-by-state/louisiana/medicare-under-65/"
+  },
+  {
+    "key": "wisconsin-under-65",
+    "slug": "wisconsin",
+    "path": "/medicare-by-state/wisconsin/medicare-under-65/"
+  }
+]

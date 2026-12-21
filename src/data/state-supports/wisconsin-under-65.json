@@ -4,28 +4,32 @@
   "name": "Wisconsin",
   "title": "Medicare Under 65 in Wisconsin: Eligibility and Coverage",
   "seoTitle": "Medicare Under 65 in Wisconsin: Eligibility and Coverage",
-  "description": "Compare Medicare before 65 in Wisconsin, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
-  "checked": "December 9, 2026",
+  "description": "Compare Wisconsin Basic Medigap benefits, optional riders and SELECT networks before 65. Check your Part B window and when prior coverage removes a wait.",
+  "checked": "December 21, 2026",
   "date": "2026-12-09",
   "ship": "Wisconsin Medigap Helpline",
   "phone": "1-800-242-1060",
   "shipUrl": "https://boaltc.wi.gov/Pages/Medigap/MedicareSupplements.aspx",
   "path": "/medicare-by-state/wisconsin/medicare-under-65/",
   "keyTakeaways": [
-    "Federal eligibility rules determine when Medicare starts; state supplement rights are a separate question.",
-    "Wisconsin provides a six-month Part B-linked application opportunity regardless of age; compare Basic coverage, riders and SELECT restrictions.",
-    "Compare doctors, prescriptions and total costs, then review your options again at 65."
+    "Wisconsin uses a Basic supplement with optional benefits, so compare the itemized quote.",
+    "Your six-month purchase period starts with Part B regardless of age or disability.",
+    "A home health rider’s 365-visit limit includes visits Medicare pays for."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Medicare before 65 works in Wisconsin",
+      "text": "What does a Wisconsin Basic quote actually include?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Wisconsin residents starting Medicare before 65 should compare the state’s Basic Medigap coverage and optional riders during the protected Part B application period. A national Plan G or Plan N advertisement is not a substitute for a Wisconsin outline of coverage."
+      "content": "If one company quotes you $35 less a month than another, ask both for the page that lists optional benefits. In Wisconsin a supplement labeled Basic may have different additions called riders. A $420 annual price difference could reflect missing coverage for a hospital deductible."
+    },
+    {
+      "type": "paragraph",
+      "content": "Start with the Part B date on your Medicare card. You can compare Wisconsin supplements before turning 65 even if you are undergoing treatment. Use the federal starting points below to check when your benefits begin."
     },
     {
       "type": "table",
@@ -50,39 +54,52 @@
     },
     {
       "type": "paragraph",
-      "content": "Review [Medicare’s eligibility pathways](https://www.medicare.gov/basics/get-started-with-medicare/other-paths). For free local counseling, contact [Wisconsin Medigap Helpline](https://boaltc.wi.gov/Pages/Medigap/MedicareSupplements.aspx) at **1-800-242-1060**. The optional coverage-comparison form below does not apply for Social Security benefits or determine Medicare eligibility."
+      "content": "For free counseling, call [Wisconsin Medigap Helpline](https://boaltc.wi.gov/Pages/Medigap/MedicareSupplements.aspx) at **1-800-242-1060**. The comparison form below cannot enroll you in Medicare or establish eligibility."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Wisconsin combines under-65 access with Basic benefits and riders",
+      "text": "What the first six months protect in Wisconsin",
       "id": "wisconsin-medigap-rights"
     },
     {
       "type": "paragraph",
-      "content": "Wisconsin’s Board on Aging and Long Term Care says supplement and SELECT insurers must make policies available regardless of age or disability during the six-month window beginning with Part B. Health status cannot be used to deny or condition issue during that period. People enrolled before 65 because of disability or ESRD receive a second six-month opportunity at 65."
+      "content": "Wisconsin requires Medicare Supplement and Medicare SELECT insurers to offer coverage for six months starting when you enroll in Part B. During this period an insurer cannot turn you down or condition the sale on medical history. The state insurance guide also says a company cannot add a tobacco surcharge during this protected enrollment."
     },
     {
       "type": "paragraph",
-      "content": "Wisconsin uses a Basic policy and optional riders, along with other approved designs. The OCI guide explains rider choices such as additional Part A deductible coverage and Part B excess-charge coverage. A Part B deductible rider is not available to people newly eligible for Medicare on or after January 1, 2020."
+      "content": "Look at the first page of the policy for a preexisting-condition restriction. A permitted wait can last no longer than six months and concerns conditions treated in the six months before coverage took effect. An insurer must waive that wait if you apply during open enrollment after at least six continuous months of creditable coverage."
     },
     {
       "type": "paragraph",
-      "content": "Do not equate protected acceptance with a promise that every service or pre-existing condition is paid immediately. OCI’s guide discusses waiting periods and creditable prior coverage. Ask for written treatment of your prior coverage and each rider. Outside an open-enrollment or other protected period, health underwriting may apply."
-    },
-    {
-      "type": "paragraph",
-      "content": "State and issuer sources: [Wisconsin BOALTC supplement eligibility](https://boaltc.wi.gov/Pages/Medigap-Eligibility-.aspx); [Wisconsin OCI Medicare guide, April 2026](https://oci.wi.gov/Documents/Consumers/PI-002.pdf); [Wisconsin OCI supplement policy search](https://oci.wi.gov/Pages/Consumers/PI-010.aspx); [Medicare.gov Wisconsin benefit comparison](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits/wisconsin)."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: a 56-year-old receives two Basic-policy quotes with different premiums. One includes additional deductible coverage and one does not. Align the riders and any SELECT hospital restrictions before deciding which offer costs less for the same protection."
+      "content": "Wisconsin also requires the wait to be waived when one Medicare supplement replaces another. Confirm acceptance of the replacement before ending an existing policy. Waiving a wait and accepting a new application are separate decisions."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare coverage and carriers using the same facts",
+      "text": "Build a side-by-side Wisconsin benefit list",
       "id": "plan-comparisons"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "*Hospital care.** Ask each insurer for the Basic price, then prices with half and full Part A deductible coverage where offered. If the full option costs $20 more monthly than the half option, that is $240 annually to cover the remaining half of each applicable deductible. Use the benefit year you are shopping for."
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "*Care at home.** Wisconsin’s Basic benefits include 40 home health visits beyond those covered by Medicare. The optional expanded benefit can cover up to 365 visits per year including Medicare-paid visits. Those are different ways of counting. Ask the company how many visits remain under your proposed care schedule and which services satisfy its medical necessity rules."
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "*Doctor bills.** Check for a rider covering Part B excess charges if a clinician does not accept assignment. The Part B deductible rider is unavailable to someone first eligible for Medicare on or after January 1, 2020. A national letter-plan comparison can miss these choices. Use the [Wisconsin Medigap guide](/medicare-supplement-plans/wisconsin/) instead."
+      ]
     },
     {
       "type": "table",
@@ -110,109 +127,71 @@
       ]
     },
     {
-      "type": "table",
-      "headers": [
-        "Coverage route",
-        "What to compare",
-        "Question for the carrier"
-      ],
-      "rows": [
-        [
-          "Original Medicare + Medigap (if available and eligible) + Part D",
-          "Medigap access, premium and uncovered cost sharing; separate prescription coverage",
-          "Will you issue this exact policy and rider package under my eligibility category and start date?"
-        ],
-        [
-          "Medicare Advantage, often with Part D",
-          "County service area, specialist/hospital network, prior authorization, medical annual limit and drug coverage",
-          "Are my treating clinicians and facilities in this specific plan’s network?"
-        ],
-        [
-          "Original Medicare with other coverage",
-          "Employer, retiree, Medicaid or other benefits and coordination",
-          "Which payer is primary, and what changes if I enroll or leave?"
-        ]
-      ]
-    },
-    {
-      "type": "paragraph",
-      "content": "For a fair Medigap carrier comparison, request written quotes using the same policy design and rider package, age, ZIP code, eligibility reason, tobacco status and effective date. Ask about discounts, rate changes and whether a pre-existing-condition waiting period applies to your circumstances. Compare the actual insurer and policy, not just a familiar brand."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use our [Wisconsin Medigap guide](/medicare-supplement-plans/wisconsin/) and [Wisconsin Medicare hub](/medicare-by-state/wisconsin/) for the broader choice. A carrier’s presence in Wisconsin does not prove it offers your desired policy under your enrollment circumstances. This guide does not rank insurers or supply personalized quotes."
-    },
-    {
-      "type": "paragraph",
-      "content": "Compare Part D plans with the same prescriptions, doses, quantities and pharmacies. Check restrictions and annual costs after any assistance. For Advantage, include expected medical copays and the medical out-of-pocket limit. Record the coverage year and quote date. Medigap cannot pay an Advantage plan’s cost sharing."
-    },
-    {
-      "type": "paragraph",
-      "content": "OCI’s 2026 list includes Wisconsin Physicians Service, Humana and Omaha Insurance Company among traditional individual insurers, and UnitedHealthcare/AARP under group policies. It lists SELECT policies separately. Participation in this directory is voluntary and employer group policies are excluded, so it is not a complete ranking of all possible coverage. Request actual under-65 quotes for identical Basic benefits and riders and verify membership or network conditions."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Local treatment and referral checks",
+      "text": "A Green Bay hospital and a Madison referral",
       "id": "local-care"
     },
     {
       "type": "paragraph",
-      "content": "For a northern Wisconsin resident using regional specialists or a patient traveling to Madison, Milwaukee or a Minnesota treatment center, verify each office and facility. A SELECT supplement may require particular hospitals for full benefits. Advantage has separate plan networks and authorization rules. Confirm access before relying on a lower premium."
+      "content": "A SELECT premium may look attractive if your usual Green Bay hospital participates. Before you decide, ask the company to check the Madison referral hospital and explain the cost of a scheduled admission outside its network. Medicare SELECT supplements Original Medicare."
+    },
+    {
+      "type": "paragraph",
+      "content": "An Advantage plan has its own service area and provider rules. Verify your specialist, the facility and authorization for testing with the Advantage carrier independently. Compare its medical spending limit with the costs left to you under Basic plus your chosen riders."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "ESRD, treatment access and existing insurance",
+      "text": "Check the home dialysis supplier separately",
       "id": "esrd"
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s [ESRD guide](https://www.medicare.gov/basics/end-stage-renal-disease) explains that dialysis coverage commonly starts in the fourth month, with exceptions such as qualifying home-dialysis training. Transplant timing follows different rules. Ask Social Security to confirm your exact entitlement date."
+      "content": "The number of home health visits in a supplement does not establish coverage for dialysis equipment. Ask the renal program which supplier bills Medicare, where training occurs and how backup treatment works. If you have group insurance, verify who pays first."
     },
     {
       "type": "paragraph",
-      "content": "An employer plan may remain primary during an ESRD coordination period. For disability-based Medicare, employer size and the type of coverage can also affect payment order. Use [Medicare’s who-pays-first guidance](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first) and your benefits administrator before dropping coverage. Review dialysis facilities, transplant centers, specialists and medication administration separately from the monthly premium."
+      "content": "Regular dialysis usually brings Medicare eligibility in month four. Qualifying home training can allow coverage in month one. For transplant care, Social Security will need the admission and procedure dates. Confirm when Part B starts so you can time your Wisconsin application."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prepare before changing your coverage",
+      "text": "Take these documents to the Medigap Helpline",
       "id": "apply"
     },
     {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Confirm your Medicare eligibility reason and Part A/B effective dates. Save Social Security notices.",
-        "Ask Wisconsin Medigap Helpline and the insurer whether a protected Medigap application right applies, which policy design is offered, and whether there is a deadline or waiting period. Keep retroactive award notices and proof of prior coverage.",
-        "Compare your doctors, treatment facilities and prescriptions under each coverage route. Get written plan documents and an effective date.",
-        "Keep current coverage until replacement approval and coordination are confirmed. Review again when you reach 65."
-      ],
-      "ordered": true
+        "Bring your Medicare dates and proof of prior medical coverage. Ask whether any first-page waiting period should be removed.",
+        "Request a premium breakdown for the same riders from both insurers. Label conventional Basic, SELECT, high-deductible and cost-sharing offers separately.",
+        "Ask the counselor to price a likely year of care and a year with a hospital admission. Verify the start date and first payment before replacing insurance."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prescription costs and financial help",
+      "text": "Keep drug costs out of the rider total",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "Medigap does not provide modern Part D prescription coverage. With Original Medicare, compare a separate drug plan; most Medicare Advantage plans include drug coverage. Ask Wisconsin Medigap Helpline about Medicaid, [MSPs](/faqs/medicare-savings-programs/) and [Extra Help applications](https://www.ssa.gov/medicare/part-d-extra-help) if premiums or prescriptions are difficult to afford."
+      "content": "Wisconsin’s optional medical benefits do not replace prescription insurance. For Original Medicare, compare [Wisconsin Part D options](/medicare-part-d/wisconsin/) with your regular pharmacy and doses. For Advantage with drug benefits, check the plan’s pharmacy network and preferred alternatives."
     },
     {
       "type": "paragraph",
-      "content": "For state application routes, see [help paying Medicare costs in Wisconsin](/medicare-by-state/wisconsin/help-paying-medicare-costs/). Assistance eligibility is separate from Medigap acceptance."
+      "content": "The [Wisconsin assistance guide](/medicare-by-state/wisconsin/help-paying-medicare-costs/) can help you find application contacts. Ask about Extra Help for prescriptions and [Medicare Savings Programs](/faqs/medicare-savings-programs/) for Part B premiums."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What changes at age 65?",
+      "text": "A second look at your riders at 65",
       "id": "turning-65"
     },
     {
       "type": "paragraph",
-      "content": "If you have Part B, reaching 65 starts a new federal Medigap open enrollment opportunity. [Medicare’s Medigap buying guidance](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy) describes this six-month period. Recheck available policy designs and prices rather than assuming an under-65 policy remains your best fit. Changing Medigap and changing Medicare Advantage or Part D involve separate rules."
+      "content": "Wisconsin gives people who had Medicare through disability or end-stage renal disease another six months of supplement open enrollment when they reach 65 with Part B. Compare the benefits you used with what you paid for. Request updated quotes if a referral hospital or home care need has changed."
     },
     {
       "type": "heading",
@@ -243,11 +222,7 @@
     },
     {
       "type": "paragraph",
-      "content": "For prescription comparisons, see our [Wisconsin Part D guide](/medicare-part-d/wisconsin/). Use the coverage year and plan IDs shown there, then verify current details and apply your own assistance status."
-    },
-    {
-      "type": "paragraph",
-      "content": "Already have coverage and considering a replacement? Read [Changing Medicare Coverage in Wisconsin](/medicare-by-state/wisconsin/changing-medicare-coverage/) for state Medigap protections, federal election windows and steps to coordinate the transition."
+      "content": "Explore the [Wisconsin Medicare hub](/medicare-by-state/wisconsin/) or review [how to change coverage](/medicare-by-state/wisconsin/changing-medicare-coverage/) before ending a policy."
     },
     {
       "type": "heading",
@@ -256,39 +231,35 @@
       "id": "sources"
     },
     {
-      "type": "paragraph",
-      "content": "Sources checked December 9, 2026. Older agency guides are identified by edition; their historical premiums are not presented as current quotes. Verify the coverage year, current premium, application protection and personal eligibility before enrolling."
-    },
-    {
       "type": "list",
       "items": [
         "[Medicare disability and ALS timing](https://www.medicare.gov/basics/get-started-with-medicare/before-65)",
         "[Wisconsin BOALTC supplement eligibility](https://boaltc.wi.gov/Pages/Medigap-Eligibility-.aspx)",
         "[Wisconsin OCI Medicare guide, April 2026](https://oci.wi.gov/Documents/Consumers/PI-002.pdf)",
-        "[Wisconsin OCI supplement policy search](https://oci.wi.gov/Pages/Consumers/PI-010.aspx)",
+        "[Wisconsin OCI supplement policy search](https://public.oci.wi.gov/medsupp/public/)",
         "[Medicare.gov Wisconsin benefit comparison](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits/wisconsin)",
         "[Federal eligibility](https://www.medicare.gov/basics/get-started-with-medicare/other-paths)",
         "[ESRD timing](https://www.medicare.gov/basics/end-stage-renal-disease)",
         "[Coordination of benefits](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first)",
         "[Medigap at 65](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)",
         "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
-        "[Wisconsin Medigap Helpline](https://boaltc.wi.gov/Pages/Medigap/MedicareSupplements.aspx)"
-      ],
-      "ordered": false
+        "[Wisconsin Medigap Helpline](https://boaltc.wi.gov/Pages/Medigap/MedicareSupplements.aspx)",
+        "[Original Medicare and Medicare Advantage compared](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Can I compare Wisconsin supplements using only national Plan G prices?",
-      "a": "No. Wisconsin has its own Basic benefits and rider structure, and SELECT policies can have network conditions. Compare Wisconsin outlines and matching rider packages using your actual eligibility and start date."
+      "q": "Why are two Basic premiums so different?",
+      "a": "Start by matching riders, hospital network terms and deductible choices. Then compare the insurers’ prices for that same package."
     },
     {
-      "q": "Is a Medicare supplement the same as Medicare Advantage?",
-      "a": "No. A supplement helps pay covered costs left by Original Medicare. Medicare Advantage is a separate way to receive Medicare benefits and has its own costs and access rules. A supplement cannot pay an Advantage plan’s cost sharing."
+      "q": "Does the expanded home health rider add 365 visits after Medicare pays?",
+      "a": "No. The expanded annual count includes visits paid by Medicare. Ask how the insurer counts your current schedule."
     },
     {
-      "q": "Will I have another Medigap opportunity at 65?",
-      "a": "Yes. Having Part B when you turn 65 gives you a new age-65 Medigap open enrollment opportunity. Review your policy options and prices during that window."
+      "q": "Can I buy a Part B deductible rider when I turn 65 if I started Medicare in 2024?",
+      "a": "No. The cutoff follows your first Medicare eligibility date, which remains in 2024."
     }
   ],
   "sources": [
@@ -306,7 +277,7 @@
     ],
     [
       "Wisconsin OCI supplement policy search",
-      "https://oci.wi.gov/Pages/Consumers/PI-010.aspx"
+      "https://public.oci.wi.gov/medsupp/public/"
     ],
     [
       "Medicare.gov Wisconsin benefit comparison",
@@ -335,6 +306,11 @@
     [
       "Wisconsin Medigap Helpline",
       "https://boaltc.wi.gov/Pages/Medigap/MedicareSupplements.aspx"
+    ],
+    [
+      "Original Medicare and Medicare Advantage compared",
+      "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
     ]
-  ]
+  ],
+  "modified": "2026-12-21"
 }

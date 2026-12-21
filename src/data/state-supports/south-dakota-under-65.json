@@ -4,28 +4,32 @@
   "name": "South Dakota",
   "title": "Medicare Under 65 in South Dakota: Eligibility and Coverage",
   "seoTitle": "Medicare Under 65 in South Dakota: Eligibility and Coverage",
-  "description": "Compare Medicare before 65 in South Dakota, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
-  "checked": "December 4, 2026",
+  "description": "Check South Dakota’s six-month Medigap window for disability, learn how the age-75 rate limit works and compare options for care far from home.",
+  "checked": "December 21, 2026",
   "date": "2026-12-07",
   "ship": "South Dakota SHIINE",
   "phone": "1-888-854-5321",
   "shipUrl": "https://www.shiphelp.org/ships/south-dakota/",
   "path": "/medicare-by-state/south-dakota/medicare-under-65/",
   "keyTakeaways": [
-    "Federal eligibility rules determine when Medicare starts; state supplement rights are a separate question.",
-    "South Dakota describes six months of Medigap open enrollment beginning with Part B for disability beneficiaries under 65.",
-    "Compare doctors, prescriptions and total costs, then review your options again at 65."
+    "If you qualify through disability, mark six months from your Part B enrollment date.",
+    "For disability class pricing, South Dakota uses the carrier’s age-75 rate as a ceiling.",
+    "Check the referral hospital and local follow-up clinic separately before choosing coverage."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Medicare before 65 works in South Dakota",
+      "text": "Why ask about the price at 75 when you are 55?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "South Dakota residents qualifying for Medicare through disability before 65 have a Medigap application opportunity tied to Part B enrollment. That initial window should be reviewed separately from fall Medicare plan changes. Start early enough to compare the policy and carrier while checking practical access to regional care."
+      "content": "Suppose you are starting Medicare in South Dakota through disability. One insurer quotes a monthly supplement premium higher than the rate a neighbor received at 65. The difference alone cannot tell you whether your quote follows state rules. Ask the company for its rate for a 75-year-old who qualified through age."
+    },
+    {
+      "type": "paragraph",
+      "content": "Before comparing the figures, check when your Medicare Part B began. That date determines how long you have to buy a supplement with the state’s initial protection."
     },
     {
       "type": "table",
@@ -50,35 +54,43 @@
     },
     {
       "type": "paragraph",
-      "content": "Review [Medicare’s eligibility pathways](https://www.medicare.gov/basics/get-started-with-medicare/other-paths). For free local counseling, contact [South Dakota SHIINE](https://www.shiphelp.org/ships/south-dakota/) at **1-888-854-5321**. The optional coverage-comparison form below does not apply for Social Security benefits or determine Medicare eligibility."
+      "content": "For free counseling, call [South Dakota SHIINE](https://www.shiphelp.org/ships/south-dakota/) at **1-888-854-5321**. The comparison form below cannot enroll you in Medicare or establish eligibility."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "South Dakota protects a six-month disability enrollment window",
+      "text": "Which policies can you buy during your first six months?",
       "id": "south-dakota-medigap-rights"
     },
     {
       "type": "paragraph",
-      "content": "South Dakota’s Division of Insurance says people under 65 who qualify for Medicare by disability have a six-month supplement open enrollment period beginning on the date of Part B enrollment. During open enrollment, coverage can be obtained regardless of health condition. Ask SHIINE and the insurer to confirm your exact deadline, offered policy and premium."
+      "content": "South Dakota Administrative Rule 20:06:13:84 gives people qualifying through age or disability on or after July 1, 1999, access to any eligible Medicare supplement policy within six months of Part B enrollment. The Division of Insurance confirms that health conditions do not prevent purchase during this period."
     },
     {
       "type": "paragraph",
-      "content": "The regulator also describes an age-65 enrollment opportunity. Initial under-65 enrollment is not an annual right to replace a policy. If applying later, ask whether a separate guaranteed-issue event applies before assuming acceptance. For ESRD-based or retroactive Medicare awards, request a review of the actual entitlement documents rather than assuming every disability instruction resolves that situation."
+      "content": "For example, with Part B beginning May 1, treat May through October as your shopping period. If you receive a backdated award, ask SHIINE to review the dates immediately. Avoid counting from your first premium bill or waiting for the fall Medicare election period."
     },
     {
       "type": "paragraph",
-      "content": "State and issuer sources: [South Dakota supplement enrollment guidance](https://dlr.sd.gov/insurance/medicare_supplement_policies.aspx); [South Dakota licensed and actively marketing supplement companies](https://dlr.sd.gov/insurance/company_listings/medicare_supplement.aspx)."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: a 56-year-old starting Part B waits for October’s Medicare enrollment advertising before investigating supplements. If the Part B-linked six-month period ends earlier, that wait could miss the initial protection. Use the Medicare start date to plan the application, then check separate Advantage or Part D election rules."
+      "content": "Federal restrictions still apply. Someone first eligible for Medicare in 2026 cannot buy Plans C or F. Ask which other letters the company currently sells and whether any wait applies to benefits for an existing condition."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare coverage and carriers using the same facts",
+      "text": "Compare prices from South Dakota insurers",
       "id": "plan-comparisons"
+    },
+    {
+      "type": "paragraph",
+      "content": "The state’s active marketing list includes Mutual of Omaha Insurance Company, Sanford Health Plan and Wellmark of South Dakota. Ask at least two for the same plan letter, ZIP code and effective date. Check which discounts depend on another household member keeping a policy."
+    },
+    {
+      "type": "paragraph",
+      "content": "An insurer using separate rates for a disability group must justify those rates actuarially and cannot exceed its corresponding age-75 rate. If the matching age-75 rate is $235, a $250 disability quote warrants a written explanation. These numbers illustrate the test. Each company has its own rates."
+    },
+    {
+      "type": "paragraph",
+      "content": "Use the [South Dakota Medigap comparison](/medicare-supplement-plans/south-dakota/) to weigh G against N. Both leave the Part B deductible to you. With N, allow for possible office and emergency visit copays and Part B excess charges. Ask your doctors whether they accept assignment before valuing Plan G’s excess-charge protection."
     },
     {
       "type": "table",
@@ -89,97 +101,88 @@
       ],
       "rows": [
         [
-          "Original Medicare + Medigap + Part D",
-          "Medigap access, premium and uncovered cost sharing; separate prescription coverage",
-          "Will you issue this exact letter under my eligibility category and start date?"
+          "Disability supplement",
+          "Age-75 rate benchmark",
+          "Which rate applies to my policy?"
         ],
         [
-          "Medicare Advantage, often with Part D",
-          "County service area, specialist/hospital network, prior authorization, medical annual limit and drug coverage",
-          "Are my treating clinicians and facilities in this specific plan’s network?"
+          "Advantage",
+          "Pierre and Sioux Falls care",
+          "Will you authorize follow-up tests locally?"
         ],
         [
-          "Original Medicare with other coverage",
-          "Employer, retiree, Medicaid or other benefits and coordination",
-          "Which payer is primary, and what changes if I enroll or leave?"
+          "Employer coverage",
+          "Timing of claims",
+          "Who pays first if treatment moves?"
         ]
       ]
     },
     {
-      "type": "paragraph",
-      "content": "For a fair Medigap carrier comparison, request written quotes using the same plan letter, age, ZIP code, eligibility reason, tobacco status and effective date. Ask about discounts, rate changes and whether a pre-existing-condition waiting period applies to your circumstances. Compare the actual insurer and policy, not just a familiar brand."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use our [South Dakota Medigap guide](/medicare-supplement-plans/south-dakota/) and [South Dakota Medicare hub](/medicare-by-state/south-dakota/) for the broader choice. A carrier’s presence in South Dakota does not prove it offers your desired policy under your enrollment circumstances. This guide does not rank insurers or supply personalized quotes."
-    },
-    {
-      "type": "paragraph",
-      "content": "Compare Part D plans with the same prescriptions, doses, quantities and pharmacies. Check restrictions and annual costs after any assistance. For Advantage, include expected medical copays and the medical out-of-pocket limit. Record the coverage year and quote date. Medigap cannot pay an Advantage plan’s cost sharing."
-    },
-    {
-      "type": "paragraph",
-      "content": "The Division’s company directory, labeled May 2025, includes Cigna National Health Insurance Company and UnitedHealthcare Insurance Company among actively marketing individual supplement insurers. Use it as a dated starting list, not a guarantee of a current under-65 offer. Confirm each issuer’s available letter, acceptance conditions, premium and discount terms for the requested effective date."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Local treatment and referral checks",
+      "text": "A referral from Pierre to Sioux Falls",
       "id": "local-care"
     },
     {
       "type": "paragraph",
-      "content": "For a rural resident referred to Sioux Falls or Rapid City, compare the local clinic and the regional specialist as separate locations. If treatment extends into another state, verify those appointments too. Compare recurring therapy, equipment and prescriptions alongside the hospital network and premium."
+      "content": "Start with the name of the Sioux Falls hospital, then list the specialist, imaging center and rehabilitation office back in Pierre. With Original Medicare, check Medicare participation at each location. With Medicare Advantage, use the specific plan sold in your home county to check the network and any required approvals."
+    },
+    {
+      "type": "paragraph",
+      "content": "Ask whether follow-up imaging can be done near home. An additional round trip can cost more than several months of premium savings. Include the drive, an overnight stay and time away from work in your own estimate."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "ESRD, treatment access and existing insurance",
+      "text": "Dialysis away from a regular treatment center",
       "id": "esrd"
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s [ESRD guide](https://www.medicare.gov/basics/end-stage-renal-disease) explains that dialysis coverage commonly starts in the fourth month, with exceptions such as qualifying home-dialysis training. Transplant timing follows different rules. Ask Social Security to confirm your exact entitlement date."
+      "content": "If you qualify solely because of end-stage renal disease (ESRD), have SHIINE confirm which state enrollment provision applies to your award. South Dakota’s cited rule names age and disability. Bring the actual eligibility record when requesting a carrier decision."
     },
     {
       "type": "paragraph",
-      "content": "An employer plan may remain primary during an ESRD coordination period. For disability-based Medicare, employer size and the type of coverage can also affect payment order. Use [Medicare’s who-pays-first guidance](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first) and your benefits administrator before dropping coverage. Review dialysis facilities, transplant centers, specialists and medication administration separately from the monthly premium."
+      "content": "Regular dialysis generally leads to Medicare in month four. Qualifying home training can bring coverage forward. Transplant timing follows admission and surgery dates. Ask Social Security for the exact start and have your dialysis team verify any continuing employer benefits."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prepare before your enrollment window closes",
+      "text": "What to keep with the application",
       "id": "apply"
     },
     {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Confirm your Medicare eligibility reason and Part A/B effective dates. Save Social Security notices.",
-        "Ask South Dakota SHIINE and the insurer which South Dakota Medigap protection applies, which letter is offered and the application deadline. Keep retroactive award notices and proof of prior coverage.",
-        "Compare your doctors, treatment facilities and prescriptions under each coverage route. Get written plan documents and an effective date.",
-        "Keep current coverage until replacement approval and coordination are confirmed. Review again when you reach 65."
-      ],
-      "ordered": true
+        "Record the Part B date and have the insurer confirm the last day it will accept a protected application.",
+        "Request the disability rate and age-75 comparison in writing for the same policy. Ask for each company’s final price after fees.",
+        "Keep the submission receipt and confirm when payments for ongoing care begin before ending other insurance."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prescription costs and financial help",
+      "text": "Where will you fill prescriptions?",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "Medigap does not provide modern Part D prescription coverage. With Original Medicare, compare a separate drug plan; most Medicare Advantage plans include drug coverage. Ask South Dakota SHIINE about Medicaid, [MSPs](/faqs/medicare-savings-programs/) and [Extra Help applications](https://www.ssa.gov/medicare/part-d-extra-help) if premiums or prescriptions are difficult to afford."
+      "content": "Compare [South Dakota Part D plans](/medicare-part-d/south-dakota/) using the pharmacy you visit at home. Check refill arrangements for extended stays near a treatment center. If choosing an Advantage plan with drug benefits, verify the same medicines and quantities there."
+    },
+    {
+      "type": "paragraph",
+      "content": "For help with premiums, check [Medicare Savings Programs](/faqs/medicare-savings-programs/) and the [South Dakota assistance guide](/medicare-by-state/south-dakota/help-paying-medicare-costs/). Ask SHIINE to screen for prescription Extra Help at the same time."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What changes at age 65?",
+      "text": "A second comparison at age 65",
       "id": "turning-65"
     },
     {
       "type": "paragraph",
-      "content": "If you have Part B, reaching 65 starts a new federal Medigap open enrollment opportunity. [Medicare’s Medigap buying guidance](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy) describes this six-month period. Recheck available letters and prices rather than assuming an under-65 policy remains your best fit. Changing Medigap and changing Medicare Advantage or Part D involve separate rules."
+      "content": "Having Part B when you turn 65 gives you another six-month Medigap buying opportunity. Request a renewal figure and competing age-65 prices. The age-75 benchmark you used to check disability pricing does not tell you what you will pay at 65."
     },
     {
       "type": "heading",
@@ -210,21 +213,13 @@
     },
     {
       "type": "paragraph",
-      "content": "For a separate comparison of prescription coverage, see our [South Dakota Part D guide](/medicare-part-d/south-dakota/), including 2027 plan IDs, premiums and pharmacy checks. Review prescription coverage separately from medical eligibility and state Medigap protections."
-    },
-    {
-      "type": "paragraph",
-      "content": "Already have coverage and considering a replacement? Read [Changing Medicare Coverage in South Dakota](/medicare-by-state/south-dakota/changing-medicare-coverage/) for state Medigap protections, federal election windows and steps to coordinate the transition."
+      "content": "Explore the [South Dakota Medicare hub](/medicare-by-state/south-dakota/) or review [how to change coverage](/medicare-by-state/south-dakota/changing-medicare-coverage/) before ending a policy."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review notes",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 4, 2026. Older agency guides are identified by edition; their historical premiums are not presented as current quotes. Verify the coverage year, current premium, application protection and personal eligibility before enrolling."
     },
     {
       "type": "list",
@@ -237,23 +232,24 @@
         "[Coordination of benefits](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first)",
         "[Medigap at 65](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)",
         "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
-        "[South Dakota SHIINE](https://www.shiphelp.org/ships/south-dakota/)"
-      ],
-      "ordered": false
+        "[South Dakota SHIINE](https://www.shiphelp.org/ships/south-dakota/)",
+        "[South Dakota Administrative Rule 20:06:13:84](https://sdlegislature.gov/Rules/Administrative/20%3A06%3A13%3A84)",
+        "[Original Medicare and Medicare Advantage compared](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Should I wait for fall enrollment to buy South Dakota Medigap before 65?",
-      "a": "Do not assume you should wait. The disability enrollment window is tied to Part B, while fall Medicare elections follow separate rules. Ask SHIINE to check your dates."
+      "q": "Can a South Dakota disability premium be higher than the age-65 price?",
+      "a": "Yes. The disability class rule compares the rate with the carrier’s price for a person who qualified by age and is 75."
     },
     {
-      "q": "Is Medigap Plan A the same as Medicare Part A?",
-      "a": "No. Part A is Medicare hospital insurance. Medigap Plan A is a private supplemental policy with standardized benefits."
+      "q": "Does the state company list tell me my rate?",
+      "a": "It identifies insurers that market supplements. You need a current quote for your own policy and location."
     },
     {
-      "q": "Will I have another Medigap opportunity at 65?",
-      "a": "Yes. Having Part B when you turn 65 gives you a new age-65 Medigap open enrollment opportunity. Review your policy options and prices during that window."
+      "q": "Does a new six-month window start every fall?",
+      "a": "No. The initial disability opportunity follows Part B enrollment. Ask about separate purchase rights if your coverage changes later."
     }
   ],
   "sources": [
@@ -292,6 +288,15 @@
     [
       "South Dakota SHIINE",
       "https://www.shiphelp.org/ships/south-dakota/"
+    ],
+    [
+      "South Dakota Administrative Rule 20:06:13:84",
+      "https://sdlegislature.gov/Rules/Administrative/20%3A06%3A13%3A84"
+    ],
+    [
+      "Original Medicare and Medicare Advantage compared",
+      "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
     ]
-  ]
+  ],
+  "modified": "2026-12-21"
 }
