@@ -1,0 +1,3766 @@
+{
+  "limitExclusive": 40,
+  "pass": true,
+  "rows": [
+    {
+      "from": "montana-under-65",
+      "to": "alabama-under-65",
+      "matched": 1,
+      "total": 808,
+      "percent": 0.12376237623762376,
+      "pass": true
+    },
+    {
+      "from": "alabama-under-65",
+      "to": "montana-under-65",
+      "matched": 1,
+      "total": 1005,
+      "percent": 0.09950248756218906,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "alaska-under-65",
+      "matched": 0,
+      "total": 808,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "alaska-under-65",
+      "to": "montana-under-65",
+      "matched": 0,
+      "total": 945,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "arkansas-under-65",
+      "matched": 0,
+      "total": 808,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "arkansas-under-65",
+      "to": "montana-under-65",
+      "matched": 0,
+      "total": 940,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "california-under-65",
+      "matched": 0,
+      "total": 808,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "california-under-65",
+      "to": "montana-under-65",
+      "matched": 0,
+      "total": 965,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "connecticut-under-65",
+      "matched": 0,
+      "total": 808,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "connecticut-under-65",
+      "to": "montana-under-65",
+      "matched": 0,
+      "total": 989,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "delaware-under-65",
+      "matched": 18,
+      "total": 808,
+      "percent": 2.227722772277228,
+      "pass": true
+    },
+    {
+      "from": "delaware-under-65",
+      "to": "montana-under-65",
+      "matched": 18,
+      "total": 815,
+      "percent": 2.208588957055215,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "florida-under-65",
+      "matched": 0,
+      "total": 808,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "florida-under-65",
+      "to": "montana-under-65",
+      "matched": 0,
+      "total": 964,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "hawaii-under-65",
+      "matched": 25,
+      "total": 808,
+      "percent": 3.094059405940594,
+      "pass": true
+    },
+    {
+      "from": "hawaii-under-65",
+      "to": "montana-under-65",
+      "matched": 24,
+      "total": 758,
+      "percent": 3.1662269129287597,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "idaho-under-65",
+      "matched": 18,
+      "total": 808,
+      "percent": 2.227722772277228,
+      "pass": true
+    },
+    {
+      "from": "idaho-under-65",
+      "to": "montana-under-65",
+      "matched": 18,
+      "total": 771,
+      "percent": 2.3346303501945527,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "indiana-under-65",
+      "matched": 1,
+      "total": 808,
+      "percent": 0.12376237623762376,
+      "pass": true
+    },
+    {
+      "from": "indiana-under-65",
+      "to": "montana-under-65",
+      "matched": 1,
+      "total": 956,
+      "percent": 0.10460251046025104,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "iowa-under-65",
+      "matched": 19,
+      "total": 808,
+      "percent": 2.3514851485148514,
+      "pass": true
+    },
+    {
+      "from": "iowa-under-65",
+      "to": "montana-under-65",
+      "matched": 19,
+      "total": 773,
+      "percent": 2.4579560155239326,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "kansas-under-65",
+      "matched": 1,
+      "total": 808,
+      "percent": 0.12376237623762376,
+      "pass": true
+    },
+    {
+      "from": "kansas-under-65",
+      "to": "montana-under-65",
+      "matched": 1,
+      "total": 1050,
+      "percent": 0.09523809523809523,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "kentucky-under-65",
+      "matched": 26,
+      "total": 808,
+      "percent": 3.217821782178218,
+      "pass": true
+    },
+    {
+      "from": "kentucky-under-65",
+      "to": "montana-under-65",
+      "matched": 25,
+      "total": 766,
+      "percent": 3.2637075718015667,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "louisiana-under-65",
+      "matched": 0,
+      "total": 808,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "louisiana-under-65",
+      "to": "montana-under-65",
+      "matched": 0,
+      "total": 991,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "maine-under-65",
+      "matched": 1,
+      "total": 808,
+      "percent": 0.12376237623762376,
+      "pass": true
+    },
+    {
+      "from": "maine-under-65",
+      "to": "montana-under-65",
+      "matched": 1,
+      "total": 974,
+      "percent": 0.1026694045174538,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "maryland-under-65",
+      "matched": 1,
+      "total": 808,
+      "percent": 0.12376237623762376,
+      "pass": true
+    },
+    {
+      "from": "maryland-under-65",
+      "to": "montana-under-65",
+      "matched": 1,
+      "total": 935,
+      "percent": 0.10695187165775401,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "massachusetts-under-65",
+      "matched": 0,
+      "total": 808,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-under-65",
+      "to": "montana-under-65",
+      "matched": 0,
+      "total": 1019,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "michigan-under-65",
+      "matched": 1,
+      "total": 808,
+      "percent": 0.12376237623762376,
+      "pass": true
+    },
+    {
+      "from": "michigan-under-65",
+      "to": "montana-under-65",
+      "matched": 1,
+      "total": 985,
+      "percent": 0.10152284263959391,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "minnesota-under-65",
+      "matched": 0,
+      "total": 808,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "minnesota-under-65",
+      "to": "montana-under-65",
+      "matched": 0,
+      "total": 1039,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "mississippi-under-65",
+      "matched": 1,
+      "total": 808,
+      "percent": 0.12376237623762376,
+      "pass": true
+    },
+    {
+      "from": "mississippi-under-65",
+      "to": "montana-under-65",
+      "matched": 1,
+      "total": 909,
+      "percent": 0.11001100110011001,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "missouri-under-65",
+      "matched": 1,
+      "total": 808,
+      "percent": 0.12376237623762376,
+      "pass": true
+    },
+    {
+      "from": "missouri-under-65",
+      "to": "montana-under-65",
+      "matched": 1,
+      "total": 965,
+      "percent": 0.10362694300518134,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "nebraska-under-65",
+      "matched": 0,
+      "total": 808,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "nebraska-under-65",
+      "to": "montana-under-65",
+      "matched": 0,
+      "total": 933,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "nevada-under-65",
+      "matched": 0,
+      "total": 808,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "nevada-under-65",
+      "to": "montana-under-65",
+      "matched": 0,
+      "total": 944,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "new-hampshire-under-65",
+      "matched": 0,
+      "total": 808,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "new-hampshire-under-65",
+      "to": "montana-under-65",
+      "matched": 0,
+      "total": 897,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "new-jersey-under-65",
+      "matched": 1,
+      "total": 808,
+      "percent": 0.12376237623762376,
+      "pass": true
+    },
+    {
+      "from": "new-jersey-under-65",
+      "to": "montana-under-65",
+      "matched": 1,
+      "total": 1010,
+      "percent": 0.09900990099009901,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "new-mexico-under-65",
+      "matched": 1,
+      "total": 808,
+      "percent": 0.12376237623762376,
+      "pass": true
+    },
+    {
+      "from": "new-mexico-under-65",
+      "to": "montana-under-65",
+      "matched": 1,
+      "total": 1105,
+      "percent": 0.09049773755656108,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "new-york-under-65",
+      "matched": 0,
+      "total": 808,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "new-york-under-65",
+      "to": "montana-under-65",
+      "matched": 0,
+      "total": 970,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "north-carolina-under-65",
+      "matched": 0,
+      "total": 808,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-under-65",
+      "to": "montana-under-65",
+      "matched": 0,
+      "total": 1014,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "north-dakota-under-65",
+      "matched": 26,
+      "total": 808,
+      "percent": 3.217821782178218,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-under-65",
+      "to": "montana-under-65",
+      "matched": 25,
+      "total": 813,
+      "percent": 3.075030750307503,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "ohio-under-65",
+      "matched": 0,
+      "total": 808,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "ohio-under-65",
+      "to": "montana-under-65",
+      "matched": 0,
+      "total": 971,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "oklahoma-under-65",
+      "matched": 0,
+      "total": 808,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "oklahoma-under-65",
+      "to": "montana-under-65",
+      "matched": 0,
+      "total": 916,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "oregon-under-65",
+      "matched": 0,
+      "total": 808,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "oregon-under-65",
+      "to": "montana-under-65",
+      "matched": 0,
+      "total": 1014,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "pennsylvania-under-65",
+      "matched": 0,
+      "total": 808,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-under-65",
+      "to": "montana-under-65",
+      "matched": 0,
+      "total": 963,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "rhode-island-under-65",
+      "matched": 27,
+      "total": 808,
+      "percent": 3.3415841584158414,
+      "pass": true
+    },
+    {
+      "from": "rhode-island-under-65",
+      "to": "montana-under-65",
+      "matched": 26,
+      "total": 850,
+      "percent": 3.0588235294117645,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "south-carolina-under-65",
+      "matched": 0,
+      "total": 808,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-under-65",
+      "to": "montana-under-65",
+      "matched": 0,
+      "total": 981,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "south-dakota-under-65",
+      "matched": 0,
+      "total": 808,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "south-dakota-under-65",
+      "to": "montana-under-65",
+      "matched": 0,
+      "total": 897,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "tennessee-under-65",
+      "matched": 1,
+      "total": 808,
+      "percent": 0.12376237623762376,
+      "pass": true
+    },
+    {
+      "from": "tennessee-under-65",
+      "to": "montana-under-65",
+      "matched": 1,
+      "total": 975,
+      "percent": 0.10256410256410256,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "texas-under-65",
+      "matched": 0,
+      "total": 808,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "texas-under-65",
+      "to": "montana-under-65",
+      "matched": 0,
+      "total": 670,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "utah-under-65",
+      "matched": 25,
+      "total": 808,
+      "percent": 3.094059405940594,
+      "pass": true
+    },
+    {
+      "from": "utah-under-65",
+      "to": "montana-under-65",
+      "matched": 24,
+      "total": 787,
+      "percent": 3.0495552731893265,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "vermont-under-65",
+      "matched": 1,
+      "total": 808,
+      "percent": 0.12376237623762376,
+      "pass": true
+    },
+    {
+      "from": "vermont-under-65",
+      "to": "montana-under-65",
+      "matched": 1,
+      "total": 1068,
+      "percent": 0.09363295880149813,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "virginia-under-65",
+      "matched": 0,
+      "total": 808,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "virginia-under-65",
+      "to": "montana-under-65",
+      "matched": 0,
+      "total": 1006,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "washington-under-65",
+      "matched": 19,
+      "total": 808,
+      "percent": 2.3514851485148514,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "montana-under-65",
+      "matched": 19,
+      "total": 792,
+      "percent": 2.398989898989899,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "west-virginia-under-65",
+      "matched": 29,
+      "total": 808,
+      "percent": 3.589108910891089,
+      "pass": true
+    },
+    {
+      "from": "west-virginia-under-65",
+      "to": "montana-under-65",
+      "matched": 28,
+      "total": 850,
+      "percent": 3.2941176470588234,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "wisconsin-under-65",
+      "matched": 0,
+      "total": 808,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-under-65",
+      "to": "montana-under-65",
+      "matched": 0,
+      "total": 1008,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "wyoming-under-65",
+      "matched": 18,
+      "total": 808,
+      "percent": 2.227722772277228,
+      "pass": true
+    },
+    {
+      "from": "wyoming-under-65",
+      "to": "montana-under-65",
+      "matched": 18,
+      "total": 818,
+      "percent": 2.2004889975550124,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "illinois-under-65",
+      "matched": 0,
+      "total": 808,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "illinois-under-65",
+      "to": "montana-under-65",
+      "matched": 0,
+      "total": 1454,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "alabama-under-65",
+      "matched": 1,
+      "total": 809,
+      "percent": 0.12360939431396786,
+      "pass": true
+    },
+    {
+      "from": "alabama-under-65",
+      "to": "georgia-under-65",
+      "matched": 1,
+      "total": 1005,
+      "percent": 0.09950248756218906,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "alaska-under-65",
+      "matched": 0,
+      "total": 809,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "alaska-under-65",
+      "to": "georgia-under-65",
+      "matched": 0,
+      "total": 945,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "arkansas-under-65",
+      "matched": 0,
+      "total": 809,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "arkansas-under-65",
+      "to": "georgia-under-65",
+      "matched": 0,
+      "total": 940,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "california-under-65",
+      "matched": 0,
+      "total": 809,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "california-under-65",
+      "to": "georgia-under-65",
+      "matched": 0,
+      "total": 965,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "connecticut-under-65",
+      "matched": 0,
+      "total": 809,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "connecticut-under-65",
+      "to": "georgia-under-65",
+      "matched": 0,
+      "total": 989,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "delaware-under-65",
+      "matched": 18,
+      "total": 809,
+      "percent": 2.2249690976514214,
+      "pass": true
+    },
+    {
+      "from": "delaware-under-65",
+      "to": "georgia-under-65",
+      "matched": 18,
+      "total": 815,
+      "percent": 2.208588957055215,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "florida-under-65",
+      "matched": 0,
+      "total": 809,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "florida-under-65",
+      "to": "georgia-under-65",
+      "matched": 0,
+      "total": 964,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "hawaii-under-65",
+      "matched": 25,
+      "total": 809,
+      "percent": 3.0902348578491967,
+      "pass": true
+    },
+    {
+      "from": "hawaii-under-65",
+      "to": "georgia-under-65",
+      "matched": 25,
+      "total": 758,
+      "percent": 3.2981530343007917,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "idaho-under-65",
+      "matched": 18,
+      "total": 809,
+      "percent": 2.2249690976514214,
+      "pass": true
+    },
+    {
+      "from": "idaho-under-65",
+      "to": "georgia-under-65",
+      "matched": 18,
+      "total": 771,
+      "percent": 2.3346303501945527,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "indiana-under-65",
+      "matched": 1,
+      "total": 809,
+      "percent": 0.12360939431396786,
+      "pass": true
+    },
+    {
+      "from": "indiana-under-65",
+      "to": "georgia-under-65",
+      "matched": 1,
+      "total": 956,
+      "percent": 0.10460251046025104,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "iowa-under-65",
+      "matched": 20,
+      "total": 809,
+      "percent": 2.4721878862793574,
+      "pass": true
+    },
+    {
+      "from": "iowa-under-65",
+      "to": "georgia-under-65",
+      "matched": 20,
+      "total": 773,
+      "percent": 2.5873221216041395,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "kansas-under-65",
+      "matched": 0,
+      "total": 809,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "kansas-under-65",
+      "to": "georgia-under-65",
+      "matched": 0,
+      "total": 1050,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "kentucky-under-65",
+      "matched": 25,
+      "total": 809,
+      "percent": 3.0902348578491967,
+      "pass": true
+    },
+    {
+      "from": "kentucky-under-65",
+      "to": "georgia-under-65",
+      "matched": 25,
+      "total": 766,
+      "percent": 3.2637075718015667,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "louisiana-under-65",
+      "matched": 0,
+      "total": 809,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "louisiana-under-65",
+      "to": "georgia-under-65",
+      "matched": 0,
+      "total": 991,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "maine-under-65",
+      "matched": 1,
+      "total": 809,
+      "percent": 0.12360939431396786,
+      "pass": true
+    },
+    {
+      "from": "maine-under-65",
+      "to": "georgia-under-65",
+      "matched": 1,
+      "total": 974,
+      "percent": 0.1026694045174538,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "maryland-under-65",
+      "matched": 1,
+      "total": 809,
+      "percent": 0.12360939431396786,
+      "pass": true
+    },
+    {
+      "from": "maryland-under-65",
+      "to": "georgia-under-65",
+      "matched": 1,
+      "total": 935,
+      "percent": 0.10695187165775401,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "massachusetts-under-65",
+      "matched": 0,
+      "total": 809,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-under-65",
+      "to": "georgia-under-65",
+      "matched": 0,
+      "total": 1019,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "michigan-under-65",
+      "matched": 1,
+      "total": 809,
+      "percent": 0.12360939431396786,
+      "pass": true
+    },
+    {
+      "from": "michigan-under-65",
+      "to": "georgia-under-65",
+      "matched": 1,
+      "total": 985,
+      "percent": 0.10152284263959391,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "minnesota-under-65",
+      "matched": 0,
+      "total": 809,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "minnesota-under-65",
+      "to": "georgia-under-65",
+      "matched": 0,
+      "total": 1039,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "mississippi-under-65",
+      "matched": 1,
+      "total": 809,
+      "percent": 0.12360939431396786,
+      "pass": true
+    },
+    {
+      "from": "mississippi-under-65",
+      "to": "georgia-under-65",
+      "matched": 1,
+      "total": 909,
+      "percent": 0.11001100110011001,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "missouri-under-65",
+      "matched": 1,
+      "total": 809,
+      "percent": 0.12360939431396786,
+      "pass": true
+    },
+    {
+      "from": "missouri-under-65",
+      "to": "georgia-under-65",
+      "matched": 1,
+      "total": 965,
+      "percent": 0.10362694300518134,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "montana-under-65",
+      "matched": 25,
+      "total": 809,
+      "percent": 3.0902348578491967,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "georgia-under-65",
+      "matched": 26,
+      "total": 808,
+      "percent": 3.217821782178218,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "nebraska-under-65",
+      "matched": 0,
+      "total": 809,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "nebraska-under-65",
+      "to": "georgia-under-65",
+      "matched": 0,
+      "total": 933,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "nevada-under-65",
+      "matched": 4,
+      "total": 809,
+      "percent": 0.49443757725587145,
+      "pass": true
+    },
+    {
+      "from": "nevada-under-65",
+      "to": "georgia-under-65",
+      "matched": 4,
+      "total": 944,
+      "percent": 0.423728813559322,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "new-hampshire-under-65",
+      "matched": 0,
+      "total": 809,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "new-hampshire-under-65",
+      "to": "georgia-under-65",
+      "matched": 0,
+      "total": 897,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "new-jersey-under-65",
+      "matched": 1,
+      "total": 809,
+      "percent": 0.12360939431396786,
+      "pass": true
+    },
+    {
+      "from": "new-jersey-under-65",
+      "to": "georgia-under-65",
+      "matched": 1,
+      "total": 1010,
+      "percent": 0.09900990099009901,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "new-mexico-under-65",
+      "matched": 1,
+      "total": 809,
+      "percent": 0.12360939431396786,
+      "pass": true
+    },
+    {
+      "from": "new-mexico-under-65",
+      "to": "georgia-under-65",
+      "matched": 1,
+      "total": 1105,
+      "percent": 0.09049773755656108,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "new-york-under-65",
+      "matched": 0,
+      "total": 809,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "new-york-under-65",
+      "to": "georgia-under-65",
+      "matched": 0,
+      "total": 970,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "north-carolina-under-65",
+      "matched": 0,
+      "total": 809,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-under-65",
+      "to": "georgia-under-65",
+      "matched": 0,
+      "total": 1014,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "north-dakota-under-65",
+      "matched": 25,
+      "total": 809,
+      "percent": 3.0902348578491967,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-under-65",
+      "to": "georgia-under-65",
+      "matched": 25,
+      "total": 813,
+      "percent": 3.075030750307503,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "ohio-under-65",
+      "matched": 0,
+      "total": 809,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "ohio-under-65",
+      "to": "georgia-under-65",
+      "matched": 0,
+      "total": 971,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "oklahoma-under-65",
+      "matched": 0,
+      "total": 809,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "oklahoma-under-65",
+      "to": "georgia-under-65",
+      "matched": 0,
+      "total": 916,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "oregon-under-65",
+      "matched": 0,
+      "total": 809,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "oregon-under-65",
+      "to": "georgia-under-65",
+      "matched": 0,
+      "total": 1014,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "pennsylvania-under-65",
+      "matched": 0,
+      "total": 809,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-under-65",
+      "to": "georgia-under-65",
+      "matched": 0,
+      "total": 963,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "rhode-island-under-65",
+      "matched": 26,
+      "total": 809,
+      "percent": 3.2138442521631645,
+      "pass": true
+    },
+    {
+      "from": "rhode-island-under-65",
+      "to": "georgia-under-65",
+      "matched": 26,
+      "total": 850,
+      "percent": 3.0588235294117645,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "south-carolina-under-65",
+      "matched": 0,
+      "total": 809,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-under-65",
+      "to": "georgia-under-65",
+      "matched": 0,
+      "total": 981,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "south-dakota-under-65",
+      "matched": 0,
+      "total": 809,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "south-dakota-under-65",
+      "to": "georgia-under-65",
+      "matched": 0,
+      "total": 897,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "tennessee-under-65",
+      "matched": 1,
+      "total": 809,
+      "percent": 0.12360939431396786,
+      "pass": true
+    },
+    {
+      "from": "tennessee-under-65",
+      "to": "georgia-under-65",
+      "matched": 1,
+      "total": 975,
+      "percent": 0.10256410256410256,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "texas-under-65",
+      "matched": 0,
+      "total": 809,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "texas-under-65",
+      "to": "georgia-under-65",
+      "matched": 0,
+      "total": 670,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "utah-under-65",
+      "matched": 24,
+      "total": 809,
+      "percent": 2.9666254635352285,
+      "pass": true
+    },
+    {
+      "from": "utah-under-65",
+      "to": "georgia-under-65",
+      "matched": 24,
+      "total": 787,
+      "percent": 3.0495552731893265,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "vermont-under-65",
+      "matched": 1,
+      "total": 809,
+      "percent": 0.12360939431396786,
+      "pass": true
+    },
+    {
+      "from": "vermont-under-65",
+      "to": "georgia-under-65",
+      "matched": 1,
+      "total": 1068,
+      "percent": 0.09363295880149813,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "virginia-under-65",
+      "matched": 0,
+      "total": 809,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "virginia-under-65",
+      "to": "georgia-under-65",
+      "matched": 0,
+      "total": 1006,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "washington-under-65",
+      "matched": 19,
+      "total": 809,
+      "percent": 2.348578491965389,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "georgia-under-65",
+      "matched": 19,
+      "total": 792,
+      "percent": 2.398989898989899,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "west-virginia-under-65",
+      "matched": 25,
+      "total": 809,
+      "percent": 3.0902348578491967,
+      "pass": true
+    },
+    {
+      "from": "west-virginia-under-65",
+      "to": "georgia-under-65",
+      "matched": 25,
+      "total": 850,
+      "percent": 2.9411764705882355,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "wisconsin-under-65",
+      "matched": 0,
+      "total": 809,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-under-65",
+      "to": "georgia-under-65",
+      "matched": 0,
+      "total": 1008,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "wyoming-under-65",
+      "matched": 18,
+      "total": 809,
+      "percent": 2.2249690976514214,
+      "pass": true
+    },
+    {
+      "from": "wyoming-under-65",
+      "to": "georgia-under-65",
+      "matched": 18,
+      "total": 818,
+      "percent": 2.2004889975550124,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "illinois-under-65",
+      "matched": 0,
+      "total": 809,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "illinois-under-65",
+      "to": "georgia-under-65",
+      "matched": 0,
+      "total": 1454,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "alabama-under-65",
+      "matched": 0,
+      "total": 792,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "alabama-under-65",
+      "to": "washington-under-65",
+      "matched": 0,
+      "total": 1005,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "alaska-under-65",
+      "matched": 0,
+      "total": 792,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "alaska-under-65",
+      "to": "washington-under-65",
+      "matched": 0,
+      "total": 945,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "arkansas-under-65",
+      "matched": 0,
+      "total": 792,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "arkansas-under-65",
+      "to": "washington-under-65",
+      "matched": 0,
+      "total": 940,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "california-under-65",
+      "matched": 0,
+      "total": 792,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "california-under-65",
+      "to": "washington-under-65",
+      "matched": 0,
+      "total": 965,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "connecticut-under-65",
+      "matched": 0,
+      "total": 792,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "connecticut-under-65",
+      "to": "washington-under-65",
+      "matched": 0,
+      "total": 989,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "delaware-under-65",
+      "matched": 18,
+      "total": 792,
+      "percent": 2.272727272727273,
+      "pass": true
+    },
+    {
+      "from": "delaware-under-65",
+      "to": "washington-under-65",
+      "matched": 18,
+      "total": 815,
+      "percent": 2.208588957055215,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "florida-under-65",
+      "matched": 0,
+      "total": 792,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "florida-under-65",
+      "to": "washington-under-65",
+      "matched": 0,
+      "total": 964,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "hawaii-under-65",
+      "matched": 18,
+      "total": 792,
+      "percent": 2.272727272727273,
+      "pass": true
+    },
+    {
+      "from": "hawaii-under-65",
+      "to": "washington-under-65",
+      "matched": 18,
+      "total": 758,
+      "percent": 2.37467018469657,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "idaho-under-65",
+      "matched": 24,
+      "total": 792,
+      "percent": 3.0303030303030303,
+      "pass": true
+    },
+    {
+      "from": "idaho-under-65",
+      "to": "washington-under-65",
+      "matched": 24,
+      "total": 771,
+      "percent": 3.11284046692607,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "indiana-under-65",
+      "matched": 0,
+      "total": 792,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "indiana-under-65",
+      "to": "washington-under-65",
+      "matched": 0,
+      "total": 956,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "iowa-under-65",
+      "matched": 19,
+      "total": 792,
+      "percent": 2.398989898989899,
+      "pass": true
+    },
+    {
+      "from": "iowa-under-65",
+      "to": "washington-under-65",
+      "matched": 19,
+      "total": 773,
+      "percent": 2.4579560155239326,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "kansas-under-65",
+      "matched": 0,
+      "total": 792,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "kansas-under-65",
+      "to": "washington-under-65",
+      "matched": 0,
+      "total": 1050,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "kentucky-under-65",
+      "matched": 19,
+      "total": 792,
+      "percent": 2.398989898989899,
+      "pass": true
+    },
+    {
+      "from": "kentucky-under-65",
+      "to": "washington-under-65",
+      "matched": 19,
+      "total": 766,
+      "percent": 2.480417754569191,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "louisiana-under-65",
+      "matched": 0,
+      "total": 792,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "louisiana-under-65",
+      "to": "washington-under-65",
+      "matched": 0,
+      "total": 991,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "maine-under-65",
+      "matched": 0,
+      "total": 792,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "maine-under-65",
+      "to": "washington-under-65",
+      "matched": 0,
+      "total": 974,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "maryland-under-65",
+      "matched": 0,
+      "total": 792,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "maryland-under-65",
+      "to": "washington-under-65",
+      "matched": 0,
+      "total": 935,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "massachusetts-under-65",
+      "matched": 0,
+      "total": 792,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-under-65",
+      "to": "washington-under-65",
+      "matched": 0,
+      "total": 1019,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "michigan-under-65",
+      "matched": 0,
+      "total": 792,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "michigan-under-65",
+      "to": "washington-under-65",
+      "matched": 0,
+      "total": 985,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "minnesota-under-65",
+      "matched": 0,
+      "total": 792,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "minnesota-under-65",
+      "to": "washington-under-65",
+      "matched": 0,
+      "total": 1039,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "mississippi-under-65",
+      "matched": 0,
+      "total": 792,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "mississippi-under-65",
+      "to": "washington-under-65",
+      "matched": 0,
+      "total": 909,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "missouri-under-65",
+      "matched": 0,
+      "total": 792,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "missouri-under-65",
+      "to": "washington-under-65",
+      "matched": 0,
+      "total": 965,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "nebraska-under-65",
+      "matched": 0,
+      "total": 792,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "nebraska-under-65",
+      "to": "washington-under-65",
+      "matched": 0,
+      "total": 933,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "nevada-under-65",
+      "matched": 0,
+      "total": 792,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "nevada-under-65",
+      "to": "washington-under-65",
+      "matched": 0,
+      "total": 944,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "new-hampshire-under-65",
+      "matched": 0,
+      "total": 792,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "new-hampshire-under-65",
+      "to": "washington-under-65",
+      "matched": 0,
+      "total": 897,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "new-jersey-under-65",
+      "matched": 0,
+      "total": 792,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "new-jersey-under-65",
+      "to": "washington-under-65",
+      "matched": 0,
+      "total": 1010,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "new-mexico-under-65",
+      "matched": 0,
+      "total": 792,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "new-mexico-under-65",
+      "to": "washington-under-65",
+      "matched": 0,
+      "total": 1105,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "new-york-under-65",
+      "matched": 0,
+      "total": 792,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "new-york-under-65",
+      "to": "washington-under-65",
+      "matched": 0,
+      "total": 970,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "north-carolina-under-65",
+      "matched": 0,
+      "total": 792,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-under-65",
+      "to": "washington-under-65",
+      "matched": 0,
+      "total": 1014,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "north-dakota-under-65",
+      "matched": 19,
+      "total": 792,
+      "percent": 2.398989898989899,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-under-65",
+      "to": "washington-under-65",
+      "matched": 19,
+      "total": 813,
+      "percent": 2.337023370233702,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "ohio-under-65",
+      "matched": 0,
+      "total": 792,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "ohio-under-65",
+      "to": "washington-under-65",
+      "matched": 0,
+      "total": 971,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "oklahoma-under-65",
+      "matched": 0,
+      "total": 792,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "oklahoma-under-65",
+      "to": "washington-under-65",
+      "matched": 0,
+      "total": 916,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "oregon-under-65",
+      "matched": 1,
+      "total": 792,
+      "percent": 0.12626262626262627,
+      "pass": true
+    },
+    {
+      "from": "oregon-under-65",
+      "to": "washington-under-65",
+      "matched": 1,
+      "total": 1014,
+      "percent": 0.09861932938856016,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "pennsylvania-under-65",
+      "matched": 0,
+      "total": 792,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-under-65",
+      "to": "washington-under-65",
+      "matched": 0,
+      "total": 963,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "rhode-island-under-65",
+      "matched": 18,
+      "total": 792,
+      "percent": 2.272727272727273,
+      "pass": true
+    },
+    {
+      "from": "rhode-island-under-65",
+      "to": "washington-under-65",
+      "matched": 18,
+      "total": 850,
+      "percent": 2.1176470588235294,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "south-carolina-under-65",
+      "matched": 0,
+      "total": 792,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-under-65",
+      "to": "washington-under-65",
+      "matched": 0,
+      "total": 981,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "south-dakota-under-65",
+      "matched": 0,
+      "total": 792,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "south-dakota-under-65",
+      "to": "washington-under-65",
+      "matched": 0,
+      "total": 897,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "tennessee-under-65",
+      "matched": 0,
+      "total": 792,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "tennessee-under-65",
+      "to": "washington-under-65",
+      "matched": 0,
+      "total": 975,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "texas-under-65",
+      "matched": 0,
+      "total": 792,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "texas-under-65",
+      "to": "washington-under-65",
+      "matched": 0,
+      "total": 670,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "utah-under-65",
+      "matched": 18,
+      "total": 792,
+      "percent": 2.272727272727273,
+      "pass": true
+    },
+    {
+      "from": "utah-under-65",
+      "to": "washington-under-65",
+      "matched": 18,
+      "total": 787,
+      "percent": 2.2871664548919948,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "vermont-under-65",
+      "matched": 0,
+      "total": 792,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "vermont-under-65",
+      "to": "washington-under-65",
+      "matched": 0,
+      "total": 1068,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "virginia-under-65",
+      "matched": 0,
+      "total": 792,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "virginia-under-65",
+      "to": "washington-under-65",
+      "matched": 0,
+      "total": 1006,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "west-virginia-under-65",
+      "matched": 18,
+      "total": 792,
+      "percent": 2.272727272727273,
+      "pass": true
+    },
+    {
+      "from": "west-virginia-under-65",
+      "to": "washington-under-65",
+      "matched": 18,
+      "total": 850,
+      "percent": 2.1176470588235294,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "wisconsin-under-65",
+      "matched": 0,
+      "total": 792,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-under-65",
+      "to": "washington-under-65",
+      "matched": 0,
+      "total": 1008,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "wyoming-under-65",
+      "matched": 18,
+      "total": 792,
+      "percent": 2.272727272727273,
+      "pass": true
+    },
+    {
+      "from": "wyoming-under-65",
+      "to": "washington-under-65",
+      "matched": 18,
+      "total": 818,
+      "percent": 2.2004889975550124,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "illinois-under-65",
+      "matched": 0,
+      "total": 792,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "illinois-under-65",
+      "to": "washington-under-65",
+      "matched": 0,
+      "total": 1454,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "alabama-under-65",
+      "matched": 1,
+      "total": 854,
+      "percent": 0.117096018735363,
+      "pass": true
+    },
+    {
+      "from": "alabama-under-65",
+      "to": "colorado-under-65",
+      "matched": 1,
+      "total": 1005,
+      "percent": 0.09950248756218906,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "alaska-under-65",
+      "matched": 0,
+      "total": 854,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "alaska-under-65",
+      "to": "colorado-under-65",
+      "matched": 0,
+      "total": 945,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "arkansas-under-65",
+      "matched": 0,
+      "total": 854,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "arkansas-under-65",
+      "to": "colorado-under-65",
+      "matched": 0,
+      "total": 940,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "california-under-65",
+      "matched": 0,
+      "total": 854,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "california-under-65",
+      "to": "colorado-under-65",
+      "matched": 0,
+      "total": 965,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "connecticut-under-65",
+      "matched": 0,
+      "total": 854,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "connecticut-under-65",
+      "to": "colorado-under-65",
+      "matched": 0,
+      "total": 989,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "delaware-under-65",
+      "matched": 22,
+      "total": 854,
+      "percent": 2.576112412177986,
+      "pass": true
+    },
+    {
+      "from": "delaware-under-65",
+      "to": "colorado-under-65",
+      "matched": 22,
+      "total": 815,
+      "percent": 2.6993865030674846,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "florida-under-65",
+      "matched": 0,
+      "total": 854,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "florida-under-65",
+      "to": "colorado-under-65",
+      "matched": 0,
+      "total": 964,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "georgia-under-65",
+      "matched": 24,
+      "total": 854,
+      "percent": 2.810304449648712,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "colorado-under-65",
+      "matched": 24,
+      "total": 809,
+      "percent": 2.9666254635352285,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "hawaii-under-65",
+      "matched": 25,
+      "total": 854,
+      "percent": 2.927400468384075,
+      "pass": true
+    },
+    {
+      "from": "hawaii-under-65",
+      "to": "colorado-under-65",
+      "matched": 25,
+      "total": 758,
+      "percent": 3.2981530343007917,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "idaho-under-65",
+      "matched": 19,
+      "total": 854,
+      "percent": 2.2248243559718968,
+      "pass": true
+    },
+    {
+      "from": "idaho-under-65",
+      "to": "colorado-under-65",
+      "matched": 19,
+      "total": 771,
+      "percent": 2.4643320363164722,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "indiana-under-65",
+      "matched": 2,
+      "total": 854,
+      "percent": 0.234192037470726,
+      "pass": true
+    },
+    {
+      "from": "indiana-under-65",
+      "to": "colorado-under-65",
+      "matched": 2,
+      "total": 956,
+      "percent": 0.20920502092050208,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "iowa-under-65",
+      "matched": 19,
+      "total": 854,
+      "percent": 2.2248243559718968,
+      "pass": true
+    },
+    {
+      "from": "iowa-under-65",
+      "to": "colorado-under-65",
+      "matched": 19,
+      "total": 773,
+      "percent": 2.4579560155239326,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "kansas-under-65",
+      "matched": 0,
+      "total": 854,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "kansas-under-65",
+      "to": "colorado-under-65",
+      "matched": 0,
+      "total": 1050,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "kentucky-under-65",
+      "matched": 26,
+      "total": 854,
+      "percent": 3.0444964871194378,
+      "pass": true
+    },
+    {
+      "from": "kentucky-under-65",
+      "to": "colorado-under-65",
+      "matched": 26,
+      "total": 766,
+      "percent": 3.3942558746736293,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "louisiana-under-65",
+      "matched": 0,
+      "total": 854,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "louisiana-under-65",
+      "to": "colorado-under-65",
+      "matched": 0,
+      "total": 991,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "maine-under-65",
+      "matched": 1,
+      "total": 854,
+      "percent": 0.117096018735363,
+      "pass": true
+    },
+    {
+      "from": "maine-under-65",
+      "to": "colorado-under-65",
+      "matched": 1,
+      "total": 974,
+      "percent": 0.1026694045174538,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "maryland-under-65",
+      "matched": 1,
+      "total": 854,
+      "percent": 0.117096018735363,
+      "pass": true
+    },
+    {
+      "from": "maryland-under-65",
+      "to": "colorado-under-65",
+      "matched": 1,
+      "total": 935,
+      "percent": 0.10695187165775401,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "massachusetts-under-65",
+      "matched": 0,
+      "total": 854,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-under-65",
+      "to": "colorado-under-65",
+      "matched": 0,
+      "total": 1019,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "michigan-under-65",
+      "matched": 1,
+      "total": 854,
+      "percent": 0.117096018735363,
+      "pass": true
+    },
+    {
+      "from": "michigan-under-65",
+      "to": "colorado-under-65",
+      "matched": 1,
+      "total": 985,
+      "percent": 0.10152284263959391,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "minnesota-under-65",
+      "matched": 0,
+      "total": 854,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "minnesota-under-65",
+      "to": "colorado-under-65",
+      "matched": 0,
+      "total": 1039,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "mississippi-under-65",
+      "matched": 1,
+      "total": 854,
+      "percent": 0.117096018735363,
+      "pass": true
+    },
+    {
+      "from": "mississippi-under-65",
+      "to": "colorado-under-65",
+      "matched": 1,
+      "total": 909,
+      "percent": 0.11001100110011001,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "missouri-under-65",
+      "matched": 1,
+      "total": 854,
+      "percent": 0.117096018735363,
+      "pass": true
+    },
+    {
+      "from": "missouri-under-65",
+      "to": "colorado-under-65",
+      "matched": 1,
+      "total": 965,
+      "percent": 0.10362694300518134,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "montana-under-65",
+      "matched": 24,
+      "total": 854,
+      "percent": 2.810304449648712,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "colorado-under-65",
+      "matched": 25,
+      "total": 808,
+      "percent": 3.094059405940594,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "nebraska-under-65",
+      "matched": 0,
+      "total": 854,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "nebraska-under-65",
+      "to": "colorado-under-65",
+      "matched": 0,
+      "total": 933,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "nevada-under-65",
+      "matched": 0,
+      "total": 854,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "nevada-under-65",
+      "to": "colorado-under-65",
+      "matched": 0,
+      "total": 944,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "new-hampshire-under-65",
+      "matched": 0,
+      "total": 854,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "new-hampshire-under-65",
+      "to": "colorado-under-65",
+      "matched": 0,
+      "total": 897,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "new-jersey-under-65",
+      "matched": 1,
+      "total": 854,
+      "percent": 0.117096018735363,
+      "pass": true
+    },
+    {
+      "from": "new-jersey-under-65",
+      "to": "colorado-under-65",
+      "matched": 1,
+      "total": 1010,
+      "percent": 0.09900990099009901,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "new-mexico-under-65",
+      "matched": 1,
+      "total": 854,
+      "percent": 0.117096018735363,
+      "pass": true
+    },
+    {
+      "from": "new-mexico-under-65",
+      "to": "colorado-under-65",
+      "matched": 1,
+      "total": 1105,
+      "percent": 0.09049773755656108,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "new-york-under-65",
+      "matched": 0,
+      "total": 854,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "new-york-under-65",
+      "to": "colorado-under-65",
+      "matched": 0,
+      "total": 970,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "north-carolina-under-65",
+      "matched": 0,
+      "total": 854,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-under-65",
+      "to": "colorado-under-65",
+      "matched": 0,
+      "total": 1014,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "north-dakota-under-65",
+      "matched": 24,
+      "total": 854,
+      "percent": 2.810304449648712,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-under-65",
+      "to": "colorado-under-65",
+      "matched": 24,
+      "total": 813,
+      "percent": 2.952029520295203,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "ohio-under-65",
+      "matched": 0,
+      "total": 854,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "ohio-under-65",
+      "to": "colorado-under-65",
+      "matched": 0,
+      "total": 971,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "oklahoma-under-65",
+      "matched": 0,
+      "total": 854,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "oklahoma-under-65",
+      "to": "colorado-under-65",
+      "matched": 0,
+      "total": 916,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "oregon-under-65",
+      "matched": 0,
+      "total": 854,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "oregon-under-65",
+      "to": "colorado-under-65",
+      "matched": 0,
+      "total": 1014,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "pennsylvania-under-65",
+      "matched": 0,
+      "total": 854,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-under-65",
+      "to": "colorado-under-65",
+      "matched": 0,
+      "total": 963,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "rhode-island-under-65",
+      "matched": 24,
+      "total": 854,
+      "percent": 2.810304449648712,
+      "pass": true
+    },
+    {
+      "from": "rhode-island-under-65",
+      "to": "colorado-under-65",
+      "matched": 24,
+      "total": 850,
+      "percent": 2.823529411764706,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "south-carolina-under-65",
+      "matched": 0,
+      "total": 854,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-under-65",
+      "to": "colorado-under-65",
+      "matched": 0,
+      "total": 981,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "south-dakota-under-65",
+      "matched": 0,
+      "total": 854,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "south-dakota-under-65",
+      "to": "colorado-under-65",
+      "matched": 0,
+      "total": 897,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "tennessee-under-65",
+      "matched": 1,
+      "total": 854,
+      "percent": 0.117096018735363,
+      "pass": true
+    },
+    {
+      "from": "tennessee-under-65",
+      "to": "colorado-under-65",
+      "matched": 1,
+      "total": 975,
+      "percent": 0.10256410256410256,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "texas-under-65",
+      "matched": 0,
+      "total": 854,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "texas-under-65",
+      "to": "colorado-under-65",
+      "matched": 0,
+      "total": 670,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "utah-under-65",
+      "matched": 26,
+      "total": 854,
+      "percent": 3.0444964871194378,
+      "pass": true
+    },
+    {
+      "from": "utah-under-65",
+      "to": "colorado-under-65",
+      "matched": 26,
+      "total": 787,
+      "percent": 3.3036848792884372,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "vermont-under-65",
+      "matched": 1,
+      "total": 854,
+      "percent": 0.117096018735363,
+      "pass": true
+    },
+    {
+      "from": "vermont-under-65",
+      "to": "colorado-under-65",
+      "matched": 1,
+      "total": 1068,
+      "percent": 0.09363295880149813,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "virginia-under-65",
+      "matched": 0,
+      "total": 854,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "virginia-under-65",
+      "to": "colorado-under-65",
+      "matched": 0,
+      "total": 1006,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "washington-under-65",
+      "matched": 18,
+      "total": 854,
+      "percent": 2.107728337236534,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "colorado-under-65",
+      "matched": 18,
+      "total": 792,
+      "percent": 2.272727272727273,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "west-virginia-under-65",
+      "matched": 28,
+      "total": 854,
+      "percent": 3.278688524590164,
+      "pass": true
+    },
+    {
+      "from": "west-virginia-under-65",
+      "to": "colorado-under-65",
+      "matched": 28,
+      "total": 850,
+      "percent": 3.2941176470588234,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "wisconsin-under-65",
+      "matched": 0,
+      "total": 854,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-under-65",
+      "to": "colorado-under-65",
+      "matched": 0,
+      "total": 1008,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "wyoming-under-65",
+      "matched": 18,
+      "total": 854,
+      "percent": 2.107728337236534,
+      "pass": true
+    },
+    {
+      "from": "wyoming-under-65",
+      "to": "colorado-under-65",
+      "matched": 18,
+      "total": 818,
+      "percent": 2.2004889975550124,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "illinois-under-65",
+      "matched": 0,
+      "total": 854,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "illinois-under-65",
+      "to": "colorado-under-65",
+      "matched": 0,
+      "total": 1454,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "alabama-under-65",
+      "matched": 1,
+      "total": 863,
+      "percent": 0.11587485515643106,
+      "pass": true
+    },
+    {
+      "from": "alabama-under-65",
+      "to": "arizona-under-65",
+      "matched": 1,
+      "total": 1005,
+      "percent": 0.09950248756218906,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "alaska-under-65",
+      "matched": 0,
+      "total": 863,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "alaska-under-65",
+      "to": "arizona-under-65",
+      "matched": 0,
+      "total": 945,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "arkansas-under-65",
+      "matched": 0,
+      "total": 863,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "arkansas-under-65",
+      "to": "arizona-under-65",
+      "matched": 0,
+      "total": 940,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "california-under-65",
+      "matched": 0,
+      "total": 863,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "california-under-65",
+      "to": "arizona-under-65",
+      "matched": 0,
+      "total": 965,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "colorado-under-65",
+      "matched": 24,
+      "total": 863,
+      "percent": 2.7809965237543453,
+      "pass": true
+    },
+    {
+      "from": "colorado-under-65",
+      "to": "arizona-under-65",
+      "matched": 24,
+      "total": 854,
+      "percent": 2.810304449648712,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "connecticut-under-65",
+      "matched": 0,
+      "total": 863,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "connecticut-under-65",
+      "to": "arizona-under-65",
+      "matched": 0,
+      "total": 989,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "delaware-under-65",
+      "matched": 22,
+      "total": 863,
+      "percent": 2.549246813441483,
+      "pass": true
+    },
+    {
+      "from": "delaware-under-65",
+      "to": "arizona-under-65",
+      "matched": 22,
+      "total": 815,
+      "percent": 2.6993865030674846,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "florida-under-65",
+      "matched": 0,
+      "total": 863,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "florida-under-65",
+      "to": "arizona-under-65",
+      "matched": 0,
+      "total": 964,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "georgia-under-65",
+      "matched": 24,
+      "total": 863,
+      "percent": 2.7809965237543453,
+      "pass": true
+    },
+    {
+      "from": "georgia-under-65",
+      "to": "arizona-under-65",
+      "matched": 24,
+      "total": 809,
+      "percent": 2.9666254635352285,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "hawaii-under-65",
+      "matched": 25,
+      "total": 863,
+      "percent": 2.8968713789107765,
+      "pass": true
+    },
+    {
+      "from": "hawaii-under-65",
+      "to": "arizona-under-65",
+      "matched": 25,
+      "total": 758,
+      "percent": 3.2981530343007917,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "idaho-under-65",
+      "matched": 19,
+      "total": 863,
+      "percent": 2.20162224797219,
+      "pass": true
+    },
+    {
+      "from": "idaho-under-65",
+      "to": "arizona-under-65",
+      "matched": 19,
+      "total": 771,
+      "percent": 2.4643320363164722,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "indiana-under-65",
+      "matched": 1,
+      "total": 863,
+      "percent": 0.11587485515643106,
+      "pass": true
+    },
+    {
+      "from": "indiana-under-65",
+      "to": "arizona-under-65",
+      "matched": 1,
+      "total": 956,
+      "percent": 0.10460251046025104,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "iowa-under-65",
+      "matched": 18,
+      "total": 863,
+      "percent": 2.085747392815759,
+      "pass": true
+    },
+    {
+      "from": "iowa-under-65",
+      "to": "arizona-under-65",
+      "matched": 18,
+      "total": 773,
+      "percent": 2.3285899094437257,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "kansas-under-65",
+      "matched": 0,
+      "total": 863,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "kansas-under-65",
+      "to": "arizona-under-65",
+      "matched": 0,
+      "total": 1050,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "kentucky-under-65",
+      "matched": 24,
+      "total": 863,
+      "percent": 2.7809965237543453,
+      "pass": true
+    },
+    {
+      "from": "kentucky-under-65",
+      "to": "arizona-under-65",
+      "matched": 24,
+      "total": 766,
+      "percent": 3.133159268929504,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "louisiana-under-65",
+      "matched": 0,
+      "total": 863,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "louisiana-under-65",
+      "to": "arizona-under-65",
+      "matched": 0,
+      "total": 991,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "maine-under-65",
+      "matched": 1,
+      "total": 863,
+      "percent": 0.11587485515643106,
+      "pass": true
+    },
+    {
+      "from": "maine-under-65",
+      "to": "arizona-under-65",
+      "matched": 1,
+      "total": 974,
+      "percent": 0.1026694045174538,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "maryland-under-65",
+      "matched": 1,
+      "total": 863,
+      "percent": 0.11587485515643106,
+      "pass": true
+    },
+    {
+      "from": "maryland-under-65",
+      "to": "arizona-under-65",
+      "matched": 1,
+      "total": 935,
+      "percent": 0.10695187165775401,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "massachusetts-under-65",
+      "matched": 0,
+      "total": 863,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-under-65",
+      "to": "arizona-under-65",
+      "matched": 0,
+      "total": 1019,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "michigan-under-65",
+      "matched": 1,
+      "total": 863,
+      "percent": 0.11587485515643106,
+      "pass": true
+    },
+    {
+      "from": "michigan-under-65",
+      "to": "arizona-under-65",
+      "matched": 1,
+      "total": 985,
+      "percent": 0.10152284263959391,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "minnesota-under-65",
+      "matched": 0,
+      "total": 863,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "minnesota-under-65",
+      "to": "arizona-under-65",
+      "matched": 0,
+      "total": 1039,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "mississippi-under-65",
+      "matched": 1,
+      "total": 863,
+      "percent": 0.11587485515643106,
+      "pass": true
+    },
+    {
+      "from": "mississippi-under-65",
+      "to": "arizona-under-65",
+      "matched": 1,
+      "total": 909,
+      "percent": 0.11001100110011001,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "missouri-under-65",
+      "matched": 1,
+      "total": 863,
+      "percent": 0.11587485515643106,
+      "pass": true
+    },
+    {
+      "from": "missouri-under-65",
+      "to": "arizona-under-65",
+      "matched": 1,
+      "total": 965,
+      "percent": 0.10362694300518134,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "montana-under-65",
+      "matched": 28,
+      "total": 863,
+      "percent": 3.2444959443800694,
+      "pass": true
+    },
+    {
+      "from": "montana-under-65",
+      "to": "arizona-under-65",
+      "matched": 29,
+      "total": 808,
+      "percent": 3.589108910891089,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "nebraska-under-65",
+      "matched": 0,
+      "total": 863,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "nebraska-under-65",
+      "to": "arizona-under-65",
+      "matched": 0,
+      "total": 933,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "nevada-under-65",
+      "matched": 0,
+      "total": 863,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "nevada-under-65",
+      "to": "arizona-under-65",
+      "matched": 0,
+      "total": 944,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "new-hampshire-under-65",
+      "matched": 0,
+      "total": 863,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "new-hampshire-under-65",
+      "to": "arizona-under-65",
+      "matched": 0,
+      "total": 897,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "new-jersey-under-65",
+      "matched": 1,
+      "total": 863,
+      "percent": 0.11587485515643106,
+      "pass": true
+    },
+    {
+      "from": "new-jersey-under-65",
+      "to": "arizona-under-65",
+      "matched": 1,
+      "total": 1010,
+      "percent": 0.09900990099009901,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "new-mexico-under-65",
+      "matched": 1,
+      "total": 863,
+      "percent": 0.11587485515643106,
+      "pass": true
+    },
+    {
+      "from": "new-mexico-under-65",
+      "to": "arizona-under-65",
+      "matched": 1,
+      "total": 1105,
+      "percent": 0.09049773755656108,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "new-york-under-65",
+      "matched": 0,
+      "total": 863,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "new-york-under-65",
+      "to": "arizona-under-65",
+      "matched": 0,
+      "total": 970,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "north-carolina-under-65",
+      "matched": 0,
+      "total": 863,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-under-65",
+      "to": "arizona-under-65",
+      "matched": 0,
+      "total": 1014,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "north-dakota-under-65",
+      "matched": 24,
+      "total": 863,
+      "percent": 2.7809965237543453,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-under-65",
+      "to": "arizona-under-65",
+      "matched": 24,
+      "total": 813,
+      "percent": 2.952029520295203,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "ohio-under-65",
+      "matched": 0,
+      "total": 863,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "ohio-under-65",
+      "to": "arizona-under-65",
+      "matched": 0,
+      "total": 971,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "oklahoma-under-65",
+      "matched": 0,
+      "total": 863,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "oklahoma-under-65",
+      "to": "arizona-under-65",
+      "matched": 0,
+      "total": 916,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "oregon-under-65",
+      "matched": 0,
+      "total": 863,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "oregon-under-65",
+      "to": "arizona-under-65",
+      "matched": 0,
+      "total": 1014,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "pennsylvania-under-65",
+      "matched": 0,
+      "total": 863,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-under-65",
+      "to": "arizona-under-65",
+      "matched": 0,
+      "total": 963,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "rhode-island-under-65",
+      "matched": 26,
+      "total": 863,
+      "percent": 3.0127462340672073,
+      "pass": true
+    },
+    {
+      "from": "rhode-island-under-65",
+      "to": "arizona-under-65",
+      "matched": 26,
+      "total": 850,
+      "percent": 3.0588235294117645,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "south-carolina-under-65",
+      "matched": 0,
+      "total": 863,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-under-65",
+      "to": "arizona-under-65",
+      "matched": 0,
+      "total": 981,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "south-dakota-under-65",
+      "matched": 0,
+      "total": 863,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "south-dakota-under-65",
+      "to": "arizona-under-65",
+      "matched": 0,
+      "total": 897,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "tennessee-under-65",
+      "matched": 1,
+      "total": 863,
+      "percent": 0.11587485515643106,
+      "pass": true
+    },
+    {
+      "from": "tennessee-under-65",
+      "to": "arizona-under-65",
+      "matched": 1,
+      "total": 975,
+      "percent": 0.10256410256410256,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "texas-under-65",
+      "matched": 0,
+      "total": 863,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "texas-under-65",
+      "to": "arizona-under-65",
+      "matched": 0,
+      "total": 670,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "utah-under-65",
+      "matched": 26,
+      "total": 863,
+      "percent": 3.0127462340672073,
+      "pass": true
+    },
+    {
+      "from": "utah-under-65",
+      "to": "arizona-under-65",
+      "matched": 26,
+      "total": 787,
+      "percent": 3.3036848792884372,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "vermont-under-65",
+      "matched": 1,
+      "total": 863,
+      "percent": 0.11587485515643106,
+      "pass": true
+    },
+    {
+      "from": "vermont-under-65",
+      "to": "arizona-under-65",
+      "matched": 1,
+      "total": 1068,
+      "percent": 0.09363295880149813,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "virginia-under-65",
+      "matched": 0,
+      "total": 863,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "virginia-under-65",
+      "to": "arizona-under-65",
+      "matched": 0,
+      "total": 1006,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "washington-under-65",
+      "matched": 19,
+      "total": 863,
+      "percent": 2.20162224797219,
+      "pass": true
+    },
+    {
+      "from": "washington-under-65",
+      "to": "arizona-under-65",
+      "matched": 19,
+      "total": 792,
+      "percent": 2.398989898989899,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "west-virginia-under-65",
+      "matched": 24,
+      "total": 863,
+      "percent": 2.7809965237543453,
+      "pass": true
+    },
+    {
+      "from": "west-virginia-under-65",
+      "to": "arizona-under-65",
+      "matched": 24,
+      "total": 850,
+      "percent": 2.823529411764706,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "wisconsin-under-65",
+      "matched": 0,
+      "total": 863,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-under-65",
+      "to": "arizona-under-65",
+      "matched": 0,
+      "total": 1008,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "wyoming-under-65",
+      "matched": 18,
+      "total": 863,
+      "percent": 2.085747392815759,
+      "pass": true
+    },
+    {
+      "from": "wyoming-under-65",
+      "to": "arizona-under-65",
+      "matched": 18,
+      "total": 818,
+      "percent": 2.2004889975550124,
+      "pass": true
+    },
+    {
+      "from": "arizona-under-65",
+      "to": "illinois-under-65",
+      "matched": 0,
+      "total": 863,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "illinois-under-65",
+      "to": "arizona-under-65",
+      "matched": 0,
+      "total": 1454,
+      "percent": 0,
+      "pass": true
+    }
+  ]
+}

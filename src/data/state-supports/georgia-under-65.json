@@ -4,28 +4,32 @@
   "name": "Georgia",
   "title": "Medicare Under 65 in Georgia: Eligibility and Coverage",
   "seoTitle": "Medicare Under 65 in Georgia: Eligibility and Coverage",
-  "description": "Compare Medicare before 65 in Georgia, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
-  "checked": "December 9, 2026",
+  "description": "Use your Social Security notice to check Georgia’s Medigap deadline after a retroactive award, then compare coverage for disability or kidney failure.",
+  "checked": "December 21, 2026",
   "date": "2026-12-09",
   "ship": "Georgia SHIP",
   "phone": "1-866-552-4464",
   "shipUrl": "https://aging.georgia.gov/georgia-ship",
   "path": "/medicare-by-state/georgia/medicare-under-65/",
   "keyTakeaways": [
-    "Federal eligibility rules determine when Medicare starts; state supplement rights are a separate question.",
-    "Georgia extends Medigap access to disability and ESRD beneficiaries; check the six-month application window and your actual under-65 quote.",
-    "Compare doctors, prescriptions and total costs, then review your options again at 65."
+    "Georgia protects supplement access for people enrolled in Medicare through disability or ESRD.",
+    "A retroactive Part B decision can make the date you received the notice critical.",
+    "Confirm the supplement’s start date before assuming it will pay an earlier bill."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Medicare before 65 works in Georgia",
+      "text": "Did Social Security backdate your Part B coverage?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Georgia residents starting Medicare through disability or end-stage renal disease should check their Medigap purchase rights before comparing prices. Save both the Part B effective date and the date of any retroactive award notice; the notice can matter when calculating a protected application period."
+      "content": "Suppose your letter arrives in October but shows Medicare Part B beginning in February. If you live in Georgia, keep the entire decision and record when you received it. The February date alone cannot tell you whether you missed the chance to buy a Medicare supplement."
+    },
+    {
+      "type": "paragraph",
+      "content": "Separate the bills for care already received from the decision about future insurance. You can ask Medicare to review earlier claims while you check your Medigap application deadline."
     },
     {
       "type": "table",
@@ -50,39 +54,43 @@
     },
     {
       "type": "paragraph",
-      "content": "Review [Medicare’s eligibility pathways](https://www.medicare.gov/basics/get-started-with-medicare/other-paths). For free local counseling, contact [Georgia SHIP](https://aging.georgia.gov/georgia-ship) at **1-866-552-4464**. The optional coverage-comparison form below does not apply for Social Security benefits or determine Medicare eligibility."
+      "content": "For free counseling, call [Georgia SHIP](https://aging.georgia.gov/georgia-ship) at **1-866-552-4464**. The comparison form below cannot enroll you in Medicare or establish eligibility."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Georgia protects disability and ESRD supplement applications",
+      "text": "Georgia gives you more than one date to check",
       "id": "georgia-medigap-rights"
     },
     {
       "type": "paragraph",
-      "content": "Georgia Code §33-43-3 extends supplement offerings and protections to people enrolled in Medicare through disability or ESRD when an insurer sells supplements to people 65 and older. This is a purchase protection, not automatic enrollment in a policy."
+      "content": "Georgia Code 33-43-3(g) requires insurers selling Medicare supplements to older Georgians to offer them to residents eligible for and enrolled in Medicare because of disability or end-stage renal disease (ESRD). You still have to apply for the policy."
     },
     {
       "type": "paragraph",
-      "content": "The statute provides six months after the applicable under-65 Part B enrollment event or receipt of a retroactive eligibility notice. Other qualifying events may apply under state rules. Ask Georgia SHIP to review your dates and coverage notices before assuming that an initial window has expired."
+      "content": "For ordinary enrollment under 65, subsection (h) gives you six months from the applicable Part B enrollment event. It also provides six months from receiving notice that Social Security has retroactively enrolled you in Part B following a retroactive eligibility decision. In the October example, use the receipt date to ask the company for your precise deadline and file promptly."
     },
     {
       "type": "paragraph",
-      "content": "Get a quote for your actual eligibility category and start date. Do not use a premium advertised to someone turning 65 as your budget. Ask the issuer to identify any waiting period, prior-coverage credit and applicable enrollment protection in writing."
-    },
-    {
-      "type": "paragraph",
-      "content": "State and issuer sources: [Georgia Code §33-43-3, 2025 reproduction](https://law.justia.com/codes/georgia/title-33/chapter-43/section-33-43-3/); [Georgia signed HB99, 2019 enrollment amendment](https://gov.georgia.gov/document/signed-legislation/hb-99pdf/download); [Georgia Medicare supplement rules](https://rules.sos.ga.gov/gac/120-2-8); [NAIC state Medigap rules, May 11, 2026](https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf)."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: a 58-year-old receives a retroactive Medicare award months after the Part B date on the card. Keep the notice and ask Georgia SHIP to check the notice-based application period. The card date alone is not enough to evaluate that right."
+      "content": "A replacement Medicare card or an ordinary reminder does not establish retroactive enrollment. If your situation involves a different coverage change, ask Georgia SHIP about qualifying events under state regulations and federal purchase rights. Call **1-866-552-4464** and select option 4."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare coverage and carriers using the same facts",
+      "text": "Compare the first bill and the first covered claim",
       "id": "plan-comparisons"
+    },
+    {
+      "type": "paragraph",
+      "content": "For each carrier, put three dates beside the monthly price. Record when you must apply, when the policy takes effect and when it starts paying for treatment of an existing condition. Ask how prior insurance affects any waiting period. Georgia law bars a preexisting-condition restriction for losses more than six months after coverage takes effect."
+    },
+    {
+      "type": "paragraph",
+      "content": "For a fair comparison, request two quotes for the same letter at your actual age and address. Use the [Georgia supplement chart](/medicare-supplement-plans/georgia/) to compare Plan A with Plan G if offered. Both help with Part B coinsurance. G also covers the Part A deductible and skilled nursing facility coinsurance, two costs left to you by Plan A."
+    },
+    {
+      "type": "paragraph",
+      "content": "A policy starting in November does not automatically pay the patient share on a March procedure because Medicare was backdated. Have the billing office check Medicare’s decision and any insurer covering you on the service date."
     },
     {
       "type": "table",
@@ -93,101 +101,88 @@
       ],
       "rows": [
         [
-          "Original Medicare + Medigap (if available and eligible) + Part D",
-          "Medigap access, premium and uncovered cost sharing; separate prescription coverage",
-          "Will you issue this exact letter under my eligibility category and start date?"
+          "Backdated Part B",
+          "Date of notice receipt",
+          "What proves the application is timely?"
         ],
         [
-          "Medicare Advantage, often with Part D",
-          "County service area, specialist/hospital network, prior authorization, medical annual limit and drug coverage",
-          "Are my treating clinicians and facilities in this specific plan’s network?"
+          "Supplement",
+          "Date benefits start",
+          "What prior coverage counts?"
         ],
         [
-          "Original Medicare with other coverage",
-          "Employer, retiree, Medicaid or other benefits and coordination",
-          "Which payer is primary, and what changes if I enroll or leave?"
+          "Advantage",
+          "Out-of-state follow-up",
+          "Which sites are in network?"
         ]
       ]
     },
     {
-      "type": "paragraph",
-      "content": "For a fair Medigap carrier comparison, request written quotes using the same plan letter, age, ZIP code, eligibility reason, tobacco status and effective date. Ask about discounts, rate changes and whether a pre-existing-condition waiting period applies to your circumstances. Compare the actual insurer and policy, not just a familiar brand."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use our [Georgia Medigap guide](/medicare-supplement-plans/georgia/) and [Georgia Medicare hub](/medicare-by-state/georgia/) for the broader choice. A carrier’s presence in Georgia does not prove it offers your desired policy under your enrollment circumstances. This guide does not rank insurers or supply personalized quotes."
-    },
-    {
-      "type": "paragraph",
-      "content": "Compare Part D plans with the same prescriptions, doses, quantities and pharmacies. Check restrictions and annual costs after any assistance. For Advantage, include expected medical copays and the medical out-of-pocket limit. Record the coverage year and quote date. Medigap cannot pay an Advantage plan’s cost sharing."
-    },
-    {
-      "type": "paragraph",
-      "content": "Compare the same eligible Medigap letter across carriers using the same age, ZIP code and start date. Request the legal issuer name, current premium, discounts and any waiting-period decision. If an insurer will not offer the policy under your circumstances, bring its explanation to Georgia SHIP or the insurance department. Compare Advantage separately by plan ID, county, doctors and prescriptions rather than assuming a familiar brand offers identical benefits across products."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Local treatment and referral checks",
+      "text": "A referral from Columbus to Alabama",
       "id": "local-care"
     },
     {
       "type": "paragraph",
-      "content": "For someone in rural Georgia referred to an Atlanta specialist, list the specialist office, hospital, infusion location and equipment supplier separately. Near Augusta or Columbus, include care across the South Carolina or Alabama border. Verify the exact Advantage plan network or Original Medicare participation at each location; the same health-system name does not establish coverage everywhere."
+      "content": "If the follow-up visit is outside Georgia, ask whether the receiving physician participates in Medicare and accepts assignment. For an Advantage option, give the carrier the Alabama practice address, physician and hospital. Confirm coverage for scheduled care across the state line before relying on a network directory."
+    },
+    {
+      "type": "paragraph",
+      "content": "An Advantage plan’s medical spending limit can help you compare a year with repeated outpatient treatment. Include authorization requirements and individual treatment copays. A supplement works with Original Medicare only."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "ESRD, treatment access and existing insurance",
+      "text": "Kidney failure and the timing of two insurance plans",
       "id": "esrd"
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s [ESRD guide](https://www.medicare.gov/basics/end-stage-renal-disease) explains that dialysis coverage commonly starts in the fourth month, with exceptions such as qualifying home-dialysis training. Transplant timing follows different rules. Ask Social Security to confirm your exact entitlement date."
+      "content": "If you qualify through ESRD, ask Social Security to confirm when Medicare starts. For regular dialysis, the usual start is month four. Certain home training arrangements allow an earlier date. A transplant can depend on hospital admission and the surgery schedule."
     },
     {
       "type": "paragraph",
-      "content": "An employer plan may remain primary during an ESRD coordination period. For disability-based Medicare, employer size and the type of coverage can also affect payment order. Use [Medicare’s who-pays-first guidance](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first) and your benefits administrator before dropping coverage. Review dialysis facilities, transplant centers, specialists and medication administration separately from the monthly premium."
+      "content": "For people who also have employer group insurance, the plan generally pays first during a 30-month ESRD coordination period. Ask the benefits office to put those dates in writing. Waiting until Medicare pays first could take you past your Georgia supplement deadline."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prepare before changing your coverage",
+      "text": "How to submit a retroactive case",
       "id": "apply"
     },
     {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Confirm your Medicare eligibility reason and Part A/B effective dates. Save Social Security notices.",
-        "Ask Georgia SHIP and the insurer whether a protected Medigap application right applies, which letter is offered, and whether there is a deadline or waiting period. Keep retroactive award notices and proof of prior coverage.",
-        "Compare your doctors, treatment facilities and prescriptions under each coverage route. Get written plan documents and an effective date.",
-        "Keep current coverage until replacement approval and coordination are confirmed. Review again when you reach 65."
-      ],
-      "ordered": true
+        "Keep the decision, evidence of receipt and Part B enrollment record together. Ask the insurer which documents it needs to establish the notice date.",
+        "Submit through the insurer’s secure application process and save the receipt. Ask for a written explanation if the company uses the earlier date instead.",
+        "Confirm acceptance, the first premium due and the policy start date before you end other coverage."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prescription costs and financial help",
+      "text": "Check drug coverage before leaving a group plan",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "Medigap does not provide modern Part D prescription coverage. With Original Medicare, compare a separate drug plan; most Medicare Advantage plans include drug coverage. Ask Georgia SHIP about Medicaid, [MSPs](/faqs/medicare-savings-programs/) and [Extra Help applications](https://www.ssa.gov/medicare/part-d-extra-help) if premiums or prescriptions are difficult to afford."
+      "content": "Ask the employer whether taking a stand-alone drug plan could affect other benefits for you or your dependents. Compare the [Georgia Part D plans](/medicare-part-d/georgia/) with the drug benefit of any Advantage plan under consideration using the same pharmacy and refill amounts."
     },
     {
       "type": "paragraph",
-      "content": "For state application routes, see [help paying Medicare costs in Georgia](/medicare-by-state/georgia/help-paying-medicare-costs/). Assistance eligibility is separate from Medigap acceptance."
+      "content": "If the new Part B deduction is difficult to afford, look at [Medicare Savings Programs](/faqs/medicare-savings-programs/) and [help paying Medicare costs in Georgia](/medicare-by-state/georgia/help-paying-medicare-costs/). A counselor can also review Extra Help for prescriptions."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What changes at age 65?",
+      "text": "What a prior award means at 65",
       "id": "turning-65"
     },
     {
       "type": "paragraph",
-      "content": "If you have Part B, reaching 65 starts a new federal Medigap open enrollment opportunity. [Medicare’s Medigap buying guidance](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy) describes this six-month period. Recheck available letters and prices rather than assuming an under-65 policy remains your best fit. Changing Medigap and changing Medicare Advantage or Part D involve separate rules."
+      "content": "Even if you used the retroactive notice provision years earlier, you get federal Medigap open enrollment when you are 65 and have Part B. Use those six months to request current prices and review benefits that may have been too expensive at your first enrollment."
     },
     {
       "type": "heading",
@@ -218,21 +213,13 @@
     },
     {
       "type": "paragraph",
-      "content": "For prescription comparisons, see our [Georgia Part D guide](/medicare-part-d/georgia/). Use the coverage year and plan IDs shown there, then verify current details and apply your own assistance status."
-    },
-    {
-      "type": "paragraph",
-      "content": "Already have coverage and considering a replacement? Read [Changing Medicare Coverage in Georgia](/medicare-by-state/georgia/changing-medicare-coverage/) for state Medigap protections, federal election windows and steps to coordinate the transition."
+      "content": "Explore the [Georgia Medicare hub](/medicare-by-state/georgia/) or review [how to change coverage](/medicare-by-state/georgia/changing-medicare-coverage/) before ending a policy."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review notes",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 9, 2026. Older agency guides are identified by edition; their historical premiums are not presented as current quotes. Verify the coverage year, current premium, application protection and personal eligibility before enrolling."
     },
     {
       "type": "list",
@@ -247,23 +234,23 @@
         "[Coordination of benefits](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first)",
         "[Medigap at 65](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)",
         "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
-        "[Georgia SHIP](https://aging.georgia.gov/georgia-ship)"
-      ],
-      "ordered": false
+        "[Georgia SHIP](https://aging.georgia.gov/georgia-ship)",
+        "[Original Medicare and Medicare Advantage compared](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Can a retroactive Medicare award affect my Georgia Medigap deadline?",
-      "a": "Yes. Georgia law includes a six-month opportunity tied to receipt of a retroactive Part B eligibility notice. Save the notice and ask Georgia SHIP and the issuer to confirm the period for your circumstances."
+      "q": "Does Georgia count from the date printed on a retroactive letter?",
+      "a": "The statute refers to receipt of notice. Keep evidence of when you received it and ask the company to confirm the final application date."
     },
     {
-      "q": "Is Medigap Plan A the same as Medicare Part A?",
-      "a": "No. Part A is Medicare hospital insurance. Medigap Plan A is a private supplemental policy with standardized benefits."
+      "q": "Does the Georgia offer requirement include ESRD?",
+      "a": "Yes. It expressly includes residents qualifying for and enrolled in Medicare because of end-stage renal disease."
     },
     {
-      "q": "Will I have another Medigap opportunity at 65?",
-      "a": "Yes. Having Part B when you turn 65 gives you a new age-65 Medigap open enrollment opportunity. Review your policy options and prices during that window."
+      "q": "Will buying a supplement resolve an old hospital bill?",
+      "a": "Check the date of service against the policy’s effective date. An earlier Medicare award alone does not create earlier supplement coverage."
     }
   ],
   "sources": [
@@ -310,6 +297,11 @@
     [
       "Georgia SHIP",
       "https://aging.georgia.gov/georgia-ship"
+    ],
+    [
+      "Original Medicare and Medicare Advantage compared",
+      "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
     ]
-  ]
+  ],
+  "modified": "2026-12-21"
 }

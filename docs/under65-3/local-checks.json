@@ -1,0 +1,239 @@
+{
+  "checked": "2026-12-21T16:50:13.430Z",
+  "base": "http://localhost:3042",
+  "ok": true,
+  "results": [
+    {
+      "key": "montana-under-65",
+      "url": "http://localhost:3042/medicare-by-state/montana/medicare-under-65/",
+      "words": 1178,
+      "ctaFraction": 0.207,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "georgia-under-65",
+      "url": "http://localhost:3042/medicare-by-state/georgia/medicare-under-65/",
+      "words": 1165,
+      "ctaFraction": 0.195,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "washington-under-65",
+      "url": "http://localhost:3042/medicare-by-state/washington/medicare-under-65/",
+      "words": 1190,
+      "ctaFraction": 0.206,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "colorado-under-65",
+      "url": "http://localhost:3042/medicare-by-state/colorado/medicare-under-65/",
+      "words": 1202,
+      "ctaFraction": 0.205,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "arizona-under-65",
+      "url": "http://localhost:3042/medicare-by-state/arizona/medicare-under-65/",
+      "words": 1235,
+      "ctaFraction": 0.2,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/medicare-supplement-plans/montana/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/montana/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/montana/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/montana/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/montana/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/georgia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/georgia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/georgia/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/georgia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/georgia/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/washington/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/washington/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/washington/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/washington/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/washington/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/colorado/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/colorado/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/colorado/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/colorado/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/colorado/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/arizona/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/arizona/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/arizona/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/arizona/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/arizona/changing-medicare-coverage/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}

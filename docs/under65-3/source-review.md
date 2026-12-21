@@ -1,0 +1,3 @@
+The direct link check encountered a browser challenge on the Justia reproduction of Georgia Code 33-43-3. The separate web reader returned the statute. Subsections (b), (g) and (h) support the preexisting condition limit, disability and ESRD access, and enrollment triggers. The signed Georgia HB 99 also confirms the retroactive notice trigger. The Georgia administrative rules opened in Chrome.
+
+Washington's older disability booklet describes Basic. The current pool eligibility page closes Basic and Basic Plus to new applicants. The revised guide follows the pool's Medical Supplement Plan summary effective January 1, 2027.

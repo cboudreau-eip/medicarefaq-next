@@ -1,0 +1,27 @@
+[
+  {
+    "key": "montana-under-65",
+    "slug": "montana",
+    "path": "/medicare-by-state/montana/medicare-under-65/"
+  },
+  {
+    "key": "georgia-under-65",
+    "slug": "georgia",
+    "path": "/medicare-by-state/georgia/medicare-under-65/"
+  },
+  {
+    "key": "washington-under-65",
+    "slug": "washington",
+    "path": "/medicare-by-state/washington/medicare-under-65/"
+  },
+  {
+    "key": "colorado-under-65",
+    "slug": "colorado",
+    "path": "/medicare-by-state/colorado/medicare-under-65/"
+  },
+  {
+    "key": "arizona-under-65",
+    "slug": "arizona",
+    "path": "/medicare-by-state/arizona/medicare-under-65/"
+  }
+]

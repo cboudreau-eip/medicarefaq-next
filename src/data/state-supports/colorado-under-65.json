@@ -4,28 +4,32 @@
   "name": "Colorado",
   "title": "Medicare Under 65 in Colorado: Eligibility and Coverage",
   "seoTitle": "Medicare Under 65 in Colorado: Eligibility and Coverage",
-  "description": "Compare Medicare before 65 in Colorado, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
-  "checked": "December 4, 2026",
+  "description": "Count Colorado’s six-month Medigap window before 65, document prior insurance and see when the 1.5-times pricing rule applies to a new product.",
+  "checked": "December 21, 2026",
   "date": "2026-12-04",
   "ship": "Colorado SHIP",
   "phone": "1-888-696-7213",
   "shipUrl": "https://www.cms.gov/about-cms/contact/directory/senior-health-insurance-assistance-program-ship/1562026",
   "path": "/medicare-by-state/colorado/medicare-under-65/",
   "keyTakeaways": [
-    "Federal eligibility rules determine when Medicare starts; state supplement rights are a separate question.",
-    "Colorado’s under-65 Medigap window is tied to the first month of Part B enrollment.",
-    "Compare doctors, prescriptions and total costs, then review your options again at 65."
+    "Colorado protects eligible under-65 applications before and during a six-month period tied to Part B.",
+    "Continuous prior coverage can eliminate or reduce a wait for preexisting-condition benefits.",
+    "The 1.5 multiplier applies to a new product filing. Request the approved rate for the specific policy."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Medicare before 65 works in Colorado",
+      "text": "Put three dates on your Colorado insurance calendar",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Colorado residents who start Medicare before 65 should treat the Part B effective date as a planning deadline. State rules protect a six-month Medigap application window without regard to age. Protected acceptance, however, does not mean every carrier charges the same premium or uses an age-65 rate."
+      "content": "Write down the day your old health plan began, the day it ends and the first day of Part B. If you have been in treatment for months, that history can affect what your new supplement pays even when a carrier has to accept you."
+    },
+    {
+      "type": "paragraph",
+      "content": "For instance, with a June Part B start, count June through November for the initial Colorado Medigap window. You can submit a qualifying application in advance. If your Medicare award arrived after June, contact Colorado SHIP with the dates on your letter right away."
     },
     {
       "type": "table",
@@ -50,35 +54,43 @@
     },
     {
       "type": "paragraph",
-      "content": "Review [Medicare’s eligibility pathways](https://www.medicare.gov/basics/get-started-with-medicare/other-paths). For free local counseling, contact [Colorado SHIP](https://www.cms.gov/about-cms/contact/directory/senior-health-insurance-assistance-program-ship/1562026) at **1-888-696-7213**. The optional coverage-comparison form below does not apply for Social Security benefits or determine Medicare eligibility."
+      "content": "For free counseling, call [Colorado SHIP](https://www.cms.gov/about-cms/contact/directory/senior-health-insurance-assistance-program-ship/1562026) at **1-888-696-7213**. The comparison form below cannot enroll you in Medicare or establish eligibility."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Colorado protects a six-month under-65 application period",
+      "text": "What continuous coverage can save you",
       "id": "colorado-medigap-rights"
     },
     {
       "type": "paragraph",
-      "content": "Section 10 of Colorado Regulation 4-3-1 prohibits health-based denial or pricing discrimination for an under-65 application submitted before or during the six months beginning with the first month of Part B enrollment. The rule applies to policies available for sale. Ask the issuer to confirm your dates and the available letter in writing."
+      "content": "Section 10 of Colorado Regulation 4-3-1 protects applicants under 65 who apply before or during the six months starting with their first month enrolled in Part B. For policies available to eligible buyers, an issuer cannot use your diagnosis, claims or medical care to refuse coverage, delay its effectiveness or charge you extra because of health."
     },
     {
       "type": "paragraph",
-      "content": "Creditable prior coverage affects pre-existing-condition exclusions: six continuous months can eliminate an exclusion during protected enrollment; a shorter period reduces it. The regulation also contains under-65 rating standards. Its 1.5-times-age-65 provision is a special case for a newly introduced product, not a universal quote formula. Obtain the actual approved premium for your policy."
+      "content": "What happens to a condition already under treatment depends on your insurance record. If you have at least six continuous months of creditable coverage when you file a qualifying application, the insurer cannot exclude benefits based on a preexisting condition. A shorter qualifying period reduces the exclusion."
     },
     {
       "type": "paragraph",
-      "content": "State and issuer sources: [Colorado Regulation 4-3-1, Section 10](https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=9384)."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative timing: if Part B first begins July 1, the six-month window described by the rule runs through December. Start the application review early enough to document prior coverage and resolve questions. If the award arrives retroactively, ask SHIP to review the notice rather than assuming a fresh six months from the day you read it."
+      "content": "Suppose the insurer confirms that four months count against an otherwise applicable six-month wait. That leaves two months. Ask for the exact date benefits start and what share you would owe in the meantime. An exclusion under a supplement does not change the effective date on your Medicare card."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare coverage and carriers using the same facts",
+      "text": "Why multiplying a premium by 1.5 can mislead you",
       "id": "plan-comparisons"
+    },
+    {
+      "type": "paragraph",
+      "content": "Colorado’s rule describes multiple ways for insurers to meet rating standards, including limits tied to the highest available rate for the specific plan, type and form, and rules for premium adjustments. The provision using 1.5 times the age-65 premium concerns a filing to introduce a new product in Colorado."
+    },
+    {
+      "type": "paragraph",
+      "content": "For a hypothetical new product subject to that provision, a $160 age-65 rate would mean $240 for a younger applicant. You cannot use that calculation to predict your price for a policy already on the market. Ask each carrier to identify the policy form, rating basis, discounts and effective date."
+    },
+    {
+      "type": "paragraph",
+      "content": "Use the [Colorado supplement guide](/medicare-supplement-plans/colorado/) to request like-for-like quotes. For standard and high-deductible Plan G, compare the annual premium difference with the deductible exposure. Ask how a January procedure would be paid before you count the savings from a lower monthly bill."
     },
     {
       "type": "table",
@@ -89,97 +101,88 @@
       ],
       "rows": [
         [
-          "Original Medicare + Medigap + Part D",
-          "Medigap access, premium and uncovered cost sharing; separate prescription coverage",
-          "Will you issue this exact letter under my eligibility category and start date?"
+          "Standard G",
+          "Monthly rate after discounts",
+          "Which policy form was quoted?"
         ],
         [
-          "Medicare Advantage, often with Part D",
-          "County service area, specialist/hospital network, prior authorization, medical annual limit and drug coverage",
-          "Are my treating clinicians and facilities in this specific plan’s network?"
+          "High-deductible G",
+          "Deductible for the coverage year",
+          "What counts toward the deductible?"
         ],
         [
-          "Original Medicare with other coverage",
-          "Employer, retiree, Medicaid or other benefits and coordination",
-          "Which payer is primary, and what changes if I enroll or leave?"
+          "Advantage",
+          "Imaging and specialist charges",
+          "Do both facilities participate?"
         ]
       ]
     },
     {
-      "type": "paragraph",
-      "content": "For a fair Medigap carrier comparison, request written quotes using the same plan letter, age, ZIP code, eligibility reason, tobacco status and effective date. Ask about discounts, rate changes and whether a pre-existing-condition waiting period applies to your circumstances. Compare the actual insurer and policy, not just a familiar brand."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use our [Colorado Medigap guide](/medicare-supplement-plans/colorado/) and [Colorado Medicare hub](/medicare-by-state/colorado/) for the broader choice. A carrier’s presence in Colorado does not prove it offers your desired policy under your enrollment circumstances. This guide does not rank insurers or supply personalized quotes."
-    },
-    {
-      "type": "paragraph",
-      "content": "Ask competing insurers to quote the same letter and effective date, and identify the rating method and any discount expiration. Do not multiply an advertised age-65 rate by 1.5 yourself; the regulation’s special new-product provision does not determine every existing policy’s price."
-    },
-    {
-      "type": "paragraph",
-      "content": "For Part D, compare the same drug names, doses, quantities and pharmacies across plans. Check formulary restrictions and total estimated annual spending, not just the premium. For Advantage, add expected medical copays and the medical out-of-pocket limit. Record the plan year and quote date; Medigap cannot pay an Advantage plan’s cost sharing."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Local treatment and referral checks",
+      "text": "From the Western Slope to the Front Range",
       "id": "local-care"
     },
     {
       "type": "paragraph",
-      "content": "For a Western Slope resident referred to a Front Range specialist, compare both the local treatment team and the referral center. Check follow-up visits, outpatient therapy, equipment suppliers and travel-related access. For an Advantage option, confirm each provider in the exact county plan; the carrier’s statewide brand does not establish participation."
+      "content": "Consider a patient who gets imaging in Grand Junction and travels to Aurora for specialist care. With Original Medicare, check each location for participation and assignment. Ask who reads the scan so you can verify that bill too."
+    },
+    {
+      "type": "paragraph",
+      "content": "For a Medicare Advantage plan available at your home address, request coverage details for both facilities. Ask whether the specialist needs a referral and whether the scan needs advance approval. Include a repeat trip if the specialist cannot use the local images. Compare the plan’s medical spending limit with your remaining costs under Original Medicare plus a supplement."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "ESRD, treatment access and existing insurance",
+      "text": "Keeping dialysis covered when insurance changes",
       "id": "esrd"
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s [ESRD guide](https://www.medicare.gov/basics/end-stage-renal-disease) explains that dialysis coverage commonly starts in the fourth month, with exceptions such as qualifying home-dialysis training. Transplant timing follows different rules. Ask Social Security to confirm your exact entitlement date."
+      "content": "Ask the kidney center how your employer plan and Medicare coordinate before you cancel group insurance. A group plan generally pays first during the 30-month ESRD coordination period. That timeline can differ from your six-month Colorado Medigap opportunity."
     },
     {
       "type": "paragraph",
-      "content": "An employer plan may remain primary during an ESRD coordination period. For disability-based Medicare, employer size and the type of coverage can also affect payment order. Use [Medicare’s who-pays-first guidance](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first) and your benefits administrator before dropping coverage. Review dialysis facilities, transplant centers, specialists and medication administration separately from the monthly premium."
+      "content": "When Medicare eligibility comes from end-stage renal disease, coverage usually begins in the fourth month of regular dialysis. Qualifying home dialysis training can move it earlier. For transplant care, have Social Security confirm the dates using the actual hospital admission and procedure schedule."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prepare before your enrollment window closes",
+      "text": "Build a coverage history the insurer can review",
       "id": "apply"
     },
     {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Confirm your Medicare eligibility reason and Part A/B effective dates. Save Social Security notices.",
-        "Ask Colorado SHIP and the insurer which Colorado Medigap protection applies, which letter is offered and the application deadline. Keep retroactive award notices and proof of prior coverage.",
-        "Compare your doctors, treatment facilities and prescriptions under each coverage route. Get written plan documents and an effective date.",
-        "Keep current coverage until replacement approval and coordination are confirmed. Review again when you reach 65."
-      ],
-      "ordered": true
+        "Request proof of medical coverage from each former plan, including start and end dates. Identify any gaps instead of assuming the insurer will add every month together.",
+        "Ask how much credit the company will allow and whether additional documents would change the result. Save a copy of your dated application.",
+        "Get the approved premium and start date in writing. Check that your next treatment falls inside the coverage you expect before ending another policy."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prescription costs and financial help",
+      "text": "Which drug costs belong in your comparison?",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "Medigap does not provide modern Part D prescription coverage. With Original Medicare, compare a separate drug plan; most Medicare Advantage plans include drug coverage. Ask Colorado SHIP about Medicaid, [MSPs](/faqs/medicare-savings-programs/) and [Extra Help applications](https://www.ssa.gov/medicare/part-d-extra-help) if premiums or prescriptions are difficult to afford."
+      "content": "An infusion billed through Part B can leave medical coinsurance. A tablet filled at the local pharmacy may fall under Part D. Confirm how each medicine is billed so you do not count it twice. Review [Colorado Part D plans](/medicare-part-d/colorado/) alongside Original Medicare or check an Advantage plan’s included prescriptions."
+    },
+    {
+      "type": "paragraph",
+      "content": "See [Colorado help with Medicare costs](/medicare-by-state/colorado/help-paying-medicare-costs/) for local assistance. Ask about [Medicare Savings Programs](/faqs/medicare-savings-programs/) for premiums and Extra Help for pharmacy expenses."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What changes at age 65?",
+      "text": "Repeat the comparison when you reach 65",
       "id": "turning-65"
     },
     {
       "type": "paragraph",
-      "content": "If you have Part B, reaching 65 starts a new federal Medigap open enrollment opportunity. [Medicare’s Medigap buying guidance](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy) describes this six-month period. Recheck available letters and prices rather than assuming an under-65 policy remains your best fit. Changing Medigap and changing Medicare Advantage or Part D involve separate rules."
+      "content": "If you are already on Part B, you have another six-month Medigap opportunity beginning at 65. Ask your current insurer for the renewal price and competitors for offers using the same effective date. Bring forward your coverage records if changing companies."
     },
     {
       "type": "heading",
@@ -210,21 +213,13 @@
     },
     {
       "type": "paragraph",
-      "content": "For a separate comparison of prescription coverage, see our [Colorado Part D guide](/medicare-part-d/colorado/), including 2027 plan IDs, premiums and pharmacy checks. Review prescription coverage separately from medical eligibility and state Medigap protections."
-    },
-    {
-      "type": "paragraph",
-      "content": "Already have coverage and considering a replacement? Read [Changing Medicare Coverage in Colorado](/medicare-by-state/colorado/changing-medicare-coverage/) for state Medigap protections, federal election windows and steps to coordinate the transition."
+      "content": "Explore the [Colorado Medicare hub](/medicare-by-state/colorado/) or review [how to change coverage](/medicare-by-state/colorado/changing-medicare-coverage/) before ending a policy."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review notes",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 4, 2026. Older agency guides are identified by edition; their historical premiums are not presented as current quotes. Verify the coverage year, current premium, application protection and personal eligibility before enrolling."
     },
     {
       "type": "list",
@@ -236,23 +231,24 @@
         "[Medigap at 65](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)",
         "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
         "[Colorado SHIP](https://www.cms.gov/about-cms/contact/directory/senior-health-insurance-assistance-program-ship/1562026)",
-        "[Medicare before 65: disability and ALS](https://www.medicare.gov/basics/get-started-with-medicare/before-65)"
-      ],
-      "ordered": false
+        "[Medicare before 65: disability and ALS](https://www.medicare.gov/basics/get-started-with-medicare/before-65)",
+        "[Colorado open enrollment and rating rule, section 10](https://www.law.cornell.edu/regulations/colorado/3-CCR-702-4-3-1-10)",
+        "[Original Medicare and Medicare Advantage compared](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Does Colorado guarantee an age-65 premium before 65?",
-      "a": "No. Protected enrollment and pricing rules do not mean every under-65 applicant receives the age-65 rate. Request a written quote for the exact product and applicant category."
+      "q": "Does a new quote mean Colorado’s new-product formula applies?",
+      "a": "No. The filing must introduce the product to Colorado. A company can give a new customer a quote for a long-established policy."
     },
     {
-      "q": "Is Medigap Plan A the same as Medicare Part A?",
-      "a": "No. Part A is Medicare hospital insurance. Medigap Plan A is a private supplemental policy with standardized benefits."
+      "q": "Can treatment history disqualify me during protected enrollment?",
+      "a": "Colorado bars a health-based denial in that period. Prior medical coverage can still matter when deciding whether a temporary benefit exclusion applies."
     },
     {
-      "q": "Will I have another Medigap opportunity at 65?",
-      "a": "Yes. Having Part B when you turn 65 gives you a new age-65 Medigap open enrollment opportunity. Review your policy options and prices during that window."
+      "q": "Does a waiting period suspend my Medicare benefits?",
+      "a": "The restriction concerns what the supplemental insurer pays. Medicare processes covered claims under its own rules."
     }
   ],
   "sources": [
@@ -287,6 +283,15 @@
     [
       "Medicare before 65: disability and ALS",
       "https://www.medicare.gov/basics/get-started-with-medicare/before-65"
+    ],
+    [
+      "Colorado open enrollment and rating rule, section 10",
+      "https://www.law.cornell.edu/regulations/colorado/3-CCR-702-4-3-1-10"
+    ],
+    [
+      "Original Medicare and Medicare Advantage compared",
+      "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
     ]
-  ]
+  ],
+  "modified": "2026-12-21"
 }

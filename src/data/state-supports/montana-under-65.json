@@ -4,28 +4,32 @@
   "name": "Montana",
   "title": "Medicare Under 65 in Montana: Eligibility and Coverage",
   "seoTitle": "Medicare Under 65 in Montana: Eligibility and Coverage",
-  "description": "Compare Medicare before 65 in Montana, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
-  "checked": "December 4, 2026",
+  "description": "Check Montana Medigap eligibility before 65, compare written carrier offers and plan for specialist trips from rural communities to Billings.",
+  "checked": "December 21, 2026",
   "date": "2026-12-04",
   "ship": "Montana SHIP",
   "phone": "1-800-551-3191",
   "shipUrl": "https://dphhs.mt.gov/SLTC/aging/SHIP",
   "path": "/medicare-by-state/montana/medicare-under-65/",
   "keyTakeaways": [
-    "Federal eligibility rules determine when Medicare starts; state supplement rights are a separate question.",
-    "Montana CSI confirms under-65 supplement offerings; confirm the exact issuer’s acceptance terms and premium.",
-    "Compare doctors, prescriptions and total costs, then review your options again at 65."
+    "Montana’s insurance regulator confirms supplement options for people with Medicare through disability.",
+    "Ask which policy you can buy and how long you have to apply once Part B starts.",
+    "Compare the cost of the referral trip as well as the bill for the appointment."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Medicare before 65 works in Montana",
+      "text": "A Medicare card arrives in eastern Montana. What comes next?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Montana residents with Medicare disability before 65 have supplemental options, but a company’s willingness to offer coverage and your right to guaranteed acceptance are separate questions. Combine an eligibility check with a realistic map of your local care, regional referrals and prescription access."
+      "content": "If you are 58 and your primary care clinic refers you from Miles City to Billings, start with a practical question. Can you keep using both locations after Medicare begins? Make a list of the clinic, referral hospital and specialists, then take out your card and locate the Part B start date."
+    },
+    {
+      "type": "paragraph",
+      "content": "That date matters even if you have no appointments scheduled yet. You may have a limited time to apply for a Medicare supplement, also called Medigap. First confirm how you qualified for Medicare."
     },
     {
       "type": "table",
@@ -50,35 +54,43 @@
     },
     {
       "type": "paragraph",
-      "content": "Review [Medicare’s eligibility pathways](https://www.medicare.gov/basics/get-started-with-medicare/other-paths). For free local counseling, contact [Montana SHIP](https://dphhs.mt.gov/SLTC/aging/SHIP) at **1-800-551-3191**. The optional coverage-comparison form below does not apply for Social Security benefits or determine Medicare eligibility."
+      "content": "For free counseling, call [Montana SHIP](https://dphhs.mt.gov/SLTC/aging/SHIP) at **1-800-551-3191**. The comparison form below cannot enroll you in Medicare or establish eligibility."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Montana supplemental options need an applicant-specific check",
+      "text": "What Montana says about buying Medigap before 65",
       "id": "montana-medigap-rights"
     },
     {
       "type": "paragraph",
-      "content": "Montana’s insurance regulator, CSI, says companies selling supplements to people over 65 also offer coverage to people under 65. Its general consumer page does not spell out every under-65 application deadline or guarantee every letter. Ask CSI or SHIP to review your eligibility reason, Part B start date and the specific insurer’s terms."
+      "content": "Montana’s Commissioner of Securities and Insurance says companies offering supplements to people over 65 also offer coverage to younger people on Medicare through disability. Ask each company for the letters available to someone with your eligibility reason, the application deadline and whether the company will ask health questions."
     },
     {
       "type": "paragraph",
-      "content": "Blue Cross and Blue Shield of Montana’s own eligibility guidance says a person under 65 with a disability can apply once eligible for Medicare due to disability. Its coverage explanation describes protected enrollment beginning with Part B for people under 65 with certain disabilities. Confirm the exact applicable window and eligible product with that issuer; do not extend one company’s wording to every policy."
+      "content": "Blue Cross and Blue Shield of Montana says applicants under 65 can apply when eligible for Medicare through disability. Its enrollment page describes six months from the Part B effective date. For a March start, ask about filing by August and request a written deadline before waiting until the last month."
     },
     {
       "type": "paragraph",
-      "content": "State and issuer sources: [Montana CSI Medicare guidance](https://csimt.gov/your-insurance/medicare/); [BCBS Montana eligibility and enrollment](https://www.bcbsmt.com/medicare/shop-plans/medicare-supplement/eligibility-and-enrollment); [BCBS Montana supplement explanation](https://www.bcbsmt.com/medicare/basics/how-medicare-works/medicare-supplement)."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: a rural resident sees an attractive premium but relies on a specialist several counties away. Before weighing that premium against Medigap, confirm the specialist, hospital, treatment authorizations and recurring medical copays. The travel pattern may change which coverage route is practical even when both are available."
+      "content": "The general open enrollment language in Montana rule 6.6.507B refers to people who are at least 65 and enrolled in Part B. If you are younger, have SHIP check your specific protection with the issuer, particularly if your notice arrived late or your eligibility is based solely on kidney failure."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare coverage and carriers using the same facts",
+      "text": "How to compare offers when the nearest specialist is far away",
       "id": "plan-comparisons"
+    },
+    {
+      "type": "paragraph",
+      "content": "Use the [Montana supplement guide](/medicare-supplement-plans/montana/) to pick a benefit letter. Request the same version of that letter from Blue Cross and a second carrier using identical address, tobacco information and start date. Note the rate before discounts and any period when the policy will not pay for a condition you already have."
+    },
+    {
+      "type": "paragraph",
+      "content": "If you can buy either standard G or N, look back at your office visits. Plan N can leave copays for office visits and some emergency care, along with Part B excess charges. G covers excess charges. Both leave you responsible for the Part B deductible."
+    },
+    {
+      "type": "paragraph",
+      "content": "For example, saving $22 a month with N gives you $264 annually to put toward additional costs. Ask whether your specialists accept Medicare assignment, then estimate copays for the number of follow-ups you expect. The example uses hypothetical prices."
     },
     {
       "type": "table",
@@ -89,97 +101,88 @@
       ],
       "rows": [
         [
-          "Original Medicare + Medigap + Part D",
-          "Medigap access, premium and uncovered cost sharing; separate prescription coverage",
-          "Will you issue this exact letter under my eligibility category and start date?"
+          "Conventional Medigap",
+          "Same letter from two issuers",
+          "Are ongoing treatments covered from day one?"
         ],
         [
-          "Medicare Advantage, often with Part D",
-          "County service area, specialist/hospital network, prior authorization, medical annual limit and drug coverage",
-          "Are my treating clinicians and facilities in this specific plan’s network?"
+          "Advantage",
+          "Local clinic and Billings hospital",
+          "Is prior approval needed for a referral?"
         ],
         [
-          "Original Medicare with other coverage",
-          "Employer, retiree, Medicaid or other benefits and coordination",
-          "Which payer is primary, and what changes if I enroll or leave?"
+          "Employer coverage",
+          "Payment order",
+          "What changes for dependents?"
         ]
       ]
     },
     {
-      "type": "paragraph",
-      "content": "For a fair Medigap carrier comparison, request written quotes using the same plan letter, age, ZIP code, eligibility reason, tobacco status and effective date. Ask about discounts, rate changes and whether a pre-existing-condition waiting period applies to your circumstances. Compare the actual insurer and policy, not just a familiar brand."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use our [Montana Medigap guide](/medicare-supplement-plans/montana/) and [Montana Medicare hub](/medicare-by-state/montana/) for the broader choice. A carrier’s presence in Montana does not prove it offers your desired policy under your enrollment circumstances. This guide does not rank insurers or supply personalized quotes."
-    },
-    {
-      "type": "paragraph",
-      "content": "BCBS Montana provides an issuer-specific starting point for disability enrollment questions. Request an equivalent written offer from another authorized insurer identified through CSI or Medicare’s comparison tools. Compare the same letter, application protection and effective date; a carrier name or general availability statement is not a guaranteed quote."
-    },
-    {
-      "type": "paragraph",
-      "content": "For Part D, compare the same drug names, doses, quantities and pharmacies across plans. Check formulary restrictions and total estimated annual spending, not just the premium. For Advantage, add expected medical copays and the medical out-of-pocket limit. Record the plan year and quote date; Medigap cannot pay an Advantage plan’s cost sharing."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Local treatment and referral checks",
+      "text": "Build a budget for one referral",
       "id": "local-care"
     },
     {
       "type": "paragraph",
-      "content": "For an eastern Montana resident traveling to Billings, compare the local clinic, regional specialists and any treatment requiring repeated trips. For western Montana care extending into another state, check the actual destination facility. Keep emergency coverage, routine visits and scheduled follow-up care separate when asking about an Advantage network."
+      "content": "Under Original Medicare, check that each office accepts Medicare patients. Ask the hospital whether testing will be billed separately. A conventional supplement helps with covered medical cost sharing. Leave fuel, meals and an overnight stay in the budget unless you confirm a separate benefit."
+    },
+    {
+      "type": "paragraph",
+      "content": "If Medicare Advantage is available where you live, ask the carrier to look up the exact Billings location under the plan sold in your home county. Verify any referral requirements and the annual limit for medical expenses. Medigap cannot cover Advantage copays."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "ESRD, treatment access and existing insurance",
+      "text": "When dialysis or a transplant changes the route",
       "id": "esrd"
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s [ESRD guide](https://www.medicare.gov/basics/end-stage-renal-disease) explains that dialysis coverage commonly starts in the fourth month, with exceptions such as qualifying home-dialysis training. Transplant timing follows different rules. Ask Social Security to confirm your exact entitlement date."
+      "content": "End-stage renal disease (ESRD) has separate Medicare timing rules. Regular dialysis generally leads to coverage in month four. Qualifying home training may bring that forward to the first month. For a transplant, give Social Security the admission and surgery dates."
     },
     {
       "type": "paragraph",
-      "content": "An employer plan may remain primary during an ESRD coordination period. For disability-based Medicare, employer size and the type of coverage can also affect payment order. Use [Medicare’s who-pays-first guidance](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first) and your benefits administrator before dropping coverage. Review dialysis facilities, transplant centers, specialists and medication administration separately from the monthly premium."
+      "content": "Before arranging care in another town, ask the dialysis social worker to confirm an available shift and who pays first if you have group coverage. Check the home equipment supplier separately if you plan to train at home."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prepare before your enrollment window closes",
+      "text": "What to bring to your local Area Agency on Aging",
       "id": "apply"
     },
     {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Confirm your Medicare eligibility reason and Part A/B effective dates. Save Social Security notices.",
-        "Ask Montana SHIP and the insurer which Montana Medigap protection applies, which letter is offered and the application deadline. Keep retroactive award notices and proof of prior coverage.",
-        "Compare your doctors, treatment facilities and prescriptions under each coverage route. Get written plan documents and an effective date.",
-        "Keep current coverage until replacement approval and coordination are confirmed. Review again when you reach 65."
-      ],
-      "ordered": true
+        "Bring the Medicare award, any group coverage end notice and dates of earlier insurance. Ask a Montana SHIP counselor to mark your submission deadline.",
+        "Take written offers and ask which charges remain during the first months of treatment. Include a copy of any discount conditions.",
+        "Call each provider with the exact plan details. Keep your current coverage until you have coordinated the start and end dates."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prescription costs and financial help",
+      "text": "A pharmacy close to home",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "Medigap does not provide modern Part D prescription coverage. With Original Medicare, compare a separate drug plan; most Medicare Advantage plans include drug coverage. Ask Montana SHIP about Medicaid, [MSPs](/faqs/medicare-savings-programs/) and [Extra Help applications](https://www.ssa.gov/medicare/part-d-extra-help) if premiums or prescriptions are difficult to afford."
+      "content": "Check the [Montana Part D options](/medicare-part-d/montana/) for the pharmacy you can reach year-round. Compare a 90-day supply with monthly refills where permitted. If choosing Advantage with drug coverage, check the same medicines under its pharmacy benefit."
+    },
+    {
+      "type": "paragraph",
+      "content": "The [Montana cost assistance guide](/medicare-by-state/montana/help-paying-medicare-costs/) explains where to start if premiums are difficult to pay. Ask about [Medicare Savings Programs](/faqs/medicare-savings-programs/) for Part B and Extra Help for prescription costs."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What changes at age 65?",
+      "text": "Revisit your choices at 65",
       "id": "turning-65"
     },
     {
       "type": "paragraph",
-      "content": "If you have Part B, reaching 65 starts a new federal Medigap open enrollment opportunity. [Medicare’s Medigap buying guidance](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy) describes this six-month period. Recheck available letters and prices rather than assuming an under-65 policy remains your best fit. Changing Medigap and changing Medicare Advantage or Part D involve separate rules."
+      "content": "With Part B already active, the month you reach 65 starts six months of federal Medigap open enrollment. You can seek another eligible letter without a health-based rejection. Bring the renewal price of your existing policy to the comparison and ask what changes if you stay."
     },
     {
       "type": "heading",
@@ -210,21 +213,13 @@
     },
     {
       "type": "paragraph",
-      "content": "For a separate comparison of prescription coverage, see our [Montana Part D guide](/medicare-part-d/montana/), including 2027 plan IDs, premiums and pharmacy checks. Review prescription coverage separately from medical eligibility and state Medigap protections."
-    },
-    {
-      "type": "paragraph",
-      "content": "Already have coverage and considering a replacement? Read [Changing Medicare Coverage in Montana](/medicare-by-state/montana/changing-medicare-coverage/) for state Medigap protections, federal election windows and steps to coordinate the transition."
+      "content": "Explore the [Montana Medicare hub](/medicare-by-state/montana/) or review [how to change coverage](/medicare-by-state/montana/changing-medicare-coverage/) before ending a policy."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review notes",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 4, 2026. Older agency guides are identified by edition; their historical premiums are not presented as current quotes. Verify the coverage year, current premium, application protection and personal eligibility before enrolling."
     },
     {
       "type": "list",
@@ -238,23 +233,24 @@
         "[Medigap at 65](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)",
         "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
         "[Montana SHIP](https://dphhs.mt.gov/SLTC/aging/SHIP)",
-        "[Medicare before 65: disability and ALS](https://www.medicare.gov/basics/get-started-with-medicare/before-65)"
-      ],
-      "ordered": false
+        "[Medicare before 65: disability and ALS](https://www.medicare.gov/basics/get-started-with-medicare/before-65)",
+        "[Montana open enrollment rule 6.6.507B](https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-6.6.507B)",
+        "[Original Medicare and Medicare Advantage compared](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Does Montana’s under-65 availability mean I can switch Medigap any time without underwriting?",
-      "a": "No. CSI cautions that a new company may decline coverage because of health conditions. Have the insurer or SHIP identify a protected application right before replacing a policy."
+      "q": "Can I ask about a Montana supplement before my first appointment?",
+      "a": "Yes. Use your Medicare dates to start the conversation. The timing of a specialist visit does not determine your application period."
     },
     {
-      "q": "Is Medigap Plan A the same as Medicare Part A?",
-      "a": "No. Part A is Medicare hospital insurance. Medigap Plan A is a private supplemental policy with standardized benefits."
+      "q": "Will Plan G cover my trip to Billings?",
+      "a": "Do not budget for mileage or lodging reimbursement from standard Plan G. Check separately for travel assistance."
     },
     {
-      "q": "Will I have another Medigap opportunity at 65?",
-      "a": "Yes. Having Part B when you turn 65 gives you a new age-65 Medigap open enrollment opportunity. Review your policy options and prices during that window."
+      "q": "What if I cannot find a local counselor?",
+      "a": "Call Montana SHIP at 1-800-551-3191 and request a referral to the Area Agency on Aging serving your county."
     }
   ],
   "sources": [
@@ -297,6 +293,15 @@
     [
       "Medicare before 65: disability and ALS",
       "https://www.medicare.gov/basics/get-started-with-medicare/before-65"
+    ],
+    [
+      "Montana open enrollment rule 6.6.507B",
+      "https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-6.6.507B"
+    ],
+    [
+      "Original Medicare and Medicare Advantage compared",
+      "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
     ]
-  ]
+  ],
+  "modified": "2026-12-21"
 }

@@ -4,28 +4,35 @@
   "name": "Washington",
   "title": "Medicare Under 65 in Washington: Eligibility and Coverage",
   "seoTitle": "Medicare Under 65 in Washington: Eligibility and Coverage",
-  "description": "Compare Medicare before 65 in Washington, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
-  "checked": "December 11, 2026",
+  "description": "Check Washington’s 2027 WSHIP county list, provider exception and waiting period if you need coverage alongside Medicare before age 65.",
+  "checked": "December 21, 2026",
   "date": "2026-12-11",
   "ship": "Washington SHIBA",
   "phone": "1-800-562-6900",
   "shipUrl": "https://www.insurance.wa.gov/insurance-resources/medicare/get-free-medicare-help-shiba",
   "path": "/medicare-by-state/washington/medicare-under-65/",
   "keyTakeaways": [
-    "Federal eligibility rules determine when Medicare starts; state supplement rights are a separate question.",
-    "Washington does not generally require under-65 Medigap sales; voluntary offers and WSHIP have distinct eligibility conditions.",
-    "Compare doctors, prescriptions and total costs, then review your options again at 65."
+    "WSHIP lists its Medical Supplement Plan as open to eligible new applicants. Basic and Basic Plus are closed to new enrollment.",
+    "Island, Skagit and Whatcom appear on the 2027 county list after being absent in 2026.",
+    "A provider outside every available Advantage network may qualify you for further review even in an unlisted county."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Medicare before 65 works in Washington",
+      "text": "Which Washington program should I call?",
       "id": "start-here"
     },
     {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "*SHIBA** provides free Medicare counseling. **WSHIP**, the Washington State Health Insurance Pool, offers coverage to people who meet its requirements. If a company has turned down your Medigap application, take the denial to SHIBA and ask whether the pool could be an option."
+      ]
+    },
+    {
       "type": "paragraph",
-      "content": "Washington’s supplement switching protections should not be confused with unlimited first-time access before 65. Some insurer and state-program routes exist, but their conditions differ. Compare the route you qualify for before using a premium chart or assuming your county has an acceptable alternative."
+      "content": "Start with the year you need coverage. A Whatcom County resident reviewing a 2026 handout could overlook an opportunity for January 2027. Before applying, confirm that both Medicare Part A and Part B will be active."
     },
     {
       "type": "table",
@@ -50,39 +57,43 @@
     },
     {
       "type": "paragraph",
-      "content": "Review [Medicare’s eligibility pathways](https://www.medicare.gov/basics/get-started-with-medicare/other-paths). For free local counseling, contact [Washington SHIBA](https://www.insurance.wa.gov/insurance-resources/medicare/get-free-medicare-help-shiba) at **1-800-562-6900**. The optional coverage-comparison form below does not apply for Social Security benefits or determine Medicare eligibility."
+      "content": "For free counseling, call [Washington SHIBA](https://www.insurance.wa.gov/insurance-resources/medicare/get-free-medicare-help-shiba) at **1-800-562-6900**. The comparison form below cannot enroll you in Medicare or establish eligibility."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Washington offers require checking age, enrollment route and county",
+      "text": "What if a private Medigap company says no?",
       "id": "washington-medigap-rights"
     },
     {
       "type": "paragraph",
-      "content": "Washington OIC explains that insurers are not required to offer Medigap to people under 65. Ask about current voluntary offers rather than assuming that either every plan or no plan is available."
+      "content": "Washington generally does not require companies to sell supplements to applicants younger than 65. The state’s approved-plan list can help you identify insurers, but ask which actually accept individual applications at your age and which require an eligible group relationship. Request a written decision for your address."
     },
     {
       "type": "paragraph",
-      "content": "The Washington State Health Insurance Pool’s Medicare eligibility rules require Washington residence, Parts A and B, inadequate access to comprehensive supplemental coverage and no reasonable choice of Advantage plans. Its county assessment is coverage-year specific and includes a provider-related exception. Have WSHIP review the full criteria; county residence alone does not establish eligibility."
+      "content": "To qualify for WSHIP’s Medicare coverage, you must live in Washington and have Parts A and B. You also need a rejection by a carrier, an offer with substantially reduced supplemental coverage or a lack of available comprehensive supplemental coverage. In addition, you must lack a reasonable choice of Medicare Advantage plans under the pool’s criteria."
     },
     {
       "type": "paragraph",
-      "content": "WSHIP’s Basic Plan is a separate coverage option, not a promise that any commercial Plan G or N must accept you. Review its benefit document, premium and separate Part D needs alongside any obtainable Medigap or Advantage offer."
-    },
-    {
-      "type": "paragraph",
-      "content": "State and issuer sources: [Washington OIC Medigap guidance](https://www.insurance.wa.gov/insurance-resources/medicare/health-and-drug-plans/medigap-medicare-supplement-plan-coverage-and-costs); [Washington OIC approved plans, updated December 8, 2026](https://www.insurance.wa.gov/sites/default/files/2025-04/medicare-supp-plans.pdf); [Washington OIC disability coverage guide](https://www.insurance.wa.gov/sites/default/files/2025-03/options-disability-booklet.pdf); [WSHIP eligibility and annual county lists](https://wship.org/coverage/who-is-eligible/); [WSHIP benefit summaries](https://wship.org/coverage/summary-of-benefits/)."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: a rural resident finds that local Advantage plans do not include a treating clinician. Ask WSHIP to assess the provider exception and other eligibility requirements; do not assume a county list alone settles the application."
+      "content": "Keep written offers as well as refusals. If the only concern is the premium, ask WSHIP to evaluate your circumstances before assuming you meet the access test."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare coverage and carriers using the same facts",
+      "text": "Which WSHIP benefit booklet applies to a new member?",
       "id": "plan-comparisons"
+    },
+    {
+      "type": "paragraph",
+      "content": "Use the **Medical Supplement Plan** summary for new applications. WSHIP still publishes Basic and Basic Plus benefits for existing members. Neither plan is open to new enrollment."
+    },
+    {
+      "type": "paragraph",
+      "content": "The January 2027 Medical Supplement Plan pays after Medicare and leaves you responsible for the Part B deductible. Its summary describes a six-month preexisting-condition wait that WSHIP may shorten or waive after reviewing previous health coverage. Request the decision before counting on reimbursement for ongoing care."
+    },
+    {
+      "type": "paragraph",
+      "content": "Compare the pool’s monthly price and benefit limits with written offers from private carriers in the [Washington Medigap guide](/medicare-supplement-plans/washington/). If standard Plan G is available, request its outline and compare hospital charges, outpatient treatment and any first-year restrictions side by side. The pool uses its own contract."
     },
     {
       "type": "table",
@@ -98,9 +109,9 @@
           "Not every approved product is available"
         ],
         [
-          "WSHIP Basic Plan",
-          "Review benefit booklet and application",
-          "County and provider tests matter"
+          "WSHIP Medical Supplement Plan",
+          "Verify the year, county and provider networks",
+          "Basic and Basic Plus are closed to new applicants"
         ],
         [
           "Advantage",
@@ -110,113 +121,71 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Use [Medicare’s standardized Medigap chart](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits) when comparing lettered policies. Plan A leaves the Part A deductible and skilled-nursing coinsurance unpaid. Plan G includes those benefits; Plan N has specified office and emergency-room copays and does not cover Part B excess charges. Neither G nor N covers the Part B deductible. Plans C and F are unavailable to people newly eligible for Medicare from January 1, 2020 onward. Availability and acceptance must be checked separately from benefits."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Coverage route",
-        "What to compare",
-        "Question for the carrier"
-      ],
-      "rows": [
-        [
-          "Original Medicare + Medigap (if available and eligible) + Part D",
-          "Medigap access, premium and uncovered cost sharing; separate prescription coverage",
-          "Will you issue this exact letter under my eligibility category and start date?"
-        ],
-        [
-          "Medicare Advantage, often with Part D",
-          "County service area, specialist/hospital network, prior authorization, medical annual limit and drug coverage",
-          "Are my treating clinicians and facilities in this specific plan’s network?"
-        ],
-        [
-          "Original Medicare with other coverage",
-          "Employer, retiree, Medicaid or other benefits and coordination",
-          "Which payer is primary, and what changes if I enroll or leave?"
-        ]
-      ]
-    },
-    {
-      "type": "paragraph",
-      "content": "For a fair Medigap carrier comparison, request written quotes using the same plan letter, age, ZIP code, eligibility reason, tobacco status and effective date. Ask about discounts, rate changes and whether a pre-existing-condition waiting period applies to your circumstances. Compare the actual insurer and policy, not just a familiar brand."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use our [Washington Medigap guide](/medicare-supplement-plans/washington/) and [Washington Medicare hub](/medicare-by-state/washington/) for the broader choice. A carrier’s presence in Washington does not prove it offers your desired policy under your enrollment circumstances. This guide does not rank insurers or supply personalized quotes."
-    },
-    {
-      "type": "paragraph",
-      "content": "Compare Part D plans with the same prescriptions, doses, quantities and pharmacies. Check restrictions and annual costs after any assistance. For Advantage, include expected medical copays and the medical out-of-pocket limit. Record the coverage year and quote date. Medigap cannot pay an Advantage plan’s cost sharing."
-    },
-    {
-      "type": "paragraph",
-      "content": "OIC’s December 8, 2026 chart identifies an under-65 disability row for United American and a separate HCA Premera group route. The latter includes specific enrollment-kit and residency conditions; it is not interchangeable with ordinary Premera individual coverage. Ask SHIBA to identify the correct route before comparing benefit letters and premiums. The chart’s 2026 and January 2027 entries must not be mixed into a single price comparison."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Local treatment and referral checks",
+      "text": "What changed in the county list for 2027?",
       "id": "local-care"
     },
     {
       "type": "paragraph",
-      "content": "For eastern Washington residents using Spokane care, and southwest residents using Portland specialists, verify each location under the exact contract. Island and rural residents should include ferry or long-distance treatment travel in their practical comparison. A familiar hospital system may have different network status across offices."
+      "content": "WSHIP added Island, Skagit and Whatcom to the list effective January 1, 2027. Yakima and Benton appear in both years. A listing addresses the availability of Advantage choices. You must still meet the residency, Medicare and supplement access requirements."
+    },
+    {
+      "type": "paragraph",
+      "content": "If you live in King County, which is absent from the 2027 list, there is another question to ask. Is your current provider outside **every** Medicare Advantage network available to you? WSHIP says that situation may qualify for review. One plan’s rejection of a claim does not demonstrate that all networks exclude your doctor."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "ESRD, treatment access and existing insurance",
+      "text": "When dialysis and specialist networks differ",
       "id": "esrd"
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s [ESRD guide](https://www.medicare.gov/basics/end-stage-renal-disease) explains that dialysis coverage commonly starts in the fourth month, with exceptions such as qualifying home-dialysis training. Transplant timing follows different rules. Ask Social Security to confirm your exact entitlement date."
+      "content": "A dialysis clinic may participate even when your current kidney specialist does not. Have each Advantage carrier verify the clinic, nephrologist and transplant program individually. Record the plan year, provider location and each answer for the pool’s review."
     },
     {
       "type": "paragraph",
-      "content": "An employer plan may remain primary during an ESRD coordination period. For disability-based Medicare, employer size and the type of coverage can also affect payment order. Use [Medicare’s who-pays-first guidance](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first) and your benefits administrator before dropping coverage. Review dialysis facilities, transplant centers, specialists and medication administration separately from the monthly premium."
+      "content": "For end-stage renal disease, regular dialysis generally leads to Medicare beginning in month four. Qualifying home training can allow month-one coverage. Ask Social Security about timing for a transplant and have the employer check any continuing group insurance."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prepare before changing your coverage",
+      "text": "Build a file for the pool",
       "id": "apply"
     },
     {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Confirm your Medicare eligibility reason and Part A/B effective dates. Save Social Security notices.",
-        "Ask Washington SHIBA and the insurer whether a protected Medigap application right applies, which letter is offered, and whether there is a deadline or waiting period. Keep retroactive award notices and proof of prior coverage.",
-        "Compare your doctors, treatment facilities and prescriptions under each coverage route. Get written plan documents and an effective date.",
-        "Keep current coverage until replacement approval and coordination are confirmed. Review again when you reach 65."
-      ],
-      "ordered": true
+        "Gather your Medicare dates, proof of Washington residence and the carrier letters showing what coverage you could obtain.",
+        "Print the county list for the effective year. For a provider exception, document which plans you checked and when. Ask WSHIP what proof it accepts.",
+        "Send your prior insurance dates for waiting-period review. Call WSHIP at **1-888-277-9135** to confirm the first covered day before dropping another plan."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prescription costs and financial help",
+      "text": "Where do outpatient prescriptions fit?",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "Medigap does not provide modern Part D prescription coverage. With Original Medicare, compare a separate drug plan; most Medicare Advantage plans include drug coverage. Ask Washington SHIBA about Medicaid, [MSPs](/faqs/medicare-savings-programs/) and [Extra Help applications](https://www.ssa.gov/medicare/part-d-extra-help) if premiums or prescriptions are difficult to afford."
+      "content": "The 2027 pool summary covers supplemental costs for certain Part B drugs. It does not include a Part D drug benefit. Give your pharmacist the medicines you take at home and compare [Washington Part D plans](/medicare-part-d/washington/) separately. With Medicare Advantage, check whether the quoted premium already includes drug coverage."
     },
     {
       "type": "paragraph",
-      "content": "For state application routes, see [help paying Medicare costs in Washington](/medicare-by-state/washington/help-paying-medicare-costs/). Assistance eligibility is separate from Medigap acceptance."
+      "content": "For help budgeting, see [Washington assistance options](/medicare-by-state/washington/help-paying-medicare-costs/) and ask about [Medicare Savings Programs](/faqs/medicare-savings-programs/) and Extra Help."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What changes at age 65?",
+      "text": "At 65, compare private supplements again",
       "id": "turning-65"
     },
     {
       "type": "paragraph",
-      "content": "If you have Part B, reaching 65 starts a new federal Medigap open enrollment opportunity. [Medicare’s Medigap buying guidance](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy) describes this six-month period. Recheck available letters and prices rather than assuming an under-65 policy remains your best fit. Changing Medigap and changing Medicare Advantage or Part D involve separate rules."
+      "content": "If you already have Part B, the month you reach 65 opens a six-month federal buying period. A private insurer that declined your application at 60 cannot use health history to reject an eligible application in that window. Ask WSHIP how a new offer affects pool eligibility and coordinate dates before making a change."
     },
     {
       "type": "heading",
@@ -247,21 +216,13 @@
     },
     {
       "type": "paragraph",
-      "content": "For prescription comparisons, see our [Washington Part D guide](/medicare-part-d/washington/). Use the coverage year and plan IDs shown there, then verify current details and apply your own assistance status."
-    },
-    {
-      "type": "paragraph",
-      "content": "Review [changing Medicare coverage in Washington](/medicare-by-state/washington/changing-medicare-coverage/) before replacing an existing policy."
+      "content": "Explore the [Washington Medicare hub](/medicare-by-state/washington/) or review [how to change coverage](/medicare-by-state/washington/changing-medicare-coverage/) before ending a policy."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review notes",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 11, 2026. Older agency guides are identified by edition; their historical premiums are not presented as current quotes. Verify the coverage year, current premium, application protection and personal eligibility before enrolling."
     },
     {
       "type": "list",
@@ -278,23 +239,24 @@
         "[Medigap at 65](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)",
         "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
         "[Washington SHIBA](https://www.insurance.wa.gov/insurance-resources/medicare/get-free-medicare-help-shiba)",
-        "[Medicare standardized supplement benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)"
-      ],
-      "ordered": false
+        "[Medicare standardized supplement benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)",
+        "[WSHIP Medical Supplement Plan, 2027 benefits and waiting periods](https://wship.org/wp-content/uploads/2026/11/2027-WSHIP-Summary-MEDICAL-SUPPLEMENT.pdf)",
+        "[Original Medicare and Medicare Advantage compared](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Is WSHIP automatically available to every Washington resident under 65?",
-      "a": "No. WSHIP evaluates Medicare enrollment, supplemental coverage access and reasonable Advantage choice, including its provider exception. Review the list for the intended coverage year and obtain an eligibility determination."
+      "q": "Can I enroll in the Basic Plan if I find its benefits online?",
+      "a": "WSHIP lists Basic and Basic Plus as closed to new enrollment. Request the Medical Supplement Plan application."
     },
     {
-      "q": "Is Medigap Plan A the same as Medicare Part A?",
-      "a": "No. Part A is Medicare hospital insurance. Medigap Plan A is a private supplemental policy with standardized benefits."
+      "q": "Does living in Skagit County guarantee approval in 2027?",
+      "a": "No. The county listing addresses the Advantage choice test. WSHIP also reviews Medicare enrollment, residence and access to supplemental coverage."
     },
     {
-      "q": "Will I have another Medigap opportunity at 65?",
-      "a": "Yes. Having Part B when you turn 65 gives you a new age-65 Medigap open enrollment opportunity. Review your policy options and prices during that window."
+      "q": "What if my doctor accepts only one available Advantage plan?",
+      "a": "The posted provider exception refers to a current provider outside all available networks. Ask WSHIP to review the specific plans before relying on the exception."
     }
   ],
   "sources": [
@@ -349,6 +311,15 @@
     [
       "Medicare standardized supplement benefits",
       "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+    ],
+    [
+      "WSHIP Medical Supplement Plan, 2027 benefits and waiting periods",
+      "https://wship.org/wp-content/uploads/2026/11/2027-WSHIP-Summary-MEDICAL-SUPPLEMENT.pdf"
+    ],
+    [
+      "Original Medicare and Medicare Advantage compared",
+      "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
     ]
-  ]
+  ],
+  "modified": "2026-12-21"
 }
