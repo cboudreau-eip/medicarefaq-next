@@ -4,28 +4,32 @@
   "name": "Kentucky",
   "title": "Medicare Under 65 in Kentucky: Eligibility and Coverage",
   "seoTitle": "Medicare Under 65 in Kentucky: Eligibility and Coverage",
-  "description": "Compare Medicare before 65 in Kentucky, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
-  "checked": "December 10, 2026",
+  "description": "Calculate Kentucky’s initial Medigap deadline, check the under-65 premium cap and compare traditional and SELECT coverage for your doctors.",
+  "checked": "December 21, 2026",
   "date": "2026-12-10",
   "ship": "Kentucky SHIP",
   "phone": "1-877-293-7447",
   "shipUrl": "https://www.chfs.ky.gov/agencies/dail/dql/Pages/ship.aspx",
   "path": "/medicare-by-state/kentucky/medicare-under-65/",
   "keyTakeaways": [
-    "Federal eligibility rules determine when Medicare starts; state supplement rights are a separate question.",
-    "Kentucky protects qualifying initial under-65 applications, caps premiums using a weighted average aged rate and bars waiting-period or preexisting-condition exclusions for those policies.",
-    "Compare doctors, prescriptions and total costs, then review your options again at 65."
+    "Count from your first month enrolled in Part B for Kentucky’s initial Medigap protection.",
+    "Kentucky limits the price for qualifying applications and bars waiting periods.",
+    "An existing policyholder can use the birthday rule to keep the same plan with a different insurer."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Medicare before 65 works in Kentucky",
+      "text": "Which deadline matters if Part B starts in August?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Kentucky's under-65 supplement rules changed in 2024. Current law protects initial Part B applications for people eligible for Medicare for reasons other than age. Check that an online guide reflects this law before relying on older descriptions of limited access or medical underwriting."
+      "content": "A Kentucky resident who starts Medicare Part B in August at age 57 should mark January on the following year’s calendar. August is month one and January is month six. Kentucky protects qualifying supplement applications filed before or during that period. You can start comparing policies as soon as you know your enrollment date."
+    },
+    {
+      "type": "paragraph",
+      "content": "Find the Part B date on your Medicare card and check it against your award letter. If entitlement was backdated, call SHIP promptly to review your dates before assuming you have six months from receipt."
     },
     {
       "type": "table",
@@ -50,39 +54,43 @@
     },
     {
       "type": "paragraph",
-      "content": "Review [Medicare’s eligibility pathways](https://www.medicare.gov/basics/get-started-with-medicare/other-paths). For free local counseling, contact [Kentucky SHIP](https://www.chfs.ky.gov/agencies/dail/dql/Pages/ship.aspx) at **1-877-293-7447**. The optional coverage-comparison form below does not apply for Social Security benefits or determine Medicare eligibility."
+      "content": "For free counseling, call [Kentucky SHIP](https://www.chfs.ky.gov/agencies/dail/dql/Pages/ship.aspx) at **1-877-293-7447**. The comparison form below cannot enroll you in Medicare or establish eligibility."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Kentucky protects under-65 access with a regulated premium cap",
+      "text": "What Kentucky requires insurers to offer",
       "id": "kentucky-medigap-rights"
     },
     {
       "type": "paragraph",
-      "content": "KRS 304.14-525 covers people under 65 eligible for Medicare for reasons other than age, including disability and ESRD. It protects applications before or during the six months beginning with the first Part B enrollment month and makes available the supplement policies offered for sale in Kentucky."
+      "content": "Kentucky law covers people under 65 who qualify for Medicare for a reason other than age, including disability and end-stage renal disease (ESRD). Under KRS 304.14-525, qualifying initial applicants can choose among supplements offered for sale in Kentucky, subject to federal eligibility rules for specific letters. An insurer cannot reject you because of medical history. These policies cannot impose a waiting period or exclude a preexisting condition."
     },
     {
       "type": "paragraph",
-      "content": "For those protected under-65 policies, the premium cannot exceed the policy's weighted average aged premium rate. The law also prohibits waiting periods and preexisting-condition limitations or exclusions. The weighted average is not necessarily the advertised premium for a person just turning 65."
+      "content": "The premium ceiling uses the policy’s **weighted average aged premium rate**. In calculating it, the insurer gives more weight to age bands with more Kentucky policyholders age 65 or older. A price above the advertised rate for a new 65-year-old can still be within the limit. Ask the company to identify the applicable ceiling in writing."
     },
     {
       "type": "paragraph",
-      "content": "The separate January–June 2024 transition period has expired. Kentucky also has a birthday replacement provision for existing policyholders, which is different from an initial purchase right. Ask Kentucky SHIP to review any later opportunity if your initial enrollment window has passed."
-    },
-    {
-      "type": "paragraph",
-      "content": "State and issuer sources: [Kentucky KRS 304.14-525](https://apps.legislature.ky.gov/Law/statutes/statute.aspx?id=54225); [Kentucky Department of Insurance 2026 supplement guide](https://insurance.ky.gov/PPC/Documents/MSGuide.5.2026.pdf)."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: a 55-year-old starting Part B finds a 2021 article saying younger applicants may face underwriting. Use the current statute and confirm the protected application with the issuer. An old guide should not override the newer statutory protection."
+      "content": "If you had Part B before 2024, the special six-month transition that began in January 2024 has ended. Ask SHIP to check whether another event now protects your application."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare coverage and carriers using the same facts",
+      "text": "Compare a conventional supplement with Medicare SELECT",
       "id": "plan-comparisons"
+    },
+    {
+      "type": "paragraph",
+      "content": "Kentucky’s 2026 insurance guide lists standard G and N from Aetna Health and Life and Anthem Health Plans of Kentucky. Anthem also appears under SELECT offerings. Ask for two standard Plan G quotes with the same starting date before considering a SELECT price. Confirm current sales and the full legal name of each issuer."
+    },
+    {
+      "type": "paragraph",
+      "content": "A SELECT contract can require particular providers for full benefits. If the premium saves $30 a month, that is $360 a year. Ask what one planned hospital stay outside the network could leave you paying before deciding whether the savings are worthwhile."
+    },
+    {
+      "type": "paragraph",
+      "content": "For frequent specialist visits, use the [Kentucky Medigap guide](/medicare-supplement-plans/kentucky/) to compare G with N. Both leave the Part B deductible unpaid. Plan N can add visit copays and leaves Part B excess charges to you."
     },
     {
       "type": "table",
@@ -110,113 +118,71 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Compare benefits using [Medicare’s standardized Medigap chart](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits). Plan A leaves the Part A deductible and skilled-nursing coinsurance unpaid. Plan G includes those benefits; Plan N has specified office and emergency-room copays and does not cover Part B excess charges. Neither G nor N covers the Part B deductible. Availability must be checked separately. Plans C and F are unavailable to people newly eligible for Medicare from January 1, 2020 onward."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Coverage route",
-        "What to compare",
-        "Question for the carrier"
-      ],
-      "rows": [
-        [
-          "Original Medicare + Medigap (if available and eligible) + Part D",
-          "Medigap access, premium and uncovered cost sharing; separate prescription coverage",
-          "Will you issue this exact letter under my eligibility category and start date?"
-        ],
-        [
-          "Medicare Advantage, often with Part D",
-          "County service area, specialist/hospital network, prior authorization, medical annual limit and drug coverage",
-          "Are my treating clinicians and facilities in this specific plan’s network?"
-        ],
-        [
-          "Original Medicare with other coverage",
-          "Employer, retiree, Medicaid or other benefits and coordination",
-          "Which payer is primary, and what changes if I enroll or leave?"
-        ]
-      ]
-    },
-    {
-      "type": "paragraph",
-      "content": "For a fair Medigap carrier comparison, request written quotes using the same plan letter, age, ZIP code, eligibility reason, tobacco status and effective date. Ask about discounts, rate changes and whether a pre-existing-condition waiting period applies to your circumstances. Compare the actual insurer and policy, not just a familiar brand."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use our [Kentucky Medigap guide](/medicare-supplement-plans/kentucky/) and [Kentucky Medicare hub](/medicare-by-state/kentucky/) for the broader choice. A carrier’s presence in Kentucky does not prove it offers your desired policy under your enrollment circumstances. This guide does not rank insurers or supply personalized quotes."
-    },
-    {
-      "type": "paragraph",
-      "content": "Compare Part D plans with the same prescriptions, doses, quantities and pharmacies. Check restrictions and annual costs after any assistance. For Advantage, include expected medical copays and the medical out-of-pocket limit. Record the coverage year and quote date. Medigap cannot pay an Advantage plan’s cost sharing."
-    },
-    {
-      "type": "paragraph",
-      "content": "The state’s 2026 guide lists Aetna Health and Life Insurance Company, Anthem Health Plans of Kentucky and Erie Family Life among supplement issuers, with Plan G and N entries. These are dated directory examples, not rankings or current quotes. Compare the same letter, confirm under-65 application terms and ask whether the product is conventional or SELECT. Anthem's directory entries include SELECT products, which need a separate network review."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Local treatment and referral checks",
+      "text": "From northern Kentucky to Cincinnati for surgery",
       "id": "local-care"
     },
     {
       "type": "paragraph",
-      "content": "For northern Kentucky residents receiving care in Cincinnati, or western Kentucky residents referred across state lines, include those locations in the comparison. For eastern Kentucky, account for travel to regional specialty centers. Verify each treatment facility under the specific Advantage plan or Original Medicare, including outpatient infusions, rehabilitation and equipment."
+      "content": "A Covington patient may have an exam locally and an operation in Ohio. With conventional Medigap, verify that the surgeon and facility accept Original Medicare. For SELECT, check the policy’s participating hospitals too. For a Medicare Advantage alternative, provide the exact plan name and confirm the surgeon, anesthesiology group and follow-up clinic separately."
+    },
+    {
+      "type": "paragraph",
+      "content": "Request the authorization rules and annual medical spending limit from the Advantage carrier. Medigap cannot pay that plan’s cost sharing."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "ESRD, treatment access and existing insurance",
+      "text": "If kidney failure started your Medicare coverage",
       "id": "esrd"
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s [ESRD guide](https://www.medicare.gov/basics/end-stage-renal-disease) explains that dialysis coverage commonly starts in the fourth month, with exceptions such as qualifying home-dialysis training. Transplant timing follows different rules. Ask Social Security to confirm your exact entitlement date."
+      "content": "Regular dialysis generally leads to Medicare in month four. Qualifying home dialysis training can bring coverage forward to month one. For transplant care, take admission and surgery dates to Social Security for a separate determination."
     },
     {
       "type": "paragraph",
-      "content": "An employer plan may remain primary during an ESRD coordination period. For disability-based Medicare, employer size and the type of coverage can also affect payment order. Use [Medicare’s who-pays-first guidance](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first) and your benefits administrator before dropping coverage. Review dialysis facilities, transplant centers, specialists and medication administration separately from the monthly premium."
+      "content": "Ask the dialysis center to confirm when an employer plan pays first. That payment schedule does not tell you when Kentucky’s six-month supplement protection expires."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prepare before changing your coverage",
+      "text": "Changing companies on your birthday",
       "id": "apply"
     },
     {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Confirm your Medicare eligibility reason and Part A/B effective dates. Save Social Security notices.",
-        "Ask Kentucky SHIP and the insurer whether a protected Medigap application right applies, which letter is offered, and whether there is a deadline or waiting period. Keep retroactive award notices and proof of prior coverage.",
-        "Compare your doctors, treatment facilities and prescriptions under each coverage route. Get written plan documents and an effective date.",
-        "Keep current coverage until replacement approval and coordination are confirmed. Review again when you reach 65."
-      ],
-      "ordered": true
+        "Check your existing letter and policy type. Kentucky’s [birthday rule](/blog/kentucky-birthday-rule/) requires existing Medigap coverage when you apply.",
+        "Request the same plan from a different insurer during the 60-day window starting on your birthday. A change from N to G falls outside that protection.",
+        "Compare the written renewal and replacement rates. Secure the new start date before terminating your current contract."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prescription costs and financial help",
+      "text": "Include medication costs in the quote",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "Medigap does not provide modern Part D prescription coverage. With Original Medicare, compare a separate drug plan; most Medicare Advantage plans include drug coverage. Ask Kentucky SHIP about Medicaid, [MSPs](/faqs/medicare-savings-programs/) and [Extra Help applications](https://www.ssa.gov/medicare/part-d-extra-help) if premiums or prescriptions are difficult to afford."
+      "content": "A new supplement does not cover Part D prescriptions. Add a [Kentucky drug plan](/medicare-part-d/kentucky/) to your Original Medicare estimate and compare your pharmacy’s annual cost against an Advantage plan with drug benefits."
     },
     {
       "type": "paragraph",
-      "content": "For state application routes, see [help paying Medicare costs in Kentucky](/medicare-by-state/kentucky/help-paying-medicare-costs/). Assistance eligibility is separate from Medigap acceptance."
+      "content": "If Part B premiums strain your budget, check [Medicare Savings Programs](/faqs/medicare-savings-programs/). The [Kentucky application guide](/medicare-by-state/kentucky/help-paying-medicare-costs/) also points to help with drug bills through Extra Help."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What changes at age 65?",
+      "text": "Reprice your policy at 65",
       "id": "turning-65"
     },
     {
       "type": "paragraph",
-      "content": "If you have Part B, reaching 65 starts a new federal Medigap open enrollment opportunity. [Medicare’s Medigap buying guidance](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy) describes this six-month period. Recheck available letters and prices rather than assuming an under-65 policy remains your best fit. Changing Medigap and changing Medicare Advantage or Part D involve separate rules."
+      "content": "The first month you have Part B at age 65 or older begins six months of federal Medigap open enrollment. Ask for rates across several letters. This is an opportunity to change benefits even if you previously used Kentucky’s same-plan birthday option."
     },
     {
       "type": "heading",
@@ -247,25 +213,13 @@
     },
     {
       "type": "paragraph",
-      "content": "For prescription comparisons, see our [Kentucky Part D guide](/medicare-part-d/kentucky/). Use the coverage year and plan IDs shown there, then verify current details and apply your own assistance status."
-    },
-    {
-      "type": "paragraph",
-      "content": "Already have a supplement? Review the [Kentucky birthday rule guide](/blog/kentucky-birthday-rule/) for replacement context, then confirm your own dates and eligibility before canceling coverage."
-    },
-    {
-      "type": "paragraph",
-      "content": "Already have coverage and considering a replacement? Read [Changing Medicare Coverage in Kentucky](/medicare-by-state/kentucky/changing-medicare-coverage/) for state Medigap protections, federal election windows and steps to coordinate the transition."
+      "content": "Explore the [Kentucky Medicare hub](/medicare-by-state/kentucky/) or review [how to change coverage](/medicare-by-state/kentucky/changing-medicare-coverage/) before ending a policy."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review notes",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 10, 2026. Older agency guides are identified by edition; their historical premiums are not presented as current quotes. Verify the coverage year, current premium, application protection and personal eligibility before enrolling."
     },
     {
       "type": "list",
@@ -279,23 +233,23 @@
         "[Medigap at 65](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)",
         "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
         "[Kentucky SHIP](https://www.chfs.ky.gov/agencies/dail/dql/Pages/ship.aspx)",
-        "[Medicare standardized supplement benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)"
-      ],
-      "ordered": false
+        "[Medicare standardized supplement benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)",
+        "[Original Medicare and Medicare Advantage compared](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Does Kentucky’s under-65 premium cap guarantee the advertised age-65 price?",
-      "a": "No. The statute uses a weighted average aged premium rate for the policy. Request a current under-65 quote and confirmation of the protected enrollment terms rather than assuming the lowest age-65 advertisement applies."
+      "q": "Does Kentucky cap my premium at the lowest age-65 price?",
+      "a": "No. The ceiling for a protected initial purchase reflects the age distribution of older Kentucky customers on that policy."
     },
     {
-      "q": "Is Medigap Plan A the same as Medicare Part A?",
-      "a": "No. Part A is Medicare hospital insurance. Medigap Plan A is a private supplemental policy with standardized benefits."
+      "q": "Can the issuer make me wait for benefits for an existing illness?",
+      "a": "Kentucky bars that restriction on qualifying initial under-65 policies under KRS 304.14-525."
     },
     {
-      "q": "Will I have another Medigap opportunity at 65?",
-      "a": "Yes. Having Part B when you turn 65 gives you a new age-65 Medigap open enrollment opportunity. Review your policy options and prices during that window."
+      "q": "Can I buy my first policy through the birthday rule?",
+      "a": "You need an active supplement to use that provision. A first-time buyer should check the Part B enrollment date."
     }
   ],
   "sources": [
@@ -338,6 +292,11 @@
     [
       "Medicare standardized supplement benefits",
       "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+    ],
+    [
+      "Original Medicare and Medicare Advantage compared",
+      "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
     ]
-  ]
+  ],
+  "modified": "2026-12-21"
 }

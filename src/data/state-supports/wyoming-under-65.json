@@ -4,28 +4,32 @@
   "name": "Wyoming",
   "title": "Medicare Under 65 in Wyoming: Eligibility and Coverage",
   "seoTitle": "Medicare Under 65 in Wyoming: Eligibility and Coverage",
-  "description": "Compare Medicare before 65 in Wyoming, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
-  "checked": "December 11, 2026",
+  "description": "Compare Wyoming Health Insurance Pool Brown and Gold coverage before age 65, find your income level and check costs for out-of-state medical care.",
+  "checked": "December 21, 2026",
   "date": "2026-12-11",
   "ship": "Wyoming State Health Insurance Information Program (WSHIIP)",
   "phone": "1-800-856-4398",
   "shipUrl": "https://www.wyomingseniors.com/services/wyoming-state-health-insurance-information-program",
   "path": "/medicare-by-state/wyoming/medicare-under-65/",
   "keyTakeaways": [
-    "Federal eligibility rules determine when Medicare starts; state supplement rights are a separate question.",
-    "Wyoming’s WHIP Medicare Disabled coverage remains a distinct option to investigate; compare Brown and Gold terms, income levels and benefit limits.",
-    "Compare doctors, prescriptions and total costs, then review your options again at 65."
+    "Wyoming kept the Medicare Disabled portion of its health insurance pool open when the non-disabled plan closed.",
+    "Brown and Gold describe pool benefits. Level 1 and Level 2 depend on financial information.",
+    "Call the administrator for current rates before using a premium from an older rate sheet."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Medicare before 65 works in Wyoming",
+      "text": "Is Wyoming’s insurance pool still open?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Wyoming residents with Medicare before 65 should include the Wyoming Health Insurance Pool in their coverage review. Its Medicare Disabled plans have their own benefit designs and application terms. They should not be treated as ordinary lettered Medigap policies or confused with the pool’s closed non-disabled program."
+      "content": "If you found a notice saying the Wyoming Health Insurance Pool closed in 2015, check which program it describes. The closure affected the non-disabled plan. The Wyoming Department of Insurance still lists **WHIP Medicare Disabled** coverage for qualifying residents under 65 who have Medicare through disability."
+    },
+    {
+      "type": "paragraph",
+      "content": "Two organizations can help. Blue Cross Blue Shield of Wyoming administers WHIP and answers application questions at **1-800-442-2376**. WSHIIP is the free counseling program that can help you evaluate the pool alongside other coverage. First, identify the basis of your Medicare award."
     },
     {
       "type": "table",
@@ -50,39 +54,43 @@
     },
     {
       "type": "paragraph",
-      "content": "Review [Medicare’s eligibility pathways](https://www.medicare.gov/basics/get-started-with-medicare/other-paths). For free local counseling, contact [Wyoming State Health Insurance Information Program (WSHIIP)](https://www.wyomingseniors.com/services/wyoming-state-health-insurance-information-program) at **1-800-856-4398**. The optional coverage-comparison form below does not apply for Social Security benefits or determine Medicare eligibility."
+      "content": "For free counseling, call [Wyoming State Health Insurance Information Program (WSHIIP)](https://www.wyomingseniors.com/services/wyoming-state-health-insurance-information-program) at **1-800-856-4398**. The comparison form below cannot enroll you in Medicare or establish eligibility."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Wyoming’s WHIP Medicare Disabled plans deserve a separate comparison",
+      "text": "How your tax return affects the WHIP quote",
       "id": "wyoming-medigap-rights"
     },
     {
       "type": "paragraph",
-      "content": "Wyoming DOI says the pool’s non-disabled plan closed at the end of 2015, while Medicare Disabled coverage continues for qualifying people under 65. Ask the administrator to confirm your eligibility basis and current application requirements."
+      "content": "Have your latest federal Form 1040 available when you call. The pool uses adjusted gross income and filing status to determine whether Level 1 or Level 2 applies. Ask what documentation to provide if your household income has changed or you did not file. Avoid choosing the lowest price from a rate sheet before the administrator confirms your level."
     },
     {
       "type": "paragraph",
-      "content": "The DOI describes Brown, a high-deductible option, and Gold. Income and tax filing status determine the applicable level. These names are not Medigap Plan G or high-deductible G; request the actual benefit booklet before comparing them."
+      "content": "The state’s posted monthly rates carry a July 1, 2025 effective date. Request the amount for the month you want coverage to begin, along with the application and current benefit booklets. Obtain written confirmation of eligibility, when benefits start and any waiting periods."
     },
     {
       "type": "paragraph",
-      "content": "The DOI page lists lifetime payment limits of $750,000 for Brown and $1,250,000 for Gold. Its linked rate sheets are dated July 2025. Obtain current prices and confirm benefit limits and any waiting periods before making a decision; do not label the older rates as 2027 quotes."
-    },
-    {
-      "type": "paragraph",
-      "content": "State and issuer sources: [Wyoming DOI WHIP plans, application and benefit booklets](https://doi.wyo.gov/consumers/whip); [Wyoming DOI consumer assistance](https://doi.wyo.gov/consumers/information)."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: a 58-year-old compares a WHIP Brown offer with a commercial supplement. Request both benefit documents and compare deductibles, remaining cost sharing, acceptance conditions and lifetime limits. Similar names or monthly premiums do not mean equivalent protection."
+      "content": "Wyoming generally does not require commercial Medigap issuers to sell to everyone under 65. If an agent offers you a private supplement, request a separate written offer. A pool eligibility decision cannot establish that another insurer will take you."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare coverage and carriers using the same facts",
+      "text": "Brown or Gold for a year with heavy medical bills?",
       "id": "plan-comparisons"
+    },
+    {
+      "type": "paragraph",
+      "content": "Brown is the high-deductible pool option. The state lists lifetime maximum payments of **$750,000 for Brown** and **$1,250,000 for Gold**. These are ceilings on what the pool pays over time. They do not cap your annual share of medical costs."
+    },
+    {
+      "type": "paragraph",
+      "content": "Ask the administrator to work through two examples using your assigned level. First, price a year with regular office visits and lab work. Then add an inpatient stay and rehabilitation. For each example, total twelve premiums, deductible costs and amounts left unpaid after Medicare and WHIP. Ask which payments count toward the lifetime maximum."
+    },
+    {
+      "type": "paragraph",
+      "content": "Gold and Brown have their own contracts. Use the [Wyoming supplement guide](/medicare-supplement-plans/wyoming/) to compare any commercial Plan G or high-deductible G offer using its own deductible and exclusions."
     },
     {
       "type": "table",
@@ -110,113 +118,71 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Use [Medicare’s standardized Medigap chart](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits) when comparing lettered policies. Plan A leaves the Part A deductible and skilled-nursing coinsurance unpaid. Plan G includes those benefits; Plan N has specified office and emergency-room copays and does not cover Part B excess charges. Neither G nor N covers the Part B deductible. Plans C and F are unavailable to people newly eligible for Medicare from January 1, 2020 onward. Availability and acceptance must be checked separately from benefits."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Coverage route",
-        "What to compare",
-        "Question for the carrier"
-      ],
-      "rows": [
-        [
-          "Original Medicare + Medigap (if available and eligible) + Part D",
-          "Medigap access, premium and uncovered cost sharing; separate prescription coverage",
-          "Will you issue this exact letter under my eligibility category and start date?"
-        ],
-        [
-          "Medicare Advantage, often with Part D",
-          "County service area, specialist/hospital network, prior authorization, medical annual limit and drug coverage",
-          "Are my treating clinicians and facilities in this specific plan’s network?"
-        ],
-        [
-          "Original Medicare with other coverage",
-          "Employer, retiree, Medicaid or other benefits and coordination",
-          "Which payer is primary, and what changes if I enroll or leave?"
-        ]
-      ]
-    },
-    {
-      "type": "paragraph",
-      "content": "For a fair Medigap carrier comparison, request written quotes using the same plan letter, age, ZIP code, eligibility reason, tobacco status and effective date. Ask about discounts, rate changes and whether a pre-existing-condition waiting period applies to your circumstances. Compare the actual insurer and policy, not just a familiar brand."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use our [Wyoming Medigap guide](/medicare-supplement-plans/wyoming/) and [Wyoming Medicare hub](/medicare-by-state/wyoming/) for the broader choice. A carrier’s presence in Wyoming does not prove it offers your desired policy under your enrollment circumstances. This guide does not rank insurers or supply personalized quotes."
-    },
-    {
-      "type": "paragraph",
-      "content": "Compare Part D plans with the same prescriptions, doses, quantities and pharmacies. Check restrictions and annual costs after any assistance. For Advantage, include expected medical copays and the medical out-of-pocket limit. Record the coverage year and quote date. Medigap cannot pay an Advantage plan’s cost sharing."
-    },
-    {
-      "type": "paragraph",
-      "content": "Blue Cross Blue Shield of Wyoming administers WHIP according to DOI. Compare its Brown and Gold pool offers separately from any commercial supplement a carrier agrees to issue and from county-specific Advantage plans. Ask whether the person answering is quoting the pool or a private lettered policy, and record the coverage level, benefit limits and separate drug coverage costs."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Local treatment and referral checks",
+      "text": "When the nearest specialist is in Colorado",
       "id": "local-care"
     },
     {
       "type": "paragraph",
-      "content": "For Wyoming residents traveling to Billings, Denver or Salt Lake City, verify the exact out-of-state providers and treatment sites. Include local follow-up appointments and equipment suppliers. For an Advantage offer, check the county service area, routine out-of-area rules and authorizations before relying on a referral-center name."
+      "content": "For a Cheyenne resident referred to Fort Collins, the first call is to the practice. Does it accept Medicare at the location where you will be seen? Next ask WHIP how it processes a Colorado provider’s claim and whether you must submit paperwork yourself."
+    },
+    {
+      "type": "paragraph",
+      "content": "If a Medicare Advantage plan serves your Wyoming address, check the facility and clinician against that specific network. Ask about referrals and authorization for repeat visits. Include mileage, overnight stays and the cost of an accompanying caregiver in your own estimate."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "ESRD, treatment access and existing insurance",
+      "text": "Kidney treatment and pool eligibility",
       "id": "esrd"
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s [ESRD guide](https://www.medicare.gov/basics/end-stage-renal-disease) explains that dialysis coverage commonly starts in the fourth month, with exceptions such as qualifying home-dialysis training. Transplant timing follows different rules. Ask Social Security to confirm your exact entitlement date."
+      "content": "If your only basis for Medicare is end-stage renal disease, ask WHIP for an eligibility determination before budgeting for Brown or Gold. The state describes the program in terms of disability. A dialysis schedule alone cannot establish pool acceptance."
     },
     {
       "type": "paragraph",
-      "content": "An employer plan may remain primary during an ESRD coordination period. For disability-based Medicare, employer size and the type of coverage can also affect payment order. Use [Medicare’s who-pays-first guidance](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first) and your benefits administrator before dropping coverage. Review dialysis facilities, transplant centers, specialists and medication administration separately from the monthly premium."
+      "content": "Regular dialysis usually starts the Medicare clock toward coverage in month four. Certain home training programs allow an earlier start. For a transplant, verify the admission and procedure dates with Social Security. If you have group coverage, coordinate payment order with the employer and the treatment center."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prepare before changing your coverage",
+      "text": "What to request before switching",
       "id": "apply"
     },
     {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Confirm your Medicare eligibility reason and Part A/B effective dates. Save Social Security notices.",
-        "Ask Wyoming State Health Insurance Information Program (WSHIIP) and the insurer whether a protected Medigap application right applies, which letter is offered, and whether there is a deadline or waiting period. Keep retroactive award notices and proof of prior coverage.",
-        "Compare your doctors, treatment facilities and prescriptions under each coverage route. Get written plan documents and an effective date.",
-        "Keep current coverage until replacement approval and coordination are confirmed. Review again when you reach 65."
-      ],
-      "ordered": true
+        "Get your WHIP level, proposed start date and both benefit summaries in writing.",
+        "Ask a commercial insurer for the exact policy form and a decision on your application. If you already own Medigap, ask WSHIIP about Wyoming’s birthday replacement protection for equal or lesser benefits. Do not assume a pool card qualifies.",
+        "Keep current coverage until you have reconciled all end dates and checked for any gaps in prescription benefits."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prescription costs and financial help",
+      "text": "Budget for drugs separately",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "Medigap does not provide modern Part D prescription coverage. With Original Medicare, compare a separate drug plan; most Medicare Advantage plans include drug coverage. Ask Wyoming State Health Insurance Information Program (WSHIIP) about Medicaid, [MSPs](/faqs/medicare-savings-programs/) and [Extra Help applications](https://www.ssa.gov/medicare/part-d-extra-help) if premiums or prescriptions are difficult to afford."
+      "content": "Bring a list of medications, doses and refill quantities to your counselor. With Original Medicare, use the [Wyoming Part D guide](/medicare-part-d/wyoming/) to check retail and mail-order prices. An Advantage plan may include prescriptions, so check its formulary before adding a second premium to the estimate."
     },
     {
       "type": "paragraph",
-      "content": "For state application routes, see [help paying Medicare costs in Wyoming](/medicare-by-state/wyoming/help-paying-medicare-costs/). Assistance eligibility is separate from Medigap acceptance."
+      "content": "WHIP income levels do not decide eligibility for [Medicare Savings Programs](/faqs/medicare-savings-programs/) or Part D Extra Help. See [Wyoming cost assistance](/medicare-by-state/wyoming/help-paying-medicare-costs/) for those separate applications."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What changes at age 65?",
+      "text": "Before the pool’s under-65 coverage ends",
       "id": "turning-65"
     },
     {
       "type": "paragraph",
-      "content": "If you have Part B, reaching 65 starts a new federal Medigap open enrollment opportunity. [Medicare’s Medigap buying guidance](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy) describes this six-month period. Recheck available letters and prices rather than assuming an under-65 policy remains your best fit. Changing Medigap and changing Medicare Advantage or Part D involve separate rules."
+      "content": "Request your final covered date from WHIP well before your birthday. If you have Part B when you turn 65, federal Medigap open enrollment lasts six months beginning that month. Compare offers early enough to coordinate the first premium and effective date with the end of pool benefits."
     },
     {
       "type": "heading",
@@ -247,21 +213,13 @@
     },
     {
       "type": "paragraph",
-      "content": "For prescription comparisons, see our [Wyoming Part D guide](/medicare-part-d/wyoming/). Use the coverage year and plan IDs shown there, then verify current details and apply your own assistance status."
-    },
-    {
-      "type": "paragraph",
-      "content": "Review [changing Medicare coverage in Wyoming](/medicare-by-state/wyoming/changing-medicare-coverage/) before replacing an existing policy."
+      "content": "Explore the [Wyoming Medicare hub](/medicare-by-state/wyoming/) or review [how to change coverage](/medicare-by-state/wyoming/changing-medicare-coverage/) before ending a policy."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review notes",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 11, 2026. Older agency guides are identified by edition; their historical premiums are not presented as current quotes. Verify the coverage year, current premium, application protection and personal eligibility before enrolling."
     },
     {
       "type": "list",
@@ -275,23 +233,24 @@
         "[Medigap at 65](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)",
         "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
         "[Wyoming State Health Insurance Information Program (WSHIIP)](https://www.wyomingseniors.com/services/wyoming-state-health-insurance-information-program)",
-        "[Medicare standardized supplement benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)"
-      ],
-      "ordered": false
+        "[Medicare standardized supplement benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)",
+        "[NAIC state Medigap rules, May 2026](https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf)",
+        "[Original Medicare and Medicare Advantage compared](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Did Wyoming close all WHIP coverage?",
-      "a": "No. DOI distinguishes the closed non-disabled plan from continuing Medicare Disabled coverage. Confirm current eligibility, rates and benefit terms with the administrator before applying."
+      "q": "Who tells me which WHIP level applies?",
+      "a": "Blue Cross Blue Shield of Wyoming administers the pool. Ask which tax year it needs and how to document your filing status."
     },
     {
-      "q": "Is Medigap Plan A the same as Medicare Part A?",
-      "a": "No. Part A is Medicare hospital insurance. Medigap Plan A is a private supplemental policy with standardized benefits."
+      "q": "Is the Brown plan the same as high-deductible Plan G?",
+      "a": "No. Use Brown’s pool booklet to see how it pays a claim. A standardized Plan G chart describes a different product."
     },
     {
-      "q": "Will I have another Medigap opportunity at 65?",
-      "a": "Yes. Having Part B when you turn 65 gives you a new age-65 Medigap open enrollment opportunity. Review your policy options and prices during that window."
+      "q": "Does a lifetime maximum protect me from a large bill this year?",
+      "a": "It limits cumulative plan payments. Request a separate estimate of what you might pay in a costly year."
     }
   ],
   "sources": [
@@ -334,6 +293,15 @@
     [
       "Medicare standardized supplement benefits",
       "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+    ],
+    [
+      "NAIC state Medigap rules, May 2026",
+      "https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf"
+    ],
+    [
+      "Original Medicare and Medicare Advantage compared",
+      "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
     ]
-  ]
+  ],
+  "modified": "2026-12-21"
 }

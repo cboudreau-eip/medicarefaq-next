@@ -4,28 +4,32 @@
   "name": "North Dakota",
   "title": "Medicare Under 65 in North Dakota: Eligibility and Coverage",
   "seoTitle": "Medicare Under 65 in North Dakota: Eligibility and Coverage",
-  "description": "Compare Medicare before 65 in North Dakota, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
-  "checked": "December 11, 2026",
+  "description": "Check a North Dakota disability supplement offer, understand the Plan F cutoff and compare a Medicare Cost plan with Advantage for care across state lines.",
+  "checked": "December 21, 2026",
   "date": "2026-12-11",
   "ship": "North Dakota SHIP",
   "phone": "1-888-575-6611",
   "shipUrl": "https://www.insurance.nd.gov/consumers/medicare",
   "path": "/medicare-by-state/north-dakota/medicare-under-65/",
   "keyTakeaways": [
-    "Federal eligibility rules determine when Medicare starts; state supplement rights are a separate question.",
-    "North Dakota has no general under-65 Medigap sales mandate; age-65 rate examples and benefit charts do not establish a younger applicant’s eligibility.",
-    "Compare doctors, prescriptions and total costs, then review your options again at 65."
+    "Ask which carriers will accept your application before comparing prices shown for age 65.",
+    "A Plan F Disabled checkbox still requires Medicare eligibility before 2020.",
+    "With a Medicare Cost plan, using an out-of-network provider can leave you with Original Medicare bills."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Medicare before 65 works in North Dakota",
+      "text": "Why the price on a North Dakota comparison page may not apply",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "North Dakota residents receiving Medicare before 65 should confirm an insurer’s acceptance terms before using its published price chart. State guidance describes the general age-65 window, while younger applicants may face limited voluntary choices. Also distinguish Medicare Cost coverage from Medicare Advantage and from supplements."
+      "content": "Suppose you are 54, live in Fargo and qualify for Medicare this year. You find a supplement premium online and see a disability option on the application. Before budgeting for that plan, look for the age used in the example and the year you first qualified for Medicare."
+    },
+    {
+      "type": "paragraph",
+      "content": "Those two details can rule out a price or even a plan letter. Start with your Social Security record, especially if you received Medicare in the past and later returned to work."
     },
     {
       "type": "table",
@@ -50,39 +54,43 @@
     },
     {
       "type": "paragraph",
-      "content": "Review [Medicare’s eligibility pathways](https://www.medicare.gov/basics/get-started-with-medicare/other-paths). For free local counseling, contact [North Dakota SHIP](https://www.insurance.nd.gov/consumers/medicare) at **1-888-575-6611**. The optional coverage-comparison form below does not apply for Social Security benefits or determine Medicare eligibility."
+      "content": "For free counseling, call [North Dakota SHIP](https://www.insurance.nd.gov/consumers/medicare) at **1-888-575-6611**. The comparison form below cannot enroll you in Medicare or establish eligibility."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "North Dakota separates age-65 rights from under-65 issuer offers",
+      "text": "Who can buy a supplement before 65?",
       "id": "north-dakota-medigap-rights"
     },
     {
       "type": "paragraph",
-      "content": "The NAIC’s May 2026 chart lists no North Dakota under-65 offering requirement. The state insurance department describes general Medigap open enrollment as the six months when a person is 65 or older and enrolled in Part B. Ask SHIP about voluntary offers and any separate protected event."
+      "content": "North Dakota has no general requirement that Medigap carriers offer policies to everyone below 65, according to the May 2026 state comparison from the National Association of Insurance Commissioners. The usual six-month buying right starts when you are at least 65 with Part B. Individual companies may take younger applicants voluntarily."
     },
     {
       "type": "paragraph",
-      "content": "North Dakota’s supplement comparison page says its website information has changed and directs consumers to the department for assistance. Verify current issuers and rates rather than treating a saved directory or old premium chart as a current offer."
+      "content": "If employer insurance is ending, keep the notice showing what the plan paid and why coverage stopped. Ask a state counselor whether you have a guaranteed right to buy a particular policy, which companies must accept your application and when to file. Some losses qualify for special protection. Leaving a plan on your own can produce a different result."
     },
     {
       "type": "paragraph",
-      "content": "The state’s Medicare materials distinguish Medicare Cost plans from both supplements and Advantage. If one is available at your address, review its network and out-of-network Original Medicare rules and prescription arrangements. Do not apply an Advantage benefit summary to a Cost plan."
-    },
-    {
-      "type": "paragraph",
-      "content": "State and issuer sources: [NAIC state Medigap rules, May 2026](https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf); [North Dakota supplement enrollment guidance](https://www.insurance.nd.gov/consumers/medicare/medicare-supplement); [North Dakota supplement comparison assistance](https://www.insurance.nd.gov/consumers/medicare/medicare-supplement/medicare-supplement-plan-comparison); [North Dakota Understanding Medicare, 2025 edition](https://www.insurance.nd.gov/sites/www/files/documents/Medicare%20-%20SHIC/2025%2065%20Mailer.pdf); [BCBSND supplement application](https://www.bcbsnd.com/producers/forms/medicare-supplement-application); [BCBSND 2026 supplement comparison](https://www.bcbsnd.com/members/medicare/medicare-coverage-options/medicare-supplement-plans-2026)."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: a 57-year-old compares an insurer’s standard age-65 Plan G estimate with a disability-specific offer. Obtain quotes for the same age and eligibility circumstances first. A different rating category can make an apparent price comparison misleading."
+      "content": "Use the state’s benefit chart to compare plan letters. Its dollar limits are labeled for 2025, so request current figures for the year you intend to enroll."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare coverage and carriers using the same facts",
+      "text": "What the Blue Cross Blue Shield of North Dakota form tells you",
       "id": "plan-comparisons"
+    },
+    {
+      "type": "paragraph",
+      "content": "The BCBSND application includes **Plan F Disabled**. Someone first eligible for Medicare in 2019 can ask about that option even if enrollment happened later. Someone first eligible in 2021 cannot newly buy F. Federal law closed Plans C and F to people first eligible on or after January 1, 2020."
+    },
+    {
+      "type": "paragraph",
+      "content": "The carrier’s 2026 comparison uses a 65-year-old female nonsmoker for its examples. Ask for a written decision and price using your own age, tobacco status and reason for eligibility. Ask a second company for the same letter, start date and discount assumptions. Record whether each rate changes as you age."
+    },
+    {
+      "type": "paragraph",
+      "content": "Use the [North Dakota supplement overview](/medicare-supplement-plans/north-dakota/) to compare available alternatives. If Plan G is offered, remember that you pay the Part B deductible yourself. Ask how much you could owe without a supplement if neither company accepts you."
     },
     {
       "type": "table",
@@ -110,113 +118,71 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Use [Medicare’s standardized Medigap chart](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits) when comparing lettered policies. Plan A leaves the Part A deductible and skilled-nursing coinsurance unpaid. Plan G includes those benefits; Plan N has specified office and emergency-room copays and does not cover Part B excess charges. Neither G nor N covers the Part B deductible. Plans C and F are unavailable to people newly eligible for Medicare from January 1, 2020 onward. Availability and acceptance must be checked separately from benefits."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Coverage route",
-        "What to compare",
-        "Question for the carrier"
-      ],
-      "rows": [
-        [
-          "Original Medicare + Medigap (if available and eligible) + Part D",
-          "Medigap access, premium and uncovered cost sharing; separate prescription coverage",
-          "Will you issue this exact letter under my eligibility category and start date?"
-        ],
-        [
-          "Medicare Advantage, often with Part D",
-          "County service area, specialist/hospital network, prior authorization, medical annual limit and drug coverage",
-          "Are my treating clinicians and facilities in this specific plan’s network?"
-        ],
-        [
-          "Original Medicare with other coverage",
-          "Employer, retiree, Medicaid or other benefits and coordination",
-          "Which payer is primary, and what changes if I enroll or leave?"
-        ]
-      ]
-    },
-    {
-      "type": "paragraph",
-      "content": "For a fair Medigap carrier comparison, request written quotes using the same plan letter, age, ZIP code, eligibility reason, tobacco status and effective date. Ask about discounts, rate changes and whether a pre-existing-condition waiting period applies to your circumstances. Compare the actual insurer and policy, not just a familiar brand."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use our [North Dakota Medigap guide](/medicare-supplement-plans/north-dakota/) and [North Dakota Medicare hub](/medicare-by-state/north-dakota/) for the broader choice. A carrier’s presence in North Dakota does not prove it offers your desired policy under your enrollment circumstances. This guide does not rank insurers or supply personalized quotes."
-    },
-    {
-      "type": "paragraph",
-      "content": "Compare Part D plans with the same prescriptions, doses, quantities and pharmacies. Check restrictions and annual costs after any assistance. For Advantage, include expected medical copays and the medical out-of-pocket limit. Record the coverage year and quote date. Medigap cannot pay an Advantage plan’s cost sharing."
-    },
-    {
-      "type": "paragraph",
-      "content": "BCBSND’s reviewed application includes a Plan F Disabled selection, while its public 2026 comparison uses a 65-year-old female nonsmoker example. Neither proves a particular under-65 applicant will be accepted or pay that displayed rate. Ask for the current disability application terms and other available letters. Plan F remains restricted by the date of first Medicare eligibility; a disability-labeled option does not remove the federal 2020 restriction. Use SHIP to identify other current offers for a matching comparison."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Local treatment and referral checks",
+      "text": "Fargo to Moorhead with a Medicare Cost plan",
       "id": "local-care"
     },
     {
       "type": "paragraph",
-      "content": "For residents using Fargo care across the Minnesota border, or western residents referred to Bismarck or an out-of-state center, verify each location. Include routine follow-up care and equipment suppliers. Ask how each contract handles non-network providers instead of assuming all Medicare-branded plans work the same way."
+      "content": "If your county has a Medicare Cost plan accepting members, request its provider directory. With both Parts A and B, covered visits outside that network can fall back to Original Medicare. That leaves you responsible for applicable Medicare deductibles and coinsurance. A Cost plan is a separate type of health plan with its own contract."
+    },
+    {
+      "type": "paragraph",
+      "content": "For a Minnesota physical therapist, compare that amount with the cost of using an in-network Fargo clinic. If you also consider Medicare Advantage, ask its insurer whether scheduled treatment in Moorhead is covered and what authorization is needed. Do not assume Original Medicare will pick up an out-of-network Advantage bill."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "ESRD, treatment access and existing insurance",
+      "text": "Dialysis away from your home county",
       "id": "esrd"
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s [ESRD guide](https://www.medicare.gov/basics/end-stage-renal-disease) explains that dialysis coverage commonly starts in the fourth month, with exceptions such as qualifying home-dialysis training. Transplant timing follows different rules. Ask Social Security to confirm your exact entitlement date."
+      "content": "Before traveling for a week, arrange a treatment slot and confirm the facility can bill your coverage. Check with the kidney team about lab work and medications supplied during dialysis. A prescription benefit estimate alone misses those charges."
     },
     {
       "type": "paragraph",
-      "content": "An employer plan may remain primary during an ESRD coordination period. For disability-based Medicare, employer size and the type of coverage can also affect payment order. Use [Medicare’s who-pays-first guidance](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first) and your benefits administrator before dropping coverage. Review dialysis facilities, transplant centers, specialists and medication administration separately from the monthly premium."
+      "content": "People qualifying through end-stage renal disease usually start Medicare in the fourth month of regular dialysis. Home training can qualify you earlier. Transplant timing depends on hospital and procedure dates. Have Social Security establish the dates, then ask your employer benefits office about coordination if group insurance continues."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prepare before changing your coverage",
+      "text": "Questions to take to a North Dakota counselor",
       "id": "apply"
     },
     {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Confirm your Medicare eligibility reason and Part A/B effective dates. Save Social Security notices.",
-        "Ask North Dakota SHIP and the insurer whether a protected Medigap application right applies, which letter is offered, and whether there is a deadline or waiting period. Keep retroactive award notices and proof of prior coverage.",
-        "Compare your doctors, treatment facilities and prescriptions under each coverage route. Get written plan documents and an effective date.",
-        "Keep current coverage until replacement approval and coordination are confirmed. Review again when you reach 65."
-      ],
-      "ordered": true
+        "Can you identify companies taking new applicants for my diagnosis category and age?",
+        "Does my coverage termination letter create an application deadline? Ask what to send with the form.",
+        "How much would I owe after a hospital stay under each available option? Include any preexisting-condition wait in the answer."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prescription costs and financial help",
+      "text": "Check how prescriptions fit your contract",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "Medigap does not provide modern Part D prescription coverage. With Original Medicare, compare a separate drug plan; most Medicare Advantage plans include drug coverage. Ask North Dakota SHIP about Medicaid, [MSPs](/faqs/medicare-savings-programs/) and [Extra Help applications](https://www.ssa.gov/medicare/part-d-extra-help) if premiums or prescriptions are difficult to afford."
+      "content": "A Medicare Cost plan may offer its own drug benefit or allow a stand-alone drug plan. Confirm your choice before enrolling. With Original Medicare, compare [North Dakota Part D plans](/medicare-part-d/north-dakota/) at your usual pharmacy. If choosing Advantage, check the plan’s bundled benefit and restrictions on separate drug coverage."
     },
     {
       "type": "paragraph",
-      "content": "For state application routes, see [help paying Medicare costs in North Dakota](/medicare-by-state/north-dakota/help-paying-medicare-costs/). Assistance eligibility is separate from Medigap acceptance."
+      "content": "For help with Part B costs, review [Medicare Savings Programs](/faqs/medicare-savings-programs/). See [North Dakota assistance contacts](/medicare-by-state/north-dakota/help-paying-medicare-costs/) for local support and ask about Extra Help for prescriptions."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What changes at age 65?",
+      "text": "A new decision when you turn 65",
       "id": "turning-65"
     },
     {
       "type": "paragraph",
-      "content": "If you have Part B, reaching 65 starts a new federal Medigap open enrollment opportunity. [Medicare’s Medigap buying guidance](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy) describes this six-month period. Recheck available letters and prices rather than assuming an under-65 policy remains your best fit. Changing Medigap and changing Medicare Advantage or Part D involve separate rules."
+      "content": "With Part B already in place, use the six months starting at 65 to compare eligible supplements without medical underwriting. A previous refusal at 54 does not carry over to that window. Check your current plan’s exit dates before scheduling the new policy."
     },
     {
       "type": "heading",
@@ -247,21 +213,13 @@
     },
     {
       "type": "paragraph",
-      "content": "For prescription comparisons, see our [North Dakota Part D guide](/medicare-part-d/north-dakota/). Use the coverage year and plan IDs shown there, then verify current details and apply your own assistance status."
-    },
-    {
-      "type": "paragraph",
-      "content": "For a related coverage decision, read [Changing Medicare Coverage in North Dakota](/medicare-by-state/north-dakota/changing-medicare-coverage/)."
+      "content": "Explore the [North Dakota Medicare hub](/medicare-by-state/north-dakota/) or review [how to change coverage](/medicare-by-state/north-dakota/changing-medicare-coverage/) before ending a policy."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review notes",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 11, 2026. Older agency guides are identified by edition; their historical premiums are not presented as current quotes. Verify the coverage year, current premium, application protection and personal eligibility before enrolling."
     },
     {
       "type": "list",
@@ -272,30 +230,30 @@
         "[North Dakota supplement comparison assistance](https://www.insurance.nd.gov/consumers/medicare/medicare-supplement/medicare-supplement-plan-comparison)",
         "[North Dakota Understanding Medicare, 2025 edition](https://www.insurance.nd.gov/sites/www/files/documents/Medicare%20-%20SHIC/2025%2065%20Mailer.pdf)",
         "[BCBSND supplement application](https://www.bcbsnd.com/producers/forms/medicare-supplement-application)",
-        "[BCBSND 2026 supplement comparison](https://www.bcbsnd.com/members/medicare/medicare-coverage-options/medicare-supplement-plans-2026)",
+        "[BCBSND 2026 supplement comparison](https://www.bcbsnd.com/members/medicare/medicare-coverage-options/medicare-supplement-plans)",
         "[Federal eligibility](https://www.medicare.gov/basics/get-started-with-medicare/other-paths)",
         "[ESRD timing](https://www.medicare.gov/basics/end-stage-renal-disease)",
         "[Coordination of benefits](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first)",
         "[Medigap at 65](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)",
         "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
         "[North Dakota SHIP](https://www.insurance.nd.gov/consumers/medicare)",
-        "[Medicare standardized supplement benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)"
-      ],
-      "ordered": false
+        "[Medicare standardized supplement benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)",
+        "[Original Medicare and Medicare Advantage compared](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Can I use a North Dakota carrier’s age-65 premium as my under-65 quote?",
-      "a": "No. Ask for a quote using your actual age, eligibility basis and application circumstances. The carrier’s public examples or benefit chart do not establish acceptance or your premium."
+      "q": "Can I rely on a Plan F Disabled option on the form?",
+      "a": "Only after confirming when you first qualified for Medicare and whether the insurer will issue coverage. The checkbox alone settles neither question."
     },
     {
-      "q": "Is Medigap Plan A the same as Medicare Part A?",
-      "a": "No. Part A is Medicare hospital insurance. Medigap Plan A is a private supplemental policy with standardized benefits."
+      "q": "What if I only have Part B?",
+      "a": "A Medicare Cost plan may accept you with Part B alone. Check hospital coverage separately because Part B alone does not give you Part A inpatient benefits."
     },
     {
-      "q": "Will I have another Medigap opportunity at 65?",
-      "a": "Yes. Having Part B when you turn 65 gives you a new age-65 Medigap open enrollment opportunity. Review your policy options and prices during that window."
+      "q": "Does a disability award lock in an age-65 premium?",
+      "a": "No. Request an individual offer and ask how rates will change over time."
     }
   ],
   "sources": [
@@ -325,7 +283,7 @@
     ],
     [
       "BCBSND 2026 supplement comparison",
-      "https://www.bcbsnd.com/members/medicare/medicare-coverage-options/medicare-supplement-plans-2026"
+      "https://www.bcbsnd.com/members/medicare/medicare-coverage-options/medicare-supplement-plans"
     ],
     [
       "Federal eligibility",
@@ -354,6 +312,11 @@
     [
       "Medicare standardized supplement benefits",
       "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+    ],
+    [
+      "Original Medicare and Medicare Advantage compared",
+      "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
     ]
-  ]
+  ],
+  "modified": "2026-12-21"
 }

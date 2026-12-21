@@ -4,28 +4,32 @@
   "name": "Delaware",
   "title": "Medicare Under 65 in Delaware: Eligibility and Coverage",
   "seoTitle": "Medicare Under 65 in Delaware: Eligibility and Coverage",
-  "description": "Compare Medicare before 65 in Delaware, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
-  "checked": "December 10, 2026",
+  "description": "Compare Delaware Medigap pricing for disability and ESRD, check the first six months of Part B and understand what changes when leaving Medicare Advantage.",
+  "checked": "December 21, 2026",
   "date": "2026-12-10",
   "ship": "Delaware Medicare Assistance Bureau (DMAB)",
   "phone": "1-302-674-7364",
   "shipUrl": "https://insurance.delaware.gov/divisions/dmab/",
   "path": "/medicare-by-state/delaware/medicare-under-65/",
   "keyTakeaways": [
-    "Federal eligibility rules determine when Medicare starts; state supplement rights are a separate question.",
-    "Delaware guarantees offered supplements during the initial six months after Part B enrollment, with separate ESRD and other-disability rating pools.",
-    "Compare doctors, prescriptions and total costs, then review your options again at 65."
+    "Delaware protects qualifying first-time applicants under 65 across the supplements an insurer offers.",
+    "Insurers must use separate rate groups for kidney failure and other disabilities.",
+    "Changing an existing supplement and leaving Medicare Advantage carry different pricing protections."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Medicare before 65 works in Delaware",
+      "text": "Why two Delaware residents can get different prices",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Delaware residents starting Medicare before 65 should establish both the application window and the correct premium category. The state protects supplement access for disability and ESRD, but it requires separate under-65 pricing pools. A disability quote and an ESRD quote for the same benefit letter may therefore differ."
+      "content": "Imagine two neighbors in Dover who are both 59 and starting Part B in the same month. One qualifies through end-stage renal disease (ESRD) and the other through a different disability. They request the same Medigap letter from the same company. Different premiums can be consistent with Delaware law."
+    },
+    {
+      "type": "paragraph",
+      "content": "Ask the insurer to show which eligibility group appears on your quote. If your records include both disability and kidney failure, have the company explain how it classified you and ask the Delaware Medicare Assistance Bureau (DMAB) to review any discrepancy."
     },
     {
       "type": "table",
@@ -50,39 +54,39 @@
     },
     {
       "type": "paragraph",
-      "content": "Review [Medicare’s eligibility pathways](https://www.medicare.gov/basics/get-started-with-medicare/other-paths). For free local counseling, contact [Delaware Medicare Assistance Bureau (DMAB)](https://insurance.delaware.gov/divisions/dmab/) at **1-302-674-7364**. The optional coverage-comparison form below does not apply for Social Security benefits or determine Medicare eligibility."
+      "content": "For free counseling, call [Delaware Medicare Assistance Bureau (DMAB)](https://insurance.delaware.gov/divisions/dmab/) at **1-302-674-7364**. The comparison form below cannot enroll you in Medicare or establish eligibility."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Delaware protects access but separates disability and ESRD pricing",
+      "text": "What Delaware protects during the first six months",
       "id": "delaware-medigap-rights"
     },
     {
       "type": "paragraph",
-      "content": "Delaware Code Title 18, section 3410 requires an issuer's offered supplements to be available to under-65 applicants eligible through disability, explicitly including ESRD, during the first six months after Part B enrollment. Individual medical underwriting is prohibited for these protected applications."
+      "content": "Section 3410 of Delaware’s insurance code covers younger Medicare beneficiaries with disabilities, expressly including ESRD. Apply during the first six months immediately following Part B enrollment. Each issuer must make its Delaware supplements available to qualifying applicants, subject to federal limits on which letters you may buy. The January 2014 date in the law was a transition deadline that has passed."
     },
     {
       "type": "paragraph",
-      "content": "The statute permits rates to differ from age-65-and-older rates and requires separate under-65 pools for ESRD and other disabilities. Ask for a quote for the correct eligibility category. Protected acceptance does not establish a uniform statewide premium."
+      "content": "In that initial period, an insurer cannot use individual medical underwriting or penalize you for prior treatment. It must maintain separate under-65 rating pools for ESRD and other disabilities. The rates may also differ from those for people 65 and older."
     },
     {
       "type": "paragraph",
-      "content": "The law's January 15, 2014 transition date is historical, not a current open enrollment extension. Later birthday and other replacement protections have separate conditions. Confirm any benefit exclusion, prior-coverage credit and effective date with DMAB and the issuer rather than assuming every initial application has the same terms."
-    },
-    {
-      "type": "paragraph",
-      "content": "State and issuer sources: [Delaware supplement statute, sections 3410 and 3411](https://delcode.delaware.gov/title18/c034/index.html); [Delaware Medicare Assistance Bureau resources](https://insurance.delaware.gov/divisions/dmab/); [Delaware approved Medigap issuers, December 2026](https://insurance.delaware.gov/wp-content/uploads/sites/15/2026/12/medsupco.pdf)."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: a 60-year-old with ESRD sees a lower quote described only as an under-65 disability rate. Ask which rating pool was used before comparing it with another offer. Identical benefit letters do not make differently classified quotes comparable."
+      "content": "Get a separate answer on when payments for an existing condition begin. Section 3403 limits how long a preexisting-condition restriction can last to six months after coverage takes effect. Ask about credit for prior insurance and any stronger protections that apply to your application."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare coverage and carriers using the same facts",
+      "text": "How to compare two carrier offers",
       "id": "plan-comparisons"
+    },
+    {
+      "type": "paragraph",
+      "content": "Delaware’s December 2026 approved-company list includes Aetna Health Insurance Company and Humana Insurance Company. Use it to find contacts, then confirm which plans each currently sells. Ask both for the same letter, ZIP code, rating group and effective date. Include fees and ask when any initial discount ends."
+    },
+    {
+      "type": "paragraph",
+      "content": "For example, if N costs $18 less per month than G, that saves $216 a year before medical bills. Compare that with possible office and emergency visit copays under N and any Part B excess charges. Both leave the Part B deductible to you. The [Delaware Medigap guide](/medicare-supplement-plans/delaware/) explains other benefit differences."
     },
     {
       "type": "table",
@@ -110,113 +114,71 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Compare benefits using [Medicare’s standardized Medigap chart](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits). Plan A leaves the Part A deductible and skilled-nursing coinsurance unpaid. Plan G includes those benefits; Plan N has specified office and emergency-room copays and does not cover Part B excess charges. Neither G nor N covers the Part B deductible. Availability must be checked separately. Plans C and F are unavailable to people newly eligible for Medicare from January 1, 2020 onward."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Coverage route",
-        "What to compare",
-        "Question for the carrier"
-      ],
-      "rows": [
-        [
-          "Original Medicare + Medigap (if available and eligible) + Part D",
-          "Medigap access, premium and uncovered cost sharing; separate prescription coverage",
-          "Will you issue this exact letter under my eligibility category and start date?"
-        ],
-        [
-          "Medicare Advantage, often with Part D",
-          "County service area, specialist/hospital network, prior authorization, medical annual limit and drug coverage",
-          "Are my treating clinicians and facilities in this specific plan’s network?"
-        ],
-        [
-          "Original Medicare with other coverage",
-          "Employer, retiree, Medicaid or other benefits and coordination",
-          "Which payer is primary, and what changes if I enroll or leave?"
-        ]
-      ]
-    },
-    {
-      "type": "paragraph",
-      "content": "For a fair Medigap carrier comparison, request written quotes using the same plan letter, age, ZIP code, eligibility reason, tobacco status and effective date. Ask about discounts, rate changes and whether a pre-existing-condition waiting period applies to your circumstances. Compare the actual insurer and policy, not just a familiar brand."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use our [Delaware Medigap guide](/medicare-supplement-plans/delaware/) and [Delaware Medicare hub](/medicare-by-state/delaware/) for the broader choice. A carrier’s presence in Delaware does not prove it offers your desired policy under your enrollment circumstances. This guide does not rank insurers or supply personalized quotes."
-    },
-    {
-      "type": "paragraph",
-      "content": "Compare Part D plans with the same prescriptions, doses, quantities and pharmacies. Check restrictions and annual costs after any assistance. For Advantage, include expected medical copays and the medical out-of-pocket limit. Record the coverage year and quote date. Medigap cannot pay an Advantage plan’s cost sharing."
-    },
-    {
-      "type": "paragraph",
-      "content": "Delaware's December 2026 approved-issuer list includes Highmark Blue Cross Blue Shield, Humana Insurance Company and UnitedHealthcare Insurance Company (AARP), among others. Approval for marketing is not a personal quote or a guarantee of every letter under every circumstance. Obtain matching same-letter offers for your ESRD or other-disability category, checking group membership conditions and rate effective dates where applicable."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Local treatment and referral checks",
+      "text": "Switching from Advantage before 65",
       "id": "local-care"
     },
     {
       "type": "paragraph",
-      "content": "For a Delaware resident using care in Philadelphia, Baltimore or another out-of-state referral center, include the exact offices and facilities. Sussex County residents should also consider travel for specialty treatment. Check the specific Advantage network or Original Medicare participation at each location, plus medication administration and dialysis arrangements."
+      "content": "Section 3411(c) and (d) gives someone returning to Original Medicare during an applicable Medicare open enrollment period a route to a supplement. Under this provision the company cannot deny coverage, but it can individually rate the applicant and apply a lawful preexisting-condition limitation. Ask DMAB whether a separate right gives you better terms."
+    },
+    {
+      "type": "paragraph",
+      "content": "For a Wilmington patient seeing a specialist in Philadelphia, verify Medicare participation and assignment at the Pennsylvania office. Compare the full supplement price and separate drug costs with the current Advantage plan’s network terms and annual medical limit. Confirm the Medicare election date before scheduling the replacement."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "ESRD, treatment access and existing insurance",
+      "text": "What to ask the dialysis billing office",
       "id": "esrd"
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s [ESRD guide](https://www.medicare.gov/basics/end-stage-renal-disease) explains that dialysis coverage commonly starts in the fourth month, with exceptions such as qualifying home-dialysis training. Transplant timing follows different rules. Ask Social Security to confirm your exact entitlement date."
+      "content": "Check who pays first if you have a group health plan. The ESRD coordination period generally lasts 30 months and can begin before actual Medicare enrollment. Ask for its end date and keep it separate from the Part B date used for Medigap."
     },
     {
       "type": "paragraph",
-      "content": "An employer plan may remain primary during an ESRD coordination period. For disability-based Medicare, employer size and the type of coverage can also affect payment order. Use [Medicare’s who-pays-first guidance](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first) and your benefits administrator before dropping coverage. Review dialysis facilities, transplant centers, specialists and medication administration separately from the monthly premium."
+      "content": "Medicare for regular dialysis commonly begins in month four. A qualifying home dialysis training program may change that date. Social Security uses a different timetable for transplant-related coverage. Confirm your dates before requesting a rate from the ESRD pool."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prepare before changing your coverage",
+      "text": "Already insured with Medigap? Use the birthday notice",
       "id": "apply"
     },
     {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Confirm your Medicare eligibility reason and Part A/B effective dates. Save Social Security notices.",
-        "Ask Delaware Medicare Assistance Bureau (DMAB) and the insurer whether a protected Medigap application right applies, which letter is offered, and whether there is a deadline or waiting period. Keep retroactive award notices and proof of prior coverage.",
-        "Compare your doctors, treatment facilities and prescriptions under each coverage route. Get written plan documents and an effective date.",
-        "Keep current coverage until replacement approval and coordination are confirmed. Review again when you reach 65."
-      ],
-      "ordered": true
+        "Find the letter from your insurer. The [Delaware birthday window](/blog/delaware-birthday-rule/) opens 30 days before your birthday and continues for at least 30 days afterward.",
+        "Compare the same or lesser standardized benefits. During this protected replacement, insurers cannot price based on health or impose a preexisting-condition exclusion.",
+        "Request a start date and proof of acceptance before canceling the original policy. Save both notices in case a claim arrives during the transition."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prescription costs and financial help",
+      "text": "Compare prescription costs after a move to Original Medicare",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "Medigap does not provide modern Part D prescription coverage. With Original Medicare, compare a separate drug plan; most Medicare Advantage plans include drug coverage. Ask Delaware Medicare Assistance Bureau (DMAB) about Medicaid, [MSPs](/faqs/medicare-savings-programs/) and [Extra Help applications](https://www.ssa.gov/medicare/part-d-extra-help) if premiums or prescriptions are difficult to afford."
+      "content": "Check which drugs the treatment center bills as part of your care. For prescriptions you fill yourself, compare [Delaware Part D options](/medicare-part-d/delaware/) using the dispensing pharmacy and exact quantities. Coordinate the new drug plan with the date your Advantage drug benefit ends."
     },
     {
       "type": "paragraph",
-      "content": "For state application routes, see [help paying Medicare costs in Delaware](/medicare-by-state/delaware/help-paying-medicare-costs/). Assistance eligibility is separate from Medigap acceptance."
+      "content": "DMAB offers free counseling at **1-800-336-9500**. Request a screening for [Medicare Savings Programs](/faqs/medicare-savings-programs/) and Extra Help, or use the [Delaware financial assistance guide](/medicare-by-state/delaware/help-paying-medicare-costs/) to prepare the application."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What changes at age 65?",
+      "text": "Ask for fresh rates at 65",
       "id": "turning-65"
     },
     {
       "type": "paragraph",
-      "content": "If you have Part B, reaching 65 starts a new federal Medigap open enrollment opportunity. [Medicare’s Medigap buying guidance](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy) describes this six-month period. Recheck available letters and prices rather than assuming an under-65 policy remains your best fit. Changing Medigap and changing Medicare Advantage or Part D involve separate rules."
+      "content": "The first month you are 65 or older and enrolled in Part B starts a six-month federal Medigap enrollment period. Ask for an updated renewal amount and quotes from competing issuers. Compare those figures with your under-65 bill before deciding to keep the policy."
     },
     {
       "type": "heading",
@@ -247,15 +209,7 @@
     },
     {
       "type": "paragraph",
-      "content": "For prescription comparisons, see our [Delaware Part D guide](/medicare-part-d/delaware/). Use the coverage year and plan IDs shown there, then verify current details and apply your own assistance status."
-    },
-    {
-      "type": "paragraph",
-      "content": "Already have a supplement? Review the [Delaware birthday rule guide](/blog/delaware-birthday-rule/) for replacement context, then confirm your own dates and eligibility before canceling coverage."
-    },
-    {
-      "type": "paragraph",
-      "content": "Already have coverage and considering a replacement? Read [Changing Medicare Coverage in Delaware](/medicare-by-state/delaware/changing-medicare-coverage/) for state Medigap protections, federal election windows and steps to coordinate the transition."
+      "content": "Explore the [Delaware Medicare hub](/medicare-by-state/delaware/) or review [how to change coverage](/medicare-by-state/delaware/changing-medicare-coverage/) before ending a policy."
     },
     {
       "type": "heading",
@@ -264,39 +218,35 @@
       "id": "sources"
     },
     {
-      "type": "paragraph",
-      "content": "Sources checked December 10, 2026. Older agency guides are identified by edition; their historical premiums are not presented as current quotes. Verify the coverage year, current premium, application protection and personal eligibility before enrolling."
-    },
-    {
       "type": "list",
       "items": [
         "[Medicare disability and ALS timing](https://www.medicare.gov/basics/get-started-with-medicare/before-65)",
         "[Delaware supplement statute, sections 3410 and 3411](https://delcode.delaware.gov/title18/c034/index.html)",
-        "[Delaware Medicare Assistance Bureau resources](https://insurance.delaware.gov/divisions/dmab/)",
-        "[Delaware approved Medigap issuers, December 2026](https://insurance.delaware.gov/wp-content/uploads/sites/15/2026/12/medsupco.pdf)",
         "[Federal eligibility](https://www.medicare.gov/basics/get-started-with-medicare/other-paths)",
         "[ESRD timing](https://www.medicare.gov/basics/end-stage-renal-disease)",
         "[Coordination of benefits](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first)",
         "[Medigap at 65](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)",
         "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
         "[Delaware Medicare Assistance Bureau (DMAB)](https://insurance.delaware.gov/divisions/dmab/)",
-        "[Medicare standardized supplement benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)"
-      ],
-      "ordered": false
+        "[Medicare standardized supplement benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)",
+        "[Delaware approved insurers, December 2026](https://insurance.delaware.gov/wp-content/uploads/sites/15/2026/12/medsupco.pdf)",
+        "[Delaware enrollment guidance for insurers](https://insurance.delaware.gov/wp-content/uploads/sites/15/2026/09/DF-No-164-and-PA-No-40.pdf)",
+        "[Original Medicare and Medicare Advantage compared](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Why can two Delaware under-65 Medigap quotes use different premium categories?",
-      "a": "Delaware requires separate under-65 rating pools for ESRD and other disabilities and permits rates to differ from older beneficiaries' rates. Confirm the correct category, letter and effective date for each quote."
+      "q": "Can I be refused because I am receiving dialysis?",
+      "a": "For a qualifying application under section 3410, an issuer cannot turn you down based on treatment. It must quote the appropriate rating pool."
     },
     {
-      "q": "Is Medigap Plan A the same as Medicare Part A?",
-      "a": "No. Part A is Medicare hospital insurance. Medigap Plan A is a private supplemental policy with standardized benefits."
+      "q": "Can I upgrade my policy under the birthday rule?",
+      "a": "The protected exchange allows equal or lesser standardized benefits. Ask about a separate enrollment right if you want more coverage."
     },
     {
-      "q": "Will I have another Medigap opportunity at 65?",
-      "a": "Yes. Having Part B when you turn 65 gives you a new age-65 Medigap open enrollment opportunity. Review your policy options and prices during that window."
+      "q": "Will I get the same price protection if I leave Advantage?",
+      "a": "The specific Delaware Advantage exit provision permits individual rating. Ask DMAB to check other protections before relying on a quoted price."
     }
   ],
   "sources": [
@@ -307,14 +257,6 @@
     [
       "Delaware supplement statute, sections 3410 and 3411",
       "https://delcode.delaware.gov/title18/c034/index.html"
-    ],
-    [
-      "Delaware Medicare Assistance Bureau resources",
-      "https://insurance.delaware.gov/divisions/dmab/"
-    ],
-    [
-      "Delaware approved Medigap issuers, December 2026",
-      "https://insurance.delaware.gov/wp-content/uploads/sites/15/2026/12/medsupco.pdf"
     ],
     [
       "Federal eligibility",
@@ -343,6 +285,19 @@
     [
       "Medicare standardized supplement benefits",
       "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+    ],
+    [
+      "Delaware approved insurers, December 2026",
+      "https://insurance.delaware.gov/wp-content/uploads/sites/15/2026/12/medsupco.pdf"
+    ],
+    [
+      "Delaware enrollment guidance for insurers",
+      "https://insurance.delaware.gov/wp-content/uploads/sites/15/2026/09/DF-No-164-and-PA-No-40.pdf"
+    ],
+    [
+      "Original Medicare and Medicare Advantage compared",
+      "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
     ]
-  ]
+  ],
+  "modified": "2026-12-21"
 }

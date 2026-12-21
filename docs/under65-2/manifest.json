@@ -1,0 +1,27 @@
+[
+  {
+    "key": "kentucky-under-65",
+    "slug": "kentucky",
+    "path": "/medicare-by-state/kentucky/medicare-under-65/"
+  },
+  {
+    "key": "north-dakota-under-65",
+    "slug": "north-dakota",
+    "path": "/medicare-by-state/north-dakota/medicare-under-65/"
+  },
+  {
+    "key": "wyoming-under-65",
+    "slug": "wyoming",
+    "path": "/medicare-by-state/wyoming/medicare-under-65/"
+  },
+  {
+    "key": "delaware-under-65",
+    "slug": "delaware",
+    "path": "/medicare-by-state/delaware/medicare-under-65/"
+  },
+  {
+    "key": "rhode-island-under-65",
+    "slug": "rhode-island",
+    "path": "/medicare-by-state/rhode-island/medicare-under-65/"
+  }
+]
