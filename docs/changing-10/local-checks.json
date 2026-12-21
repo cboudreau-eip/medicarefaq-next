@@ -1,0 +1,218 @@
+{
+  "checked": "2026-12-21T13:44:43.696Z",
+  "base": "http://localhost:3042",
+  "ok": true,
+  "results": [
+    {
+      "key": "hawaii-changing-coverage",
+      "url": "http://localhost:3042/medicare-by-state/hawaii/changing-medicare-coverage/",
+      "words": 1322,
+      "ctaFraction": 0.198,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "minnesota-changing-coverage",
+      "url": "http://localhost:3042/medicare-by-state/minnesota/changing-medicare-coverage/",
+      "words": 1309,
+      "ctaFraction": 0.183,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "wisconsin-changing-coverage",
+      "url": "http://localhost:3042/medicare-by-state/wisconsin/changing-medicare-coverage/",
+      "words": 1318,
+      "ctaFraction": 0.19,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "texas-changing-coverage",
+      "url": "http://localhost:3042/medicare-by-state/texas/changing-medicare-coverage/",
+      "words": 1353,
+      "ctaFraction": 0.192,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/blog/hmsa-plan-termination-may-raise-costs-for-hawaii-seniors/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/hawaii/",
+      "status": 200
+    },
+    {
+      "path": "/original-medicare/medicare-enrollment-periods/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/hawaii/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-guaranteed-issue/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/switch-medicare-advantage-to-medicare-supplement/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/hawaii/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/hawaii/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/hawaii/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/minnesota/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/minnesota/",
+      "status": 200
+    },
+    {
+      "path": "/blog/7-essential-steps-for-minnesotans-facing-medicare-advantage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/minnesota/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/minnesota/plan-n/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/minnesota/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/minnesota/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/wisconsin/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/wisconsin/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/wisconsin/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/wisconsin/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/wisconsin/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/texas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/texas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-c/medicare-advantage-plans/texas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/texas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/texas/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/texas/help-paying-medicare-costs/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}

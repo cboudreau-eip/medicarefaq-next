@@ -4,28 +4,32 @@
   "name": "Wisconsin",
   "title": "Changing Medicare Coverage in Wisconsin",
   "seoTitle": "Changing Medicare Coverage in Wisconsin: Switching Guide",
-  "description": "Review Wisconsin Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.",
-  "checked": "December 11, 2026",
+  "description": "Test a Wisconsin retiree premium increase against the Medigap rules. Compare Basic policies, optional riders and costs before leaving group coverage.",
+  "checked": "December 21, 2026",
   "date": "2026-12-11",
   "ship": "Wisconsin Medigap Helpline",
   "phone": "1-800-242-1060",
   "shipUrl": "https://oci.wi.gov/Pages/Consumers/AnnualMedicareOpenEnrollmentPeriod.aspx",
   "path": "/medicare-by-state/wisconsin/changing-medicare-coverage/",
   "keyTakeaways": [
-    "Wisconsin comparisons must match the basic policy, optional riders and any SELECT or cost-sharing terms; changing coverage is not an automatic annual Medigap right.",
-    "A Medigap purchase right and a Medicare Advantage election period are separate checks.",
-    "Confirm replacement approval, providers, prescriptions and start dates before ending current coverage."
+    "A higher retiree premium has to pass two tests for Wisconsin’s group cost protection.",
+    "Compare the amount you pay with the premium for the exact supplement you want.",
+    "Include optional riders and any benefits your family would lose before giving up group insurance."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the coverage change you want",
-      "id": "start-here"
+      "id": "start-here",
+      "text": "Did your Wisconsin retiree premium rise enough to qualify?"
     },
     {
       "type": "paragraph",
-      "content": "Wisconsin uses its own Medicare Supplement benefit structure. Before switching, match the basic policy and riders rather than shopping by national Plan G or Plan N labels. Then identify whether the application has an open-enrollment or guaranteed-issue protection, or whether the insurer can underwrite it."
+      "content": "A retired Milwaukee machinist paid $200 a month toward employer coverage last year. The new payment is $260. A Wisconsin supplement costs $245 a month. Could he buy it without answering health questions?"
+    },
+    {
+      "type": "paragraph",
+      "content": "The increase is $60, or 30% of the old payment. His new payment also exceeds the proposed supplement premium. Both figures matter under Wisconsin’s group cost provision. Before giving up retiree benefits, he should have the insurer review the notices and confirm the exact policy qualifies."
     },
     {
       "type": "table",
@@ -50,13 +54,13 @@
     },
     {
       "type": "paragraph",
-      "content": "For the broader coverage comparison, start with the [Wisconsin Medicare hub](/medicare-by-state/wisconsin/). The optional comparison form below does not change or cancel your current coverage."
+      "content": "The [Wisconsin Medicare hub](/medicare-by-state/wisconsin/) explains your coverage options. Using the comparison form below will not change your enrollment."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Match the change to a Medicare enrollment window",
-      "id": "timing"
+      "id": "timing",
+      "text": "When can you make the change?"
     },
     {
       "type": "table",
@@ -73,8 +77,8 @@
         ],
         [
           "January 1–March 31, for current Advantage enrollees",
-          "Make one Advantage change or return to Original Medicare and add Part D",
-          "Generally the first of the following month"
+          "Switch Advantage plans once or return to Original Medicare with the option to join Part D",
+          "Usually the first day of the month after the plan receives your request"
         ],
         [
           "A qualifying Special Enrollment Period",
@@ -85,29 +89,25 @@
     },
     {
       "type": "paragraph",
-      "content": "These are federal health and drug-plan rules. They do not independently guarantee acceptance into Medigap. See [Medicare’s enrollment guidance](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan) and our [Medicare enrollment-period guide](/original-medicare/medicare-enrollment-periods/)."
+      "content": "For a qualifying loss, the Wisconsin Board on Aging and Long Term Care says to apply within 63 calendar days after the prior coverage ends. Begin the review before signing a waiver. Use the [Medicare enrollment calendar](/original-medicare/medicare-enrollment-periods/) to check the separate deadlines for Part B and private plan elections."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Wisconsin: establish replacement rights before comparing riders",
-      "id": "medigap"
+      "id": "medigap",
+      "text": "Two ways a similar offer could fall short"
     },
     {
       "type": "paragraph",
-      "content": "The [Wisconsin Board on Aging and Long Term Care](https://boaltc.wi.gov/Pages/Medigap-Eligibility-.aspx) explains that insurers can use underwriting or non-preferred rates outside an applicable open-enrollment or guaranteed-issue period. The annual Medicare Advantage and Part D enrollment calendar does not create a general right to change a Wisconsin Medigap policy without underwriting."
+      "content": "If the employer payment rose from $200 to $250, the increase would be exactly 25%. Wisconsin requires more than 25% from one 12-month period to the next. If the new payment were $260 and the proposed supplement cost $270, the second test would fail even with a 30% increase."
     },
     {
       "type": "paragraph",
-      "content": "Wisconsin’s [2026 consumer guide](https://oci.wi.gov/documents/consumers/pi-002.pdf) describes guaranteed-issue situations including certain coverage terminations, qualifying first-year trial rights and loss of Medical Assistance while enrolled in Parts A and B. For qualifying events, apply no later than 63 calendar days after the prior health plan or policy ends and keep the notice or other evidence. The exact event and permitted replacement matter; ask the Medigap Helpline to review your record."
+      "content": "Ask the former employer to show your share separately from its contribution. Provide the insurer with both periods of premiums and a written offer for the [Wisconsin supplement](/medicare-supplement-plans/wisconsin/) you intend to buy. A price increase on an individual supplement does not establish this employer group right."
     },
     {
       "type": "paragraph",
-      "content": "One state-specific route concerns employer-group coverage: the person’s cost must rise by more than 25% from one 12-month period to the next, and the new payment must exceed the premium of the Medicare Supplement policy being requested. Both tests matter. Save the old and new employer contribution notices and a matching Medigap quote; a premium increase alone does not prove eligibility."
-    },
-    {
-      "type": "paragraph",
-      "content": "For a qualifying first-time trial after dropping Medigap to try Advantage, a Medicare Cost plan or SELECT, the state guide describes returning within the first year to the former policy if it is still available, or access to another policy under the applicable rule if it is unavailable. Do not assume a trial right allows unrestricted shopping when the old policy remains available. Coordinate any separate federal disenrollment election and drug coverage."
+      "content": "If you just started Part B, you may have a simpler route. Wisconsin protects supplement and SELECT purchases during the first six months of Part B regardless of age or disability. Later, check for [other guaranteed issue events](/faqs/medicare-guaranteed-issue/) before assuming a carrier will accept a replacement."
     },
     {
       "type": "table",
@@ -135,46 +135,32 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Illustrative example: an employer-group payment increases from $200 to $260 per month, a 30% increase. If the requested Medigap premium is $240, the two price tests described by Wisconsin are met; if it is $280, the second test is not met. These invented figures demonstrate the comparison only. The insurer or Medigap Helpline must still confirm the full eligibility and timing requirements."
+      "type": "heading",
+      "level": 2,
+      "id": "advantage-to-original",
+      "text": "Check whether the retiree plan includes Advantage"
     },
     {
       "type": "paragraph",
-      "content": "For benefits and policy options, read the [Wisconsin Medicare Supplement guide](/medicare-supplement-plans/wisconsin/). Our [national guaranteed-issue guide](/faqs/medicare-guaranteed-issue/) explains how other qualifying events can create protections. Confirm the rule and its deadline for your own application."
+      "content": "Ask the benefits office what happens to a spouse’s coverage, a retiree subsidy and the option to rejoin. If the employer supplies a group Advantage plan, coordinate [your return to Original Medicare](/faqs/switch-medicare-advantage-to-medicare-supplement/) with the administrator. A supplement company cannot restore job benefits you surrendered."
+    },
+    {
+      "type": "paragraph",
+      "content": "In the original example, the $15 monthly premium difference leaves $180 a year before accounting for any lost benefits. Compare [Wisconsin Part D premiums and drug costs](/medicare-part-d/wisconsin/) if the employer arrangement included prescriptions. Even a modest drug premium can change the result."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Leaving Medicare Advantage for Original Medicare",
-      "id": "advantage-to-original"
+      "id": "compare-plans",
+      "text": "Compare Wisconsin Basic policies with matching riders"
     },
     {
       "type": "paragraph",
-      "content": "Treat this as three coordinated decisions: the Medicare election, any Medigap application and prescription coverage. Medicare’s [Open Enrollment guidance](https://www.medicare.gov/health-drug-plans/open-enrollment) notes that returning to Original Medicare may require a separate drug plan and that Medigap purchase opportunities are limited. Do not treat an agent’s estimate as an issued policy."
-    },
-    {
-      "type": "list",
-      "items": [
-        "Ask the prospective Medigap insurer to identify the applicable protection or underwriting requirements and confirm acceptance and the requested effective date.",
-        "Confirm how and when your Advantage enrollment will end under the election period you are using.",
-        "Compare a compatible stand-alone Part D plan if you need prescription coverage, and coordinate its start with the change.",
-        "Keep written confirmations and verify which coverage applies to appointments and refills around the transition."
-      ],
-      "ordered": true
+      "content": "Start by placing the two benefit schedules side by side. Mark the hospital deductible, excess charges under Part B, additional home care and foreign travel emergency benefits. Ask each insurer to separate the price of Basic coverage from the cost of every optional rider."
     },
     {
       "type": "paragraph",
-      "content": "Read our [Advantage-to-Medicare-Supplement guide](/faqs/switch-medicare-advantage-to-medicare-supplement/) for the national process. If you have employer or retiree coverage, consult its benefits administrator before making changes."
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Compare plans and carriers before submitting applications",
-      "id": "compare-plans"
-    },
-    {
-      "type": "paragraph",
-      "content": "Use [Wisconsin’s policy rate-search information](https://oci.wi.gov/Pages/Consumers/PI-010.aspx) as a starting point, then obtain current written offers. Match the basic benefit design and every rider across issuers. A quoted premium with fewer riders or SELECT provider restrictions is not equivalent to an unrestricted policy with broader optional coverage. Check underwriting, membership conditions and the effective date separately from the benefit comparison."
+      "content": "One offer might cover half the hospital deductible and another the full amount. Calculate what one admission would leave you to pay. For a SELECT policy, check the hospital you would use. For a high-deductible or cost-sharing policy, request the applicable annual limits and compare a year with frequent visits."
     },
     {
       "type": "table",
@@ -202,47 +188,10 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "[Medicare’s Wisconsin benefit guide](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits/wisconsin) describes the basic design and optional additions, including Part A deductible, excess-charge and foreign-travel coverage. Cost-sharing and high-deductible options are also available. The Part B deductible rider cannot be sold to someone newly eligible for Medicare on or after January 1, 2020. Obtain each insurer’s Outline of Coverage and itemized rider premium rather than using a national Plan G or N quote as a substitute."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Coverage being compared",
-        "Use the same inputs for every carrier",
-        "What to request"
-      ],
-      "rows": [
-        [
-          "Medigap",
-          "Matching benefits, riders, effective date and applicable enrollment protection",
-          "A written quote, discount terms, rate basis and confirmation of any underwriting or surcharge"
-        ],
-        [
-          "Medicare Advantage",
-          "Exact county and plan ID; doctors, hospitals, medicines and expected care",
-          "Summary of Benefits, Evidence of Coverage, provider confirmations and drug formulary"
-        ],
-        [
-          "Stand-alone Part D",
-          "Exact drug names, doses, quantities and the same pharmacies",
-          "Annual cost estimate, restrictions, deductible treatment and preferred-pharmacy pricing"
-        ]
-      ]
-    },
-    {
-      "type": "paragraph",
-      "content": "Compare the full year’s expected costs, not just a monthly premium. Record each quote’s date, coverage year and assumptions. For an Advantage plan, include medical copays and the medical out-of-pocket limit; for drug coverage, price the same prescription list at the same pharmacies. This guide does not rank carriers or identify one best plan for every resident."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use the [Wisconsin Part D guide](/medicare-part-d/wisconsin/) for drug-plan comparisons. If age or disability affects your choices, see [Medicare under 65 in Wisconsin](/medicare-by-state/wisconsin/medicare-under-65/). Before dropping coverage because of cost, review [help paying Medicare costs in Wisconsin](/medicare-by-state/wisconsin/help-paying-medicare-costs/)."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "What changes nationally, by state and by county",
-      "id": "differences"
+      "id": "differences",
+      "text": "Which rules depend on where you live?"
     },
     {
       "type": "table",
@@ -259,8 +208,8 @@
         ],
         [
           "Wisconsin",
-          "The state Medigap protections described above",
-          "Your age, coverage history, benefit choice or application date may determine access"
+          "Group cost increases",
+          "Document the percentage change and compare your new payment with the requested policy."
         ],
         [
           "County, service area and local providers",
@@ -277,37 +226,38 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Moving, losing coverage or receiving a termination notice",
-      "id": "moving"
+      "id": "moving",
+      "text": "If Medical Assistance ends or a trial does not work out"
     },
     {
       "type": "paragraph",
-      "content": "A qualifying move can create a Special Enrollment Period for Advantage or Part D. If you notify the plan before an eligible move, the opportunity generally begins the month before the move and lasts through two full months afterward. Medicare also describes other events with different deadlines, including Medicaid loss and plan termination. Check the [specific event on Medicare.gov](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods) rather than applying one deadline to every situation."
+      "content": "Someone with Parts A and B who loses Wisconsin Medical Assistance can have a separate protected opportunity. Save the eligibility decision and call the Medigap Helpline with the date assistance stopped. Ask which services and prescription subsidies will continue."
     },
     {
       "type": "paragraph",
-      "content": "A Medigap replacement is a separate question. Tell your insurer about a permanent address change and ask whether the existing policy can continue and whether the rate changes. Before replacing it, confirm the destination state’s protections. Temporary travel and a permanent move should not be treated as the same event. Keep termination letters and other evidence needed to document a protected application."
+      "content": "If you dropped a supplement to try Advantage for the first time and decide to leave within 12 months, locate the old policy number. Under a qualifying trial return, the previous policy is the first option if still available. Ask the Helpline to check alternatives if the company no longer offers it."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Your coverage-change checklist",
-      "id": "checklist"
+      "id": "checklist",
+      "text": "Prepare a household cost comparison"
     },
     {
       "type": "list",
       "items": [
-        "Write down the current and proposed coverage, policy or plan IDs, and reason for switching.",
-        "Document the Medicare election period and any separate Medigap right, including all dates and eligibility evidence.",
-        "Compare exact benefits, providers, pharmacies and annual costs using the same assumptions.",
-        "Obtain written acceptance and effective dates, then coordinate the old coverage’s end date through the appropriate process.",
-        "Confirm cards and enrollment records; check the first refill or appointment after the transition."
-      ],
-      "ordered": true
+        "Request two consecutive 12-month payment histories and the exact group end date.",
+        "Get the carrier’s written eligibility decision for the quoted benefits and riders.",
+        "Add replacement drug coverage and any new cost for a spouse before deciding."
+      ]
     },
     {
       "type": "paragraph",
-      "content": "Ask about any applicable Medigap replacement free-look rights and premium obligations before canceling a policy; [Medicare explains switching and cancellation considerations](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies). For free, independent help in Wisconsin, contact [Wisconsin Medigap Helpline](https://oci.wi.gov/Pages/Consumers/AnnualMedicareOpenEnrollmentPeriod.aspx) at **1-800-242-1060**. Medicare is available at **1-800-633-4227** (TTY **1-877-486-2048**)."
+      "content": "For individual counseling, call [Wisconsin Medigap Helpline](https://oci.wi.gov/Pages/Consumers/AnnualMedicareOpenEnrollmentPeriod.aspx) at **1-800-242-1060**. You can also call Medicare at **1-800-633-4227** (TTY **1-877-486-2048**)."
+    },
+    {
+      "type": "paragraph",
+      "content": "Related guides include [Medicare before age 65 in Wisconsin](/medicare-by-state/wisconsin/medicare-under-65/) and [help with Medicare costs in Wisconsin](/medicare-by-state/wisconsin/help-paying-medicare-costs/)."
     },
     {
       "type": "heading",
@@ -317,7 +267,7 @@
     },
     {
       "type": "paragraph",
-      "content": "Reviewed December 11, 2026. State protections and implementation guidance can change. Plan availability, networks and drug details must be checked for the intended coverage year. Examples are illustrative and are not insurance quotes or individual eligibility decisions."
+      "content": "Reviewed December 21, 2026. Examples illustrate decisions and dates. Verify premiums, providers and prescription coverage for your address and plan year."
     },
     {
       "type": "list",
@@ -331,22 +281,21 @@
         "[Medicare Special Enrollment Periods](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods)",
         "[Medicare: changing Medigap](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies)",
         "[Wisconsin Medigap Helpline](https://oci.wi.gov/Pages/Consumers/AnnualMedicareOpenEnrollmentPeriod.aspx)"
-      ],
-      "ordered": false
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Should I compare Plan G and Plan N when switching in Wisconsin?",
-      "a": "Wisconsin uses its own basic policy and optional benefit structure. Compare the exact policy, riders and any SELECT, high-deductible or cost-sharing terms instead of assuming national letter labels describe the offer."
+      "q": "Can I use the employer increase rule for a 25% jump?",
+      "a": "The increase has to exceed 25%. The new payment must also be greater than the requested supplement premium."
     },
     {
-      "q": "Does any employer premium increase give me guaranteed issue?",
-      "a": "No. Wisconsin describes a cost increase of more than 25% between consecutive 12-month periods and a new payment greater than the requested Medigap premium. Both tests and the applicable timing requirements need review."
+      "q": "Do two Wisconsin Basic quotes always cover the same expenses?",
+      "a": "The basic benefits have a common foundation. Optional riders and provider restrictions can change your costs."
     },
     {
-      "q": "Does fall Medicare Open Enrollment guarantee a Wisconsin Medigap replacement?",
-      "a": "No. Fall enrollment governs Advantage and Part D choices. A Medigap replacement needs its own open-enrollment or guaranteed-issue protection to avoid possible underwriting."
+      "q": "Does fall enrollment guarantee a cheaper supplement?",
+      "a": "A routine replacement can involve medical underwriting or a different rate class. Confirm acceptance before ending the policy you have."
     }
   ],
   "sources": [
@@ -386,5 +335,6 @@
       "Wisconsin Medigap Helpline",
       "https://oci.wi.gov/Pages/Consumers/AnnualMedicareOpenEnrollmentPeriod.aspx"
     ]
-  ]
+  ],
+  "modified": "2026-12-21"
 }

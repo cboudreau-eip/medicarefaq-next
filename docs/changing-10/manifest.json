@@ -1,0 +1,22 @@
+[
+  {
+    "key": "hawaii-changing-coverage",
+    "slug": "hawaii",
+    "path": "/medicare-by-state/hawaii/changing-medicare-coverage/"
+  },
+  {
+    "key": "minnesota-changing-coverage",
+    "slug": "minnesota",
+    "path": "/medicare-by-state/minnesota/changing-medicare-coverage/"
+  },
+  {
+    "key": "wisconsin-changing-coverage",
+    "slug": "wisconsin",
+    "path": "/medicare-by-state/wisconsin/changing-medicare-coverage/"
+  },
+  {
+    "key": "texas-changing-coverage",
+    "slug": "texas",
+    "path": "/medicare-by-state/texas/changing-medicare-coverage/"
+  }
+]

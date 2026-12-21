@@ -1,0 +1,12 @@
+{
+  "count": 50,
+  "comparisons": 2450,
+  "limitExclusive": 40,
+  "pass": true,
+  "max": {
+    "key": "indiana-changing-coverage",
+    "peer": "maryland-changing-coverage",
+    "pct": 7.561728395061729
+  },
+  "averageMaximum": 6.492423192758252
+}
