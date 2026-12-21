@@ -4,28 +4,32 @@
   "name": "Massachusetts",
   "title": "Changing Medicare Coverage in Massachusetts",
   "seoTitle": "Changing Medicare Coverage in Massachusetts: Switching Guide",
-  "description": "Review Massachusetts Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.",
-  "checked": "December 11, 2026",
+  "description": "Compare Massachusetts Core, Supplement 1 and 1A with January 2027 carrier prices. Check enrollment, hospital costs and what you may lose by switching.",
+  "checked": "December 21, 2026",
   "date": "2026-12-11",
   "ship": "Massachusetts SHINE",
   "phone": "1-800-243-4636",
   "shipUrl": "https://www.mass.gov/shine-program",
   "path": "/medicare-by-state/massachusetts/changing-medicare-coverage/",
   "keyTakeaways": [
-    "Massachusetts uses Core, Supplement 1 and Supplement 1A; the current state product list identifies continuous enrollment, but eligibility and replacement restrictions still matter.",
-    "A Medigap purchase right and a Medicare Advantage election period are separate checks.",
-    "Confirm replacement approval, providers, prescriptions and start dates before ending current coverage."
+    "Start with the Massachusetts design printed on your current policy.",
+    "Ask whether a Supplement 1 change can be reversed before you give up Part B deductible coverage.",
+    "Use the rate column for the month you want coverage to begin."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the coverage change you want",
-      "id": "start-here"
+      "id": "start-here",
+      "text": "Which Massachusetts supplement would cover a hospital stay?"
     },
     {
       "type": "paragraph",
-      "content": "Changing Medigap in Massachusetts begins with Core, Supplement 1 and Supplement 1A, not a generic Plan G comparison. Compare the benefits you would give up or add, the carrier’s current enrollment offer and any membership restrictions. If you are leaving Medicare Advantage, coordinate that separate Medicare election with supplement and prescription coverage."
+      "content": "A Worcester resident with Core is comparing policies before a planned hospital admission. The first question is what she would owe for the admission. The next is what happens if she needs several weeks of skilled nursing care afterward."
+    },
+    {
+      "type": "paragraph",
+      "content": "The Massachusetts comparison uses Core, Supplement 1 and Supplement 1A. Find the name on the policy schedule before asking for prices. A relative’s Plan G quote from another state leaves out the Massachusetts choices."
     },
     {
       "type": "table",
@@ -50,13 +54,13 @@
     },
     {
       "type": "paragraph",
-      "content": "For the broader coverage comparison, start with the [Massachusetts Medicare hub](/medicare-by-state/massachusetts/). The optional comparison form below does not change or cancel your current coverage."
+      "content": "The [Massachusetts Medicare hub](/medicare-by-state/massachusetts/) explains your coverage options. Using the comparison form below will not change your enrollment."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Match the change to a Medicare enrollment window",
-      "id": "timing"
+      "id": "timing",
+      "text": "When can you make the change?"
     },
     {
       "type": "table",
@@ -73,8 +77,8 @@
         ],
         [
           "January 1–March 31, for current Advantage enrollees",
-          "Make one Advantage change or return to Original Medicare and add Part D",
-          "Generally the first of the following month"
+          "Switch Advantage plans once or return to Original Medicare with the option to join Part D",
+          "Usually the first day of the month after the plan receives your request"
         ],
         [
           "A qualifying Special Enrollment Period",
@@ -85,25 +89,25 @@
     },
     {
       "type": "paragraph",
-      "content": "These are federal health and drug-plan rules. They do not independently guarantee acceptance into Medigap. See [Medicare’s enrollment guidance](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan) and our [Medicare enrollment-period guide](/original-medicare/medicare-enrollment-periods/)."
+      "content": "The Division of Insurance lists continuous open enrollment for participating products in its 2026/2027 comparison. Ask the insurer for the first available effective date. To leave Advantage or replace a drug plan, follow the [Medicare election schedule](/original-medicare/medicare-enrollment-periods/) even if the supplement company takes applications throughout the year."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Massachusetts: compare the correct benefit design and current offer",
-      "id": "medigap"
+      "id": "medigap",
+      "text": "What do the three designs pay?"
     },
     {
       "type": "paragraph",
-      "content": "The [Massachusetts 2026/2027 product listing](https://www.mass.gov/doc/20262027-medicare-supplement-product-listing/download), updated October 30, 2026, identifies continuous open enrollment for the listed offerings. It also identifies membership-limited products, rate effective dates and legacy policies closed to new customers. Confirm the exact product’s availability before treating a price as an offer you can accept."
+      "content": "Core includes basic benefits such as Part B coinsurance. It leaves you to pay the Part A hospital deductible and the coinsurance for Medicare-covered skilled nursing days 21 through 100. Both Supplement 1 and 1A include those additional benefits. The nursing benefit depends on Medicare covering the stay."
     },
     {
       "type": "paragraph",
-      "content": "[Medicare’s Massachusetts comparison](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits/massachusetts) uses Core, Supplement 1 and Supplement 1A. Supplement 1 covers the Part B deductible and is restricted to people eligible for Medicare before January 1, 2020. Supplement 1A does not cover that deductible. The state listing warns that moving from Supplement 1 to Supplement 1A may be subject to restrictions; obtain the issuer’s terms before cancelling Supplement 1."
+      "content": "Supplement 1 also covers the annual Part B deductible. Only people eligible for Medicare before January 1, 2020 can buy it. Supplement 1A leaves that deductible to you. State guidance flags possible restrictions when moving from 1 to 1A. Ask about both the proposed switch and the possibility of returning to your old contract."
     },
     {
       "type": "paragraph",
-      "content": "Eligibility also matters before 65. The definition in [211 CMR 71.03](https://www.law.cornell.edu/regulations/massachusetts/211-CMR-71-03) does not require an issuer to cover an under-65 applicant whose Medicare eligibility is solely due to ESRD. Other eligibility bases or voluntary offers may change the answer. Ask SHINE to review the actual basis of Medicare eligibility rather than assuming a kidney diagnosis alone decides access."
+      "content": "Compare the [Massachusetts supplement options](/medicare-supplement-plans/massachusetts/) and verify that the product accepts new members. If you have a policy closed to new buyers, request the renewal offer before surrendering it."
     },
     {
       "type": "table",
@@ -127,71 +131,36 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Illustrative example: a Worcester resident compares Core with Supplement 1A. The lower-premium option may leave more Medicare cost sharing to pay directly. The resident compares the benefit chart, then requests quotes for the same design from multiple eligible issuers using the same start date and rider assumptions."
+      "type": "heading",
+      "level": 2,
+      "id": "advantage-to-original",
+      "text": "How to coordinate an Advantage exit with treatment"
     },
     {
       "type": "paragraph",
-      "content": "For benefits and policy options, read the [Massachusetts Medicare Supplement guide](/medicare-supplement-plans/massachusetts/). Our [national guaranteed-issue guide](/faqs/medicare-guaranteed-issue/) explains how other qualifying events can create protections. Confirm the rule and its deadline for your own application."
+      "content": "Ask the hospital and rehabilitation facility how they handle Original Medicare. Have each check your expected admission date and tell you whether any arrangements need to change if you [leave Medicare Advantage](/faqs/switch-medicare-advantage-to-medicare-supplement/) before treatment."
+    },
+    {
+      "type": "paragraph",
+      "content": "Review [Massachusetts Part D coverage](/medicare-part-d/massachusetts/) for the prescriptions you take at home. A supplement can help with a covered medical claim while a separate plan handles the retail pharmacy bill."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Leaving Medicare Advantage for Original Medicare",
-      "id": "advantage-to-original"
+      "id": "compare-plans",
+      "text": "Compare two January 2027 offers"
     },
     {
       "type": "paragraph",
-      "content": "Treat this as three coordinated decisions: the Medicare election, any Medigap application and prescription coverage. Medicare’s [Open Enrollment guidance](https://www.medicare.gov/health-drug-plans/open-enrollment) notes that returning to Original Medicare may require a separate drug plan and that Medigap purchase opportunities are limited. Do not treat an agent’s estimate as an issued policy."
-    },
-    {
-      "type": "list",
-      "items": [
-        "Ask the prospective Medigap insurer to identify the applicable protection or underwriting requirements and confirm acceptance and the requested effective date.",
-        "Confirm how and when your Advantage enrollment will end under the election period you are using.",
-        "Compare a compatible stand-alone Part D plan if you need prescription coverage, and coordinate its start with the change.",
-        "Keep written confirmations and verify which coverage applies to appointments and refills around the transition."
-      ],
-      "ordered": true
+      "content": "The state’s October 30, 2026 listing shows Blue Cross and Blue Shield of Massachusetts Medex at $155.58 monthly for Core and $247.15 for Supplement 1A effective January 1, 2027. The listed Fallon Health & Life Assurance rates for the same date are $207.00 and $264.25 respectively."
     },
     {
       "type": "paragraph",
-      "content": "Read our [Advantage-to-Medicare-Supplement guide](/faqs/switch-medicare-advantage-to-medicare-supplement/) for the national process. If you have employer or retiree coverage, consult its benefits administrator before making changes."
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Compare plans and carriers before submitting applications",
-      "id": "compare-plans"
+      "content": "For Medex, the example difference between Core and 1A is $91.57 per month, or $1,098.84 over twelve months. For Fallon it is $57.25 monthly, or $687 over twelve months. Compare those amounts with what you could pay toward a hospital stay on Core. These examples use published rates before individual discounts or optional riders."
     },
     {
       "type": "paragraph",
-      "content": "A western Massachusetts resident considering Advantage should verify local providers and any Boston referral hospitals under the exact plan. Cape and Islands residents should include transportation and access to mainland specialty care in the comparison. A Massachusetts Medigap carrier comparison uses the state’s own standardized designs; it should not substitute a national Plan G quote from another state."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Comparison in Massachusetts",
-        "What to verify"
-      ],
-      "rows": [
-        [
-          "Core versus Supplement 1A",
-          "Core does not include the Part A deductible and skilled-nursing coinsurance benefits included in Supplement 1A."
-        ],
-        [
-          "Supplement 1 versus Supplement 1A",
-          "Compare Part B deductible coverage, pre-2020 eligibility and any restrictions on replacing Supplement 1."
-        ],
-        [
-          "Same Massachusetts design across issuers",
-          "Use the current state listing and check membership, rider and effective-date conditions."
-        ]
-      ]
-    },
-    {
-      "type": "paragraph",
-      "content": "Use [Medicare’s Massachusetts benefit chart](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits/massachusetts) and the state product listing together. For example, the October 30, 2026 state listing includes offerings from Blue Cross & Blue Shield of Massachusetts, Fallon, HNE, HPHC and Tufts, plus membership-restricted offerings. This is an illustration of why issuer and eligibility checks matter, not a ranking or a complete personalized shortlist. Request the same Core or Supplement design, coverage start date and rider assumptions from each eligible issuer."
+      "content": "Request current prices for the same start month. For a membership-based offer, check the cost of joining and whether you qualify. The state list also includes renewal prices for older products such as Medex Choice that new applicants cannot select."
     },
     {
       "type": "table",
@@ -219,18 +188,10 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Compare the full year’s expected costs, not just a monthly premium. Record each quote’s date, coverage year and assumptions. For an Advantage plan, include medical copays and the medical out-of-pocket limit; for drug coverage, price the same prescription list at the same pharmacies. This guide does not rank carriers or identify one best plan for every resident."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use the [Massachusetts Part D guide](/medicare-part-d/massachusetts/) for drug-plan comparisons. If age or disability affects your Medigap choices, see [Medicare under 65 in Massachusetts](/medicare-by-state/massachusetts/medicare-under-65/). Before dropping coverage because of cost, review [help paying Medicare costs in Massachusetts](/medicare-by-state/massachusetts/help-paying-medicare-costs/)."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "What changes nationally, by state and by county",
-      "id": "differences"
+      "id": "differences",
+      "text": "Which rules depend on where you live?"
     },
     {
       "type": "table",
@@ -247,8 +208,8 @@
         ],
         [
           "Massachusetts",
-          "The state Medigap protections described above",
-          "Your age, coverage history, benefit choice or application date may determine access"
+          "Massachusetts policy designs",
+          "Compare Core, Supplement 1 and Supplement 1A using the state’s effective dates."
         ],
         [
           "County, service area and local providers",
@@ -265,37 +226,38 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Moving, losing coverage or receiving a termination notice",
-      "id": "moving"
+      "id": "moving",
+      "text": "When age or kidney disease affects your options"
     },
     {
       "type": "paragraph",
-      "content": "A qualifying move can create a Special Enrollment Period for Advantage or Part D. If you notify the plan before an eligible move, the opportunity generally begins the month before the move and lasts through two full months afterward. Medicare also describes other events with different deadlines, including Medicaid loss and plan termination. Check the [specific event on Medicare.gov](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods) rather than applying one deadline to every situation."
+      "content": "Under 211 CMR 71.03, an insurer need not cover a person under 65 whose Medicare eligibility rests solely on end-stage renal disease. An insurer can still offer coverage. If you also qualify through disability, ask SHINE to review your entitlement record."
     },
     {
       "type": "paragraph",
-      "content": "A Medigap replacement is a separate question. Tell your insurer about a permanent address change and ask whether the existing policy can continue and whether the rate changes. Before replacing it, confirm the destination state’s protections. Temporary travel and a permanent move should not be treated as the same event. Keep termination letters and other evidence needed to document a protected application."
+      "content": "Keep any loss notice from a previous insurer. Check [guaranteed issue protections](/faqs/medicare-guaranteed-issue/) and eligibility for the specific policy before setting a cancellation date."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Your coverage-change checklist",
-      "id": "checklist"
+      "id": "checklist",
+      "text": "Prepare your Massachusetts comparison"
     },
     {
       "type": "list",
       "items": [
-        "Write down the current and proposed coverage, policy or plan IDs, and reason for switching.",
-        "Document the Medicare election period and any separate Medigap right, including all dates and eligibility evidence.",
-        "Compare exact benefits, providers, pharmacies and annual costs using the same assumptions.",
-        "Obtain written acceptance and effective dates, then coordinate the old coverage’s end date through the appropriate process.",
-        "Confirm cards and enrollment records; check the first refill or appointment after the transition."
-      ],
-      "ordered": true
+        "Write down the design you own and the benefits you would gain or give up.",
+        "Check the rate effective date, membership rules and optional rider charges.",
+        "Ask for written acceptance and verify which policy covers the first day of treatment."
+      ]
     },
     {
       "type": "paragraph",
-      "content": "Ask about any applicable Medigap replacement free-look rights and premium obligations before canceling a policy; [Medicare explains switching and cancellation considerations](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies). For free, independent help in Massachusetts, contact [Massachusetts SHINE](https://www.mass.gov/shine-program) at **1-800-243-4636**. Medicare is available at **1-800-633-4227** (TTY **1-877-486-2048**)."
+      "content": "For individual counseling, call [Massachusetts SHINE](https://www.mass.gov/shine-program) at **1-800-243-4636**. You can also call Medicare at **1-800-633-4227** (TTY **1-877-486-2048**)."
+    },
+    {
+      "type": "paragraph",
+      "content": "Related guides include [Medicare before age 65 in Massachusetts](/medicare-by-state/massachusetts/medicare-under-65/) and [help with Medicare costs in Massachusetts](/medicare-by-state/massachusetts/help-paying-medicare-costs/)."
     },
     {
       "type": "heading",
@@ -305,7 +267,7 @@
     },
     {
       "type": "paragraph",
-      "content": "Reviewed December 11, 2026. State protections and implementation guidance can change. Plan availability, networks and drug details must be checked for the intended coverage year. Examples are illustrative and are not insurance quotes or individual eligibility decisions."
+      "content": "Reviewed December 21, 2026. Examples illustrate decisions and dates. Verify premiums, providers and prescription coverage for your address and plan year."
     },
     {
       "type": "list",
@@ -318,18 +280,21 @@
         "[Medicare Special Enrollment Periods](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods)",
         "[Medicare: changing Medigap](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies)",
         "[Massachusetts SHINE](https://www.mass.gov/shine-program)"
-      ],
-      "ordered": false
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Should I compare Plan G when replacing Massachusetts Medigap?",
-      "a": "Massachusetts uses Core, Supplement 1 and Supplement 1A rather than the usual lettered lineup. Compare the Massachusetts benefit design and the issuer’s current offer."
+      "q": "Which plan pays the Part B deductible?",
+      "a": "Supplement 1 includes that benefit. Core and Supplement 1A leave it to you."
     },
     {
-      "q": "Can everyone switch from Supplement 1 to Supplement 1A?",
-      "a": "Do not assume so. The state product list flags possible restrictions on that move. Confirm eligibility and replacement terms with the receiving insurer before cancelling the current policy."
+      "q": "Can I use a renewal price for a closed policy?",
+      "a": "A renewal price applies to existing members. Ask for a product the company is currently selling."
+    },
+    {
+      "q": "Can I leave Advantage any month because a supplement is available?",
+      "a": "You still need a valid Medicare election period to leave Advantage. Coordinate that election with the supplement start date."
     }
   ],
   "sources": [
@@ -365,5 +330,6 @@
       "Massachusetts SHINE",
       "https://www.mass.gov/shine-program"
     ]
-  ]
+  ],
+  "modified": "2026-12-21"
 }

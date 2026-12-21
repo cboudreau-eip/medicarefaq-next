@@ -1,0 +1,247 @@
+{
+  "checked": "2026-12-21T13:28:28.705Z",
+  "base": "http://localhost:3042",
+  "ok": true,
+  "results": [
+    {
+      "key": "west-virginia-changing-coverage",
+      "url": "http://localhost:3042/medicare-by-state/west-virginia/changing-medicare-coverage/",
+      "words": 1303,
+      "ctaFraction": 0.189,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "maryland-changing-coverage",
+      "url": "http://localhost:3042/medicare-by-state/maryland/changing-medicare-coverage/",
+      "words": 1285,
+      "ctaFraction": 0.191,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "massachusetts-changing-coverage",
+      "url": "http://localhost:3042/medicare-by-state/massachusetts/changing-medicare-coverage/",
+      "words": 1268,
+      "ctaFraction": 0.188,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "maine-changing-coverage",
+      "url": "http://localhost:3042/medicare-by-state/maine/changing-medicare-coverage/",
+      "words": 1363,
+      "ctaFraction": 0.175,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "delaware-changing-coverage",
+      "url": "http://localhost:3042/medicare-by-state/delaware/changing-medicare-coverage/",
+      "words": 1323,
+      "ctaFraction": 0.181,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/medicare-by-state/west-virginia/",
+      "status": 200
+    },
+    {
+      "path": "/original-medicare/medicare-enrollment-periods/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/west-virginia/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-guaranteed-issue/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/switch-medicare-advantage-to-medicare-supplement/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/west-virginia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/west-virginia/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/west-virginia/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/maryland/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/maryland/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/maryland/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/maryland/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/maryland/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/massachusetts/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/massachusetts/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/massachusetts/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/massachusetts/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/massachusetts/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/maine/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/maine/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/maine/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/maine/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/maine/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/delaware/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/delaware/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/delaware/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/delaware/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/delaware/help-paying-medicare-costs/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}

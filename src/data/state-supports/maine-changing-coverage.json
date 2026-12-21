@@ -4,28 +4,32 @@
   "name": "Maine",
   "title": "Changing Medicare Coverage in Maine",
   "seoTitle": "Changing Medicare Coverage in Maine: Switching Guide",
-  "description": "Review Maine Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.",
-  "checked": "December 4, 2026",
+  "description": "Check Maine’s three-year Medicare Advantage trial protections, the 90-day Medigap deadlines and the annual opportunity to buy Plan A.",
+  "checked": "December 21, 2026",
   "date": "2026-12-04",
   "ship": "Maine SHIP",
-  "phone": "1-877-353-3771",
-  "shipUrl": "https://www.maine.gov/dhhs/oads/get-support/older-adults-disabilities/older-adult-services/ship-medicare-assistance",
+  "phone": "1-800-262-2232",
+  "shipUrl": "https://www.shiphelp.org/ships/maine/",
   "path": "/medicare-by-state/maine/changing-medicare-coverage/",
   "keyTakeaways": [
-    "Maine’s conditional Medigap replacement right and its limited three-year Advantage trial protections are different paths.",
-    "A Medigap purchase right and a Medicare Advantage election period are separate checks.",
-    "Confirm replacement approval, providers, prescriptions and start dates before ending current coverage."
+    "The coverage you had before Advantage determines what you can buy when you return.",
+    "Plan your Medicare election early enough to return within Maine’s trial period.",
+    "An existing supplement holder should document coverage gaps before changing carriers."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the coverage change you want",
-      "id": "start-here"
+      "id": "start-here",
+      "text": "What coverage did you have before you tried Advantage?"
     },
     {
       "type": "paragraph",
-      "content": "Maine residents may have a protected way to change a Medicare Supplement policy without waiting for fall enrollment. The key questions are whether the replacement has the same or fewer benefits and whether your coverage history meets Maine’s continuity rule. A move out of Medicare Advantage requires a separate review of trial rights and federal election dates."
+      "content": "Two Bangor residents joined Medicare Advantage on the same day. One chose it during the first six months of Part B. The other had carried Medigap for several years and gave it up to try Advantage for the first time."
+    },
+    {
+      "type": "paragraph",
+      "content": "Both want to go back to Original Medicare. Under Maine’s trial protections, the first person may have a broader choice of supplements. The second should find the old policy’s benefit outline before comparing offers."
     },
     {
       "type": "table",
@@ -50,13 +54,13 @@
     },
     {
       "type": "paragraph",
-      "content": "For the broader coverage comparison, start with the [Maine Medicare hub](/medicare-by-state/maine/). The optional comparison form below does not change or cancel your current coverage."
+      "content": "The [Maine Medicare hub](/medicare-by-state/maine/) explains your coverage options. Using the comparison form below will not change your enrollment."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Match the change to a Medicare enrollment window",
-      "id": "timing"
+      "id": "timing",
+      "text": "When can you make the change?"
     },
     {
       "type": "table",
@@ -73,8 +77,8 @@
         ],
         [
           "January 1–March 31, for current Advantage enrollees",
-          "Make one Advantage change or return to Original Medicare and add Part D",
-          "Generally the first of the following month"
+          "Switch Advantage plans once or return to Original Medicare with the option to join Part D",
+          "Usually the first day of the month after the plan receives your request"
         ],
         [
           "A qualifying Special Enrollment Period",
@@ -85,25 +89,25 @@
     },
     {
       "type": "paragraph",
-      "content": "These are federal health and drug-plan rules. They do not independently guarantee acceptance into Medigap. See [Medicare’s enrollment guidance](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan) and our [Medicare enrollment-period guide](/original-medicare/medicare-enrollment-periods/)."
+      "content": "Count forward 36 months from the Advantage effective date and then work backward to a valid [Medicare election period](/original-medicare/medicare-enrollment-periods/). If your trial started in July 2024, waiting until fall 2027 would put you past three years. A current Advantage member could look at the January through March 2027 opportunity and verify when the return would take effect."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Maine’s continuity and Medicare Advantage trial protections",
-      "id": "medigap"
+      "id": "medigap",
+      "text": "Replacing a supplement you still own"
     },
     {
       "type": "paragraph",
-      "content": "Maine permits qualifying Medigap policyholders to replace a policy with the same or lesser benefits through the same or a different insurer. The continuity condition is no coverage gap greater than 90 days since the person’s open enrollment period; qualifying history can include coverage supplementing Medicare and Medicare Advantage. The [continuity statute](https://www.legislature.maine.gov/statutes/24-a/title24-Asec5002-B.html) also addresses people eligible because of disability. Ask the carrier to verify both the history and the benefit comparison."
+      "content": "Maine’s continuity law lets qualifying policyholders move to the same or lesser benefits with their own company or another one. From your open enrollment period onward, check for any break longer than 90 days in coverage that supplemented Medicare or in Advantage coverage. The law includes people eligible through disability."
     },
     {
       "type": "paragraph",
-      "content": "Maine’s Bureau of Insurance describes two limited Advantage trial situations. Someone who joined Advantage during the initial six-month Part B open enrollment period and returns to Original Medicare within 36 months can buy any Medigap plan within 90 days after Advantage ends. Someone who dropped Medigap to try Advantage for the first time and returns within three years can buy equivalent or less comprehensive Medigap, while still a Maine resident, with an application within 90 days. [Review the Bureau’s exact conditions](https://www.maine.gov/pfr/insurance/consumers/medicare-supplement-insurance/buy-switch-outside-open-enrollment)."
+      "content": "A group plan that helped pay after Medicare can be relevant. If you changed jobs, collect dates from both benefit offices. A missing insurance card may look like a break until you document what covered you that month."
     },
     {
       "type": "paragraph",
-      "content": "The state’s extended trial protection does not create a federal opportunity to disenroll from Advantage whenever you want. Plan the exit early enough to use a valid Medicare enrollment period before the trial deadline. Maine also requires each insurer to designate one month annually for guaranteed acceptance into Medigap Plan A; this separate opportunity does not require acceptance into other plan letters. Ask which month the carrier uses."
+      "content": "Use the Bureau of Insurance replacement chart to compare [Maine supplement policies](/medicare-supplement-plans/maine/). Start in the row for your existing letter and look for the proposed design. Ask the insurer to confirm the match before you give up a benefit."
     },
     {
       "type": "table",
@@ -114,7 +118,7 @@
       "rows": [
         [
           "Replacing a Medigap policy",
-          "Use the Bureau’s replacement-plan chart and collect proof of uninterrupted qualifying coverage. Do not infer benefit equivalence from premium alone."
+          "Check the Bureau’s replacement chart and document each coverage period and gap since open enrollment."
         ],
         [
           "Trying Advantage for the first time",
@@ -127,46 +131,36 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Illustrative scenario: a Bangor resident dropped Medigap for a first Medicare Advantage enrollment effective July 1, 2024. Waiting until the fall of 2027 to request a return would pass the three-year trial limit. The person should ask SHIP to coordinate a permissible Medicare election earlier, then confirm the Medigap application deadline and which replacement benefits are available. This example does not establish that a particular policy will be issued."
+      "type": "heading",
+      "level": 2,
+      "id": "advantage-to-original",
+      "text": "How the two Maine trial protections differ"
     },
     {
       "type": "paragraph",
-      "content": "For benefits and policy options, read the [Maine Medicare Supplement guide](/medicare-supplement-plans/maine/). Our [national guaranteed-issue guide](/faqs/medicare-guaranteed-issue/) explains how other qualifying events can create protections. Confirm the rule and its deadline for your own application."
+      "content": "If you joined Advantage during the six months beginning with your first Part B enrollment and return to Original Medicare within 36 months, Maine allows you to buy any Medigap plan for which you are eligible within 90 days after Advantage ends."
+    },
+    {
+      "type": "paragraph",
+      "content": "If you dropped a supplement to try Advantage for the first time, return within three years and remain a Maine resident, you can apply within 90 days for equivalent or less comprehensive benefits. Show the new company what you previously owned. Ask about any [other guaranteed issue rights](/faqs/medicare-guaranteed-issue/) if you want more coverage."
+    },
+    {
+      "type": "paragraph",
+      "content": "When [returning to Original Medicare](/faqs/switch-medicare-advantage-to-medicare-supplement/), arrange [Maine prescription coverage](/medicare-part-d/maine/) in time for your next pharmacy visit. The state’s 90 days to obtain a supplement cannot extend a federal drug election."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Leaving Medicare Advantage for Original Medicare",
-      "id": "advantage-to-original"
+      "id": "compare-plans",
+      "text": "What to ask if the trial period has passed"
     },
     {
       "type": "paragraph",
-      "content": "Treat this as three coordinated decisions: the Medicare election, any Medigap application and prescription coverage. Medicare’s [Open Enrollment guidance](https://www.medicare.gov/health-drug-plans/open-enrollment) notes that returning to Original Medicare may require a separate drug plan and that Medigap purchase opportunities are limited. Do not treat an agent’s estimate as an issued policy."
-    },
-    {
-      "type": "list",
-      "items": [
-        "Ask the prospective Medigap insurer to identify the applicable protection or underwriting requirements and confirm acceptance and the requested effective date.",
-        "Confirm how and when your Advantage enrollment will end under the election period you are using.",
-        "Compare a compatible stand-alone Part D plan if you need prescription coverage, and coordinate its start with the change.",
-        "Keep written confirmations and verify which coverage applies to appointments and refills around the transition."
-      ],
-      "ordered": true
+      "content": "Each Maine insurer designates at least one month annually when it must accept applicants for Medigap Plan A. Ask several companies which month they use, when the policy would start and what premium applies. The offer covers Plan A specifically."
     },
     {
       "type": "paragraph",
-      "content": "Read our [Advantage-to-Medicare-Supplement guide](/faqs/switch-medicare-advantage-to-medicare-supplement/) for the national process. If you have employer or retiree coverage, consult its benefits administrator before making changes."
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Compare plans and carriers before submitting applications",
-      "id": "compare-plans"
-    },
-    {
-      "type": "paragraph",
-      "content": "For rural Maine residents, compare access to the hospital you would actually use and any specialist visits requiring travel to Bangor, Portland or another state. Ask about routine follow-up visits as well as emergency care; a network’s geographic reach matters even when its premium looks attractive."
+      "content": "Compare the actual exposure to hospital costs before choosing it. For example, a shopper used to standard G should budget for the Part A hospital deductible under Medigap Plan A. A lower annual premium may leave a larger bill after admission."
     },
     {
       "type": "table",
@@ -194,14 +188,10 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Compare the full year’s expected costs, not just a monthly premium. Record each quote’s date, coverage year and assumptions. For an Advantage plan, include medical copays and the medical out-of-pocket limit; for drug coverage, price the same prescription list at the same pharmacies. This guide does not rank carriers or identify one best plan for every resident."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "What changes nationally, by state and by county",
-      "id": "differences"
+      "id": "differences",
+      "text": "Which rules depend on where you live?"
     },
     {
       "type": "table",
@@ -218,8 +208,8 @@
         ],
         [
           "Maine",
-          "The state Medigap protections described above",
-          "Your age, coverage history, benefit choice or application date may determine access"
+          "Coverage history and trial periods",
+          "Match the original enrollment to the Maine protection you intend to use."
         ],
         [
           "County, service area and local providers",
@@ -236,41 +226,38 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Moving, losing coverage or receiving a termination notice",
-      "id": "moving"
+      "id": "moving",
+      "text": "If you leave Maine or lose MaineCare"
     },
     {
       "type": "paragraph",
-      "content": "A qualifying move can create a Special Enrollment Period for Advantage or Part D. If you notify the plan before an eligible move, the opportunity generally begins the month before the move and lasts through two full months afterward. Medicare also describes other events with different deadlines, including Medicaid loss and plan termination. Check the [specific event on Medicare.gov](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods) rather than applying one deadline to every situation."
+      "content": "Before moving permanently to another state, check whether you will still qualify for the Maine trial route you intend to use. Ask the destination insurance department to review your dates. Tell the Advantage company about your move so it can check your service area."
     },
     {
       "type": "paragraph",
-      "content": "A Medigap replacement is a separate question. Tell your insurer about a permanent address change and ask whether the existing policy can continue and whether the rate changes. Before replacing it, confirm the destination state’s protections. Temporary travel and a permanent move should not be treated as the same event. Keep termination letters and other evidence needed to document a protected application."
+      "content": "Maine also describes an opportunity to apply within 90 days after certain coverage losses. Qualifying MaineCare losses include Qualified Medicare Beneficiary benefits. Losing assistance limited to the Part B premium alone falls outside that particular protection. Have SHIP identify the program on the decision letter."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Your coverage-change checklist",
-      "id": "checklist"
+      "id": "checklist",
+      "text": "Put these dates on one sheet"
     },
     {
       "type": "list",
       "items": [
-        "Write down the current and proposed coverage, policy or plan IDs, and reason for switching.",
-        "Document the Medicare election period and any separate Medigap right, including all dates and eligibility evidence.",
-        "Compare exact benefits, providers, pharmacies and annual costs using the same assumptions.",
-        "Obtain written acceptance and effective dates, then coordinate the old coverage’s end date through the appropriate process.",
-        "Confirm cards and enrollment records; check the first refill or appointment after the transition."
-      ],
-      "ordered": true
+        "Record when Part B and your first Advantage plan started.",
+        "Mark the last date to return under the applicable trial rule and the election you can use.",
+        "Keep proof of your final Advantage day and submit the supplement paperwork promptly."
+      ]
     },
     {
       "type": "paragraph",
-      "content": "Ask about any applicable Medigap replacement free-look rights and premium obligations before canceling a policy; [Medicare explains switching and cancellation considerations](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies). For free, independent help in Maine, contact [Maine SHIP](https://www.maine.gov/dhhs/oads/get-support/older-adults-disabilities/older-adult-services/ship-medicare-assistance) at **1-877-353-3771**. Medicare is available at **1-800-633-4227** (TTY **1-877-486-2048**)."
+      "content": "For individual counseling, call [Maine SHIP](https://www.shiphelp.org/ships/maine/) at **1-800-262-2232**. You can also call Medicare at **1-800-633-4227** (TTY **1-877-486-2048**). For a local Aging and Disability Resource Center, call **1-877-353-3771**."
     },
     {
       "type": "paragraph",
-      "content": "For a separate comparison of prescription coverage, see our [Maine Part D guide](/medicare-part-d/maine/), including 2027 plan IDs, premiums and pharmacy checks. Apply any assistance eligibility to your own comparison."
+      "content": "Related guides include [Medicare before age 65 in Maine](/medicare-by-state/maine/medicare-under-65/) and [help with Medicare costs in Maine](/medicare-by-state/maine/help-paying-medicare-costs/)."
     },
     {
       "type": "heading",
@@ -280,30 +267,35 @@
     },
     {
       "type": "paragraph",
-      "content": "Reviewed December 4, 2026. State protections and implementation guidance can change. Plan availability, networks and drug details must be checked for the intended coverage year. Examples are illustrative and are not insurance quotes or individual eligibility decisions."
+      "content": "Reviewed December 21, 2026. Examples illustrate decisions and dates. Verify premiums, providers and prescription coverage for your address and plan year."
     },
     {
       "type": "list",
       "items": [
         "[Maine continuity-of-coverage law](https://www.legislature.maine.gov/statutes/24-a/title24-Asec5002-B.html)",
-        "[Maine Bureau: buying and switching outside open enrollment](https://www.maine.gov/pfr/insurance/consumers/medicare-supplement-insurance/buy-switch-outside-open-enrollment)",
+        "[Maine rule 275 §12 on trial rights and qualifying losses (Cornell)](https://www.law.cornell.edu/regulations/maine/02-031-C-M-R-ch-275-SS-12)",
         "[Medicare enrollment periods](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan)",
         "[Medicare fall Open Enrollment](https://www.medicare.gov/health-drug-plans/open-enrollment)",
         "[Medicare Special Enrollment Periods](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods)",
         "[Medicare: changing Medigap](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies)",
-        "[Maine SHIP](https://www.maine.gov/dhhs/oads/get-support/older-adults-disabilities/older-adult-services/ship-medicare-assistance)"
-      ],
-      "ordered": false
+        "[Maine SHIP](https://www.shiphelp.org/ships/maine/)",
+        "[Medicare: Medigap benefit comparison](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)",
+        "[Maine annual Plan A protection, 24-A §5012](https://www.legislature.maine.gov/statutes/24-a/title24-Asec5012.html)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Does Maine let me replace Medigap with any richer plan?",
-      "a": "The continuity replacement protection is for the same or lesser benefits, with a qualifying coverage history. Ask the Bureau or carrier to verify the specific replacement; a lower quoted premium does not establish equivalent benefits."
+      "q": "Can I wait until the last day of my three years to request a return?",
+      "a": "The return must occur in time. Check the effective date before selecting an election period."
     },
     {
-      "q": "Does Maine’s three-year trial rule let me leave Advantage any day?",
-      "a": "No. The state Medigap purchase protection and federal Medicare Advantage election rules are separate. Arrange a permitted Medicare election within the applicable trial period."
+      "q": "Is a 90-day gap the same as the 90-day application deadline?",
+      "a": "One measures past interruptions in coverage. The other measures the time to act after a qualifying event."
+    },
+    {
+      "q": "Does every insurer offer Plan A in the same month?",
+      "a": "Companies set their own guaranteed acceptance months. Ask the insurer for its current dates before applying."
     }
   ],
   "sources": [
@@ -312,8 +304,8 @@
       "https://www.legislature.maine.gov/statutes/24-a/title24-Asec5002-B.html"
     ],
     [
-      "Maine Bureau: buying and switching outside open enrollment",
-      "https://www.maine.gov/pfr/insurance/consumers/medicare-supplement-insurance/buy-switch-outside-open-enrollment"
+      "Maine rule 275 §12 on trial rights and qualifying losses (Cornell)",
+      "https://www.law.cornell.edu/regulations/maine/02-031-C-M-R-ch-275-SS-12"
     ],
     [
       "Medicare enrollment periods",
@@ -333,7 +325,16 @@
     ],
     [
       "Maine SHIP",
-      "https://www.maine.gov/dhhs/oads/get-support/older-adults-disabilities/older-adult-services/ship-medicare-assistance"
+      "https://www.shiphelp.org/ships/maine/"
+    ],
+    [
+      "Medicare: Medigap benefit comparison",
+      "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+    ],
+    [
+      "Maine annual Plan A protection, 24-A §5012",
+      "https://www.legislature.maine.gov/statutes/24-a/title24-Asec5012.html"
     ]
-  ]
+  ],
+  "modified": "2026-12-21"
 }

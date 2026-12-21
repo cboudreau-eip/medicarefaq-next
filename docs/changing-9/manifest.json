@@ -1,0 +1,27 @@
+[
+  {
+    "key": "west-virginia-changing-coverage",
+    "slug": "west-virginia",
+    "path": "/medicare-by-state/west-virginia/changing-medicare-coverage/"
+  },
+  {
+    "key": "maryland-changing-coverage",
+    "slug": "maryland",
+    "path": "/medicare-by-state/maryland/changing-medicare-coverage/"
+  },
+  {
+    "key": "massachusetts-changing-coverage",
+    "slug": "massachusetts",
+    "path": "/medicare-by-state/massachusetts/changing-medicare-coverage/"
+  },
+  {
+    "key": "maine-changing-coverage",
+    "slug": "maine",
+    "path": "/medicare-by-state/maine/changing-medicare-coverage/"
+  },
+  {
+    "key": "delaware-changing-coverage",
+    "slug": "delaware",
+    "path": "/medicare-by-state/delaware/changing-medicare-coverage/"
+  }
+]

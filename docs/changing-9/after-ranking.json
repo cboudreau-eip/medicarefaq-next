@@ -1,0 +1,252 @@
+[
+  {
+    "key": "hawaii-changing-coverage",
+    "peer": "minnesota-changing-coverage",
+    "pct": 50.807217473884144
+  },
+  {
+    "key": "minnesota-changing-coverage",
+    "peer": "hawaii-changing-coverage",
+    "pct": 50.75901328273245
+  },
+  {
+    "key": "wisconsin-changing-coverage",
+    "peer": "texas-changing-coverage",
+    "pct": 47.52981260647359
+  },
+  {
+    "key": "texas-changing-coverage",
+    "peer": "wisconsin-changing-coverage",
+    "pct": 44.60431654676259
+  },
+  {
+    "key": "indiana-changing-coverage",
+    "peer": "maryland-changing-coverage",
+    "pct": 7.561728395061729
+  },
+  {
+    "key": "mississippi-changing-coverage",
+    "peer": "new-mexico-changing-coverage",
+    "pct": 7.547169811320755
+  },
+  {
+    "key": "maryland-changing-coverage",
+    "peer": "indiana-changing-coverage",
+    "pct": 7.469512195121951
+  },
+  {
+    "key": "missouri-changing-coverage",
+    "peer": "north-dakota-changing-coverage",
+    "pct": 7.453416149068323
+  },
+  {
+    "key": "vermont-changing-coverage",
+    "peer": "colorado-changing-coverage",
+    "pct": 7.320644216691069
+  },
+  {
+    "key": "colorado-changing-coverage",
+    "peer": "vermont-changing-coverage",
+    "pct": 7.267441860465116
+  },
+  {
+    "key": "new-jersey-changing-coverage",
+    "peer": "michigan-changing-coverage",
+    "pct": 7.2485207100591715
+  },
+  {
+    "key": "arizona-changing-coverage",
+    "peer": "north-dakota-changing-coverage",
+    "pct": 7.195301027900147
+  },
+  {
+    "key": "new-mexico-changing-coverage",
+    "peer": "utah-changing-coverage",
+    "pct": 7.142857142857143
+  },
+  {
+    "key": "oregon-changing-coverage",
+    "peer": "idaho-changing-coverage",
+    "pct": 7.093184979137691
+  },
+  {
+    "key": "washington-changing-coverage",
+    "peer": "idaho-changing-coverage",
+    "pct": 7.044410413476263
+  },
+  {
+    "key": "west-virginia-changing-coverage",
+    "peer": "colorado-changing-coverage",
+    "pct": 7.025411061285501
+  },
+  {
+    "key": "michigan-changing-coverage",
+    "peer": "new-jersey-changing-coverage",
+    "pct": 7.010014306151645
+  },
+  {
+    "key": "rhode-island-changing-coverage",
+    "peer": "georgia-changing-coverage",
+    "pct": 6.9219440353460975
+  },
+  {
+    "key": "idaho-changing-coverage",
+    "peer": "oregon-changing-coverage",
+    "pct": 6.901217861975643
+  },
+  {
+    "key": "north-carolina-changing-coverage",
+    "peer": "arkansas-changing-coverage",
+    "pct": 6.87593423019432
+  },
+  {
+    "key": "virginia-changing-coverage",
+    "peer": "indiana-changing-coverage",
+    "pct": 6.7975830815709966
+  },
+  {
+    "key": "arkansas-changing-coverage",
+    "peer": "north-carolina-changing-coverage",
+    "pct": 6.794682422451994
+  },
+  {
+    "key": "south-dakota-changing-coverage",
+    "peer": "new-york-changing-coverage",
+    "pct": 6.666666666666667
+  },
+  {
+    "key": "north-dakota-changing-coverage",
+    "peer": "arizona-changing-coverage",
+    "pct": 6.612685560053981
+  },
+  {
+    "key": "alabama-changing-coverage",
+    "peer": "indiana-changing-coverage",
+    "pct": 6.584362139917696
+  },
+  {
+    "key": "california-changing-coverage",
+    "peer": "oregon-changing-coverage",
+    "pct": 6.544901065449011
+  },
+  {
+    "key": "utah-changing-coverage",
+    "peer": "new-mexico-changing-coverage",
+    "pct": 6.544502617801047
+  },
+  {
+    "key": "new-york-changing-coverage",
+    "peer": "south-dakota-changing-coverage",
+    "pct": 6.464924346629986
+  },
+  {
+    "key": "iowa-changing-coverage",
+    "peer": "alaska-changing-coverage",
+    "pct": 6.412213740458015
+  },
+  {
+    "key": "pennsylvania-changing-coverage",
+    "peer": "arkansas-changing-coverage",
+    "pct": 6.3609467455621305
+  },
+  {
+    "key": "nevada-changing-coverage",
+    "peer": "oklahoma-changing-coverage",
+    "pct": 6.3444108761329305
+  },
+  {
+    "key": "wyoming-changing-coverage",
+    "peer": "california-changing-coverage",
+    "pct": 6.268656716417911
+  },
+  {
+    "key": "georgia-changing-coverage",
+    "peer": "kentucky-changing-coverage",
+    "pct": 6.266666666666667
+  },
+  {
+    "key": "kentucky-changing-coverage",
+    "peer": "georgia-changing-coverage",
+    "pct": 6.23342175066313
+  },
+  {
+    "key": "florida-changing-coverage",
+    "peer": "alaska-changing-coverage",
+    "pct": 6.202723146747353
+  },
+  {
+    "key": "maine-changing-coverage",
+    "peer": "missouri-changing-coverage",
+    "pct": 6.1884669479606185
+  },
+  {
+    "key": "tennessee-changing-coverage",
+    "peer": "alabama-changing-coverage",
+    "pct": 6.174496644295302
+  },
+  {
+    "key": "montana-changing-coverage",
+    "peer": "colorado-changing-coverage",
+    "pct": 6.167979002624672
+  },
+  {
+    "key": "massachusetts-changing-coverage",
+    "peer": "florida-changing-coverage",
+    "pct": 6.165413533834586
+  },
+  {
+    "key": "oklahoma-changing-coverage",
+    "peer": "missouri-changing-coverage",
+    "pct": 6.104651162790698
+  },
+  {
+    "key": "nebraska-changing-coverage",
+    "peer": "iowa-changing-coverage",
+    "pct": 6.0382916053019144
+  },
+  {
+    "key": "ohio-changing-coverage",
+    "peer": "colorado-changing-coverage",
+    "pct": 6.011730205278592
+  },
+  {
+    "key": "delaware-changing-coverage",
+    "peer": "colorado-changing-coverage",
+    "pct": 5.985401459854015
+  },
+  {
+    "key": "new-hampshire-changing-coverage",
+    "peer": "delaware-changing-coverage",
+    "pct": 5.933429811866859
+  },
+  {
+    "key": "louisiana-changing-coverage",
+    "peer": "alaska-changing-coverage",
+    "pct": 5.922865013774104
+  },
+  {
+    "key": "alaska-changing-coverage",
+    "peer": "louisiana-changing-coverage",
+    "pct": 5.890410958904109
+  },
+  {
+    "key": "south-carolina-changing-coverage",
+    "peer": "mississippi-changing-coverage",
+    "pct": 5.771812080536913
+  },
+  {
+    "key": "connecticut-changing-coverage",
+    "peer": "arizona-changing-coverage",
+    "pct": 5.548037889039242
+  },
+  {
+    "key": "kansas-changing-coverage",
+    "peer": "alabama-changing-coverage",
+    "pct": 5.34045393858478
+  },
+  {
+    "key": "illinois-changing-coverage",
+    "peer": "alaska-changing-coverage",
+    "pct": 0.23696682464454977
+  }
+]

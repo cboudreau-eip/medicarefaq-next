@@ -4,28 +4,32 @@
   "name": "Delaware",
   "title": "Changing Medicare Coverage in Delaware",
   "seoTitle": "Changing Medicare Coverage in Delaware: Switching Guide",
-  "description": "Review Delaware Medicare switching rules, compare plans and carriers, and coordinate Medigap, Medicare Advantage and prescription coverage dates.",
-  "checked": "December 11, 2026",
+  "description": "Compare Delaware’s Medigap birthday window with the rules for leaving Medicare Advantage. Check when health questions, premiums and waiting periods can differ.",
+  "checked": "December 21, 2026",
   "date": "2026-12-11",
   "ship": "Delaware Medicare Assistance Bureau (DMAB)",
   "phone": "1-302-674-7364",
   "shipUrl": "https://insurance.delaware.gov/divisions/dmab/",
   "path": "/medicare-by-state/delaware/changing-medicare-coverage/",
   "keyTakeaways": [
-    "Delaware’s birthday replacement protection and its Advantage-to-Original-Medicare purchase protection have different underwriting and pricing conditions.",
-    "A Medigap purchase right and a Medicare Advantage election period are separate checks.",
-    "Confirm replacement approval, providers, prescriptions and start dates before ending current coverage."
+    "Delaware’s birthday period starts 30 days before your birthday for current supplement holders.",
+    "Residents can qualify even if another state issued the existing supplement.",
+    "A return from Advantage can involve medical questions and different pricing rules."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the coverage change you want",
-      "id": "start-here"
+      "id": "start-here",
+      "text": "Why is the Delaware insurer asking about my health?"
     },
     {
       "type": "paragraph",
-      "content": "Delaware has two different Medigap protections that can matter when changing coverage. Existing Medigap policyholders have a birthday replacement opportunity. People leaving Medicare Advantage during the specified federal enrollment windows have a separate purchase protection with different pricing and pre-existing-condition rules. Identify the correct pathway before comparing quotes."
+      "content": "A Dover resident is shopping for another supplement before her birthday. Her neighbor plans to leave Medicare Advantage in January and buy his first Medigap policy. They call the same company about the same benefits, yet only one gets a medical questionnaire."
+    },
+    {
+      "type": "paragraph",
+      "content": "Delaware protects both transactions when the applicant meets the applicable conditions. The protections differ in what the company can ask, how it can calculate the premium and when it must cover a pre-existing condition."
     },
     {
       "type": "table",
@@ -50,13 +54,13 @@
     },
     {
       "type": "paragraph",
-      "content": "For the broader coverage comparison, start with the [Delaware Medicare hub](/medicare-by-state/delaware/). The optional comparison form below does not change or cancel your current coverage."
+      "content": "The [Delaware Medicare hub](/medicare-by-state/delaware/) explains your coverage options. Using the comparison form below will not change your enrollment."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Match the change to a Medicare enrollment window",
-      "id": "timing"
+      "id": "timing",
+      "text": "When can you make the change?"
     },
     {
       "type": "table",
@@ -73,8 +77,8 @@
         ],
         [
           "January 1–March 31, for current Advantage enrollees",
-          "Make one Advantage change or return to Original Medicare and add Part D",
-          "Generally the first of the following month"
+          "Switch Advantage plans once or return to Original Medicare with the option to join Part D",
+          "Usually the first day of the month after the plan receives your request"
         ],
         [
           "A qualifying Special Enrollment Period",
@@ -85,25 +89,25 @@
     },
     {
       "type": "paragraph",
-      "content": "These are federal health and drug-plan rules. They do not independently guarantee acceptance into Medigap. See [Medicare’s enrollment guidance](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan) and our [Medicare enrollment-period guide](/original-medicare/medicare-enrollment-periods/)."
+      "content": "Find your starting coverage in the table above. For an existing supplement, work from your date of birth. For an Advantage exit, check the [Medicare election periods](/original-medicare/medicare-enrollment-periods/) and the effective date of your return to Original Medicare."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Delaware: choose the right one of two Medigap pathways",
-      "id": "medigap"
+      "id": "medigap",
+      "text": "How early can a Delaware resident apply?"
     },
     {
       "type": "paragraph",
-      "content": "Under [18 Delaware Code § 3411](https://delcode.delaware.gov/title18/c034/index.html), an existing Medigap policyholder has an annual opportunity starting 30 days before the birthday and lasting at least 30 days afterward to replace coverage with the same or lesser benefits. Health-based denial, discriminatory pricing and pre-existing-condition benefit exclusions are prohibited for this birthday replacement."
+      "content": "For a May 15 birthday, the annual period starts April 15 and continues through at least June 14. The insurer must send notice 30 to 60 days before the period opens. If you have moved recently, update your address and request another copy if needed."
     },
     {
       "type": "paragraph",
-      "content": "The [Insurance Department’s revised bulletin](https://insurance.delaware.gov/wp-content/uploads/sites/15/2026/09/DF-No-164-and-PA-No-40.pdf) confirms that eligible Delaware residents can use the birthday protection with the current or a new carrier, including residents whose existing policies were issued in another state. Innovative extras are excluded when comparing the standardized benefits. Residency matters; a Delaware-issued policy alone does not preserve this state protection after moving away."
+      "content": "During this window you can buy equal or lesser standardized benefits from the current company or a different one. Delaware bars medical underwriting, health-based price discrimination and pre-existing condition exclusions for an eligible birthday replacement."
     },
     {
       "type": "paragraph",
-      "content": "A separate provision allows people returning from Advantage to Original Medicare during fall Open Enrollment or the January–March Advantage Open Enrollment Period to buy available Medigap coverage without denial. However, the issuer may individually rate the applicant and apply a permitted pre-existing-condition limitation. Get the actual premium, covered start date and any waiting-period terms in writing; this pathway is not the same as the birthday rule’s health-based pricing protection."
+      "content": "Review [Delaware Medigap options](/medicare-supplement-plans/delaware/) using the Medicare Assistance Bureau’s benefit chart. Leave innovative extras out of the standardized comparison. If one policy offers an additional service you use, price that service separately after confirming the switch qualifies."
     },
     {
       "type": "table",
@@ -127,75 +131,36 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Illustrative example: a Dover resident with Advantage wants Original Medicare plus Medigap during January–March. The resident requests the Medigap premium and any pre-existing-condition limitation in writing, compares Part D and confirms all effective dates before making the Medicare election. A neighbor already holding Medigap uses a different birthday pathway and may face different pricing rules."
+      "type": "heading",
+      "level": 2,
+      "id": "advantage-to-original",
+      "text": "Returning from Advantage in January"
     },
     {
       "type": "paragraph",
-      "content": "For benefits and policy options, read the [Delaware Medicare Supplement guide](/medicare-supplement-plans/delaware/). Our [national guaranteed-issue guide](/faqs/medicare-guaranteed-issue/) explains how other qualifying events can create protections. Confirm the rule and its deadline for your own application."
+      "content": "For a current Advantage member, the January 1 through March 31 period allows one change, including a return to Original Medicare. Delaware’s Insurance Department identifies this period and the October 15 through December 7 annual election as opportunities to buy an available supplement when making that return."
+    },
+    {
+      "type": "paragraph",
+      "content": "Under this provision, an issuer cannot deny a qualifying application. It may ask medical questions, rate you individually within state rules and impose a permitted pre-existing condition limitation. Ask whether [another guaranteed issue right](/faqs/medicare-guaranteed-issue/) provides stronger protection in your case."
+    },
+    {
+      "type": "paragraph",
+      "content": "Before [returning to Original Medicare](/faqs/switch-medicare-advantage-to-medicare-supplement/), obtain a written price and the date each benefit will begin. If your old plan paid for prescriptions, coordinate [Delaware Part D enrollment](/medicare-part-d/delaware/) with the change. A supplement by itself will leave that pharmacy benefit unfilled."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Leaving Medicare Advantage for Original Medicare",
-      "id": "advantage-to-original"
+      "id": "compare-plans",
+      "text": "What should appear on the quote?"
     },
     {
       "type": "paragraph",
-      "content": "For Delaware, apply the distinct Advantage-to-Original-Medicare protection described above when using the specified federal enrollment windows. Ask the issuer to identify any individual rating or permitted pre-existing-condition limitation before comparing the offer with a birthday-rule replacement."
+      "content": "Ask each carrier to identify the enrollment provision, the rate category and any tobacco adjustment. The department’s September 2026 bulletin permits tobacco rating for both routes and bars a new substandard rating under either. Ask the bureau to review any unexplained health surcharge."
     },
     {
       "type": "paragraph",
-      "content": "Treat this as three coordinated decisions: the Medicare election, any Medigap application and prescription coverage. Medicare’s [Open Enrollment guidance](https://www.medicare.gov/health-drug-plans/open-enrollment) notes that returning to Original Medicare may require a separate drug plan and that Medigap purchase opportunities are limited. Do not treat an agent’s estimate as an issued policy."
-    },
-    {
-      "type": "list",
-      "items": [
-        "Ask the prospective Medigap insurer to identify the applicable protection or underwriting requirements and confirm acceptance and the requested effective date.",
-        "Confirm how and when your Advantage enrollment will end under the election period you are using.",
-        "Compare a compatible stand-alone Part D plan if you need prescription coverage, and coordinate its start with the change.",
-        "Keep written confirmations and verify which coverage applies to appointments and refills around the transition."
-      ],
-      "ordered": true
-    },
-    {
-      "type": "paragraph",
-      "content": "Read our [Advantage-to-Medicare-Supplement guide](/faqs/switch-medicare-advantage-to-medicare-supplement/) for the national process. If you have employer or retiree coverage, consult its benefits administrator before making changes."
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Compare plans and carriers before submitting applications",
-      "id": "compare-plans"
-    },
-    {
-      "type": "paragraph",
-      "content": "A New Castle County resident receiving specialty care in Philadelphia should verify that care under each Advantage plan. In Sussex County, include the distance to participating specialists and pharmacies when comparing access. Someone who recently moved from Maryland or Pennsylvania should distinguish the move-related Medicare election from the Delaware Medigap protections that depend on current residency."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Comparison to make in Delaware",
-        "What changes the decision"
-      ],
-      "rows": [
-        [
-          "Existing Medigap: same or lesser benefits",
-          "Compare current and competing issuers under the birthday protection."
-        ],
-        [
-          "Leaving Advantage: different Medigap offers",
-          "Compare individually rated premiums and any permitted pre-existing-condition limitations as well as benefits."
-        ],
-        [
-          "High-deductible Medigap across carriers",
-          "Ask about deductible credit: the state fact sheet warns that a new carrier’s policy can restart the high deductible."
-        ]
-      ]
-    },
-    {
-      "type": "paragraph",
-      "content": "For standard benefits, Plan G covers Part B excess charges while Plan N does not; Plan N also has copays of up to $20 for some office visits and up to $50 for an emergency-room visit that does not lead to inpatient admission. Neither covers the Part B deductible. Compare [Medicare’s benefit chart](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits) before trading benefits for a lower premium. A protected purchase right does not remove federal restrictions on Plans C and F for people newly eligible for Medicare on or after January 1, 2020."
+      "content": "For an Advantage member with a procedure scheduled soon, request the exact scope and end date of any coverage limitation. Have the hospital estimate the amount Original Medicare could leave to you. Compare that cost with the premium savings before deciding when to switch."
     },
     {
       "type": "table",
@@ -223,18 +188,10 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Compare the full year’s expected costs, not just a monthly premium. Record each quote’s date, coverage year and assumptions. For an Advantage plan, include medical copays and the medical out-of-pocket limit; for drug coverage, price the same prescription list at the same pharmacies. This guide does not rank carriers or identify one best plan for every resident."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use the [Delaware Part D guide](/medicare-part-d/delaware/) for drug-plan comparisons. If age or disability affects your Medigap choices, see [Medicare under 65 in Delaware](/medicare-by-state/delaware/medicare-under-65/). Before dropping coverage because of cost, review [help paying Medicare costs in Delaware](/medicare-by-state/delaware/help-paying-medicare-costs/)."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "What changes nationally, by state and by county",
-      "id": "differences"
+      "id": "differences",
+      "text": "Which rules depend on where you live?"
     },
     {
       "type": "table",
@@ -251,8 +208,8 @@
         ],
         [
           "Delaware",
-          "The state Medigap protections described above",
-          "Your age, coverage history, benefit choice or application date may determine access"
+          "Delaware purchase protections",
+          "Ask whether the insurer is processing a birthday replacement or an Advantage return."
         ],
         [
           "County, service area and local providers",
@@ -269,37 +226,38 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Moving, losing coverage or receiving a termination notice",
-      "id": "moving"
+      "id": "moving",
+      "text": "If you brought your policy from Pennsylvania"
     },
     {
       "type": "paragraph",
-      "content": "A qualifying move can create a Special Enrollment Period for Advantage or Part D. If you notify the plan before an eligible move, the opportunity generally begins the month before the move and lasts through two full months afterward. Medicare also describes other events with different deadlines, including Medicaid loss and plan termination. Check the [specific event on Medicare.gov](https://www.medicare.gov/sign-up-change-plans/joining-a-health-or-drug-plan/special-circumstances-special-enrollment-periods) rather than applying one deadline to every situation."
+      "content": "Suppose you moved to Lewes and kept a supplement issued in Pennsylvania. Delaware’s revised guidance ties the birthday opportunity to your current residence. Provide your existing policy schedule and ask what evidence of Delaware residency the new company accepts."
     },
     {
       "type": "paragraph",
-      "content": "A Medigap replacement is a separate question. Tell your insurer about a permanent address change and ask whether the existing policy can continue and whether the rate changes. Before replacing it, confirm the destination state’s protections. Temporary travel and a permanent move should not be treated as the same event. Keep termination letters and other evidence needed to document a protected application."
+      "content": "The reverse also matters. Someone who moved away and kept a Delaware-issued policy should check the new home state’s rules. If you have State of Delaware retiree benefits, check the separate state benefits election process before opting out."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Your coverage-change checklist",
-      "id": "checklist"
+      "id": "checklist",
+      "text": "Questions to settle with the Medicare Assistance Bureau"
     },
     {
       "type": "list",
       "items": [
-        "Write down the current and proposed coverage, policy or plan IDs, and reason for switching.",
-        "Document the Medicare election period and any separate Medigap right, including all dates and eligibility evidence.",
-        "Compare exact benefits, providers, pharmacies and annual costs using the same assumptions.",
-        "Obtain written acceptance and effective dates, then coordinate the old coverage’s end date through the appropriate process.",
-        "Confirm cards and enrollment records; check the first refill or appointment after the transition."
-      ],
-      "ordered": true
+        "Which enrollment provision covers my application and which deadline applies?",
+        "Does the proposed design qualify after optional benefits are removed from the comparison?",
+        "Will I owe any additional medical costs before all benefits apply, and when will my first premium be due?"
+      ]
     },
     {
       "type": "paragraph",
-      "content": "Ask about any applicable Medigap replacement free-look rights and premium obligations before canceling a policy; [Medicare explains switching and cancellation considerations](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies). For free, independent help in Delaware, contact [Delaware Medicare Assistance Bureau (DMAB)](https://insurance.delaware.gov/divisions/dmab/) at **1-302-674-7364**. Medicare is available at **1-800-633-4227** (TTY **1-877-486-2048**)."
+      "content": "For individual counseling, call [Delaware Medicare Assistance Bureau (DMAB)](https://insurance.delaware.gov/divisions/dmab/) at **1-302-674-7364**. You can also call Medicare at **1-800-633-4227** (TTY **1-877-486-2048**)."
+    },
+    {
+      "type": "paragraph",
+      "content": "Related guides include [Medicare before age 65 in Delaware](/medicare-by-state/delaware/medicare-under-65/) and [help with Medicare costs in Delaware](/medicare-by-state/delaware/help-paying-medicare-costs/)."
     },
     {
       "type": "heading",
@@ -309,7 +267,7 @@
     },
     {
       "type": "paragraph",
-      "content": "Reviewed December 11, 2026. State protections and implementation guidance can change. Plan availability, networks and drug details must be checked for the intended coverage year. Examples are illustrative and are not insurance quotes or individual eligibility decisions."
+      "content": "Reviewed December 21, 2026. Examples illustrate decisions and dates. Verify premiums, providers and prescription coverage for your address and plan year."
     },
     {
       "type": "list",
@@ -323,18 +281,21 @@
         "[Medicare: changing Medigap](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies)",
         "[Delaware Medicare Assistance Bureau (DMAB)](https://insurance.delaware.gov/divisions/dmab/)",
         "[Medicare: standardized Medigap benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)"
-      ],
-      "ordered": false
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Can a Medigap insurer deny me when I leave Advantage under Delaware’s special protection?",
-      "a": "For a qualifying return to Original Medicare during the specified federal enrollment windows, Delaware prohibits denial of an available Medigap policy. The insurer may individually rate the applicant and apply a permitted pre-existing-condition limitation, so review the written terms."
+      "q": "Does the birthday rule let me leave Advantage in May?",
+      "a": "A birthday opportunity replaces an existing supplement. An Advantage member needs a separate Medicare election to leave."
     },
     {
-      "q": "Can I use Delaware’s birthday rule if my existing policy was issued elsewhere?",
-      "a": "The Insurance Department’s revised bulletin says the protection applies to eligible current Delaware residents with Medigap even when the policy was originally issued in another state."
+      "q": "Can a company refuse my birthday request because my policy began elsewhere?",
+      "a": "For a qualifying Delaware resident, the original issuing state alone does not disqualify the policy. Ask the bureau to review the decision."
+    },
+    {
+      "q": "Can my premium differ from a neighbor’s even if we choose the same letter?",
+      "a": "Yes. Ask about the enrollment route, permitted rating factors and discounts before comparing the two prices."
     }
   ],
   "sources": [
@@ -374,5 +335,6 @@
       "Medicare: standardized Medigap benefits",
       "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
     ]
-  ]
+  ],
+  "modified": "2026-12-21"
 }
