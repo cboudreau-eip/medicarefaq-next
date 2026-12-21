@@ -42,7 +42,7 @@ export default function StateSupportPage() {
     "@context": "https://schema.org",
     "@graph": [
       { "@type": "WebPage", "@id": canonical + "#webpage", url: canonical, name: data.title,
-        description: data.description, datePublished: data.date, dateModified: data.date,
+        description: data.description, datePublished: data.date, dateModified: data.modified,
         isPartOf: { "@id": "https://www.medicarefaq.com/#website" },
         publisher: { "@type": "Organization", name: "MedicareFAQ", url: "https://www.medicarefaq.com/" },
         breadcrumb: { "@id": canonical + "#breadcrumb" }, inLanguage: "en-US" },
@@ -70,7 +70,7 @@ export default function StateSupportPage() {
       <div className={`container ${styles.layout}`}>
         <aside className={styles.contents}><nav aria-label="On this page"><h2>In this New York guide</h2>
           {headings.map(section => <a key={section.id} href={`#${section.id}`}>{section.text}</a>)}<a href="#faqs">Frequently asked questions</a>
-        </nav><div className={styles.localHelp}><strong>Free New York counseling</strong><p><a href="https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap">New York HIICAP</a><br/><a href="tel:18007010501">1-800-701-0501</a></p></div></aside>
+        </nav><div className={styles.localHelp}><strong>Free New York counseling</strong><p><a href="https://www.shiphelp.org/ships/new-york/">New York HIICAP</a><br/><a href="tel:18007010501">1-800-701-0501</a></p></div></aside>
         <article className={styles.article}>
           <section aria-labelledby="at-a-glance"><h2 id="at-a-glance" className="!mt-0">At a glance</h2><ul>{data.keyTakeaways.map(item => <li key={item}>{item}</li>)}</ul></section>
           {sections.map((section, index) => <Fragment key={index}>

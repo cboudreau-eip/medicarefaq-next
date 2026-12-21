@@ -4,28 +4,32 @@
   "name": "Kansas",
   "title": "Medicare Under 65 in Kansas: Eligibility and Coverage",
   "seoTitle": "Medicare Under 65 in Kansas: Eligibility and Coverage",
-  "description": "Compare Medicare before 65 in Kansas, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
-  "checked": "December 10, 2026",
+  "description": "Check the Kansas disability premium cap, compare annual Medigap quotes and find the right Blue Cross company for Johnson or Wyandotte County.",
+  "checked": "December 21, 2026",
   "date": "2026-12-10",
   "ship": "Kansas SHICK",
   "phone": "1-800-860-5260",
   "shipUrl": "https://www.kdads.ks.gov/services-programs/aging/medicare-programs/senior-health-insurance-counseling-for-kansas-shick",
   "path": "/medicare-by-state/kansas/medicare-under-65/",
   "keyTakeaways": [
-    "Federal eligibility rules determine when Medicare starts; state supplement rights are a separate question.",
-    "Kansas protects the initial six-month disability application period and caps qualifying under-65 premiums at the issuer's age-65 rate for the same plan.",
-    "Compare doctors, prescriptions and total costs, then review your options again at 65."
+    "Kansas limits a qualifying disability premium to the same insurer’s age-65 rate for that plan.",
+    "Use your Part B effective date to count the initial six months.",
+    "A Johnson or Wyandotte County address changes which Blue Cross office can quote you."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Medicare before 65 works in Kansas",
+      "text": "Which Kansas company should you call?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Kansas residents receiving Medicare through disability should compare supplements during the initial Part B window. The state links under-65 access to that enrollment period and limits disability premiums, but the practical comparison still depends on the benefit letter, issuer and whether a policy has SELECT network restrictions."
+      "content": "A resident of Overland Park and a resident of Wichita might both search for Blue Cross of Kansas and end up on the same website. For a Medicare supplement quote, their first calls should go to different offices."
+    },
+    {
+      "type": "paragraph",
+      "content": "Blue Cross and Blue Shield of Kansas says it cannot sell in Johnson or Wyandotte County. It directs residents there to Blue Cross and Blue Shield of Kansas City. If you live elsewhere in Kansas, give the insurer your home ZIP code before requesting a price. Then check the month Part B started on your Medicare card."
     },
     {
       "type": "table",
@@ -50,39 +54,43 @@
     },
     {
       "type": "paragraph",
-      "content": "Review [Medicare’s eligibility pathways](https://www.medicare.gov/basics/get-started-with-medicare/other-paths). For free local counseling, contact [Kansas SHICK](https://www.kdads.ks.gov/services-programs/aging/medicare-programs/senior-health-insurance-counseling-for-kansas-shick) at **1-800-860-5260**. The optional coverage-comparison form below does not apply for Social Security benefits or determine Medicare eligibility."
+      "content": "For free counseling, call [Kansas SHICK](https://www.kdads.ks.gov/services-programs/aging/medicare-programs/senior-health-insurance-counseling-for-kansas-shick) at **1-800-860-5260**. The comparison form below cannot enroll you in Medicare or establish eligibility."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Kansas protects disability enrollment and limits premiums",
+      "text": "What Kansas law lets you buy through disability",
       "id": "kansas-medigap-rights"
     },
     {
       "type": "paragraph",
-      "content": "Kansas law, K.S.A. 40-2221, protects disability-based applicants who apply within the initial six months of Part B enrollment. It requires insurers to make the policy types sold to age-eligible beneficiaries available to people eligible through disability. Ask SHICK to confirm your eligibility category and exact deadline."
+      "content": "K.S.A. 40-2221 gives younger Kansans who qualify through disability six months from initial Part B enrollment to apply without a health-based refusal. For a February 1 start, plan to submit by July 31. Save proof of submission even if the company is still processing the application."
     },
     {
       "type": "paragraph",
-      "content": "For under-65 disability beneficiaries, the statute limits premiums to no more than the issuer charges a 65-year-old for the same plan. This does not make every company's price identical or freeze future premiums. Compare current written quotes using the same letter and start date."
+      "content": "The insurer must make the policy types it sells to age-qualified customers available to disability buyers. Federal eligibility rules still restrict Plans C and F for those first eligible from 2020 onward. Ask whether any preexisting-condition wait remains after the insurer reviews earlier coverage."
     },
     {
       "type": "paragraph",
-      "content": "The Kansas shopper guide distinguishes protected enrollment from possible preexisting-condition benefit exclusions and explains that SELECT coverage can have network requirements. Give the issuer your prior coverage records and ask for any applicable exclusion and network terms in writing before replacing coverage."
-    },
-    {
-      "type": "paragraph",
-      "content": "State and issuer sources: [Kansas K.S.A. 40-2221](https://kslegislature.gov/b2025_26/laws///040_000_0000_chapter/040_022_0000_article/040_022_0021_section/040_022_0021_k/); [Kansas Medicare Supplement shopper guide](https://insurance.ks.gov/documents/department/publications/medicare-supplement-ins-shoppers-guide.pdf); [Kansas approved supplement comparison database](https://insurance.ks.gov/healthlife/medicare/medsupp-list.php); [Blue Cross and Blue Shield of Kansas supplement FAQs](https://www.bcbsks.com/medicare/faqs/supplements)."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: a 58-year-old compares conventional Plan G and a SELECT Plan G offer. Match the benefit letter and premium, then check whether required hospitals fit the person's care. The same letter does not remove a SELECT policy's network conditions."
+      "content": "The law also caps the disability premium at what that issuer charges a 65-year-old for the same plan. A price you saw from a different insurer cannot establish whether your quote exceeds the cap."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare coverage and carriers using the same facts",
+      "text": "How to compare Kansas rates without mixing up the units",
       "id": "plan-comparisons"
+    },
+    {
+      "type": "paragraph",
+      "content": "The Kansas Department of Insurance comparison tool lists annual premiums. If one company shows $2,100 per year, divide by 12 to get $175 a month before any installment fees. A second company quoting $185 monthly would cost $120 more over a year if both rates stayed unchanged. These are sample amounts."
+    },
+    {
+      "type": "paragraph",
+      "content": "Get the matching age-65 price from each carrier for the same letter and policy version. Check the ZIP code, tobacco assumptions and discount terms. If the website cannot handle your age, get an individual written quote instead of entering a different birthday."
+    },
+    {
+      "type": "paragraph",
+      "content": "Read the rating method beside each offer. An issue-age policy does not rise solely because you get older, but the insurer can still change rates for other reasons. An attained-age policy can also increase with age. Use the [Kansas Medigap guide](/medicare-supplement-plans/kansas/) to compare the benefits you retain."
     },
     {
       "type": "table",
@@ -110,113 +118,71 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Compare benefits using [Medicare’s standardized Medigap chart](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits). Plan A leaves the Part A deductible and skilled-nursing coinsurance unpaid. Plan G includes those benefits; Plan N has specified office and emergency-room copays and does not cover Part B excess charges. Neither G nor N covers the Part B deductible. Availability must be checked separately. Plans C and F are unavailable to people newly eligible for Medicare from January 1, 2020 onward."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Coverage route",
-        "What to compare",
-        "Question for the carrier"
-      ],
-      "rows": [
-        [
-          "Original Medicare + Medigap (if available and eligible) + Part D",
-          "Medigap access, premium and uncovered cost sharing; separate prescription coverage",
-          "Will you issue this exact letter under my eligibility category and start date?"
-        ],
-        [
-          "Medicare Advantage, often with Part D",
-          "County service area, specialist/hospital network, prior authorization, medical annual limit and drug coverage",
-          "Are my treating clinicians and facilities in this specific plan’s network?"
-        ],
-        [
-          "Original Medicare with other coverage",
-          "Employer, retiree, Medicaid or other benefits and coordination",
-          "Which payer is primary, and what changes if I enroll or leave?"
-        ]
-      ]
-    },
-    {
-      "type": "paragraph",
-      "content": "For a fair Medigap carrier comparison, request written quotes using the same plan letter, age, ZIP code, eligibility reason, tobacco status and effective date. Ask about discounts, rate changes and whether a pre-existing-condition waiting period applies to your circumstances. Compare the actual insurer and policy, not just a familiar brand."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use our [Kansas Medigap guide](/medicare-supplement-plans/kansas/) and [Kansas Medicare hub](/medicare-by-state/kansas/) for the broader choice. A carrier’s presence in Kansas does not prove it offers your desired policy under your enrollment circumstances. This guide does not rank insurers or supply personalized quotes."
-    },
-    {
-      "type": "paragraph",
-      "content": "Compare Part D plans with the same prescriptions, doses, quantities and pharmacies. Check restrictions and annual costs after any assistance. For Advantage, include expected medical copays and the medical out-of-pocket limit. Record the coverage year and quote date. Medigap cannot pay an Advantage plan’s cost sharing."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use the Kansas insurance department's approved-plan database to identify issuers for a same-letter comparison. Blue Cross and Blue Shield of Kansas says it does not sell in Johnson or Wyandotte counties; those counties are served by Blue Cross and Blue Shield of Kansas City. Treat these as different issuers and obtain the appropriate local offer. Confirm whether any quoted product is SELECT, its current price and your protected application status."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Local treatment and referral checks",
+      "text": "Would your hospital work with Medicare SELECT?",
       "id": "local-care"
     },
     {
       "type": "paragraph",
-      "content": "For someone in western Kansas traveling to Wichita or another referral center, include the entire treatment route. In the Kansas City area, list Missouri providers as well as Kansas locations. Verify each specialist, hospital, dialysis site and equipment supplier under the exact coverage arrangement, rather than relying on a health-system name."
+      "content": "For a Wichita patient with planned surgery, ask the hospital which campus will bill for admission. Blue Cross and Blue Shield of Kansas says its SELECT members must use participating hospitals except for emergencies or outpatient services. Check the exact terms if another company quotes SELECT."
+    },
+    {
+      "type": "paragraph",
+      "content": "With conventional Medigap, check the surgeon’s Medicare participation and assignment. For an Advantage plan, verify both the hospital and surgeon with the specific plan, then ask whether surgery needs advance approval. Compare the amount due for the entire stay."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "ESRD, treatment access and existing insurance",
+      "text": "Dialysis and an employer plan that still pays first",
       "id": "esrd"
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s [ESRD guide](https://www.medicare.gov/basics/end-stage-renal-disease) explains that dialysis coverage commonly starts in the fourth month, with exceptions such as qualifying home-dialysis training. Transplant timing follows different rules. Ask Social Security to confirm your exact entitlement date."
+      "content": "If kidney failure is your only route to Medicare, have SHICK review your entitlement before applying the Kansas disability premium rule. Provide the award letter and any separate disability determination. Ask the carrier to confirm the category in writing."
     },
     {
       "type": "paragraph",
-      "content": "An employer plan may remain primary during an ESRD coordination period. For disability-based Medicare, employer size and the type of coverage can also affect payment order. Use [Medicare’s who-pays-first guidance](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first) and your benefits administrator before dropping coverage. Review dialysis facilities, transplant centers, specialists and medication administration separately from the monthly premium."
+      "content": "Regular dialysis usually leads to Medicare in month four, although qualifying home training can allow an earlier start. Transplant timing differs. Ask the benefits office when any 30-month ESRD coordination period ends. A later change in payment order does not necessarily give you another six months to buy Medigap."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prepare before changing your coverage",
+      "text": "What to do about an unexpected surcharge",
       "id": "apply"
     },
     {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Confirm your Medicare eligibility reason and Part A/B effective dates. Save Social Security notices.",
-        "Ask Kansas SHICK and the insurer whether a protected Medigap application right applies, which letter is offered, and whether there is a deadline or waiting period. Keep retroactive award notices and proof of prior coverage.",
-        "Compare your doctors, treatment facilities and prescriptions under each coverage route. Get written plan documents and an effective date.",
-        "Keep current coverage until replacement approval and coordination are confirmed. Review again when you reach 65."
-      ],
-      "ordered": true
+        "Ask the company for an itemized quote with the policy form and payment frequency. Check whether the price includes a fee or an optional benefit.",
+        "Request the age-65 comparison from that company. If the disability premium still looks higher, take both documents to SHICK before your deadline.",
+        "Confirm acceptance, the first payment and the coverage date before replacing a plan. Arrange any move out of Advantage separately."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prescription costs and financial help",
+      "text": "Add pharmacy costs to the yearly total",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "Medigap does not provide modern Part D prescription coverage. With Original Medicare, compare a separate drug plan; most Medicare Advantage plans include drug coverage. Ask Kansas SHICK about Medicaid, [MSPs](/faqs/medicare-savings-programs/) and [Extra Help applications](https://www.ssa.gov/medicare/part-d-extra-help) if premiums or prescriptions are difficult to afford."
+      "content": "With Original Medicare, price your medicines through [Kansas Part D options](/medicare-part-d/kansas/) and include the pharmacy you actually visit. For an Advantage plan that includes drug benefits, check the same prescription quantities and refill frequency."
     },
     {
       "type": "paragraph",
-      "content": "For state application routes, see [help paying Medicare costs in Kansas](/medicare-by-state/kansas/help-paying-medicare-costs/). Assistance eligibility is separate from Medigap acceptance."
+      "content": "The [Kansas financial assistance guide](/medicare-by-state/kansas/help-paying-medicare-costs/) lists application contacts. Ask about [Medicare Savings Programs](/faqs/medicare-savings-programs/) for medical costs and Extra Help for prescriptions."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What changes at age 65?",
+      "text": "Why compare again at 65?",
       "id": "turning-65"
     },
     {
       "type": "paragraph",
-      "content": "If you have Part B, reaching 65 starts a new federal Medigap open enrollment opportunity. [Medicare’s Medigap buying guidance](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy) describes this six-month period. Recheck available letters and prices rather than assuming an under-65 policy remains your best fit. Changing Medigap and changing Medicare Advantage or Part D involve separate rules."
+      "content": "Even if the age-65 premium cap helped you earlier, reaching 65 with Part B opens a fresh six-month opportunity. Compare other eligible letters, especially if your hospital changed or you no longer want SELECT restrictions. Ask for the price that would apply on the new effective date."
     },
     {
       "type": "heading",
@@ -247,21 +213,13 @@
     },
     {
       "type": "paragraph",
-      "content": "For prescription comparisons, see our [Kansas Part D guide](/medicare-part-d/kansas/). Use the coverage year and plan IDs shown there, then verify current details and apply your own assistance status."
-    },
-    {
-      "type": "paragraph",
-      "content": "Already have coverage and considering a replacement? Read [Changing Medicare Coverage in Kansas](/medicare-by-state/kansas/changing-medicare-coverage/) for state Medigap protections, federal election windows and steps to coordinate the transition."
+      "content": "Explore the [Kansas Medicare hub](/medicare-by-state/kansas/) or review [how to change coverage](/medicare-by-state/kansas/changing-medicare-coverage/) before ending a policy."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review notes",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 10, 2026. Older agency guides are identified by edition; their historical premiums are not presented as current quotes. Verify the coverage year, current premium, application protection and personal eligibility before enrolling."
     },
     {
       "type": "list",
@@ -277,23 +235,23 @@
         "[Medigap at 65](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)",
         "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
         "[Kansas SHICK](https://www.kdads.ks.gov/services-programs/aging/medicare-programs/senior-health-insurance-counseling-for-kansas-shick)",
-        "[Medicare standardized supplement benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)"
-      ],
-      "ordered": false
+        "[Medicare standardized supplement benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)",
+        "[Original Medicare and Medicare Advantage compared](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Does Kansas require the same Medigap price from every carrier before 65?",
-      "a": "No. Kansas limits qualifying under-65 disability premiums relative to each issuer's own age-65 price for the same plan. Different insurers can still charge different premiums. Compare matching written offers."
+      "q": "Does every Kansas insurer have to charge me the same amount?",
+      "a": "No. The age-65 comparison is specific to each insurer and plan. Two companies can comply with the law and quote different amounts."
     },
     {
-      "q": "Is Medigap Plan A the same as Medicare Part A?",
-      "a": "No. Part A is Medicare hospital insurance. Medigap Plan A is a private supplemental policy with standardized benefits."
+      "q": "Can I use a Wichita quote in Overland Park?",
+      "a": "Request a quote for Johnson County. The insurer and service area may differ, especially for Blue Cross products."
     },
     {
-      "q": "Will I have another Medigap opportunity at 65?",
-      "a": "Yes. Having Part B when you turn 65 gives you a new age-65 Medigap open enrollment opportunity. Review your policy options and prices during that window."
+      "q": "Does guaranteed acceptance mean every earlier condition is covered immediately?",
+      "a": "The Kansas shopper guide warns that a preexisting-condition limitation may apply. Ask for the decision after the insurer reviews prior insurance."
     }
   ],
   "sources": [
@@ -344,6 +302,11 @@
     [
       "Medicare standardized supplement benefits",
       "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+    ],
+    [
+      "Original Medicare and Medicare Advantage compared",
+      "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
     ]
-  ]
+  ],
+  "modified": "2026-12-21"
 }

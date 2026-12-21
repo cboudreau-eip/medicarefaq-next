@@ -1,0 +1,126 @@
+[
+  {
+    "slug": "california",
+    "vw": 1440,
+    "sw": 1440,
+    "table": 976,
+    "footer": true,
+    "logo": true,
+    "statuses": []
+  },
+  {
+    "slug": "california",
+    "vw": 390,
+    "sw": 390,
+    "table": 374,
+    "footer": true,
+    "logo": true,
+    "statuses": []
+  },
+  {
+    "slug": "kansas",
+    "vw": 1440,
+    "sw": 1440,
+    "table": 976,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "kansas",
+    "vw": 390,
+    "sw": 390,
+    "table": 374,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "new-york",
+    "vw": 1440,
+    "sw": 1440,
+    "table": 976,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "new-york",
+    "vw": 390,
+    "sw": 390,
+    "table": 374,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "new-hampshire",
+    "vw": 1440,
+    "sw": 1440,
+    "table": 976,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "new-hampshire",
+    "vw": 390,
+    "sw": 390,
+    "table": 374,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "nebraska",
+    "vw": 1440,
+    "sw": 1440,
+    "table": 976,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "nebraska",
+    "vw": 390,
+    "sw": 390,
+    "table": 374,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401,
+      401
+    ]
+  }
+]

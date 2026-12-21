@@ -1,0 +1,27 @@
+[
+  {
+    "key": "california-under-65",
+    "slug": "california",
+    "path": "/medicare-by-state/california/medicare-under-65/"
+  },
+  {
+    "key": "kansas-under-65",
+    "slug": "kansas",
+    "path": "/medicare-by-state/kansas/medicare-under-65/"
+  },
+  {
+    "key": "new-york-under-65",
+    "slug": "new-york",
+    "path": "/medicare-by-state/new-york/medicare-under-65/"
+  },
+  {
+    "key": "new-hampshire-under-65",
+    "slug": "new-hampshire",
+    "path": "/medicare-by-state/new-hampshire/medicare-under-65/"
+  },
+  {
+    "key": "nebraska-under-65",
+    "slug": "nebraska",
+    "path": "/medicare-by-state/nebraska/medicare-under-65/"
+  }
+]

@@ -4,28 +4,32 @@
   "name": "New York",
   "title": "Medicare Under 65 in New York: Eligibility and Coverage",
   "seoTitle": "Medicare Under 65 in New York: Eligibility and Coverage",
-  "description": "Compare Medicare before 65 in New York, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
-  "checked": "December 8, 2026",
+  "description": "Learn how New York’s year-round Medigap access works before 65, which past coverage counts toward a waiting period and how to compare local rates by ZIP code.",
+  "checked": "December 21, 2026",
   "date": "2026-12-08",
   "ship": "New York HIICAP",
   "phone": "1-800-701-0501",
-  "shipUrl": "https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap",
+  "shipUrl": "https://www.shiphelp.org/ships/new-york/",
   "path": "/medicare-by-state/new-york/medicare-under-65/",
   "keyTakeaways": [
-    "Federal eligibility rules determine when Medicare starts; state supplement rights are a separate question.",
-    "New York’s year-round Medigap protections include disability and ESRD, but do not make Advantage or Part D changes available at any time.",
-    "Compare doctors, prescriptions and total costs, then review your options again at 65."
+    "New York accepts eligible Medigap applications year-round, including for disability and ESRD.",
+    "A company may have to sell you a policy even when some benefits will start later.",
+    "Check the county and ZIP code for your home when pricing coverage, even if most care happens elsewhere."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Medicare before 65 works in New York",
+      "text": "Can you buy a supplement in New York in the middle of the year?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "New York residents with Medicare before 65 can apply for Medigap throughout the year. That protection changes how you compare coverage: focus on the policy letter, regional premium, effective date and any waiting period, while separately checking when you can leave or join Medicare Advantage or Part D."
+      "content": "Yes. Suppose you are 57, have Original Medicare and want a supplement in May because your doctor expects more outpatient visits. New York lets you apply that month. Ask the company when coverage can start and what it will pay for a condition you are already treating."
+    },
+    {
+      "type": "paragraph",
+      "content": "If you have Medicare Advantage instead, first identify when you can return to Original Medicare. The state’s year-round Medigap protection cannot change your Medicare Advantage election dates."
     },
     {
       "type": "table",
@@ -50,39 +54,50 @@
     },
     {
       "type": "paragraph",
-      "content": "Review [Medicare’s eligibility pathways](https://www.medicare.gov/basics/get-started-with-medicare/other-paths). For free local counseling, contact [New York HIICAP](https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap) at **1-800-701-0501**. The optional coverage-comparison form below does not apply for Social Security benefits or determine Medicare eligibility."
+      "content": "For free counseling, call [New York HIICAP](https://www.shiphelp.org/ships/new-york/) at **1-800-701-0501**. The comparison form below cannot enroll you in Medicare or establish eligibility."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "New York allows Medigap applications throughout the year",
+      "text": "What New York guarantees and what can still take time",
       "id": "new-york-medigap-rights"
     },
     {
       "type": "paragraph",
-      "content": "New York DFS says Medigap insurers must accept eligible Medicare applicants throughout the year, including people qualifying through disability or ESRD. Parts A and B are required. Group policies may require membership, and an insurer need not offer every letter."
+      "content": "With Medicare Parts A and B, you can apply for a Medigap policy an insurer sells throughout the year. New York extends this protection to people qualifying through disability or end-stage renal disease (ESRD). Insurers cannot reject you or charge more because of health, claims or treatment. A group contract can still require membership."
     },
     {
       "type": "paragraph",
-      "content": "A pre-existing-condition waiting period can still apply. DFS describes credit for qualifying prior coverage and a 63-day maximum break; its required credit for prior Medicare coverage is limited to applications before or during the age-65-and-Part-B six-month period. Ask the insurer to calculate your waiting period in writing rather than assuming time on Medicare before 65 automatically removes it."
+      "content": "The company may initially limit benefits for a condition for which a doctor advised or recommended care or provided treatment during the six months before the policy started. The wait can last up to six months. Ask for a written calculation before budgeting for an upcoming procedure."
     },
     {
       "type": "paragraph",
-      "content": "New York publishes community-rated premiums by region. Compare the same letter and geographic rating area using a current quote. Year-round Medigap access does not cancel the separate enrollment rules for Advantage or prescription coverage; coordinate effective dates before leaving a plan."
+      "content": "New York requires insurers to credit qualifying prior coverage when breaks do not exceed 63 calendar days. The Department of Financial Services (DFS) lists group health insurance, Medicaid, Medicare Advantage and other supplements among the possible sources of credit."
     },
     {
-      "type": "paragraph",
-      "content": "State and issuer sources: [New York DFS Medigap enrollment and portability](https://www.dfs.ny.gov/consumers/health_insurance/information_for_medicare_beneficiaries); [New York DFS insurer directory, May 2026](https://www.dfs.ny.gov/consumers/health_insurance/supplement_plans_rates); [New York community-rated premium tables, October 2026](https://www.dfs.ny.gov/system/files/documents/2026/09/COMMED26-10_1.pdf)."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: a 60-year-old wants to replace Advantage with Original Medicare and a supplement in April. Year-round Medigap acceptance alone does not establish a right to leave Advantage then. Ask HIICAP to check the applicable Medicare enrollment period and coordinate drug coverage before making a change."
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "*Original Medicare alone needs a closer look.** Mandatory credit for earlier Medicare coverage applies when you file before or during the six-month period starting the first month you are at least 65 with Part B. If you are younger, show the insurer your full insurance history and ask how much credit it will give. If you apply later in life, do not assume years on Medicare automatically eliminate a wait."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare coverage and carriers using the same facts",
+      "text": "Find the right price column before comparing insurers",
       "id": "plan-comparisons"
+    },
+    {
+      "type": "paragraph",
+      "content": "In the October 2026 DFS community-rated table, ZIP codes starting with 112 appear in the New York City area and 115 in the Long Island area. Someone moving from Brooklyn to Nassau County should check a new quote even if the doctor stays in Brooklyn."
+    },
+    {
+      "type": "paragraph",
+      "content": "The state directory and rate tables include Plan A entries for Aetna Life, Bankers Conseco and EmblemHealth. Use the [DFS monthly premium lookup](https://myportal.dfs.ny.gov/web/guest-applications/medicare-monthly-premiums) for your full ZIP code and proposed start date. Ask each company to confirm the current monthly rate, whether membership is needed and the result of its waiting-period review."
+    },
+    {
+      "type": "paragraph",
+      "content": "Compare the same letter across companies first. Then use the [New York supplement guide](/medicare-supplement-plans/new-york/) to see how a broader letter changes your risk. Plan A leaves the hospital deductible to you. Standard Plan G covers it. Neither pays the Part B deductible."
     },
     {
       "type": "table",
@@ -93,101 +108,88 @@
       ],
       "rows": [
         [
-          "Original Medicare + Medigap (if available and eligible) + Part D",
-          "Medigap access, premium and uncovered cost sharing; separate prescription coverage",
-          "Will you issue this exact letter under my eligibility category and start date?"
+          "Medigap",
+          "Monthly rate for your ZIP code",
+          "How much prior coverage will you credit?"
         ],
         [
-          "Medicare Advantage, often with Part D",
-          "County service area, specialist/hospital network, prior authorization, medical annual limit and drug coverage",
-          "Are my treating clinicians and facilities in this specific plan’s network?"
+          "Medicare SELECT",
+          "Hospital restrictions",
+          "What if I schedule care outside the network?"
         ],
         [
-          "Original Medicare with other coverage",
-          "Employer, retiree, Medicaid or other benefits and coordination",
-          "Which payer is primary, and what changes if I enroll or leave?"
+          "Advantage",
+          "New residential address",
+          "Does my plan continue after the move?"
         ]
       ]
     },
     {
-      "type": "paragraph",
-      "content": "For a fair Medigap carrier comparison, request written quotes using the same plan letter, age, ZIP code, eligibility reason, tobacco status and effective date. Ask about discounts, rate changes and whether a pre-existing-condition waiting period applies to your circumstances. Compare the actual insurer and policy, not just a familiar brand."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use our [New York Medigap guide](/medicare-supplement-plans/new-york/) and [New York Medicare hub](/medicare-by-state/new-york/) for the broader choice. A carrier’s presence in New York does not prove it offers your desired policy under your enrollment circumstances. This guide does not rank insurers or supply personalized quotes."
-    },
-    {
-      "type": "paragraph",
-      "content": "Compare Part D plans with the same prescriptions, doses, quantities and pharmacies. Check restrictions and annual costs after any assistance. For Advantage, include expected medical copays and the medical out-of-pocket limit. Record the coverage year and quote date. Medigap cannot pay an Advantage plan’s cost sharing."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use the DFS insurer directory to identify policies offered in your area, then compare matching letters in the regional premium table. Its October 2026 rates are dated reference information, not guaranteed 2027 quotes. Request the legal insurer name, membership requirement, current premium, effective date and waiting-period decision from each company. A lower premium does not establish a different standardized benefit package for the same letter."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Local treatment and referral checks",
+      "text": "Keeping a Brooklyn specialist after moving",
       "id": "local-care"
     },
     {
       "type": "paragraph",
-      "content": "A New York City resident receiving care in New Jersey and an upstate resident traveling to a regional medical center face different network checks. List each office location and hospital, not just the health-system name. Confirm how ongoing treatment works outside the county, including referrals, rehabilitation, dialysis and equipment suppliers."
+      "content": "With a conventional supplement, verify that the specialist accepts Medicare and ask about assignment. If you are considering Medicare SELECT, check the doctor and hospital against that policy’s network. For planned care outside the network, Medicare may pay its portion while SELECT pays nothing."
+    },
+    {
+      "type": "paragraph",
+      "content": "If you belong to Advantage, report the move to your insurer and verify that the plan serves your new address. Ask how to coordinate the last covered visit with the start of any replacement coverage."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "ESRD, treatment access and existing insurance",
+      "text": "Ongoing dialysis and a new policy",
       "id": "esrd"
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s [ESRD guide](https://www.medicare.gov/basics/end-stage-renal-disease) explains that dialysis coverage commonly starts in the fourth month, with exceptions such as qualifying home-dialysis training. Transplant timing follows different rules. Ask Social Security to confirm your exact entitlement date."
+      "content": "A dialysis patient can apply year-round in New York. Ask the billing office to estimate your share of a month’s visits before and after any supplement waiting period. Save proof of employer insurance or Medicaid if either helped pay for recent treatments."
     },
     {
       "type": "paragraph",
-      "content": "An employer plan may remain primary during an ESRD coordination period. For disability-based Medicare, employer size and the type of coverage can also affect payment order. Use [Medicare’s who-pays-first guidance](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first) and your benefits administrator before dropping coverage. Review dialysis facilities, transplant centers, specialists and medication administration separately from the monthly premium."
+      "content": "For someone just becoming eligible, Medicare generally starts in month four of regular dialysis. Qualifying home training can allow earlier coverage, while transplant timing depends on admission and surgery dates. Ask the group plan and Medicare to confirm payment order if both are active."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prepare before changing your coverage",
+      "text": "Prepare a timeline for HIICAP",
       "id": "apply"
     },
     {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Confirm your Medicare eligibility reason and Part A/B effective dates. Save Social Security notices.",
-        "Ask New York HIICAP and the insurer whether a protected Medigap application right applies, which letter is offered, and whether there is a deadline or waiting period. Keep retroactive award notices and proof of prior coverage.",
-        "Compare your doctors, treatment facilities and prescriptions under each coverage route. Get written plan documents and an effective date.",
-        "Keep current coverage until replacement approval and coordination are confirmed. Review again when you reach 65."
-      ],
-      "ordered": true
+        "Start with your oldest relevant insurance card. Request records showing the first and last covered days for each policy, including any Medicare Advantage enrollment.",
+        "Circle each gap and ask the insurer which periods qualify for credit. Request the first day it expects to pay benefits for your current treatment.",
+        "Call HIICAP with your home county and have a counselor review the dates before you end an existing policy."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prescription costs and financial help",
+      "text": "Make a separate decision about prescriptions",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "Medigap does not provide modern Part D prescription coverage. With Original Medicare, compare a separate drug plan; most Medicare Advantage plans include drug coverage. Ask New York HIICAP about Medicaid, [MSPs](/faqs/medicare-savings-programs/) and [Extra Help applications](https://www.ssa.gov/medicare/part-d-extra-help) if premiums or prescriptions are difficult to afford."
+      "content": "If you leave Advantage with drug benefits, coordinate a stand-alone [New York Part D plan](/medicare-part-d/new-york/) with your return to Original Medicare. Check the price at your neighborhood pharmacy after any move. A new supplement does not enroll you in drug coverage."
     },
     {
       "type": "paragraph",
-      "content": "For state application routes, see [help paying Medicare costs in New York](/medicare-by-state/new-york/help-paying-medicare-costs/). Assistance eligibility is separate from Medigap acceptance."
+      "content": "See [New York assistance options](/medicare-by-state/new-york/help-paying-medicare-costs/) for application help and review [Medicare Savings Programs](/faqs/medicare-savings-programs/) for premium assistance. Ask about Extra Help if your prescriptions are expensive."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What changes at age 65?",
+      "text": "Why 65 still matters in a year-round market",
       "id": "turning-65"
     },
     {
       "type": "paragraph",
-      "content": "If you have Part B, reaching 65 starts a new federal Medigap open enrollment opportunity. [Medicare’s Medigap buying guidance](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy) describes this six-month period. Recheck available letters and prices rather than assuming an under-65 policy remains your best fit. Changing Medigap and changing Medicare Advantage or Part D involve separate rules."
+      "content": "If Part B is active at 65, that month begins your federal six-month Medigap open enrollment period. Bring your Medicare dates back to the insurer for the credit review. You can still apply later in New York, but the rules for counting prior Medicare time can change."
     },
     {
       "type": "heading",
@@ -218,21 +220,13 @@
     },
     {
       "type": "paragraph",
-      "content": "For prescription comparisons, see our [New York Part D guide](/medicare-part-d/new-york/). Use the coverage year and plan IDs shown there, then verify current details and apply your own assistance status."
-    },
-    {
-      "type": "paragraph",
-      "content": "Already have coverage and considering a replacement? Read [Changing Medicare Coverage in New York](/medicare-by-state/new-york/changing-medicare-coverage/) for state Medigap protections, federal election windows and steps to coordinate the transition."
+      "content": "Explore the [New York Medicare hub](/medicare-by-state/new-york/) or review [how to change coverage](/medicare-by-state/new-york/changing-medicare-coverage/) before ending a policy."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review notes",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 8, 2026. Older agency guides are identified by edition; their historical premiums are not presented as current quotes. Verify the coverage year, current premium, application protection and personal eligibility before enrolling."
     },
     {
       "type": "list",
@@ -246,23 +240,24 @@
         "[Coordination of benefits](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first)",
         "[Medigap at 65](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)",
         "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
-        "[New York HIICAP](https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap)"
-      ],
-      "ordered": false
+        "[New York HIICAP](https://www.shiphelp.org/ships/new-york/)",
+        "[Original Medicare and Medicare Advantage compared](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)",
+        "[New York DFS monthly premiums by ZIP code](https://myportal.dfs.ny.gov/web/guest-applications/medicare-monthly-premiums)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Must I wait until fall to apply for Medigap in New York before 65?",
-      "a": "No. New York protects eligible Medigap applications throughout the year, including disability and ESRD. Check membership conditions, effective dates and any waiting period. Medicare Advantage and Part D changes follow separate enrollment rules."
+      "q": "Can I use New York’s year-round rule to leave Advantage today?",
+      "a": "The state protects the supplement application. You still need a valid Medicare election period to leave Advantage."
     },
     {
-      "q": "Is Medigap Plan A the same as Medicare Part A?",
-      "a": "No. Part A is Medicare hospital insurance. Medigap Plan A is a private supplemental policy with standardized benefits."
+      "q": "Does a break of 63 days automatically erase credit?",
+      "a": "DFS specifies breaks longer than 63 days. Document both coverage dates and verify that the insurance itself qualifies."
     },
     {
-      "q": "Will I have another Medigap opportunity at 65?",
-      "a": "Yes. Having Part B when you turn 65 gives you a new age-65 Medigap open enrollment opportunity. Review your policy options and prices during that window."
+      "q": "Will all insurers quote the same price in my neighborhood?",
+      "a": "Companies can have different approved premiums for the same letter. Compare current offers for your home ZIP code."
     }
   ],
   "sources": [
@@ -304,7 +299,16 @@
     ],
     [
       "New York HIICAP",
-      "https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap"
+      "https://www.shiphelp.org/ships/new-york/"
+    ],
+    [
+      "Original Medicare and Medicare Advantage compared",
+      "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
+    ],
+    [
+      "New York DFS monthly premiums by ZIP code",
+      "https://myportal.dfs.ny.gov/web/guest-applications/medicare-monthly-premiums"
     ]
-  ]
+  ],
+  "modified": "2026-12-21"
 }

@@ -1,0 +1,239 @@
+{
+  "checked": "2026-12-21T19:30:03.714Z",
+  "base": "http://localhost:3042",
+  "ok": true,
+  "results": [
+    {
+      "key": "california-under-65",
+      "url": "http://localhost:3042/medicare-by-state/california/medicare-under-65/",
+      "words": 1144,
+      "ctaFraction": 0.211,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "kansas-under-65",
+      "url": "http://localhost:3042/medicare-by-state/kansas/medicare-under-65/",
+      "words": 1180,
+      "ctaFraction": 0.209,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "new-york-under-65",
+      "url": "http://localhost:3042/medicare-by-state/new-york/medicare-under-65/",
+      "words": 1256,
+      "ctaFraction": 0.191,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "new-hampshire-under-65",
+      "url": "http://localhost:3042/medicare-by-state/new-hampshire/medicare-under-65/",
+      "words": 1257,
+      "ctaFraction": 0.191,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "nebraska-under-65",
+      "url": "http://localhost:3042/medicare-by-state/nebraska/medicare-under-65/",
+      "words": 1158,
+      "ctaFraction": 0.195,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/medicare-supplement-plans/california/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/california/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/california/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/california/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/california/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/kansas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/kansas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/kansas/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/kansas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/kansas/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/new-york/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/new-york/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-york/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-york/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-york/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/new-hampshire/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/new-hampshire/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-hampshire/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-hampshire/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-hampshire/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/nebraska/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/nebraska/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/nebraska/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/nebraska/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/nebraska/changing-medicare-coverage/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}
