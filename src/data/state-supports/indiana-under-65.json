@@ -4,28 +4,32 @@
   "name": "Indiana",
   "title": "Medicare Under 65 in Indiana: Eligibility and Coverage",
   "seoTitle": "Medicare Under 65 in Indiana: Eligibility and Coverage",
-  "description": "Compare Medicare before 65 in Indiana, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
-  "checked": "December 9, 2026",
+  "description": "Check Indiana’s under-65 Medigap premium ceilings, compare Plans D and G and calculate your application window from the first month of Part B.",
+  "checked": "December 21, 2026",
   "date": "2026-12-09",
   "ship": "Indiana SHIP",
   "phone": "1-800-452-4800",
   "shipUrl": "https://www.in.gov/ship/",
   "path": "/medicare-by-state/indiana/medicare-under-65/",
   "keyTakeaways": [
-    "Federal eligibility rules determine when Medicare starts; state supplement rights are a separate question.",
-    "Indiana protects qualifying six-month Part B applications; Plans A, B and D have a different premium ceiling from other letters.",
-    "Compare doctors, prescriptions and total costs, then review your options again at 65."
+    "Indiana bases each protected premium ceiling on what the same carrier charges at age 65 for the same policy.",
+    "Plans A, B and D have a lower multiplier than the other standardized letters.",
+    "The six-month opportunity for new Part B enrollees continues after the 2025 transition ended."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Medicare before 65 works in Indiana",
+      "text": "What should a 52-year-old in Indiana pay for Medigap?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Indiana residents starting Medicare through disability or end-stage renal disease have state Medigap protections that took effect in 2025. Start with your Part B effective date, then compare the benefit letters and their different premium limits. The state's old transition window is not a new enrollment opportunity today."
+      "content": "Start by requesting two prices from each company. Ask what it charges you for the exact supplement you want and what it charges a 65-year-old for that policy. This lets you check Indiana’s legal ceiling before deciding which company has the better offer."
+    },
+    {
+      "type": "paragraph",
+      "content": "Your application timing matters. Put the Part B effective date beside your quotes, especially if you are already receiving treatment or still have insurance through work."
     },
     {
       "type": "table",
@@ -50,39 +54,43 @@
     },
     {
       "type": "paragraph",
-      "content": "Review [Medicare’s eligibility pathways](https://www.medicare.gov/basics/get-started-with-medicare/other-paths). For free local counseling, contact [Indiana SHIP](https://www.in.gov/ship/) at **1-800-452-4800**. The optional coverage-comparison form below does not apply for Social Security benefits or determine Medicare eligibility."
+      "content": "For free counseling, call [Indiana SHIP](https://www.in.gov/ship/) at **1-800-452-4800**. The comparison form below cannot enroll you in Medicare or establish eligibility."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Indiana protects under-65 applications and limits premiums",
+      "text": "Who gets Indiana’s protected rates?",
       "id": "indiana-medigap-rights"
     },
     {
       "type": "paragraph",
-      "content": "Indiana Code 27-8-13-9.2 protects qualifying disability and ESRD applicants who apply before or during the six months beginning with their first Part B enrollment month. Indiana SHIP explains that policies offered to beneficiaries 65 and older must also be available through this protection."
+      "content": "Indiana Code 27-8-13-9.2 covers people younger than 65 who qualify for and are enrolled in Medicare through a qualifying disability or end-stage renal disease (ESRD). Apply before or during the six months beginning with your first Part B enrollment month. For an October start, count October through March."
     },
     {
       "type": "paragraph",
-      "content": "For protected applications, Plans A, B and D cannot cost more than the issuer charges a 65-year-old for the same policy. Other standardized letters have a ceiling of 200% of that age-65 premium. These are ceilings, not quoted prices or a promise that every company charges the same amount."
+      "content": "Indiana SHIP explains that companies must make the supplements they offer older buyers available to qualifying younger buyers. Federal restrictions on letters such as C and F still apply to people first eligible for Medicare in 2020 or later."
     },
     {
       "type": "paragraph",
-      "content": "The law bars health-based denial and waiting periods or preexisting-condition exclusions for these protected applications. The separate January–June 2025 transition period for people already enrolled has ended; ask SHIP about another applicable right if your initial window has passed."
-    },
-    {
-      "type": "paragraph",
-      "content": "State and issuer sources: [Indiana SHIP explanation of the 2025 law](https://www.in.gov/ship/files/AskSHIP-11-24.pdf); [Indiana Code 27-8-13-9.2, 2025 reproduction](https://law.justia.com/codes/indiana/title-27/article-8/chapter-13/section-27-8-13-9-2/)."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: a 57-year-old starting Part B compares Plan D and Plan G. Obtain actual quotes for both, then compare the uncovered benefits. The higher permitted ceiling for G does not establish its actual price or make D the better choice for every person."
+      "content": "For a qualifying application, the company cannot refuse you because of your medical history or impose a waiting period or preexisting-condition exclusion. The January through June 2025 transition for people already enrolled has passed. If you missed it, have SHIP check whether a later event gives you purchase rights."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare coverage and carriers using the same facts",
+      "text": "Compare two Plan G quotes and a Plan D alternative",
       "id": "plan-comparisons"
+    },
+    {
+      "type": "paragraph",
+      "content": "Suppose Company One charges a 65-year-old $160 monthly for Plan G. The corresponding under-65 ceiling is $320. Company Two charges $180 at 65, so its ceiling is $360. If the companies actually quote $310 and $275 respectively, Company Two saves you $420 a year despite its higher ceiling. These are illustrations."
+    },
+    {
+      "type": "paragraph",
+      "content": "For Plans A, B and D, the protected price cannot exceed that insurer’s age-65 rate for the same policy. For other standardized letters the ceiling is 200% of the matching rate. Have the company explain which policy form it used before comparing its figures with an advertisement."
+    },
+    {
+      "type": "paragraph",
+      "content": "Use the [Indiana Medigap comparison](/medicare-supplement-plans/indiana/) to look closely at D and G. Both cover the hospital deductible and skilled nursing facility coinsurance. G covers Part B excess charges while D leaves those charges to you. Ask your doctors whether they accept assignment to see how much that difference matters."
     },
     {
       "type": "table",
@@ -110,109 +118,71 @@
       ]
     },
     {
-      "type": "table",
-      "headers": [
-        "Coverage route",
-        "What to compare",
-        "Question for the carrier"
-      ],
-      "rows": [
-        [
-          "Original Medicare + Medigap (if available and eligible) + Part D",
-          "Medigap access, premium and uncovered cost sharing; separate prescription coverage",
-          "Will you issue this exact letter under my eligibility category and start date?"
-        ],
-        [
-          "Medicare Advantage, often with Part D",
-          "County service area, specialist/hospital network, prior authorization, medical annual limit and drug coverage",
-          "Are my treating clinicians and facilities in this specific plan’s network?"
-        ],
-        [
-          "Original Medicare with other coverage",
-          "Employer, retiree, Medicaid or other benefits and coordination",
-          "Which payer is primary, and what changes if I enroll or leave?"
-        ]
-      ]
-    },
-    {
-      "type": "paragraph",
-      "content": "For a fair Medigap carrier comparison, request written quotes using the same plan letter, age, ZIP code, eligibility reason, tobacco status and effective date. Ask about discounts, rate changes and whether a pre-existing-condition waiting period applies to your circumstances. Compare the actual insurer and policy, not just a familiar brand."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use our [Indiana Medigap guide](/medicare-supplement-plans/indiana/) and [Indiana Medicare hub](/medicare-by-state/indiana/) for the broader choice. A carrier’s presence in Indiana does not prove it offers your desired policy under your enrollment circumstances. This guide does not rank insurers or supply personalized quotes."
-    },
-    {
-      "type": "paragraph",
-      "content": "Compare Part D plans with the same prescriptions, doses, quantities and pharmacies. Check restrictions and annual costs after any assistance. For Advantage, include expected medical copays and the medical out-of-pocket limit. Record the coverage year and quote date. Medigap cannot pay an Advantage plan’s cost sharing."
-    },
-    {
-      "type": "paragraph",
-      "content": "Request the same-letter quote from each issuer using your age, ZIP code, start date and protected enrollment event. Ask how its rate fits Indiana's applicable ceiling. Compare a separate column for each obtainable policy rather than treating a national brand's age-65 advertisement as your quote. For Advantage, compare county-specific plan IDs and medical costs separately from Medigap and Part D."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Local treatment and referral checks",
+      "text": "Seeing a Chicago specialist from northwest Indiana",
       "id": "local-care"
     },
     {
       "type": "paragraph",
-      "content": "For northwest Indiana residents receiving care in Chicago, include the Illinois offices and hospitals on the comparison checklist. Elsewhere, list referrals to Indianapolis or regional centers, equipment suppliers and ongoing therapy sites. Confirm each location under the exact Advantage plan or Original Medicare; crossing a state line does not itself establish coverage."
+      "content": "If your regular clinic is in Hammond but you have follow-up appointments in Chicago, request the billing address for each provider. With Original Medicare, confirm that both accept Medicare and check whether any physician may bill excess charges."
+    },
+    {
+      "type": "paragraph",
+      "content": "For a Medicare Advantage alternative, ask the plan serving your Indiana ZIP code about scheduled visits at the Chicago office, imaging and laboratory work. Price the visits and check the annual medical limit. A Medigap policy does not pay an Advantage plan’s deductibles."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "ESRD, treatment access and existing insurance",
+      "text": "Dialysis and a continuing employer plan",
       "id": "esrd"
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s [ESRD guide](https://www.medicare.gov/basics/end-stage-renal-disease) explains that dialysis coverage commonly starts in the fourth month, with exceptions such as qualifying home-dialysis training. Transplant timing follows different rules. Ask Social Security to confirm your exact entitlement date."
+      "content": "If kidney failure led to Medicare, give the dialysis social worker your Part B date and the insurer’s coverage record. During a 30-month ESRD coordination period, group insurance generally pays before Medicare. Indiana’s six-month supplement clock can run while that insurance is still paying first."
     },
     {
       "type": "paragraph",
-      "content": "An employer plan may remain primary during an ESRD coordination period. For disability-based Medicare, employer size and the type of coverage can also affect payment order. Use [Medicare’s who-pays-first guidance](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first) and your benefits administrator before dropping coverage. Review dialysis facilities, transplant centers, specialists and medication administration separately from the monthly premium."
+      "content": "Ask Social Security to confirm your Medicare start. Regular dialysis usually leads to coverage in month four, while qualifying home training can start coverage sooner. A transplant requires a review of admission and surgery dates."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prepare before changing your coverage",
+      "text": "If a premium looks too high",
       "id": "apply"
     },
     {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Confirm your Medicare eligibility reason and Part A/B effective dates. Save Social Security notices.",
-        "Ask Indiana SHIP and the insurer whether a protected Medigap application right applies, which letter is offered, and whether there is a deadline or waiting period. Keep retroactive award notices and proof of prior coverage.",
-        "Compare your doctors, treatment facilities and prescriptions under each coverage route. Get written plan documents and an effective date.",
-        "Keep current coverage until replacement approval and coordination are confirmed. Review again when you reach 65."
-      ],
-      "ordered": true
+        "Obtain the company name, policy form, plan letter and written effective date. Distinguish high-deductible G from conventional G.",
+        "Ask for the matching age-65 rate with consistent ZIP code and discount assumptions. Compare it using the right limit for that letter.",
+        "Take both figures to Indiana SHIP if the amount appears excessive. Keep your filing deadline in view while you request a correction."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prescription costs and financial help",
+      "text": "Why buying Plan D leaves a pharmacy decision",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "Medigap does not provide modern Part D prescription coverage. With Original Medicare, compare a separate drug plan; most Medicare Advantage plans include drug coverage. Ask Indiana SHIP about Medicaid, [MSPs](/faqs/medicare-savings-programs/) and [Extra Help applications](https://www.ssa.gov/medicare/part-d-extra-help) if premiums or prescriptions are difficult to afford."
+      "content": "Medigap Plan D helps with medical cost sharing under Original Medicare. For the medicines you pick up at the pharmacy, compare [Indiana Part D coverage](/medicare-part-d/indiana/) separately. Include the annual drug premium and refill costs in both carrier estimates. Check bundled prescriptions if you consider Advantage."
     },
     {
       "type": "paragraph",
-      "content": "For state application routes, see [help paying Medicare costs in Indiana](/medicare-by-state/indiana/help-paying-medicare-costs/). Assistance eligibility is separate from Medigap acceptance."
+      "content": "Review [Indiana assistance options](/medicare-by-state/indiana/help-paying-medicare-costs/) for help applying to [Medicare Savings Programs](/faqs/medicare-savings-programs/) and Extra Help. The premium cap itself does not determine eligibility for financial assistance."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What changes at age 65?",
+      "text": "Do the calculation again at 65",
       "id": "turning-65"
     },
     {
       "type": "paragraph",
-      "content": "If you have Part B, reaching 65 starts a new federal Medigap open enrollment opportunity. [Medicare’s Medigap buying guidance](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy) describes this six-month period. Recheck available letters and prices rather than assuming an under-65 policy remains your best fit. Changing Medigap and changing Medicare Advantage or Part D involve separate rules."
+      "content": "With Part B active, turning 65 gives you six months of federal Medigap open enrollment. Obtain the renewal bill plus fresh offers for the benefits you want. Someone who chose D because of its under-65 ceiling may find the price gap with G has narrowed."
     },
     {
       "type": "heading",
@@ -243,11 +213,7 @@
     },
     {
       "type": "paragraph",
-      "content": "For prescription comparisons, see our [Indiana Part D guide](/medicare-part-d/indiana/). Use the coverage year and plan IDs shown there, then verify current details and apply your own assistance status."
-    },
-    {
-      "type": "paragraph",
-      "content": "For later enrollment and replacement decisions, see [changing Medicare coverage in Indiana](/medicare-by-state/indiana/changing-medicare-coverage/). Initial supplement access and later switching rights are different questions."
+      "content": "Explore the [Indiana Medicare hub](/medicare-by-state/indiana/) or review [how to change coverage](/medicare-by-state/indiana/changing-medicare-coverage/) before ending a policy."
     },
     {
       "type": "heading",
@@ -256,37 +222,34 @@
       "id": "sources"
     },
     {
-      "type": "paragraph",
-      "content": "Sources checked December 9, 2026. Older agency guides are identified by edition; their historical premiums are not presented as current quotes. Verify the coverage year, current premium, application protection and personal eligibility before enrolling."
-    },
-    {
       "type": "list",
       "items": [
         "[Medicare disability and ALS timing](https://www.medicare.gov/basics/get-started-with-medicare/before-65)",
         "[Indiana SHIP explanation of the 2025 law](https://www.in.gov/ship/files/AskSHIP-11-24.pdf)",
-        "[Indiana Code 27-8-13-9.2, 2025 reproduction](https://law.justia.com/codes/indiana/title-27/article-8/chapter-13/section-27-8-13-9-2/)",
         "[Federal eligibility](https://www.medicare.gov/basics/get-started-with-medicare/other-paths)",
         "[ESRD timing](https://www.medicare.gov/basics/end-stage-renal-disease)",
         "[Coordination of benefits](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first)",
         "[Medigap at 65](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)",
         "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
-        "[Indiana SHIP](https://www.in.gov/ship/)"
-      ],
-      "ordered": false
+        "[Indiana SHIP](https://www.in.gov/ship/)",
+        "[Indiana SHIP supplement options](https://www.in.gov/ship/medicare-supplement-plans/)",
+        "[Original Medicare and Medicare Advantage compared](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)",
+        "[Indiana SHIP premium limits and benefits under SEA 215](https://www.in.gov/ship/files/SEA215_release1.pdf)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Can I still use Indiana’s January–June 2025 Medigap window?",
-      "a": "That transition period has ended. The ongoing initial protection is tied to first Part B enrollment. Indiana SHIP can review whether your dates or another qualifying event create a current right."
+      "q": "Is a company required to charge twice the age-65 rate for Plan G?",
+      "a": "No. Twice the matching rate is the maximum for a protected application. The actual price may be lower."
     },
     {
-      "q": "Is Medigap Plan A the same as Medicare Part A?",
-      "a": "No. Part A is Medicare hospital insurance. Medigap Plan A is a private supplemental policy with standardized benefits."
+      "q": "Can a carrier delay benefits because dialysis has already started?",
+      "a": "Indiana prohibits waiting periods and preexisting-condition exclusions for applications meeting the statute’s requirements. Confirm the policy start date."
     },
     {
-      "q": "Will I have another Medigap opportunity at 65?",
-      "a": "Yes. Having Part B when you turn 65 gives you a new age-65 Medigap open enrollment opportunity. Review your policy options and prices during that window."
+      "q": "Did the law end in June 2025?",
+      "a": "The temporary period for existing beneficiaries ended then. New qualifying Part B enrollees still have an individual enrollment period."
     }
   ],
   "sources": [
@@ -297,10 +260,6 @@
     [
       "Indiana SHIP explanation of the 2025 law",
       "https://www.in.gov/ship/files/AskSHIP-11-24.pdf"
-    ],
-    [
-      "Indiana Code 27-8-13-9.2, 2025 reproduction",
-      "https://law.justia.com/codes/indiana/title-27/article-8/chapter-13/section-27-8-13-9-2/"
     ],
     [
       "Federal eligibility",
@@ -325,6 +284,19 @@
     [
       "Indiana SHIP",
       "https://www.in.gov/ship/"
+    ],
+    [
+      "Indiana SHIP supplement options",
+      "https://www.in.gov/ship/medicare-supplement-plans/"
+    ],
+    [
+      "Original Medicare and Medicare Advantage compared",
+      "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
+    ],
+    [
+      "Indiana SHIP premium limits and benefits under SEA 215",
+      "https://www.in.gov/ship/files/SEA215_release1.pdf"
     ]
-  ]
+  ],
+  "modified": "2026-12-21"
 }

@@ -42,7 +42,7 @@ export default function StateSupportPage() {
     "@context": "https://schema.org",
     "@graph": [
       { "@type": "WebPage", "@id": canonical + "#webpage", url: canonical, name: data.title,
-        description: data.description, datePublished: data.date, dateModified: data.date,
+        description: data.description, datePublished: data.date, dateModified: data.modified,
         isPartOf: { "@id": "https://www.medicarefaq.com/#website" },
         publisher: { "@type": "Organization", name: "MedicareFAQ", url: "https://www.medicarefaq.com/" },
         breadcrumb: { "@id": canonical + "#breadcrumb" }, inLanguage: "en-US" },
@@ -70,7 +70,7 @@ export default function StateSupportPage() {
       <div className={`container ${styles.layout}`}>
         <aside className={styles.contents}><nav aria-label="On this page"><h2>In this Texas guide</h2>
           {headings.map(section => <a key={section.id} href={`#${section.id}`}>{section.text}</a>)}<a href="#faqs">Frequently asked questions</a>
-        </nav><div className={styles.localHelp}><strong>Free Texas counseling</strong><p><a href="https://hhs.texas.gov/Services/Health/Medicare">Texas HICAP</a><br/><a href="tel:18002529240">1-800-252-9240</a></p></div></aside>
+        </nav><div className={styles.localHelp}><strong>Free Texas counseling</strong><p><a href="https://www.hhs.texas.gov/services/health/medicare">Texas HICAP</a><br/><a href="tel:18002529240">1-800-252-9240</a></p></div></aside>
         <article className={styles.article}>
           <section aria-labelledby="at-a-glance"><h2 id="at-a-glance" className="!mt-0">At a glance</h2><ul>{data.keyTakeaways.map(item => <li key={item}>{item}</li>)}</ul></section>
           {sections.map((section, index) => <Fragment key={index}>

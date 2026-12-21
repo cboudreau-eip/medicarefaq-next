@@ -4,28 +4,32 @@
   "name": "Tennessee",
   "title": "Medicare Under 65 in Tennessee: Eligibility and Coverage",
   "seoTitle": "Medicare Under 65 in Tennessee: Eligibility and Coverage",
-  "description": "Compare Medicare before 65 in Tennessee, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
-  "checked": "December 9, 2026",
+  "description": "Check which Tennessee coverage losses open a Medigap window before 65 and when to count six months from a retroactive Social Security notice.",
+  "checked": "December 21, 2026",
   "date": "2026-12-09",
   "ship": "Tennessee SHIP",
   "phone": "1-877-801-0044",
-  "shipUrl": "https://www.tn.gov/disability-and-aging/disability-aging-programs/tn-ship.html",
+  "shipUrl": "https://www.shiphelp.org/ships/tennessee/",
   "path": "/medicare-by-state/tennessee/medicare-under-65/",
   "keyTakeaways": [
-    "Federal eligibility rules determine when Medicare starts; state supplement rights are a separate question.",
-    "Tennessee’s under-65 protections include Part B enrollment, retroactive notices and specified coverage-loss events; they do not establish an age-65 premium.",
-    "Compare doctors, prescriptions and total costs, then review your options again at 65."
+    "A qualifying loss of job coverage can matter even if you started Part B years ago.",
+    "Tennessee uses the notice date for a retroactive Social Security Part B decision.",
+    "Involuntary loss of TennCare can give you a separate chance to apply for a supplement."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Medicare before 65 works in Tennessee",
+      "text": "Your job coverage ended. Is it too late for a supplement?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Tennessee residents with Medicare through disability or ESRD may have a protected Medigap opportunity when Part B starts or after certain coverage changes. The reason coverage ended can matter as much as the date, so keep termination notices and ask SHIP to review the event before making a replacement decision."
+      "content": "A Knoxville resident started Medicare through disability at 55 and stayed on a workplace plan. Three years later, a change in employment ends that insurance. Looking only at the old Medicare card could lead this person to miss an opportunity to buy Medigap."
+    },
+    {
+      "type": "paragraph",
+      "content": "Find the letter showing why coverage ended and the last day it was available. Tennessee gives certain younger beneficiaries six months after specific events to apply. Use the reason and date together to identify the right deadline."
     },
     {
       "type": "table",
@@ -50,39 +54,63 @@
     },
     {
       "type": "paragraph",
-      "content": "Review [Medicare’s eligibility pathways](https://www.medicare.gov/basics/get-started-with-medicare/other-paths). For free local counseling, contact [Tennessee SHIP](https://www.tn.gov/disability-and-aging/disability-aging-programs/tn-ship.html) at **1-877-801-0044**. The optional coverage-comparison form below does not apply for Social Security benefits or determine Medicare eligibility."
+      "content": "For free counseling, call [Tennessee SHIP](https://www.shiphelp.org/ships/tennessee/) at **1-877-801-0044**. The comparison form below cannot enroll you in Medicare or establish eligibility."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Tennessee protects several under-65 enrollment events",
+      "text": "Four events to review with Tennessee SHIP",
       "id": "tennessee-medigap-rights"
     },
     {
       "type": "paragraph",
-      "content": "Tennessee Code §56-7-1503 requires insurers selling supplements to people 65 and older to offer coverage to eligible under-65 Medicare beneficiaries with disability or ESRD. The protected six-month periods include Part B enrollment and receipt of a retroactive eligibility notice."
+      "content": "Under Tennessee Code 56-7-1503(g), companies selling supplements to older residents must also offer coverage to Tennessee residents under 65 enrolled in Medicare through disability or end-stage renal disease (ESRD)."
     },
     {
-      "type": "paragraph",
-      "content": "The statute also covers specified losses of alternative insurance and involuntary Medicaid or CHIP disenrollment. Its insurance-loss conditions distinguish qualifying employment or insurer actions from matters such as failure to pay premiums. Have SHIP review the notice; do not assume every voluntary cancellation creates a new right."
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "*Starting Part B.** You can apply within six months after enrolling. The January 2011 date in older explanations was a transition for earlier beneficiaries."
+      ]
     },
     {
-      "type": "paragraph",
-      "content": "Tennessee permits different under-65 rate schedules subject to statutory standards. A protected offer does not mean an age-65 premium. The state’s historical 2010 announcement explains the ongoing enrollment events, but its one-time transition deadline in 2011 has expired."
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "*A retroactive award.** If Social Security backdates Part B, check the date on the notice of retroactive enrollment. The state provides six months after that notice date. Keep the document even if the medical coverage date is much earlier."
+      ]
     },
     {
-      "type": "paragraph",
-      "content": "State and issuer sources: [Tennessee Code §56-7-1503, 2025 reproduction](https://law.justia.com/codes/tennessee/title-56/chapter-7/part-15/section-56-7-1503/); [Tennessee insurance department explanation, December 2010](https://www.tn.gov/news/2010/12/14/insurance-division-reminds-consumers-of-medigap-law-change.html); [Tennessee insurance department supplement rate resources](https://www.tn.gov/content/tn/commerce/insurance/consumer-resources/health-insurance-information/medicare-supp-rates.html); [NAIC state Medigap rules, May 11, 2026](https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf)."
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "*Losing other insurance.** The law includes loss of access because of employment status or specified insurer or employer actions. It can involve employer coverage, individual insurance or Medicare Advantage. A voluntary decision to leave or a lapse for unpaid premiums does not by itself establish this protection."
+      ]
     },
     {
-      "type": "paragraph",
-      "content": "Illustrative situation: a 62-year-old receives a notice ending employer coverage. Keep the notice and ask Tennessee SHIP whether the reason for termination creates a protected supplement period. Compare replacements promptly and coordinate drug coverage rather than assuming all deadlines wait until fall."
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "*Involuntary loss of public coverage.** Disenrollment from Medicaid, including TennCare, or the Children’s Health Insurance Program can qualify if involuntary. Ask a counselor to check what actually ended. A letter about a change in a benefit alone may be insufficient."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare coverage and carriers using the same facts",
+      "text": "Compare what two companies would pay after your loss",
       "id": "plan-comparisons"
+    },
+    {
+      "type": "paragraph",
+      "content": "Ask for the rate the company applies to a beneficiary under 65 at your Tennessee address. State law permits distinct disability or ESRD rates subject to actuarial standards. Obtain the same letter from a second carrier and compare the annual premiums after any temporary discounts expire."
+    },
+    {
+      "type": "paragraph",
+      "content": "Use the [Tennessee supplement guide](/medicare-supplement-plans/tennessee/) to see whether a narrower benefit makes sense. For instance, Plan A leaves the hospital deductible to you while Plan B covers it. If B costs $28 more per month, that is $336 extra per year in this illustration. Include the cost of a possible admission in your comparison."
+    },
+    {
+      "type": "paragraph",
+      "content": "Tennessee limits a preexisting-condition restriction to the first six months after coverage becomes effective. Ask whether another protection or credit for past coverage eliminates the wait. The six months you have to apply and any wait for benefits run from different events."
     },
     {
       "type": "table",
@@ -93,101 +121,88 @@
       ],
       "rows": [
         [
-          "Original Medicare + Medigap (if available and eligible) + Part D",
-          "Medigap access, premium and uncovered cost sharing; separate prescription coverage",
-          "Will you issue this exact letter under my eligibility category and start date?"
+          "Medigap after job coverage",
+          "End date and termination reason",
+          "What evidence of loss do you need?"
         ],
         [
-          "Medicare Advantage, often with Part D",
-          "County service area, specialist/hospital network, prior authorization, medical annual limit and drug coverage",
-          "Are my treating clinicians and facilities in this specific plan’s network?"
+          "New Advantage plan",
+          "Drug and provider networks",
+          "Which out-of-state visits are covered?"
         ],
         [
-          "Original Medicare with other coverage",
-          "Employer, retiree, Medicaid or other benefits and coordination",
-          "Which payer is primary, and what changes if I enroll or leave?"
+          "Original Medicare after TennCare",
+          "Remaining assistance",
+          "What will I owe per treatment?"
         ]
       ]
     },
     {
-      "type": "paragraph",
-      "content": "For a fair Medigap carrier comparison, request written quotes using the same plan letter, age, ZIP code, eligibility reason, tobacco status and effective date. Ask about discounts, rate changes and whether a pre-existing-condition waiting period applies to your circumstances. Compare the actual insurer and policy, not just a familiar brand."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use our [Tennessee Medigap guide](/medicare-supplement-plans/tennessee/) and [Tennessee Medicare hub](/medicare-by-state/tennessee/) for the broader choice. A carrier’s presence in Tennessee does not prove it offers your desired policy under your enrollment circumstances. This guide does not rank insurers or supply personalized quotes."
-    },
-    {
-      "type": "paragraph",
-      "content": "Compare Part D plans with the same prescriptions, doses, quantities and pharmacies. Check restrictions and annual costs after any assistance. For Advantage, include expected medical copays and the medical out-of-pocket limit. Record the coverage year and quote date. Medigap cannot pay an Advantage plan’s cost sharing."
-    },
-    {
-      "type": "paragraph",
-      "content": "Request same-letter quotes from insurers that sell the policy in Tennessee and identify the enrollment event supporting the application. Record the under-65 rate, discounts, renewal assumptions and any waiting period. State rate-change information helps explain pricing history but is not a personal quote or proof of acceptance. Compare the full cost of the supplement plus Part D with any county Advantage alternative using the same care and medication needs."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Local treatment and referral checks",
+      "text": "If a Chattanooga plan leaves your area",
       "id": "local-care"
     },
     {
       "type": "paragraph",
-      "content": "For a resident using Memphis-area care across state lines, a Nashville specialist or a regional provider near the Virginia border, verify each office and facility. Under Advantage, use the exact plan ID and service area. For Original Medicare with a supplement, check participation and policy terms. Include ongoing infusions, dialysis, equipment and rehabilitation in the comparison."
+      "content": "Keep the plan’s service-area notice. Ask SHIP to check both federal guaranteed issue rights and Tennessee’s coverage-loss provision. The dates for picking another Medicare plan may differ from the supplement deadline."
+    },
+    {
+      "type": "paragraph",
+      "content": "For care in north Georgia, check routine appointments with the practice and the new Advantage plan. If returning to Original Medicare, verify Medicare participation and assignment. Arrange prescription coverage before your current plan’s drug benefit stops."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "ESRD, treatment access and existing insurance",
+      "text": "When a dialysis patient loses workplace benefits",
       "id": "esrd"
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s [ESRD guide](https://www.medicare.gov/basics/end-stage-renal-disease) explains that dialysis coverage commonly starts in the fourth month, with exceptions such as qualifying home-dialysis training. Transplant timing follows different rules. Ask Social Security to confirm your exact entitlement date."
+      "content": "Ask the benefits administrator who pays for treatments scheduled on either side of the last day of coverage. Medicare’s ESRD coordination rules may put the group plan first while it remains in force. Give the dialysis unit both insurance records and check the next statement."
     },
     {
       "type": "paragraph",
-      "content": "An employer plan may remain primary during an ESRD coordination period. For disability-based Medicare, employer size and the type of coverage can also affect payment order. Use [Medicare’s who-pays-first guidance](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first) and your benefits administrator before dropping coverage. Review dialysis facilities, transplant centers, specialists and medication administration separately from the monthly premium."
+      "content": "For someone just qualifying through kidney failure, coverage usually starts in the fourth month of regular dialysis. Approved home training can move the start earlier. Ask Social Security for the transplant timetable if an admission or surgery is scheduled."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prepare before changing your coverage",
+      "text": "Keep a record of the event",
       "id": "apply"
     },
     {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Confirm your Medicare eligibility reason and Part A/B effective dates. Save Social Security notices.",
-        "Ask Tennessee SHIP and the insurer whether a protected Medigap application right applies, which letter is offered, and whether there is a deadline or waiting period. Keep retroactive award notices and proof of prior coverage.",
-        "Compare your doctors, treatment facilities and prescriptions under each coverage route. Get written plan documents and an effective date.",
-        "Keep current coverage until replacement approval and coordination are confirmed. Review again when you reach 65."
-      ],
-      "ordered": true
+        "Ask the former plan for a dated explanation of why you lost access. Save the final coverage statement and the original notice.",
+        "Call Tennessee SHIP with your Medicare number available, but share personal information only through a verified channel. Ask which event establishes your application period.",
+        "Submit promptly and request confirmation of the start date and any restrictions. Keep remaining coverage until the new arrangement is clear."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prescription costs and financial help",
+      "text": "If TennCare helped with prescriptions",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "Medigap does not provide modern Part D prescription coverage. With Original Medicare, compare a separate drug plan; most Medicare Advantage plans include drug coverage. Ask Tennessee SHIP about Medicaid, [MSPs](/faqs/medicare-savings-programs/) and [Extra Help applications](https://www.ssa.gov/medicare/part-d-extra-help) if premiums or prescriptions are difficult to afford."
+      "content": "Verify whether you still receive Extra Help and ask the pharmacy for an estimate at the new assistance level. Compare [Tennessee Part D plans](/medicare-part-d/tennessee/) for your regular refills. A Medigap purchase will not automatically replace drug benefits."
     },
     {
       "type": "paragraph",
-      "content": "For state application routes, see [help paying Medicare costs in Tennessee](/medicare-by-state/tennessee/help-paying-medicare-costs/). Assistance eligibility is separate from Medigap acceptance."
+      "content": "Check [help with Medicare costs in Tennessee](/medicare-by-state/tennessee/help-paying-medicare-costs/) for application contacts. Ask whether a [Medicare Savings Program](/faqs/medicare-savings-programs/) could still help pay the Part B premium."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What changes at age 65?",
+      "text": "A new opportunity even without a loss at 65",
       "id": "turning-65"
     },
     {
       "type": "paragraph",
-      "content": "If you have Part B, reaching 65 starts a new federal Medigap open enrollment opportunity. [Medicare’s Medigap buying guidance](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy) describes this six-month period. Recheck available letters and prices rather than assuming an under-65 policy remains your best fit. Changing Medigap and changing Medicare Advantage or Part D involve separate rules."
+      "content": "If you have Part B at 65, six months of federal Medigap open enrollment begin that month. You do not have to lose another policy to use it. Compare the price for a new 65-year-old with your renewal amount."
     },
     {
       "type": "heading",
@@ -218,11 +233,7 @@
     },
     {
       "type": "paragraph",
-      "content": "For prescription comparisons, see our [Tennessee Part D guide](/medicare-part-d/tennessee/). Use the coverage year and plan IDs shown there, then verify current details and apply your own assistance status."
-    },
-    {
-      "type": "paragraph",
-      "content": "Already have coverage and considering a replacement? Read [Changing Medicare Coverage in Tennessee](/medicare-by-state/tennessee/changing-medicare-coverage/) for state Medigap protections, federal election windows and steps to coordinate the transition."
+      "content": "Explore the [Tennessee Medicare hub](/medicare-by-state/tennessee/) or review [how to change coverage](/medicare-by-state/tennessee/changing-medicare-coverage/) before ending a policy."
     },
     {
       "type": "heading",
@@ -231,39 +242,33 @@
       "id": "sources"
     },
     {
-      "type": "paragraph",
-      "content": "Sources checked December 9, 2026. Older agency guides are identified by edition; their historical premiums are not presented as current quotes. Verify the coverage year, current premium, application protection and personal eligibility before enrolling."
-    },
-    {
       "type": "list",
       "items": [
         "[Medicare disability and ALS timing](https://www.medicare.gov/basics/get-started-with-medicare/before-65)",
         "[Tennessee Code §56-7-1503, 2025 reproduction](https://law.justia.com/codes/tennessee/title-56/chapter-7/part-15/section-56-7-1503/)",
-        "[Tennessee insurance department explanation, December 2010](https://www.tn.gov/news/2010/12/14/insurance-division-reminds-consumers-of-medigap-law-change.html)",
-        "[Tennessee insurance department supplement rate resources](https://www.tn.gov/content/tn/commerce/insurance/consumer-resources/health-insurance-information/medicare-supp-rates.html)",
         "[NAIC state Medigap rules, May 11, 2026](https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf)",
         "[Federal eligibility](https://www.medicare.gov/basics/get-started-with-medicare/other-paths)",
         "[ESRD timing](https://www.medicare.gov/basics/end-stage-renal-disease)",
         "[Coordination of benefits](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first)",
         "[Medigap at 65](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)",
         "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
-        "[Tennessee SHIP](https://www.tn.gov/disability-and-aging/disability-aging-programs/tn-ship.html)"
-      ],
-      "ordered": false
+        "[Original Medicare and Medicare Advantage compared](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)",
+        "[Tennessee SHIP](https://www.shiphelp.org/ships/tennessee/)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Does voluntarily canceling coverage always create a Tennessee under-65 Medigap window?",
-      "a": "No. Tennessee’s law specifies qualifying events and conditions. Bring the coverage-loss notice to SHIP and confirm the applicable protection before canceling coverage or relying on a new six-month period."
+      "q": "Can I cancel Advantage just to create a Tennessee purchase right?",
+      "a": "Do not rely on a voluntary cancellation. Have SHIP review the reason for leaving and any federal trial right before acting."
     },
     {
-      "q": "Is Medigap Plan A the same as Medicare Part A?",
-      "a": "No. Part A is Medicare hospital insurance. Medigap Plan A is a private supplemental policy with standardized benefits."
+      "q": "Which date matters on a retroactive Social Security decision?",
+      "a": "Tennessee identifies the date of the notice of retroactive Part B enrollment. Keep the notice and ask the insurer to confirm the deadline."
     },
     {
-      "q": "Will I have another Medigap opportunity at 65?",
-      "a": "Yes. Having Part B when you turn 65 gives you a new age-65 Medigap open enrollment opportunity. Review your policy options and prices during that window."
+      "q": "Does involuntary TennCare loss mean I am automatically enrolled in Medigap?",
+      "a": "No. A qualifying loss can open an application period. You must choose a policy and apply."
     }
   ],
   "sources": [
@@ -274,14 +279,6 @@
     [
       "Tennessee Code §56-7-1503, 2025 reproduction",
       "https://law.justia.com/codes/tennessee/title-56/chapter-7/part-15/section-56-7-1503/"
-    ],
-    [
-      "Tennessee insurance department explanation, December 2010",
-      "https://www.tn.gov/news/2010/12/14/insurance-division-reminds-consumers-of-medigap-law-change.html"
-    ],
-    [
-      "Tennessee insurance department supplement rate resources",
-      "https://www.tn.gov/content/tn/commerce/insurance/consumer-resources/health-insurance-information/medicare-supp-rates.html"
     ],
     [
       "NAIC state Medigap rules, May 11, 2026",
@@ -308,8 +305,13 @@
       "https://www.ssa.gov/medicare/part-d-extra-help"
     ],
     [
+      "Original Medicare and Medicare Advantage compared",
+      "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
+    ],
+    [
       "Tennessee SHIP",
-      "https://www.tn.gov/disability-and-aging/disability-aging-programs/tn-ship.html"
+      "https://www.shiphelp.org/ships/tennessee/"
     ]
-  ]
+  ],
+  "modified": "2026-12-21"
 }

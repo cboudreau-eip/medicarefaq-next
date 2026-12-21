@@ -4,28 +4,32 @@
   "name": "Texas",
   "title": "Medicare Under 65 in Texas: Eligibility and Coverage",
   "seoTitle": "Medicare Under 65 in Texas: Eligibility and Coverage",
-  "description": "Understand Medicare before 65 in Texas, compare coverage options and review different Medigap protections for disability, ESRD and ALS.",
-  "checked": "December 4, 2026",
+  "description": "Check Texas Medigap rights for disability, ALS and kidney failure, including the special application period ending March 31, 2027, and compare premiums.",
+  "checked": "December 21, 2026",
   "date": "2026-12-04",
   "ship": "Texas HICAP",
   "phone": "1-800-252-9240",
-  "shipUrl": "https://hhs.texas.gov/Services/Health/Medicare",
+  "shipUrl": "https://www.hhs.texas.gov/services/health/medicare",
   "path": "/medicare-by-state/texas/medicare-under-65/",
   "keyTakeaways": [
-    "Medicare eligibility before 65 follows federal rules; Texas adds Medigap protections.",
-    "Disability other than ESRD or ALS has a different Texas Medigap pathway.",
-    "Check your Part B start date before assuming a protected enrollment window is open."
+    "Most Texans qualifying through disability have a protected opportunity to buy at least Medigap Plan A.",
+    "People enrolled in Medicare because of ALS or end-stage renal disease have broader choices and special pricing rules.",
+    "Some earlier Part B enrollees with ALS or ESRD have another chance to apply through March 31, 2027."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Medicare before 65 works in Texas",
+      "text": "Which Texas enrollment window fits your Medicare record?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Start with why you qualify for Medicare and the effective dates on your Medicare card. A disability diagnosis alone does not create Medicare enrollment. Federal eligibility and Texas Medigap purchase rights are separate decisions. You may need both a Medicare enrollment review and an insurance comparison."
+      "content": "Two Texans starting Medicare at 56 may have very different supplement choices. Find the reason for Medicare eligibility on your award and the month Part B started. If your award involves amyotrophic lateral sclerosis (ALS) or end-stage renal disease (ESRD), check the additional Texas enrollment period below even if Part B started years ago."
+    },
+    {
+      "type": "paragraph",
+      "content": "If you have a diagnosis but originally qualified through a different disability, ask a Texas counselor to review how Medicare records your entitlement. The basis of enrollment matters when you request a quote."
     },
     {
       "type": "table",
@@ -50,13 +54,43 @@
     },
     {
       "type": "paragraph",
-      "content": "See [Medicare’s eligibility pathways](https://www.medicare.gov/basics/get-started-with-medicare/other-paths). For Texas coverage counseling, call [HICAP](https://hhs.texas.gov/Services/Health/Medicare) at **1-800-252-9240**. The optional comparison form below does not apply for disability benefits or determine Medicare eligibility."
+      "content": "For free counseling, call [Texas HICAP](https://www.hhs.texas.gov/services/health/medicare) at **1-800-252-9240**. The comparison form below cannot enroll you in Medicare or establish eligibility."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Texas Medigap rights differ by eligibility reason",
+      "text": "A Texas application window through March 31, 2027",
       "id": "texas-medigap-rights"
+    },
+    {
+      "type": "paragraph",
+      "content": "Texas adopted a separate guaranteed issue period from **December 1, 2026, through March 31, 2027**. It covers people meeting the under-65 ALS or ESRD requirements in Insurance Code 1652.059 who enrolled in Part B before **November 29, 2026**, when the amended rule took effect. Have the carrier check your date under Texas rule 3.3312(b)(8). During this one-time opportunity, carriers cannot use a separate policy form or rate just because you apply under this provision. You can select any offered plan type for which you qualify. Plans C and F remain closed to people first eligible for Medicare in 2020 or later."
+    },
+    {
+      "type": "paragraph",
+      "content": "For eligible people who also enrolled in a supplement before the rule took effect, the insurer must provide notice of the opportunity to change plans by January 1, 2027. If you think you qualify, ask now. Waiting for a letter could leave less time to compare."
+    },
+    {
+      "type": "paragraph",
+      "content": "For new Part B enrollees, the usual six months start with the first Part B month. Texas requires at least Plan A for other qualifying disabilities. For ESRD or ALS, companies must offer the same eligible choices available to older buyers. In that protected initial period they cannot impose medical underwriting, a waiting period or an exclusion for a preexisting condition on qualifying ESRD or ALS applicants."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "How to check a Texas premium",
+      "id": "plan-comparisons"
+    },
+    {
+      "type": "paragraph",
+      "content": "Ask two companies for their age-65 and under-65 prices for the same letter and address. For someone qualifying through ALS or ESRD, the age-65 price applies to Plans A, B and D. For other eligible letters, the maximum is twice that company’s age-65 price for that plan. These limits continue while you remain under 65. The underlying rates can change."
+    },
+    {
+      "type": "paragraph",
+      "content": "For example, if an insurer charges $175 for G at 65, the corresponding ceiling is $350 a month. Check the actual offer. Someone with a different disability may face a separate Plan A rate and should ask whether a waiting period applies."
+    },
+    {
+      "type": "paragraph",
+      "content": "Use the [Texas supplement guide](/medicare-supplement-plans/texas/) to check benefits. Plan A helps with Part B coinsurance but leaves the hospital deductible unpaid. Plan D covers that deductible. Neither replaces Medicare Part A hospital insurance."
     },
     {
       "type": "table",
@@ -84,101 +118,71 @@
       ]
     },
     {
-      "type": "paragraph",
-      "content": "The [Texas Department of Insurance guide](https://www.tdi.texas.gov/pubs/consumer/medsup.html) explains the Plan A right for other disabilities and the additional rights for ESRD/ALS. Medigap **Plan A** is a supplemental policy; it is not Medicare **Part A** hospital insurance."
+      "type": "heading",
+      "id": "local-care",
+      "level": 2,
+      "text": "A specialist visit from McAllen to Houston"
     },
     {
       "type": "paragraph",
-      "content": "Texas [Insurance Code §§1652.059 and 1652.060](https://tcss.legis.texas.gov/resources/IN/htm/IN.1652.htm) requires broader offerings for people under 65 with ESRD or ALS. For this group, Plans A, B and D use the age-65 premium rate; other plans may cost up to twice that rate. The protected six-month period begins with the first month of Part B enrollment and bars health underwriting and pre-existing-condition exclusions during that period. These rules do not create an unlimited year-round enrollment right."
+      "content": "If you travel to Houston for an ALS clinic, ask whether the clinic accepts Medicare assignment and which supplier provides breathing equipment at home. An Advantage plan sold in Hidalgo County may have separate rules for the specialist, equipment supplier and follow-up visits. Ask for the authorization requirements for each."
+    },
+    {
+      "type": "paragraph",
+      "content": "If you want to leave Advantage, establish when Medicare allows that change. The Texas supplement application window alone cannot move you to Original Medicare. Medigap cannot pay Advantage copays."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare coverage and carriers using the same facts",
-      "id": "plan-comparisons"
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Coverage route",
-        "What to compare",
-        "Question for the carrier"
-      ],
-      "rows": [
-        [
-          "Original Medicare + Medigap + Part D",
-          "Medigap access, premium and uncovered cost sharing; separate prescription coverage",
-          "Will you issue this exact letter under my eligibility category and start date?"
-        ],
-        [
-          "Medicare Advantage, often with Part D",
-          "County service area, specialist/hospital network, prior authorization, medical annual limit and drug coverage",
-          "Are my treating clinicians and facilities in this specific plan’s network?"
-        ],
-        [
-          "Original Medicare with other coverage",
-          "Employer, retiree, Medicaid or other benefits and coordination",
-          "Which payer is primary, and what changes if I enroll or leave?"
-        ]
-      ]
-    },
-    {
-      "type": "paragraph",
-      "content": "For a fair Medigap carrier comparison, request written quotes using the same plan letter, age, ZIP code, eligibility reason, tobacco status and effective date. Ask about discounts, rate changes and whether a pre-existing-condition waiting period applies to your circumstances. Compare the actual insurer and policy, not just a familiar brand."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use our [Texas Medigap guide](/medicare-supplement-plans/texas/) and [Texas Medicare hub](/medicare-by-state/texas/) for the broader choice. A carrier’s presence in Texas does not prove it offers your desired policy under your enrollment circumstances. This guide does not rank insurers or supply personalized quotes."
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "ESRD, treatment access and existing insurance",
+      "text": "When Medicare begins during dialysis",
       "id": "esrd"
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s [ESRD guide](https://www.medicare.gov/basics/end-stage-renal-disease) explains that dialysis coverage commonly starts in the fourth month, with exceptions such as qualifying home-dialysis training. Transplant timing follows different rules. Ask Social Security to confirm your exact entitlement date."
+      "content": "For kidney failure, regular dialysis generally leads to Medicare starting in month four. Qualifying home training can move the start to month one. For a transplant, Social Security needs the admission and procedure dates."
     },
     {
       "type": "paragraph",
-      "content": "An employer plan may remain primary during an ESRD coordination period. For disability-based Medicare, employer size and the type of coverage can also affect payment order. Use [Medicare’s who-pays-first guidance](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first) and your benefits administrator before dropping coverage. Review dialysis facilities, transplant centers, specialists and medication administration separately from the monthly premium."
+      "content": "A group health plan may pay first during the 30-month ESRD coordination period. Ask the billing office to confirm when that period ends. Count your supplement deadline from Part B or the special state rule rather than the day Medicare takes over as primary payer."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prepare before your enrollment window closes",
+      "text": "Questions for Texas HICAP",
       "id": "apply"
     },
     {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Confirm your Medicare eligibility reason and Part A/B effective dates. Save Social Security notices.",
-        "Ask the insurer or HICAP which Texas Medigap right applies and the last day of the window. If Part B was awarded retroactively, request specific guidance about timing.",
-        "Compare your doctors, treatment facilities and prescriptions under each coverage route. Get written plan documents and an effective date.",
-        "Keep current coverage until replacement approval and coordination are confirmed. Review again when you reach 65."
-      ],
-      "ordered": true
+        "Which eligibility reason and Part B date should I document for the insurer?",
+        "If a company offers only Plan A, does my award support a request for additional letters? Ask for the decision in writing.",
+        "What date will the policy begin? Coordinate existing insurance and prescription benefits before ending any coverage."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prescription costs and financial help",
+      "text": "Medigap Plan D and pharmacy coverage",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "Medigap does not provide modern Part D prescription coverage. With Original Medicare, compare a separate drug plan; most Medicare Advantage plans include drug coverage. Ask HICAP about Medicaid, [MSPs](/faqs/medicare-savings-programs/) and [Extra Help applications](https://www.ssa.gov/medicare/part-d-extra-help) if premiums or prescriptions are difficult to afford."
+      "content": "A supplement labeled D pays certain gaps in medical coverage. To price prescriptions with Original Medicare, use the [Texas Part D guide](/medicare-part-d/texas/) and check the pharmacy you actually visit. If considering Advantage, check whether its drug benefit covers your prescriptions."
+    },
+    {
+      "type": "paragraph",
+      "content": "Review [Texas assistance contacts](/medicare-by-state/texas/help-paying-medicare-costs/) to check [Medicare Savings Programs](/faqs/medicare-savings-programs/) for Part B costs and Extra Help for pharmacy expenses."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What changes at age 65?",
+      "text": "Check the first invoice at 65",
       "id": "turning-65"
     },
     {
       "type": "paragraph",
-      "content": "If you have Part B, reaching 65 starts a new federal Medigap open enrollment opportunity. [Medicare’s Medigap buying guidance](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy) describes this six-month period. Recheck available letters and prices rather than assuming an under-65 policy remains your best fit. Changing Medigap and changing Medicare Advantage or Part D involve separate rules."
+      "content": "Texas requires the insurer to apply the rate for a new age-65 applicant to someone enrolled under the state’s under-65 rule when they reach 65. With Part B in place, you also have six months to shop for eligible supplements across companies. Compare the adjusted price with new offers."
     },
     {
       "type": "heading",
@@ -209,21 +213,13 @@
     },
     {
       "type": "paragraph",
-      "content": "For a separate comparison of prescription coverage, see our [Texas Part D guide](/medicare-part-d/texas/), including 2027 plan IDs, premiums and pharmacy checks. Apply any assistance eligibility to your own comparison."
-    },
-    {
-      "type": "paragraph",
-      "content": "Already have coverage and considering a replacement? Read [Changing Medicare Coverage in Texas](/medicare-by-state/texas/changing-medicare-coverage/) for state Medigap protections, federal election windows and steps to coordinate the transition."
+      "content": "Explore the [Texas Medicare hub](/medicare-by-state/texas/) or review [how to change coverage](/medicare-by-state/texas/changing-medicare-coverage/) before ending a policy."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review notes",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 4, 2026. Eligibility and plan details can change. Confirm the coverage year and your own circumstances before applying or enrolling."
     },
     {
       "type": "list",
@@ -234,24 +230,27 @@
         "[ESRD timing](https://www.medicare.gov/basics/end-stage-renal-disease)",
         "[Coordination of benefits](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first)",
         "[Medigap at 65](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)",
-        "[Texas HICAP](https://hhs.texas.gov/Services/Health/Medicare)",
-        "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)"
-      ],
-      "ordered": false
+        "[Texas HICAP](https://www.hhs.texas.gov/services/health/medicare)",
+        "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
+        "[Texas adopted rules, sections 3.3312 and 3.3324](https://www.tdi.texas.gov/rules/2026/documents/202610219.pdf)",
+        "[Medigap benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)",
+        "[Original Medicare and Medicare Advantage compared](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)",
+        "[Texas Register, adopted rules and effective date](https://www.sos.texas.gov/sites/default/files/register/issue-482795b1-2026-11-20/html/November202026/Adopted%20Rules/28.INSURANCE.html)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Does every Texan under 65 have a guaranteed right to Plan G?",
-      "a": "No. The Texas protected option for disability other than ESRD or ALS is Plan A. ESRD and ALS have broader state protections. Verify your category, enrollment window and the offered policy."
+      "q": "Does the March 2027 deadline apply to every Texan with a disability?",
+      "a": "No. The temporary provision has specific ALS or ESRD eligibility and prior Part B enrollment requirements."
     },
     {
-      "q": "Is Medigap Plan A the same as Medicare Part A?",
-      "a": "No. Part A is Medicare hospital insurance. Medigap Plan A is a private supplemental policy with standardized benefits."
+      "q": "Do I have to pay double for Plan G if I qualify through ALS?",
+      "a": "Twice the matching age-65 price is a ceiling. Ask the company for its actual premium."
     },
     {
-      "q": "Will I have another Medigap opportunity at 65?",
-      "a": "Yes. Having Part B when you turn 65 gives you a new age-65 Medigap open enrollment opportunity. Review your policy options and prices during that window."
+      "q": "Can I buy Medigap Plan A instead of Medicare Part A?",
+      "a": "No. A supplement helps pay eligible costs left over after Original Medicare processes the claim."
     }
   ],
   "sources": [
@@ -281,11 +280,28 @@
     ],
     [
       "Texas HICAP",
-      "https://hhs.texas.gov/Services/Health/Medicare"
+      "https://www.hhs.texas.gov/services/health/medicare"
     ],
     [
       "Extra Help",
       "https://www.ssa.gov/medicare/part-d-extra-help"
+    ],
+    [
+      "Texas adopted rules, sections 3.3312 and 3.3324",
+      "https://www.tdi.texas.gov/rules/2026/documents/202610219.pdf"
+    ],
+    [
+      "Medigap benefits",
+      "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+    ],
+    [
+      "Original Medicare and Medicare Advantage compared",
+      "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
+    ],
+    [
+      "Texas Register, adopted rules and effective date",
+      "https://www.sos.texas.gov/sites/default/files/register/issue-482795b1-2026-11-20/html/November202026/Adopted%20Rules/28.INSURANCE.html"
     ]
-  ]
+  ],
+  "modified": "2026-12-21"
 }

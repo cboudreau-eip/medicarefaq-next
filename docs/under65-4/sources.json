@@ -1,0 +1,132 @@
+[
+  {
+    "u": "https://www.missouriship.org/",
+    "status": 200,
+    "url": "https://www.missouriship.org/"
+  },
+  {
+    "u": "https://insurance.mo.gov/medigap-insurance/medigap-rate-shopper-tool",
+    "status": 200,
+    "url": "https://insurance.mo.gov/medigap-insurance/medigap-rate-shopper-tool"
+  },
+  {
+    "u": "https://insurance.mo.gov/sites/insurance/files/2026-04/2025-medigap-shopping-guide_AOD.pdf",
+    "status": 200,
+    "url": "https://insurance.mo.gov/sites/insurance/files/2026-04/2025-medigap-shopping-guide_AOD.pdf"
+  },
+  {
+    "u": "https://s1.sos.mo.gov/cmsimages/adrules/csr/current/20csr/20c400-3a.pdf",
+    "status": 200,
+    "url": "https://s1.sos.mo.gov/cmsimages/adrules/csr/current/20csr/20c400-3a.pdf"
+  },
+  {
+    "u": "https://law.justia.com/codes/tennessee/title-56/chapter-7/part-15/section-56-7-1503/",
+    "status": 403,
+    "url": "https://law.justia.com/codes/tennessee/title-56/chapter-7/part-15/section-56-7-1503/"
+  },
+  {
+    "u": "https://www.shiphelp.org/ships/tennessee/",
+    "status": 200,
+    "url": "https://www.shiphelp.org/ships/tennessee/"
+  },
+  {
+    "u": "https://www.in.gov/ship/files/SEA215_release1.pdf",
+    "status": 200,
+    "url": "https://www.in.gov/ship/files/SEA215_release1.pdf"
+  },
+  {
+    "u": "https://www.in.gov/ship/files/AskSHIP-11-24.pdf",
+    "status": 200,
+    "url": "https://www.in.gov/ship/files/AskSHIP-11-24.pdf"
+  },
+  {
+    "u": "https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf",
+    "status": 200,
+    "url": "https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf"
+  },
+  {
+    "u": "https://www.in.gov/ship/medicare-supplement-plans/",
+    "status": 200,
+    "url": "https://www.in.gov/ship/medicare-supplement-plans/"
+  },
+  {
+    "u": "https://www.in.gov/ship/",
+    "status": 200,
+    "url": "https://www.in.gov/ship/"
+  },
+  {
+    "u": "https://www.mid.ms.gov/wp-content/uploads/2024/07/2023MedicareSupplementGuide.pdf",
+    "status": 200,
+    "url": "https://www.mid.ms.gov/wp-content/uploads/2024/07/2023MedicareSupplementGuide.pdf"
+  },
+  {
+    "u": "https://www.medicare.gov/basics/get-started-with-medicare/before-65",
+    "status": 200,
+    "url": "https://www.medicare.gov/basics/get-started-with-medicare/before-65"
+  },
+  {
+    "u": "https://www.mdhs.ms.gov/aging/finding-services-for-older-adults/",
+    "status": 200,
+    "url": "https://www.mdhs.ms.gov/aging/finding-services-for-older-adults/"
+  },
+  {
+    "u": "https://www.sos.texas.gov/sites/default/files/register/issue-482795b1-2026-11-20/html/November202026/Adopted%20Rules/28.INSURANCE.html",
+    "status": 200,
+    "url": "https://www.sos.texas.gov/sites/default/files/register/issue-482795b1-2026-11-20/html/November202026/Adopted%20Rules/28.INSURANCE.html"
+  },
+  {
+    "u": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage",
+    "status": 200,
+    "url": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
+  },
+  {
+    "u": "https://www.tdi.texas.gov/rules/2026/documents/202610219.pdf",
+    "status": 200,
+    "url": "https://www.tdi.texas.gov/rules/2026/documents/202610219.pdf"
+  },
+  {
+    "u": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits",
+    "status": 200,
+    "url": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+  },
+  {
+    "u": "https://www.ssa.gov/medicare/part-d-extra-help",
+    "status": 200,
+    "url": "https://www.ssa.gov/medicare/part-d-extra-help"
+  },
+  {
+    "u": "https://www.hhs.texas.gov/services/health/medicare",
+    "status": 200,
+    "url": "https://www.hhs.texas.gov/services/health/medicare"
+  },
+  {
+    "u": "https://www.medicare.gov/health-drug-plans/coordination/who-pays-first",
+    "status": 200,
+    "url": "https://www.medicare.gov/health-drug-plans/coordination/who-pays-first"
+  },
+  {
+    "u": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy",
+    "status": 200,
+    "url": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy"
+  },
+  {
+    "u": "https://www.medicare.gov/basics/get-started-with-medicare/other-paths",
+    "status": 200,
+    "url": "https://www.medicare.gov/basics/get-started-with-medicare/other-paths"
+  },
+  {
+    "u": "https://www.medicare.gov/basics/end-stage-renal-disease",
+    "status": 200,
+    "url": "https://www.medicare.gov/basics/end-stage-renal-disease"
+  },
+  {
+    "u": "https://tcss.legis.texas.gov/resources/IN/htm/IN.1652.htm",
+    "status": 200,
+    "url": "https://tcss.legis.texas.gov/resources/IN/htm/IN.1652.htm"
+  },
+  {
+    "u": "https://www.tdi.texas.gov/pubs/consumer/medsup.html",
+    "status": 200,
+    "url": "https://www.tdi.texas.gov/pubs/consumer/medsup.html"
+  }
+]

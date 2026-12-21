@@ -4,28 +4,32 @@
   "name": "Missouri",
   "title": "Medicare Under 65 in Missouri: Eligibility and Coverage",
   "seoTitle": "Medicare Under 65 in Missouri: Eligibility and Coverage",
-  "description": "Compare Medicare before 65 in Missouri, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
-  "checked": "December 9, 2026",
+  "description": "Use Missouri’s Medigap Rate Shopper before 65, check disability premiums and see when a policy anniversary lets you change insurers for the same letter.",
+  "checked": "December 21, 2026",
   "date": "2026-12-09",
   "ship": "Missouri SHIP",
   "phone": "1-800-390-3330",
   "shipUrl": "https://www.missouriship.org/",
   "path": "/medicare-by-state/missouri/medicare-under-65/",
   "keyTakeaways": [
-    "Federal eligibility rules determine when Medicare starts; state supplement rights are a separate question.",
-    "Missouri extends six-month supplement access regardless of age; disability pricing uses a regulated standard rather than a universal age-65 price.",
-    "Compare doctors, prescriptions and total costs, then review your options again at 65."
+    "Your first Part B month sets the initial Missouri supplement window, including before 65.",
+    "Missouri’s Rate Shopper lists annual premiums and leaves out group products.",
+    "If you already have Medigap, mark the anniversary of the policy itself for a protected same-letter switch."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Medicare before 65 works in Missouri",
+      "text": "Buying your first supplement or replacing one in Missouri?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Missouri residents who receive Medicare before 65 should compare supplements during the protected initial Part B period. The state also regulates disability premiums, but its rate standard is not a blanket promise of the lowest age-65 quote. Review initial enrollment separately from Missouri's later policy-anniversary switching right."
+      "content": "A Missouri resident with a July birthday, Part B starting in February and a supplement effective in April has three dates to track. February matters for the first purchase. April becomes important when comparing renewal offers. July matters again at 65."
+    },
+    {
+      "type": "paragraph",
+      "content": "Before opening a rate comparison, find your Medicare card and, if you have one, the first page of your current Medigap contract. Identify which decision you are making so a low advertised price does not distract you from an enrollment deadline."
     },
     {
       "type": "table",
@@ -50,39 +54,43 @@
     },
     {
       "type": "paragraph",
-      "content": "Review [Medicare’s eligibility pathways](https://www.medicare.gov/basics/get-started-with-medicare/other-paths). For free local counseling, contact [Missouri SHIP](https://www.missouriship.org/) at **1-800-390-3330**. The optional coverage-comparison form below does not apply for Social Security benefits or determine Medicare eligibility."
+      "content": "For free counseling, call [Missouri SHIP](https://www.missouriship.org/) at **1-800-390-3330**. The comparison form below cannot enroll you in Medicare or establish eligibility."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Missouri protects initial Part B supplement enrollment",
+      "text": "Your first six months with Part B",
       "id": "missouri-medigap-rights"
     },
     {
       "type": "paragraph",
-      "content": "Missouri's supplement rule and shopping guide extend the initial six-month Part B enrollment protection regardless of age. Policies currently offered by an issuer must be available to applicants protected by the rule. Confirm the application and effective dates with Missouri SHIP before the window ends."
+      "content": "Missouri’s supplement regulation protects applications submitted before or during the six months starting on the first day of your initial Part B month, regardless of age. With a February start, count February through July. Companies must offer qualifying applicants their currently available eligible policies without health-based rejection or discriminatory pricing."
     },
     {
       "type": "paragraph",
-      "content": "The disability rate rule permits a standard based on the lowest aged premium or a weighted average aged premium for the applicable plan, type and form; permitted rating factors may also apply. This is not a guarantee that a younger applicant receives the advertised price for a new 65-year-old."
+      "content": "If you have six continuous months of creditable coverage at application, an insurer cannot exclude preexisting conditions under this protection. A shorter qualifying period reduces the exclusion. Obtain proof of earlier coverage now if you anticipate a procedure soon after enrollment."
     },
     {
       "type": "paragraph",
-      "content": "A protected offer does not always eliminate a preexisting-condition benefit exclusion. The rule credits prior qualifying coverage and removes the exclusion for a protected applicant with at least six months of continuous creditable coverage. Keep coverage records and ask the issuer for its written determination."
-    },
-    {
-      "type": "paragraph",
-      "content": "State and issuer sources: [Missouri supplement regulation, 20 CSR 400-3.650(12)](https://s1.sos.mo.gov/cmsimages/adrules/csr/current/20csr/20c400-3a.pdf); [Missouri 2025 Medigap shopping guide, hosted in 2026](https://insurance.mo.gov/sites/insurance/files/2026-04/2025-medigap-shopping-guide_AOD.pdf); [Missouri Medigap Rate Shopper](https://insurance.mo.gov/medigap-insurance/medigap-rate-shopper-tool)."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: a 54-year-old compares an under-65 offer with an age-65 rate shown online. Ask for the correct eligibility category and the same policy form before deciding the company has quoted incorrectly. Missouri's rate standard can involve a weighted average rather than that single advertised age."
+      "content": "For disability premiums, the state allows companies to use either a ceiling based on the lowest available older-enrollee premium for that plan, type and form or one based on a weighted average of older customers’ rates. Area and payment-frequency adjustments may also apply. Ask which method the insurer used."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare coverage and carriers using the same facts",
+      "text": "How to use Missouri’s Medigap Rate Shopper",
       "id": "plan-comparisons"
+    },
+    {
+      "type": "paragraph",
+      "content": "The [state comparison tool](https://insurance.mo.gov/medigap-insurance/medigap-rate-shopper-tool) takes age, gender, tobacco use and ZIP code. Enter your real age. If the results do not reflect your disability category, request a direct quote. The department warns that data may be incomplete on the second and last Fridays of each month during updates."
+    },
+    {
+      "type": "paragraph",
+      "content": "Results show **annual rates**. For example, $2,640 annually equals $220 a month before any installment charge. Compare that with twelve payments on a written monthly offer, including any fee or expiring discount. Check the coverage year and policy form before ranking prices."
+    },
+    {
+      "type": "paragraph",
+      "content": "The tool excludes group insurance, including UnitedHealthcare’s AARP product. If considering that route, confirm membership requirements, age eligibility and cost directly. Use the [Missouri supplement overview](/medicare-supplement-plans/missouri/) to compare identical letters and distinguish standard G from high-deductible G."
     },
     {
       "type": "table",
@@ -110,109 +118,71 @@
       ]
     },
     {
-      "type": "table",
-      "headers": [
-        "Coverage route",
-        "What to compare",
-        "Question for the carrier"
-      ],
-      "rows": [
-        [
-          "Original Medicare + Medigap (if available and eligible) + Part D",
-          "Medigap access, premium and uncovered cost sharing; separate prescription coverage",
-          "Will you issue this exact letter under my eligibility category and start date?"
-        ],
-        [
-          "Medicare Advantage, often with Part D",
-          "County service area, specialist/hospital network, prior authorization, medical annual limit and drug coverage",
-          "Are my treating clinicians and facilities in this specific plan’s network?"
-        ],
-        [
-          "Original Medicare with other coverage",
-          "Employer, retiree, Medicaid or other benefits and coordination",
-          "Which payer is primary, and what changes if I enroll or leave?"
-        ]
-      ]
-    },
-    {
-      "type": "paragraph",
-      "content": "For a fair Medigap carrier comparison, request written quotes using the same plan letter, age, ZIP code, eligibility reason, tobacco status and effective date. Ask about discounts, rate changes and whether a pre-existing-condition waiting period applies to your circumstances. Compare the actual insurer and policy, not just a familiar brand."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use our [Missouri Medigap guide](/medicare-supplement-plans/missouri/) and [Missouri Medicare hub](/medicare-by-state/missouri/) for the broader choice. A carrier’s presence in Missouri does not prove it offers your desired policy under your enrollment circumstances. This guide does not rank insurers or supply personalized quotes."
-    },
-    {
-      "type": "paragraph",
-      "content": "Compare Part D plans with the same prescriptions, doses, quantities and pharmacies. Check restrictions and annual costs after any assistance. For Advantage, include expected medical copays and the medical out-of-pocket limit. Record the coverage year and quote date. Medigap cannot pay an Advantage plan’s cost sharing."
-    },
-    {
-      "type": "paragraph",
-      "content": "Missouri's Rate Shopper helps compare insurer premiums, but its scope does not include every group arrangement, including UnitedHealthcare/AARP group coverage. Obtain any relevant group quote separately. Use the same letter and applicant details for each comparison; verify the update date, discounts and acceptance terms directly rather than ranking companies from an incomplete directory."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Local treatment and referral checks",
+      "text": "If your Kansas City specialist is across the state line",
       "id": "local-care"
     },
     {
       "type": "paragraph",
-      "content": "For care around Kansas City or St. Louis, include Kansas or Illinois providers when they are part of your treatment. Rural residents should also list referral hospitals, infusion centers and medical equipment suppliers. Check each site under the specific Advantage plan, or confirm Original Medicare participation and any supplement network conditions."
+      "content": "For a Missouri resident who sees a doctor in Overland Park, check whether the Kansas practice accepts Medicare and assignment. If an offer says Medicare SELECT, read the hospital network requirements before comparing it with a conventional policy of the same letter."
+    },
+    {
+      "type": "paragraph",
+      "content": "For Medicare Advantage, verify which plan serves your Missouri address and covers scheduled care at that Kansas office. Ask about the hospital used for procedures and the plan’s annual medical limit. A Medigap policy cannot pay an Advantage plan’s cost sharing."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "ESRD, treatment access and existing insurance",
+      "text": "Dialysis and coverage that starts midyear",
       "id": "esrd"
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s [ESRD guide](https://www.medicare.gov/basics/end-stage-renal-disease) explains that dialysis coverage commonly starts in the fourth month, with exceptions such as qualifying home-dialysis training. Transplant timing follows different rules. Ask Social Security to confirm your exact entitlement date."
+      "content": "If you qualify through end-stage renal disease, ask the dialysis center to map treatment dates against both Medicare and employer benefits. The group plan can remain the primary payer during a 30-month coordination period. Your Part B enrollment can start the Missouri purchase window before that period ends."
     },
     {
       "type": "paragraph",
-      "content": "An employer plan may remain primary during an ESRD coordination period. For disability-based Medicare, employer size and the type of coverage can also affect payment order. Use [Medicare’s who-pays-first guidance](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first) and your benefits administrator before dropping coverage. Review dialysis facilities, transplant centers, specialists and medication administration separately from the monthly premium."
+      "content": "Medicare generally begins in month four of regular dialysis. Qualifying home training can accelerate coverage. Social Security can check transplant-related timing using your hospital records. Ask the issuer how it classifies your eligibility for pricing before relying on an online rate."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prepare before changing your coverage",
+      "text": "Use the anniversary rule for an existing policy",
       "id": "apply"
     },
     {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Confirm your Medicare eligibility reason and Part A/B effective dates. Save Social Security notices.",
-        "Ask Missouri SHIP and the insurer whether a protected Medigap application right applies, which letter is offered, and whether there is a deadline or waiting period. Keep retroactive award notices and proof of prior coverage.",
-        "Compare your doctors, treatment facilities and prescriptions under each coverage route. Get written plan documents and an effective date.",
-        "Keep current coverage until replacement approval and coordination are confirmed. Review again when you reach 65."
-      ],
-      "ordered": true
+        "Find the effective date in your policy or renewal notice. Missouri protects a qualifying same-letter switch to another insurer within 30 days before or after the policy anniversary.",
+        "For example, take a Plan N renewal to another company selling Plan N. The protected replacement cannot be denied for health reasons or carry a new preexisting-condition wait. A jump from N to G needs separate review.",
+        "Ask both companies to confirm the exchange dates in writing so the old policy ends within the permitted window and you avoid a gap. Keep the renewal notice as proof."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prescription costs and financial help",
+      "text": "Compare prescriptions on a separate worksheet",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "Medigap does not provide modern Part D prescription coverage. With Original Medicare, compare a separate drug plan; most Medicare Advantage plans include drug coverage. Ask Missouri SHIP about Medicaid, [MSPs](/faqs/medicare-savings-programs/) and [Extra Help applications](https://www.ssa.gov/medicare/part-d-extra-help) if premiums or prescriptions are difficult to afford."
+      "content": "Changing between two modern Plan N policies does not switch your drug plan. Review [Missouri Part D coverage](/medicare-part-d/missouri/) with the pharmacy you use and your current doses. If you use Advantage with integrated prescriptions, check when you can change that coverage before making other arrangements."
     },
     {
       "type": "paragraph",
-      "content": "For state application routes, see [help paying Medicare costs in Missouri](/medicare-by-state/missouri/help-paying-medicare-costs/). Assistance eligibility is separate from Medigap acceptance."
+      "content": "See [Missouri help with Medicare costs](/medicare-by-state/missouri/help-paying-medicare-costs/) to request an assistance screening. Ask about [Medicare Savings Programs](/faqs/medicare-savings-programs/) for premiums and Extra Help for drug expenses."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What changes at age 65?",
+      "text": "At 65 you can compare different letters",
       "id": "turning-65"
     },
     {
       "type": "paragraph",
-      "content": "If you have Part B, reaching 65 starts a new federal Medigap open enrollment opportunity. [Medicare’s Medigap buying guidance](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy) describes this six-month period. Recheck available letters and prices rather than assuming an under-65 policy remains your best fit. Changing Medigap and changing Medicare Advantage or Part D involve separate rules."
+      "content": "The month you turn 65 with Part B in force begins six months of federal Medigap open enrollment. Compare any eligible letter, even if you used your anniversary right earlier in the year. Ask for fresh rates based on age 65 and keep the insurer’s written offer."
     },
     {
       "type": "heading",
@@ -243,21 +213,13 @@
     },
     {
       "type": "paragraph",
-      "content": "For prescription comparisons, see our [Missouri Part D guide](/medicare-part-d/missouri/). Use the coverage year and plan IDs shown there, then verify current details and apply your own assistance status."
-    },
-    {
-      "type": "paragraph",
-      "content": "For later enrollment and replacement decisions, see [changing Medicare coverage in Missouri](/medicare-by-state/missouri/changing-medicare-coverage/). Initial supplement access and later switching rights are different questions."
+      "content": "Explore the [Missouri Medicare hub](/medicare-by-state/missouri/) or review [how to change coverage](/medicare-by-state/missouri/changing-medicare-coverage/) before ending a policy."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review notes",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 9, 2026. Older agency guides are identified by edition; their historical premiums are not presented as current quotes. Verify the coverage year, current premium, application protection and personal eligibility before enrolling."
     },
     {
       "type": "list",
@@ -271,23 +233,23 @@
         "[Coordination of benefits](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first)",
         "[Medigap at 65](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)",
         "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
-        "[Missouri SHIP](https://www.missouriship.org/)"
-      ],
-      "ordered": false
+        "[Missouri SHIP](https://www.missouriship.org/)",
+        "[Original Medicare and Medicare Advantage compared](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Does Missouri guarantee the lowest age-65 Medigap price before 65?",
-      "a": "No. The disability rate rule allows a standard tied to the lowest aged premium or a weighted average aged premium for the applicable plan, type and form, with permitted factors. Request a quote for your own circumstances."
+      "q": "Is the anniversary the date printed on my Medicare card?",
+      "a": "Use the day the Medigap contract first took effect. Your Part B date can be different."
     },
     {
-      "q": "Is Medigap Plan A the same as Medicare Part A?",
-      "a": "No. Part A is Medicare hospital insurance. Medigap Plan A is a private supplemental policy with standardized benefits."
+      "q": "Why is a group quote missing from Missouri’s tool?",
+      "a": "The department excludes group products from its individual comparison. Request the group offer directly and check eligibility."
     },
     {
-      "q": "Will I have another Medigap opportunity at 65?",
-      "a": "Yes. Having Part B when you turn 65 gives you a new age-65 Medigap open enrollment opportunity. Review your policy options and prices during that window."
+      "q": "Does the anniversary let me buy a first supplement after Advantage?",
+      "a": "No. You need an existing supplement to replace. Ask Missouri SHIP to check whether you have a trial right or another qualifying event."
     }
   ],
   "sources": [
@@ -330,6 +292,11 @@
     [
       "Missouri SHIP",
       "https://www.missouriship.org/"
+    ],
+    [
+      "Original Medicare and Medicare Advantage compared",
+      "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
     ]
-  ]
+  ],
+  "modified": "2026-12-21"
 }

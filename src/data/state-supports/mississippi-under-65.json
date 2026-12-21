@@ -4,28 +4,32 @@
   "name": "Mississippi",
   "title": "Medicare Under 65 in Mississippi: Eligibility and Coverage",
   "seoTitle": "Medicare Under 65 in Mississippi: Eligibility and Coverage",
-  "description": "Compare Medicare before 65 in Mississippi, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
-  "checked": "December 4, 2026",
+  "description": "Find the date Mississippi uses after a backdated Part B approval, document prior insurance and compare Medigap costs before returning a policy.",
+  "checked": "December 21, 2026",
   "date": "2026-12-04",
   "ship": "Mississippi SHIP",
   "phone": "1-844-822-4622",
   "shipUrl": "https://www.mdhs.ms.gov/aging/finding-services-for-older-adults/",
   "path": "/medicare-by-state/mississippi/medicare-under-65/",
   "keyTakeaways": [
-    "Federal eligibility rules determine when Medicare starts; state supplement rights are a separate question.",
-    "For retroactive Part B approval, Mississippi’s guide uses the approval date for its six-month Medigap window.",
-    "Compare doctors, prescriptions and total costs, then review your options again at 65."
+    "For retroactive Medicare approval, Mississippi’s shopper guide points to the approval date when it is later than the Part B start.",
+    "A protected application can still involve a higher disability premium.",
+    "Record when your supplement arrives so you can track Mississippi’s 30-day review period."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Medicare before 65 works in Mississippi",
+      "text": "What if the approval came months after Part B began?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "In Mississippi, the Medicare award notice can be as important as the effective date on the card. The insurance department’s supplement guide describes a protected under-65 disability enrollment window and a separate starting point for retroactive Part B approval. Save both documents before shopping for coverage."
+      "content": "Imagine that your Mississippi Medicare record shows Part B starting February 1. Medicare approves it retroactively on September 12 and the envelope reaches you on September 18. Which date should you give the supplement insurer?"
+    },
+    {
+      "type": "paragraph",
+      "content": "Keep all three, but flag **September 12**. The Mississippi Insurance Department’s shopper guide uses the later approval date for a retroactive determination. Waiting to open the letter would not move the date on the decision."
     },
     {
       "type": "table",
@@ -50,35 +54,43 @@
     },
     {
       "type": "paragraph",
-      "content": "Review [Medicare’s eligibility pathways](https://www.medicare.gov/basics/get-started-with-medicare/other-paths). For free local counseling, contact [Mississippi SHIP](https://www.mdhs.ms.gov/aging/finding-services-for-older-adults/) at **1-844-822-4622**. The optional coverage-comparison form below does not apply for Social Security benefits or determine Medicare eligibility."
+      "content": "For free counseling, call [Mississippi SHIP](https://www.mdhs.ms.gov/aging/finding-services-for-older-adults/) at **1-844-822-4622**. The comparison form below cannot enroll you in Medicare or establish eligibility."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Mississippi’s window includes a retroactive Part B rule",
+      "text": "How to document a Mississippi disability application",
       "id": "mississippi-medigap-rights"
     },
     {
       "type": "paragraph",
-      "content": "Mississippi’s Medicare Supplement Shopper’s Guide describes six months of protected enrollment for people under 65 qualifying through disability. Its rule summary starts the window with Part B enrollment or, for retroactive approval, the approval date. An issuer cannot deny an available policy or discriminate in its pricing because of health during the protected period."
+      "content": "For a person getting Medicare through disability before 65, the state guide describes six months of protected Medigap enrollment. In the ordinary case, use the first day of the Part B enrollment month. With retroactive approval, check the later date as illustrated above. Ask the insurer to confirm the final filing day and keep proof that you applied on time."
     },
     {
       "type": "paragraph",
-      "content": "The guide warns that disability premiums can be higher than age-65 premiums. Its historical rate examples are not current quotes. Confirm the offered policy and current rate, and ask how prior creditable coverage affects any pre-existing-condition exclusion. If your eligibility is ESRD-based, ask SHIP to review the actual award and application category."
+      "content": "During that protection an insurer cannot turn you down for a policy available for sale or raise your individual price because of health history. An under-65 rate can still exceed a rate for older customers. Ask for the disability rate sheet for your intended start date."
     },
     {
       "type": "paragraph",
-      "content": "State and issuer sources: [Mississippi Supplement Shopper’s Guide, under-65 enrollment section (2023 edition)](https://www.mid.ms.gov/wp-content/uploads/2024/07/2023MedicareSupplementGuide.pdf)."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: an award notice arrives in November showing Part B effective the previous July. Do not discard the notice or assume the application deadline solely from July. Mississippi’s retroactive-approval provision makes the approval date relevant; have SHIP calculate the exact protected period using the documents."
+      "content": "A separate issue is when the supplement will pay for an existing condition. Collect dates of prior creditable coverage and ask for a written decision on any remaining wait. The supplement’s own effective date determines which bills it can consider."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare coverage and carriers using the same facts",
+      "text": "Compare the first year of coverage in dollars",
       "id": "plan-comparisons"
+    },
+    {
+      "type": "paragraph",
+      "content": "The state guide linked below is a 2023 edition. Use it for the enrollment explanation and get fresh dollar amounts directly from carriers. Use the [Mississippi Medigap guide](/medicare-supplement-plans/mississippi/) to choose a letter and request two quotations for that same letter, ZIP code and start month."
+    },
+    {
+      "type": "paragraph",
+      "content": "Suppose one company quotes $35 less per month. That saves $420 in a full year if the rate stays the same. Check whether a household discount could expire and what treatment expenses you would face during any initial exclusion. Ask both companies how your price changes at 65."
+    },
+    {
+      "type": "paragraph",
+      "content": "If comparing letters, Plan A leaves skilled nursing facility coinsurance and the Part A hospital deductible unpaid. Standard Plan G covers both. Ask how much you might owe after a hospital stay followed by rehabilitation."
     },
     {
       "type": "table",
@@ -89,97 +101,88 @@
       ],
       "rows": [
         [
-          "Original Medicare + Medigap + Part D",
-          "Medigap access, premium and uncovered cost sharing; separate prescription coverage",
-          "Will you issue this exact letter under my eligibility category and start date?"
+          "Medigap during disability",
+          "Approval date and initial premium",
+          "What document establishes my deadline?"
         ],
         [
-          "Medicare Advantage, often with Part D",
-          "County service area, specialist/hospital network, prior authorization, medical annual limit and drug coverage",
-          "Are my treating clinicians and facilities in this specific plan’s network?"
+          "Medicare Advantage",
+          "Cross-border care",
+          "Does the Memphis facility participate?"
         ],
         [
-          "Original Medicare with other coverage",
-          "Employer, retiree, Medicaid or other benefits and coordination",
-          "Which payer is primary, and what changes if I enroll or leave?"
+          "Original Medicare with employer insurance",
+          "Coverage dates",
+          "Who handles earlier claims?"
         ]
       ]
     },
     {
-      "type": "paragraph",
-      "content": "For a fair Medigap carrier comparison, request written quotes using the same plan letter, age, ZIP code, eligibility reason, tobacco status and effective date. Ask about discounts, rate changes and whether a pre-existing-condition waiting period applies to your circumstances. Compare the actual insurer and policy, not just a familiar brand."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use our [Mississippi Medigap guide](/medicare-supplement-plans/mississippi/) and [Mississippi Medicare hub](/medicare-by-state/mississippi/) for the broader choice. A carrier’s presence in Mississippi does not prove it offers your desired policy under your enrollment circumstances. This guide does not rank insurers or supply personalized quotes."
-    },
-    {
-      "type": "paragraph",
-      "content": "Request an under-65 quote from each insurer rather than using the age-65 rate table in a general supplement advertisement. Compare the same plan letter and date, then ask whether the initial rate changes when you turn 65. A lower monthly price may still leave more deductibles or other cost sharing if the letters differ."
-    },
-    {
-      "type": "paragraph",
-      "content": "For Part D, compare the same drug names, doses, quantities and pharmacies across plans. Check formulary restrictions and total estimated annual spending, not just the premium. For Advantage, add expected medical copays and the medical out-of-pocket limit. Record the plan year and quote date; Medigap cannot pay an Advantage plan’s cost sharing."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Local treatment and referral checks",
+      "text": "From DeSoto County to Memphis",
       "id": "local-care"
     },
     {
       "type": "paragraph",
-      "content": "For a DeSoto County resident treated in Memphis or a Gulf Coast resident receiving out-of-state specialty care, verify the precise facility and physician. An Advantage insurer’s presence in Mississippi does not prove that a Tennessee, Alabama or Louisiana provider participates in your plan. Include recurring treatment and pharmacy travel in the comparison."
+      "content": "A Southaven patient seeing a Memphis specialist should verify the Tennessee office and the hospital where procedures take place. For Original Medicare, ask about assignment. For Medicare Advantage, identify the plan sold at your Mississippi address and confirm routine out-of-state visits, hospital privileges and referral requirements."
+    },
+    {
+      "type": "paragraph",
+      "content": "Ask the Advantage carrier for the yearly limit on covered medical spending. Include a full course of follow-up visits in your comparison. A supplement cannot reimburse cost sharing under that plan."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "ESRD, treatment access and existing insurance",
+      "text": "If your award mentions kidney failure",
       "id": "esrd"
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s [ESRD guide](https://www.medicare.gov/basics/end-stage-renal-disease) explains that dialysis coverage commonly starts in the fourth month, with exceptions such as qualifying home-dialysis training. Transplant timing follows different rules. Ask Social Security to confirm your exact entitlement date."
+      "content": "The state shopper guide describes disability enrollment. If your only basis for Medicare is end-stage renal disease, ask SHIP to check that specific category with insurers before relying on the disability offer. Bring the award showing how Medicare classified you."
     },
     {
       "type": "paragraph",
-      "content": "An employer plan may remain primary during an ESRD coordination period. For disability-based Medicare, employer size and the type of coverage can also affect payment order. Use [Medicare’s who-pays-first guidance](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first) and your benefits administrator before dropping coverage. Review dialysis facilities, transplant centers, specialists and medication administration separately from the monthly premium."
+      "content": "Dialysis-based Medicare usually begins in the fourth month of regular treatment. Home dialysis training can allow an earlier start if you meet Medicare’s requirements. Transplants use a different schedule. Confirm dates with Social Security and ask the dialysis center to check which insurer pays first."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prepare before your enrollment window closes",
+      "text": "Check the policy while you can still return it",
       "id": "apply"
     },
     {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Confirm your Medicare eligibility reason and Part A/B effective dates. Save Social Security notices.",
-        "Ask Mississippi SHIP and the insurer which Mississippi Medigap protection applies, which letter is offered and the application deadline. Keep retroactive award notices and proof of prior coverage.",
-        "Compare your doctors, treatment facilities and prescriptions under each coverage route. Get written plan documents and an effective date.",
-        "Keep current coverage until replacement approval and coordination are confirmed. Review again when you reach 65."
-      ],
-      "ordered": true
+        "Write down the delivery date. Mississippi’s guide describes a 30-day free look starting when you receive the policy.",
+        "Match the letter, monthly charge, start date and any benefit restriction to the written offer. Report differences promptly.",
+        "If returning it, follow the insurer’s refund instructions and keep delivery confirmation. Verify what insurance will remain. Returning a policy does not restart the original six months."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prescription costs and financial help",
+      "text": "Reconcile past bills and future refills",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "Medigap does not provide modern Part D prescription coverage. With Original Medicare, compare a separate drug plan; most Medicare Advantage plans include drug coverage. Ask Mississippi SHIP about Medicaid, [MSPs](/faqs/medicare-savings-programs/) and [Extra Help applications](https://www.ssa.gov/medicare/part-d-extra-help) if premiums or prescriptions are difficult to afford."
+      "content": "For a backdated award, give the pharmacy and medical offices your coverage dates and ask which claims they can reprocess. A new drug plan does not automatically reimburse purchases made before it began. For upcoming refills, compare [Mississippi Part D plans](/medicare-part-d/mississippi/) at your preferred pharmacy."
+    },
+    {
+      "type": "paragraph",
+      "content": "The [Mississippi cost assistance page](/medicare-by-state/mississippi/help-paying-medicare-costs/) lists local application routes. Ask about [Medicare Savings Programs](/faqs/medicare-savings-programs/) for medical premiums and Extra Help for prescription costs."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What changes at age 65?",
+      "text": "Price your options again at 65",
       "id": "turning-65"
     },
     {
       "type": "paragraph",
-      "content": "If you have Part B, reaching 65 starts a new federal Medigap open enrollment opportunity. [Medicare’s Medigap buying guidance](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy) describes this six-month period. Recheck available letters and prices rather than assuming an under-65 policy remains your best fit. Changing Medigap and changing Medicare Advantage or Part D involve separate rules."
+      "content": "Someone already on Part B gets a fresh six-month Medigap open enrollment period at 65. Even if the disability rate put a policy out of reach, ask for new prices. Arrange any change from Advantage separately so the coverage dates fit together."
     },
     {
       "type": "heading",
@@ -210,21 +213,13 @@
     },
     {
       "type": "paragraph",
-      "content": "For a separate comparison of prescription coverage, see our [Mississippi Part D guide](/medicare-part-d/mississippi/), including 2027 plan IDs, premiums and pharmacy checks. Review prescription coverage separately from medical eligibility and state Medigap protections."
-    },
-    {
-      "type": "paragraph",
-      "content": "Already have coverage and considering a replacement? Read [Changing Medicare Coverage in Mississippi](/medicare-by-state/mississippi/changing-medicare-coverage/) for state Medigap protections, federal election windows and steps to coordinate the transition."
+      "content": "Explore the [Mississippi Medicare hub](/medicare-by-state/mississippi/) or review [how to change coverage](/medicare-by-state/mississippi/changing-medicare-coverage/) before ending a policy."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review notes",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 4, 2026. Older agency guides are identified by edition; their historical premiums are not presented as current quotes. Verify the coverage year, current premium, application protection and personal eligibility before enrolling."
     },
     {
       "type": "list",
@@ -236,23 +231,24 @@
         "[Medigap at 65](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)",
         "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
         "[Mississippi SHIP](https://www.mdhs.ms.gov/aging/finding-services-for-older-adults/)",
-        "[Medicare before 65: disability and ALS](https://www.medicare.gov/basics/get-started-with-medicare/before-65)"
-      ],
-      "ordered": false
+        "[Medicare before 65: disability and ALS](https://www.medicare.gov/basics/get-started-with-medicare/before-65)",
+        "[NAIC state Medigap rules, May 11, 2026](https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf)",
+        "[Original Medicare and Medicare Advantage compared](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "What if Mississippi Part B approval is retroactive?",
-      "a": "The insurance department’s guide uses the Medicare approval date for the six-month protected window in that situation. Keep the approval notice and ask SHIP or the insurer to confirm the deadline."
+      "q": "Is the day I receive a backdated award always the start of the six months?",
+      "a": "Mississippi’s guide identifies the approval date for a retroactive decision when that is later than the Part B enrollment date. Keep the notice as evidence."
     },
     {
-      "q": "Is Medigap Plan A the same as Medicare Part A?",
-      "a": "No. Part A is Medicare hospital insurance. Medigap Plan A is a private supplemental policy with standardized benefits."
+      "q": "Can the company charge more because I had surgery last year?",
+      "a": "A timely protected application cannot be priced up for your individual claims history. Check whether the quoted amount is the standard disability rate."
     },
     {
-      "q": "Will I have another Medigap opportunity at 65?",
-      "a": "Yes. Having Part B when you turn 65 gives you a new age-65 Medigap open enrollment opportunity. Review your policy options and prices during that window."
+      "q": "When should I start the 30-day review?",
+      "a": "Record the day the policy is delivered and review the contract immediately. This deadline serves a different purpose from the application period."
     }
   ],
   "sources": [
@@ -287,6 +283,15 @@
     [
       "Medicare before 65: disability and ALS",
       "https://www.medicare.gov/basics/get-started-with-medicare/before-65"
+    ],
+    [
+      "NAIC state Medigap rules, May 11, 2026",
+      "https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf"
+    ],
+    [
+      "Original Medicare and Medicare Advantage compared",
+      "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
     ]
-  ]
+  ],
+  "modified": "2026-12-21"
 }
