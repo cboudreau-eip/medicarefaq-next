@@ -1,0 +1,247 @@
+{
+  "checked": "2026-12-21T15:03:40.652Z",
+  "base": "http://localhost:3042",
+  "ok": true,
+  "results": [
+    {
+      "key": "hawaii-under-65",
+      "url": "http://localhost:3042/medicare-by-state/hawaii/medicare-under-65/",
+      "words": 1127,
+      "ctaFraction": 0.211,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "idaho-under-65",
+      "url": "http://localhost:3042/medicare-by-state/idaho/medicare-under-65/",
+      "words": 1154,
+      "ctaFraction": 0.203,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "iowa-under-65",
+      "url": "http://localhost:3042/medicare-by-state/iowa/medicare-under-65/",
+      "words": 1150,
+      "ctaFraction": 0.192,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "utah-under-65",
+      "url": "http://localhost:3042/medicare-by-state/utah/medicare-under-65/",
+      "words": 1177,
+      "ctaFraction": 0.199,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "west-virginia-under-65",
+      "url": "http://localhost:3042/medicare-by-state/west-virginia/medicare-under-65/",
+      "words": 1245,
+      "ctaFraction": 0.192,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/medicare-supplement-plans/hawaii/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/hawaii/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/hawaii/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/hawaii/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/hawaii/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/idaho/",
+      "status": 200
+    },
+    {
+      "path": "/blog/idaho-birthday-rule/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/idaho/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/idaho/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/idaho/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/idaho/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/iowa/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/iowa/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/iowa/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/iowa/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/iowa/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/blog/utah-birthday-rule/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/utah/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/utah/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/utah/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/utah/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/utah/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/west-virginia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/west-virginia/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/west-virginia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/west-virginia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/west-virginia/changing-medicare-coverage/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}

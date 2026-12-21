@@ -1,0 +1,104 @@
+[
+  {
+    "slug": "hawaii",
+    "vw": 1440,
+    "sw": 1440,
+    "table": 976,
+    "footer": true,
+    "logo": true,
+    "statuses": []
+  },
+  {
+    "slug": "hawaii",
+    "vw": 390,
+    "sw": 390,
+    "table": 374,
+    "footer": true,
+    "logo": true,
+    "statuses": []
+  },
+  {
+    "slug": "idaho",
+    "vw": 1440,
+    "sw": 1440,
+    "table": 976,
+    "footer": true,
+    "logo": true,
+    "statuses": []
+  },
+  {
+    "slug": "idaho",
+    "vw": 390,
+    "sw": 390,
+    "table": 374,
+    "footer": true,
+    "logo": true,
+    "statuses": []
+  },
+  {
+    "slug": "iowa",
+    "vw": 1440,
+    "sw": 1440,
+    "table": 976,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "iowa",
+    "vw": 390,
+    "sw": 390,
+    "table": 374,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "utah",
+    "vw": 1440,
+    "sw": 1440,
+    "table": 976,
+    "footer": true,
+    "logo": true,
+    "statuses": []
+  },
+  {
+    "slug": "utah",
+    "vw": 390,
+    "sw": 390,
+    "table": 374,
+    "footer": true,
+    "logo": true,
+    "statuses": []
+  },
+  {
+    "slug": "west-virginia",
+    "vw": 1440,
+    "sw": 1440,
+    "table": 976,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "west-virginia",
+    "vw": 390,
+    "sw": 390,
+    "table": 374,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401
+    ]
+  }
+]

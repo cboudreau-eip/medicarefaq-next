@@ -4,28 +4,32 @@
   "name": "Idaho",
   "title": "Medicare Under 65 in Idaho: Eligibility and Coverage",
   "seoTitle": "Medicare Under 65 in Idaho: Eligibility and Coverage",
-  "description": "Compare Medicare before 65 in Idaho, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
-  "checked": "December 11, 2026",
+  "description": "Use Idaho’s Part B and retroactive notice rules to time a Medigap application, check the premium limit and compare treatment costs before age 65.",
+  "checked": "December 21, 2026",
   "date": "2026-12-11",
   "ship": "Idaho SHIBA",
   "phone": "1-800-247-4422",
   "shipUrl": "https://doi.idaho.gov/shiba/",
   "path": "/medicare-by-state/idaho/medicare-under-65/",
   "keyTakeaways": [
-    "Federal eligibility rules determine when Medicare starts; state supplement rights are a separate question.",
-    "Idaho provides protected under-65 supplement access; the premium ceiling is 150% of the comparable age-based rate, not an extra 150% surcharge.",
-    "Compare doctors, prescriptions and total costs, then review your options again at 65."
+    "A retroactive Social Security decision can give you a later starting point for Idaho’s six-month Medigap window.",
+    "The disability or kidney disease premium limit is 150% of the applicable comparison rate.",
+    "Idaho’s birthday option is for people who already own a supplement."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Medicare before 65 works in Idaho",
+      "text": "Did your Idaho Medicare notice arrive late?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Idaho residents starting Medicare through disability or kidney disease should review supplement offers promptly. State protections make a timely application especially useful, but under-65 premiums can differ from age-based prices. Compare the actual policy and your Part B dates before choosing a coverage route."
+      "content": "Suppose your Social Security letter arrives in November and shows that Part B started in February. Keep the letter and record the day you received it. If Social Security made a retroactive eligibility decision and the letter confirms backdated Part B enrollment, Idaho gives you a way to apply for Medigap even though February is long past."
+    },
+    {
+      "type": "paragraph",
+      "content": "The first step is to identify how you qualified for Medicare. The second is to use the state rule that fits your notice."
     },
     {
       "type": "table",
@@ -50,173 +54,141 @@
     },
     {
       "type": "paragraph",
-      "content": "Review [Medicare’s eligibility pathways](https://www.medicare.gov/basics/get-started-with-medicare/other-paths). For free local counseling, contact [Idaho SHIBA](https://doi.idaho.gov/shiba/) at **1-800-247-4422**. The optional coverage-comparison form below does not apply for Social Security benefits or determine Medicare eligibility."
+      "content": "For free counseling, call [Idaho SHIBA](https://doi.idaho.gov/shiba/) at **1-800-247-4422**. The comparison form below cannot enroll you in Medicare or establish eligibility."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Idaho protects initial supplement access before 65",
+      "text": "Two ways to count six months under Idaho rule 18.04.10",
       "id": "idaho-medigap-rights"
     },
     {
-      "type": "paragraph",
-      "content": "Idaho SHIBA explains that offered supplements must be available to under-65 beneficiaries during the initial protected enrollment period and applicable guaranteed-issue periods. Its 2026 shopper guide describes a six-month window. Ask SHIBA to confirm the dates using your Part B notice, especially if entitlement was awarded retroactively."
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "*Ordinary enrollment.** For someone under 65 enrolled in Part B due to disability or end-stage renal disease (ESRD), section 036 measures from the first day of the first month of Part B eligibility. A July start puts July through December in the protected period."
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "*Retroactive enrollment.** For a qualifying written notice received in November, counting starts December 1 and runs through May. The rule covers applications submitted before or during the six months. Show the insurer the notice and ask it to document which provision it applied."
+      ]
     },
     {
       "type": "paragraph",
-      "content": "The 2026 guide states that under-65 premiums may be up to 150% of the age-65 rate. This means up to 1.5 times that comparison rate. It does not mean every insurer charges the same amount or that a current premium is guaranteed for future years."
-    },
-    {
-      "type": "paragraph",
-      "content": "Idaho’s birthday replacement opportunity is separate: existing Medigap policyholders have 63 days beginning on their birthday to seek similar or lesser coverage. It does not create a first-purchase right for someone who only has Medicare Advantage."
-    },
-    {
-      "type": "paragraph",
-      "content": "State and issuer sources: [Idaho SHIBA Medicare under 65](https://doi.idaho.gov/shiba/new-to-medicare/medicare-under-65/); [Idaho 2026 shopper guide](https://doi.idaho.gov/wp-content/uploads/shiba/5.11.2026-FINAL-Shoppers-Guide.pdf); [Idaho supplement rule changes](https://doi.idaho.gov/shiba/new-to-medicare/medicare-supplement-medigap/recent-changes-to-medicare-supplement-law-and-rules/); [Idaho under-65 nonsmoker rate grid](https://doi.idaho.gov/wp-content/uploads/2023/12/UNDER65NON.pdf)."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative calculation: if the applicable comparison premium were $200, a 150% ceiling would be $300, not $500. This explains the percentage only; neither amount is an actual Idaho quote."
+      "content": "During this protection, companies must offer qualifying applicants their currently available policies without health screening as a condition of acceptance or health-based price discrimination. Document previous coverage to establish credit against any preexisting-condition wait."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare coverage and carriers using the same facts",
+      "text": "How to check a premium against Idaho’s limit",
       "id": "plan-comparisons"
     },
     {
-      "type": "table",
-      "headers": [
-        "State comparison",
-        "What to compare",
-        "Important limit"
-      ],
-      "rows": [
-        [
-          "Initial supplement purchase",
-          "Confirm protected dates and same-letter offers",
-          "Use the under-65 rating category"
-        ],
-        [
-          "Plan G versus high-deductible G",
-          "Compare annual deductible exposure",
-          "A lower premium is only part of the cost"
-        ],
-        [
-          "Birthday replacement",
-          "Check similar or lesser benefits",
-          "Requires existing Medigap"
-        ]
-      ]
+      "type": "paragraph",
+      "content": "For a new policy where Part B eligibility is solely due to disability or ESRD, Idaho caps the premium at **150% of** the comparable rate for someone otherwise eligible for Part B. If that rate is $200 monthly, the ceiling is $300. That is a $100 difference. These figures illustrate the calculation only."
     },
     {
       "type": "paragraph",
-      "content": "Use [Medicare’s standardized Medigap chart](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits) when comparing lettered policies. Plan A leaves the Part A deductible and skilled-nursing coinsurance unpaid. Plan G includes those benefits; Plan N has specified office and emergency-room copays and does not cover Part B excess charges. Neither G nor N covers the Part B deductible. Plans C and F are unavailable to people newly eligible for Medicare from January 1, 2020 onward. Availability and acceptance must be checked separately from benefits."
+      "content": "The state’s under-65 nonsmoker grid includes Blue Cross of Idaho Health Services and Omaha Insurance Company. Their listed rates took effect on different dates in 2026. Ask both for a current standard Plan G quote using identical rating details, then request high-deductible G separately."
+    },
+    {
+      "type": "paragraph",
+      "content": "The [Idaho Medigap guide](/medicare-supplement-plans/idaho/) can help you compare benefits. Multiply monthly savings by 12 and compare that figure with what you could owe before high-deductible G starts paying. Consider whether you could cover that amount early in January."
     },
     {
       "type": "table",
       "headers": [
-        "Coverage route",
-        "What to compare",
-        "Question for the carrier"
+        "Coverage",
+        "What to verify",
+        "Cost to include"
       ],
       "rows": [
         [
-          "Original Medicare + Medigap (if available and eligible) + Part D",
-          "Medigap access, premium and uncovered cost sharing; separate prescription coverage",
-          "Will you issue this exact letter under my eligibility category and start date?"
+          "Original Medicare with Medigap if eligible",
+          "Same letter and deductible across quotes",
+          "Annual premiums plus any high deductible"
         ],
         [
-          "Medicare Advantage, often with Part D",
-          "County service area, specialist/hospital network, prior authorization, medical annual limit and drug coverage",
-          "Are my treating clinicians and facilities in this specific plan’s network?"
+          "Medicare Advantage",
+          "Spokane network for scheduled care",
+          "Out-of-network charges if covered"
         ],
         [
-          "Original Medicare with other coverage",
-          "Employer, retiree, Medicaid or other benefits and coordination",
-          "Which payer is primary, and what changes if I enroll or leave?"
+          "Prescription coverage",
+          "Stand-alone Part D with Original Medicare or drug benefits included in an Advantage plan",
+          "Premium and yearly pharmacy spending after assistance"
         ]
       ]
-    },
-    {
-      "type": "paragraph",
-      "content": "For a fair Medigap carrier comparison, request written quotes using the same plan letter, age, ZIP code, eligibility reason, tobacco status and effective date. Ask about discounts, rate changes and whether a pre-existing-condition waiting period applies to your circumstances. Compare the actual insurer and policy, not just a familiar brand."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use our [Idaho Medigap guide](/medicare-supplement-plans/idaho/) and [Idaho Medicare hub](/medicare-by-state/idaho/) for the broader choice. A carrier’s presence in Idaho does not prove it offers your desired policy under your enrollment circumstances. This guide does not rank insurers or supply personalized quotes."
-    },
-    {
-      "type": "paragraph",
-      "content": "Compare Part D plans with the same prescriptions, doses, quantities and pharmacies. Check restrictions and annual costs after any assistance. For Advantage, include expected medical copays and the medical out-of-pocket limit. Record the coverage year and quote date. Medigap cannot pay an Advantage plan’s cost sharing."
-    },
-    {
-      "type": "paragraph",
-      "content": "The reviewed Idaho under-65 nonsmoker grid includes Aetna Health & Life, Blue Cross of Idaho Health Services and Federal Life, with G and N entries. Each row has its own effective date. Compare the same letter and tobacco category, and distinguish ordinary G from high-deductible G. Treat directory entries as starting points for written quotes, not insurer rankings or 2027 promises."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Local treatment and referral checks",
+      "text": "If you see specialists in Spokane",
       "id": "local-care"
     },
     {
       "type": "paragraph",
-      "content": "For northern Idaho residents receiving specialty care in Spokane, verify the Washington treatment locations as well as Idaho offices. In central and eastern Idaho, include travel to regional hospitals and any Utah referrals. Check dialysis, infusion and equipment suppliers separately from the physician’s office."
+      "content": "A Coeur d’Alene resident may use a local primary care office and a Washington specialist. Give each Medicare Advantage carrier the out-of-state practice address and ask about scheduled visits, testing and the lab that processes specimens. Emergency benefits alone tell you little about routine cross-border care."
+    },
+    {
+      "type": "paragraph",
+      "content": "If you prefer Original Medicare, check whether the practice accepts Medicare and assignment. A supplement cannot pay copays charged by an Advantage plan."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "ESRD, treatment access and existing insurance",
+      "text": "When the kidney clinic and employer both bill insurance",
       "id": "esrd"
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s [ESRD guide](https://www.medicare.gov/basics/end-stage-renal-disease) explains that dialysis coverage commonly starts in the fourth month, with exceptions such as qualifying home-dialysis training. Transplant timing follows different rules. Ask Social Security to confirm your exact entitlement date."
+      "content": "Dialysis-based Medicare generally starts in the fourth month of treatment, sometimes earlier with qualifying home training. Transplant dates follow separate rules. Ask your employer plan for the start and end of the ESRD coordination period. A group plan generally pays first during those 30 months, even if you delay signing up for Medicare."
     },
     {
       "type": "paragraph",
-      "content": "An employer plan may remain primary during an ESRD coordination period. For disability-based Medicare, employer size and the type of coverage can also affect payment order. Use [Medicare’s who-pays-first guidance](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first) and your benefits administrator before dropping coverage. Review dialysis facilities, transplant centers, specialists and medication administration separately from the monthly premium."
+      "content": "Have the billing office reconcile those dates before paying an unexpected balance. The coordination period and Idaho’s six-month purchase protection serve different purposes."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prepare before changing your coverage",
+      "text": "Three questions for Idaho SHIBA",
       "id": "apply"
     },
     {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Confirm your Medicare eligibility reason and Part A/B effective dates. Save Social Security notices.",
-        "Ask Idaho SHIBA and the insurer whether a protected Medigap application right applies, which letter is offered, and whether there is a deadline or waiting period. Keep retroactive award notices and proof of prior coverage.",
-        "Compare your doctors, treatment facilities and prescriptions under each coverage route. Get written plan documents and an effective date.",
-        "Keep current coverage until replacement approval and coordination are confirmed. Review again when you reach 65."
-      ],
-      "ordered": true
+        "Which date controls my application, and what proves when I received a retroactive notice?",
+        "Which rating category did each insurer use, and were household or tobacco adjustments applied consistently?",
+        "If I already have Medigap, can I use the [Idaho birthday rule](/blog/idaho-birthday-rule/)? The 63-day period beginning on your birthday allows a switch to similar or lesser benefits. It cannot secure a first policy."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prescription costs and financial help",
+      "text": "How much will the pharmacy charge?",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "Medigap does not provide modern Part D prescription coverage. With Original Medicare, compare a separate drug plan; most Medicare Advantage plans include drug coverage. Ask Idaho SHIBA about Medicaid, [MSPs](/faqs/medicare-savings-programs/) and [Extra Help applications](https://www.ssa.gov/medicare/part-d-extra-help) if premiums or prescriptions are difficult to afford."
+      "content": "Use your medication strengths and refill intervals in the [Idaho Part D comparison](/medicare-part-d/idaho/). Check whether a drug taken at the clinic is billed to Part B before counting it as a pharmacy expense. Include stand-alone Part D with Original Medicare if needed, or verify the drug coverage bundled with an Advantage plan."
     },
     {
       "type": "paragraph",
-      "content": "For state application routes, see [help paying Medicare costs in Idaho](/medicare-by-state/idaho/help-paying-medicare-costs/). Assistance eligibility is separate from Medigap acceptance."
+      "content": "Check [Idaho help with Medicare costs](/medicare-by-state/idaho/help-paying-medicare-costs/) for application steps. [Medicare Savings Programs](/faqs/medicare-savings-programs/) can help with Part B premiums, while Extra Help addresses prescription costs."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What changes at age 65?",
+      "text": "Ask for a revised bill at 65",
       "id": "turning-65"
     },
     {
       "type": "paragraph",
-      "content": "If you have Part B, reaching 65 starts a new federal Medigap open enrollment opportunity. [Medicare’s Medigap buying guidance](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy) describes this six-month period. Recheck available letters and prices rather than assuming an under-65 policy remains your best fit. Changing Medigap and changing Medicare Advantage or Part D involve separate rules."
+      "content": "Idaho moves qualifying under-65 policyholders to age-based eligibility pricing at 65. Check the first invoice against the insurer’s current rate. You also have six months of federal Medigap open enrollment starting when you are both 65 or older and enrolled in Part B. Compare other companies before that opportunity expires."
     },
     {
       "type": "heading",
@@ -247,15 +219,7 @@
     },
     {
       "type": "paragraph",
-      "content": "For prescription comparisons, see our [Idaho Part D guide](/medicare-part-d/idaho/). Use the coverage year and plan IDs shown there, then verify current details and apply your own assistance status."
-    },
-    {
-      "type": "paragraph",
-      "content": "Already hold a supplement? See the [Idaho birthday rule guide](/blog/idaho-birthday-rule/) for replacement context. Initial purchase and replacement rights are separate."
-    },
-    {
-      "type": "paragraph",
-      "content": "Already have coverage and considering a replacement? Read [Changing Medicare Coverage in Idaho](/medicare-by-state/idaho/changing-medicare-coverage/) for state Medigap protections, federal election windows and steps to coordinate the transition."
+      "content": "Explore the [Idaho Medicare hub](/medicare-by-state/idaho/) or review [how to change coverage](/medicare-by-state/idaho/changing-medicare-coverage/) before ending a policy."
     },
     {
       "type": "heading",
@@ -264,15 +228,10 @@
       "id": "sources"
     },
     {
-      "type": "paragraph",
-      "content": "Sources checked December 11, 2026. Older agency guides are identified by edition; their historical premiums are not presented as current quotes. Verify the coverage year, current premium, application protection and personal eligibility before enrolling."
-    },
-    {
       "type": "list",
       "items": [
         "[Medicare disability and ALS timing](https://www.medicare.gov/basics/get-started-with-medicare/before-65)",
         "[Idaho SHIBA Medicare under 65](https://doi.idaho.gov/shiba/new-to-medicare/medicare-under-65/)",
-        "[Idaho 2026 shopper guide](https://doi.idaho.gov/wp-content/uploads/shiba/5.11.2026-FINAL-Shoppers-Guide.pdf)",
         "[Idaho supplement rule changes](https://doi.idaho.gov/shiba/new-to-medicare/medicare-supplement-medigap/recent-changes-to-medicare-supplement-law-and-rules/)",
         "[Idaho under-65 nonsmoker rate grid](https://doi.idaho.gov/wp-content/uploads/2023/12/UNDER65NON.pdf)",
         "[Federal eligibility](https://www.medicare.gov/basics/get-started-with-medicare/other-paths)",
@@ -281,23 +240,24 @@
         "[Medigap at 65](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)",
         "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
         "[Idaho SHIBA](https://doi.idaho.gov/shiba/)",
-        "[Medicare standardized supplement benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)"
-      ],
-      "ordered": false
+        "[Medicare standardized supplement benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)",
+        "[Idaho insurance rules 18.04.10](https://files.dfm.idaho.gov/dfm-admin-website/rules/current/18/180410.pdf)",
+        "[Original Medicare and Medicare Advantage compared](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Does Idaho’s 150% premium limit mean a 150% surcharge?",
-      "a": "No. The 2026 SHIBA guide describes a ceiling of 150% of the comparison age-65 premium: 1.5 times that amount. Ask for the applicable rate and a current written quote."
+      "q": "Does a late Medicare card automatically restart my window?",
+      "a": "No. Idaho’s special timing refers to written notice of retroactive Part B enrollment following a retroactive Social Security decision. Ask SHIBA to review the document."
     },
     {
-      "q": "Is Medigap Plan A the same as Medicare Part A?",
-      "a": "No. Part A is Medicare hospital insurance. Medigap Plan A is a private supplemental policy with standardized benefits."
+      "q": "Does 150% mean the company can add $300 to a $200 premium?",
+      "a": "No. In that example $300 is the total monthly ceiling for a qualifying applicant."
     },
     {
-      "q": "Will I have another Medigap opportunity at 65?",
-      "a": "Yes. Having Part B when you turn 65 gives you a new age-65 Medigap open enrollment opportunity. Review your policy options and prices during that window."
+      "q": "Can I use the Idaho birthday rule to leave Medicare Advantage for my first supplement?",
+      "a": "No. You need an existing Medicare supplement to use that replacement right."
     }
   ],
   "sources": [
@@ -308,10 +268,6 @@
     [
       "Idaho SHIBA Medicare under 65",
       "https://doi.idaho.gov/shiba/new-to-medicare/medicare-under-65/"
-    ],
-    [
-      "Idaho 2026 shopper guide",
-      "https://doi.idaho.gov/wp-content/uploads/shiba/5.11.2026-FINAL-Shoppers-Guide.pdf"
     ],
     [
       "Idaho supplement rule changes",
@@ -348,6 +304,15 @@
     [
       "Medicare standardized supplement benefits",
       "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+    ],
+    [
+      "Idaho insurance rules 18.04.10",
+      "https://files.dfm.idaho.gov/dfm-admin-website/rules/current/18/180410.pdf"
+    ],
+    [
+      "Original Medicare and Medicare Advantage compared",
+      "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
     ]
-  ]
+  ],
+  "modified": "2026-12-21"
 }

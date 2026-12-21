@@ -1,0 +1,27 @@
+[
+  {
+    "key": "hawaii-under-65",
+    "slug": "hawaii",
+    "path": "/medicare-by-state/hawaii/medicare-under-65/"
+  },
+  {
+    "key": "idaho-under-65",
+    "slug": "idaho",
+    "path": "/medicare-by-state/idaho/medicare-under-65/"
+  },
+  {
+    "key": "iowa-under-65",
+    "slug": "iowa",
+    "path": "/medicare-by-state/iowa/medicare-under-65/"
+  },
+  {
+    "key": "utah-under-65",
+    "slug": "utah",
+    "path": "/medicare-by-state/utah/medicare-under-65/"
+  },
+  {
+    "key": "west-virginia-under-65",
+    "slug": "west-virginia",
+    "path": "/medicare-by-state/west-virginia/medicare-under-65/"
+  }
+]

@@ -4,28 +4,32 @@
   "name": "Hawaii",
   "title": "Medicare Under 65 in Hawaii: Eligibility and Coverage",
   "seoTitle": "Medicare Under 65 in Hawaii: Eligibility and Coverage",
-  "description": "Compare Medicare before 65 in Hawaii, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
-  "checked": "December 11, 2026",
+  "description": "Learn when Hawaii protects Medigap applications before 65, how prior insurance affects waiting periods and what to check for care on another island.",
+  "checked": "December 21, 2026",
   "date": "2026-12-11",
   "ship": "Hawaii SHIP",
   "phone": "1-888-875-9229",
   "shipUrl": "https://www.hawaiiship.org/",
   "path": "/medicare-by-state/hawaii/medicare-under-65/",
   "keyTakeaways": [
-    "Federal eligibility rules determine when Medicare starts; state supplement rights are a separate question.",
-    "Hawaii’s six-month Medigap application protection is tied to Part B enrollment without regard to age; waiting-period rules require a separate review.",
-    "Compare doctors, prescriptions and total costs, then review your options again at 65."
+    "Hawaii ties your first protected Medigap application to Part B enrollment, even before 65.",
+    "Prior insurance can shorten or eliminate a wait for benefits related to a preexisting condition.",
+    "Price interisland travel separately from the medical visit."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Medicare before 65 works in Hawaii",
+      "text": "Which date on my Medicare card matters in Hawaii?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Hawaii residents starting Part B before 65 should review the state’s supplement application protection promptly. The initial window applies without regard to age, but prior coverage can affect preexisting-condition waiting periods. Compare benefit letters and insurers while also checking how your care works across islands."
+      "content": "Find the start date beside **Part B**. If you are 56 and Part B begins in April, April through September is the six-month period to mark on your calendar. Hawaii also protects qualifying applications submitted before that period. Waiting for the fall Medicare enrollment season could cost you this opportunity."
+    },
+    {
+      "type": "paragraph",
+      "content": "If the date on your card is already several months past, take the award letter to Hawaii SHIP promptly. Ask which application dates the insurer will honor before relying on the date you received the envelope."
     },
     {
       "type": "table",
@@ -50,173 +54,131 @@
     },
     {
       "type": "paragraph",
-      "content": "Review [Medicare’s eligibility pathways](https://www.medicare.gov/basics/get-started-with-medicare/other-paths). For free local counseling, contact [Hawaii SHIP](https://www.hawaiiship.org/) at **1-888-875-9229**. The optional coverage-comparison form below does not apply for Social Security benefits or determine Medicare eligibility."
+      "content": "For free counseling, call [Hawaii SHIP](https://www.hawaiiship.org/) at **1-888-875-9229**. The comparison form below cannot enroll you in Medicare or establish eligibility."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Hawaii protects initial Medigap applications without an age limit",
+      "text": "What Hawaii guarantees when you first enroll in Part B",
       "id": "hawaii-medigap-rights"
     },
     {
       "type": "paragraph",
-      "content": "Hawaii Administrative Rule 16-12-6.2 protects applications before or during the six months beginning with the first month of Part B enrollment. Each policy currently available from the issuer must be offered to qualifying applicants without regard to age, without health-based denial or discriminatory pricing."
+      "content": "Under Hawaii Administrative Rule 16-12-6.2, an insurer must make each supplement it currently offers available to qualifying applicants regardless of age. During the protected period, your claims history or medical condition cannot be grounds for refusal or a health surcharge."
     },
     {
       "type": "paragraph",
-      "content": "The rule distinguishes acceptance from preexisting-condition benefits. Six months of continuous creditable coverage prevents a preexisting-condition exclusion for a qualifying application; shorter creditable coverage reduces the exclusion period. Ask the issuer and Hawaii SHIP to review your coverage history and any remaining waiting period."
+      "content": "There is a second question for anyone in active treatment. When will the supplement start paying its share for a condition you already have? With at least six continuous months of creditable coverage at application, the insurer cannot impose a preexisting-condition exclusion under this provision. A shorter qualifying stretch reduces the exclusion by the time credited."
     },
     {
       "type": "paragraph",
-      "content": "This initial protection is not a recurring birthday purchase window. After it ends, ask about any separate guaranteed-issue event before replacing coverage. Keep your Part B award notice and records of earlier insurance, especially when enrollment was retroactive."
-    },
-    {
-      "type": "paragraph",
-      "content": "State and issuer sources: [Hawaii Administrative Rules 16-12, section 6.2](https://cca.hawaii.gov/wp-content/uploads/2026/02/HAR-16-12-Standard.pdf); [Hawaii DCCA Medigap resources](https://www.cca.hawaii.gov/ins/medigap/); [Hawaii filed supplement plans, January 2026](https://cca.hawaii.gov/wp-content/uploads/2026/02/3.-2026-01_MedSupp-Insurers-List.pdf)."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: a 56-year-old starts Part B after employer coverage ends. Bring the prior insurance dates when applying for Medigap. Protected acceptance and credit toward a preexisting-condition waiting period should be confirmed separately."
+      "content": "For example, if the insurer would otherwise apply a six-month exclusion and credits four months of prior insurance, ask it to confirm the remaining two months and the exact end date. This concerns supplement benefits. It does not postpone Medicare itself."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare coverage and carriers using the same facts",
+      "text": "How to compare Hawaii insurers for frequent specialist visits",
       "id": "plan-comparisons"
     },
     {
-      "type": "table",
-      "headers": [
-        "State comparison",
-        "What to compare",
-        "Important limit"
-      ],
-      "rows": [
-        [
-          "Initial Part B window",
-          "Compare currently sold letters and premiums",
-          "Protection applies without regard to age"
-        ],
-        [
-          "Prior coverage",
-          "Document creditable coverage dates",
-          "Acceptance and waiting periods differ"
-        ],
-        [
-          "Interisland care",
-          "Check providers and separate travel benefits",
-          "Treatment coverage does not imply travel coverage"
-        ]
-      ]
+      "type": "paragraph",
+      "content": "Hawaii’s January 2026 filing list includes Humana Insurance Company and United American Insurance Company. A filing can remain on the list after sales stop. Ask each company which individual policies it sells today and request prices for the same effective date and ZIP code."
     },
     {
       "type": "paragraph",
-      "content": "Use [Medicare’s standardized Medigap chart](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits) when comparing lettered policies. Plan A leaves the Part A deductible and skilled-nursing coinsurance unpaid. Plan G includes those benefits; Plan N has specified office and emergency-room copays and does not cover Part B excess charges. Neither G nor N covers the Part B deductible. Plans C and F are unavailable to people newly eligible for Medicare from January 1, 2020 onward. Availability and acceptance must be checked separately from benefits."
+      "content": "Use the [Hawaii supplement guide](/medicare-supplement-plans/hawaii/) to narrow your choices. With frequent office visits, compare Plan N’s potential office copays with the extra annual premium, if any, for Plan G. G covers Part B excess charges and N leaves them to you. Budget for the Part B deductible either way."
     },
     {
       "type": "table",
       "headers": [
-        "Coverage route",
-        "What to compare",
-        "Question for the carrier"
+        "Coverage",
+        "What to verify",
+        "Cost to include"
       ],
       "rows": [
         [
-          "Original Medicare + Medigap (if available and eligible) + Part D",
-          "Medigap access, premium and uncovered cost sharing; separate prescription coverage",
-          "Will you issue this exact letter under my eligibility category and start date?"
+          "Original Medicare with Medigap if eligible",
+          "Medicare participation at both island locations",
+          "Premium, uncovered charges and separate airfare"
         ],
         [
-          "Medicare Advantage, often with Part D",
-          "County service area, specialist/hospital network, prior authorization, medical annual limit and drug coverage",
-          "Are my treating clinicians and facilities in this specific plan’s network?"
+          "Medicare Advantage",
+          "Off-island referral approval",
+          "Destination hospital and clinic copays"
         ],
         [
-          "Original Medicare with other coverage",
-          "Employer, retiree, Medicaid or other benefits and coordination",
-          "Which payer is primary, and what changes if I enroll or leave?"
+          "Prescription coverage",
+          "Stand-alone Part D with Original Medicare or drug benefits included in an Advantage plan",
+          "Premium and yearly pharmacy spending after assistance"
         ]
       ]
-    },
-    {
-      "type": "paragraph",
-      "content": "For a fair Medigap carrier comparison, request written quotes using the same plan letter, age, ZIP code, eligibility reason, tobacco status and effective date. Ask about discounts, rate changes and whether a pre-existing-condition waiting period applies to your circumstances. Compare the actual insurer and policy, not just a familiar brand."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use our [Hawaii Medigap guide](/medicare-supplement-plans/hawaii/) and [Hawaii Medicare hub](/medicare-by-state/hawaii/) for the broader choice. A carrier’s presence in Hawaii does not prove it offers your desired policy under your enrollment circumstances. This guide does not rank insurers or supply personalized quotes."
-    },
-    {
-      "type": "paragraph",
-      "content": "Compare Part D plans with the same prescriptions, doses, quantities and pharmacies. Check restrictions and annual costs after any assistance. For Advantage, include expected medical copays and the medical out-of-pocket limit. Record the coverage year and quote date. Medigap cannot pay an Advantage plan’s cost sharing."
-    },
-    {
-      "type": "paragraph",
-      "content": "Hawaii’s January 2026 filed-plan list includes First Health Life and Health, Mutual of Omaha and UnitedHealthcare, among others. It distinguishes individual and group filings and warns that a filed plan may not currently be sold. Request matching Plan G or N offers from issuers actually accepting applications, including group eligibility terms where relevant. Directory entries are not rankings, current quotes or promises that every filed letter is available."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Local treatment and referral checks",
+      "text": "A trip from Hilo to Honolulu for treatment",
       "id": "local-care"
     },
     {
       "type": "paragraph",
-      "content": "A neighbor-island resident receiving specialty care on Oahu should check both the local clinic and destination facility. Ask separately about referrals, authorization, transportation and lodging; insurance coverage for treatment does not automatically pay travel expenses. Confirm dialysis schedules, outpatient drugs and equipment arrangements at each location."
+      "content": "Imagine your Hilo specialist refers you to Honolulu for a procedure and two follow-ups. With Original Medicare, ask whether each clinician accepts Medicare and takes assignment. With Medicare Advantage, give the plan the names and addresses of the surgeon, hospital and follow-up clinic. Request any required referral or authorization before booking."
+    },
+    {
+      "type": "paragraph",
+      "content": "Ask separately about flights, ground transportation, an escort and overnight stays. If the plan only confirms the procedure, leave all four travel costs in your budget. Ask which follow-ups can take place closer to home."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "ESRD, treatment access and existing insurance",
+      "text": "Planning dialysis on two islands",
       "id": "esrd"
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s [ESRD guide](https://www.medicare.gov/basics/end-stage-renal-disease) explains that dialysis coverage commonly starts in the fourth month, with exceptions such as qualifying home-dialysis training. Transplant timing follows different rules. Ask Social Security to confirm your exact entitlement date."
+      "content": "If kidney failure is your route to Medicare, regular dialysis usually puts the start of coverage in month four. Qualifying home training can move that date up. A transplant has its own timetable. Ask Social Security for the effective date and have the dialysis social worker check whether employer insurance pays first."
     },
     {
       "type": "paragraph",
-      "content": "An employer plan may remain primary during an ESRD coordination period. For disability-based Medicare, employer size and the type of coverage can also affect payment order. Use [Medicare’s who-pays-first guidance](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first) and your benefits administrator before dropping coverage. Review dialysis facilities, transplant centers, specialists and medication administration separately from the monthly premium."
+      "content": "Before traveling, arrange a treatment slot at the destination and verify payment with the facility and plan. A referral to a transplant center does not reserve a dialysis appointment."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prepare before changing your coverage",
+      "text": "What to collect before applying",
       "id": "apply"
     },
     {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Confirm your Medicare eligibility reason and Part A/B effective dates. Save Social Security notices.",
-        "Ask Hawaii SHIP and the insurer whether a protected Medigap application right applies, which letter is offered, and whether there is a deadline or waiting period. Keep retroactive award notices and proof of prior coverage.",
-        "Compare your doctors, treatment facilities and prescriptions under each coverage route. Get written plan documents and an effective date.",
-        "Keep current coverage until replacement approval and coordination are confirmed. Review again when you reach 65."
-      ],
-      "ordered": true
+        "Request a coverage history from your previous insurer showing start and end dates and any gaps.",
+        "Send the history with your application and keep proof of submission. Ask for a written waiting-period decision.",
+        "Match the new policy date to your existing coverage before canceling anything. Medigap only supplements Original Medicare."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prescription costs and financial help",
+      "text": "Where will you fill prescriptions?",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "Medigap does not provide modern Part D prescription coverage. With Original Medicare, compare a separate drug plan; most Medicare Advantage plans include drug coverage. Ask Hawaii SHIP about Medicaid, [MSPs](/faqs/medicare-savings-programs/) and [Extra Help applications](https://www.ssa.gov/medicare/part-d-extra-help) if premiums or prescriptions are difficult to afford."
+      "content": "Compare a stand-alone drug plan alongside Original Medicare or check the drug benefit in an Advantage plan. Use the [Hawaii Part D guide](/medicare-part-d/hawaii/) to compare the pharmacy near home with one near your treatment center. Ask how early refills work if your trip runs long."
     },
     {
       "type": "paragraph",
-      "content": "For state application routes, see [help paying Medicare costs in Hawaii](/medicare-by-state/hawaii/help-paying-medicare-costs/). Assistance eligibility is separate from Medigap acceptance."
+      "content": "Review [Medicare Savings Programs](/faqs/medicare-savings-programs/) for help with premiums and [Hawaii assistance options](/medicare-by-state/hawaii/help-paying-medicare-costs/) for application contacts. Social Security’s Extra Help can reduce eligible Part D costs."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What changes at age 65?",
+      "text": "Revisit your premium at 65",
       "id": "turning-65"
     },
     {
       "type": "paragraph",
-      "content": "If you have Part B, reaching 65 starts a new federal Medigap open enrollment opportunity. [Medicare’s Medigap buying guidance](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy) describes this six-month period. Recheck available letters and prices rather than assuming an under-65 policy remains your best fit. Changing Medigap and changing Medicare Advantage or Part D involve separate rules."
+      "content": "Already enrolled in Part B? Your 65th birthday brings a federal six-month Medigap enrollment opportunity even if you bought coverage years earlier. Obtain fresh quotes for the benefits you use. If you are in Medicare Advantage, confirm when you can return to Original Medicare and arrange drug coverage separately."
     },
     {
       "type": "heading",
@@ -247,21 +209,13 @@
     },
     {
       "type": "paragraph",
-      "content": "For prescription comparisons, see our [Hawaii Part D guide](/medicare-part-d/hawaii/). Use the coverage year and plan IDs shown there, then verify current details and apply your own assistance status."
-    },
-    {
-      "type": "paragraph",
-      "content": "Review [changing Medicare coverage in Hawaii](/medicare-by-state/hawaii/changing-medicare-coverage/) before replacing an existing policy. Initial enrollment and later replacement rights are separate."
+      "content": "Explore the [Hawaii Medicare hub](/medicare-by-state/hawaii/) or review [how to change coverage](/medicare-by-state/hawaii/changing-medicare-coverage/) before ending a policy."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review notes",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 11, 2026. Older agency guides are identified by edition; their historical premiums are not presented as current quotes. Verify the coverage year, current premium, application protection and personal eligibility before enrolling."
     },
     {
       "type": "list",
@@ -276,23 +230,23 @@
         "[Medigap at 65](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)",
         "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
         "[Hawaii SHIP](https://www.hawaiiship.org/)",
-        "[Medicare standardized supplement benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)"
-      ],
-      "ordered": false
+        "[Medicare standardized supplement benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)",
+        "[Original Medicare and Medicare Advantage compared](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Does Hawaii’s initial Medigap protection apply before age 65?",
-      "a": "Yes. Rule 16-12-6.2 makes the qualifying Part B-based application protection age-independent. Have SHIP and the issuer confirm your dates, prior creditable coverage and any preexisting-condition waiting period."
+      "q": "Does a Hawaii filing guarantee I can buy that plan?",
+      "a": "The state list records filings. Check whether the issuer is taking applications for that policy and whether it requires group membership."
     },
     {
-      "q": "Is Medigap Plan A the same as Medicare Part A?",
-      "a": "No. Part A is Medicare hospital insurance. Medigap Plan A is a private supplemental policy with standardized benefits."
+      "q": "Can I buy Medigap before age 65 if I have ongoing treatment?",
+      "a": "Hawaii protects qualifying applications around initial Part B enrollment regardless of health. Ask the insurer to review prior coverage for any waiting period."
     },
     {
-      "q": "Will I have another Medigap opportunity at 65?",
-      "a": "Yes. Having Part B when you turn 65 gives you a new age-65 Medigap open enrollment opportunity. Review your policy options and prices during that window."
+      "q": "Will my supplement reimburse airfare to Oahu?",
+      "a": "Do not assume it will. Confirm any separate travel benefit and obtain approval before buying your ticket."
     }
   ],
   "sources": [
@@ -339,6 +293,11 @@
     [
       "Medicare standardized supplement benefits",
       "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+    ],
+    [
+      "Original Medicare and Medicare Advantage compared",
+      "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
     ]
-  ]
+  ],
+  "modified": "2026-12-21"
 }

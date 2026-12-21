@@ -1,0 +1,252 @@
+[
+  {
+    "key": "hawaii-under-65",
+    "peer": "new-mexico-under-65",
+    "pct": 59.96055226824458
+  },
+  {
+    "key": "idaho-under-65",
+    "peer": "utah-under-65",
+    "pct": 59.64912280701754
+  },
+  {
+    "key": "iowa-under-65",
+    "peer": "arizona-under-65",
+    "pct": 59.53815261044177
+  },
+  {
+    "key": "utah-under-65",
+    "peer": "idaho-under-65",
+    "pct": 59.53307392996109
+  },
+  {
+    "key": "west-virginia-under-65",
+    "peer": "new-mexico-under-65",
+    "pct": 58.76777251184834
+  },
+  {
+    "key": "washington-under-65",
+    "peer": "idaho-under-65",
+    "pct": 58.58987090367428
+  },
+  {
+    "key": "kentucky-under-65",
+    "peer": "delaware-under-65",
+    "pct": 58.23754789272031
+  },
+  {
+    "key": "north-dakota-under-65",
+    "peer": "west-virginia-under-65",
+    "pct": 58.236434108527135
+  },
+  {
+    "key": "arizona-under-65",
+    "peer": "utah-under-65",
+    "pct": 58.22179732313575
+  },
+  {
+    "key": "wyoming-under-65",
+    "peer": "washington-under-65",
+    "pct": 57.8
+  },
+  {
+    "key": "delaware-under-65",
+    "peer": "kentucky-under-65",
+    "pct": 57.73979107312441
+  },
+  {
+    "key": "rhode-island-under-65",
+    "peer": "vermont-under-65",
+    "pct": 57.48331744518589
+  },
+  {
+    "key": "montana-under-65",
+    "peer": "mississippi-under-65",
+    "pct": 57.380688124306324
+  },
+  {
+    "key": "georgia-under-65",
+    "peer": "tennessee-under-65",
+    "pct": 57.34989648033126
+  },
+  {
+    "key": "colorado-under-65",
+    "peer": "mississippi-under-65",
+    "pct": 57.07964601769911
+  },
+  {
+    "key": "mississippi-under-65",
+    "peer": "montana-under-65",
+    "pct": 56.875687568756874
+  },
+  {
+    "key": "tennessee-under-65",
+    "peer": "georgia-under-65",
+    "pct": 56.82051282051282
+  },
+  {
+    "key": "texas-under-65",
+    "peer": "arkansas-under-65",
+    "pct": 56.71641791044776
+  },
+  {
+    "key": "vermont-under-65",
+    "peer": "rhode-island-under-65",
+    "pct": 56.46067415730337
+  },
+  {
+    "key": "new-mexico-under-65",
+    "peer": "west-virginia-under-65",
+    "pct": 56.10859728506787
+  },
+  {
+    "key": "indiana-under-65",
+    "peer": "maine-under-65",
+    "pct": 55.75313807531381
+  },
+  {
+    "key": "kansas-under-65",
+    "peer": "delaware-under-65",
+    "pct": 55.333333333333336
+  },
+  {
+    "key": "missouri-under-65",
+    "peer": "indiana-under-65",
+    "pct": 55.233160621761655
+  },
+  {
+    "key": "maryland-under-65",
+    "peer": "montana-under-65",
+    "pct": 55.18716577540107
+  },
+  {
+    "key": "south-dakota-under-65",
+    "peer": "nebraska-under-65",
+    "pct": 54.96098104793757
+  },
+  {
+    "key": "oklahoma-under-65",
+    "peer": "nevada-under-65",
+    "pct": 54.91266375545852
+  },
+  {
+    "key": "maine-under-65",
+    "peer": "indiana-under-65",
+    "pct": 54.72279260780287
+  },
+  {
+    "key": "michigan-under-65",
+    "peer": "tennessee-under-65",
+    "pct": 54.72081218274111
+  },
+  {
+    "key": "louisiana-under-65",
+    "peer": "oregon-under-65",
+    "pct": 53.48133198789102
+  },
+  {
+    "key": "wisconsin-under-65",
+    "peer": "massachusetts-under-65",
+    "pct": 53.47222222222222
+  },
+  {
+    "key": "california-under-65",
+    "peer": "michigan-under-65",
+    "pct": 53.47150259067357
+  },
+  {
+    "key": "nevada-under-65",
+    "peer": "oklahoma-under-65",
+    "pct": 53.389830508474574
+  },
+  {
+    "key": "new-york-under-65",
+    "peer": "kansas-under-65",
+    "pct": 53.29896907216495
+  },
+  {
+    "key": "ohio-under-65",
+    "peer": "arizona-under-65",
+    "pct": 53.244078269824925
+  },
+  {
+    "key": "new-jersey-under-65",
+    "peer": "georgia-under-65",
+    "pct": 53.16831683168317
+  },
+  {
+    "key": "pennsylvania-under-65",
+    "peer": "georgia-under-65",
+    "pct": 53.16718587746625
+  },
+  {
+    "key": "new-hampshire-under-65",
+    "peer": "nebraska-under-65",
+    "pct": 53.06577480490524
+  },
+  {
+    "key": "nebraska-under-65",
+    "peer": "virginia-under-65",
+    "pct": 53.054662379421224
+  },
+  {
+    "key": "florida-under-65",
+    "peer": "ohio-under-65",
+    "pct": 53.00829875518672
+  },
+  {
+    "key": "massachusetts-under-65",
+    "peer": "wisconsin-under-65",
+    "pct": 52.89499509322866
+  },
+  {
+    "key": "south-carolina-under-65",
+    "peer": "arizona-under-65",
+    "pct": 52.701325178389396
+  },
+  {
+    "key": "arkansas-under-65",
+    "peer": "colorado-under-65",
+    "pct": 52.659574468085104
+  },
+  {
+    "key": "connecticut-under-65",
+    "peer": "michigan-under-65",
+    "pct": 52.376137512639026
+  },
+  {
+    "key": "oregon-under-65",
+    "peer": "idaho-under-65",
+    "pct": 52.366863905325445
+  },
+  {
+    "key": "alabama-under-65",
+    "peer": "arizona-under-65",
+    "pct": 51.343283582089555
+  },
+  {
+    "key": "north-carolina-under-65",
+    "peer": "iowa-under-65",
+    "pct": 50.09861932938856
+  },
+  {
+    "key": "minnesota-under-65",
+    "peer": "wisconsin-under-65",
+    "pct": 49.75938402309913
+  },
+  {
+    "key": "virginia-under-65",
+    "peer": "nebraska-under-65",
+    "pct": 49.20477137176938
+  },
+  {
+    "key": "alaska-under-65",
+    "peer": "oklahoma-under-65",
+    "pct": 46.455026455026456
+  },
+  {
+    "key": "illinois-under-65",
+    "peer": "north-dakota-under-65",
+    "pct": 0.0687757909215956
+  }
+]

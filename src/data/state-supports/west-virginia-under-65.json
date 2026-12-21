@@ -4,28 +4,32 @@
   "name": "West Virginia",
   "title": "Medicare Under 65 in West Virginia: Eligibility and Coverage",
   "seoTitle": "Medicare Under 65 in West Virginia: Eligibility and Coverage",
-  "description": "Compare Medicare before 65 in West Virginia, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
-  "checked": "December 11, 2026",
+  "description": "Check West Virginia’s age requirement after Medicaid loss, the 24-month Medigap replacement test and coverage for treatment across state lines.",
+  "checked": "December 21, 2026",
   "date": "2026-12-11",
   "ship": "West Virginia SHIP",
   "phone": "1-877-987-4463",
   "shipUrl": "https://www.shiphelp.org/ships/west-virginia/",
   "path": "/medicare-by-state/west-virginia/medicare-under-65/",
   "keyTakeaways": [
-    "Federal eligibility rules determine when Medicare starts; state supplement rights are a separate question.",
-    "West Virginia has no general under-65 supplement sales mandate; birthday replacement requires existing coverage, and its Medicaid-loss provision is limited to people 65 or older.",
-    "Compare doctors, prescriptions and total costs, then review your options again at 65."
+    "If Medicaid ends before 65, West Virginia’s 63-day Medicaid-loss Medigap protection does not apply.",
+    "The birthday rule requires an existing West Virginia supplement and two years of continuous coverage on that policy by replacement.",
+    "Use the first day of your birth month to calculate the application window."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Medicare before 65 works in West Virginia",
+      "text": "What changed in your West Virginia coverage?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "West Virginia residents with Medicare before 65 should separate a first supplement application from replacing a policy they already hold. The state’s newer birthday and Medicaid-loss provisions have different conditions. Review which, if any, applies before leaving existing coverage."
+      "content": "A Medicaid termination letter, a new Medicare card and a Medigap renewal notice each call for a different response. Start with the date the change takes effect. If you are 62 and losing Medicaid, contact West Virginia SHIP right away to check what help will continue and whether you can change health or drug plans."
+    },
+    {
+      "type": "paragraph",
+      "content": "If Medicare itself is new to you, use the benefit award to identify why coverage begins. The state’s supplement rules come into play separately."
     },
     {
       "type": "table",
@@ -50,173 +54,144 @@
     },
     {
       "type": "paragraph",
-      "content": "Review [Medicare’s eligibility pathways](https://www.medicare.gov/basics/get-started-with-medicare/other-paths). For free local counseling, contact [West Virginia SHIP](https://www.shiphelp.org/ships/west-virginia/) at **1-877-987-4463**. The optional coverage-comparison form below does not apply for Social Security benefits or determine Medicare eligibility."
+      "content": "For free counseling, call [West Virginia SHIP](https://www.shiphelp.org/ships/west-virginia/) at **1-877-987-4463**. The comparison form below cannot enroll you in Medicare or establish eligibility."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "West Virginia’s replacement rights do not guarantee first-time access",
+      "text": "Three situations under West Virginia law",
       "id": "west-virginia-medigap-rights"
     },
     {
-      "type": "paragraph",
-      "content": "The NAIC’s May 2026 chart lists no general West Virginia under-65 Medigap offering requirement. State rule 114-24 describes the general initial enrollment protection for applicants who are at least 65 and enrolled in Part B. Ask SHIP and insurers about current voluntary offers or other applicable protections."
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "*Medicaid is ending.** West Virginia Code 33-15F-1(c) requires you to be at least 65 when Medicaid eligibility ends for this specific Medigap right. For qualifying Medicare beneficiaries, the period starts on the loss date and continues for 63 days thereafter. Turning 65 a few weeks after the loss does not change your age on that date."
+      ]
     },
     {
-      "type": "paragraph",
-      "content": "West Virginia Code 33-15F-1 requires at least 24 months of continuous Medigap coverage as of the replacement effective date for its birthday right. The application window begins on the first day of the birthday month and ends 60 days thereafter. It generally allows same-or-lesser benefits from the same issuer or an affiliate, with a narrow exception when comparable coverage has not accepted applications for 12 months."
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "*You have never owned Medigap.** The general six-month protection in state insurance rule 114-24, section 9, requires both Part B and age 65 or older. Below that age, ask which insurers voluntarily sell coverage and whether another guaranteed-issue event applies. A Medicare Advantage card cannot satisfy the birthday rule."
+      ]
     },
     {
-      "type": "paragraph",
-      "content": "The law’s Medicaid-loss purchase right requires age 65 or older when Medicaid eligibility ends. It does not establish that every younger person losing Medicaid can buy any supplement. A person without Medigap on the birthday also cannot use the birthday provision as a first-purchase right."
-    },
-    {
-      "type": "paragraph",
-      "content": "State and issuer sources: [NAIC state Medigap rules, May 2026](https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf); [West Virginia current supplement rule, effective June 2025](https://www.wvinsurance.gov/Resources_Policy-Legislation_Insurance-Rules); [West Virginia Code 33-15F-1](https://code.wvlegislature.gov/33-15F-1/); [West Virginia insurance consumer services](https://www.wvinsurance.gov/Consumer-Services-L-H)."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: a 62-year-old loses Medicaid and reads about a 63-day supplement right. The state provision described here requires age 65 or older. Ask SHIP to review other options and any separate rights; do not assume the headline establishes eligibility."
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "*You have a West Virginia supplement.** You must be insured under a supplement on your birthday. The policy being replaced must have been continuously in force for at least 24 months by the effective date of its replacement. The new policy starts its own 24-month count. Having two successive one-year policies would not meet that test."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare coverage and carriers using the same facts",
+      "text": "Which insurers can issue a birthday replacement?",
       "id": "plan-comparisons"
     },
     {
-      "type": "table",
-      "headers": [
-        "State comparison",
-        "What to compare",
-        "Important limit"
-      ],
-      "rows": [
-        [
-          "First purchase",
-          "Check voluntary offers and any protected event",
-          "Birthday rule requires existing Medigap"
-        ],
-        [
-          "Birthday replacement",
-          "Check 24-month history and legal issuer",
-          "Same-or-lesser benefits with limited carrier choice"
-        ],
-        [
-          "Medicaid loss",
-          "Review age and termination date",
-          "State purchase right requires age 65 or older"
-        ]
-      ]
+      "type": "paragraph",
+      "content": "The usual choices are the insurer on your policy or an affiliate offering the same or lesser standardized benefits. Ask for the legal company names and two written offers if both sell the same letter. Compare the renewal price, discounts and the first bill after a discount expires."
     },
     {
       "type": "paragraph",
-      "content": "Use [Medicare’s standardized Medigap chart](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits) when comparing lettered policies. Plan A leaves the Part A deductible and skilled-nursing coinsurance unpaid. Plan G includes those benefits; Plan N has specified office and emergency-room copays and does not cover Part B excess charges. Neither G nor N covers the Part B deductible. Plans C and F are unavailable to people newly eligible for Medicare from January 1, 2020 onward. Availability and acceptance must be checked separately from benefits."
+      "content": "There is a narrow exception. If neither the company nor any affiliate has accepted applications for same or lesser benefits for at least 12 months, another authorized insurer may qualify. Ask SHIP to review the evidence. The exception preserves the 24-month requirement and the limit on benefits."
+    },
+    {
+      "type": "paragraph",
+      "content": "Consult the [West Virginia Medigap guide](/medicare-supplement-plans/west-virginia/) before reducing benefits. For example, moving from G to an eligible N offer could add office or emergency visit copays and leave you responsible for Part B excess charges."
     },
     {
       "type": "table",
       "headers": [
-        "Coverage route",
-        "What to compare",
-        "Question for the carrier"
+        "Coverage",
+        "What to verify",
+        "Cost to include"
       ],
       "rows": [
         [
-          "Original Medicare + Medigap (if available and eligible) + Part D",
-          "Medigap access, premium and uncovered cost sharing; separate prescription coverage",
-          "Will you issue this exact letter under my eligibility category and start date?"
+          "Original Medicare with Medigap if eligible",
+          "Insurer affiliation and eligible benefit level",
+          "Replacement rate after temporary discounts"
         ],
         [
-          "Medicare Advantage, often with Part D",
-          "County service area, specialist/hospital network, prior authorization, medical annual limit and drug coverage",
-          "Are my treating clinicians and facilities in this specific plan’s network?"
+          "Medicare Advantage",
+          "Ohio cardiologist and local testing network",
+          "Cost sharing after any change in Medicaid"
         ],
         [
-          "Original Medicare with other coverage",
-          "Employer, retiree, Medicaid or other benefits and coordination",
-          "Which payer is primary, and what changes if I enroll or leave?"
+          "Prescription coverage",
+          "Stand-alone Part D with Original Medicare or drug benefits included in an Advantage plan",
+          "Premium and yearly pharmacy spending after assistance"
         ]
       ]
-    },
-    {
-      "type": "paragraph",
-      "content": "For a fair Medigap carrier comparison, request written quotes using the same plan letter, age, ZIP code, eligibility reason, tobacco status and effective date. Ask about discounts, rate changes and whether a pre-existing-condition waiting period applies to your circumstances. Compare the actual insurer and policy, not just a familiar brand."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use our [West Virginia Medigap guide](/medicare-supplement-plans/west-virginia/) and [West Virginia Medicare hub](/medicare-by-state/west-virginia/) for the broader choice. A carrier’s presence in West Virginia does not prove it offers your desired policy under your enrollment circumstances. This guide does not rank insurers or supply personalized quotes."
-    },
-    {
-      "type": "paragraph",
-      "content": "Compare Part D plans with the same prescriptions, doses, quantities and pharmacies. Check restrictions and annual costs after any assistance. For Advantage, include expected medical copays and the medical out-of-pocket limit. Record the coverage year and quote date. Medigap cannot pay an Advantage plan’s cost sharing."
-    },
-    {
-      "type": "paragraph",
-      "content": "For a first purchase, ask each insurer whether it currently accepts under-65 applicants and what underwriting applies before comparing price. For a birthday replacement, identify the legal issuer and qualifying affiliates; shared branding alone does not establish the relationship. Obtain matching same-letter quotes and written confirmation of the 24-month history and replacement terms. If invoking the outside-insurer exception, ask SHIP or the insurance department to review the required facts."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Local treatment and referral checks",
+      "text": "Will your Ohio Valley care still work?",
       "id": "local-care"
     },
     {
       "type": "paragraph",
-      "content": "Northern panhandle residents should include Ohio and Pennsylvania treatment sites. In southern counties, list regional specialists and any Virginia referrals. Check the exact hospital, dialysis center, infusion location and equipment supplier, including authorization and routine out-of-area care under an Advantage plan."
+      "content": "A Wheeling resident may see a cardiologist in Ohio and have testing in West Virginia. With Original Medicare, ask each provider about Medicare participation and assignment. For an Advantage plan, request a network check for the Ohio office, the testing facility and the physician interpreting the results. Use your West Virginia residential ZIP code to identify the plans you can join."
+    },
+    {
+      "type": "paragraph",
+      "content": "If Medicaid has helped with cost sharing, ask both billing offices what you would owe after the change. Do not carry a previous zero balance forward as your expected copay."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "ESRD, treatment access and existing insurance",
+      "text": "Dialysis, transplant referrals and payment order",
       "id": "esrd"
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s [ESRD guide](https://www.medicare.gov/basics/end-stage-renal-disease) explains that dialysis coverage commonly starts in the fourth month, with exceptions such as qualifying home-dialysis training. Transplant timing follows different rules. Ask Social Security to confirm your exact entitlement date."
+      "content": "For ESRD, Medicare usually begins with the fourth month of regular dialysis. Qualifying home dialysis training can permit an earlier start. For a transplant, have Social Security review the admission and procedure dates. Medicare Advantage is an option for people with ESRD, subject to enrollment requirements."
     },
     {
       "type": "paragraph",
-      "content": "An employer plan may remain primary during an ESRD coordination period. For disability-based Medicare, employer size and the type of coverage can also affect payment order. Use [Medicare’s who-pays-first guidance](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first) and your benefits administrator before dropping coverage. Review dialysis facilities, transplant centers, specialists and medication administration separately from the monthly premium."
+      "content": "If a spouse’s employer plan covers you, ask its benefits office to document when the 30-month ESRD coordination period ends. Have the dialysis unit and out-of-state transplant center update their billing records separately."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prepare before changing your coverage",
+      "text": "How to time a birthday application",
       "id": "apply"
     },
     {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Confirm your Medicare eligibility reason and Part A/B effective dates. Save Social Security notices.",
-        "Ask West Virginia SHIP and the insurer whether a protected Medigap application right applies, which letter is offered, and whether there is a deadline or waiting period. Keep retroactive award notices and proof of prior coverage.",
-        "Compare your doctors, treatment facilities and prescriptions under each coverage route. Get written plan documents and an effective date.",
-        "Keep current coverage until replacement approval and coordination are confirmed. Review again when you reach 65."
-      ],
-      "ordered": true
+        "For a July 28 birthday, start with July 1. The application period ends 60 days after July 1. Apply early enough to resolve questions about eligibility.",
+        "Ask the insurer to confirm when your existing policy completes 24 continuous months. The law tests that date against the proposed replacement start, which may fall outside the application window.",
+        "If necessary, request a delayed start of up to 90 days after applying to coordinate coverage. Obtain both dates in writing before terminating the old policy."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prescription costs and financial help",
+      "text": "If Medicaid paid your premiums or prescriptions",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "Medigap does not provide modern Part D prescription coverage. With Original Medicare, compare a separate drug plan; most Medicare Advantage plans include drug coverage. Ask West Virginia SHIP about Medicaid, [MSPs](/faqs/medicare-savings-programs/) and [Extra Help applications](https://www.ssa.gov/medicare/part-d-extra-help) if premiums or prescriptions are difficult to afford."
+      "content": "Ask which benefits are ending and whether you still qualify for a [Medicare Savings Program](/faqs/medicare-savings-programs/). Use the [West Virginia cost assistance guide](/medicare-by-state/west-virginia/help-paying-medicare-costs/) to find help applying. Check your Extra Help status separately before estimating the cost of your next refill."
     },
     {
       "type": "paragraph",
-      "content": "For state application routes, see [help paying Medicare costs in West Virginia](/medicare-by-state/west-virginia/help-paying-medicare-costs/). Assistance eligibility is separate from Medigap acceptance."
+      "content": "With Original Medicare, review stand-alone [West Virginia Part D plans](/medicare-part-d/west-virginia/). With Advantage, check whether drug benefits are included. Compare the same drugs and pharmacy using your updated assistance level."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What changes at age 65?",
+      "text": "What happens when you reach 65?",
       "id": "turning-65"
     },
     {
       "type": "paragraph",
-      "content": "If you have Part B, reaching 65 starts a new federal Medigap open enrollment opportunity. [Medicare’s Medigap buying guidance](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy) describes this six-month period. Recheck available letters and prices rather than assuming an under-65 policy remains your best fit. Changing Medigap and changing Medicare Advantage or Part D involve separate rules."
+      "content": "If Part B is already active, the month you turn 65 starts six months of federal Medigap open enrollment. You can shop for a first supplement without the birthday rule’s coverage history. If you want to leave Advantage, coordinate the Medicare election and any drug coverage with the supplement start date."
     },
     {
       "type": "heading",
@@ -247,11 +222,7 @@
     },
     {
       "type": "paragraph",
-      "content": "For prescription comparisons, see our [West Virginia Part D guide](/medicare-part-d/west-virginia/). Use the coverage year and plan IDs shown there, then verify current details and apply your own assistance status."
-    },
-    {
-      "type": "paragraph",
-      "content": "Review [changing Medicare coverage in West Virginia](/medicare-by-state/west-virginia/changing-medicare-coverage/) before replacing an existing policy. Initial enrollment and later replacement rights are separate."
+      "content": "Explore the [West Virginia Medicare hub](/medicare-by-state/west-virginia/) or review [how to change coverage](/medicare-by-state/west-virginia/changing-medicare-coverage/) before ending a policy."
     },
     {
       "type": "heading",
@@ -260,40 +231,35 @@
       "id": "sources"
     },
     {
-      "type": "paragraph",
-      "content": "Sources checked December 11, 2026. Older agency guides are identified by edition; their historical premiums are not presented as current quotes. Verify the coverage year, current premium, application protection and personal eligibility before enrolling."
-    },
-    {
       "type": "list",
       "items": [
         "[Medicare disability and ALS timing](https://www.medicare.gov/basics/get-started-with-medicare/before-65)",
         "[NAIC state Medigap rules, May 2026](https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf)",
-        "[West Virginia current supplement rule, effective June 2025](https://www.wvinsurance.gov/Resources_Policy-Legislation_Insurance-Rules)",
         "[West Virginia Code 33-15F-1](https://code.wvlegislature.gov/33-15F-1/)",
-        "[West Virginia insurance consumer services](https://www.wvinsurance.gov/Consumer-Services-L-H)",
         "[Federal eligibility](https://www.medicare.gov/basics/get-started-with-medicare/other-paths)",
         "[ESRD timing](https://www.medicare.gov/basics/end-stage-renal-disease)",
         "[Coordination of benefits](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first)",
         "[Medigap at 65](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)",
         "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
         "[West Virginia SHIP](https://www.shiphelp.org/ships/west-virginia/)",
-        "[Medicare standardized supplement benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)"
-      ],
-      "ordered": false
+        "[Medicare standardized supplement benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)",
+        "[West Virginia insurance rule 114-24, section 9](https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-114-24-9)",
+        "[Original Medicare and Medicare Advantage compared](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Does West Virginia’s birthday rule guarantee my first Medigap policy before 65?",
-      "a": "No. It is a replacement right for existing policyholders with the required continuous coverage. It generally limits replacements to the same issuer or an affiliate and same-or-lesser benefits, subject to a narrow exception."
+      "q": "Can I combine 12 months with each of two companies?",
+      "a": "The West Virginia birthday provision looks at how long the current policy has been in force. Adding time on a previous policy does not meet that requirement."
     },
     {
-      "q": "Is Medigap Plan A the same as Medicare Part A?",
-      "a": "No. Part A is Medicare hospital insurance. Medigap Plan A is a private supplemental policy with standardized benefits."
+      "q": "Is my deadline 60 days after my birthday?",
+      "a": "Count from the first day of the month in which your birthday falls, even for a birthday late in the month."
     },
     {
-      "q": "Will I have another Medigap opportunity at 65?",
-      "a": "Yes. Having Part B when you turn 65 gives you a new age-65 Medigap open enrollment opportunity. Review your policy options and prices during that window."
+      "q": "Does losing Medicaid at 64 rule out all assistance?",
+      "a": "No. The age restriction concerns one Medigap purchase protection. Request a separate review of premium help, prescription assistance and plan enrollment options."
     }
   ],
   "sources": [
@@ -306,16 +272,8 @@
       "https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf"
     ],
     [
-      "West Virginia current supplement rule, effective June 2025",
-      "https://www.wvinsurance.gov/Resources_Policy-Legislation_Insurance-Rules"
-    ],
-    [
       "West Virginia Code 33-15F-1",
       "https://code.wvlegislature.gov/33-15F-1/"
-    ],
-    [
-      "West Virginia insurance consumer services",
-      "https://www.wvinsurance.gov/Consumer-Services-L-H"
     ],
     [
       "Federal eligibility",
@@ -344,6 +302,15 @@
     [
       "Medicare standardized supplement benefits",
       "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+    ],
+    [
+      "West Virginia insurance rule 114-24, section 9",
+      "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-114-24-9"
+    ],
+    [
+      "Original Medicare and Medicare Advantage compared",
+      "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
     ]
-  ]
+  ],
+  "modified": "2026-12-21"
 }

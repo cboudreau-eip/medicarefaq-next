@@ -4,28 +4,32 @@
   "name": "Utah",
   "title": "Medicare Under 65 in Utah: Eligibility and Coverage",
   "seoTitle": "Medicare Under 65 in Utah: Eligibility and Coverage",
-  "description": "Compare Medicare before 65 in Utah, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
-  "checked": "December 11, 2026",
+  "description": "Find out who can use Utah’s Medigap birthday rule before 65, what a first-time buyer can request and how to compare travel for specialty care.",
+  "checked": "December 21, 2026",
   "date": "2026-12-11",
   "ship": "Utah SHIP",
   "phone": "1-800-541-7735",
   "shipUrl": "https://daas.utah.gov/seniors/",
   "path": "/medicare-by-state/utah/medicare-under-65/",
   "keyTakeaways": [
-    "Federal eligibility rules determine when Medicare starts; state supplement rights are a separate question.",
-    "Utah does not require under-65 supplement offers; its birthday election is for existing policyholders with their current issuer.",
-    "Compare doctors, prescriptions and total costs, then review your options again at 65."
+    "Utah does not generally require insurers to sell a first Medigap policy to someone under 65.",
+    "An existing supplement can give you a birthday choice within the same company.",
+    "For care along the Wasatch Front, verify each location on the referral before choosing a plan."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Medicare before 65 works in Utah",
+      "text": "Which insurance card do you already carry?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Utah residents receiving Medicare before 65 should establish whether an insurer will sell them a supplement before comparing benefit letters. The state’s birthday replacement rule helps certain existing policyholders, but it does not turn a person without Medigap into an eligible first-time buyer."
+      "content": "If you live in Utah and have a birthday coming up, look at the name of your policy. A Medicare Supplement card with a letter such as G or N puts you in a different position from a Medicare Advantage membership card. Only an existing supplement can qualify for Utah’s annual Medigap election."
+    },
+    {
+      "type": "paragraph",
+      "content": "If you just learned you qualify for Medicare, start with the federal dates below. A disability award alone does not reserve a Utah supplement."
     },
     {
       "type": "table",
@@ -50,173 +54,141 @@
     },
     {
       "type": "paragraph",
-      "content": "Review [Medicare’s eligibility pathways](https://www.medicare.gov/basics/get-started-with-medicare/other-paths). For free local counseling, contact [Utah SHIP](https://daas.utah.gov/seniors/) at **1-800-541-7735**. The optional coverage-comparison form below does not apply for Social Security benefits or determine Medicare eligibility."
+      "content": "For free counseling, call [Utah SHIP](https://daas.utah.gov/seniors/) at **1-800-541-7735**. The comparison form below cannot enroll you in Medicare or establish eligibility."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Utah’s birthday rule does not create first-time under-65 access",
+      "text": "Buying your first policy or changing an existing one",
       "id": "utah-medigap-rights"
     },
     {
-      "type": "paragraph",
-      "content": "Utah’s 2025 Health Insurance Market Report states that the state does not require insurers to offer Medicare Supplements to beneficiaries under 65. A voluntary offer may still exist. Confirm availability, underwriting and price directly before replacing current coverage."
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "*First purchase.** The Utah Insurance Department’s 2025 market report says insurers have no general obligation to offer supplements below 65. Request an under-65 application for your eligibility category. Ask whether health questions affect approval and whether a specific coverage loss gives you additional rights. Keep your existing insurance while you investigate."
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "*Already insured.** Utah’s annual election starts on your birthday and ends 60 days later. Your current issuer must make available the standardized policies it currently offers with equal or lesser benefits. The rule excludes innovative extra benefits from that comparison. It gives you no automatic right to move to another company."
+      ]
     },
     {
       "type": "paragraph",
-      "content": "The insurance department’s birthday-rule guidance explains an annual election beginning on the birthday and ending 60 days later. It allows existing policyholders to choose equal or lesser standardized benefits with their current issuer without health underwriting. It is not a general right to buy a first supplement or switch to any insurer."
-    },
-    {
-      "type": "paragraph",
-      "content": "The state’s supplement comparison resources explain that disability rates may differ from older-enrollee rates. Their representative premiums are not individual quotes. At 65, compare your new enrollment opportunity and prices again."
-    },
-    {
-      "type": "paragraph",
-      "content": "State and issuer sources: [Utah 2025 Health Insurance Market Report](https://insurance.utah.gov/wp-content/uploads/2025HealthMarketReport.pdf); [Utah Medicare and supplement comparison resources](https://insurance.utah.gov/consumers/health-insurance/medicare/); [Utah supplement birthday election rule](https://insurance.utah.gov/wp-content/uploads/146-11Amend8-1-2025.pdf)."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: a 61-year-old in Medicare Advantage hears about Utah’s birthday rule. Because that person does not already hold a supplement with the issuer, the birthday provision is not a first-purchase guarantee. Check actual offers before leaving Advantage."
+      "content": "The insurer cannot use health underwriting to raise your rate or add a new preexisting-condition exclusion under this election. The premium can change with the plan selected in your rating class. Read the [Utah birthday rule guide](/blog/utah-birthday-rule/) before submitting the request."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare coverage and carriers using the same facts",
+      "text": "A Utah Plan G owner considering Plan N",
       "id": "plan-comparisons"
     },
     {
-      "type": "table",
-      "headers": [
-        "State comparison",
-        "What to compare",
-        "Important limit"
-      ],
-      "rows": [
-        [
-          "First supplement",
-          "Obtain an under-65 acceptance decision",
-          "No general state sales mandate"
-        ],
-        [
-          "Existing-policy birthday change",
-          "Compare same-issuer equal or lesser benefits",
-          "Not unrestricted carrier switching"
-        ],
-        [
-          "SELECT versus conventional",
-          "Review required providers",
-          "Same letter does not erase network terms"
-        ]
-      ]
+      "type": "paragraph",
+      "content": "Ask your insurer to identify the letters it considers eligible under the birthday provision. If N is an option, calculate the annual premium savings against the office and emergency visit copays that may apply. Plan G pays Part B excess charges and Plan N does not. Both leave the Part B deductible to you."
     },
     {
       "type": "paragraph",
-      "content": "Use [Medicare’s standardized Medigap chart](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits) when comparing lettered policies. Plan A leaves the Part A deductible and skilled-nursing coinsurance unpaid. Plan G includes those benefits; Plan N has specified office and emergency-room copays and does not cover Part B excess charges. Neither G nor N covers the Part B deductible. Plans C and F are unavailable to people newly eligible for Medicare from January 1, 2020 onward. Availability and acceptance must be checked separately from benefits."
+      "content": "For example, a $25 monthly reduction leaves $300 a year to offset new expenses. Ask your specialists whether they accept assignment. Then count how often you saw them last year. A second carrier’s advertised Plan N price is useful only after it confirms that it will accept your application."
+    },
+    {
+      "type": "paragraph",
+      "content": "Compare the [Utah supplement options](/medicare-supplement-plans/utah/) using current written quotes for your age and county. If offered a Medicare SELECT policy, check its hospital restrictions before assuming it works like a conventional supplement."
     },
     {
       "type": "table",
       "headers": [
-        "Coverage route",
-        "What to compare",
-        "Question for the carrier"
+        "Coverage",
+        "What to verify",
+        "Cost to include"
       ],
       "rows": [
         [
-          "Original Medicare + Medigap (if available and eligible) + Part D",
-          "Medigap access, premium and uncovered cost sharing; separate prescription coverage",
-          "Will you issue this exact letter under my eligibility category and start date?"
+          "Original Medicare with Medigap if eligible",
+          "Current issuer’s eligible birthday options",
+          "Extra visit costs if moving to N"
         ],
         [
-          "Medicare Advantage, often with Part D",
-          "County service area, specialist/hospital network, prior authorization, medical annual limit and drug coverage",
-          "Are my treating clinicians and facilities in this specific plan’s network?"
+          "Medicare Advantage",
+          "Imaging site and surgical facility authorization",
+          "Facility fees and travel"
         ],
         [
-          "Original Medicare with other coverage",
-          "Employer, retiree, Medicaid or other benefits and coordination",
-          "Which payer is primary, and what changes if I enroll or leave?"
+          "Prescription coverage",
+          "Stand-alone Part D with Original Medicare or drug benefits included in an Advantage plan",
+          "Premium and yearly pharmacy spending after assistance"
         ]
       ]
-    },
-    {
-      "type": "paragraph",
-      "content": "For a fair Medigap carrier comparison, request written quotes using the same plan letter, age, ZIP code, eligibility reason, tobacco status and effective date. Ask about discounts, rate changes and whether a pre-existing-condition waiting period applies to your circumstances. Compare the actual insurer and policy, not just a familiar brand."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use our [Utah Medigap guide](/medicare-supplement-plans/utah/) and [Utah Medicare hub](/medicare-by-state/utah/) for the broader choice. A carrier’s presence in Utah does not prove it offers your desired policy under your enrollment circumstances. This guide does not rank insurers or supply personalized quotes."
-    },
-    {
-      "type": "paragraph",
-      "content": "Compare Part D plans with the same prescriptions, doses, quantities and pharmacies. Check restrictions and annual costs after any assistance. For Advantage, include expected medical copays and the medical out-of-pocket limit. Record the coverage year and quote date. Medigap cannot pay an Advantage plan’s cost sharing."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use the insurer contacts linked from Utah’s official supplement comparison resource to request matching under-65 offers. Record the legal issuer, benefit letter, underwriting decision and effective date. Compare a conventional policy separately from Medicare SELECT, which can impose provider restrictions. A carrier’s age-65 listing does not establish an under-65 offer; do not rank unavailable quotes against obtainable coverage."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Local treatment and referral checks",
+      "text": "From southern Utah to a Salt Lake City specialist",
       "id": "local-care"
     },
     {
       "type": "paragraph",
-      "content": "For residents referred to Salt Lake City from rural Utah, confirm the referral destination, specialists and treatment facilities. In southern Utah, include any Nevada referrals. Compare repeated treatment travel and network rules, including dialysis, infusion services and medical equipment."
+      "content": "Consider a patient in Cedar City who has imaging in St. George and surgery in Salt Lake City. Ask each Advantage carrier to check all three locations under the plan ID offered at home. Request the cost of a hospital outpatient scan and a freestanding scan, plus the authorization requirements for each."
+    },
+    {
+      "type": "paragraph",
+      "content": "Under Original Medicare, confirm that the doctors accept Medicare and ask about assignment. Add transportation and overnight costs to either estimate. A cheaper scan may mean an extra day on the road."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "ESRD, treatment access and existing insurance",
+      "text": "If you are training for home dialysis",
       "id": "esrd"
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s [ESRD guide](https://www.medicare.gov/basics/end-stage-renal-disease) explains that dialysis coverage commonly starts in the fourth month, with exceptions such as qualifying home-dialysis training. Transplant timing follows different rules. Ask Social Security to confirm your exact entitlement date."
+      "content": "Ask the renal team whether the training meets Medicare’s conditions for coverage beginning in the first month of dialysis. The usual start for regular dialysis is month four. A transplant evaluation alone does not establish the Medicare effective date. Confirm timing with Social Security."
     },
     {
       "type": "paragraph",
-      "content": "An employer plan may remain primary during an ESRD coordination period. For disability-based Medicare, employer size and the type of coverage can also affect payment order. Use [Medicare’s who-pays-first guidance](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first) and your benefits administrator before dropping coverage. Review dialysis facilities, transplant centers, specialists and medication administration separately from the monthly premium."
+      "content": "People with ESRD can consider Medicare Advantage. Verify the supplier delivering equipment, the backup dialysis center and the transplant hospital. If you also have employer coverage, ask the benefits administrator to identify the primary payer for each treatment date."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prepare before changing your coverage",
+      "text": "Before agreeing to a lower premium",
       "id": "apply"
     },
     {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Confirm your Medicare eligibility reason and Part A/B effective dates. Save Social Security notices.",
-        "Ask Utah SHIP and the insurer whether a protected Medigap application right applies, which letter is offered, and whether there is a deadline or waiting period. Keep retroactive award notices and proof of prior coverage.",
-        "Compare your doctors, treatment facilities and prescriptions under each coverage route. Get written plan documents and an effective date.",
-        "Keep current coverage until replacement approval and coordination are confirmed. Review again when you reach 65."
-      ],
-      "ordered": true
+        "Request the current policy’s schedule of benefits and the proposed replacement schedule from the same legal issuer.",
+        "Highlight each benefit that goes away. Ask whether moving back later could require medical underwriting.",
+        "Obtain the acceptance letter and coordinated effective dates. If you have Advantage instead, check when you can change Medicare plans independently of your birthday."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prescription costs and financial help",
+      "text": "Prescription and premium assistance in Utah",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "Medigap does not provide modern Part D prescription coverage. With Original Medicare, compare a separate drug plan; most Medicare Advantage plans include drug coverage. Ask Utah SHIP about Medicaid, [MSPs](/faqs/medicare-savings-programs/) and [Extra Help applications](https://www.ssa.gov/medicare/part-d-extra-help) if premiums or prescriptions are difficult to afford."
+      "content": "List prescriptions that arrive by mail and those you need locally on short notice. Use [Utah’s Part D guide](/medicare-part-d/utah/) to compare both pharmacy arrangements for Original Medicare. A Medicare Advantage plan may include drug coverage with its own pharmacy network."
     },
     {
       "type": "paragraph",
-      "content": "For state application routes, see [help paying Medicare costs in Utah](/medicare-by-state/utah/help-paying-medicare-costs/). Assistance eligibility is separate from Medigap acceptance."
+      "content": "Review [Utah application contacts](/medicare-by-state/utah/help-paying-medicare-costs/) for help with premiums and request a screening for [Medicare Savings Programs](/faqs/medicare-savings-programs/) and Part D Extra Help. Take a recent Social Security benefit statement to your counseling appointment."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What changes at age 65?",
+      "text": "At 65 you can look beyond the current issuer",
       "id": "turning-65"
     },
     {
       "type": "paragraph",
-      "content": "If you have Part B, reaching 65 starts a new federal Medigap open enrollment opportunity. [Medicare’s Medigap buying guidance](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy) describes this six-month period. Recheck available letters and prices rather than assuming an under-65 policy remains your best fit. Changing Medigap and changing Medicare Advantage or Part D involve separate rules."
+      "content": "The first month you are at least 65 and have Part B starts federal Medigap open enrollment. For six months, compare eligible policies across Utah insurers without health underwriting. This opportunity matters even if you had no supplement at all before your birthday."
     },
     {
       "type": "heading",
@@ -247,25 +219,13 @@
     },
     {
       "type": "paragraph",
-      "content": "For prescription comparisons, see our [Utah Part D guide](/medicare-part-d/utah/). Use the coverage year and plan IDs shown there, then verify current details and apply your own assistance status."
-    },
-    {
-      "type": "paragraph",
-      "content": "Already hold a supplement? See the [Utah birthday rule guide](/blog/utah-birthday-rule/) for replacement context. Initial purchase and replacement rights are separate."
-    },
-    {
-      "type": "paragraph",
-      "content": "Already have coverage and considering a replacement? Read [Changing Medicare Coverage in Utah](/medicare-by-state/utah/changing-medicare-coverage/) for state Medigap protections, federal election windows and steps to coordinate the transition."
+      "content": "Explore the [Utah Medicare hub](/medicare-by-state/utah/) or review [how to change coverage](/medicare-by-state/utah/changing-medicare-coverage/) before ending a policy."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review notes",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 11, 2026. Older agency guides are identified by edition; their historical premiums are not presented as current quotes. Verify the coverage year, current premium, application protection and personal eligibility before enrolling."
     },
     {
       "type": "list",
@@ -280,23 +240,23 @@
         "[Medigap at 65](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)",
         "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
         "[Utah SHIP](https://daas.utah.gov/seniors/)",
-        "[Medicare standardized supplement benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)"
-      ],
-      "ordered": false
+        "[Medicare standardized supplement benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)",
+        "[Original Medicare and Medicare Advantage compared](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Can Utah’s birthday rule help me buy my first Medigap policy before 65?",
-      "a": "The birthday provision is for existing Medigap policyholders choosing qualifying coverage with their current issuer. It does not create a general first-purchase right. Ask SHIP and issuers about any other applicable protection or voluntary offer."
+      "q": "Can I use my birthday to buy my first supplement in Utah?",
+      "a": "No. The annual election applies to someone who already has Medicare supplement insurance with that issuer."
     },
     {
-      "q": "Is Medigap Plan A the same as Medicare Part A?",
-      "a": "No. Part A is Medicare hospital insurance. Medigap Plan A is a private supplemental policy with standardized benefits."
+      "q": "Will changing letters keep my current premium?",
+      "a": "The insurer can charge the rate for the new plan in your rating class. Request the new amount in writing."
     },
     {
-      "q": "Will I have another Medigap opportunity at 65?",
-      "a": "Yes. Having Part B when you turn 65 gives you a new age-65 Medigap open enrollment opportunity. Review your policy options and prices during that window."
+      "q": "Does a Utah Advantage plan pay my Medigap benefits?",
+      "a": "These are separate ways to cover medical costs. Medigap helps with Original Medicare and cannot pay Advantage copays."
     }
   ],
   "sources": [
@@ -343,6 +303,11 @@
     [
       "Medicare standardized supplement benefits",
       "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+    ],
+    [
+      "Original Medicare and Medicare Advantage compared",
+      "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
     ]
-  ]
+  ],
+  "modified": "2026-12-21"
 }
