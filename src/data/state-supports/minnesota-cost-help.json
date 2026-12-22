@@ -4,290 +4,180 @@
   "name": "Minnesota",
   "title": "Help Paying Medicare Costs in Minnesota",
   "seoTitle": "Help Paying Medicare Costs in Minnesota",
-  "description": "Find Minnesota Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
-  "checked": "December 8, 2026",
+  "description": "Choose the right option on Minnesota DHS-3876, check household asset limits and see how Medicare savings work alongside Medical Assistance.",
+  "checked": "December 22, 2026",
   "date": "2026-12-08",
   "ship": "Minnesota Aging Pathways",
   "phone": "1-800-333-2433",
   "shipUrl": "https://mn.gov/aging-pathways/medicare/help-with-medicare-costs/",
   "path": "/medicare-by-state/minnesota/help-paying-medicare-costs/",
   "keyTakeaways": [
-    "Minnesota uses its own MSP asset rules and an application for certain populations; do not assume a generic national chart or ordinary MNsure application fits your situation.",
-    "Match the help to the cost: Medicare premiums, medical bills or prescriptions.",
-    "The optional insurance-comparison form does not apply for government assistance."
+    "A checkbox on DHS-3876 limits the review to Medicare savings.",
+    "Minnesota sets an $18,000 asset limit for households of two or more in three savings groups.",
+    "The standard $20 monthly income deduction applies once per eligible household."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the Medicare cost you need help paying",
+      "text": "Before you check the box on Minnesota’s DHS-3876",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Minnesota residents can ask for help with Medicare premiums and medical bills through a Medicare Savings Program. The county or Tribal agency handling your application determines eligibility, while Minnesota Aging Pathways provides free Medicare counseling. Start with the type of assistance you need and the correct application for everyone in the household who is applying."
+      "content": "The first numbered page of Minnesota’s application asks whether you want **only Medicare Savings Programs**. Pause there if you also want Medical Assistance (MA) to help with expenses Medicare leaves unpaid. Checking that box tells the agency to limit what it reviews."
     },
     {
       "type": "table",
       "headers": [
-        "Cost causing difficulty",
-        "Where to start"
+        "What you want the agency to consider",
+        "How to handle the question"
       ],
       "rows": [
         [
-          "Part B premium deducted from Social Security",
-          "State Medicare Savings Program screening"
+          "Only help with Medicare costs",
+          "Select the Medicare savings only box"
         ],
         [
-          "Medicare-covered medical deductibles or copays",
-          "Ask about QMB and any separate full-Medicaid eligibility"
+          "Both MA and Medicare savings",
+          "Leave that restriction unchecked and complete the applicable MA questions"
         ],
         [
-          "Prescription premiums or pharmacy bills",
-          "Extra Help and applicable state drug assistance"
-        ],
-        [
-          "An unclear notice or coverage choice",
-          "Minnesota Aging Pathways counseling"
+          "Help paying for long-term care",
+          "Ask your county or Tribal agency about DHS-3531"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "For free counseling, contact [Minnesota Aging Pathways](https://mn.gov/aging-pathways/medicare/help-with-medicare-costs/) at **1-800-333-2433**. For an overview of coverage choices, see the [Minnesota Medicare hub](/medicare-by-state/minnesota/). The optional form below compares insurance coverage; it does not submit an MSP, Medicaid or drug-assistance application."
+      "content": "If you already turned in the form and selected the wrong option, contact the agency handling your case. Ask what it needs to review the additional coverage."
+    },
+    {
+      "type": "paragraph",
+      "content": "For free counseling, call [Minnesota Aging Pathways](https://mn.gov/aging-pathways/medicare/help-with-medicare-costs/) at **1-800-333-2433**. The plan comparison form below does not submit an application for financial assistance."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Medicare Savings Programs: the national framework",
+      "text": "Which Minnesota programs work with MA?",
       "id": "medicare-savings-programs"
     },
     {
-      "type": "table",
-      "headers": [
-        "Program or benefit",
-        "What it generally helps pay",
-        "What to confirm"
-      ],
-      "rows": [
-        [
-          "QMB",
-          "Part A premium if owed, Part B premium and Medicare-covered medical cost sharing",
-          "Eligibility, effective date and QMB billing protection"
-        ],
-        [
-          "SLMB and QI-type assistance",
-          "Part B premium",
-          "The state category name, eligibility and renewal rules"
-        ],
-        [
-          "QDWI",
-          "Part A premium for certain disabled people returning to work",
-          "Whether this narrower working-disability pathway applies"
-        ],
-        [
-          "Full Medicaid",
-          "Potential additional benefits under separate rules",
-          "Whether you need a broader application or review"
-        ]
-      ]
+      "type": "paragraph",
+      "content": "Minnesota’s [health care application](https://edocs.dhs.state.mn.us/lfserver/Public/DHS-3876-ENG) explains that some people can have MA alongside Qualified Medicare Beneficiary (QMB), Service Limited Medicare Beneficiary (SLMB) or Qualified Working Disabled (QWD) assistance. Qualifying Individual (QI) is for people who do not qualify for other Medicaid benefits."
     },
     {
       "type": "paragraph",
-      "content": "QMB, SLMB and QI also qualify recipients for Part D Extra Help. QDWI is a different, narrower program; do not assume it provides the same package. [Medicare.gov explains the national framework](https://www.medicare.gov/basics/costs/help/medicare-savings-programs). Our [national Medicare Savings Programs guide](/faqs/medicare-savings-programs/) covers the program differences; use the state-specific instructions below for your application."
+      "content": "QMB covers the Part B premium and Part A premiums if due. Providers cannot collect Medicare cost sharing for covered Part A or B services during QMB enrollment. SLMB and QI pay Part B premiums only. Compare the [national program descriptions](/faqs/medicare-savings-programs/) if you see different wording on a federal notice."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Minnesota eligibility and state-specific rules",
+      "text": "Check the household size Minnesota uses",
       "id": "eligibility"
     },
     {
       "type": "paragraph",
-      "content": "[Minnesota’s MSP asset policy](https://hcopub.dhs.state.mn.us/epm/4_2_3_1.htm) lists a $10,000 limit for a household of one and $18,000 for a household of two or more for QMB, SLMB and QI. The separate working-disabled category has $4,000 and $6,000 limits. These published amounts were checked December 8, 2026; ask the agency which assets count and how it determines your household."
-    },
-    {
-      "type": "paragraph",
-      "content": "Income eligibility is a separate calculation. A bank balance, an old denial or a federal summary alone does not establish the result. [Minnesota Aging Pathways](https://mn.gov/aging-pathways/medicare/help-with-medicare-costs/) can help you identify the program and gather the evidence for an application."
+      "content": "Suppose you and your spouse have $16,000 in countable assets. If the agency treats you as a household of two, that total falls below Minnesota’s limit for three programs. The separate working disability benefit has a lower ceiling."
     },
     {
       "type": "table",
       "headers": [
-        "Minnesota question",
-        "What to check"
+        "Minnesota asset limits",
+        "One person",
+        "Two or more"
       ],
       "rows": [
         [
-          "Savings above a national chart’s figure",
-          "Use Minnesota’s applicable category, household and countable-asset rules."
+          "QMB, SLMB or QI",
+          "$10,000",
+          "$18,000"
         ],
         [
-          "Only asking for Medicare cost help",
-          "Review the DHS-3876 application instructions."
-        ],
-        [
-          "Other family members also need coverage",
-          "Check whether everyone applying meets the form’s criteria."
+          "QWD",
+          "$4,000",
+          "$6,000"
         ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "The [state asset policy](https://hcopub.dhs.state.mn.us/epm/4_2_3_1.htm) ties the limit to household composition. Ask which members and accounts were included before comparing a balance with the table."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Send the application to the right agency",
+      "id": "apply"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Download DHS-3876 and use Attachment C to locate your county or Tribal agency. You may also request a mailed form.",
+        "Gather statements showing wages, benefit payments and current account values. Complete the questions as fully as you can and sign the form.",
+        "Mail, fax or deliver it to the agency in Attachment C. Keep the date of submission and respond to follow-up requests."
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "How to apply in Minnesota",
-      "id": "apply"
-    },
-    {
-      "type": "paragraph",
-      "content": "The [Application for Certain Populations, DHS-3876](https://edocs.dhs.state.mn.us/lfserver/Public/DHS-3876-ENG), revised November 2026, includes people requesting only Medicare cost help. It also covers several aged, blind, disabled and Medicare-related situations. Its opening instructions require every person applying to fit at least one listed category; other household situations may need a different application."
-    },
-    {
-      "type": "paragraph",
-      "content": "Complete and sign the form, attach the records it requests and submit it to the county or Tribal agency identified in the instructions. Minnesota Aging Pathways can help at **1-800-333-2433**. If nursing-home or qualifying home-based long-term care is also needed, the form directs you to the separate DHS-3531 process and an agency consultation."
-    },
-    {
-      "type": "list",
-      "items": [
-        "Identify the expense and ask to be screened for all relevant assistance categories.",
-        "Use the official application route and gather the records it requests.",
-        "Keep a copy and submission confirmation; note where follow-up documents must go.",
-        "Read the decision for the category, effective date and any next steps."
-      ],
-      "ordered": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Separate assistance eligibility from your drug plan and payment schedule",
+      "text": "How Minnesota applies one $20 deduction",
       "id": "state-programs"
     },
     {
       "type": "paragraph",
-      "content": "Minnesota Aging Pathways identifies MSPs, federal Extra Help and medication-assistance resources as different ways to address costs. Ask for help matching the expense to the program: a Part B premium deduction and an uncovered prescription may require different solutions."
+      "content": "The [Minnesota income manual](https://hcopub.dhs.state.mn.us/epm/4_2_3_3.htm) gives an eligible household one $20 standard deduction per month. It applies first to unearned income. If only $12 of that deduction is used against unearned income, the remaining $8 can apply to wages."
     },
     {
       "type": "paragraph",
-      "content": "Once assistance is confirmed, compare drug coverage using the same prescriptions and pharmacies. If you rely on a manufacturer or foundation program, ask that program and the plan how coverage coordinates before switching. A payment schedule may make bills easier to manage, but it does not establish eligibility for a subsidy."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: a Duluth resident is worried that savings above a generic federal chart automatically rule out help. The resident should request a Minnesota calculation and identify which household members are applying. The agency must still review income, countable assets and other requirements; the state’s higher figure is not an approval by itself."
+      "content": "The income ceilings are 100% of the federal poverty guidelines for QMB, 120% for SLMB and 135% for QI. Ask the agency to use the current year’s figures. QWD has a 200% ceiling and can pay Part A premiums for eligible workers with disabilities. See [Minnesota Medicare under 65](/medicare-by-state/minnesota/medicare-under-65/) for related questions."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Extra Help, pharmacy costs and QMB billing",
+      "text": "Where Part D assistance comes from",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "If you are not automatically eligible for Extra Help, use [Social Security’s Extra Help application](https://www.ssa.gov/medicare/part-d-extra-help) to request screening. Extra Help assists with Part D costs; it does not replace the state application for Medicare premium assistance. State MSP and direct federal Extra Help applications have different eligibility processes."
-    },
-    {
-      "type": "paragraph",
-      "content": "If you have QMB and receive a bill for Medicare-covered medical cost sharing, show the provider your Medicare and Medicaid/QMB information and request a billing review for the service date. Keep copies of the bill and notices. [CMS describes the federal QMB billing protection](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program). Noncovered services are a separate issue; ask what the bill is for before assuming every charge is prohibited."
-    },
-    {
-      "type": "paragraph",
-      "content": "The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) spreads covered drug payments across the calendar year. It does not reduce the total drug cost. When affordability is the problem, check assistance and coverage before treating payment spreading as a discount."
+      "content": "QMB, SLMB and QI bring automatic Extra Help with prescriptions. If you have no automatic qualifying benefit, [Social Security takes separate applications](https://www.ssa.gov/medicare/part-d-extra-help). A QWD decision alone does not establish the same drug subsidy."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare plans and carriers after checking assistance",
+      "text": "Compare expenses after the decision",
       "id": "compare-plans"
     },
     {
       "type": "paragraph",
-      "content": "An MSP award is not a Medicare Advantage policy or Medigap policy. A carrier’s advertised Part B premium reduction is not an MSP approval. Before changing insurance, confirm what assistance you receive and how it affects the comparison."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Coverage",
-        "Compare across carriers using the same inputs"
-      ],
-      "rows": [
-        [
-          "Medicare Advantage",
-          "Exact county and plan ID, doctors, hospitals, prescriptions, medical cost sharing and compatibility with Medicaid if applicable"
-        ],
-        [
-          "Part D",
-          "The same drug names, doses, quantities and pharmacies; estimated annual cost after confirmed assistance"
-        ],
-        [
-          "Medigap",
-          "State-specific benefit design, actual premium, enrollment rights and whether the coverage is appropriate given other benefits"
-        ]
-      ]
-    },
-    {
-      "type": "paragraph",
-      "content": "For policy information, see the [Minnesota Medicare Supplement guide](/medicare-supplement-plans/minnesota/). Compare the entire year’s expected expense, not just a premium. Ask the plan and the assistance program to explain coordination before changing or canceling coverage. This guide does not rank carriers or recommend a plan for every resident."
-    },
-    {
-      "type": "paragraph",
-      "content": "For a drug-by-drug comparison, use the [Minnesota Part D guide](/medicare-part-d/minnesota/). Confirm your Extra Help status before comparing the same medications and pharmacies across plans."
+      "content": "Check [Minnesota Part D coverage](/medicare-part-d/minnesota/) for the drugs you refill regularly. Price each one at your usual pharmacy after Extra Help. The Medicare Prescription Payment Plan spreads charges over time without lowering the price. Review an existing [Minnesota Medigap policy](/medicare-supplement-plans/minnesota/) separately before changing medical coverage."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What differs nationally, by state and locally",
+      "text": "Help preparing for a county call",
       "id": "differences"
     },
     {
-      "type": "table",
-      "headers": [
-        "Level",
-        "What to check"
-      ],
-      "rows": [
-        [
-          "National",
-          "Medicare benefit framework, QMB billing protections and federal Extra Help"
-        ],
-        [
-          "Minnesota",
-          "MSP income/resource rules, application procedures and the state programs described above"
-        ],
-        [
-          "County or local agency",
-          "Where to submit documents, obtain counseling and resolve a case question; statewide eligibility is not a separate county benefit"
-        ],
-        [
-          "Plan service area and pharmacy",
-          "Advantage availability, provider access and your actual drug costs may vary even when assistance rules are statewide"
-        ]
-      ]
+      "type": "paragraph",
+      "content": "[Minnesota Aging Pathways](https://mn.gov/aging-pathways/medicare/help-with-medicare-costs/) can help you read Medicare notices and identify coverage questions. The [Minnesota Medicare hub](/medicare-by-state/minnesota/) connects you with other state insurance guides."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "After applying: notices, renewals and unresolved bills",
+      "text": "What the estate recovery language means",
       "id": "follow-up"
     },
     {
       "type": "paragraph",
-      "content": "Save the county or Tribal agency’s receipt and decision. Track requests for missing records and renewal dates. If Medicare premiums continue to be deducted after approval, ask about the effective date and implementation. Use Minnesota Aging Pathways for Medicare counseling and the eligibility agency for a decision or case-status question."
-    },
-    {
-      "type": "paragraph",
-      "content": "Keep a folder with the application, income evidence, notices, case number and notes from calls. Ask the agency to explain a decision you do not understand and follow the notice’s review or appeal deadlines. Applying for help does not itself cancel an insurance plan or stop a bill. If a pharmacy or medical bill remains unresolved, bring that specific bill to your counselor."
-    },
-    {
-      "type": "paragraph",
-      "content": "Starting Medicare before 65? Read [Medicare Under 65 in Minnesota: Eligibility and Coverage](/medicare-by-state/minnesota/medicare-under-65/) for state supplement access, enrollment timing and coverage comparisons."
+      "content": "Minnesota’s application says the state makes no estate claim for Medicare savings benefits. If you also receive MA, ask which services fall under its separate estate recovery rules. Keep the approval for each program with your records."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review date",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 8, 2026. Figures labeled 2026 are not 2027 eligibility limits. Check the official program instructions and the effective date on your notice before applying or changing coverage. Examples are illustrative; agencies determine individual eligibility."
     },
     {
       "type": "list",
@@ -299,23 +189,22 @@
         "[Social Security Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
         "[CMS QMB billing protection](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program)",
         "[Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan)",
-        "[Minnesota Aging Pathways](https://mn.gov/aging-pathways/medicare/help-with-medicare-costs/)"
-      ],
-      "ordered": false
+        "[Minnesota MSP income rules](https://hcopub.dhs.state.mn.us/epm/4_2_3_3.htm)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Does Minnesota use the national MSP asset figures for every category?",
-      "a": "No. Minnesota publishes its own QMB, SLMB and QI asset limits, with different limits for its working-disabled category. Ask the agency to evaluate countable assets and household size."
+      "q": "Can my spouse and I each subtract $20?",
+      "a": "Minnesota gives one standard deduction to the eligible household each month. Have the agency check any other deductions."
     },
     {
-      "q": "Which Minnesota application is used for Medicare cost help?",
-      "a": "DHS-3876, the Application for Certain Populations, includes people requesting only Medicare cost help. Read its household instructions to confirm it is the right form."
+      "q": "Can I request Medicare savings after an MA denial?",
+      "a": "Yes. Ask whether the agency evaluated Medicare assistance under its separate financial limits."
     },
     {
-      "q": "Can Minnesota Aging Pathways approve my assistance?",
-      "a": "It provides free Medicare counseling and application help. The eligibility agency determines whether you qualify and when benefits start."
+      "q": "Does QWD cover a hospital deductible?",
+      "a": "QWD pays a qualifying worker’s Part A premium. Ask about other coverage for the deductible."
     }
   ],
   "sources": [
@@ -348,8 +237,9 @@
       "https://www.medicare.gov/prescription-payment-plan"
     ],
     [
-      "Minnesota Aging Pathways",
-      "https://mn.gov/aging-pathways/medicare/help-with-medicare-costs/"
+      "Minnesota MSP income rules",
+      "https://hcopub.dhs.state.mn.us/epm/4_2_3_3.htm"
     ]
-  ]
+  ],
+  "modified": "2026-12-22"
 }

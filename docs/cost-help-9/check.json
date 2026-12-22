@@ -1,0 +1,3766 @@
+{
+  "limitExclusive": 40,
+  "pass": true,
+  "rows": [
+    {
+      "from": "montana-cost-help",
+      "to": "alabama-cost-help",
+      "matched": 17,
+      "total": 597,
+      "percent": 2.847571189279732,
+      "pass": true
+    },
+    {
+      "from": "alabama-cost-help",
+      "to": "montana-cost-help",
+      "matched": 17,
+      "total": 588,
+      "percent": 2.891156462585034,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "alaska-cost-help",
+      "matched": 0,
+      "total": 597,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "alaska-cost-help",
+      "to": "montana-cost-help",
+      "matched": 0,
+      "total": 1040,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "arizona-cost-help",
+      "matched": 18,
+      "total": 597,
+      "percent": 3.0150753768844223,
+      "pass": true
+    },
+    {
+      "from": "arizona-cost-help",
+      "to": "montana-cost-help",
+      "matched": 18,
+      "total": 563,
+      "percent": 3.197158081705151,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "arkansas-cost-help",
+      "matched": 11,
+      "total": 597,
+      "percent": 1.8425460636515913,
+      "pass": true
+    },
+    {
+      "from": "arkansas-cost-help",
+      "to": "montana-cost-help",
+      "matched": 11,
+      "total": 680,
+      "percent": 1.6176470588235294,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "california-cost-help",
+      "matched": 0,
+      "total": 597,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "california-cost-help",
+      "to": "montana-cost-help",
+      "matched": 0,
+      "total": 1156,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "colorado-cost-help",
+      "matched": 17,
+      "total": 597,
+      "percent": 2.847571189279732,
+      "pass": true
+    },
+    {
+      "from": "colorado-cost-help",
+      "to": "montana-cost-help",
+      "matched": 17,
+      "total": 619,
+      "percent": 2.7463651050080777,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "connecticut-cost-help",
+      "matched": 0,
+      "total": 597,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "connecticut-cost-help",
+      "to": "montana-cost-help",
+      "matched": 0,
+      "total": 1101,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "delaware-cost-help",
+      "matched": 12,
+      "total": 597,
+      "percent": 2.0100502512562812,
+      "pass": true
+    },
+    {
+      "from": "delaware-cost-help",
+      "to": "montana-cost-help",
+      "matched": 12,
+      "total": 578,
+      "percent": 2.0761245674740483,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "florida-cost-help",
+      "matched": 11,
+      "total": 597,
+      "percent": 1.8425460636515913,
+      "pass": true
+    },
+    {
+      "from": "florida-cost-help",
+      "to": "montana-cost-help",
+      "matched": 11,
+      "total": 584,
+      "percent": 1.8835616438356164,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "georgia-cost-help",
+      "matched": 17,
+      "total": 597,
+      "percent": 2.847571189279732,
+      "pass": true
+    },
+    {
+      "from": "georgia-cost-help",
+      "to": "montana-cost-help",
+      "matched": 17,
+      "total": 737,
+      "percent": 2.306648575305292,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "hawaii-cost-help",
+      "matched": 17,
+      "total": 597,
+      "percent": 2.847571189279732,
+      "pass": true
+    },
+    {
+      "from": "hawaii-cost-help",
+      "to": "montana-cost-help",
+      "matched": 17,
+      "total": 578,
+      "percent": 2.9411764705882355,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "idaho-cost-help",
+      "matched": 11,
+      "total": 597,
+      "percent": 1.8425460636515913,
+      "pass": true
+    },
+    {
+      "from": "idaho-cost-help",
+      "to": "montana-cost-help",
+      "matched": 11,
+      "total": 739,
+      "percent": 1.4884979702300405,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "indiana-cost-help",
+      "matched": 17,
+      "total": 597,
+      "percent": 2.847571189279732,
+      "pass": true
+    },
+    {
+      "from": "indiana-cost-help",
+      "to": "montana-cost-help",
+      "matched": 17,
+      "total": 595,
+      "percent": 2.857142857142857,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "iowa-cost-help",
+      "matched": 11,
+      "total": 597,
+      "percent": 1.8425460636515913,
+      "pass": true
+    },
+    {
+      "from": "iowa-cost-help",
+      "to": "montana-cost-help",
+      "matched": 11,
+      "total": 593,
+      "percent": 1.854974704890388,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "kansas-cost-help",
+      "matched": 11,
+      "total": 597,
+      "percent": 1.8425460636515913,
+      "pass": true
+    },
+    {
+      "from": "kansas-cost-help",
+      "to": "montana-cost-help",
+      "matched": 11,
+      "total": 587,
+      "percent": 1.8739352640545144,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "kentucky-cost-help",
+      "matched": 17,
+      "total": 597,
+      "percent": 2.847571189279732,
+      "pass": true
+    },
+    {
+      "from": "kentucky-cost-help",
+      "to": "montana-cost-help",
+      "matched": 17,
+      "total": 762,
+      "percent": 2.2309711286089238,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "louisiana-cost-help",
+      "matched": 12,
+      "total": 597,
+      "percent": 2.0100502512562812,
+      "pass": true
+    },
+    {
+      "from": "louisiana-cost-help",
+      "to": "montana-cost-help",
+      "matched": 12,
+      "total": 617,
+      "percent": 1.9448946515397083,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "maine-cost-help",
+      "matched": 17,
+      "total": 597,
+      "percent": 2.847571189279732,
+      "pass": true
+    },
+    {
+      "from": "maine-cost-help",
+      "to": "montana-cost-help",
+      "matched": 17,
+      "total": 606,
+      "percent": 2.8052805280528053,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "maryland-cost-help",
+      "matched": 17,
+      "total": 597,
+      "percent": 2.847571189279732,
+      "pass": true
+    },
+    {
+      "from": "maryland-cost-help",
+      "to": "montana-cost-help",
+      "matched": 17,
+      "total": 587,
+      "percent": 2.8960817717206133,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "michigan-cost-help",
+      "matched": 0,
+      "total": 597,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "michigan-cost-help",
+      "to": "montana-cost-help",
+      "matched": 0,
+      "total": 1091,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "mississippi-cost-help",
+      "matched": 17,
+      "total": 597,
+      "percent": 2.847571189279732,
+      "pass": true
+    },
+    {
+      "from": "mississippi-cost-help",
+      "to": "montana-cost-help",
+      "matched": 17,
+      "total": 588,
+      "percent": 2.891156462585034,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "missouri-cost-help",
+      "matched": 17,
+      "total": 597,
+      "percent": 2.847571189279732,
+      "pass": true
+    },
+    {
+      "from": "missouri-cost-help",
+      "to": "montana-cost-help",
+      "matched": 17,
+      "total": 616,
+      "percent": 2.75974025974026,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "nebraska-cost-help",
+      "matched": 11,
+      "total": 597,
+      "percent": 1.8425460636515913,
+      "pass": true
+    },
+    {
+      "from": "nebraska-cost-help",
+      "to": "montana-cost-help",
+      "matched": 11,
+      "total": 733,
+      "percent": 1.500682128240109,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "nevada-cost-help",
+      "matched": 11,
+      "total": 597,
+      "percent": 1.8425460636515913,
+      "pass": true
+    },
+    {
+      "from": "nevada-cost-help",
+      "to": "montana-cost-help",
+      "matched": 11,
+      "total": 590,
+      "percent": 1.8644067796610169,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "new-hampshire-cost-help",
+      "matched": 11,
+      "total": 597,
+      "percent": 1.8425460636515913,
+      "pass": true
+    },
+    {
+      "from": "new-hampshire-cost-help",
+      "to": "montana-cost-help",
+      "matched": 11,
+      "total": 594,
+      "percent": 1.8518518518518519,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "new-jersey-cost-help",
+      "matched": 17,
+      "total": 597,
+      "percent": 2.847571189279732,
+      "pass": true
+    },
+    {
+      "from": "new-jersey-cost-help",
+      "to": "montana-cost-help",
+      "matched": 17,
+      "total": 670,
+      "percent": 2.537313432835821,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "new-mexico-cost-help",
+      "matched": 17,
+      "total": 597,
+      "percent": 2.847571189279732,
+      "pass": true
+    },
+    {
+      "from": "new-mexico-cost-help",
+      "to": "montana-cost-help",
+      "matched": 17,
+      "total": 585,
+      "percent": 2.905982905982906,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "new-york-cost-help",
+      "matched": 11,
+      "total": 597,
+      "percent": 1.8425460636515913,
+      "pass": true
+    },
+    {
+      "from": "new-york-cost-help",
+      "to": "montana-cost-help",
+      "matched": 11,
+      "total": 726,
+      "percent": 1.5151515151515151,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "north-carolina-cost-help",
+      "matched": 11,
+      "total": 597,
+      "percent": 1.8425460636515913,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-cost-help",
+      "to": "montana-cost-help",
+      "matched": 11,
+      "total": 600,
+      "percent": 1.8333333333333333,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "north-dakota-cost-help",
+      "matched": 18,
+      "total": 597,
+      "percent": 3.0150753768844223,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-cost-help",
+      "to": "montana-cost-help",
+      "matched": 18,
+      "total": 595,
+      "percent": 3.0252100840336134,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "ohio-cost-help",
+      "matched": 11,
+      "total": 597,
+      "percent": 1.8425460636515913,
+      "pass": true
+    },
+    {
+      "from": "ohio-cost-help",
+      "to": "montana-cost-help",
+      "matched": 11,
+      "total": 579,
+      "percent": 1.8998272884283247,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "oklahoma-cost-help",
+      "matched": 12,
+      "total": 597,
+      "percent": 2.0100502512562812,
+      "pass": true
+    },
+    {
+      "from": "oklahoma-cost-help",
+      "to": "montana-cost-help",
+      "matched": 12,
+      "total": 568,
+      "percent": 2.112676056338028,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "oregon-cost-help",
+      "matched": 11,
+      "total": 597,
+      "percent": 1.8425460636515913,
+      "pass": true
+    },
+    {
+      "from": "oregon-cost-help",
+      "to": "montana-cost-help",
+      "matched": 11,
+      "total": 572,
+      "percent": 1.9230769230769231,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "pennsylvania-cost-help",
+      "matched": 11,
+      "total": 597,
+      "percent": 1.8425460636515913,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-cost-help",
+      "to": "montana-cost-help",
+      "matched": 11,
+      "total": 705,
+      "percent": 1.5602836879432624,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "rhode-island-cost-help",
+      "matched": 17,
+      "total": 597,
+      "percent": 2.847571189279732,
+      "pass": true
+    },
+    {
+      "from": "rhode-island-cost-help",
+      "to": "montana-cost-help",
+      "matched": 17,
+      "total": 607,
+      "percent": 2.800658978583196,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "south-carolina-cost-help",
+      "matched": 17,
+      "total": 597,
+      "percent": 2.847571189279732,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-cost-help",
+      "to": "montana-cost-help",
+      "matched": 17,
+      "total": 615,
+      "percent": 2.7642276422764227,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "south-dakota-cost-help",
+      "matched": 13,
+      "total": 597,
+      "percent": 2.1775544388609713,
+      "pass": true
+    },
+    {
+      "from": "south-dakota-cost-help",
+      "to": "montana-cost-help",
+      "matched": 13,
+      "total": 615,
+      "percent": 2.113821138211382,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "tennessee-cost-help",
+      "matched": 17,
+      "total": 597,
+      "percent": 2.847571189279732,
+      "pass": true
+    },
+    {
+      "from": "tennessee-cost-help",
+      "to": "montana-cost-help",
+      "matched": 17,
+      "total": 589,
+      "percent": 2.8862478777589136,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "texas-cost-help",
+      "matched": 11,
+      "total": 597,
+      "percent": 1.8425460636515913,
+      "pass": true
+    },
+    {
+      "from": "texas-cost-help",
+      "to": "montana-cost-help",
+      "matched": 11,
+      "total": 583,
+      "percent": 1.8867924528301887,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "utah-cost-help",
+      "matched": 17,
+      "total": 597,
+      "percent": 2.847571189279732,
+      "pass": true
+    },
+    {
+      "from": "utah-cost-help",
+      "to": "montana-cost-help",
+      "matched": 17,
+      "total": 751,
+      "percent": 2.263648468708389,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 17,
+      "total": 597,
+      "percent": 2.847571189279732,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "montana-cost-help",
+      "matched": 17,
+      "total": 619,
+      "percent": 2.7463651050080777,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "virginia-cost-help",
+      "matched": 11,
+      "total": 597,
+      "percent": 1.8425460636515913,
+      "pass": true
+    },
+    {
+      "from": "virginia-cost-help",
+      "to": "montana-cost-help",
+      "matched": 11,
+      "total": 617,
+      "percent": 1.7828200972447326,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "washington-cost-help",
+      "matched": 11,
+      "total": 597,
+      "percent": 1.8425460636515913,
+      "pass": true
+    },
+    {
+      "from": "washington-cost-help",
+      "to": "montana-cost-help",
+      "matched": 11,
+      "total": 592,
+      "percent": 1.8581081081081081,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "west-virginia-cost-help",
+      "matched": 17,
+      "total": 597,
+      "percent": 2.847571189279732,
+      "pass": true
+    },
+    {
+      "from": "west-virginia-cost-help",
+      "to": "montana-cost-help",
+      "matched": 17,
+      "total": 702,
+      "percent": 2.421652421652422,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 12,
+      "total": 597,
+      "percent": 2.0100502512562812,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "montana-cost-help",
+      "matched": 12,
+      "total": 583,
+      "percent": 2.058319039451115,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "wyoming-cost-help",
+      "matched": 11,
+      "total": 597,
+      "percent": 1.8425460636515913,
+      "pass": true
+    },
+    {
+      "from": "wyoming-cost-help",
+      "to": "montana-cost-help",
+      "matched": 11,
+      "total": 603,
+      "percent": 1.824212271973466,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "illinois-cost-help",
+      "matched": 0,
+      "total": 597,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "illinois-cost-help",
+      "to": "montana-cost-help",
+      "matched": 0,
+      "total": 1085,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "alabama-cost-help",
+      "matched": 11,
+      "total": 586,
+      "percent": 1.8771331058020477,
+      "pass": true
+    },
+    {
+      "from": "alabama-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 11,
+      "total": 588,
+      "percent": 1.870748299319728,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "alaska-cost-help",
+      "matched": 0,
+      "total": 586,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "alaska-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 0,
+      "total": 1040,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "arizona-cost-help",
+      "matched": 11,
+      "total": 586,
+      "percent": 1.8771331058020477,
+      "pass": true
+    },
+    {
+      "from": "arizona-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 11,
+      "total": 563,
+      "percent": 1.9538188277087034,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "arkansas-cost-help",
+      "matched": 11,
+      "total": 586,
+      "percent": 1.8771331058020477,
+      "pass": true
+    },
+    {
+      "from": "arkansas-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 11,
+      "total": 680,
+      "percent": 1.6176470588235294,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "california-cost-help",
+      "matched": 0,
+      "total": 586,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "california-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 0,
+      "total": 1156,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "colorado-cost-help",
+      "matched": 11,
+      "total": 586,
+      "percent": 1.8771331058020477,
+      "pass": true
+    },
+    {
+      "from": "colorado-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 11,
+      "total": 619,
+      "percent": 1.7770597738287561,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "connecticut-cost-help",
+      "matched": 0,
+      "total": 586,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "connecticut-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 0,
+      "total": 1101,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "delaware-cost-help",
+      "matched": 13,
+      "total": 586,
+      "percent": 2.218430034129693,
+      "pass": true
+    },
+    {
+      "from": "delaware-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 13,
+      "total": 578,
+      "percent": 2.2491349480968856,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "florida-cost-help",
+      "matched": 13,
+      "total": 586,
+      "percent": 2.218430034129693,
+      "pass": true
+    },
+    {
+      "from": "florida-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 13,
+      "total": 584,
+      "percent": 2.2260273972602738,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "georgia-cost-help",
+      "matched": 11,
+      "total": 586,
+      "percent": 1.8771331058020477,
+      "pass": true
+    },
+    {
+      "from": "georgia-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 11,
+      "total": 737,
+      "percent": 1.492537313432836,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "hawaii-cost-help",
+      "matched": 13,
+      "total": 586,
+      "percent": 2.218430034129693,
+      "pass": true
+    },
+    {
+      "from": "hawaii-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 13,
+      "total": 578,
+      "percent": 2.2491349480968856,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "idaho-cost-help",
+      "matched": 11,
+      "total": 586,
+      "percent": 1.8771331058020477,
+      "pass": true
+    },
+    {
+      "from": "idaho-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 11,
+      "total": 739,
+      "percent": 1.4884979702300405,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "indiana-cost-help",
+      "matched": 13,
+      "total": 586,
+      "percent": 2.218430034129693,
+      "pass": true
+    },
+    {
+      "from": "indiana-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 13,
+      "total": 595,
+      "percent": 2.1848739495798317,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "iowa-cost-help",
+      "matched": 15,
+      "total": 586,
+      "percent": 2.5597269624573378,
+      "pass": true
+    },
+    {
+      "from": "iowa-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 15,
+      "total": 593,
+      "percent": 2.5295109612141653,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "kansas-cost-help",
+      "matched": 13,
+      "total": 586,
+      "percent": 2.218430034129693,
+      "pass": true
+    },
+    {
+      "from": "kansas-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 13,
+      "total": 587,
+      "percent": 2.2146507666098807,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "kentucky-cost-help",
+      "matched": 12,
+      "total": 586,
+      "percent": 2.04778156996587,
+      "pass": true
+    },
+    {
+      "from": "kentucky-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 12,
+      "total": 762,
+      "percent": 1.5748031496062993,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "louisiana-cost-help",
+      "matched": 17,
+      "total": 586,
+      "percent": 2.901023890784983,
+      "pass": true
+    },
+    {
+      "from": "louisiana-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 17,
+      "total": 617,
+      "percent": 2.755267423014587,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "maine-cost-help",
+      "matched": 11,
+      "total": 586,
+      "percent": 1.8771331058020477,
+      "pass": true
+    },
+    {
+      "from": "maine-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 11,
+      "total": 606,
+      "percent": 1.8151815181518152,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "maryland-cost-help",
+      "matched": 13,
+      "total": 586,
+      "percent": 2.218430034129693,
+      "pass": true
+    },
+    {
+      "from": "maryland-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 13,
+      "total": 587,
+      "percent": 2.2146507666098807,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "michigan-cost-help",
+      "matched": 0,
+      "total": 586,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "michigan-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 0,
+      "total": 1091,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "mississippi-cost-help",
+      "matched": 11,
+      "total": 586,
+      "percent": 1.8771331058020477,
+      "pass": true
+    },
+    {
+      "from": "mississippi-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 11,
+      "total": 588,
+      "percent": 1.870748299319728,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "missouri-cost-help",
+      "matched": 12,
+      "total": 586,
+      "percent": 2.04778156996587,
+      "pass": true
+    },
+    {
+      "from": "missouri-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 12,
+      "total": 616,
+      "percent": 1.948051948051948,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "montana-cost-help",
+      "matched": 11,
+      "total": 586,
+      "percent": 1.8771331058020477,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 11,
+      "total": 597,
+      "percent": 1.8425460636515913,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "nebraska-cost-help",
+      "matched": 11,
+      "total": 586,
+      "percent": 1.8771331058020477,
+      "pass": true
+    },
+    {
+      "from": "nebraska-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 11,
+      "total": 733,
+      "percent": 1.500682128240109,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "nevada-cost-help",
+      "matched": 12,
+      "total": 586,
+      "percent": 2.04778156996587,
+      "pass": true
+    },
+    {
+      "from": "nevada-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 12,
+      "total": 590,
+      "percent": 2.0338983050847457,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "new-hampshire-cost-help",
+      "matched": 11,
+      "total": 586,
+      "percent": 1.8771331058020477,
+      "pass": true
+    },
+    {
+      "from": "new-hampshire-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 11,
+      "total": 594,
+      "percent": 1.8518518518518519,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "new-jersey-cost-help",
+      "matched": 12,
+      "total": 586,
+      "percent": 2.04778156996587,
+      "pass": true
+    },
+    {
+      "from": "new-jersey-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 12,
+      "total": 670,
+      "percent": 1.791044776119403,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "new-mexico-cost-help",
+      "matched": 11,
+      "total": 586,
+      "percent": 1.8771331058020477,
+      "pass": true
+    },
+    {
+      "from": "new-mexico-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 11,
+      "total": 585,
+      "percent": 1.8803418803418803,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "new-york-cost-help",
+      "matched": 11,
+      "total": 586,
+      "percent": 1.8771331058020477,
+      "pass": true
+    },
+    {
+      "from": "new-york-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 11,
+      "total": 726,
+      "percent": 1.5151515151515151,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "north-carolina-cost-help",
+      "matched": 11,
+      "total": 586,
+      "percent": 1.8771331058020477,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 11,
+      "total": 600,
+      "percent": 1.8333333333333333,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "north-dakota-cost-help",
+      "matched": 11,
+      "total": 586,
+      "percent": 1.8771331058020477,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 11,
+      "total": 595,
+      "percent": 1.8487394957983194,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "ohio-cost-help",
+      "matched": 15,
+      "total": 586,
+      "percent": 2.5597269624573378,
+      "pass": true
+    },
+    {
+      "from": "ohio-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 15,
+      "total": 579,
+      "percent": 2.5906735751295336,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "oklahoma-cost-help",
+      "matched": 12,
+      "total": 586,
+      "percent": 2.04778156996587,
+      "pass": true
+    },
+    {
+      "from": "oklahoma-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 12,
+      "total": 568,
+      "percent": 2.112676056338028,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "oregon-cost-help",
+      "matched": 11,
+      "total": 586,
+      "percent": 1.8771331058020477,
+      "pass": true
+    },
+    {
+      "from": "oregon-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 11,
+      "total": 572,
+      "percent": 1.9230769230769231,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "pennsylvania-cost-help",
+      "matched": 11,
+      "total": 586,
+      "percent": 1.8771331058020477,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 11,
+      "total": 705,
+      "percent": 1.5602836879432624,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "rhode-island-cost-help",
+      "matched": 11,
+      "total": 586,
+      "percent": 1.8771331058020477,
+      "pass": true
+    },
+    {
+      "from": "rhode-island-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 11,
+      "total": 607,
+      "percent": 1.812191103789127,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "south-carolina-cost-help",
+      "matched": 11,
+      "total": 586,
+      "percent": 1.8771331058020477,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 11,
+      "total": 615,
+      "percent": 1.7886178861788617,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "south-dakota-cost-help",
+      "matched": 11,
+      "total": 586,
+      "percent": 1.8771331058020477,
+      "pass": true
+    },
+    {
+      "from": "south-dakota-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 11,
+      "total": 615,
+      "percent": 1.7886178861788617,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "tennessee-cost-help",
+      "matched": 16,
+      "total": 586,
+      "percent": 2.7303754266211606,
+      "pass": true
+    },
+    {
+      "from": "tennessee-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 16,
+      "total": 589,
+      "percent": 2.7164685908319184,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "texas-cost-help",
+      "matched": 12,
+      "total": 586,
+      "percent": 2.04778156996587,
+      "pass": true
+    },
+    {
+      "from": "texas-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 12,
+      "total": 583,
+      "percent": 2.058319039451115,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "utah-cost-help",
+      "matched": 13,
+      "total": 586,
+      "percent": 2.218430034129693,
+      "pass": true
+    },
+    {
+      "from": "utah-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 13,
+      "total": 751,
+      "percent": 1.7310252996005326,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 12,
+      "total": 586,
+      "percent": 2.04778156996587,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 12,
+      "total": 619,
+      "percent": 1.938610662358643,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "virginia-cost-help",
+      "matched": 11,
+      "total": 586,
+      "percent": 1.8771331058020477,
+      "pass": true
+    },
+    {
+      "from": "virginia-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 11,
+      "total": 617,
+      "percent": 1.7828200972447326,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "washington-cost-help",
+      "matched": 11,
+      "total": 586,
+      "percent": 1.8771331058020477,
+      "pass": true
+    },
+    {
+      "from": "washington-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 11,
+      "total": 592,
+      "percent": 1.8581081081081081,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "west-virginia-cost-help",
+      "matched": 11,
+      "total": 586,
+      "percent": 1.8771331058020477,
+      "pass": true
+    },
+    {
+      "from": "west-virginia-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 11,
+      "total": 702,
+      "percent": 1.566951566951567,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 12,
+      "total": 586,
+      "percent": 2.04778156996587,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 12,
+      "total": 583,
+      "percent": 2.058319039451115,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "wyoming-cost-help",
+      "matched": 11,
+      "total": 586,
+      "percent": 1.8771331058020477,
+      "pass": true
+    },
+    {
+      "from": "wyoming-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 11,
+      "total": 603,
+      "percent": 1.824212271973466,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "illinois-cost-help",
+      "matched": 0,
+      "total": 586,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "illinois-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 0,
+      "total": 1085,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "alabama-cost-help",
+      "matched": 17,
+      "total": 619,
+      "percent": 2.7463651050080777,
+      "pass": true
+    },
+    {
+      "from": "alabama-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 17,
+      "total": 588,
+      "percent": 2.891156462585034,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "alaska-cost-help",
+      "matched": 0,
+      "total": 619,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "alaska-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 0,
+      "total": 1040,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "arizona-cost-help",
+      "matched": 18,
+      "total": 619,
+      "percent": 2.9079159935379644,
+      "pass": true
+    },
+    {
+      "from": "arizona-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 18,
+      "total": 563,
+      "percent": 3.197158081705151,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "arkansas-cost-help",
+      "matched": 13,
+      "total": 619,
+      "percent": 2.10016155088853,
+      "pass": true
+    },
+    {
+      "from": "arkansas-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 13,
+      "total": 680,
+      "percent": 1.911764705882353,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "california-cost-help",
+      "matched": 0,
+      "total": 619,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "california-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 0,
+      "total": 1156,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "colorado-cost-help",
+      "matched": 17,
+      "total": 619,
+      "percent": 2.7463651050080777,
+      "pass": true
+    },
+    {
+      "from": "colorado-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 17,
+      "total": 619,
+      "percent": 2.7463651050080777,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "connecticut-cost-help",
+      "matched": 0,
+      "total": 619,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "connecticut-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 0,
+      "total": 1101,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "delaware-cost-help",
+      "matched": 12,
+      "total": 619,
+      "percent": 1.938610662358643,
+      "pass": true
+    },
+    {
+      "from": "delaware-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 12,
+      "total": 578,
+      "percent": 2.0761245674740483,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "florida-cost-help",
+      "matched": 12,
+      "total": 619,
+      "percent": 1.938610662358643,
+      "pass": true
+    },
+    {
+      "from": "florida-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 12,
+      "total": 584,
+      "percent": 2.0547945205479454,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "georgia-cost-help",
+      "matched": 17,
+      "total": 619,
+      "percent": 2.7463651050080777,
+      "pass": true
+    },
+    {
+      "from": "georgia-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 17,
+      "total": 737,
+      "percent": 2.306648575305292,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "hawaii-cost-help",
+      "matched": 17,
+      "total": 619,
+      "percent": 2.7463651050080777,
+      "pass": true
+    },
+    {
+      "from": "hawaii-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 17,
+      "total": 578,
+      "percent": 2.9411764705882355,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "idaho-cost-help",
+      "matched": 11,
+      "total": 619,
+      "percent": 1.7770597738287561,
+      "pass": true
+    },
+    {
+      "from": "idaho-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 11,
+      "total": 739,
+      "percent": 1.4884979702300405,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "indiana-cost-help",
+      "matched": 18,
+      "total": 619,
+      "percent": 2.9079159935379644,
+      "pass": true
+    },
+    {
+      "from": "indiana-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 18,
+      "total": 595,
+      "percent": 3.0252100840336134,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "iowa-cost-help",
+      "matched": 12,
+      "total": 619,
+      "percent": 1.938610662358643,
+      "pass": true
+    },
+    {
+      "from": "iowa-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 12,
+      "total": 593,
+      "percent": 2.0236087689713322,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "kansas-cost-help",
+      "matched": 11,
+      "total": 619,
+      "percent": 1.7770597738287561,
+      "pass": true
+    },
+    {
+      "from": "kansas-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 11,
+      "total": 587,
+      "percent": 1.8739352640545144,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "kentucky-cost-help",
+      "matched": 18,
+      "total": 619,
+      "percent": 2.9079159935379644,
+      "pass": true
+    },
+    {
+      "from": "kentucky-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 18,
+      "total": 762,
+      "percent": 2.3622047244094486,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "louisiana-cost-help",
+      "matched": 11,
+      "total": 619,
+      "percent": 1.7770597738287561,
+      "pass": true
+    },
+    {
+      "from": "louisiana-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 11,
+      "total": 617,
+      "percent": 1.7828200972447326,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "maine-cost-help",
+      "matched": 17,
+      "total": 619,
+      "percent": 2.7463651050080777,
+      "pass": true
+    },
+    {
+      "from": "maine-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 17,
+      "total": 606,
+      "percent": 2.8052805280528053,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "maryland-cost-help",
+      "matched": 23,
+      "total": 619,
+      "percent": 3.715670436187399,
+      "pass": true
+    },
+    {
+      "from": "maryland-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 23,
+      "total": 587,
+      "percent": 3.918228279386712,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "michigan-cost-help",
+      "matched": 0,
+      "total": 619,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "michigan-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 0,
+      "total": 1091,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "mississippi-cost-help",
+      "matched": 17,
+      "total": 619,
+      "percent": 2.7463651050080777,
+      "pass": true
+    },
+    {
+      "from": "mississippi-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 17,
+      "total": 588,
+      "percent": 2.891156462585034,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "missouri-cost-help",
+      "matched": 18,
+      "total": 619,
+      "percent": 2.9079159935379644,
+      "pass": true
+    },
+    {
+      "from": "missouri-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 18,
+      "total": 616,
+      "percent": 2.9220779220779223,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "nebraska-cost-help",
+      "matched": 11,
+      "total": 619,
+      "percent": 1.7770597738287561,
+      "pass": true
+    },
+    {
+      "from": "nebraska-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 11,
+      "total": 733,
+      "percent": 1.500682128240109,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "nevada-cost-help",
+      "matched": 14,
+      "total": 619,
+      "percent": 2.261712439418417,
+      "pass": true
+    },
+    {
+      "from": "nevada-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 14,
+      "total": 590,
+      "percent": 2.3728813559322033,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "new-hampshire-cost-help",
+      "matched": 11,
+      "total": 619,
+      "percent": 1.7770597738287561,
+      "pass": true
+    },
+    {
+      "from": "new-hampshire-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 11,
+      "total": 594,
+      "percent": 1.8518518518518519,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "new-jersey-cost-help",
+      "matched": 19,
+      "total": 619,
+      "percent": 3.0694668820678515,
+      "pass": true
+    },
+    {
+      "from": "new-jersey-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 19,
+      "total": 670,
+      "percent": 2.8358208955223883,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "new-mexico-cost-help",
+      "matched": 28,
+      "total": 619,
+      "percent": 4.523424878836834,
+      "pass": true
+    },
+    {
+      "from": "new-mexico-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 28,
+      "total": 585,
+      "percent": 4.786324786324786,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "new-york-cost-help",
+      "matched": 12,
+      "total": 619,
+      "percent": 1.938610662358643,
+      "pass": true
+    },
+    {
+      "from": "new-york-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 12,
+      "total": 726,
+      "percent": 1.6528925619834711,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "north-carolina-cost-help",
+      "matched": 11,
+      "total": 619,
+      "percent": 1.7770597738287561,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 11,
+      "total": 600,
+      "percent": 1.8333333333333333,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "north-dakota-cost-help",
+      "matched": 19,
+      "total": 619,
+      "percent": 3.0694668820678515,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 19,
+      "total": 595,
+      "percent": 3.19327731092437,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "ohio-cost-help",
+      "matched": 15,
+      "total": 619,
+      "percent": 2.4232633279483036,
+      "pass": true
+    },
+    {
+      "from": "ohio-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 15,
+      "total": 579,
+      "percent": 2.5906735751295336,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "oklahoma-cost-help",
+      "matched": 17,
+      "total": 619,
+      "percent": 2.7463651050080777,
+      "pass": true
+    },
+    {
+      "from": "oklahoma-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 17,
+      "total": 568,
+      "percent": 2.992957746478873,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "oregon-cost-help",
+      "matched": 11,
+      "total": 619,
+      "percent": 1.7770597738287561,
+      "pass": true
+    },
+    {
+      "from": "oregon-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 11,
+      "total": 572,
+      "percent": 1.9230769230769231,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "pennsylvania-cost-help",
+      "matched": 11,
+      "total": 619,
+      "percent": 1.7770597738287561,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 11,
+      "total": 705,
+      "percent": 1.5602836879432624,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "rhode-island-cost-help",
+      "matched": 25,
+      "total": 619,
+      "percent": 4.038772213247173,
+      "pass": true
+    },
+    {
+      "from": "rhode-island-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 25,
+      "total": 607,
+      "percent": 4.118616144975288,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "south-carolina-cost-help",
+      "matched": 26,
+      "total": 619,
+      "percent": 4.20032310177706,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 26,
+      "total": 615,
+      "percent": 4.227642276422764,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "south-dakota-cost-help",
+      "matched": 11,
+      "total": 619,
+      "percent": 1.7770597738287561,
+      "pass": true
+    },
+    {
+      "from": "south-dakota-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 11,
+      "total": 615,
+      "percent": 1.7886178861788617,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "tennessee-cost-help",
+      "matched": 17,
+      "total": 619,
+      "percent": 2.7463651050080777,
+      "pass": true
+    },
+    {
+      "from": "tennessee-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 17,
+      "total": 589,
+      "percent": 2.8862478777589136,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "texas-cost-help",
+      "matched": 12,
+      "total": 619,
+      "percent": 1.938610662358643,
+      "pass": true
+    },
+    {
+      "from": "texas-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 12,
+      "total": 583,
+      "percent": 2.058319039451115,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "utah-cost-help",
+      "matched": 19,
+      "total": 619,
+      "percent": 3.0694668820678515,
+      "pass": true
+    },
+    {
+      "from": "utah-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 19,
+      "total": 751,
+      "percent": 2.5299600532623168,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "virginia-cost-help",
+      "matched": 18,
+      "total": 619,
+      "percent": 2.9079159935379644,
+      "pass": true
+    },
+    {
+      "from": "virginia-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 18,
+      "total": 617,
+      "percent": 2.9173419773095626,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "washington-cost-help",
+      "matched": 11,
+      "total": 619,
+      "percent": 1.7770597738287561,
+      "pass": true
+    },
+    {
+      "from": "washington-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 11,
+      "total": 592,
+      "percent": 1.8581081081081081,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "west-virginia-cost-help",
+      "matched": 17,
+      "total": 619,
+      "percent": 2.7463651050080777,
+      "pass": true
+    },
+    {
+      "from": "west-virginia-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 17,
+      "total": 702,
+      "percent": 2.421652421652422,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 16,
+      "total": 619,
+      "percent": 2.5848142164781907,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 16,
+      "total": 583,
+      "percent": 2.7444253859348198,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "wyoming-cost-help",
+      "matched": 11,
+      "total": 619,
+      "percent": 1.7770597738287561,
+      "pass": true
+    },
+    {
+      "from": "wyoming-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 11,
+      "total": 603,
+      "percent": 1.824212271973466,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "illinois-cost-help",
+      "matched": 3,
+      "total": 619,
+      "percent": 0.48465266558966075,
+      "pass": true
+    },
+    {
+      "from": "illinois-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 3,
+      "total": 1085,
+      "percent": 0.2764976958525346,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "alabama-cost-help",
+      "matched": 11,
+      "total": 575,
+      "percent": 1.9130434782608696,
+      "pass": true
+    },
+    {
+      "from": "alabama-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 11,
+      "total": 588,
+      "percent": 1.870748299319728,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "alaska-cost-help",
+      "matched": 0,
+      "total": 575,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "alaska-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 0,
+      "total": 1040,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "arizona-cost-help",
+      "matched": 11,
+      "total": 575,
+      "percent": 1.9130434782608696,
+      "pass": true
+    },
+    {
+      "from": "arizona-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 11,
+      "total": 563,
+      "percent": 1.9538188277087034,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "arkansas-cost-help",
+      "matched": 11,
+      "total": 575,
+      "percent": 1.9130434782608696,
+      "pass": true
+    },
+    {
+      "from": "arkansas-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 11,
+      "total": 680,
+      "percent": 1.6176470588235294,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "california-cost-help",
+      "matched": 0,
+      "total": 575,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "california-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 0,
+      "total": 1156,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "colorado-cost-help",
+      "matched": 11,
+      "total": 575,
+      "percent": 1.9130434782608696,
+      "pass": true
+    },
+    {
+      "from": "colorado-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 11,
+      "total": 619,
+      "percent": 1.7770597738287561,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "connecticut-cost-help",
+      "matched": 0,
+      "total": 575,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "connecticut-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 0,
+      "total": 1101,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "delaware-cost-help",
+      "matched": 11,
+      "total": 575,
+      "percent": 1.9130434782608696,
+      "pass": true
+    },
+    {
+      "from": "delaware-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 11,
+      "total": 578,
+      "percent": 1.9031141868512111,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "florida-cost-help",
+      "matched": 12,
+      "total": 575,
+      "percent": 2.0869565217391304,
+      "pass": true
+    },
+    {
+      "from": "florida-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 12,
+      "total": 584,
+      "percent": 2.0547945205479454,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "georgia-cost-help",
+      "matched": 11,
+      "total": 575,
+      "percent": 1.9130434782608696,
+      "pass": true
+    },
+    {
+      "from": "georgia-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 11,
+      "total": 737,
+      "percent": 1.492537313432836,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "hawaii-cost-help",
+      "matched": 11,
+      "total": 575,
+      "percent": 1.9130434782608696,
+      "pass": true
+    },
+    {
+      "from": "hawaii-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 11,
+      "total": 578,
+      "percent": 1.9031141868512111,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "idaho-cost-help",
+      "matched": 11,
+      "total": 575,
+      "percent": 1.9130434782608696,
+      "pass": true
+    },
+    {
+      "from": "idaho-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 11,
+      "total": 739,
+      "percent": 1.4884979702300405,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "indiana-cost-help",
+      "matched": 11,
+      "total": 575,
+      "percent": 1.9130434782608696,
+      "pass": true
+    },
+    {
+      "from": "indiana-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 11,
+      "total": 595,
+      "percent": 1.8487394957983194,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "iowa-cost-help",
+      "matched": 11,
+      "total": 575,
+      "percent": 1.9130434782608696,
+      "pass": true
+    },
+    {
+      "from": "iowa-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 11,
+      "total": 593,
+      "percent": 1.854974704890388,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "kansas-cost-help",
+      "matched": 11,
+      "total": 575,
+      "percent": 1.9130434782608696,
+      "pass": true
+    },
+    {
+      "from": "kansas-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 11,
+      "total": 587,
+      "percent": 1.8739352640545144,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "kentucky-cost-help",
+      "matched": 11,
+      "total": 575,
+      "percent": 1.9130434782608696,
+      "pass": true
+    },
+    {
+      "from": "kentucky-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 11,
+      "total": 762,
+      "percent": 1.4435695538057742,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "louisiana-cost-help",
+      "matched": 11,
+      "total": 575,
+      "percent": 1.9130434782608696,
+      "pass": true
+    },
+    {
+      "from": "louisiana-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 11,
+      "total": 617,
+      "percent": 1.7828200972447326,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "maine-cost-help",
+      "matched": 11,
+      "total": 575,
+      "percent": 1.9130434782608696,
+      "pass": true
+    },
+    {
+      "from": "maine-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 11,
+      "total": 606,
+      "percent": 1.8151815181518152,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "maryland-cost-help",
+      "matched": 11,
+      "total": 575,
+      "percent": 1.9130434782608696,
+      "pass": true
+    },
+    {
+      "from": "maryland-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 11,
+      "total": 587,
+      "percent": 1.8739352640545144,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "michigan-cost-help",
+      "matched": 0,
+      "total": 575,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "michigan-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 0,
+      "total": 1091,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "minnesota-cost-help",
+      "matched": 11,
+      "total": 575,
+      "percent": 1.9130434782608696,
+      "pass": true
+    },
+    {
+      "from": "minnesota-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 11,
+      "total": 586,
+      "percent": 1.8771331058020477,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "mississippi-cost-help",
+      "matched": 11,
+      "total": 575,
+      "percent": 1.9130434782608696,
+      "pass": true
+    },
+    {
+      "from": "mississippi-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 11,
+      "total": 588,
+      "percent": 1.870748299319728,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "missouri-cost-help",
+      "matched": 11,
+      "total": 575,
+      "percent": 1.9130434782608696,
+      "pass": true
+    },
+    {
+      "from": "missouri-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 11,
+      "total": 616,
+      "percent": 1.7857142857142858,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "montana-cost-help",
+      "matched": 11,
+      "total": 575,
+      "percent": 1.9130434782608696,
+      "pass": true
+    },
+    {
+      "from": "montana-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 11,
+      "total": 597,
+      "percent": 1.8425460636515913,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "nebraska-cost-help",
+      "matched": 11,
+      "total": 575,
+      "percent": 1.9130434782608696,
+      "pass": true
+    },
+    {
+      "from": "nebraska-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 11,
+      "total": 733,
+      "percent": 1.500682128240109,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "nevada-cost-help",
+      "matched": 11,
+      "total": 575,
+      "percent": 1.9130434782608696,
+      "pass": true
+    },
+    {
+      "from": "nevada-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 11,
+      "total": 590,
+      "percent": 1.8644067796610169,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "new-hampshire-cost-help",
+      "matched": 11,
+      "total": 575,
+      "percent": 1.9130434782608696,
+      "pass": true
+    },
+    {
+      "from": "new-hampshire-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 11,
+      "total": 594,
+      "percent": 1.8518518518518519,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "new-jersey-cost-help",
+      "matched": 11,
+      "total": 575,
+      "percent": 1.9130434782608696,
+      "pass": true
+    },
+    {
+      "from": "new-jersey-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 11,
+      "total": 670,
+      "percent": 1.6417910447761195,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "new-mexico-cost-help",
+      "matched": 11,
+      "total": 575,
+      "percent": 1.9130434782608696,
+      "pass": true
+    },
+    {
+      "from": "new-mexico-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 11,
+      "total": 585,
+      "percent": 1.8803418803418803,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "new-york-cost-help",
+      "matched": 11,
+      "total": 575,
+      "percent": 1.9130434782608696,
+      "pass": true
+    },
+    {
+      "from": "new-york-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 11,
+      "total": 726,
+      "percent": 1.5151515151515151,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "north-carolina-cost-help",
+      "matched": 11,
+      "total": 575,
+      "percent": 1.9130434782608696,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 11,
+      "total": 600,
+      "percent": 1.8333333333333333,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "north-dakota-cost-help",
+      "matched": 15,
+      "total": 575,
+      "percent": 2.608695652173913,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 15,
+      "total": 595,
+      "percent": 2.5210084033613445,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "ohio-cost-help",
+      "matched": 11,
+      "total": 575,
+      "percent": 1.9130434782608696,
+      "pass": true
+    },
+    {
+      "from": "ohio-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 11,
+      "total": 579,
+      "percent": 1.8998272884283247,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "oklahoma-cost-help",
+      "matched": 11,
+      "total": 575,
+      "percent": 1.9130434782608696,
+      "pass": true
+    },
+    {
+      "from": "oklahoma-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 11,
+      "total": 568,
+      "percent": 1.9366197183098592,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "oregon-cost-help",
+      "matched": 11,
+      "total": 575,
+      "percent": 1.9130434782608696,
+      "pass": true
+    },
+    {
+      "from": "oregon-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 11,
+      "total": 572,
+      "percent": 1.9230769230769231,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "pennsylvania-cost-help",
+      "matched": 11,
+      "total": 575,
+      "percent": 1.9130434782608696,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 11,
+      "total": 705,
+      "percent": 1.5602836879432624,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "rhode-island-cost-help",
+      "matched": 11,
+      "total": 575,
+      "percent": 1.9130434782608696,
+      "pass": true
+    },
+    {
+      "from": "rhode-island-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 11,
+      "total": 607,
+      "percent": 1.812191103789127,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "south-carolina-cost-help",
+      "matched": 11,
+      "total": 575,
+      "percent": 1.9130434782608696,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 11,
+      "total": 615,
+      "percent": 1.7886178861788617,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "south-dakota-cost-help",
+      "matched": 11,
+      "total": 575,
+      "percent": 1.9130434782608696,
+      "pass": true
+    },
+    {
+      "from": "south-dakota-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 11,
+      "total": 615,
+      "percent": 1.7886178861788617,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "tennessee-cost-help",
+      "matched": 12,
+      "total": 575,
+      "percent": 2.0869565217391304,
+      "pass": true
+    },
+    {
+      "from": "tennessee-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 12,
+      "total": 589,
+      "percent": 2.037351443123939,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "texas-cost-help",
+      "matched": 11,
+      "total": 575,
+      "percent": 1.9130434782608696,
+      "pass": true
+    },
+    {
+      "from": "texas-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 11,
+      "total": 583,
+      "percent": 1.8867924528301887,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "utah-cost-help",
+      "matched": 11,
+      "total": 575,
+      "percent": 1.9130434782608696,
+      "pass": true
+    },
+    {
+      "from": "utah-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 11,
+      "total": 751,
+      "percent": 1.4647137150466045,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "vermont-cost-help",
+      "matched": 11,
+      "total": 575,
+      "percent": 1.9130434782608696,
+      "pass": true
+    },
+    {
+      "from": "vermont-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 11,
+      "total": 619,
+      "percent": 1.7770597738287561,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "virginia-cost-help",
+      "matched": 11,
+      "total": 575,
+      "percent": 1.9130434782608696,
+      "pass": true
+    },
+    {
+      "from": "virginia-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 11,
+      "total": 617,
+      "percent": 1.7828200972447326,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "washington-cost-help",
+      "matched": 11,
+      "total": 575,
+      "percent": 1.9130434782608696,
+      "pass": true
+    },
+    {
+      "from": "washington-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 11,
+      "total": 592,
+      "percent": 1.8581081081081081,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "west-virginia-cost-help",
+      "matched": 11,
+      "total": 575,
+      "percent": 1.9130434782608696,
+      "pass": true
+    },
+    {
+      "from": "west-virginia-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 11,
+      "total": 702,
+      "percent": 1.566951566951567,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 11,
+      "total": 575,
+      "percent": 1.9130434782608696,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 11,
+      "total": 583,
+      "percent": 1.8867924528301887,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "wyoming-cost-help",
+      "matched": 11,
+      "total": 575,
+      "percent": 1.9130434782608696,
+      "pass": true
+    },
+    {
+      "from": "wyoming-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 11,
+      "total": 603,
+      "percent": 1.824212271973466,
+      "pass": true
+    },
+    {
+      "from": "massachusetts-cost-help",
+      "to": "illinois-cost-help",
+      "matched": 0,
+      "total": 575,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "illinois-cost-help",
+      "to": "massachusetts-cost-help",
+      "matched": 0,
+      "total": 1085,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "alabama-cost-help",
+      "matched": 11,
+      "total": 583,
+      "percent": 1.8867924528301887,
+      "pass": true
+    },
+    {
+      "from": "alabama-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 11,
+      "total": 588,
+      "percent": 1.870748299319728,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "alaska-cost-help",
+      "matched": 0,
+      "total": 583,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "alaska-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 0,
+      "total": 1040,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "arizona-cost-help",
+      "matched": 11,
+      "total": 583,
+      "percent": 1.8867924528301887,
+      "pass": true
+    },
+    {
+      "from": "arizona-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 11,
+      "total": 563,
+      "percent": 1.9538188277087034,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "arkansas-cost-help",
+      "matched": 11,
+      "total": 583,
+      "percent": 1.8867924528301887,
+      "pass": true
+    },
+    {
+      "from": "arkansas-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 11,
+      "total": 680,
+      "percent": 1.6176470588235294,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "california-cost-help",
+      "matched": 0,
+      "total": 583,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "california-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 0,
+      "total": 1156,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "colorado-cost-help",
+      "matched": 11,
+      "total": 583,
+      "percent": 1.8867924528301887,
+      "pass": true
+    },
+    {
+      "from": "colorado-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 11,
+      "total": 619,
+      "percent": 1.7770597738287561,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "connecticut-cost-help",
+      "matched": 0,
+      "total": 583,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "connecticut-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 0,
+      "total": 1101,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "delaware-cost-help",
+      "matched": 12,
+      "total": 583,
+      "percent": 2.058319039451115,
+      "pass": true
+    },
+    {
+      "from": "delaware-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 12,
+      "total": 578,
+      "percent": 2.0761245674740483,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "florida-cost-help",
+      "matched": 12,
+      "total": 583,
+      "percent": 2.058319039451115,
+      "pass": true
+    },
+    {
+      "from": "florida-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 12,
+      "total": 584,
+      "percent": 2.0547945205479454,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "georgia-cost-help",
+      "matched": 11,
+      "total": 583,
+      "percent": 1.8867924528301887,
+      "pass": true
+    },
+    {
+      "from": "georgia-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 11,
+      "total": 737,
+      "percent": 1.492537313432836,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "hawaii-cost-help",
+      "matched": 11,
+      "total": 583,
+      "percent": 1.8867924528301887,
+      "pass": true
+    },
+    {
+      "from": "hawaii-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 11,
+      "total": 578,
+      "percent": 1.9031141868512111,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "idaho-cost-help",
+      "matched": 11,
+      "total": 583,
+      "percent": 1.8867924528301887,
+      "pass": true
+    },
+    {
+      "from": "idaho-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 11,
+      "total": 739,
+      "percent": 1.4884979702300405,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "indiana-cost-help",
+      "matched": 12,
+      "total": 583,
+      "percent": 2.058319039451115,
+      "pass": true
+    },
+    {
+      "from": "indiana-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 12,
+      "total": 595,
+      "percent": 2.0168067226890756,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "iowa-cost-help",
+      "matched": 12,
+      "total": 583,
+      "percent": 2.058319039451115,
+      "pass": true
+    },
+    {
+      "from": "iowa-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 12,
+      "total": 593,
+      "percent": 2.0236087689713322,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "kansas-cost-help",
+      "matched": 11,
+      "total": 583,
+      "percent": 1.8867924528301887,
+      "pass": true
+    },
+    {
+      "from": "kansas-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 11,
+      "total": 587,
+      "percent": 1.8739352640545144,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "kentucky-cost-help",
+      "matched": 12,
+      "total": 583,
+      "percent": 2.058319039451115,
+      "pass": true
+    },
+    {
+      "from": "kentucky-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 12,
+      "total": 762,
+      "percent": 1.5748031496062993,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "louisiana-cost-help",
+      "matched": 11,
+      "total": 583,
+      "percent": 1.8867924528301887,
+      "pass": true
+    },
+    {
+      "from": "louisiana-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 11,
+      "total": 617,
+      "percent": 1.7828200972447326,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "maine-cost-help",
+      "matched": 11,
+      "total": 583,
+      "percent": 1.8867924528301887,
+      "pass": true
+    },
+    {
+      "from": "maine-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 11,
+      "total": 606,
+      "percent": 1.8151815181518152,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "maryland-cost-help",
+      "matched": 11,
+      "total": 583,
+      "percent": 1.8867924528301887,
+      "pass": true
+    },
+    {
+      "from": "maryland-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 11,
+      "total": 587,
+      "percent": 1.8739352640545144,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "michigan-cost-help",
+      "matched": 0,
+      "total": 583,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "michigan-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 0,
+      "total": 1091,
+      "percent": 0,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "mississippi-cost-help",
+      "matched": 11,
+      "total": 583,
+      "percent": 1.8867924528301887,
+      "pass": true
+    },
+    {
+      "from": "mississippi-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 11,
+      "total": 588,
+      "percent": 1.870748299319728,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "missouri-cost-help",
+      "matched": 12,
+      "total": 583,
+      "percent": 2.058319039451115,
+      "pass": true
+    },
+    {
+      "from": "missouri-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 12,
+      "total": 616,
+      "percent": 1.948051948051948,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "nebraska-cost-help",
+      "matched": 11,
+      "total": 583,
+      "percent": 1.8867924528301887,
+      "pass": true
+    },
+    {
+      "from": "nebraska-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 11,
+      "total": 733,
+      "percent": 1.500682128240109,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "nevada-cost-help",
+      "matched": 12,
+      "total": 583,
+      "percent": 2.058319039451115,
+      "pass": true
+    },
+    {
+      "from": "nevada-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 12,
+      "total": 590,
+      "percent": 2.0338983050847457,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "new-hampshire-cost-help",
+      "matched": 14,
+      "total": 583,
+      "percent": 2.4013722126929675,
+      "pass": true
+    },
+    {
+      "from": "new-hampshire-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 14,
+      "total": 594,
+      "percent": 2.356902356902357,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "new-jersey-cost-help",
+      "matched": 12,
+      "total": 583,
+      "percent": 2.058319039451115,
+      "pass": true
+    },
+    {
+      "from": "new-jersey-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 12,
+      "total": 670,
+      "percent": 1.791044776119403,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "new-mexico-cost-help",
+      "matched": 13,
+      "total": 583,
+      "percent": 2.229845626072041,
+      "pass": true
+    },
+    {
+      "from": "new-mexico-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 13,
+      "total": 585,
+      "percent": 2.2222222222222223,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "new-york-cost-help",
+      "matched": 11,
+      "total": 583,
+      "percent": 1.8867924528301887,
+      "pass": true
+    },
+    {
+      "from": "new-york-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 11,
+      "total": 726,
+      "percent": 1.5151515151515151,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "north-carolina-cost-help",
+      "matched": 11,
+      "total": 583,
+      "percent": 1.8867924528301887,
+      "pass": true
+    },
+    {
+      "from": "north-carolina-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 11,
+      "total": 600,
+      "percent": 1.8333333333333333,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "north-dakota-cost-help",
+      "matched": 11,
+      "total": 583,
+      "percent": 1.8867924528301887,
+      "pass": true
+    },
+    {
+      "from": "north-dakota-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 11,
+      "total": 595,
+      "percent": 1.8487394957983194,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "ohio-cost-help",
+      "matched": 13,
+      "total": 583,
+      "percent": 2.229845626072041,
+      "pass": true
+    },
+    {
+      "from": "ohio-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 13,
+      "total": 579,
+      "percent": 2.245250431778929,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "oklahoma-cost-help",
+      "matched": 14,
+      "total": 583,
+      "percent": 2.4013722126929675,
+      "pass": true
+    },
+    {
+      "from": "oklahoma-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 14,
+      "total": 568,
+      "percent": 2.464788732394366,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "oregon-cost-help",
+      "matched": 11,
+      "total": 583,
+      "percent": 1.8867924528301887,
+      "pass": true
+    },
+    {
+      "from": "oregon-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 11,
+      "total": 572,
+      "percent": 1.9230769230769231,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "pennsylvania-cost-help",
+      "matched": 11,
+      "total": 583,
+      "percent": 1.8867924528301887,
+      "pass": true
+    },
+    {
+      "from": "pennsylvania-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 11,
+      "total": 705,
+      "percent": 1.5602836879432624,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "rhode-island-cost-help",
+      "matched": 13,
+      "total": 583,
+      "percent": 2.229845626072041,
+      "pass": true
+    },
+    {
+      "from": "rhode-island-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 13,
+      "total": 607,
+      "percent": 2.1416803953871497,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "south-carolina-cost-help",
+      "matched": 14,
+      "total": 583,
+      "percent": 2.4013722126929675,
+      "pass": true
+    },
+    {
+      "from": "south-carolina-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 14,
+      "total": 615,
+      "percent": 2.2764227642276422,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "south-dakota-cost-help",
+      "matched": 11,
+      "total": 583,
+      "percent": 1.8867924528301887,
+      "pass": true
+    },
+    {
+      "from": "south-dakota-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 11,
+      "total": 615,
+      "percent": 1.7886178861788617,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "tennessee-cost-help",
+      "matched": 13,
+      "total": 583,
+      "percent": 2.229845626072041,
+      "pass": true
+    },
+    {
+      "from": "tennessee-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 13,
+      "total": 589,
+      "percent": 2.2071307300509337,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "texas-cost-help",
+      "matched": 12,
+      "total": 583,
+      "percent": 2.058319039451115,
+      "pass": true
+    },
+    {
+      "from": "texas-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 12,
+      "total": 583,
+      "percent": 2.058319039451115,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "utah-cost-help",
+      "matched": 13,
+      "total": 583,
+      "percent": 2.229845626072041,
+      "pass": true
+    },
+    {
+      "from": "utah-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 13,
+      "total": 751,
+      "percent": 1.7310252996005326,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "virginia-cost-help",
+      "matched": 12,
+      "total": 583,
+      "percent": 2.058319039451115,
+      "pass": true
+    },
+    {
+      "from": "virginia-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 12,
+      "total": 617,
+      "percent": 1.9448946515397083,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "washington-cost-help",
+      "matched": 11,
+      "total": 583,
+      "percent": 1.8867924528301887,
+      "pass": true
+    },
+    {
+      "from": "washington-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 11,
+      "total": 592,
+      "percent": 1.8581081081081081,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "west-virginia-cost-help",
+      "matched": 11,
+      "total": 583,
+      "percent": 1.8867924528301887,
+      "pass": true
+    },
+    {
+      "from": "west-virginia-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 11,
+      "total": 702,
+      "percent": 1.566951566951567,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "wyoming-cost-help",
+      "matched": 14,
+      "total": 583,
+      "percent": 2.4013722126929675,
+      "pass": true
+    },
+    {
+      "from": "wyoming-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 14,
+      "total": 603,
+      "percent": 2.3217247097844114,
+      "pass": true
+    },
+    {
+      "from": "wisconsin-cost-help",
+      "to": "illinois-cost-help",
+      "matched": 3,
+      "total": 583,
+      "percent": 0.5145797598627787,
+      "pass": true
+    },
+    {
+      "from": "illinois-cost-help",
+      "to": "wisconsin-cost-help",
+      "matched": 3,
+      "total": 1085,
+      "percent": 0.2764976958525346,
+      "pass": true
+    }
+  ]
+}

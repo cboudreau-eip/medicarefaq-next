@@ -4,308 +4,205 @@
   "name": "Wisconsin",
   "title": "Help Paying Medicare Costs in Wisconsin",
   "seoTitle": "Help Paying Medicare Costs in Wisconsin",
-  "description": "Find Wisconsin Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
-  "checked": "December 4, 2026",
+  "description": "Compare Wisconsin SeniorCare and Medicare premium assistance, check SLMB+ eligibility and learn when to renew drug coverage or apply through ACCESS.",
+  "checked": "December 22, 2026",
   "date": "2026-12-04",
   "ship": "Wisconsin Medigap Helpline",
   "phone": "1-800-242-1060",
   "shipUrl": "https://oci.wi.gov/Pages/Consumers/AnnualMedicareOpenEnrollmentPeriod.aspx",
   "path": "/medicare-by-state/wisconsin/help-paying-medicare-costs/",
   "keyTakeaways": [
-    "Wisconsin SeniorCare and Medicare Savings Programs are separate programs with different financial rules and applications.",
-    "Match the help to the cost: Medicare premiums, medical bills or prescriptions.",
-    "The optional insurance-comparison form does not apply for government assistance."
+    "Wisconsin SeniorCare and Medicare savings require different applications.",
+    "SeniorCare can work alongside Medicare Part D or stand alone as creditable drug coverage.",
+    "QMB begins the month after Wisconsin approves the application."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the Medicare cost you need help paying",
+      "text": "Which Wisconsin application belongs in your envelope?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "In Wisconsin, help with the Part B premium and help at the pharmacy may require different applications. Medicare Savings Programs are administered through Medicaid, while SeniorCare is a separate prescription assistance program for eligible residents age 65 or older. Comparing these paths first can prevent an unnecessary insurance change."
+      "content": "A SeniorCare renewal will not start a review of the Medicare Part B deduction on your Social Security statement. If you need help with both premiums and prescriptions, you may want to file two requests. Start by sorting your notices by the expense they cover."
     },
     {
       "type": "table",
       "headers": [
-        "Cost causing difficulty",
-        "Where to start"
+        "Expense",
+        "Wisconsin route"
       ],
       "rows": [
         [
-          "Part B premium deducted from Social Security",
-          "State Medicare Savings Program screening"
+          "Medicare Part B premium",
+          "ACCESS or your county or Tribal agency"
         ],
         [
-          "Medicare-covered medical deductibles or copays",
-          "Ask about QMB and any separate full-Medicaid eligibility"
+          "Coinsurance on a Medicare-covered visit",
+          "A Qualified Medicare Beneficiary review"
         ],
         [
-          "Prescription premiums or pharmacy bills",
-          "Extra Help and applicable state drug assistance"
-        ],
-        [
-          "An unclear notice or coverage choice",
-          "Wisconsin Medigap Helpline counseling"
+          "Prescription costs at age 65 or older",
+          "SeniorCare application F-10076 and a check for federal Extra Help"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "For free counseling, contact [Wisconsin Medigap Helpline](https://oci.wi.gov/Pages/Consumers/AnnualMedicareOpenEnrollmentPeriod.aspx) at **1-800-242-1060**. For an overview of coverage choices, see the [Wisconsin Medicare hub](/medicare-by-state/wisconsin/). The optional form below compares insurance coverage; it does not submit an MSP, Medicaid or drug-assistance application."
+      "content": "Keep the SeniorCare renewal date separate from any deadline on a ForwardHealth letter."
+    },
+    {
+      "type": "paragraph",
+      "content": "For free counseling, call [Wisconsin Medigap Helpline](https://oci.wi.gov/Pages/Consumers/AnnualMedicareOpenEnrollmentPeriod.aspx) at **1-800-242-1060**. The plan comparison form below does not submit an application for financial assistance."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What Medicare Savings Programs can pay",
+      "text": "What the plus sign means in SLMB+",
       "id": "medicare-savings-programs"
+    },
+    {
+      "type": "paragraph",
+      "content": "Wisconsin uses Specified Low-Income Medicare Beneficiary (SLMB) and **SLMB+** for two income ranges. Both can pay the Part B premium or the limited Part B-ID premium for eligible transplant recipients. The plus sign indicates a higher income range. It does not add hospital deductible coverage."
+    },
+    {
+      "type": "paragraph",
+      "content": "Qualified Medicare Beneficiary (QMB) pays applicable Medicare premiums and protects you from billing for covered Medicare deductibles, coinsurance and copays. Part B-ID alone covers a limited immunosuppressive drug benefit. See [Medicare Savings Programs](/faqs/medicare-savings-programs/) for the national program names."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Compare monthly income with Wisconsin’s 2026 limits",
+      "id": "eligibility"
     },
     {
       "type": "table",
       "headers": [
-        "Program or benefit",
-        "What it generally helps pay",
-        "What to confirm"
+        "Upper income figures after applicable credits",
+        "One person",
+        "Two people"
       ],
       "rows": [
         [
           "QMB",
-          "Part A premium if owed, Part B premium and Medicare-covered medical cost sharing",
-          "Eligibility, effective date and QMB billing protection"
+          "$1,330",
+          "$1,803.33"
         ],
         [
-          "SLMB and QI-type assistance",
-          "Part B premium",
-          "The state category name, eligibility and renewal rules"
+          "SLMB",
+          "$1,596",
+          "$2,164"
         ],
         [
-          "QDWI",
-          "Part A premium for certain disabled people returning to work",
-          "Whether this narrower working-disability pathway applies"
-        ],
-        [
-          "Full Medicaid",
-          "Potential additional benefits under separate rules",
-          "Whether you need a broader application or review"
+          "SLMB+",
+          "$1,795.50",
+          "$2,434.50"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "QMB, SLMB and QI also qualify recipients for Part D Extra Help. QDWI is a different, narrower program; do not assume it provides the same package. [Medicare.gov explains the national framework](https://www.medicare.gov/basics/costs/help/medicare-savings-programs). Our [national Medicare Savings Programs guide](/faqs/medicare-savings-programs/) covers the program differences; use the state-specific instructions below for your application."
+      "content": "The [Wisconsin program brochure](https://www.dhs.wisconsin.gov/sites/default/files/dam/document/e/p10062.pdf) lists countable asset limits of $9,950 for one person and $14,910 for two across these groups. Ask the agency to check credits and exact cutoff amounts, especially when your income is close to the boundary. Confirm the updated chart for 2027."
+    },
+    {
+      "type": "paragraph",
+      "content": "SLMB+ excludes people enrolled in full-benefit Medicaid, Family Planning Only Services or Tuberculosis-Related Only Services. If you receive Supplemental Security Income and Medicaid, check whether QMB already appears on your record."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Wisconsin eligibility and state-specific rules",
-      "id": "eligibility"
-    },
-    {
-      "type": "paragraph",
-      "content": "Wisconsin’s [2026 MSP brochure](https://www.dhs.wisconsin.gov/sites/default/files/dam/document/e/p10062.pdf) describes QMB, SLMB, SLMB+ and QDWI. SLMB+ is Wisconsin’s name for the qualifying-individual premium-assistance category. MSP eligibility considers countable income and assets, and exclusions may apply. Use the current state brochure or ask the local agency to screen you; SeniorCare’s lack of an asset test does not apply to MSPs."
-    },
-    {
-      "type": "paragraph",
-      "content": "SeniorCare generally requires Wisconsin residence, age 65 or older, qualifying citizenship or immigration status and no enrollment in full-benefit Medicaid. The annual enrollment fee is **$30 per person**. The state handbook says assets are not counted; annual income determines the coverage level. [See the state benefits handbook](https://www.dhs.wisconsin.gov/sites/default/files/dam/document/0/p00079.pdf)."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "2026 SeniorCare level",
-        "Individual annual income",
-        "Couple annual income",
-        "Initial cost requirement"
-      ],
-      "rows": [
-        [
-          "1",
-          "Up to $25,536",
-          "Up to $34,624",
-          "No deductible or spenddown"
-        ],
-        [
-          "2A",
-          "$25,537–$31,920",
-          "$34,625–$43,280",
-          "$500 deductible per person"
-        ],
-        [
-          "2B",
-          "$31,921–$38,304",
-          "$43,281–$51,936",
-          "$850 deductible per person"
-        ],
-        [
-          "3",
-          "$38,305 or more",
-          "$51,937 or more",
-          "Spenddown, then an $850 deductible per person"
-        ]
-      ]
-    },
-    {
-      "type": "paragraph",
-      "content": "These are **2026 SeniorCare annual income bands**, not monthly MSP limits. Covered generic and brand drugs generally have $5 and $15 copays after the applicable deductible/spenddown requirements; confirm drug coverage and how your level works. [DHS provides the full levels and cost rules](https://www.dhs.wisconsin.gov/seniorcare/fpl.htm)."
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "How to apply in Wisconsin",
+      "text": "Request a Medicare savings review",
       "id": "apply"
     },
     {
-      "type": "paragraph",
-      "content": "For MSP screening, use the [ForwardHealth application instructions](https://www.dhs.wisconsin.gov/forwardhealth/apply.htm), which include ACCESS online and local-agency options by phone, mail or in person. Member Services at **1-800-362-3002** can help identify the appropriate agency. Ask about the exact MSP category and any income or asset documents needed."
-    },
-    {
-      "type": "paragraph",
-      "content": "For SeniorCare, follow the separate [SeniorCare application and renewal instructions](https://www.dhs.wisconsin.gov/seniorcare/apply.htm) and include the required fee. SeniorCare Customer Service is **1-800-657-2038**. Keep the application and payment records. Applying through ACCESS for an MSP should not be assumed to complete SeniorCare enrollment."
-    },
-    {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Identify the expense and ask to be screened for all relevant assistance categories.",
-        "Use the official application route and gather the records it requests.",
-        "Keep a copy and submission confirmation; note where follow-up documents must go.",
-        "Read the decision for the category, effective date and any next steps."
-      ],
-      "ordered": true
+        "Open the [ForwardHealth application page](https://www.dhs.wisconsin.gov/forwardhealth/apply.htm) and follow ACCESS, available in English and Spanish. You can also apply by phone or in person through your county or Tribal agency.",
+        "Gather Medicare dates, benefit statements and account records. Explain whether your premium is for regular Part B or Part B-ID.",
+        "Save the confirmation and check the [Wisconsin benefits handbook](https://www.dhs.wisconsin.gov/sites/default/files/dam/document/0/p00079.pdf) if the agency asks for more information."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare SeniorCare with Part D before changing coverage",
+      "text": "How much would you pay with SeniorCare?",
       "id": "state-programs"
     },
     {
       "type": "paragraph",
-      "content": "Wisconsin considers SeniorCare creditable prescription coverage. You can have SeniorCare and Medicare Part D together, or just one; the state explains the coordination and the risk of letting creditable coverage lapse. [Read SeniorCare and Medicare Part D](https://www.dhs.wisconsin.gov/seniorcare/factsheets/p10074.htm). Do not cancel an existing drug plan merely because the SeniorCare annual fee looks lower."
+      "content": "SeniorCare uses annual income. In 2026, a single resident with $25,000 in annual income falls within Level 1. At $27,000, that resident falls within Level 2A. The [SeniorCare income table](https://www.dhs.wisconsin.gov/seniorcare/fpl.htm) shows how the difference affects prescription costs."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "2026 level",
+        "Deductible",
+        "Copays for covered prescriptions"
+      ],
+      "rows": [
+        [
+          "Level 1",
+          "None",
+          "$5 generic and $15 brand"
+        ],
+        [
+          "Level 2A",
+          "$500 per person",
+          "$5 generic and $15 brand after the deductible"
+        ]
+      ]
     },
     {
       "type": "paragraph",
-      "content": "Ask a benefits specialist to compare your actual medicines, pharmacy, expected annual spending and assistance eligibility under each option. For someone eligible for Extra Help, the Part D calculation may look very different from an unsubsidized premium. For someone in a higher SeniorCare level, include the spenddown and deductible before comparing costs."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: a Milwaukee resident sees the $30 SeniorCare annual fee and assumes the year’s prescriptions will cost only $30. The fee is an enrollment cost, not a cap on drug spending. Their income level, covered medicines and applicable deductible or spenddown must be included in the comparison. The MSP application is still the separate place to ask about the Part B premium."
+      "content": "Wisconsin residents can apply in the month they turn 65. For earlier eligibility and disability questions, see [Wisconsin Medicare under 65](/medicare-by-state/wisconsin/medicare-under-65/)."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Extra Help, pharmacy costs and QMB billing",
+      "text": "Can you keep Part D and SeniorCare together?",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "If you are not automatically eligible for Extra Help, use [Social Security’s Extra Help application](https://www.ssa.gov/medicare/part-d-extra-help) to request screening. Extra Help assists with Part D costs; it does not replace the state application for Medicare premium assistance. A state with no MSP asset test can still have a different process from a direct federal Extra Help application."
-    },
-    {
-      "type": "paragraph",
-      "content": "If you have QMB and receive a bill for Medicare-covered medical cost sharing, show the provider your Medicare and Medicaid/QMB information and request a billing review for the service date. Keep copies of the bill and notices. [CMS describes the federal QMB billing protection](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program). Noncovered services are a separate issue; ask what the bill is for before assuming every charge is prohibited."
-    },
-    {
-      "type": "paragraph",
-      "content": "The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) spreads covered drug payments across the calendar year. It does not reduce the total drug cost. When affordability is the problem, check assistance and coverage before treating payment spreading as a discount."
+      "content": "Yes. Wisconsin considers [SeniorCare creditable drug coverage](https://www.dhs.wisconsin.gov/seniorcare/factsheets/p10074.htm). You may carry both or use SeniorCare alone. Avoid a gap if switching. QMB, SLMB and SLMB+ bring automatic federal Extra Help for Part D. Without automatic eligibility you can [apply through Social Security](https://www.ssa.gov/medicare/part-d-extra-help)."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare plans and carriers after checking assistance",
+      "text": "Compare the first fill and the rest of the year",
       "id": "compare-plans"
     },
     {
       "type": "paragraph",
-      "content": "An MSP award is not a Medicare Advantage policy or Medigap policy. A carrier’s advertised Part B premium reduction is not an MSP approval. Before changing insurance, confirm what assistance you receive and how it affects the comparison."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Coverage",
-        "Compare across carriers using the same inputs"
-      ],
-      "rows": [
-        [
-          "Medicare Advantage",
-          "Exact county and plan ID, doctors, hospitals, prescriptions, medical cost sharing and compatibility with Medicaid if applicable"
-        ],
-        [
-          "Part D",
-          "The same drug names, doses, quantities and pharmacies; estimated annual cost after confirmed assistance"
-        ],
-        [
-          "Medigap",
-          "State-specific benefit design, actual premium, enrollment rights and whether the coverage is appropriate given other benefits"
-        ]
-      ]
-    },
-    {
-      "type": "paragraph",
-      "content": "For policy information, see the [Wisconsin Medicare Supplement guide](/medicare-supplement-plans/wisconsin/). Compare the entire year’s expected expense, not just a premium. Ask the plan and the assistance program to explain coordination before changing or canceling coverage. This guide does not rank carriers or recommend a plan for every resident."
+      "content": "Ask your pharmacy to price your medicines under [Wisconsin Part D plans](/medicare-part-d/wisconsin/) and SeniorCare. Include premiums, the annual SeniorCare fee and any deductible. The Medicare Prescription Payment Plan can spread Part D charges without reducing them. Keep [Wisconsin Medigap costs](/medicare-supplement-plans/wisconsin/) separate when you compare medical coverage."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What differs nationally, by state and locally",
+      "text": "Send the SeniorCare renewal to Madison",
       "id": "differences"
     },
     {
-      "type": "table",
-      "headers": [
-        "Level",
-        "What to check"
-      ],
-      "rows": [
-        [
-          "National",
-          "Medicare benefit framework, QMB billing protections and federal Extra Help"
-        ],
-        [
-          "Wisconsin",
-          "MSP income/resource rules, application procedures and the state programs described above"
-        ],
-        [
-          "County or local agency",
-          "Where to submit documents, obtain counseling and resolve a case question; statewide eligibility is not a separate county benefit"
-        ],
-        [
-          "Plan service area and pharmacy",
-          "Advantage availability, provider access and your actual drug costs may vary even when assistance rules are statewide"
-        ]
-      ]
+      "type": "paragraph",
+      "content": "Use [form F-10076](https://www.dhs.wisconsin.gov/seniorcare/apply.htm) and include the $30 annual fee for each applicant. Mail it to SeniorCare, P.O. Box 6710, Madison, WI 53716-0710. Wisconsin sends renewal materials about six weeks before benefits end. Call **1-800-657-2038** if yours are missing. Visit the [Wisconsin Medicare hub](/medicare-by-state/wisconsin/) for other local contacts."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "After applying: notices, renewals and unresolved bills",
+      "text": "Check the start date before disputing a charge",
       "id": "follow-up"
     },
     {
       "type": "paragraph",
-      "content": "SeniorCare requires renewal each year; DHS says it sends a packet about six weeks before benefits end. Follow the renewal instructions and fee requirement. For QMB, Wisconsin explains that premium deductions can take one to three months to adjust after enrollment, with refunds for premiums paid for covered months. Confirm the award date before assuming a continuing deduction means denial. [Read Wisconsin’s QMB payment explanation](https://www.dhs.wisconsin.gov/medicaid/qmb.htm)."
-    },
-    {
-      "type": "paragraph",
-      "content": "Keep a folder with the application, income evidence, notices, case number and notes from calls. Ask the agency to explain a decision you do not understand and follow the notice’s review or appeal deadlines. Applying for help does not itself cancel an insurance plan or stop a bill. If a pharmacy or medical bill remains unresolved, bring that specific bill to your counselor."
-    },
-    {
-      "type": "paragraph",
-      "content": "For a separate comparison of prescription coverage, see our [Wisconsin Part D guide](/medicare-part-d/wisconsin/), including 2027 plan IDs, premiums and pharmacy checks. Apply any assistance eligibility to your own comparison."
-    },
-    {
-      "type": "paragraph",
-      "content": "Starting Medicare before 65? Read [Medicare Under 65 in Wisconsin: Eligibility and Coverage](/medicare-by-state/wisconsin/medicare-under-65/) for state supplement access, enrollment timing and coverage comparisons."
+      "content": "[Wisconsin QMB](https://www.dhs.wisconsin.gov/medicaid/qmb.htm) starts on the first day of the month after approval. If your approval comes in April, compare a May office bill with your new coverage. For an improper Medicare copay, show the provider your dates and request a correction."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review date",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 4, 2026. Figures labeled 2026 are not 2027 eligibility limits. Check the official program instructions and the effective date on your notice before applying or changing coverage. Examples are illustrative; agencies determine individual eligibility."
     },
     {
       "type": "list",
@@ -322,22 +219,21 @@
         "[CMS QMB billing protection](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program)",
         "[Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan)",
         "[Wisconsin Medigap Helpline](https://oci.wi.gov/Pages/Consumers/AnnualMedicareOpenEnrollmentPeriod.aspx)"
-      ],
-      "ordered": false
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Is Wisconsin SeniorCare the same as a Medicare Savings Program?",
-      "a": "No. SeniorCare helps with prescription costs and has its own eligibility, application and annual fee. MSPs help with Medicare premiums and, for QMB, Medicare-covered medical cost sharing."
+      "q": "Does the SeniorCare application also renew SLMB+?",
+      "a": "No. Follow your agency’s separate Medicare savings renewal instructions."
     },
     {
-      "q": "Can I have SeniorCare and Part D together?",
-      "a": "Yes. Wisconsin says you may enroll in both or just one. Compare your actual medicines, pharmacy, coverage level and Extra Help status before changing coverage."
+      "q": "Can I enroll in SeniorCare after my 65th birthday month?",
+      "a": "Yes. Wisconsin accepts applications throughout the year once you reach 65."
     },
     {
-      "q": "Does the $30 SeniorCare fee cover all my prescriptions?",
-      "a": "No. Your income-based participation level and drug coverage determine additional copays, deductibles or spenddown requirements. The fee is not an annual drug-cost cap."
+      "q": "Can I stop SeniorCare as soon as I pick a Part D plan?",
+      "a": "Check when the new plan actually begins. Keep coverage in place until then to avoid an uninsured period."
     }
   ],
   "sources": [
@@ -389,5 +285,6 @@
       "Wisconsin Medigap Helpline",
       "https://oci.wi.gov/Pages/Consumers/AnnualMedicareOpenEnrollmentPeriod.aspx"
     ]
-  ]
+  ],
+  "modified": "2026-12-22"
 }

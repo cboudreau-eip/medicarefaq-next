@@ -1,0 +1,27 @@
+[
+  {
+    "key": "montana-cost-help",
+    "slug": "montana",
+    "path": "/medicare-by-state/montana/help-paying-medicare-costs/"
+  },
+  {
+    "key": "minnesota-cost-help",
+    "slug": "minnesota",
+    "path": "/medicare-by-state/minnesota/help-paying-medicare-costs/"
+  },
+  {
+    "key": "vermont-cost-help",
+    "slug": "vermont",
+    "path": "/medicare-by-state/vermont/help-paying-medicare-costs/"
+  },
+  {
+    "key": "massachusetts-cost-help",
+    "slug": "massachusetts",
+    "path": "/medicare-by-state/massachusetts/help-paying-medicare-costs/"
+  },
+  {
+    "key": "wisconsin-cost-help",
+    "slug": "wisconsin",
+    "path": "/medicare-by-state/wisconsin/help-paying-medicare-costs/"
+  }
+]

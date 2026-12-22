@@ -4,290 +4,185 @@
   "name": "Vermont",
   "title": "Help Paying Medicare Costs in Vermont",
   "seoTitle": "Help Paying Medicare Costs in Vermont",
-  "description": "Find Vermont Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
-  "checked": "December 7, 2026",
+  "description": "Check Vermont’s 2026 Medicare savings changes, report relatives you support and choose between the 201P and 205ALLMED applications.",
+  "checked": "December 22, 2026",
   "date": "2026-12-07",
   "ship": "Vermont SHIP",
   "phone": "1-800-642-5119",
   "shipUrl": "https://ddsd.vermont.gov/get-help/information-referral-assistance",
   "path": "/medicare-by-state/vermont/help-paying-medicare-costs/",
   "keyTakeaways": [
-    "Vermont changed MSP eligibility in 2026, ended SLMB and expanded household counting; use current Vermont instructions rather than an older national chart.",
-    "Match the help to the cost: Medicare premiums, medical bills or prescriptions.",
-    "The optional insurance-comparison form does not apply for government assistance."
+    "Vermont ended SLMB on December 31, 2025 and moved most members to QMB.",
+    "Supporting a relative who lives with you may affect your eligibility.",
+    "Vermont has no asset limit for QMB or QI."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the Medicare cost you need help paying",
+      "text": "Does a relative live with you and rely on your income?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Vermont’s 2026 Medicare Savings Program changes make a fresh review useful, particularly if an older decision used different income or household rules. Green Mountain Care also uses the 201P pharmacy application to screen people requesting Medicare cost assistance without full Medicaid. Choose the application according to the help you need."
+      "content": "As of April 1, 2026, Vermont asks Medicare savings applicants and members to report certain relatives they support. If an adult daughter moved in and you pay more than half her living expenses, call **1-800-250-8427**. The extra household member could affect the amount of help available."
     },
     {
       "type": "table",
       "headers": [
-        "Cost causing difficulty",
-        "Where to start"
+        "Question Vermont asks",
+        "What to explain"
       ],
       "rows": [
         [
-          "Part B premium deducted from Social Security",
-          "State Medicare Savings Program screening"
+          "How are you related?",
+          "A relationship through blood, marriage or adoption"
         ],
         [
-          "Medicare-covered medical deductibles or copays",
-          "Ask about QMB and any separate full-Medicaid eligibility"
+          "Where does the relative live?",
+          "Whether the person shares your home"
         ],
         [
-          "Prescription premiums or pharmacy bills",
-          "Extra Help and applicable state drug assistance"
-        ],
-        [
-          "An unclear notice or coverage choice",
-          "Vermont SHIP counseling"
+          "Who provides support?",
+          "Whether you or your spouse provides at least half"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "For free counseling, contact [Vermont SHIP](https://ddsd.vermont.gov/get-help/information-referral-assistance) at **1-800-642-5119**. For an overview of coverage choices, see the [Vermont Medicare hub](/medicare-by-state/vermont/). The optional form below compares insurance coverage; it does not submit an MSP, Medicaid or drug-assistance application."
+      "content": "Vermont says you can skip this particular household update if you live alone or only with your spouse. Continue to respond to regular renewal notices."
+    },
+    {
+      "type": "paragraph",
+      "content": "For free counseling, call [Vermont SHIP](https://ddsd.vermont.gov/get-help/information-referral-assistance) at **1-800-642-5119**. The plan comparison form below does not submit an application for financial assistance."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Medicare Savings Programs: the national framework",
+      "text": "What happened to Vermont’s SLMB benefit?",
       "id": "medicare-savings-programs"
     },
     {
-      "type": "table",
-      "headers": [
-        "Program or benefit",
-        "What it generally helps pay",
-        "What to confirm"
-      ],
-      "rows": [
-        [
-          "QMB",
-          "Part A premium if owed, Part B premium and Medicare-covered medical cost sharing",
-          "Eligibility, effective date and QMB billing protection"
-        ],
-        [
-          "SLMB and QI-type assistance",
-          "Part B premium",
-          "The state category name, eligibility and renewal rules"
-        ],
-        [
-          "QDWI",
-          "Part A premium for certain disabled people returning to work",
-          "Whether this narrower working-disability pathway applies"
-        ],
-        [
-          "Full Medicaid",
-          "Potential additional benefits under separate rules",
-          "Whether you need a broader application or review"
-        ]
-      ]
+      "type": "paragraph",
+      "content": "Vermont ended its Specified Low-Income Medicare Beneficiary program on December 31, 2025. Most members moved automatically to Qualified Medicare Beneficiary (QMB) coverage. Find the effective date on your decision before paying a new medical bill."
     },
     {
       "type": "paragraph",
-      "content": "QMB, SLMB and QI also qualify recipients for Part D Extra Help. QDWI is a different, narrower program; do not assume it provides the same package. [Medicare.gov explains the national framework](https://www.medicare.gov/basics/costs/help/medicare-savings-programs). Our [national Medicare Savings Programs guide](/faqs/medicare-savings-programs/) covers the program differences; use the state-specific instructions below for your application."
+      "content": "QMB pays Part B premiums and any Part A premium you owe. Medicare providers cannot collect deductibles, copays or coinsurance on covered Part A and B care during QMB enrollment. Qualifying Individual (QI) pays the Part B premium alone. The [national Medicare Savings Programs guide](/faqs/medicare-savings-programs/) still describes SLMB because other states use it."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Vermont eligibility and state-specific rules",
+      "text": "Which Vermont income band applies?",
       "id": "eligibility"
     },
     {
       "type": "paragraph",
-      "content": "[Vermont’s current MSP guidance](https://dvha.vermont.gov/members/medicare-savings-program) says SLMB ended December 31, 2025, with most members moved to QMB. Its 2026 standards extend QMB through 150% of the federal poverty level and QI above that level through 202%. QMB and QI have no resource limit; QDWI remains a separate pathway with resource rules."
-    },
-    {
-      "type": "paragraph",
-      "content": "Starting April 1, 2026, relatives living with you who depend on you or your spouse for at least half their financial support can affect the household review. The state asks affected households to call **1-800-250-8427**. Do not apply an older one-person or couple chart to a different household without asking the agency."
+      "content": "The [Department of Vermont Health Access](https://dvha.vermont.gov/members/medicare-savings-program) lists these 2026 income bands. Use the percentage ranges if the couple figures on a chart appear to overlap. Ask the state to calculate the dollar limit for your household."
     },
     {
       "type": "table",
       "headers": [
-        "Vermont situation",
-        "Application or review step"
+        "Program",
+        "Income relative to the federal poverty level",
+        "Asset test"
       ],
       "rows": [
         [
-          "Only need Medicare cost and prescription assistance",
-          "Use the 201P Pharmacy Programs application route."
+          "QMB",
+          "Up to 150%",
+          "None"
         ],
         [
-          "New application for Medicaid as well as MSP",
-          "Use the Medicaid application route, including the 205ALLMED option."
+          "QI",
+          "Above 150% through 202%",
+          "None"
         ],
         [
-          "Supporting relatives who live with you",
-          "Ask Green Mountain Care to review the 2026 household rule."
+          "Qualified Disabled and Working Individual",
+          "Up to 200%",
+          "Separate limits apply"
         ]
       ]
     },
     {
+      "type": "paragraph",
+      "content": "For example, a household at 175% falls in the QI income band. QI also requires that you have no other federally funded medical assistance such as Medicaid. Funding is limited, and you must apply each year. Check for updated amounts in 2027."
+    },
+    {
       "type": "heading",
       "level": 2,
-      "text": "How to apply in Vermont",
+      "text": "Choose between 201P and 205ALLMED",
       "id": "apply"
     },
     {
-      "type": "paragraph",
-      "content": "Vermont’s [MSP instructions](https://dvha.vermont.gov/members/medicare-savings-program) link to the 201P application for Medicare-cost help without Medicaid. Complete and sign it, include requested verification and follow the online uploader or mailing directions. For an upload, the instructions say to select healthcare. You can also call **1-800-250-8427** and ask to apply for MSP using 201P."
-    },
-    {
-      "type": "paragraph",
-      "content": "If you are newly seeking Medicaid too, use the Medicaid application path described on the same page. The 205ALLMED application supports the broader review. Keep a submission confirmation and ask which outstanding documents are needed; a pharmacy-program form is not automatically the right form for every Medicaid service."
-    },
-    {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Identify the expense and ask to be screened for all relevant assistance categories.",
-        "Use the official application route and gather the records it requests.",
-        "Keep a copy and submission confirmation; note where follow-up documents must go.",
-        "Read the decision for the category, effective date and any next steps."
-      ],
-      "ordered": true
+        "For Medicare savings without a full Medicaid request, choose the 201P Pharmacy Programs Application. Vermont screens it for premium assistance and prescription help.",
+        "If you are newly applying for Medicaid too, use the Medicaid application. The paper version is 205ALLMED and includes a Medicare savings review.",
+        "To file 201P online, sign and date the form, then select healthcare in the Document Uploader. Include copies of the proof requested."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "For telephone filing, call 1-800-250-8427 on weekdays from 8 a.m. to 4:30 p.m. Ask to complete 201P for Medicare savings."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "VPharm assistance needs Part D coverage and timely premium payments",
+      "text": "When going back to work creates a Part A premium",
       "id": "state-programs"
     },
     {
       "type": "paragraph",
-      "content": "[Vermont prescription-assistance guidance](https://dvha.vermont.gov/members/prescription-assistance) describes VPharm for income-eligible people enrolled in Medicare Part D. It charges a monthly premium. Healthy Vermonters is a different discount program with its own coverage conditions; ask which program fits instead of treating the names as interchangeable."
-    },
-    {
-      "type": "paragraph",
-      "content": "For VPharm, the state says to pay the first bill promptly so coverage can begin on the first of the following month, and keep later payments on time. If you arrange automatic withdrawal, confirm when it starts and how to pay in the meantime. Keep the assistance notice separate from the Part D plan’s enrollment confirmation."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: a Rutland resident helps support a relative living in the home and previously received only premium assistance. A current household review may change the MSP result. Separately, a VPharm approval may require a first premium payment before coverage begins; neither outcome should be assumed from the application alone."
+      "content": "Vermont’s Qualified Disabled and Working Individual benefit can pay Part A premiums for a person under 65 who lost premium-free hospital insurance because of work. The state lists resource limits of $4,000 for one person and $6,000 for a couple. Review [Vermont Medicare under 65](/medicare-by-state/vermont/medicare-under-65/) when planning the change."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Extra Help, pharmacy costs and QMB billing",
+      "text": "VPharm and federal Extra Help",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "If you are not automatically eligible for Extra Help, use [Social Security’s Extra Help application](https://www.ssa.gov/medicare/part-d-extra-help) to request screening. Extra Help assists with Part D costs; it does not replace the state application for Medicare premium assistance. State MSP and direct federal Extra Help applications have different eligibility processes."
-    },
-    {
-      "type": "paragraph",
-      "content": "If you have QMB and receive a bill for Medicare-covered medical cost sharing, show the provider your Medicare and Medicaid/QMB information and request a billing review for the service date. Keep copies of the bill and notices. [CMS describes the federal QMB billing protection](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program). Noncovered services are a separate issue; ask what the bill is for before assuming every charge is prohibited."
-    },
-    {
-      "type": "paragraph",
-      "content": "The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) spreads covered drug payments across the calendar year. It does not reduce the total drug cost. When affordability is the problem, check assistance and coverage before treating payment spreading as a discount."
+      "content": "QMB and QI automatically qualify you for Extra Help. If you need a separate federal review, [apply with Social Security](https://www.ssa.gov/medicare/part-d-extra-help). Vermont’s [prescription assistance guide](https://dvha.vermont.gov/members/prescription-assistance) describes VPharm for people who meet its income rules and have Part D. VPharm has a monthly premium. Ask the state how it would coordinate with your current subsidy."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare plans and carriers after checking assistance",
+      "text": "Compare pharmacy costs before switching",
       "id": "compare-plans"
     },
     {
       "type": "paragraph",
-      "content": "An MSP award is not a Medicare Advantage policy or Medigap policy. A carrier’s advertised Part B premium reduction is not an MSP approval. Before changing insurance, confirm what assistance you receive and how it affects the comparison."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Coverage",
-        "Compare across carriers using the same inputs"
-      ],
-      "rows": [
-        [
-          "Medicare Advantage",
-          "Exact county and plan ID, doctors, hospitals, prescriptions, medical cost sharing and compatibility with Medicaid if applicable"
-        ],
-        [
-          "Part D",
-          "The same drug names, doses, quantities and pharmacies; estimated annual cost after confirmed assistance"
-        ],
-        [
-          "Medigap",
-          "State-specific benefit design, actual premium, enrollment rights and whether the coverage is appropriate given other benefits"
-        ]
-      ]
-    },
-    {
-      "type": "paragraph",
-      "content": "For policy information, see the [Vermont Medicare Supplement guide](/medicare-supplement-plans/vermont/). Compare the entire year’s expected expense, not just a premium. Ask the plan and the assistance program to explain coordination before changing or canceling coverage. This guide does not rank carriers or recommend a plan for every resident."
-    },
-    {
-      "type": "paragraph",
-      "content": "For a drug-by-drug comparison, use the [Vermont Part D guide](/medicare-part-d/vermont/). Confirm your Extra Help status before comparing the same medications and pharmacies across plans."
+      "content": "Price your medicines under [Vermont Part D plans](/medicare-part-d/vermont/) and ask the pharmacy to check both federal and state assistance. Compare any VPharm premium with what you expect to save. The Medicare Prescription Payment Plan changes when bills arrive without reducing their total."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What differs nationally, by state and locally",
+      "text": "Where to review a change in coverage",
       "id": "differences"
     },
     {
-      "type": "table",
-      "headers": [
-        "Level",
-        "What to check"
-      ],
-      "rows": [
-        [
-          "National",
-          "Medicare benefit framework, QMB billing protections and federal Extra Help"
-        ],
-        [
-          "Vermont",
-          "MSP income/resource rules, application procedures and the state programs described above"
-        ],
-        [
-          "County or local agency",
-          "Where to submit documents, obtain counseling and resolve a case question; statewide eligibility is not a separate county benefit"
-        ],
-        [
-          "Plan service area and pharmacy",
-          "Advantage availability, provider access and your actual drug costs may vary even when assistance rules are statewide"
-        ]
-      ]
+      "type": "paragraph",
+      "content": "A SHIP counselor can compare your previous SLMB letter with your new coverage and any [Vermont Medicare Supplement insurance](/medicare-supplement-plans/vermont/). See the [Vermont Medicare hub](/medicare-by-state/vermont/) for other plan questions."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "After applying: notices, renewals and unresolved bills",
+      "text": "Check the date of each medical visit",
       "id": "follow-up"
     },
     {
       "type": "paragraph",
-      "content": "Respond to the state’s renewal notice by its deadline, keep VPharm payments current and report relevant household changes. If you were previously in SLMB, read the replacement decision for the actual QMB start date and benefits. Call Green Mountain Care about eligibility and billing questions; SHIP can help with Medicare coverage comparisons."
-    },
-    {
-      "type": "paragraph",
-      "content": "Keep a folder with the application, income evidence, notices, case number and notes from calls. Ask the agency to explain a decision you do not understand and follow the notice’s review or appeal deadlines. Applying for help does not itself cancel an insurance plan or stop a bill. If a pharmacy or medical bill remains unresolved, bring that specific bill to your counselor."
-    },
-    {
-      "type": "paragraph",
-      "content": "Starting Medicare before 65? Read [Medicare Under 65 in Vermont: Eligibility and Coverage](/medicare-by-state/vermont/medicare-under-65/) for state supplement access, enrollment timing and coverage comparisons."
+      "content": "If your notice confirms QMB for a visit where you paid coinsurance, ask the billing office to check the claim and return any improper payment. Keep the receipt and contact Medicare if the charge remains unresolved."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review date",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 7, 2026. Figures labeled 2026 are not 2027 eligibility limits. Check the official program instructions and the effective date on your notice before applying or changing coverage. Examples are illustrative; agencies determine individual eligibility."
     },
     {
       "type": "list",
@@ -299,26 +194,21 @@
         "[CMS QMB billing protection](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program)",
         "[Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan)",
         "[Vermont SHIP](https://ddsd.vermont.gov/get-help/information-referral-assistance)"
-      ],
-      "ordered": false
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Does Vermont still offer SLMB in 2026?",
-      "a": "Vermont says SLMB ended December 31, 2025, and most members moved to QMB. Check your individual notice for the category and effective date."
+      "q": "Does everyone who shares my apartment count?",
+      "a": "Vermont’s April change concerns qualifying relatives who live with you and receive at least half their support from you or your spouse."
     },
     {
-      "q": "Does Vermont count savings for QMB or QI?",
-      "a": "Vermont’s guidance says QMB and QI have no resource limit. Income and other eligibility rules still apply, and QDWI has separate resource rules."
+      "q": "Why would I use a pharmacy form for Part B help?",
+      "a": "Vermont uses 201P to review Medicare savings alongside prescription assistance when you are not seeking full Medicaid."
     },
     {
-      "q": "Which Vermont form is used for MSP without full Medicaid?",
-      "a": "The state directs applicants to the 201P Pharmacy Programs application. A new request for Medicaid as well uses the broader Medicaid application route."
-    },
-    {
-      "q": "Does VPharm replace Part D?",
-      "a": "No. VPharm eligibility requires Medicare Part D enrollment, and VPharm has its own premium-payment requirements."
+      "q": "Can I use VPharm without Part D?",
+      "a": "VPharm requires Part D enrollment. Ask Vermont about Healthy Vermonters if you have no prescription coverage."
     }
   ],
   "sources": [
@@ -350,5 +240,6 @@
       "Vermont SHIP",
       "https://ddsd.vermont.gov/get-help/information-referral-assistance"
     ]
-  ]
+  ],
+  "modified": "2026-12-22"
 }

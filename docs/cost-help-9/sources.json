@@ -1,0 +1,141 @@
+[
+  {
+    "u": "https://oci.wi.gov/Pages/Consumers/AnnualMedicareOpenEnrollmentPeriod.aspx",
+    "status": 200,
+    "url": "https://oci.wi.gov/Pages/Consumers/AnnualMedicareOpenEnrollmentPeriod.aspx"
+  },
+  {
+    "u": "https://www.dhs.wisconsin.gov/seniorcare/apply.htm",
+    "status": 200,
+    "url": "https://www.dhs.wisconsin.gov/seniorcare/apply.htm"
+  },
+  {
+    "u": "https://www.dhs.wisconsin.gov/seniorcare/factsheets/p10074.htm",
+    "status": 200,
+    "url": "https://www.dhs.wisconsin.gov/seniorcare/factsheets/p10074.htm"
+  },
+  {
+    "u": "https://www.dhs.wisconsin.gov/medicaid/qmb.htm",
+    "status": 200,
+    "url": "https://www.dhs.wisconsin.gov/medicaid/qmb.htm"
+  },
+  {
+    "u": "https://www.dhs.wisconsin.gov/seniorcare/fpl.htm",
+    "status": 200,
+    "url": "https://www.dhs.wisconsin.gov/seniorcare/fpl.htm"
+  },
+  {
+    "u": "https://www.dhs.wisconsin.gov/sites/default/files/dam/document/0/p00079.pdf",
+    "status": 200,
+    "url": "https://www.dhs.wisconsin.gov/sites/default/files/dam/document/0/p00079.pdf"
+  },
+  {
+    "u": "https://www.dhs.wisconsin.gov/forwardhealth/apply.htm",
+    "status": 200,
+    "url": "https://www.dhs.wisconsin.gov/forwardhealth/apply.htm"
+  },
+  {
+    "u": "https://www.dhs.wisconsin.gov/sites/default/files/dam/document/e/p10062.pdf",
+    "status": 200,
+    "url": "https://www.dhs.wisconsin.gov/sites/default/files/dam/document/e/p10062.pdf"
+  },
+  {
+    "u": "https://www.mass.gov/shine-program",
+    "status": 200,
+    "url": "https://www.mass.gov/shine-program"
+  },
+  {
+    "u": "https://www.mass.gov/info-details/prescription-advantage-documents-and-resources",
+    "status": 200,
+    "url": "https://www.mass.gov/info-details/prescription-advantage-documents-and-resources"
+  },
+  {
+    "u": "https://www.mass.gov/doc/medicare-savings-programs-application/download",
+    "status": 200,
+    "url": "https://www.mass.gov/doc/medicare-savings-programs-application/download"
+  },
+  {
+    "u": "https://www.mass.gov/info-details/get-help-paying-medicare-costs",
+    "status": 200,
+    "url": "https://www.mass.gov/info-details/get-help-paying-medicare-costs"
+  },
+  {
+    "u": "https://www.mass.gov/doc/medicare-savings-program-msp-flyer-0/download",
+    "status": 200,
+    "url": "https://www.mass.gov/doc/medicare-savings-program-msp-flyer-0/download"
+  },
+  {
+    "u": "https://dvha.vermont.gov/members/prescription-assistance",
+    "status": 200,
+    "url": "https://dvha.vermont.gov/members/prescription-assistance"
+  },
+  {
+    "u": "https://ddsd.vermont.gov/get-help/information-referral-assistance",
+    "status": 200,
+    "url": "https://ddsd.vermont.gov/get-help/information-referral-assistance"
+  },
+  {
+    "u": "https://hcopub.dhs.state.mn.us/epm/4_2_3_3.htm",
+    "status": 200,
+    "url": "https://hcopub.dhs.state.mn.us/epm/4_2_3_3.htm"
+  },
+  {
+    "u": "https://edocs.dhs.state.mn.us/lfserver/Public/DHS-3876-ENG",
+    "status": 200,
+    "url": "https://edocs.dhs.state.mn.us/lfserver/Public/DHS-3876-ENG"
+  },
+  {
+    "u": "https://hcopub.dhs.state.mn.us/epm/4_2_3_1.htm",
+    "status": 200,
+    "url": "https://hcopub.dhs.state.mn.us/epm/4_2_3_1.htm"
+  },
+  {
+    "u": "https://mn.gov/aging-pathways/medicare/help-with-medicare-costs/",
+    "status": 200,
+    "url": "https://mn.gov/aging-pathways/medicare/help-with-medicare-costs/"
+  },
+  {
+    "u": "https://www.medicare.gov/prescription-payment-plan",
+    "status": 200,
+    "url": "https://www.medicare.gov/prescription-payment-plan"
+  },
+  {
+    "u": "https://dphhs.mt.gov/SLTC/aging/SHIP",
+    "status": 200,
+    "url": "https://dphhs.mt.gov/SLTC/aging/SHIP"
+  },
+  {
+    "u": "https://dvha.vermont.gov/members/medicare-savings-program",
+    "status": 200,
+    "url": "https://dvha.vermont.gov/members/medicare-savings-program"
+  },
+  {
+    "u": "https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program",
+    "status": 200,
+    "url": "https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program"
+  },
+  {
+    "u": "https://www.ssa.gov/medicare/part-d-extra-help",
+    "status": 200,
+    "url": "https://www.ssa.gov/medicare/part-d-extra-help"
+  },
+  {
+    "u": "https://www.medicare.gov/basics/costs/help/medicare-savings-programs",
+    "status": 200,
+    "url": "https://www.medicare.gov/basics/costs/help/medicare-savings-programs"
+  },
+  {
+    "u": "https://apply.mt.gov/",
+    "error": "fetch failed"
+  },
+  {
+    "u": "https://dphhs.mt.gov/SLTC/aging/BigSky",
+    "status": 200,
+    "url": "https://dphhs.mt.gov/SLTC/aging/BigSky"
+  },
+  {
+    "u": "https://www.dphhs.mt.gov/assets/hcsd/mamanual/ABD009.pdf",
+    "status": 200,
+    "url": "https://www.dphhs.mt.gov/assets/hcsd/mamanual/ABD009.pdf"
+  }
+]
