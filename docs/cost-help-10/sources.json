@@ -1,0 +1,57 @@
+[
+  {
+    "u": "https://www.dhcs.ca.gov/medi-cal/updates/medi-cal-changes/",
+    "status": 200,
+    "url": "https://www.dhcs.ca.gov/medi-cal/updates/medi-cal-changes/"
+  },
+  {
+    "u": "https://www.dhcs.ca.gov/individuals/medicare-savings-programs-in-california/",
+    "status": 200,
+    "url": "https://www.dhcs.ca.gov/individuals/medicare-savings-programs-in-california/"
+  },
+  {
+    "u": "https://www.aging.ca.gov/programs_and_services/Medicare_Counseling/",
+    "status": 200,
+    "url": "https://www.aging.ca.gov/programs_and_services/Medicare_Counseling/"
+  },
+  {
+    "u": "https://www.medicare.gov/prescription-payment-plan",
+    "status": 200,
+    "url": "https://www.medicare.gov/prescription-payment-plan"
+  },
+  {
+    "u": "https://www.ssa.gov/medicare/part-d-extra-help",
+    "status": 200,
+    "url": "https://www.ssa.gov/medicare/part-d-extra-help"
+  },
+  {
+    "u": "https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program",
+    "status": 200,
+    "url": "https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program"
+  },
+  {
+    "u": "https://portal.ct.gov/ads/programs-and-services/choices",
+    "status": 200,
+    "url": "https://portal.ct.gov/ads/programs-and-services/choices"
+  },
+  {
+    "u": "https://www.medicare.gov/basics/costs/help/medicare-savings-programs",
+    "status": 200,
+    "url": "https://www.medicare.gov/basics/costs/help/medicare-savings-programs"
+  },
+  {
+    "u": "https://portal.ct.gov/dss/health-and-home-care/medicare-savings-program/medicare-savings-program/apply",
+    "status": 200,
+    "url": "https://portal.ct.gov/dss/health-and-home-care/medicare-savings-program/medicare-savings-program/apply"
+  },
+  {
+    "u": "https://portal.ct.gov/dss/health-and-home-care/medicare-savings-program/medicare-savings-program/faq",
+    "status": 200,
+    "url": "https://portal.ct.gov/dss/health-and-home-care/medicare-savings-program/medicare-savings-program/faq"
+  },
+  {
+    "u": "https://portal.ct.gov/dss/health-and-home-care/medicare-savings-program/medicare-savings-program/eligibility",
+    "status": 200,
+    "url": "https://portal.ct.gov/dss/health-and-home-care/medicare-savings-program/medicare-savings-program/eligibility"
+  }
+]

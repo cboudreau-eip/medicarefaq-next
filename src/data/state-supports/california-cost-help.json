@@ -4,294 +4,194 @@
   "name": "California",
   "title": "Help Paying Medicare Costs in California",
   "seoTitle": "Help Paying Medicare Costs in California",
-  "description": "Find California Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
-  "checked": "December 4, 2026",
+  "description": "Check California’s 2026 Medicare savings asset rules, see which property counts and decide whether to file MC 14A or a full Medi-Cal application.",
+  "checked": "December 22, 2026",
   "date": "2026-12-04",
   "ship": "California HICAP",
   "phone": "1-800-434-0222",
   "shipUrl": "https://www.aging.ca.gov/programs_and_services/Medicare_Counseling/",
   "path": "/medicare-by-state/california/help-paying-medicare-costs/",
   "keyTakeaways": [
-    "California’s MSP asset limit changed January 1, 2026; use current DHCS guidance and county screening.",
-    "Match the help to the cost: Medicare premiums, medical bills or prescriptions.",
-    "The optional insurance-comparison form does not apply for government assistance."
+    "California restored the Medicare savings asset test on January 1, 2026.",
+    "Your primary home and one vehicle generally stay out of the calculation.",
+    "MC 14A lets you request Medicare savings alone through your county."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the Medicare cost you need help paying",
+      "text": "What counts toward California’s Medicare savings asset limit?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "California residents can ask their county to screen them for help with Medicare premiums and medical cost sharing through the Medi-Cal application process. The right starting point depends on the bill: a Part B deduction, a medical copay and an expensive refill can involve different programs. California restored an asset test in 2026, so older advice saying that savings never count needs to be checked."
+      "content": "A Californian with $110,000 in the bank, a home and one car might assume the house alone rules out premium help. California generally leaves out the home you live in and one vehicle. If the bank account is your only countable asset, that $110,000 is below the 2026 limit for one person."
     },
     {
       "type": "table",
       "headers": [
-        "Cost causing difficulty",
-        "Where to start"
+        "What you own",
+        "How to prepare for the county review"
       ],
       "rows": [
         [
-          "Part B premium deducted from Social Security",
-          "State Medicare Savings Program screening"
+          "Your primary residence and household items",
+          "Identify the address where you live"
         ],
         [
-          "Medicare-covered medical deductibles or copays",
-          "Ask about QMB and any separate full-Medicaid eligibility"
+          "Cash and bank accounts",
+          "Gather current balances and ownership information"
         ],
         [
-          "Prescription premiums or pharmacy bills",
-          "Extra Help and applicable state drug assistance"
+          "Another vehicle or a second home",
+          "Bring records so the county can determine what counts"
         ],
         [
-          "An unclear notice or coverage choice",
-          "California HICAP counseling"
+          "Retirement savings",
+          "Identify the type of account and any distributions"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "For free counseling, contact [California HICAP](https://www.aging.ca.gov/programs_and_services/Medicare_Counseling/) at **1-800-434-0222**. For an overview of coverage choices, see the [California Medicare hub](/medicare-by-state/california/). The optional form below compares insurance coverage; it does not submit an MSP, Medicaid or drug-assistance application."
+      "content": "California restored the asset test on **January 1, 2026**. Some retirement accounts are exempt. Follow the [state asset guidance](https://www.dhcs.ca.gov/medi-cal/updates/medi-cal-changes/) and report everything the county requests."
+    },
+    {
+      "type": "paragraph",
+      "content": "For free counseling, call [California HICAP](https://www.aging.ca.gov/programs_and_services/Medicare_Counseling/) at **1-800-434-0222**. The plan comparison form below does not submit an application for financial assistance."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What Medicare Savings Programs can pay",
+      "text": "Which Medicare expense can the county help with?",
       "id": "medicare-savings-programs"
     },
     {
-      "type": "table",
-      "headers": [
-        "Program or benefit",
-        "What it generally helps pay",
-        "What to confirm"
-      ],
-      "rows": [
-        [
-          "QMB",
-          "Part A premium if owed, Part B premium and Medicare-covered medical cost sharing",
-          "Eligibility, effective date and QMB billing protection"
-        ],
-        [
-          "SLMB and QI-type assistance",
-          "Part B premium",
-          "The state category name, eligibility and renewal rules"
-        ],
-        [
-          "QDWI",
-          "Part A premium for certain disabled people returning to work",
-          "Whether this narrower working-disability pathway applies"
-        ],
-        [
-          "Full Medicaid",
-          "Potential additional benefits under separate rules",
-          "Whether you need a broader application or review"
-        ]
-      ]
+      "type": "paragraph",
+      "content": "Qualified Medicare Beneficiary (QMB) covers Part B premiums and any Part A premium owed. A provider cannot collect your share of the cost for Medicare-covered hospital or medical care while you have QMB. This includes Medicare Advantage deductibles, copays and coinsurance on covered Part A and B services."
     },
     {
       "type": "paragraph",
-      "content": "QMB, SLMB and QI also qualify recipients for Part D Extra Help. QDWI is a different, narrower program; do not assume it provides the same package. [Medicare.gov explains the national framework](https://www.medicare.gov/basics/costs/help/medicare-savings-programs). Our [national Medicare Savings Programs guide](/faqs/medicare-savings-programs/) covers the program differences; use the state-specific instructions below for your application."
+      "content": "Specified Low-Income Medicare Beneficiary (SLMB) and Qualifying Individual (QI) cover Part B premiums alone. California excludes people who also receive Medi-Cal from QI. Funding is limited and you must apply each year. See the [national savings program guide](/faqs/medicare-savings-programs/) for the federal benefit descriptions."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "California eligibility and state-specific rules",
+      "text": "Apply the household limit and income test separately",
       "id": "eligibility"
     },
     {
       "type": "paragraph",
-      "content": "DHCS states that, starting January 1, 2026, the MSP asset limit is **$130,000 for one person**, with **$65,000 for each additional household member, up to 10**. This is separate from the income test. The county decides which people and assets belong in the calculation. [See the official California MSP page](https://www.dhcs.ca.gov/individuals/medicare-savings-programs-in-california/)."
-    },
-    {
-      "type": "paragraph",
-      "content": "DHCS lists the home you live in, one vehicle and household items among assets that do not count under its Medi-Cal asset guidance. Cash, bank accounts and additional property can be treated differently. Bring questions about retirement accounts or jointly owned property to the county rather than assuming every item has the same treatment. [Review the current asset guidance](https://www.dhcs.ca.gov/medi-cal/updates/medi-cal-changes/)."
-    },
-    {
-      "type": "paragraph",
-      "content": "The state publishes separate income levels for QMB, SLMB and QI and notes that deductions may affect eligibility. Use the current table for screening, not a promise of approval. If you are near or above a listed figure, ask the county which income deductions apply. Full Medi-Cal and long-term-care assistance have additional rules; an MSP decision does not answer every Medi-Cal question."
+      "content": "California allows $130,000 in countable assets for one person, adding $65,000 for each additional person the county includes, up to ten people total. For a two-person household the limit is $195,000. Ask the county to confirm household size before adding anyone who shares your address."
     },
     {
       "type": "table",
       "headers": [
-        "Question for the county",
-        "Why it matters"
+        "California’s 2026 monthly income chart",
+        "Individual",
+        "Individual and spouse"
       ],
       "rows": [
         [
-          "Does my household meet the 2026 resource test?",
-          "California’s resource rule differs from the standard federal screening table."
+          "QMB",
+          "$1,330",
+          "$1,804"
         ],
         [
-          "Which income deductions apply?",
-          "A gross deposit or a benefit statement alone may not establish countable income."
+          "SLMB",
+          "$1,596",
+          "$2,165"
         ],
         [
-          "Am I being reviewed for MSP only or full Medi-Cal too?",
-          "The requested benefits and documentation may differ."
+          "QI",
+          "$1,796",
+          "$2,436"
+        ],
+        [
+          "Qualified Disabled and Working Individual",
+          "$2,660",
+          "$3,608"
         ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "These are [Department of Health Care Services screening figures](https://www.dhcs.ca.gov/individuals/medicare-savings-programs-in-california/). A county worker can apply additional income deductions, so you can still request a review above the published amounts. Confirm the applicable chart for a 2027 filing."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Choose MC 14A or the broader Medi-Cal application",
+      "id": "apply"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "For Medicare savings alone, download MC 14A from the state savings page. Mail it to the Medicare Savings Program contact at your county social services office or apply by phone with the county.",
+        "For both Medi-Cal and Medicare savings, use BenefitsCal or the full Medi-Cal application. You can also visit the county office.",
+        "Keep the submission receipt and any request for proof together. If you already have Medi-Cal, ask your worker to check your existing case before starting another application."
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "How to apply in California",
-      "id": "apply"
-    },
-    {
-      "type": "paragraph",
-      "content": "Start on the [DHCS Medicare Savings Programs page](https://www.dhcs.ca.gov/individuals/medicare-savings-programs-in-california/). It links to BenefitsCal, county offices, the Medi-Cal application and **MC 14A**, the MSP-only application. You may apply online, by mail, by phone through the county or in person. If you want only MSP screening, use the instructions for MC 14A rather than assuming a full Medi-Cal application is the only route."
-    },
-    {
-      "type": "paragraph",
-      "content": "Gather Medicare information, income records and the asset information the county requests. Save a copy of the application and confirmation. Ask where additional documents should go and record the case or confirmation number. For help finding the county office, DHCS lists the Medi-Cal Helpline at **1-800-541-5555**."
-    },
-    {
-      "type": "list",
-      "items": [
-        "Identify the expense and ask to be screened for all relevant assistance categories.",
-        "Use the official application route and gather the records it requests.",
-        "Keep a copy and submission confirmation; note where follow-up documents must go.",
-        "Read the decision for the category, effective date and any next steps."
-      ],
-      "ordered": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Part A premiums, Medi-Cal and prescription help",
+      "text": "How California handles a Part A premium",
       "id": "state-programs"
     },
     {
       "type": "paragraph",
-      "content": "California became a Medicare Part A Buy-In state January 1, 2025. DHCS says eligible full-scope Medi-Cal members enrolled in Part B who qualify for QMB are automatically enrolled in Part A Buy-In, with the state covering their Part A premiums. This is a defined eligibility pathway, not a promise of premium-free Part A for every applicant. Ask the county to review it if a Part A premium is the problem. [DHCS explains Part A Buy-In](https://www.dhcs.ca.gov/individuals/medicare-savings-programs-in-california/)."
+      "content": "Since January 2025, California automatically enrolls eligible full-scope Medi-Cal members in Part A Buy-In when they have Part B and qualify for QMB. The state pays the hospital insurance premium. If those conditions fit and your card still shows only Part B, ask the county to confirm the enrollment record."
     },
     {
       "type": "paragraph",
-      "content": "If you need help with prescriptions, ask about federal Extra Help even while the county reviews the MSP application. If you already have Medi-Cal and Medicare, verify that the drug plan and pharmacy have your correct assistance status. A pharmacy problem may require a coverage-record correction rather than an insurance switch."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: a Sacramento resident heard that California stopped counting assets in 2024 and therefore does not list savings when preparing a 2026 application. The correct next step is to follow the current county request and ask which accounts are countable. A prior year’s rule is not a reliable basis for this year’s application."
+      "content": "A different route exists for workers who lost premium-free Part A after returning to work. Qualified Disabled and Working Individual assistance pays the Part A premium only and requires that you do not also receive Medi-Cal. Review [California Medicare before 65](/medicare-by-state/california/medicare-under-65/) if your disability coverage changed."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Extra Help, pharmacy costs and QMB billing",
+      "text": "If the charge comes from your drug plan",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "If you are not automatically eligible for Extra Help, use [Social Security’s Extra Help application](https://www.ssa.gov/medicare/part-d-extra-help) to request screening. Extra Help assists with Part D costs; it does not replace the state application for Medicare premium assistance. A state with no MSP asset test can still have a different process from a direct federal Extra Help application."
-    },
-    {
-      "type": "paragraph",
-      "content": "If you have QMB and receive a bill for Medicare-covered medical cost sharing, show the provider your Medicare and Medicaid/QMB information and request a billing review for the service date. Keep copies of the bill and notices. [CMS describes the federal QMB billing protection](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program). Noncovered services are a separate issue; ask what the bill is for before assuming every charge is prohibited."
-    },
-    {
-      "type": "paragraph",
-      "content": "The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) spreads covered drug payments across the calendar year. It does not reduce the total drug cost. When affordability is the problem, check assistance and coverage before treating payment spreading as a discount."
+      "content": "QMB, SLMB and QI bring automatic Extra Help for Part D. A separate [application to Social Security](https://www.ssa.gov/medicare/part-d-extra-help) is available if you lack automatic eligibility. The Medicare Prescription Payment Plan changes the billing schedule without reducing the drug price."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare plans and carriers after checking assistance",
+      "text": "Compare costs in your ZIP code",
       "id": "compare-plans"
     },
     {
       "type": "paragraph",
-      "content": "An MSP award is not a Medicare Advantage policy or Medigap policy. A carrier’s advertised Part B premium reduction is not an MSP approval. Before changing insurance, confirm what assistance you receive and how it affects the comparison."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Coverage",
-        "Compare across carriers using the same inputs"
-      ],
-      "rows": [
-        [
-          "Medicare Advantage",
-          "Exact county and plan ID, doctors, hospitals, prescriptions, medical cost sharing and compatibility with Medicaid if applicable"
-        ],
-        [
-          "Part D",
-          "The same drug names, doses, quantities and pharmacies; estimated annual cost after confirmed assistance"
-        ],
-        [
-          "Medigap",
-          "State-specific benefit design, actual premium, enrollment rights and whether the coverage is appropriate given other benefits"
-        ]
-      ]
-    },
-    {
-      "type": "paragraph",
-      "content": "For policy information, see the [California Medicare Supplement guide](/medicare-supplement-plans/california/). Compare the entire year’s expected expense, not just a premium. Ask the plan and the assistance program to explain coordination before changing or canceling coverage. This guide does not rank carriers or recommend a plan for every resident."
+      "content": "Use the same drug list to compare [California Part D plans](/medicare-part-d/california/) at a nearby independent pharmacy and a preferred chain. Check the premium left after Extra Help and any refill restrictions. For Original Medicare, review [California Medigap coverage](/medicare-supplement-plans/california/) separately before changing a policy you already own."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What differs nationally, by state and locally",
+      "text": "Find your county office or a HICAP counselor",
       "id": "differences"
     },
     {
-      "type": "table",
-      "headers": [
-        "Level",
-        "What to check"
-      ],
-      "rows": [
-        [
-          "National",
-          "Medicare benefit framework, QMB billing protections and federal Extra Help"
-        ],
-        [
-          "California",
-          "MSP income/resource rules, application procedures and the state programs described above"
-        ],
-        [
-          "County or local agency",
-          "Where to submit documents, obtain counseling and resolve a case question; statewide eligibility is not a separate county benefit"
-        ],
-        [
-          "Plan service area and pharmacy",
-          "Advantage availability, provider access and your actual drug costs may vary even when assistance rules are statewide"
-        ]
-      ]
+      "type": "paragraph",
+      "content": "Call the Medi-Cal Helpline at **1-800-541-5555** to locate the office that determines eligibility. HICAP provides independent counseling about Medicare bills and local plan choices. The [California Medicare hub](/medicare-by-state/california/) links to other coverage resources."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "After applying: notices, renewals and unresolved bills",
+      "text": "If the county counted an exempt item",
       "id": "follow-up"
     },
     {
       "type": "paragraph",
-      "content": "Follow the county’s requests and renewal notices, and keep your mailing address current. If an MSP award is approved but the Part B deduction continues, ask the county to confirm the award’s effective date and whether the premium-payment record has been transmitted. Do not stop paying a premium bill solely because an application is pending."
-    },
-    {
-      "type": "paragraph",
-      "content": "Keep a folder with the application, income evidence, notices, case number and notes from calls. Ask the agency to explain a decision you do not understand and follow the notice’s review or appeal deadlines. Applying for help does not itself cancel an insurance plan or stop a bill. If a pharmacy or medical bill remains unresolved, bring that specific bill to your counselor."
-    },
-    {
-      "type": "paragraph",
-      "content": "For a separate comparison of prescription coverage, see our [California Part D guide](/medicare-part-d/california/), including 2027 plan IDs, premiums and pharmacy checks. Apply any assistance eligibility to your own comparison."
-    },
-    {
-      "type": "paragraph",
-      "content": "Starting Medicare before 65? Read [Medicare Under 65 in California: Eligibility and Coverage](/medicare-by-state/california/medicare-under-65/) for state supplement access, enrollment timing and coverage comparisons."
+      "content": "Read the decision for the asset value and household size used. If the county included your primary home or counted a joint account twice, request the calculation and submit supporting records. Follow the appeal instructions on the notice while seeking a correction."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review date",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 4, 2026. Figures labeled 2026 are not 2027 eligibility limits. Check the official program instructions and the effective date on your notice before applying or changing coverage. Examples are illustrative; agencies determine individual eligibility."
     },
     {
       "type": "list",
@@ -303,18 +203,21 @@
         "[CMS QMB billing protection](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program)",
         "[Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan)",
         "[California HICAP](https://www.aging.ca.gov/programs_and_services/Medicare_Counseling/)"
-      ],
-      "ordered": false
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Does California still have no asset limit for Medicare Savings Programs?",
-      "a": "No. DHCS states that an MSP asset limit applies starting January 1, 2026: $130,000 for one person, plus $65,000 per additional household member up to 10. The county determines countable assets and household eligibility."
+      "q": "Can I rely on an approval from a year without an asset test?",
+      "a": "Use the current renewal instructions. The county may need account information that you did not supply in an earlier year."
     },
     {
-      "q": "Can I apply only for an MSP rather than full Medi-Cal?",
-      "a": "Yes. DHCS provides the MC 14A application for an MSP-only request and county application instructions. Ask the county which route fits the assistance you want."
+      "q": "Does every roommate raise my asset allowance?",
+      "a": "Sharing an address alone does not establish your eligibility household. Ask the county whom it included."
+    },
+    {
+      "q": "Does QMB protect me against a bill from a provider who does not accept Medi-Cal?",
+      "a": "Yes, for Medicare cost sharing on covered Part A and B services during QMB enrollment. Show proof of your status and request a corrected bill."
     }
   ],
   "sources": [
@@ -346,5 +249,6 @@
       "California HICAP",
       "https://www.aging.ca.gov/programs_and_services/Medicare_Counseling/"
     ]
-  ]
+  ],
+  "modified": "2026-12-22"
 }
