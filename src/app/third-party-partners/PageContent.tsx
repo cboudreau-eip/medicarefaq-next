@@ -68,7 +68,7 @@ return (
                 <Handshake className="text-white" size={28} />
               </div>
               <div>
-                <h1 className="text-3xl lg:text-4xl font-bold mb-3">Third-Party Partners &Amp; Disclosures</h1>
+                <h1 className="text-3xl lg:text-4xl font-bold mb-3">Third-Party Partners &amp; Disclosures</h1>
                 <p className="text-blue-100 text-lg leading-relaxed max-w-2xl">
                   MedicareFAQ is committed to transparency about our business relationships. This page describes our partnerships with insurance carriers and other third parties, and includes important disclosures about how we operate.
                 </p>

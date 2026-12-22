@@ -106,7 +106,7 @@ return (
                 <Monitor className="text-white" size={28} />
               </div>
               <div>
-                <h1 className="text-3xl lg:text-4xl font-bold mb-3">Medicare.gov Tools &Amp; Resources Guide</h1>
+                <h1 className="text-3xl lg:text-4xl font-bold mb-3">Medicare.gov Tools &amp; Resources Guide</h1>
                 <p className="text-blue-100 text-lg leading-relaxed max-w-2xl">
                   Medicare.gov offers a suite of free tools to help beneficiaries compare plans, manage their coverage, and get answers. This guide walks you through the most useful resources and how to use them effectively.
                 </p>

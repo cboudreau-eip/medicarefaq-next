@@ -2,6 +2,18 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import test from "node:test";
 import ts from "typescript";
+import { register } from "node:module";
+
+test("published blog articles never put a second Markdown link inside a link label", async () => {
+  register("../.agents/skills/new-blog-article/scripts/ts-resolve-hook.mjs", import.meta.url);
+  const { blogArticles } = await import("../src/lib/blog-articles-data.ts");
+  const nested = /\[[^[\]]*\[[^[\]]+\]\([^)]+\)[^[\]]*\]\([^)]+\)/;
+  for (const article of blogArticles) {
+    if (article.draft) continue;
+    const match = JSON.stringify(article.sections).match(nested);
+    assert.ok(!match, article.slug + " contains a nested link: " + match?.[0]);
+  }
+});
 
 const file = new URL("../src/lib/broken-link-repairs.ts", import.meta.url);
 const compiled = ts.transpileModule(fs.readFileSync(file, "utf8"), {
@@ -42,7 +54,7 @@ test("the resolver leaves other URLs, child routes and external sites untouched"
 test("HTML sitemap links use the current enrollment routes", () => {
   const source = fs.readFileSync(new URL("../src/app/sitemap-page/PageContent.tsx", import.meta.url), "utf8");
   assert.ok(source.includes('href: "/faqs/medicare-and-employer-coverage/"'));
-  assert.ok(source.includes('href: "/faqs/medicare-special-enrollment-periods/"'));
+  assert.ok(source.includes('href: "/blog/medicare-special-enrollment-periods/"'));
   assert.ok(source.includes('href: "/original-medicare/medicare-enrollment-periods/"'));
   assert.equal(source.includes('/original-medicare/original-medicare/'), false);
 });
