@@ -4,28 +4,32 @@
   "name": "Vermont",
   "title": "Medicare Under 65 in Vermont: Eligibility and Coverage",
   "seoTitle": "Medicare Under 65 in Vermont: Eligibility and Coverage",
-  "description": "Compare Medicare before 65 in Vermont, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
-  "checked": "December 10, 2026",
+  "description": "Find Vermont’s disability Medigap window, check an ESRD offer, compare community rates and plan for visits across the New Hampshire border.",
+  "checked": "December 22, 2026",
   "date": "2026-12-10",
   "ship": "Vermont SHIP",
   "phone": "1-800-642-5119",
   "shipUrl": "https://ddsd.vermont.gov/get-help/information-referral-assistance",
   "path": "/medicare-by-state/vermont/medicare-under-65/",
   "keyTakeaways": [
-    "Federal eligibility rules determine when Medicare starts; state supplement rights are a separate question.",
-    "Vermont requires disability access but excludes ESRD from that statutory mandate; actual insurer offers and under-65 community rates need separate review.",
-    "Compare doctors, prescriptions and total costs, then review your options again at 65."
+    "Vermont gives disability beneficiaries at least six months from Medicare eligibility to shop for supplements.",
+    "An insurer can offer coverage for ESRD even though Vermont’s disability mandate excludes that basis.",
+    "Compare quotes within the right rating group and distinguish proposed rates from approved ones."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Medicare before 65 works in Vermont",
+      "text": "Why your Vermont neighbor may pay a different premium",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Vermont residents starting Medicare before 65 should confirm why they qualify before applying for a supplement. The state's disability access requirement contains an ESRD exception, while insurers may offer coverage more broadly. Community rating also does not necessarily give an under-65 beneficiary the age-65 price."
+      "content": "Two people in Barre can buy the same Medigap letter from the same insurer and pay different amounts. Vermont allows separate community rates for people who qualified for Medicare because of disability and those who qualified by age. A neighbor’s renewal notice may give you the wrong starting point."
+    },
+    {
+      "type": "paragraph",
+      "content": "Your first step is to check the reason for Medicare on your benefit record. That information also affects which carriers have to offer you coverage."
     },
     {
       "type": "table",
@@ -50,173 +54,127 @@
     },
     {
       "type": "paragraph",
-      "content": "Review [Medicare’s eligibility pathways](https://www.medicare.gov/basics/get-started-with-medicare/other-paths). For free local counseling, contact [Vermont SHIP](https://ddsd.vermont.gov/get-help/information-referral-assistance) at **1-800-642-5119**. The optional coverage-comparison form below does not apply for Social Security benefits or determine Medicare eligibility."
+      "content": "For free counseling, call [Vermont SHIP](https://ddsd.vermont.gov/get-help/information-referral-assistance) at **1-800-642-5119**. The comparison form below cannot enroll you in Medicare or establish eligibility."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Vermont distinguishes disability access from ESRD-only eligibility",
+      "text": "When Vermont’s disability protection begins",
       "id": "vermont-medigap-rights"
     },
     {
       "type": "paragraph",
-      "content": "Current 8 V.S.A. section 4051(c) requires insurers to offer people eligible through disability the same supplements offered to age-eligible beneficiaries, with an initial enrollment period of at least six months after disability-based Medicare eligibility. The subsection expressly does not apply to eligibility by reason of ESRD. Have SHIP review cases involving more than one eligibility basis."
+      "content": "Under 8 V.S.A. § 4051(c), insurers must offer disability beneficiaries the same supplements they sell to age-eligible buyers. The initial period lasts at least six months following the date you become eligible for Medicare through disability. Record the Medicare eligibility date separately from the date your disability checks began."
     },
     {
       "type": "paragraph",
-      "content": "An exception from the statutory mandate does not mean no insurer offers ESRD coverage. Blue Cross and Blue Shield of Vermont's Vermont Medigap Blue page describes offers through The Vermont Health Plan for certain under-65 applicants, including ESRD, subject to enrollment requirements. Confirm the exact policy and qualifying period directly."
-    },
-    {
-      "type": "paragraph",
-      "content": "Section 4051 permits different community rates for age-based and disability-based eligibility. DFR Bulletin 208 explains that an insurer using separate pools must transfer a disability policyholder to its age-based pool at 65. Review the rate change and coverage; a new comparison may still be useful."
-    },
-    {
-      "type": "paragraph",
-      "content": "State and issuer sources: [Vermont 8 V.S.A. section 4051, effective January 2026](https://legislature.vermont.gov/statutes/section/08/107/04051); [Vermont DFR Medicare Supplement 101 and rate resources](https://dfr.vermont.gov/medicare-supplement-101); [Vermont DFR Bulletin 208 revised](https://dfr.vermont.gov/sites/finreg/files/regbul/dfr-bulletin-insurance-208-rev.pdf); [Vermont Medigap Blue issuer eligibility and certificates](https://www.bluecrossvt.org/our-plans/medicare/vermont-medigap-blue-medicare-supplement-plans)."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: a 62-year-old qualifying only through ESRD reads the statutory exception and assumes a supplement is unavailable. Ask SHIP and issuers about current voluntary offers and their application conditions. A limitation on a mandate is different from a prohibition on selling coverage."
+      "content": "If you delayed Part B while on an employer plan, ask Vermont SHIP to review both dates now. Do not count on a later Part B start to reset the state’s disability clock. The law also extends additional legally required enrollment periods offered to age-eligible applicants to disability beneficiaries."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare coverage and carriers using the same facts",
+      "text": "How to read a Vermont premium increase request",
       "id": "plan-comparisons"
     },
     {
-      "type": "table",
-      "headers": [
-        "State comparison",
-        "What to compare",
-        "Important limit"
-      ],
-      "rows": [
-        [
-          "Disability eligibility",
-          "Compare offered letters and under-65 rates",
-          "Separate community rates can apply"
-        ],
-        [
-          "ESRD eligibility",
-          "Ask about current issuer offers",
-          "Statutory exception does not prohibit voluntary coverage"
-        ],
-        [
-          "Approaching 65",
-          "Check the age-based rating pool and new options",
-          "A pending rate filing is not an approved price"
-        ]
-      ]
+      "type": "paragraph",
+      "content": "Compare [Vermont Medigap options](/medicare-supplement-plans/vermont/) using the same letter and eligibility group. Community rating prevents a company from setting your individual rate according to your medical history. It still allows different companies to set different prices."
     },
     {
       "type": "paragraph",
-      "content": "Compare benefits using [Medicare’s standardized Medigap chart](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits). Plan A leaves the Part A deductible and skilled-nursing coinsurance unpaid. Plan G includes those benefits; Plan N has specified office and emergency-room copays and does not cover Part B excess charges. Neither G nor N covers the Part B deductible. Availability must be checked separately. Plans C and F are unavailable to people newly eligible for Medicare from January 1, 2020 onward."
+      "content": "The Department of Financial Regulation posts requests for increases. Look for the line for your letter and the proposed effective date. If the filing shows an average increase of 8% across a company’s policies, your own letter could have a different proposed change. Wait for the approved amount before revising your budget."
     },
     {
       "type": "table",
       "headers": [
-        "Coverage route",
-        "What to compare",
-        "Question for the carrier"
+        "Record to check",
+        "What it tells you",
+        "What still needs confirmation"
       ],
       "rows": [
         [
-          "Original Medicare + Medigap (if available and eligible) + Part D",
-          "Medigap access, premium and uncovered cost sharing; separate prescription coverage",
-          "Will you issue this exact letter under my eligibility category and start date?"
+          "Disability award and Medicare record",
+          "When your protected period may begin",
+          "Last application date"
         ],
         [
-          "Medicare Advantage, often with Part D",
-          "County service area, specialist/hospital network, prior authorization, medical annual limit and drug coverage",
-          "Are my treating clinicians and facilities in this specific plan’s network?"
+          "Carrier’s benefit certificate",
+          "Which bills a specific letter covers",
+          "Whether you can enroll now"
         ],
         [
-          "Original Medicare with other coverage",
-          "Employer, retiree, Medicaid or other benefits and coordination",
-          "Which payer is primary, and what changes if I enroll or leave?"
+          "Vermont rate filing",
+          "What change the insurer requested",
+          "Final approved price and effective date"
         ]
       ]
-    },
-    {
-      "type": "paragraph",
-      "content": "For a fair Medigap carrier comparison, request written quotes using the same plan letter, age, ZIP code, eligibility reason, tobacco status and effective date. Ask about discounts, rate changes and whether a pre-existing-condition waiting period applies to your circumstances. Compare the actual insurer and policy, not just a familiar brand."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use our [Vermont Medigap guide](/medicare-supplement-plans/vermont/) and [Vermont Medicare hub](/medicare-by-state/vermont/) for the broader choice. A carrier’s presence in Vermont does not prove it offers your desired policy under your enrollment circumstances. This guide does not rank insurers or supply personalized quotes."
-    },
-    {
-      "type": "paragraph",
-      "content": "Compare Part D plans with the same prescriptions, doses, quantities and pharmacies. Check restrictions and annual costs after any assistance. For Advantage, include expected medical copays and the medical out-of-pocket limit. Record the coverage year and quote date. Medigap cannot pay an Advantage plan’s cost sharing."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use DFR's approved-rate resources to compare the same letter in the under-65 category, and distinguish approved rates from filings still under review. Vermont Medigap Blue is offered through The Vermont Health Plan; do not treat similarly named Blue products as the same contract. Ask for legal issuer, benefit letter, eligibility basis, current premium and effective date. A pending rate request is not an approved future quote."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Local treatment and referral checks",
+      "text": "Getting follow-up care in the Upper Valley",
       "id": "local-care"
     },
     {
       "type": "paragraph",
-      "content": "For residents using Burlington specialists or receiving care across the New Hampshire or New York borders, list the exact treatment locations. Rural travel, dialysis schedules and specialist referrals belong in the comparison. Confirm the specific Advantage network and authorizations, or Original Medicare participation and the supplement's terms."
+      "content": "A resident of White River Junction may see a specialist in Lebanon, New Hampshire, then have lab work done back in Vermont. For Original Medicare with a supplement, confirm both providers accept Medicare and ask who submits the secondary claim."
+    },
+    {
+      "type": "paragraph",
+      "content": "If considering Medicare Advantage in Windsor County, use the exact plan name when calling the New Hampshire office. Ask whether the lab in Vermont is also preferred and whether a referral expires before the next appointment. Check the plan’s annual limit for medical care and which out-of-network charges count toward it."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "ESRD, treatment access and existing insurance",
+      "text": "A separate question for people with kidney failure",
       "id": "esrd"
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s [ESRD guide](https://www.medicare.gov/basics/end-stage-renal-disease) explains that dialysis coverage commonly starts in the fourth month, with exceptions such as qualifying home-dialysis training. Transplant timing follows different rules. Ask Social Security to confirm your exact entitlement date."
+      "content": "Vermont expressly excludes eligibility based on end-stage renal disease from the disability subsection. An insurer may still accept an application. For example, Blue Cross and Blue Shield of Vermont describes ESRD eligibility for Vermont Medigap Blue through The Vermont Health Plan during qualifying enrollment periods."
     },
     {
       "type": "paragraph",
-      "content": "An employer plan may remain primary during an ESRD coordination period. For disability-based Medicare, employer size and the type of coverage can also affect payment order. Use [Medicare’s who-pays-first guidance](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first) and your benefits administrator before dropping coverage. Review dialysis facilities, transplant centers, specialists and medication administration separately from the monthly premium."
+      "content": "Ask which period the issuer will accept and which certificate you would receive. If you qualified through disability before you started dialysis, bring both records to SHIP. Ask Social Security to confirm the federal coverage date if you are preparing for a transplant."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prepare before changing your coverage",
+      "text": "Before switching companies after a rate increase",
       "id": "apply"
     },
     {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Confirm your Medicare eligibility reason and Part A/B effective dates. Save Social Security notices.",
-        "Ask Vermont SHIP and the insurer whether a protected Medigap application right applies, which letter is offered, and whether there is a deadline or waiting period. Keep retroactive award notices and proof of prior coverage.",
-        "Compare your doctors, treatment facilities and prescriptions under each coverage route. Get written plan documents and an effective date.",
-        "Keep current coverage until replacement approval and coordination are confirmed. Review again when you reach 65."
-      ],
-      "ordered": true
+        "Save your current certificate and the premium notice showing the new amount.",
+        "Ask a competing company which enrollment right applies to you today. Community pricing alone does not establish an application period.",
+        "Check the proposed start date against your next treatment and obtain written confirmation before releasing your existing benefits."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prescription costs and financial help",
+      "text": "Budget for pharmacy trips as well as premiums",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "Medigap does not provide modern Part D prescription coverage. With Original Medicare, compare a separate drug plan; most Medicare Advantage plans include drug coverage. Ask Vermont SHIP about Medicaid, [MSPs](/faqs/medicare-savings-programs/) and [Extra Help applications](https://www.ssa.gov/medicare/part-d-extra-help) if premiums or prescriptions are difficult to afford."
+      "content": "If you already drive to New Hampshire for appointments, compare a pharmacy there with the one near home. Use [Vermont Part D options](/medicare-part-d/vermont/) to price the same refill quantity at both locations. A lower price may lose its appeal if it requires a second trip."
     },
     {
       "type": "paragraph",
-      "content": "For state application routes, see [help paying Medicare costs in Vermont](/medicare-by-state/vermont/help-paying-medicare-costs/). Assistance eligibility is separate from Medigap acceptance."
+      "content": "Ask about Extra Help for prescriptions and check the [Vermont guide to Medicare expenses](/medicare-by-state/vermont/help-paying-medicare-costs/) for application contacts. [Medicare Savings Programs](/faqs/medicare-savings-programs/) may reduce what comes out of your monthly benefit for Part B."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What changes at age 65?",
+      "text": "Changing rate groups at 65",
       "id": "turning-65"
     },
     {
       "type": "paragraph",
-      "content": "If you have Part B, reaching 65 starts a new federal Medigap open enrollment opportunity. [Medicare’s Medigap buying guidance](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy) describes this six-month period. Recheck available letters and prices rather than assuming an under-65 policy remains your best fit. Changing Medigap and changing Medicare Advantage or Part D involve separate rules."
+      "content": "If you have Part B by your 65th birthday, another six-month Medigap period opens. Ask your insurer how it will classify you and when a different community rate might take effect. Compare competing age-based quotes before deciding whether to keep the policy."
     },
     {
       "type": "heading",
@@ -247,21 +205,13 @@
     },
     {
       "type": "paragraph",
-      "content": "For prescription comparisons, see our [Vermont Part D guide](/medicare-part-d/vermont/). Use the coverage year and plan IDs shown there, then verify current details and apply your own assistance status."
-    },
-    {
-      "type": "paragraph",
-      "content": "For later replacement decisions, see [changing Medicare coverage in Vermont](/medicare-by-state/vermont/changing-medicare-coverage/). Initial access and later switching protections are separate questions."
+      "content": "Explore the [Vermont Medicare hub](/medicare-by-state/vermont/) or review [how to change coverage](/medicare-by-state/vermont/changing-medicare-coverage/) before ending a policy."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review notes",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 10, 2026. Older agency guides are identified by edition; their historical premiums are not presented as current quotes. Verify the coverage year, current premium, application protection and personal eligibility before enrolling."
     },
     {
       "type": "list",
@@ -277,23 +227,23 @@
         "[Medigap at 65](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)",
         "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
         "[Vermont SHIP](https://ddsd.vermont.gov/get-help/information-referral-assistance)",
-        "[Medicare standardized supplement benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)"
-      ],
-      "ordered": false
+        "[Medicare standardized supplement benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)",
+        "[Original Medicare and Medicare Advantage compared](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Does Vermont’s ESRD exception mean I cannot buy a supplement?",
-      "a": "No. It limits the statutory disability-access mandate. An insurer may offer coverage under its own approved terms. The reviewed Vermont Medigap Blue page includes ESRD among its eligibility categories, subject to enrollment requirements. Confirm current offers with SHIP and the issuer."
+      "q": "Does a Vermont rate filing mean I owe more next month?",
+      "a": "A filing shows a request. Check the final decision and the effective date on the notice your insurer sends you."
     },
     {
-      "q": "Is Medigap Plan A the same as Medicare Part A?",
-      "a": "No. Part A is Medicare hospital insurance. Medigap Plan A is a private supplemental policy with standardized benefits."
+      "q": "Can I use Medigap Blue’s ESRD terms to apply to another company?",
+      "a": "Those terms describe a specific issuer’s product. Get the other carrier’s own eligibility rules in writing."
     },
     {
-      "q": "Will I have another Medigap opportunity at 65?",
-      "a": "Yes. Having Part B when you turn 65 gives you a new age-65 Medigap open enrollment opportunity. Review your policy options and prices during that window."
+      "q": "Will a supplement pay a New Hampshire specialist who has opted out of Medicare?",
+      "a": "Generally no. Check Medicare participation before signing a private contract. Medigap ordinarily pays a share of Medicare-covered care."
     }
   ],
   "sources": [
@@ -344,6 +294,11 @@
     [
       "Medicare standardized supplement benefits",
       "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+    ],
+    [
+      "Original Medicare and Medicare Advantage compared",
+      "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
     ]
-  ]
+  ],
+  "modified": "2026-12-22"
 }

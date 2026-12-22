@@ -1,0 +1,27 @@
+[
+  {
+    "key": "south-carolina-under-65",
+    "slug": "south-carolina",
+    "path": "/medicare-by-state/south-carolina/medicare-under-65/"
+  },
+  {
+    "key": "nevada-under-65",
+    "slug": "nevada",
+    "path": "/medicare-by-state/nevada/medicare-under-65/"
+  },
+  {
+    "key": "vermont-under-65",
+    "slug": "vermont",
+    "path": "/medicare-by-state/vermont/medicare-under-65/"
+  },
+  {
+    "key": "connecticut-under-65",
+    "slug": "connecticut",
+    "path": "/medicare-by-state/connecticut/medicare-under-65/"
+  },
+  {
+    "key": "alabama-under-65",
+    "slug": "alabama",
+    "path": "/medicare-by-state/alabama/medicare-under-65/"
+  }
+]

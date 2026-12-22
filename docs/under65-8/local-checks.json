@@ -1,0 +1,239 @@
+{
+  "checked": "2026-12-22T12:44:38.244Z",
+  "base": "http://localhost:3042",
+  "ok": true,
+  "results": [
+    {
+      "key": "south-carolina-under-65",
+      "url": "http://localhost:3042/medicare-by-state/south-carolina/medicare-under-65/",
+      "words": 1068,
+      "ctaFraction": 0.221,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "nevada-under-65",
+      "url": "http://localhost:3042/medicare-by-state/nevada/medicare-under-65/",
+      "words": 1058,
+      "ctaFraction": 0.22,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "vermont-under-65",
+      "url": "http://localhost:3042/medicare-by-state/vermont/medicare-under-65/",
+      "words": 1097,
+      "ctaFraction": 0.211,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "connecticut-under-65",
+      "url": "http://localhost:3042/medicare-by-state/connecticut/medicare-under-65/",
+      "words": 1091,
+      "ctaFraction": 0.205,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "alabama-under-65",
+      "url": "http://localhost:3042/medicare-by-state/alabama/medicare-under-65/",
+      "words": 1107,
+      "ctaFraction": 0.208,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/medicare-supplement-plans/south-carolina/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/south-carolina/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/south-carolina/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/south-carolina/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/south-carolina/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/nevada/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/nevada/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/nevada/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/nevada/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/nevada/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/vermont/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/vermont/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/vermont/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/vermont/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/vermont/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/connecticut/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/connecticut/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/connecticut/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/connecticut/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/connecticut/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/alabama/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/alabama/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/alabama/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/alabama/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/alabama/changing-medicare-coverage/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}

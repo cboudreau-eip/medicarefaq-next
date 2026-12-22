@@ -4,28 +4,32 @@
   "name": "Nevada",
   "title": "Medicare Under 65 in Nevada: Eligibility and Coverage",
   "seoTitle": "Medicare Under 65 in Nevada: Eligibility and Coverage",
-  "description": "Compare Medicare before 65 in Nevada, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
-  "checked": "December 4, 2026",
+  "description": "Check Nevada’s Medigap premium limits for disability and ESRD, calculate your Part B enrollment window and see when the birthday rule allows a switch.",
+  "checked": "December 22, 2026",
   "date": "2026-12-07",
   "ship": "Nevada Medicare Assistance Program (MAP)",
   "phone": "1-800-307-4444",
   "shipUrl": "https://www.nevadacareconnection.org/medicare-assistance-program-map/",
   "path": "/medicare-by-state/nevada/medicare-under-65/",
   "keyTakeaways": [
-    "Federal eligibility rules determine when Medicare starts; state supplement rights are a separate question.",
-    "Nevada’s premium limits differ between Plans A, B and D and other supplement letters.",
-    "Compare doctors, prescriptions and total costs, then review your options again at 65."
+    "Nevada ties initial access to the first month of Part B for qualifying applicants under 65.",
+    "Plans A, B and D have a lower premium ceiling than other standardized letters.",
+    "The birthday window is for people who already have supplemental coverage."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Medicare before 65 works in Nevada",
+      "text": "How to check a Nevada Medigap quote before 65",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Nevada’s newer under-65 Medigap protections cover people enrolled in Medicare because of disability or end-stage renal disease. They address both access and premiums, but they do not make every plan letter equally priced. The one-time transition window has ended; a new applicant should identify the ongoing enrollment right that applies."
+      "content": "If an insurer quotes you twice its usual age-65 premium, ask which letter the quote covers. For a Nevada buyer on Medicare because of disability or end-stage renal disease (ESRD), a price twice as high could be within the limit for Plan G and over the legal ceiling for Plan D."
+    },
+    {
+      "type": "paragraph",
+      "content": "Before comparing prices, find the first month of Part B on your Medicare record. It determines when you can use Nevada’s initial buying protection."
     },
     {
       "type": "table",
@@ -50,136 +54,127 @@
     },
     {
       "type": "paragraph",
-      "content": "Review [Medicare’s eligibility pathways](https://www.medicare.gov/basics/get-started-with-medicare/other-paths). For free local counseling, contact [Nevada Medicare Assistance Program (MAP)](https://www.nevadacareconnection.org/medicare-assistance-program-map/) at **1-800-307-4444**. The optional coverage-comparison form below does not apply for Social Security benefits or determine Medicare eligibility."
+      "content": "For free counseling, call [Nevada Medicare Assistance Program (MAP)](https://www.nevadacareconnection.org/medicare-assistance-program-map/) at **1-800-307-4444**. The comparison form below cannot enroll you in Medicare or establish eligibility."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Nevada protects disability and ESRD access and limits premiums",
+      "text": "Which enrollment dates still apply?",
       "id": "nevada-medigap-rights"
     },
     {
       "type": "paragraph",
-      "content": "NRS 687B.351 requires insurers to make their policies offered to new age-65 applicants available to qualifying under-65 disability or ESRD beneficiaries. It establishes an enrollment period of at least six months beginning with the first month of Part B coverage. For Plans A, B and D, the premium cannot exceed the corresponding age-65 rate; other standardized plans are capped at 200% of that rate."
+      "content": "Nevada law requires a carrier to let eligible people under 65 who are enrolled in Medicare through disability or ESRD buy the supplements it offers new customers age 65 or older. Your protected period begins on the first day of your first Part B month and lasts at least six months. For a February start, count February through July at a minimum."
     },
     {
       "type": "paragraph",
-      "content": "Nevada Bulletin 25-002 described a transitional application window from October 1, 2025 through April 1, 2026, with implementation allowing January 1, 2026 policy effective dates. That transitional window is over as of this guide’s December 4, 2026 review. Do not treat an old announcement as a current open invitation; ask MAP and the insurer about your Part B-linked or other protected right."
-    },
-    {
-      "type": "paragraph",
-      "content": "State and issuer sources: [Nevada NRS 687B.351](https://www.leg.state.nv.us/nrs/NRS-687B.html#NRS687BSec351); [Nevada Bulletin 25-002 transition dates](https://doi.nv.gov/uploadedFiles/doinvgov/Content/News_Notices/Bulletins/25-002.pdf); [Nevada Medicare Supplement consumer guidance](https://doi.nv.gov/Consumers/Medicare-Supplement/)."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative arithmetic only: if the corresponding age-65 premium for a particular Plan D were $150, the statutory ceiling for the qualifying under-65 rate would be $150. If an age-65 Plan G rate were $200, the other-plan ceiling would be $400. These are hypothetical ceilings, not quotes; the two letters have different benefits and actual rates must be obtained."
+      "content": "Some older announcements refer to October 1, 2025 through April 1, 2026. That was a one-time transition for the new law. If Part B started years ago and you missed that window, ask MAP whether another protection fits your circumstances."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare coverage and carriers using the same facts",
+      "text": "Do the math using the same insurer and policy",
       "id": "plan-comparisons"
+    },
+    {
+      "type": "paragraph",
+      "content": "Under NRS 687B.351, the most a company can charge for A, B or D is what it would charge someone exactly 65 for that policy. For other standardized plans, the limit is twice that amount. The following numbers illustrate the formula and are not Nevada market rates."
+    },
+    {
+      "type": "paragraph",
+      "content": "Use the [Nevada supplement comparison](/medicare-supplement-plans/nevada/) to identify companies selling the letter you want. Ask each for both prices. Comparing one company’s under-65 rate with another company’s age-65 offer cannot tell you whether the first company followed the law."
     },
     {
       "type": "table",
       "headers": [
-        "Coverage route",
-        "What to compare",
-        "Question for the carrier"
+        "Illustrative policy",
+        "Same insurer’s price at exactly 65",
+        "Highest permitted under-65 price"
       ],
       "rows": [
         [
-          "Original Medicare + Medigap + Part D",
-          "Medigap access, premium and uncovered cost sharing; separate prescription coverage",
-          "Will you issue this exact letter under my eligibility category and start date?"
+          "Plan A",
+          "$110 monthly",
+          "$110 monthly"
         ],
         [
-          "Medicare Advantage, often with Part D",
-          "County service area, specialist/hospital network, prior authorization, medical annual limit and drug coverage",
-          "Are my treating clinicians and facilities in this specific plan’s network?"
+          "Plan D",
+          "$155 monthly",
+          "$155 monthly"
         ],
         [
-          "Original Medicare with other coverage",
-          "Employer, retiree, Medicaid or other benefits and coordination",
-          "Which payer is primary, and what changes if I enroll or leave?"
+          "Standard Plan G",
+          "$180 monthly",
+          "$360 monthly"
         ]
       ]
     },
     {
-      "type": "paragraph",
-      "content": "For a fair Medigap carrier comparison, request written quotes using the same plan letter, age, ZIP code, eligibility reason, tobacco status and effective date. Ask about discounts, rate changes and whether a pre-existing-condition waiting period applies to your circumstances. Compare the actual insurer and policy, not just a familiar brand."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use our [Nevada Medigap guide](/medicare-supplement-plans/nevada/) and [Nevada Medicare hub](/medicare-by-state/nevada/) for the broader choice. A carrier’s presence in Nevada does not prove it offers your desired policy under your enrollment circumstances. This guide does not rank insurers or supply personalized quotes."
-    },
-    {
-      "type": "paragraph",
-      "content": "Compare Part D plans with the same prescriptions, doses, quantities and pharmacies. Check restrictions and annual costs after any assistance. For Advantage, include expected medical copays and the medical out-of-pocket limit. Record the coverage year and quote date. Medigap cannot pay an Advantage plan’s cost sharing."
-    },
-    {
-      "type": "paragraph",
-      "content": "Request written quotes from multiple insurers for the same letter, address and effective date. Have each identify the corresponding age-65 rate and how the under-65 premium was determined. A legal ceiling is not a requirement to charge the maximum, and equal benefits do not establish equal prices across companies."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Local treatment and referral checks",
+      "text": "What a trip from Elko to Salt Lake City can cost",
       "id": "local-care"
     },
     {
       "type": "paragraph",
-      "content": "For Clark County treatment, confirm the specific hospital campus, specialists and dialysis facility. In northern Nevada, review Reno-area referrals and any routine California care. For rural residents, compare appointment travel and pharmacy access as well as premiums. An Advantage carrier’s presence in Nevada does not prove that a particular facility is in your county plan’s network."
+      "content": "If you travel to Utah for specialty care, ask your clinic which hospital, lab and imaging center will bill you. With Original Medicare, verify Medicare acceptance at each stop and check the charges your chosen supplement leaves to you."
+    },
+    {
+      "type": "paragraph",
+      "content": "For a Medicare Advantage option serving Elko County, find out whether planned out-of-state care needs advance approval. Price a second visit if the specialist orders follow-up tests. Look for separate in-network and combined out-of-network limits in a PPO’s benefit summary."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "ESRD, treatment access and existing insurance",
+      "text": "When Part B begins after a kidney diagnosis",
       "id": "esrd"
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s [ESRD guide](https://www.medicare.gov/basics/end-stage-renal-disease) explains that dialysis coverage commonly starts in the fourth month, with exceptions such as qualifying home-dialysis training. Transplant timing follows different rules. Ask Social Security to confirm your exact entitlement date."
-    },
-    {
-      "type": "paragraph",
-      "content": "An employer plan may remain primary during an ESRD coordination period. For disability-based Medicare, employer size and the type of coverage can also affect payment order. Use [Medicare’s who-pays-first guidance](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first) and your benefits administrator before dropping coverage. Review dialysis facilities, transplant centers, specialists and medication administration separately from the monthly premium."
+      "content": "A kidney diagnosis alone does not establish a Medicare start date. For someone starting regular dialysis in March, the usual fourth-month start would be June. Qualifying home dialysis training could change that calculation. Use the date Social Security confirms for Part B when counting your Nevada purchase window. Ask the carrier how to document a retroactive decision."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prepare before your enrollment window closes",
+      "text": "Already insured? Use your birthday month",
       "id": "apply"
     },
     {
+      "type": "paragraph",
+      "content": "Nevada’s replacement rule in NRS 687B.352 gives current supplement holders at least 60 days starting on the first day of their birthday month. If your birthday is September 28, start checking offers September 1."
+    },
+    {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Confirm your Medicare eligibility reason and Part A/B effective dates. Save Social Security notices.",
-        "Ask Nevada Medicare Assistance Program (MAP) and the insurer which Nevada Medigap protection applies, which letter is offered and the application deadline. Keep retroactive award notices and proof of prior coverage.",
-        "Compare your doctors, treatment facilities and prescriptions under each coverage route. Get written plan documents and an effective date.",
-        "Keep current coverage until replacement approval and coordination are confirmed. Review again when you reach 65."
-      ],
-      "ordered": true
+        "Get your current benefit outline and the proposed replacement side by side.",
+        "Ask the new insurer to verify that the benefits are the same or less generous under Nevada’s rule.",
+        "Compare the new annual premium with the cost of benefits you would give up. Confirm acceptance before canceling."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prescription costs and financial help",
+      "text": "Account for drugs and premium assistance",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "Medigap does not provide modern Part D prescription coverage. With Original Medicare, compare a separate drug plan; most Medicare Advantage plans include drug coverage. Ask Nevada Medicare Assistance Program (MAP) about Medicaid, [MSPs](/faqs/medicare-savings-programs/) and [Extra Help applications](https://www.ssa.gov/medicare/part-d-extra-help) if premiums or prescriptions are difficult to afford."
+      "content": "A supplement’s premium ceiling has no bearing on what you pay for prescriptions. Check [Nevada Part D prices](/medicare-part-d/nevada/) for the pharmacy you actually reach each month. If you are comparing Advantage plans, check whether each includes drug coverage."
+    },
+    {
+      "type": "paragraph",
+      "content": "Explore [Nevada assistance with Medicare bills](/medicare-by-state/nevada/help-paying-medicare-costs/) for local application help. [Medicare Savings Programs](/faqs/medicare-savings-programs/) can reduce Part B costs and Extra Help can lower drug expenses."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What changes at age 65?",
+      "text": "Ask for a fresh rate at age 65",
       "id": "turning-65"
     },
     {
       "type": "paragraph",
-      "content": "If you have Part B, reaching 65 starts a new federal Medigap open enrollment opportunity. [Medicare’s Medigap buying guidance](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy) describes this six-month period. Recheck available letters and prices rather than assuming an under-65 policy remains your best fit. Changing Medigap and changing Medicare Advantage or Part D involve separate rules."
+      "content": "The largest potential price change may be on a letter that allowed the higher ceiling. Request the new rate in writing. Turning 65 while enrolled in Part B also opens six months to shop for a different supplement, including an upgrade that the birthday rule would not protect."
     },
     {
       "type": "heading",
@@ -210,11 +205,7 @@
     },
     {
       "type": "paragraph",
-      "content": "For a separate comparison of prescription coverage, see our [Nevada Part D guide](/medicare-part-d/nevada/), including 2027 plan IDs, premiums and pharmacy checks. Review prescription coverage separately from medical eligibility and state Medigap protections."
-    },
-    {
-      "type": "paragraph",
-      "content": "Already have coverage and considering a replacement? Read [Changing Medicare Coverage in Nevada](/medicare-by-state/nevada/changing-medicare-coverage/) for state Medigap protections, federal election windows and steps to coordinate the transition."
+      "content": "Explore the [Nevada Medicare hub](/medicare-by-state/nevada/) or review [how to change coverage](/medicare-by-state/nevada/changing-medicare-coverage/) before ending a policy."
     },
     {
       "type": "heading",
@@ -223,14 +214,10 @@
       "id": "sources"
     },
     {
-      "type": "paragraph",
-      "content": "Sources checked December 4, 2026. Older agency guides are identified by edition; their historical premiums are not presented as current quotes. Verify the coverage year, current premium, application protection and personal eligibility before enrolling."
-    },
-    {
       "type": "list",
       "items": [
         "[Medicare disability and ALS timing](https://www.medicare.gov/basics/get-started-with-medicare/before-65)",
-        "[Nevada NRS 687B.351](https://www.leg.state.nv.us/nrs/NRS-687B.html#NRS687BSec351)",
+        "[Nevada NRS 687B.351 and 687B.352](https://www.leg.state.nv.us/nrs/NRS-687B.html#NRS687BSec351)",
         "[Nevada Bulletin 25-002 transition dates](https://doi.nv.gov/uploadedFiles/doinvgov/Content/News_Notices/Bulletins/25-002.pdf)",
         "[Nevada Medicare Supplement consumer guidance](https://doi.nv.gov/Consumers/Medicare-Supplement/)",
         "[Federal eligibility](https://www.medicare.gov/basics/get-started-with-medicare/other-paths)",
@@ -238,23 +225,23 @@
         "[Coordination of benefits](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first)",
         "[Medigap at 65](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)",
         "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
-        "[Nevada Medicare Assistance Program (MAP)](https://www.nevadacareconnection.org/medicare-assistance-program-map/)"
-      ],
-      "ordered": false
+        "[Nevada Medicare Assistance Program (MAP)](https://www.nevadacareconnection.org/medicare-assistance-program-map/)",
+        "[Original Medicare and Medicare Advantage compared](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Can I still use Nevada’s 2025–2026 transitional window?",
-      "a": "That window ended April 1, 2026. Ask about the ongoing Part B-linked enrollment period or another protection that applies to your circumstances."
+      "q": "Must every Nevada insurer sell Plan D?",
+      "a": "The law ties your options to what that company sells to new older buyers. A price limit for Plan D does not add it to every insurer’s offerings."
     },
     {
-      "q": "Is Medigap Plan A the same as Medicare Part A?",
-      "a": "No. Part A is Medicare hospital insurance. Medigap Plan A is a private supplemental policy with standardized benefits."
+      "q": "Does the 200% limit mean a company must double my premium?",
+      "a": "It sets a maximum. Shop for actual prices because carriers can charge less than the ceiling."
     },
     {
-      "q": "Will I have another Medigap opportunity at 65?",
-      "a": "Yes. Having Part B when you turn 65 gives you a new age-65 Medigap open enrollment opportunity. Review your policy options and prices during that window."
+      "q": "Can I leave Medicare Advantage on my birthday and buy my first supplement?",
+      "a": "The birthday provision concerns existing Medigap coverage. Verify an Advantage election period and a separate right to buy the supplement before making a change."
     }
   ],
   "sources": [
@@ -263,7 +250,7 @@
       "https://www.medicare.gov/basics/get-started-with-medicare/before-65"
     ],
     [
-      "Nevada NRS 687B.351",
+      "Nevada NRS 687B.351 and 687B.352",
       "https://www.leg.state.nv.us/nrs/NRS-687B.html#NRS687BSec351"
     ],
     [
@@ -297,6 +284,11 @@
     [
       "Nevada Medicare Assistance Program (MAP)",
       "https://www.nevadacareconnection.org/medicare-assistance-program-map/"
+    ],
+    [
+      "Original Medicare and Medicare Advantage compared",
+      "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
     ]
-  ]
+  ],
+  "modified": "2026-12-22"
 }

@@ -1,0 +1,145 @@
+[
+  {
+    "u": "https://www.medicaid.alabama.gov/content/3.0_Apply/3.2_Qualifying/3.2.6_Help_Paying_Medicare.aspx",
+    "error": "fetch failed"
+  },
+  {
+    "u": "https://www.cga.ct.gov/2025/pub/chap_700c.htm",
+    "error": "fetch failed"
+  },
+  {
+    "u": "https://aldoi.gov/Consumers/MedDisabilityInfo.aspx",
+    "status": 200,
+    "url": "https://aldoi.gov/Consumers/MedDisabilityInfo.aspx"
+  },
+  {
+    "u": "https://alabamaageline.gov/ship/",
+    "status": 200,
+    "url": "https://alabamaageline.gov/ship/"
+  },
+  {
+    "u": "https://portal.ct.gov/ads/-/media/ads-beta/choices/choices-medigap-rate-and-benefit-chartenglish.pdf",
+    "status": 200,
+    "url": "https://portal.ct.gov/ads/-/media/ads-beta/choices/choices-medigap-rate-and-benefit-chartenglish.pdf"
+  },
+  {
+    "u": "https://portal.ct.gov/cid/consumer-resource-library/find-an-insurance-company",
+    "status": 200,
+    "url": "https://portal.ct.gov/cid/consumer-resource-library/find-an-insurance-company"
+  },
+  {
+    "u": "https://portal.ct.gov/ads/programs-and-services/choices",
+    "status": 200,
+    "url": "https://portal.ct.gov/ads/programs-and-services/choices"
+  },
+  {
+    "u": "https://ddsd.vermont.gov/get-help/information-referral-assistance",
+    "status": 200,
+    "url": "https://ddsd.vermont.gov/get-help/information-referral-assistance"
+  },
+  {
+    "u": "https://www.bluecrossvt.org/our-plans/medicare/vermont-medigap-blue-medicare-supplement-plans",
+    "status": 200,
+    "url": "https://www.bluecrossvt.org/our-plans/medicare/vermont-medigap-blue-medicare-supplement-plans"
+  },
+  {
+    "u": "https://portal.ct.gov/ads/-/media/ads-beta/choices/ct-medigap-supplement-guide.pdf",
+    "status": 200,
+    "url": "https://portal.ct.gov/ads/-/media/ads-beta/choices/ct-medigap-supplement-guide.pdf"
+  },
+  {
+    "u": "https://dfr.vermont.gov/medicare-supplement-101",
+    "status": 200,
+    "url": "https://dfr.vermont.gov/medicare-supplement-101"
+  },
+  {
+    "u": "https://dfr.vermont.gov/sites/finreg/files/regbul/dfr-bulletin-insurance-208-rev.pdf",
+    "status": 200,
+    "url": "https://dfr.vermont.gov/sites/finreg/files/regbul/dfr-bulletin-insurance-208-rev.pdf"
+  },
+  {
+    "u": "https://legislature.vermont.gov/statutes/section/08/107/04051",
+    "status": 200,
+    "url": "https://legislature.vermont.gov/statutes/section/08/107/04051"
+  },
+  {
+    "u": "https://doi.nv.gov/uploadedFiles/doinvgov/Content/News_Notices/Bulletins/25-002.pdf",
+    "status": 200,
+    "url": "https://doi.nv.gov/uploadedFiles/doinvgov/Content/News_Notices/Bulletins/25-002.pdf"
+  },
+  {
+    "u": "https://www.nevadacareconnection.org/medicare-assistance-program-map/",
+    "status": 200,
+    "url": "https://www.nevadacareconnection.org/medicare-assistance-program-map/"
+  },
+  {
+    "u": "https://doi.nv.gov/Consumers/Medicare-Supplement/",
+    "status": 200,
+    "url": "https://doi.nv.gov/Consumers/Medicare-Supplement/"
+  },
+  {
+    "u": "https://www.leg.state.nv.us/nrs/NRS-687B.html#NRS687BSec351",
+    "status": 200,
+    "url": "https://www.leg.state.nv.us/nrs/NRS-687B.html"
+  },
+  {
+    "u": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage",
+    "status": 200,
+    "url": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
+  },
+  {
+    "u": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits",
+    "status": 200,
+    "url": "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+  },
+  {
+    "u": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy",
+    "status": 200,
+    "url": "https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy"
+  },
+  {
+    "u": "https://aging.sc.gov/programs-initiatives/medicare-and-medicare-fraud",
+    "status": 200,
+    "url": "https://aging.sc.gov/programs-initiatives/medicare-and-medicare-fraud"
+  },
+  {
+    "u": "https://www.ssa.gov/medicare/part-d-extra-help",
+    "status": 200,
+    "url": "https://www.ssa.gov/medicare/part-d-extra-help"
+  },
+  {
+    "u": "https://www.medicare.gov/basics/end-stage-renal-disease",
+    "status": 200,
+    "url": "https://www.medicare.gov/basics/end-stage-renal-disease"
+  },
+  {
+    "u": "https://www.medicare.gov/health-drug-plans/coordination/who-pays-first",
+    "status": 200,
+    "url": "https://www.medicare.gov/health-drug-plans/coordination/who-pays-first"
+  },
+  {
+    "u": "https://www.medicare.gov/basics/get-started-with-medicare/other-paths",
+    "status": 200,
+    "url": "https://www.medicare.gov/basics/get-started-with-medicare/other-paths"
+  },
+  {
+    "u": "https://doi.sc.gov/DocumentCenter/View/15171/Medicare-Supplement-Outline-of-Coverage---Plans-A-C-and-D-Effective-112026",
+    "status": 200,
+    "url": "https://doi.sc.gov/DocumentCenter/View/15171/Medicare-Supplement-Outline-of-Coverage---Plans-A-C-and-D-Effective-112026"
+  },
+  {
+    "u": "https://www.medicare.gov/basics/get-started-with-medicare/before-65",
+    "status": 200,
+    "url": "https://www.medicare.gov/basics/get-started-with-medicare/before-65"
+  },
+  {
+    "u": "https://doi.sc.gov/703/South-Carolina-Health-Insurance-Pool",
+    "status": 200,
+    "url": "https://doi.sc.gov/703/South-Carolina-Health-Insurance-Pool"
+  },
+  {
+    "u": "https://doi.sc.gov/DocumentCenter/View/12610/SCHIP-Medicare-Supplement-Application",
+    "status": 200,
+    "url": "https://doi.sc.gov/DocumentCenter/View/12610/SCHIP-Medicare-Supplement-Application"
+  }
+]
