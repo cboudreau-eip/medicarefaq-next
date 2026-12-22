@@ -1,0 +1,255 @@
+{
+  "checked": "2026-12-22T14:02:28.166Z",
+  "base": "http://localhost:3042",
+  "ok": true,
+  "results": [
+    {
+      "key": "new-jersey-under-65",
+      "url": "http://localhost:3042/medicare-by-state/new-jersey/medicare-under-65/",
+      "words": 1060,
+      "ctaFraction": 0.217,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "massachusetts-under-65",
+      "url": "http://localhost:3042/medicare-by-state/massachusetts/medicare-under-65/",
+      "words": 1033,
+      "ctaFraction": 0.216,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "north-carolina-under-65",
+      "url": "http://localhost:3042/medicare-by-state/north-carolina/medicare-under-65/",
+      "words": 1104,
+      "ctaFraction": 0.209,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "oregon-under-65",
+      "url": "http://localhost:3042/medicare-by-state/oregon/medicare-under-65/",
+      "words": 1086,
+      "ctaFraction": 0.207,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "minnesota-under-65",
+      "url": "http://localhost:3042/medicare-by-state/minnesota/medicare-under-65/",
+      "words": 1145,
+      "ctaFraction": 0.197,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/medicare-supplement-plans/new-jersey/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/new-jersey/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-jersey/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-jersey/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-jersey/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/massachusetts/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/massachusetts/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/massachusetts/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/massachusetts/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/massachusetts/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/north-carolina/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/north-carolina/plan-g/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/north-carolina/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/north-carolina/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/north-carolina/plan-n/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/north-carolina/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/north-carolina/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/oregon/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/oregon/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/oregon/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/blog/oregon-birthday-rule/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/oregon/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/oregon/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/minnesota/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/minnesota/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/minnesota/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/minnesota/plan-n/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/minnesota/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/minnesota/changing-medicare-coverage/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}

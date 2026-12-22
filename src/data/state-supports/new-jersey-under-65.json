@@ -4,28 +4,32 @@
   "name": "New Jersey",
   "title": "Medicare Under 65 in New Jersey: Eligibility and Coverage",
   "seoTitle": "Medicare Under 65 in New Jersey: Eligibility and Coverage",
-  "description": "Compare Medicare before 65 in New Jersey, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
-  "checked": "December 9, 2026",
+  "description": "Find the New Jersey Medigap rules for disability before 50 and at ages 50–64. Check the Plan D deadline, Horizon contact and premium protections.",
+  "checked": "December 22, 2026",
   "date": "2026-12-09",
   "ship": "New Jersey SHIP",
   "phone": "1-800-792-8820",
   "shipUrl": "https://www.nj.gov/humanservices/doas/services/q-z/ship/",
   "path": "/medicare-by-state/new-jersey/medicare-under-65/",
   "keyTakeaways": [
-    "Federal eligibility rules determine when Medicare starts; state supplement rights are a separate question.",
-    "New Jersey separates under-50 and age-50–64 disability pathways; post-2019 eligibility generally points to protected Plan D applications within 12 months of Part B.",
-    "Compare doctors, prescriptions and total costs, then review your options again at 65."
+    "Your age when you first qualified for Medicare helps identify the right New Jersey program.",
+    "For new disability beneficiaries since 2020, the protected Plan D application period lasts 12 months after Part B enrollment.",
+    "Medigap Plan D and prescription Part D cover different bills."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Medicare before 65 works in New Jersey",
+      "text": "Were you under 50 when Medicare began?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "New Jersey has separate Medigap pathways for people who become eligible before age 50 and those who become eligible from 50 through 64. Record your age when Medicare eligibility began, the original eligibility date and your Part B start date. Your current age alone does not identify the correct program."
+      "content": "A 49-year-old in Camden and a 52-year-old in Newark starting Medicare through disability this month have the same amount of time to apply for protected Medigap Plan D coverage. They have different choices of whom to call. New Jersey divides access at age 50."
+    },
+    {
+      "type": "paragraph",
+      "content": "Find the date you first qualified for Medicare and the Part B effective date. The first identifies the rules that apply to you. The second starts the application clock."
     },
     {
       "type": "table",
@@ -50,169 +54,118 @@
     },
     {
       "type": "paragraph",
-      "content": "Review [Medicare’s eligibility pathways](https://www.medicare.gov/basics/get-started-with-medicare/other-paths). For free local counseling, contact [New Jersey SHIP](https://www.nj.gov/humanservices/doas/services/q-z/ship/) at **1-800-792-8820**. The optional coverage-comparison form below does not apply for Social Security benefits or determine Medicare eligibility."
+      "content": "For free counseling, call [New Jersey SHIP](https://www.nj.gov/humanservices/doas/services/q-z/ship/) at **1-800-792-8820**. The comparison form below cannot enroll you in Medicare or establish eligibility."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "New Jersey’s protections depend on when Medicare eligibility began",
+      "text": "Where to apply for New Jersey Plan D",
       "id": "new-jersey-medigap-rights"
     },
     {
       "type": "paragraph",
-      "content": "New Jersey DOBI identifies Horizon Blue Cross Blue Shield of New Jersey as the contracted under-50 carrier. For people eligible for that program on or after January 1, 2020, the required option is Plan D and the application window is 12 months after Part B enrollment. Earlier eligibility follows different Plan C rules."
+      "content": "For people first eligible through disability on or after January 1, 2020, New Jersey protects a Plan D application within 12 months following Part B enrollment. If you qualified before 50, contact the state’s contracted insurer, Horizon Blue Cross Blue Shield of New Jersey, at **1-877-234-1240**. If you first qualified at 50 through 64, ask each company serving your area for its disability enrollment application."
     },
     {
       "type": "paragraph",
-      "content": "For people who become Medicare eligible because of disability at ages 50 through 64 on or after January 1, 2020, carriers selling supplements to older residents must offer Plan D in their service area during the first 12 months of Part B. DOBI describes a same-policy age-65 pricing ceiling. This does not require every Medigap letter or make every carrier’s price identical."
-    },
-    {
-      "type": "paragraph",
-      "content": "The state’s January 2026 under-50 sheet warns that applicants outside the initial window may be denied unless another guaranteed-issue situation applies. It also identifies a possible three-month pre-existing-condition waiting period. Ask Horizon or the relevant issuer about prior-coverage credit and the exact circumstances before replacing insurance."
-    },
-    {
-      "type": "paragraph",
-      "content": "State and issuer sources: [New Jersey DOBI under-50 and age-50–64 program rules](https://nj.gov/dobi/division_insurance/medsuppunder50/intro.html); [New Jersey SHIP under-50 Plan D sheet, January 2026](https://www.nj.gov/humanservices/doas/documents/2026%20Medicare%20Supplement%20Coverage%20Sold%20In%20New%20Jersey%20Under%2050%20Plan%20Information%201.8.26.pdf); [New Jersey SHIP current supplement comparison resources](https://www.nj.gov/humanservices/doas/services/q-z/ship/)."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: one applicant first qualified at 47 and is now 51; another first qualified at 51. Do not assume the same carrier pathway applies because both are now over 50. Bring the original eligibility and Part B notices to SHIP and ask which program and deadline apply."
+      "content": "Older paperwork may mention Plan C. For example, the earlier rule for disability eligibility at 50 through 64 before 2020 allowed six months to apply for C. Turning 50 now does not by itself restart a Part B deadline."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare coverage and carriers using the same facts",
+      "text": "Check the price and the first claim separately",
       "id": "plan-comparisons"
     },
     {
-      "type": "table",
-      "headers": [
-        "State coverage choice",
-        "Comparison step",
-        "Important limit"
-      ],
-      "rows": [
-        [
-          "Under-50 pathway",
-          "Contracted Horizon Plan D for qualifying post-2019 eligibility",
-          "Initial 12-month Part B window; verify other protections if missed"
-        ],
-        [
-          "Eligibility beginning at ages 50–64",
-          "Compare required Plan D offers from eligible carriers",
-          "Use age at initial Medicare eligibility, not current age alone"
-        ],
-        [
-          "Medigap Plan D versus Part D",
-          "Supplemental medical costs versus prescription insurance",
-          "These are separate products; a supplement does not replace a drug plan"
-        ]
-      ]
+      "type": "paragraph",
+      "content": "Compare any proposal with the [New Jersey supplement guide](/medicare-supplement-plans/new-jersey/). Ask the insurer for its own age-65 rate for the identical policy. Comparing an under-50 Horizon quote with another insurer’s senior rate will not tell you whether the state pricing requirement was met."
+    },
+    {
+      "type": "paragraph",
+      "content": "The state’s January 2026 under-50 sheet flags a possible three-month restriction on benefits for pre-existing conditions. Before a scheduled procedure, ask Horizon if prior insurance reduces that period and request the answer in writing. Original Medicare continues to pay its share of covered care."
     },
     {
       "type": "table",
       "headers": [
-        "Coverage route",
-        "What to compare",
-        "Question for the carrier"
+        "First eligible through disability in 2020 or later",
+        "Where to request Plan D",
+        "Premium protection"
       ],
       "rows": [
         [
-          "Original Medicare + Medigap (if available and eligible) + Part D",
-          "Medigap access, premium and uncovered cost sharing; separate prescription coverage",
-          "Will you issue this exact letter under my eligibility category and start date?"
+          "Before age 50",
+          "Horizon Blue Cross Blue Shield of New Jersey through the state program",
+          "Same rate Horizon charges a 65-year-old for the plan"
         ],
         [
-          "Medicare Advantage, often with Part D",
-          "County service area, specialist/hospital network, prior authorization, medical annual limit and drug coverage",
-          "Are my treating clinicians and facilities in this specific plan’s network?"
-        ],
-        [
-          "Original Medicare with other coverage",
-          "Employer, retiree, Medicaid or other benefits and coordination",
-          "Which payer is primary, and what changes if I enroll or leave?"
+          "Age 50 through 64",
+          "Supplement carriers serving your address that sell to older residents",
+          "No more than each carrier charges at 65 for the same policy"
         ]
       ]
-    },
-    {
-      "type": "paragraph",
-      "content": "For a fair Medigap carrier comparison, request written quotes using the same plan letter, age, ZIP code, eligibility reason, tobacco status and effective date. Ask about discounts, rate changes and whether a pre-existing-condition waiting period applies to your circumstances. Compare the actual insurer and policy, not just a familiar brand."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use our [New Jersey Medigap guide](/medicare-supplement-plans/new-jersey/) and [New Jersey Medicare hub](/medicare-by-state/new-jersey/) for the broader choice. A carrier’s presence in New Jersey does not prove it offers your desired policy under your enrollment circumstances. This guide does not rank insurers or supply personalized quotes."
-    },
-    {
-      "type": "paragraph",
-      "content": "Compare Part D plans with the same prescriptions, doses, quantities and pharmacies. Check restrictions and annual costs after any assistance. For Advantage, include expected medical copays and the medical out-of-pocket limit. Record the coverage year and quote date. Medigap cannot pay an Advantage plan’s cost sharing."
-    },
-    {
-      "type": "paragraph",
-      "content": "For the under-50 contracted program, compare Horizon’s actual Plan D terms with your other eligible coverage routes; a long list of age-65 insurers is not an under-50 shopping list. For the age-50–64 pathway, use SHIP’s current company list and ask each issuer for the same eligible Plan D coverage and effective date. Medigap Plan D is supplemental medical coverage, not Medicare Part D prescription insurance."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Local treatment and referral checks",
+      "text": "If your Camden doctor sends you to Philadelphia",
       "id": "local-care"
     },
     {
       "type": "paragraph",
-      "content": "For a New Jersey resident using specialists in New York City or Philadelphia, check the exact physician practice, hospital, outpatient treatment location and laboratory. Under Advantage, ask about the specific plan’s out-of-state network and authorization rules. Under Original Medicare, confirm Medicare participation and how any other coverage coordinates."
+      "content": "Ask the Pennsylvania office whether the physician and outpatient facility both take Medicare. With Original Medicare, check how each sends the remaining bill to Plan D. This supplement covers the Part A hospital deductible but leaves the annual Part B deductible to you."
+    },
+    {
+      "type": "paragraph",
+      "content": "For a Camden County Medicare Advantage alternative, ask about the exact Philadelphia location and the follow-up office in New Jersey. Compare network charges and the plan’s medical spending limit. You cannot use Medigap to pay those copays."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "ESRD, treatment access and existing insurance",
+      "text": "When kidney failure is on the award letter",
       "id": "esrd"
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s [ESRD guide](https://www.medicare.gov/basics/end-stage-renal-disease) explains that dialysis coverage commonly starts in the fourth month, with exceptions such as qualifying home-dialysis training. Transplant timing follows different rules. Ask Social Security to confirm your exact entitlement date."
-    },
-    {
-      "type": "paragraph",
-      "content": "An employer plan may remain primary during an ESRD coordination period. For disability-based Medicare, employer size and the type of coverage can also affect payment order. Use [Medicare’s who-pays-first guidance](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first) and your benefits administrator before dropping coverage. Review dialysis facilities, transplant centers, specialists and medication administration separately from the monthly premium."
+      "content": "If end-stage renal disease (ESRD) is the only reason you receive Medicare, ask SHIP to verify your program eligibility before relying on the disability rules. Give the counselor the first month of regular dialysis and any disability award. Social Security can confirm the Medicare dates if home training or a transplant changed when coverage began."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prepare before changing your coverage",
+      "text": "What to do after the first twelve months",
       "id": "apply"
     },
     {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Confirm your Medicare eligibility reason and Part A/B effective dates. Save Social Security notices.",
-        "Ask New Jersey SHIP and the insurer whether a protected Medigap application right applies, which letter is offered, and whether there is a deadline or waiting period. Keep retroactive award notices and proof of prior coverage.",
-        "Compare your doctors, treatment facilities and prescriptions under each coverage route. Get written plan documents and an effective date.",
-        "Keep current coverage until replacement approval and coordination are confirmed. Review again when you reach 65."
-      ],
-      "ordered": true
+        "Save notices if an Advantage plan ends service where you live or you move beyond its service area.",
+        "Ask SHIP to identify any guaranteed issue right, the policy letters it covers and the last day to apply.",
+        "Get a written supplement decision and coordinate your return to Original Medicare before relying on the new coverage."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prescription costs and financial help",
+      "text": "Where prescription coverage fits",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "Medigap does not provide modern Part D prescription coverage. With Original Medicare, compare a separate drug plan; most Medicare Advantage plans include drug coverage. Ask New Jersey SHIP about Medicaid, [MSPs](/faqs/medicare-savings-programs/) and [Extra Help applications](https://www.ssa.gov/medicare/part-d-extra-help) if premiums or prescriptions are difficult to afford."
+      "content": "A pharmacy cannot bill Medigap Plan D for routine outpatient prescriptions. Compare [New Jersey Part D plans](/medicare-part-d/new-jersey/) using your pharmacy and drug list if you choose Original Medicare. Check whether an Advantage option already includes prescriptions before applying separately."
     },
     {
       "type": "paragraph",
-      "content": "For state application routes, see [help paying Medicare costs in New Jersey](/medicare-by-state/new-jersey/help-paying-medicare-costs/). Assistance eligibility is separate from Medigap acceptance."
+      "content": "For a tight monthly budget, review [New Jersey help with Medicare bills](/medicare-by-state/new-jersey/help-paying-medicare-costs/). Ask about [Medicare Savings Programs](/faqs/medicare-savings-programs/) for Part B and Extra Help for pharmacy expenses."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What changes at age 65?",
+      "text": "A broader choice at 65",
       "id": "turning-65"
     },
     {
       "type": "paragraph",
-      "content": "If you have Part B, reaching 65 starts a new federal Medigap open enrollment opportunity. [Medicare’s Medigap buying guidance](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy) describes this six-month period. Recheck available letters and prices rather than assuming an under-65 policy remains your best fit. Changing Medigap and changing Medicare Advantage or Part D involve separate rules."
+      "content": "With Part B in effect, your 65th birthday brings a six-month protected buying period, including for people with kidney failure. Compare all available letters you qualify for. If you have Horizon Plan D, use its renewal price as the starting point."
     },
     {
       "type": "heading",
@@ -243,21 +196,13 @@
     },
     {
       "type": "paragraph",
-      "content": "For prescription comparisons, see our [New Jersey Part D guide](/medicare-part-d/new-jersey/). Use the coverage year and plan IDs shown there, then verify current details and apply your own assistance status."
-    },
-    {
-      "type": "paragraph",
-      "content": "Already have coverage and considering a replacement? Read [Changing Medicare Coverage in New Jersey](/medicare-by-state/new-jersey/changing-medicare-coverage/) for state Medigap protections, federal election windows and steps to coordinate the transition."
+      "content": "Explore the [New Jersey Medicare hub](/medicare-by-state/new-jersey/) or review [how to change coverage](/medicare-by-state/new-jersey/changing-medicare-coverage/) before ending a policy."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review notes",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 9, 2026. Older agency guides are identified by edition; their historical premiums are not presented as current quotes. Verify the coverage year, current premium, application protection and personal eligibility before enrolling."
     },
     {
       "type": "list",
@@ -270,23 +215,24 @@
         "[ESRD timing](https://www.medicare.gov/basics/end-stage-renal-disease)",
         "[Coordination of benefits](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first)",
         "[Medigap at 65](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)",
-        "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)"
-      ],
-      "ordered": false
+        "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
+        "[Medigap benefit chart](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)",
+        "[Original Medicare and Medicare Advantage compared](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Does turning 50 automatically move me into New Jersey’s age-50–64 Medigap pathway?",
-      "a": "Do not assume so. DOBI describes that pathway by the age when a person becomes Medicare eligible. Ask SHIP and the issuer to review your original eligibility date, age at eligibility and Part B enrollment date."
+      "q": "Do I have to switch companies on my 50th birthday?",
+      "a": "The age split governs initial access. Before making any change, ask your current insurer how it will renew your policy."
     },
     {
-      "q": "Is Medigap Plan A the same as Medicare Part A?",
-      "a": "No. Part A is Medicare hospital insurance. Medigap Plan A is a private supplemental policy with standardized benefits."
+      "q": "Can a 55-year-old compare more than one Plan D offer?",
+      "a": "Yes, if first eligible at 50 through 64 under the current rules. Ask SHIP for the list serving your home address."
     },
     {
-      "q": "Will I have another Medigap opportunity at 65?",
-      "a": "Yes. Having Part B when you turn 65 gives you a new age-65 Medigap open enrollment opportunity. Review your policy options and prices during that window."
+      "q": "Does the 12-month window let me wait a year for drug insurance?",
+      "a": "No. Drug enrollment follows a separate federal schedule. Check that deadline as soon as you receive Medicare."
     }
   ],
   "sources": [
@@ -325,6 +271,15 @@
     [
       "Extra Help",
       "https://www.ssa.gov/medicare/part-d-extra-help"
+    ],
+    [
+      "Medigap benefit chart",
+      "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+    ],
+    [
+      "Original Medicare and Medicare Advantage compared",
+      "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
     ]
-  ]
+  ],
+  "modified": "2026-12-22"
 }

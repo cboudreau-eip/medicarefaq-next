@@ -4,28 +4,32 @@
   "name": "North Carolina",
   "title": "Medicare Under 65 in North Carolina: Eligibility and Coverage",
   "seoTitle": "Medicare Under 65 in North Carolina: Eligibility and Coverage",
-  "description": "Compare Medicare before 65 in North Carolina, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
-  "checked": "December 9, 2026",
+  "description": "Count North Carolina’s Medigap deadlines after a retroactive disability decision or managed care exit. Compare Plan A, D and G before turning 65.",
+  "checked": "December 22, 2026",
   "date": "2026-12-09",
   "ship": "North Carolina SHIIP",
   "phone": "1-855-408-1212",
   "shipUrl": "https://www.ncdoi.gov/consumers/new-medicare",
   "path": "/medicare-by-state/north-carolina/medicare-under-65/",
   "keyTakeaways": [
-    "Federal eligibility rules determine when Medicare starts; state supplement rights are a separate question.",
-    "North Carolina specifies under-65 disability protections for Plan A and qualifying D/G offerings; timing and the original Medicare eligibility date matter.",
-    "Compare doctors, prescriptions and total costs, then review your options again at 65."
+    "North Carolina starts the six-month clock in the notice month for a qualifying retroactive award.",
+    "A managed care termination can create a separate 63-day right to A, D or G.",
+    "Carriers may use disability rates even during a protected application period."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Medicare before 65 works in North Carolina",
+      "text": "Which letter starts your North Carolina deadline?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "North Carolina’s under-65 Medigap protection depends on your Medicare eligibility date and application timing. Before choosing a carrier, identify the eligible plan letters, check the Part B or retroactive-notice date, and keep any managed-care termination documents."
+      "content": "For someone receiving Medicare through disability, two letters can be especially important. One is a Social Security decision granting Part B retroactively. The other is a notice stating when a managed care plan will stop covering you. North Carolina gives you different deadlines for each."
+    },
+    {
+      "type": "paragraph",
+      "content": "Keep a copy of each notice and record the day it arrived. A date printed on your Medicare card may be months earlier than the date you need for a supplement application."
     },
     {
       "type": "table",
@@ -50,144 +54,141 @@
     },
     {
       "type": "paragraph",
-      "content": "Review [Medicare’s eligibility pathways](https://www.medicare.gov/basics/get-started-with-medicare/other-paths). For free local counseling, contact [North Carolina SHIIP](https://www.ncdoi.gov/consumers/new-medicare) at **1-855-408-1212**. The optional coverage-comparison form below does not apply for Social Security benefits or determine Medicare eligibility."
+      "content": "For free counseling, call [North Carolina SHIIP](https://www.ncdoi.gov/consumers/new-medicare) at **1-855-408-1212**. The comparison form below cannot enroll you in Medicare or establish eligibility."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "North Carolina protects specific letters and application periods",
+      "text": "Count the notice month as month one",
       "id": "north-carolina-medigap-rights"
     },
     {
       "type": "paragraph",
-      "content": "G.S. 58-54-45 requires Plan A for qualifying disability-based applicants under 65. For people first eligible from January 1, 2020, the required offerings also include D or G when marketed to age-eligible beneficiaries. Earlier Medicare eligibility dates can make C or F relevant. Do not assume every insurer sells every letter."
+      "content": "Under G.S. 58-54-45, your initial six months ordinarily start with your first Part B enrollment month. If a retroactive Social Security decision enrolls you in Part B for earlier months, count from the month you receive the decision. For example, if the letter arrives May 24 and Part B goes back to January, May counts as the first month and October is the sixth."
     },
     {
       "type": "paragraph",
-      "content": "The initial protected application period is six months beginning with the first Part B enrollment month; a retroactive decision uses the month the notice is received. The statute also provides a 63-day right to A, D or G after qualifying managed-care cancellation, nonrenewal or disenrollment. Ask SHIIP to verify the event before canceling coverage."
-    },
-    {
-      "type": "paragraph",
-      "content": "North Carolina DOI warns that disability premiums may be higher than age-65 prices. The law permits disability-specific rates while prohibiting health-based pricing discrimination for the protected applications it describes. Compare actual quotes and review your choices again when you reach 65."
-    },
-    {
-      "type": "paragraph",
-      "content": "State and issuer sources: [North Carolina G.S. 58-54-45](https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_58/GS_58-54-45.html); [North Carolina DOI supplement guidance and comparison resources](https://www.ncdoi.gov/consumers/medicare-and-seniors-health-insurance-information-program-shiip/medicare-supplement-medigap-plans)."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: a 59-year-old’s managed-care coverage ends. Bring the termination notice to SHIIP promptly and ask about the 63-day supplement protection and the separate enrollment steps for Original Medicare and Part D. Do not wait for the fall enrollment season to investigate a deadline tied to a coverage-loss event."
+      "content": "For disability beneficiaries first eligible for Medicare from January 1, 2020 onward, insurers must offer at least A, plus D or G when marketed to age-eligible buyers under the statute. The earlier group has A and potentially C or F. Ask which letters the insurer sells to your eligibility group."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare coverage and carriers using the same facts",
+      "text": "How much extra would you pay for G?",
       "id": "plan-comparisons"
+    },
+    {
+      "type": "paragraph",
+      "content": "Start with the [North Carolina Medigap comparison](/medicare-supplement-plans/north-carolina/). Get two quotes for the same letter using your actual age. State law allows separate disability rates but protects qualifying applicants against price discrimination based on their own claims or medical conditions."
+    },
+    {
+      "type": "paragraph",
+      "content": "Suppose standard [Plan G in North Carolina](/medicare-supplement-plans/north-carolina/plan-g/) costs $32 more a month than D. That is $384 a year. One difference to investigate is whether your clinicians can bill excess charges. Ask if they accept Medicare assignment before you price that benefit."
     },
     {
       "type": "table",
       "headers": [
-        "Coverage route",
-        "What to compare",
-        "Question for the carrier"
+        "Benefit for a Medicare-covered service",
+        "Plan A",
+        "Plan D",
+        "Standard Plan G"
       ],
       "rows": [
         [
-          "Original Medicare + Medigap (if available and eligible) + Part D",
-          "Medigap access, premium and uncovered cost sharing; separate prescription coverage",
-          "Will you issue this exact letter under my eligibility category and start date?"
+          "Part A inpatient deductible",
+          "You pay",
+          "Covered",
+          "Covered"
         ],
         [
-          "Medicare Advantage, often with Part D",
-          "County service area, specialist/hospital network, prior authorization, medical annual limit and drug coverage",
-          "Are my treating clinicians and facilities in this specific plan’s network?"
+          "Skilled nursing coinsurance",
+          "You pay",
+          "Covered",
+          "Covered"
         ],
         [
-          "Original Medicare with other coverage",
-          "Employer, retiree, Medicaid or other benefits and coordination",
-          "Which payer is primary, and what changes if I enroll or leave?"
+          "Part B excess charges where permitted",
+          "You pay",
+          "You pay",
+          "Covered"
+        ],
+        [
+          "Annual Part B deductible",
+          "You pay",
+          "You pay",
+          "You pay"
         ]
       ]
     },
     {
-      "type": "paragraph",
-      "content": "For a fair Medigap carrier comparison, request written quotes using the same plan letter, age, ZIP code, eligibility reason, tobacco status and effective date. Ask about discounts, rate changes and whether a pre-existing-condition waiting period applies to your circumstances. Compare the actual insurer and policy, not just a familiar brand."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use our [North Carolina Medigap guide](/medicare-supplement-plans/north-carolina/) and [North Carolina Medicare hub](/medicare-by-state/north-carolina/) for the broader choice. A carrier’s presence in North Carolina does not prove it offers your desired policy under your enrollment circumstances. This guide does not rank insurers or supply personalized quotes."
-    },
-    {
-      "type": "paragraph",
-      "content": "Compare Part D plans with the same prescriptions, doses, quantities and pharmacies. Check restrictions and annual costs after any assistance. For Advantage, include expected medical copays and the medical out-of-pocket limit. Record the coverage year and quote date. Medigap cannot pay an Advantage plan’s cost sharing."
-    },
-    {
-      "type": "paragraph",
-      "content": "North Carolina DOI links to Medicare’s supplement comparison tool. Enter your actual age, location and requested start date, then ask each listed company to confirm under-65 eligibility and its offered letters. Compare the same letter where possible. Use the existing state Plan G and Plan N guides for benefit context, but do not mistake Plan N information for a statutory under-65 right to buy N."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Local treatment and referral checks",
+      "text": "A referral from the mountains to Asheville",
       "id": "local-care"
     },
     {
       "type": "paragraph",
-      "content": "For someone traveling from a mountain or coastal county to a Triangle or Charlotte specialist, compare the entire treatment route. Check the specialist, hospital, outpatient facility and supplier under the exact plan. If care crosses into Virginia or South Carolina, include those locations in the review rather than assuming nearby means in network."
+      "content": "For a patient traveling from Murphy, confirm who bills for an MRI and who reads it. A provider who accepts assignment agrees to accept the Medicare-approved amount for that covered service. You can still owe your deductible or coinsurance."
+    },
+    {
+      "type": "paragraph",
+      "content": "If comparing Medicare Advantage in Cherokee County, verify both the imaging site and the interpreting group. Ask whether approval is required before making the drive and how much of the plan’s annual medical limit you have already reached."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "ESRD, treatment access and existing insurance",
+      "text": "What changes if dialysis comes first?",
       "id": "esrd"
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s [ESRD guide](https://www.medicare.gov/basics/end-stage-renal-disease) explains that dialysis coverage commonly starts in the fourth month, with exceptions such as qualifying home-dialysis training. Transplant timing follows different rules. Ask Social Security to confirm your exact entitlement date."
+      "content": "The state provision above addresses Medicare due to disability. If end-stage renal disease is your sole reason for entitlement, have SHIIP check which protections you can use. Give the counselor any earlier disability determination as well."
     },
     {
       "type": "paragraph",
-      "content": "An employer plan may remain primary during an ESRD coordination period. For disability-based Medicare, employer size and the type of coverage can also affect payment order. Use [Medicare’s who-pays-first guidance](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first) and your benefits administrator before dropping coverage. Review dialysis facilities, transplant centers, specialists and medication administration separately from the monthly premium."
+      "content": "When comparing dialysis options, ask your center to verify the exact plan for recurring treatments and the separate hospital where you would go for access surgery. Have Social Security confirm the date Medicare will begin paying before scheduling around a coverage change."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prepare before changing your coverage",
+      "text": "The separate 63-day managed care right",
       "id": "apply"
     },
     {
+      "type": "paragraph",
+      "content": "North Carolina gives a qualifying disability beneficiary under 65 a guaranteed right to buy A, D or G within 63 days after managed care cancellation, nonrenewal or disenrollment. The trigger is the end of coverage or disenrollment. The day you first heard about the change may be much earlier."
+    },
+    {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Confirm your Medicare eligibility reason and Part A/B effective dates. Save Social Security notices.",
-        "Ask North Carolina SHIIP and the insurer whether a protected Medigap application right applies, which letter is offered, and whether there is a deadline or waiting period. Keep retroactive award notices and proof of prior coverage.",
-        "Compare your doctors, treatment facilities and prescriptions under each coverage route. Get written plan documents and an effective date.",
-        "Keep current coverage until replacement approval and coordination are confirmed. Review again when you reach 65."
-      ],
-      "ordered": true
+        "Confirm the effective termination date and your federal right to leave the plan with SHIIP.",
+        "Send the termination record with your supplement application and request proof of receipt.",
+        "Arrange prescription benefits and confirm when Original Medicare resumes. Do not wait until day 63 to start arranging payment for your next appointment."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prescription costs and financial help",
+      "text": "Replacing a plan that paid for prescriptions",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "Medigap does not provide modern Part D prescription coverage. With Original Medicare, compare a separate drug plan; most Medicare Advantage plans include drug coverage. Ask North Carolina SHIIP about Medicaid, [MSPs](/faqs/medicare-savings-programs/) and [Extra Help applications](https://www.ssa.gov/medicare/part-d-extra-help) if premiums or prescriptions are difficult to afford."
+      "content": "Bring your last pharmacy receipts to a comparison of [North Carolina Part D options](/medicare-part-d/north-carolina/). Check refills due during the first month of the switch. The 63 days for Medigap do not establish a drug enrollment deadline."
     },
     {
       "type": "paragraph",
-      "content": "For state application routes, see [help paying Medicare costs in North Carolina](/medicare-by-state/north-carolina/help-paying-medicare-costs/). Assistance eligibility is separate from Medigap acceptance."
+      "content": "Review [North Carolina cost assistance](/medicare-by-state/north-carolina/help-paying-medicare-costs/) for local contacts. Ask about Extra Help for medications and [Medicare Savings Programs](/faqs/medicare-savings-programs/) for Part B expenses."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What changes at age 65?",
+      "text": "Take a fresh look at Plan N at 65",
       "id": "turning-65"
     },
     {
       "type": "paragraph",
-      "content": "If you have Part B, reaching 65 starts a new federal Medigap open enrollment opportunity. [Medicare’s Medigap buying guidance](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy) describes this six-month period. Recheck available letters and prices rather than assuming an under-65 policy remains your best fit. Changing Medigap and changing Medicare Advantage or Part D involve separate rules."
+      "content": "With Part B active, you get six months at 65 to compare a broader selection. Include [North Carolina Plan N](/medicare-supplement-plans/north-carolina/plan-n/) if you want to weigh lower premiums against possible office and emergency visit copays. N is outside the state’s A, D and G managed care guarantee."
     },
     {
       "type": "heading",
@@ -218,25 +219,13 @@
     },
     {
       "type": "paragraph",
-      "content": "For prescription comparisons, see our [North Carolina Part D guide](/medicare-part-d/north-carolina/). Use the coverage year and plan IDs shown there, then verify current details and apply your own assistance status."
-    },
-    {
-      "type": "paragraph",
-      "content": "Compare benefit designs in our [North Carolina Plan G guide](/medicare-supplement-plans/north-carolina/plan-g/) and [North Carolina Plan N guide](/medicare-supplement-plans/north-carolina/plan-n/). Availability before 65 must be checked separately."
-    },
-    {
-      "type": "paragraph",
-      "content": "Already have coverage and considering a replacement? Read [Changing Medicare Coverage in North Carolina](/medicare-by-state/north-carolina/changing-medicare-coverage/) for state Medigap protections, federal election windows and steps to coordinate the transition."
+      "content": "Explore the [North Carolina Medicare hub](/medicare-by-state/north-carolina/) or review [how to change coverage](/medicare-by-state/north-carolina/changing-medicare-coverage/) before ending a policy."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review notes",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 9, 2026. Older agency guides are identified by edition; their historical premiums are not presented as current quotes. Verify the coverage year, current premium, application protection and personal eligibility before enrolling."
     },
     {
       "type": "list",
@@ -249,23 +238,24 @@
         "[Coordination of benefits](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first)",
         "[Medigap at 65](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)",
         "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
-        "[North Carolina SHIIP](https://www.ncdoi.gov/consumers/new-medicare)"
-      ],
-      "ordered": false
+        "[North Carolina SHIIP](https://www.ncdoi.gov/consumers/new-medicare)",
+        "[Medigap benefit chart](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)",
+        "[Original Medicare and Medicare Advantage compared](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Does North Carolina’s under-65 law guarantee Plan N?",
-      "a": "The state law describes Plan A and specified C/F or D/G offerings depending on the original Medicare eligibility date, plus a separate A/D/G managed-care termination right. It does not establish a universal under-65 Plan N guarantee. Ask SHIIP and the insurer about any current voluntary offer."
+      "q": "Do six months begin when I open my mail?",
+      "a": "For a retroactive Social Security eligibility decision the rule uses the month you received notice. Keep delivery evidence if the timing is disputed."
     },
     {
-      "q": "Is Medigap Plan A the same as Medicare Part A?",
-      "a": "No. Part A is Medicare hospital insurance. Medigap Plan A is a private supplemental policy with standardized benefits."
+      "q": "Is the 63-day rule restricted to plans that leave my county?",
+      "a": "The statute lists cancellation, nonrenewal and disenrollment. Verify that your situation qualifies before acting on a voluntary change."
     },
     {
-      "q": "Will I have another Medigap opportunity at 65?",
-      "a": "Yes. Having Part B when you turn 65 gives you a new age-65 Medigap open enrollment opportunity. Review your policy options and prices during that window."
+      "q": "Will a carrier charge me the same rate as my 65-year-old spouse?",
+      "a": "It may have a separate price for disability applicants. Request the exact monthly amount for each of you."
     }
   ],
   "sources": [
@@ -304,6 +294,15 @@
     [
       "North Carolina SHIIP",
       "https://www.ncdoi.gov/consumers/new-medicare"
+    ],
+    [
+      "Medigap benefit chart",
+      "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+    ],
+    [
+      "Original Medicare and Medicare Advantage compared",
+      "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
     ]
-  ]
+  ],
+  "modified": "2026-12-22"
 }

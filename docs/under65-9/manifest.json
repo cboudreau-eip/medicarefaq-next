@@ -1,0 +1,27 @@
+[
+  {
+    "key": "new-jersey-under-65",
+    "slug": "new-jersey",
+    "path": "/medicare-by-state/new-jersey/medicare-under-65/"
+  },
+  {
+    "key": "massachusetts-under-65",
+    "slug": "massachusetts",
+    "path": "/medicare-by-state/massachusetts/medicare-under-65/"
+  },
+  {
+    "key": "north-carolina-under-65",
+    "slug": "north-carolina",
+    "path": "/medicare-by-state/north-carolina/medicare-under-65/"
+  },
+  {
+    "key": "oregon-under-65",
+    "slug": "oregon",
+    "path": "/medicare-by-state/oregon/medicare-under-65/"
+  },
+  {
+    "key": "minnesota-under-65",
+    "slug": "minnesota",
+    "path": "/medicare-by-state/minnesota/medicare-under-65/"
+  }
+]

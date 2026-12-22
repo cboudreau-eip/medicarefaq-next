@@ -4,28 +4,32 @@
   "name": "Oregon",
   "title": "Medicare Under 65 in Oregon: Eligibility and Coverage",
   "seoTitle": "Medicare Under 65 in Oregon: Eligibility and Coverage",
-  "description": "Compare Medicare before 65 in Oregon, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
-  "checked": "December 9, 2026",
+  "description": "Check Oregon’s Medigap price protection and application dates after a successful disability appeal, a move to Oregon or your first Part B enrollment.",
+  "checked": "December 22, 2026",
   "date": "2026-12-09",
   "ship": "Oregon SHIBA",
   "phone": "1-800-722-4134",
   "shipUrl": "https://shiba.oregon.gov/Pages/index.aspx",
   "path": "/medicare-by-state/oregon/medicare-under-65/",
   "keyTakeaways": [
-    "Federal eligibility rules determine when Medicare starts; state supplement rights are a separate question.",
-    "Oregon provides initial under-65 access, a notice-based rule after a successful appeal, and a conditional 63-day right for some new residents.",
-    "Compare doctors, prescriptions and total costs, then review your options again at 65."
+    "A successful Part B appeal can move your Oregon start date to the month after written notice.",
+    "A move from a state without required under-65 access can create a separate 63-day opportunity.",
+    "The disability premium limit depends on when you obtained the supplement."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Medicare before 65 works in Oregon",
+      "text": "Did an appeal change your Medicare start date?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Oregon residents starting Medicare before 65 should retain the Part B notice, any successful disability appeal and documents showing a recent move. Different events can establish different supplement deadlines. Oregon also limits premiums for qualifying disability applicants who buy during the initial protected period."
+      "content": "Imagine that you receive a successful disability appeal decision in November. It gives you Part B going back to March. Under Oregon’s special rule, your six months to buy a supplement may run from December through May, even though your Medicare card shows March."
+    },
+    {
+      "type": "paragraph",
+      "content": "Before using that example, check why you were enrolled retroactively. Oregon specifically addresses an initial denial followed by a successful appeal for someone under 65."
     },
     {
       "type": "table",
@@ -50,173 +54,127 @@
     },
     {
       "type": "paragraph",
-      "content": "Review [Medicare’s eligibility pathways](https://www.medicare.gov/basics/get-started-with-medicare/other-paths). For free local counseling, contact [Oregon SHIBA](https://shiba.oregon.gov/Pages/index.aspx) at **1-800-722-4134**. The optional coverage-comparison form below does not apply for Social Security benefits or determine Medicare eligibility."
+      "content": "For free counseling, call [Oregon SHIBA](https://shiba.oregon.gov/Pages/index.aspx) at **1-800-722-4134**. The comparison form below cannot enroll you in Medicare or establish eligibility."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Oregon protects enrollment, retroactive awards and some moves",
+      "text": "Three dates to look for in your records",
       "id": "oregon-medigap-rights"
     },
     {
       "type": "paragraph",
-      "content": "OAR 836-052-0138 makes an issuer's available supplements accessible during the six-month initial Part B period regardless of age. For an under-65 disability applicant initially denied Part B and later awarded retroactive enrollment on appeal, the period starts with the first month after written notice arrives."
+      "content": "Oregon protects applications for available Medigap policies before or during the six months starting with the first month of Part B, regardless of age. The appeal provision shifts that start to the month after written notice when you meet the conditions above. Simply receiving a replacement card late is different."
     },
     {
       "type": "paragraph",
-      "content": "For qualifying disability beneficiaries who obtain a policy during that six-month period, premiums through age 65 cannot exceed the issuer's age-65 premium. Confirm the applicable policy and current rate; this limit does not mean every carrier charges the same price."
-    },
-    {
-      "type": "paragraph",
-      "content": "A person with Medicare due to disability who moves from a state that does not require under-65 supplements has a separate guaranteed-issue period beginning when Oregon residency is established and ending 63 days later. Have SHIBA confirm the prior state's rules and your residency evidence promptly."
-    },
-    {
-      "type": "paragraph",
-      "content": "Prior creditable coverage can reduce or remove a preexisting-condition benefit exclusion. Ask about this separately from acceptance. Oregon's birthday switching rule concerns existing supplement coverage and is not a substitute for investigating an initial or relocation deadline."
-    },
-    {
-      "type": "paragraph",
-      "content": "State and issuer sources: [Oregon official rules, OAR 836-052-0138](https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=3777); [Oregon SHIBA Medigap comparison resources](https://shiba.oregon.gov/get-help/Pages/medigap.aspx)."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: a 59-year-old wins a disability appeal and receives a retroactive Part B award. Keep the dated written notice; Oregon's rule can calculate the supplement window from the following month rather than from the older date printed on the Medicare card."
+      "content": "If you moved here with Medicare because of disability, find out whether your previous state required insurers to issue supplements to people under 65. If it did not, Oregon offers guaranteed issue from the date you establish residency until 63 days afterward. Ask SHIBA to check the prior state’s law even if you never applied there."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare coverage and carriers using the same facts",
+      "text": "How to check an Oregon disability premium",
       "id": "plan-comparisons"
     },
     {
-      "type": "table",
-      "headers": [
-        "State comparison",
-        "What to compare",
-        "Important limit"
-      ],
-      "rows": [
-        [
-          "Initial protected application",
-          "Compare same-letter issuer quotes",
-          "Confirm eligibility for the age-65 premium ceiling"
-        ],
-        [
-          "Retroactive disability award",
-          "Use the written appeal-award notice",
-          "The notice-based window has specific conditions"
-        ],
-        [
-          "Recent move",
-          "Check prior-state rules and residency date",
-          "The relocation right is conditional and time-limited"
-        ]
-      ]
+      "type": "paragraph",
+      "content": "For someone who qualifies through disability and obtains the policy during the initial six-month period described in OAR 836-052-0138, the insurer cannot charge more through age 65 than it charges a 65-year-old. Do not assume a later purchase using only the move provision gets that same price protection."
+    },
+    {
+      "type": "paragraph",
+      "content": "Request matching quotes through the [Oregon Medigap guide](/medicare-supplement-plans/oregon/). If one company charges a 65-year-old $160 for a policy, ask it to explain a $190 quote for a protected applicant. Another company’s $150 price is useful for shopping, but it is the first company’s own rate that tests the limit. These figures are examples."
     },
     {
       "type": "table",
       "headers": [
-        "Coverage route",
-        "What to compare",
-        "Question for the carrier"
+        "Event",
+        "Start counting from",
+        "What to save"
       ],
       "rows": [
         [
-          "Original Medicare + Medigap (if available and eligible) + Part D",
-          "Medigap access, premium and uncovered cost sharing; separate prescription coverage",
-          "Will you issue this exact letter under my eligibility category and start date?"
+          "First Part B enrollment",
+          "First day of the Part B month",
+          "Medicare card"
         ],
         [
-          "Medicare Advantage, often with Part D",
-          "County service area, specialist/hospital network, prior authorization, medical annual limit and drug coverage",
-          "Are my treating clinicians and facilities in this specific plan’s network?"
+          "Initial disability denial reversed on appeal with retroactive Part B",
+          "First day of the month after written notice arrives",
+          "Denial, appeal decision and delivery record"
         ],
         [
-          "Original Medicare with other coverage",
-          "Employer, retiree, Medicaid or other benefits and coordination",
-          "Which payer is primary, and what changes if I enroll or leave?"
+          "Qualifying move from another state",
+          "Date Oregon residency begins",
+          "Housing records and prior insurance documents"
         ]
       ]
-    },
-    {
-      "type": "paragraph",
-      "content": "For a fair Medigap carrier comparison, request written quotes using the same plan letter, age, ZIP code, eligibility reason, tobacco status and effective date. Ask about discounts, rate changes and whether a pre-existing-condition waiting period applies to your circumstances. Compare the actual insurer and policy, not just a familiar brand."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use our [Oregon Medigap guide](/medicare-supplement-plans/oregon/) and [Oregon Medicare hub](/medicare-by-state/oregon/) for the broader choice. A carrier’s presence in Oregon does not prove it offers your desired policy under your enrollment circumstances. This guide does not rank insurers or supply personalized quotes."
-    },
-    {
-      "type": "paragraph",
-      "content": "Compare Part D plans with the same prescriptions, doses, quantities and pharmacies. Check restrictions and annual costs after any assistance. For Advantage, include expected medical copays and the medical out-of-pocket limit. Record the coverage year and quote date. Medigap cannot pay an Advantage plan’s cost sharing."
-    },
-    {
-      "type": "paragraph",
-      "content": "Start with Oregon SHIBA's Medigap comparison resources, then compare the same letter across eligible issuers using your actual applicant details. A directory example based on a sample ZIP code or nonsmoker profile is not your personal rate. Ask each company to document the protected application event, premium and any prior-coverage credit. Compare Advantage brands only through their specific county plans."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Local treatment and referral checks",
+      "text": "Before traveling from Newport to Corvallis",
       "id": "local-care"
     },
     {
       "type": "paragraph",
-      "content": "For residents traveling from eastern Oregon or the coast to Portland, Bend or another regional center, check the entire referral route. Include Washington or Idaho locations where relevant. A hospital system's name does not establish that every office participates in the same Advantage network; confirm plan ID, location and authorization requirements."
+      "content": "A Lincoln County resident might receive therapy near home and see an orthopedic specialist in Corvallis. With Original Medicare, ask both offices about participation and check whether your chosen letter pays the remaining coinsurance."
+    },
+    {
+      "type": "paragraph",
+      "content": "For a Medicare Advantage option, confirm the clinic’s street address with the insurer. An office can belong to a participating medical group and still need separate verification. Request the visit copays, authorization requirements and yearly medical limit before committing to weekly trips."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "ESRD, treatment access and existing insurance",
+      "text": "If you move while receiving dialysis",
       "id": "esrd"
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s [ESRD guide](https://www.medicare.gov/basics/end-stage-renal-disease) explains that dialysis coverage commonly starts in the fourth month, with exceptions such as qualifying home-dialysis training. Transplant timing follows different rules. Ask Social Security to confirm your exact entitlement date."
+      "content": "Arrange a treatment slot before the move and give the new center the date your old coverage ends. Ask whether changing service areas affects the Advantage plan that pays for your sessions. That question is separate from Oregon’s supplement rule for new residents."
     },
     {
       "type": "paragraph",
-      "content": "An employer plan may remain primary during an ESRD coordination period. For disability-based Medicare, employer size and the type of coverage can also affect payment order. Use [Medicare’s who-pays-first guidance](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first) and your benefits administrator before dropping coverage. Review dialysis facilities, transplant centers, specialists and medication administration separately from the monthly premium."
+      "content": "Medicare entitlement based solely on end-stage renal disease calls for an individual review of any disability-specific rights. Ask SHIBA which documents establish your eligibility and have Social Security verify your Part B date."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prepare before changing your coverage",
+      "text": "Use prior insurance to address a waiting period",
       "id": "apply"
     },
     {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Confirm your Medicare eligibility reason and Part A/B effective dates. Save Social Security notices.",
-        "Ask Oregon SHIBA and the insurer whether a protected Medigap application right applies, which letter is offered, and whether there is a deadline or waiting period. Keep retroactive award notices and proof of prior coverage.",
-        "Compare your doctors, treatment facilities and prescriptions under each coverage route. Get written plan documents and an effective date.",
-        "Keep current coverage until replacement approval and coordination are confirmed. Review again when you reach 65."
-      ],
-      "ordered": true
+        "Get a coverage history from your previous insurer showing start dates, end dates and interruptions.",
+        "For a qualifying initial application, document at least six continuous months of creditable coverage as of application to prevent a pre-existing condition exclusion.",
+        "With less continuous creditable coverage, request a written calculation. Oregon requires credit toward any applicable exclusion for the qualifying time you accumulated."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prescription costs and financial help",
+      "text": "Choose a pharmacy after a move",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "Medigap does not provide modern Part D prescription coverage. With Original Medicare, compare a separate drug plan; most Medicare Advantage plans include drug coverage. Ask Oregon SHIBA about Medicaid, [MSPs](/faqs/medicare-savings-programs/) and [Extra Help applications](https://www.ssa.gov/medicare/part-d-extra-help) if premiums or prescriptions are difficult to afford."
+      "content": "Compare [Oregon prescription plans](/medicare-part-d/oregon/) at your new ZIP code before the next refill. A familiar chain can have different preferred pricing under a new plan. Ask your old carrier when the final covered fill can be processed."
     },
     {
       "type": "paragraph",
-      "content": "For state application routes, see [help paying Medicare costs in Oregon](/medicare-by-state/oregon/help-paying-medicare-costs/). Assistance eligibility is separate from Medigap acceptance."
+      "content": "If you received assistance in another state, contact [Oregon Medicare assistance programs](/medicare-by-state/oregon/help-paying-medicare-costs/) about a new application. Check [Medicare Savings Programs](/faqs/medicare-savings-programs/) for medical premiums and verify Extra Help status for drug costs."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What changes at age 65?",
+      "text": "A birthday switch versus turning 65",
       "id": "turning-65"
     },
     {
       "type": "paragraph",
-      "content": "If you have Part B, reaching 65 starts a new federal Medigap open enrollment opportunity. [Medicare’s Medigap buying guidance](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy) describes this six-month period. Recheck available letters and prices rather than assuming an under-65 policy remains your best fit. Changing Medigap and changing Medicare Advantage or Part D involve separate rules."
+      "content": "The [Oregon birthday rule](/blog/oregon-birthday-rule/) helps existing policyholders replace coverage with the same or lesser benefits. Use the state comparison chart before selecting a different letter. A first-time buyer who already has Part B gets a separate six-month opportunity at 65, even without an existing supplement."
     },
     {
       "type": "heading",
@@ -247,25 +205,13 @@
     },
     {
       "type": "paragraph",
-      "content": "For prescription comparisons, see our [Oregon Part D guide](/medicare-part-d/oregon/). Use the coverage year and plan IDs shown there, then verify current details and apply your own assistance status."
-    },
-    {
-      "type": "paragraph",
-      "content": "For later policy replacement, see the [Oregon birthday rule guide](/blog/oregon-birthday-rule/). Confirm its conditions before canceling existing coverage."
-    },
-    {
-      "type": "paragraph",
-      "content": "Already have coverage and considering a replacement? Read [Changing Medicare Coverage in Oregon](/medicare-by-state/oregon/changing-medicare-coverage/) for state Medigap protections, federal election windows and steps to coordinate the transition."
+      "content": "Explore the [Oregon Medicare hub](/medicare-by-state/oregon/) or review [how to change coverage](/medicare-by-state/oregon/changing-medicare-coverage/) before ending a policy."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review notes",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 9, 2026. Older agency guides are identified by edition; their historical premiums are not presented as current quotes. Verify the coverage year, current premium, application protection and personal eligibility before enrolling."
     },
     {
       "type": "list",
@@ -278,23 +224,26 @@
         "[Coordination of benefits](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first)",
         "[Medigap at 65](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)",
         "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
-        "[Oregon SHIBA](https://shiba.oregon.gov/Pages/index.aspx)"
-      ],
-      "ordered": false
+        "[Oregon SHIBA](https://shiba.oregon.gov/Pages/index.aspx)",
+        "[Oregon enrollment and residency provisions](https://www.law.cornell.edu/regulations/oregon/Or-Admin-Code-SS-836-052-0138)",
+        "[Oregon birthday replacement chart](https://dfr.oregon.gov/laws-rules/Documents/OAR/div52-143_medicare-matrix-2023.pdf)",
+        "[Medigap benefit chart](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)",
+        "[Original Medicare and Medicare Advantage compared](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Does every move to Oregon create an under-65 Medigap right?",
-      "a": "No. The relocation rule applies to a person qualifying through disability who moves from a state that does not require under-65 supplements. The period starts with Oregon residency and ends 63 days later. SHIBA can help evaluate the conditions."
+      "q": "Does the month I received my successful appeal count as month one?",
+      "a": "In the qualifying retroactive appeal case, start on the first day of the following month. Keep the written decision and evidence of receipt."
     },
     {
-      "q": "Is Medigap Plan A the same as Medicare Part A?",
-      "a": "No. Part A is Medicare hospital insurance. Medigap Plan A is a private supplemental policy with standardized benefits."
+      "q": "Is every move into Oregon protected?",
+      "a": "The special disability provision depends on your former state’s under-65 issuance requirements. Other rights may apply if the move ended your health plan."
     },
     {
-      "q": "Will I have another Medigap opportunity at 65?",
-      "a": "Yes. Having Part B when you turn 65 gives you a new age-65 Medigap open enrollment opportunity. Review your policy options and prices during that window."
+      "q": "Does the price limit freeze my monthly payment?",
+      "a": "The comparable age-65 rate can change over time. Ask for the current rate sheet when reviewing a renewal increase."
     }
   ],
   "sources": [
@@ -333,6 +282,23 @@
     [
       "Oregon SHIBA",
       "https://shiba.oregon.gov/Pages/index.aspx"
+    ],
+    [
+      "Oregon enrollment and residency provisions",
+      "https://www.law.cornell.edu/regulations/oregon/Or-Admin-Code-SS-836-052-0138"
+    ],
+    [
+      "Oregon birthday replacement chart",
+      "https://dfr.oregon.gov/laws-rules/Documents/OAR/div52-143_medicare-matrix-2023.pdf"
+    ],
+    [
+      "Medigap benefit chart",
+      "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+    ],
+    [
+      "Original Medicare and Medicare Advantage compared",
+      "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
     ]
-  ]
+  ],
+  "modified": "2026-12-22"
 }
