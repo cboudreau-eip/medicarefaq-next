@@ -1,0 +1,219 @@
+{
+  "checked": "2026-12-22T19:17:53.701Z",
+  "base": "http://localhost:3042",
+  "ok": true,
+  "results": [
+    {
+      "key": "texas-cost-help",
+      "url": "http://localhost:3042/medicare-by-state/texas/help-paying-medicare-costs/",
+      "words": 866,
+      "ctaFraction": 0.244,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "louisiana-cost-help",
+      "url": "http://localhost:3042/medicare-by-state/louisiana/help-paying-medicare-costs/",
+      "words": 886,
+      "ctaFraction": 0.236,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "new-mexico-cost-help",
+      "url": "http://localhost:3042/medicare-by-state/new-mexico/help-paying-medicare-costs/",
+      "words": 896,
+      "ctaFraction": 0.227,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "mississippi-cost-help",
+      "url": "http://localhost:3042/medicare-by-state/mississippi/help-paying-medicare-costs/",
+      "words": 874,
+      "ctaFraction": 0.245,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "iowa-cost-help",
+      "url": "http://localhost:3042/medicare-by-state/iowa/help-paying-medicare-costs/",
+      "words": 896,
+      "ctaFraction": 0.241,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/texas/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/texas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/texas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/texas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/louisiana/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/louisiana/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/louisiana/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/louisiana/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/new-mexico/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/new-mexico/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-mexico/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-mexico/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/mississippi/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/mississippi/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/mississippi/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/mississippi/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/iowa/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/iowa/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/iowa/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/iowa/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}

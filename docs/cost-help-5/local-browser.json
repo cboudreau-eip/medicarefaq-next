@@ -1,0 +1,120 @@
+[
+  {
+    "slug": "texas",
+    "vw": 1440,
+    "sw": 1440,
+    "table": 976,
+    "footer": true,
+    "logo": true,
+    "statuses": []
+  },
+  {
+    "slug": "texas",
+    "vw": 390,
+    "sw": 390,
+    "table": 374,
+    "footer": true,
+    "logo": true,
+    "statuses": []
+  },
+  {
+    "slug": "louisiana",
+    "vw": 1440,
+    "sw": 1440,
+    "table": 976,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "louisiana",
+    "vw": 390,
+    "sw": 390,
+    "table": 374,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "new-mexico",
+    "vw": 1440,
+    "sw": 1440,
+    "table": 976,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401
+    ]
+  },
+  {
+    "slug": "new-mexico",
+    "vw": 390,
+    "sw": 390,
+    "table": 374,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401
+    ]
+  },
+  {
+    "slug": "mississippi",
+    "vw": 1440,
+    "sw": 1440,
+    "table": 976,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "mississippi",
+    "vw": 390,
+    "sw": 390,
+    "table": 374,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "iowa",
+    "vw": 1440,
+    "sw": 1440,
+    "table": 976,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "iowa",
+    "vw": 390,
+    "sw": 390,
+    "table": 374,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401
+    ]
+  }
+]

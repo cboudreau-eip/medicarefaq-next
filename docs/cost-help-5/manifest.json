@@ -1,0 +1,27 @@
+[
+  {
+    "key": "texas-cost-help",
+    "slug": "texas",
+    "path": "/medicare-by-state/texas/help-paying-medicare-costs/"
+  },
+  {
+    "key": "louisiana-cost-help",
+    "slug": "louisiana",
+    "path": "/medicare-by-state/louisiana/help-paying-medicare-costs/"
+  },
+  {
+    "key": "new-mexico-cost-help",
+    "slug": "new-mexico",
+    "path": "/medicare-by-state/new-mexico/help-paying-medicare-costs/"
+  },
+  {
+    "key": "mississippi-cost-help",
+    "slug": "mississippi",
+    "path": "/medicare-by-state/mississippi/help-paying-medicare-costs/"
+  },
+  {
+    "key": "iowa-cost-help",
+    "slug": "iowa",
+    "path": "/medicare-by-state/iowa/help-paying-medicare-costs/"
+  }
+]

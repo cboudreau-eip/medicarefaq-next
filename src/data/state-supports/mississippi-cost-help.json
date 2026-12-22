@@ -4,286 +4,185 @@
   "name": "Mississippi",
   "title": "Help Paying Medicare Costs in Mississippi",
   "seoTitle": "Help Paying Medicare Costs in Mississippi",
-  "description": "Find Mississippi Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
-  "checked": "December 8, 2026",
+  "description": "Check Mississippi Medicare cost-sharing limits, when assistance can start and how to track a Part B premium refund after approval.",
+  "checked": "December 22, 2026",
   "date": "2026-12-08",
   "ship": "Mississippi SHIP",
   "phone": "1-844-822-4622",
   "shipUrl": "https://www.mdhs.ms.gov/aging/finding-services-for-older-adults/",
   "path": "/medicare-by-state/mississippi/help-paying-medicare-costs/",
   "keyTakeaways": [
-    "Mississippi’s QMB, SLMB and QI programs have no resource test, but their benefits, start dates and Medicaid-card rules differ.",
-    "Match the help to the cost: Medicare premiums, medical bills or prescriptions.",
-    "The optional insurance-comparison form does not apply for government assistance."
+    "Mississippi has no asset test for QMB, SLMB or QI.",
+    "Only SLMB and QI among these three can reach earlier months.",
+    "Allow four to six weeks for a Part B deduction to change after approval."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the Medicare cost you need help paying",
+      "text": "Can Mississippi help with a premium you already paid?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Mississippi calls these programs Medicare cost-sharing coverage. The Division of Medicaid determines eligibility, while Mississippi SHIP can help you understand your choices. Your approval category matters: help with the Part B premium alone does not provide the same medical-bill protection as QMB."
+      "content": "Imagine you apply in September and the Division of Medicaid approves your case in October. To see which expenses Mississippi can help with, first find the program name on the decision."
     },
     {
       "type": "table",
       "headers": [
-        "Cost causing difficulty",
-        "Where to start"
+        "If the notice says",
+        "What the dates could mean"
       ],
       "rows": [
         [
-          "Part B premium deducted from Social Security",
-          "State Medicare Savings Program screening"
+          "Qualified Medicare Beneficiary (QMB)",
+          "Coverage begins November 1 after October approval"
         ],
         [
-          "Medicare-covered medical deductibles or copays",
-          "Ask about QMB and any separate full-Medicaid eligibility"
+          "Specified Low-Income Medicare Beneficiary (SLMB)",
+          "Ask whether you qualified for Part B premium help in June, July or August"
         ],
         [
-          "Prescription premiums or pharmacy bills",
-          "Extra Help and applicable state drug assistance"
-        ],
-        [
-          "An unclear notice or coverage choice",
-          "Mississippi SHIP counseling"
+          "Qualifying Individual (QI)",
+          "The same three earlier months may be reviewed for premium assistance"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "For free counseling, contact [Mississippi SHIP](https://www.mdhs.ms.gov/aging/finding-services-for-older-adults/) at **1-844-822-4622**. For an overview of coverage choices, see the [Mississippi Medicare hub](/medicare-by-state/mississippi/). The optional form below compares insurance coverage; it does not submit an MSP, Medicaid or drug-assistance application."
+      "content": "June through August are the three months before filing in this example. You must meet the conditions for each month. The [Mississippi cost-sharing guide](https://www.medicaid.ms.gov/sites/dom/files/Eligibility/Medicare%20Cost-Sharing%202026.pdf) rules out retroactive QMB coverage."
+    },
+    {
+      "type": "paragraph",
+      "content": "For free counseling, call [Mississippi SHIP](https://www.mdhs.ms.gov/aging/finding-services-for-older-adults/) at **1-844-822-4622**. The plan comparison form below does not submit an application for financial assistance."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Medicare Savings Programs: the national framework",
+      "text": "Which charges can a doctor collect?",
       "id": "medicare-savings-programs"
     },
     {
-      "type": "table",
-      "headers": [
-        "Program or benefit",
-        "What it generally helps pay",
-        "What to confirm"
-      ],
-      "rows": [
-        [
-          "QMB",
-          "Part A premium if owed, Part B premium and Medicare-covered medical cost sharing",
-          "Eligibility, effective date and QMB billing protection"
-        ],
-        [
-          "SLMB and QI-type assistance",
-          "Part B premium",
-          "The state category name, eligibility and renewal rules"
-        ],
-        [
-          "QDWI",
-          "Part A premium for certain disabled people returning to work",
-          "Whether this narrower working-disability pathway applies"
-        ],
-        [
-          "Full Medicaid",
-          "Potential additional benefits under separate rules",
-          "Whether you need a broader application or review"
-        ]
-      ]
+      "type": "paragraph",
+      "content": "QMB covers Part B and any Part A premium you owe. If your QMB starts November 1, a Medicare provider cannot collect the deductible or coinsurance for covered November care. An October visit falls outside that new protection, even if the bill arrives in December."
     },
     {
       "type": "paragraph",
-      "content": "QMB, SLMB and QI also qualify recipients for Part D Extra Help. QDWI is a different, narrower program; do not assume it provides the same package. [Medicare.gov explains the national framework](https://www.medicare.gov/basics/costs/help/medicare-savings-programs). Our [national Medicare Savings Programs guide](/faqs/medicare-savings-programs/) covers the program differences; use the state-specific instructions below for your application."
+      "content": "SLMB and QI pay only your Part B premium. An award for earlier months under either category will not erase medical copays from that period. See [Medicare Savings Programs](/faqs/medicare-savings-programs/) for a comparison of covered expenses."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Mississippi eligibility and state-specific rules",
+      "text": "Mississippi’s income screen has no asset test",
       "id": "eligibility"
     },
     {
       "type": "paragraph",
-      "content": "The [Mississippi Medicare cost-sharing guide, revised March 1, 2026](https://www.medicaid.ms.gov/sites/dom/files/Eligibility/Medicare%20Cost-Sharing%202026.pdf), states that QMB, SLMB and QI have no resource test. Income and Medicare eligibility requirements still apply. Use the state’s current screening process rather than a national savings limit."
-    },
-    {
-      "type": "paragraph",
-      "content": "Mississippi’s guide says QMB begins the month after approval and is not retroactive. SLMB and QI can begin in an earlier qualifying month, potentially up to three months before application. The agency must establish the actual effective date."
+      "content": "Mississippi uses the following **monthly income below** amounts in its March 2026 guide. You can keep savings in the bank without exceeding a resource ceiling for these three groups."
     },
     {
       "type": "table",
       "headers": [
-        "Mississippi category",
-        "What the state guide distinguishes"
+        "Program",
+        "Individual income below",
+        "Couple income below"
       ],
       "rows": [
         [
           "QMB",
-          "Medical cost-sharing protection and premium help; a Medicaid card is issued."
+          "$1,380",
+          "$1,854"
         ],
         [
-          "SLMB or QI",
-          "Part B premium assistance; these categories alone do not provide additional Medicaid benefits or a Medicaid card."
+          "SLMB",
+          "$1,646",
+          "$2,214"
         ],
         [
-          "All three",
-          "No resource test; income and other program conditions still apply."
+          "QI",
+          "$1,846",
+          "$2,485"
         ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "For QMB you must be eligible for Part A. For SLMB or QI you must have Part A. If you are near a boundary, ask the regional office how it counts your income. Confirm the latest figures when applying for 2027."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Ask the regional office to review earlier months",
+      "id": "apply"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Start at [Access Mississippi](https://www.access.ms.gov/) or request an application from a Division of Medicaid regional office.",
+        "Give the office your Medicare dates and income records. If your work hours changed, organize pay stubs by month so the reviewer can see the change.",
+        "Identify each earlier month you want checked. Save the dated receipt and ask where to submit additional proof."
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "How to apply in Mississippi",
-      "id": "apply"
-    },
-    {
-      "type": "paragraph",
-      "content": "Apply through [Access Mississippi](https://www.access.ms.gov/) or contact a Medicaid Regional Office for an application. The [official cost-sharing guide](https://www.medicaid.ms.gov/sites/dom/files/Eligibility/Medicare%20Cost-Sharing%202026.pdf) lists regional office telephone numbers. Request review for the assistance category that fits your Medicare costs."
-    },
-    {
-      "type": "paragraph",
-      "content": "Bring your Medicare information, income records and any current assistance notice. Use **1-844-822-4622** for Mississippi SHIP counseling if you need help understanding the request or comparing coverage after approval. Keep the application confirmation and ask the regional office where to send any additional records."
-    },
-    {
-      "type": "list",
-      "items": [
-        "Identify the expense and ask to be screened for all relevant assistance categories.",
-        "Use the official application route and gather the records it requests.",
-        "Keep a copy and submission confirmation; note where follow-up documents must go.",
-        "Read the decision for the category, effective date and any next steps."
-      ],
-      "ordered": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Read the award notice before waiting for a card or a larger deposit",
+      "text": "Will Mississippi send a Medicaid card?",
       "id": "state-programs"
     },
     {
       "type": "paragraph",
-      "content": "A person approved only for SLMB or QI should not use the absence of a Medicaid card as proof that assistance failed. The award notice identifies the benefit. QMB has broader Medicare cost-sharing protection, so the distinction also matters when asking a provider to correct a bill."
-    },
-    {
-      "type": "paragraph",
-      "content": "Premium-payment records may take time to update after approval. Keep the effective date and ask the regional office about deductions that continue. For Part D, compare the premium remaining after Extra Help, covered prescriptions and pharmacy prices; a low premium does not guarantee that every needed drug is covered."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: a Gulfport resident receives a SLMB approval but no Medicaid card. The next step is to check the premium-assistance effective date and any continuing deduction, rather than assume the application was denied or that every medical copay is now covered."
+      "content": "Expect a card with QMB. Mississippi does not issue one for SLMB or QI alone. Keep the approval letter as your record of premium assistance. QI has a limited federal allocation, so plan to reapply each year. If you recently lost premium-free Part A after returning to work, review [Medicare under 65 in Mississippi](/medicare-by-state/mississippi/medicare-under-65/) and ask about separate working disability assistance."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Extra Help, pharmacy costs and QMB billing",
+      "text": "What to look for at the pharmacy",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "If you are not automatically eligible for Extra Help, use [Social Security’s Extra Help application](https://www.ssa.gov/medicare/part-d-extra-help) to request screening. Extra Help assists with Part D costs; it does not replace the state application for Medicare premium assistance. State MSP and direct federal Extra Help applications have different eligibility processes."
-    },
-    {
-      "type": "paragraph",
-      "content": "If you have QMB and receive a bill for Medicare-covered medical cost sharing, show the provider your Medicare and Medicaid/QMB information and request a billing review for the service date. Keep copies of the bill and notices. [CMS describes the federal QMB billing protection](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program). Noncovered services are a separate issue; ask what the bill is for before assuming every charge is prohibited."
-    },
-    {
-      "type": "paragraph",
-      "content": "The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) spreads covered drug payments across the calendar year. It does not reduce the total drug cost. When affordability is the problem, check assistance and coverage before treating payment spreading as a discount."
+      "content": "QMB, SLMB and QI automatically qualify you for Part D Extra Help. If you lack one of those awards and have no other automatic eligibility, [Social Security takes Extra Help applications](https://www.ssa.gov/medicare/part-d-extra-help). Save receipts for prescriptions filled while the plan updates its records."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare plans and carriers after checking assistance",
+      "text": "Why a benchmark plan still needs a drug check",
       "id": "compare-plans"
     },
     {
       "type": "paragraph",
-      "content": "An MSP award is not a Medicare Advantage policy or Medigap policy. A carrier’s advertised Part B premium reduction is not an MSP approval. Before changing insurance, confirm what assistance you receive and how it affects the comparison."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Coverage",
-        "Compare across carriers using the same inputs"
-      ],
-      "rows": [
-        [
-          "Medicare Advantage",
-          "Exact county and plan ID, doctors, hospitals, prescriptions, medical cost sharing and compatibility with Medicaid if applicable"
-        ],
-        [
-          "Part D",
-          "The same drug names, doses, quantities and pharmacies; estimated annual cost after confirmed assistance"
-        ],
-        [
-          "Medigap",
-          "State-specific benefit design, actual premium, enrollment rights and whether the coverage is appropriate given other benefits"
-        ]
-      ]
+      "content": "Extra Help can cover the full basic premium of a qualifying benchmark plan. Before choosing among [Mississippi Part D plans](/medicare-part-d/mississippi/), check your medications and pharmacy. You may still have copays or pay a premium for another plan. The Medicare Prescription Payment Plan spreads payments without reducing the bill."
     },
     {
       "type": "paragraph",
-      "content": "For policy information, see the [Mississippi Medicare Supplement guide](/medicare-supplement-plans/mississippi/). Compare the entire year’s expected expense, not just a premium. Ask the plan and the assistance program to explain coordination before changing or canceling coverage. This guide does not rank carriers or recommend a plan for every resident."
-    },
-    {
-      "type": "paragraph",
-      "content": "For a drug-by-drug comparison, use the [Mississippi Part D guide](/medicare-part-d/mississippi/). Confirm your Extra Help status before comparing the same medications and pharmacies across plans."
+      "content": "If you hold [Mississippi Medigap insurance](/medicare-supplement-plans/mississippi/), ask SHIP to review that coverage before acting on a new QMB award."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What differs nationally, by state and locally",
+      "text": "Who can check my paperwork?",
       "id": "differences"
     },
     {
-      "type": "table",
-      "headers": [
-        "Level",
-        "What to check"
-      ],
-      "rows": [
-        [
-          "National",
-          "Medicare benefit framework, QMB billing protections and federal Extra Help"
-        ],
-        [
-          "Mississippi",
-          "MSP income/resource rules, application procedures and the state programs described above"
-        ],
-        [
-          "County or local agency",
-          "Where to submit documents, obtain counseling and resolve a case question; statewide eligibility is not a separate county benefit"
-        ],
-        [
-          "Plan service area and pharmacy",
-          "Advantage availability, provider access and your actual drug costs may vary even when assistance rules are statewide"
-        ]
-      ]
+      "type": "paragraph",
+      "content": "The state guide lists **228-863-3328** for Gulfport, **601-978-2399** for Hinds County and **662-371-1365** for Oxford. Use its regional directory for other locations. Mississippi SHIP can help organize medical statements. The [Mississippi Medicare hub](/medicare-by-state/mississippi/) links to other coverage topics."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "After applying: notices, renewals and unresolved bills",
+      "text": "Track the change in your Social Security check",
       "id": "follow-up"
     },
     {
       "type": "paragraph",
-      "content": "Contact the regional office handling the case for status, missing records and effective-date questions. Keep notices even when no Medicaid card is issued. Ask Mississippi SHIP to review coverage choices with the confirmed benefit category, and follow the renewal or review instructions on the agency’s letters."
-    },
-    {
-      "type": "paragraph",
-      "content": "Keep a folder with the application, income evidence, notices, case number and notes from calls. Ask the agency to explain a decision you do not understand and follow the notice’s review or appeal deadlines. Applying for help does not itself cancel an insurance plan or stop a bill. If a pharmacy or medical bill remains unresolved, bring that specific bill to your counselor."
+      "content": "Mississippi advises allowing four to six weeks after approval. Compare the effective date with your deductions. The state says premiums withheld for eligible months will be refunded. If a month appears missing, ask the regional office to confirm the date reported for Part B payment."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review date",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 8, 2026. Figures labeled 2026 are not 2027 eligibility limits. Check the official program instructions and the effective date on your notice before applying or changing coverage. Examples are illustrative; agencies determine individual eligibility."
     },
     {
       "type": "list",
@@ -295,22 +194,21 @@
         "[CMS QMB billing protection](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program)",
         "[Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan)",
         "[Mississippi SHIP](https://www.mdhs.ms.gov/aging/finding-services-for-older-adults/)"
-      ],
-      "ordered": false
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Does Mississippi apply an asset limit to QMB, SLMB or QI?",
-      "a": "The state’s March 2026 guide says these three categories have no resource test. Income and other eligibility conditions still apply."
+      "q": "Does a late hospital bill qualify for new QMB protection?",
+      "a": "The service date controls. Check whether you had active QMB on that day."
     },
     {
-      "q": "Will every approved Mississippi applicant receive a Medicaid card?",
-      "a": "No. The state guide says QMB recipients receive a card; SLMB and QI recipients do not receive one solely for those benefits."
+      "q": "Do I need to reduce savings before filing for QI?",
+      "a": "Mississippi sets no resource limit for QI. Income and other eligibility requirements still apply."
     },
     {
-      "q": "Does Mississippi QMB pay bills from before approval?",
-      "a": "The state guide says QMB starts the month after approval and has no retroactive coverage. Ask the agency to confirm your exact effective date."
+      "q": "Should I wait for a card before asking about a missing SLMB payment?",
+      "a": "No. Use the SLMB notice and your premium deduction record when contacting the office."
     }
   ],
   "sources": [
@@ -342,5 +240,6 @@
       "Mississippi SHIP",
       "https://www.mdhs.ms.gov/aging/finding-services-for-older-adults/"
     ]
-  ]
+  ],
+  "modified": "2026-12-22"
 }

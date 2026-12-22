@@ -4,290 +4,177 @@
   "name": "New Mexico",
   "title": "Help Paying Medicare Costs in New Mexico",
   "seoTitle": "Help Paying Medicare Costs in New Mexico",
-  "description": "Find New Mexico Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
-  "checked": "December 8, 2026",
+  "description": "See how New Mexico handles a January Social Security increase for QMB, where to file and how to request help with prescription expenses.",
+  "checked": "December 22, 2026",
   "date": "2026-12-08",
   "ship": "New Mexico SHIP",
   "phone": "1-800-432-2080",
   "shipUrl": "https://www.aging.nm.gov/consumer-and-elder-rights/medicare/",
   "path": "/medicare-by-state/new-mexico/help-paying-medicare-costs/",
   "keyTakeaways": [
-    "Use New Mexico’s benefits application route for Medicare Savings Programs and its Aging and Disability Resource Center for prescription-assistance navigation.",
-    "Match the help to the cost: Medicare premiums, medical bills or prescriptions.",
-    "The optional insurance-comparison form does not apply for government assistance."
+    "Keep your December benefit statement for a winter QMB review.",
+    "New Mexico updates its QMB poverty guidelines in April.",
+    "The Aging and Disability Resource Center also helps with prescription costs."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the Medicare cost you need help paying",
+      "text": "Did a January raise put you over the New Mexico limit?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "New Mexico residents can pursue Medicare premium assistance through the state benefits system and get help with medication affordability through the Aging and Disability Resource Center. These are different tasks. A counseling call can help you find the right program, but it is not an eligibility approval or enrollment in a Medicare plan."
+      "content": "Keep your December Social Security or Railroad Retirement notice. New Mexico has a specific rule for the annual cost-of-living adjustment, or COLA, when it reviews Qualified Medicare Beneficiary (QMB) eligibility. The month the state registers your application matters."
     },
     {
       "type": "table",
       "headers": [
-        "Cost causing difficulty",
-        "Where to start"
+        "When New Mexico reviews QMB",
+        "Benefit amount the worker uses"
       ],
       "rows": [
         [
-          "Part B premium deducted from Social Security",
-          "State Medicare Savings Program screening"
+          "January through March applications and redeterminations",
+          "December’s amount before the annual COLA"
         ],
         [
-          "Medicare-covered medical deductibles or copays",
-          "Ask about QMB and any separate full-Medicaid eligibility"
-        ],
-        [
-          "Prescription premiums or pharmacy bills",
-          "Extra Help and applicable state drug assistance"
-        ],
-        [
-          "An unclear notice or coverage choice",
-          "New Mexico SHIP counseling"
+          "April through December applications",
+          "The increased amount with the new April poverty guidelines"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "For free counseling, contact [New Mexico SHIP](https://www.aging.nm.gov/consumer-and-elder-rights/medicare/) at **1-800-432-2080**. For an overview of coverage choices, see the [New Mexico Medicare hub](/medicare-by-state/new-mexico/). The optional form below compares insurance coverage; it does not submit an MSP, Medicaid or drug-assistance application."
+      "content": "This [New Mexico QMB rule](https://www.law.cornell.edu/regulations/new-mexico/N-M-Admin-Code-SS-8.240.500.14) applies to those retirement benefit adjustments. Report other changes, including new wages or a pension increase. Provide both statements so the worker can identify what changed."
+    },
+    {
+      "type": "paragraph",
+      "content": "For free counseling, call [New Mexico SHIP](https://www.aging.nm.gov/consumer-and-elder-rights/medicare/) at **1-800-432-2080**. The plan comparison form below does not submit an application for financial assistance."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Medicare Savings Programs: the national framework",
+      "text": "Which benefit could lower your bill?",
       "id": "medicare-savings-programs"
+    },
+    {
+      "type": "paragraph",
+      "content": "With QMB, New Mexico helps pay Medicare premiums for Part B and, when due, Part A. A doctor or hospital cannot bill you for Medicare deductibles, copays or coinsurance on covered Part A and B services while that protection applies."
+    },
+    {
+      "type": "paragraph",
+      "content": "You may see **SLIMB** in New Mexico paperwork where a [national Medicare Savings Programs guide](/faqs/medicare-savings-programs/) uses SLMB. Both refer to the Specified Low-Income Medicare Beneficiary benefit. It pays the Part B premium. Qualifying Individual 1 (QI1) does the same for another income group."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "How New Mexico sets the income bands",
+      "id": "eligibility"
     },
     {
       "type": "table",
       "headers": [
-        "Program or benefit",
-        "What it generally helps pay",
-        "What to confirm"
+        "New Mexico category",
+        "Federal poverty level used for screening"
       ],
       "rows": [
         [
           "QMB",
-          "Part A premium if owed, Part B premium and Medicare-covered medical cost sharing",
-          "Eligibility, effective date and QMB billing protection"
+          "Up to 100%"
         ],
         [
-          "SLMB and QI-type assistance",
-          "Part B premium",
-          "The state category name, eligibility and renewal rules"
+          "SLIMB",
+          "100% to 120% range"
         ],
         [
-          "QDWI",
-          "Part A premium for certain disabled people returning to work",
-          "Whether this narrower working-disability pathway applies"
-        ],
-        [
-          "Full Medicaid",
-          "Potential additional benefits under separate rules",
-          "Whether you need a broader application or review"
+          "QI1",
+          "120% to 135% range"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "QMB, SLMB and QI also qualify recipients for Part D Extra Help. QDWI is a different, narrower program; do not assume it provides the same package. [Medicare.gov explains the national framework](https://www.medicare.gov/basics/costs/help/medicare-savings-programs). Our [national Medicare Savings Programs guide](/faqs/medicare-savings-programs/) covers the program differences; use the state-specific instructions below for your application."
+      "content": "The [SLIMB financial rules](https://www.law.cornell.edu/regulations/new-mexico/8-245-500-10-NMAC) address countable resources as well as income. For orientation, [Medicare’s 2026 chart](https://www.medicare.gov/basics/costs/help/medicare-savings-programs) lists resource limits of $9,950 for one person and $14,910 for a married couple. Have the Income Support Division check the applicable state standard and household calculation, especially near a cutoff or when applying in 2027."
+    },
+    {
+      "type": "paragraph",
+      "content": "[New Mexico’s QI1 rule](https://www.law.cornell.edu/regulations/new-mexico/N-M-Admin-Code-SS-8.250.400.9) identifies this benefit as category 042. It is for people who do not otherwise qualify for another medical assistance category. Funding is limited and annual application is required."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "New Mexico eligibility and state-specific rules",
-      "id": "eligibility"
-    },
-    {
-      "type": "paragraph",
-      "content": "New Mexico’s [Governor’s Commission on Disability resource page](https://www.gcd.nm.gov/technical-assistance/aging-in-place/) lists Medicare Savings Programs among the benefits available through the Income Support Division. Ask for screening for Medicare premium assistance and explain whether medical cost sharing is also causing difficulty."
-    },
-    {
-      "type": "paragraph",
-      "content": "Have the Health Care Authority evaluate your current household, income and applicable resource treatment. Do not use a long-term-care Medicaid limit, an old rule excerpt or a national chart to decide the result yourself. If you already receive Medicaid, give the worker your case information and ask how Medicare assistance is being handled."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "New Mexico need",
-        "Where to start"
-      ],
-      "rows": [
-        [
-          "Medicare premium or medical cost help",
-          "Request MSP screening through the state benefits system or an Income Support Division office."
-        ],
-        [
-          "Help obtaining an unaffordable prescription",
-          "Contact the Aging and Disability Resource Center’s prescription assistance service."
-        ],
-        [
-          "A plan comparison",
-          "Use SHIP counseling with the medication list and current assistance notices."
-        ]
-      ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "How to apply in New Mexico",
+      "text": "File with the Income Support Division",
       "id": "apply"
     },
     {
-      "type": "paragraph",
-      "content": "Use [YES New Mexico](https://yes.nm.gov/nmhr/s/?language=en_US) to find, apply for and manage state benefits. The [state’s application resource page](https://www.gcd.nm.gov/technical-assistance/aging-in-place/) also directs residents to local Income Support Division offices and provides a mailing option for signed applications."
-    },
-    {
-      "type": "paragraph",
-      "content": "For help locating the appropriate office, call the Aging and Disability Resource Center at **1-800-432-2080**. Tell the worker that you have Medicare and are requesting Medicare Savings Program screening. Save the submission confirmation and ask which documents are still needed and how to supply them."
-    },
-    {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Identify the expense and ask to be screened for all relevant assistance categories.",
-        "Use the official application route and gather the records it requests.",
-        "Keep a copy and submission confirmation; note where follow-up documents must go.",
-        "Read the decision for the category, effective date and any next steps."
-      ],
-      "ordered": true
+        "Apply at [YES New Mexico](https://yes.nm.gov/nmhr/s/?language=en_US) or visit an Income Support Division field office. Call 1-800-432-2080 for help locating an office.",
+        "For mail, the [state application directory](https://www.gcd.nm.gov/technical-assistance/aging-in-place/) lists Central ASPEN Scanning Area (CASA), P.O. Box 830, Bernalillo, NM 87004. Sign before mailing.",
+        "Save your confirmation or mailing record. If you apply near the end of March, check the registration date with the office."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "New Mexico prescription assistance is a navigation service",
+      "text": "When you need a prescription before the decision",
       "id": "state-programs"
     },
     {
       "type": "paragraph",
-      "content": "The [New Mexico Prescription Drug Assistance Program](https://www.aging.nm.gov/consumer-and-elder-rights/prescription-drug-assistance/) helps uninsured and underinsured people seek affordable medications. Call **1-800-432-2080** with the drug name, dose, pharmacy and the reason it is unaffordable. The state page does not promise a universal monthly subsidy or coverage of every medication."
-    },
-    {
-      "type": "paragraph",
-      "content": "Ask which option fits the specific problem: federal Extra Help, a covered alternative to discuss with the prescriber, or another assistance resource. Confirm each program’s eligibility and how it works with Medicare before counting the savings. A discount or assistance referral does not replace Part D coverage or settle a Medicare enrollment decision."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: a Las Cruces resident is paying too much for one prescription while also losing the Part B premium from Social Security. An ADRC counselor can help investigate the medication expense, while a state MSP application addresses premium assistance. The resident should track both requests separately."
+      "content": "Call **1-800-432-2080** and request the [New Mexico Prescription Drug Assistance Program](https://www.aging.nm.gov/consumer-and-elder-rights/prescription-drug-assistance/). It helps people who lack insurance or have gaps in coverage explore ways to afford medications. Have the drug name, strength, quantity and pharmacy quote ready. Ask which options you can use with Medicare."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Extra Help, pharmacy costs and QMB billing",
+      "text": "How federal Extra Help fits",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "If you are not automatically eligible for Extra Help, use [Social Security’s Extra Help application](https://www.ssa.gov/medicare/part-d-extra-help) to request screening. Extra Help assists with Part D costs; it does not replace the state application for Medicare premium assistance. State MSP and direct federal Extra Help applications have different eligibility processes."
-    },
-    {
-      "type": "paragraph",
-      "content": "If you have QMB and receive a bill for Medicare-covered medical cost sharing, show the provider your Medicare and Medicaid/QMB information and request a billing review for the service date. Keep copies of the bill and notices. [CMS describes the federal QMB billing protection](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program). Noncovered services are a separate issue; ask what the bill is for before assuming every charge is prohibited."
-    },
-    {
-      "type": "paragraph",
-      "content": "The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) spreads covered drug payments across the calendar year. It does not reduce the total drug cost. When affordability is the problem, check assistance and coverage before treating payment spreading as a discount."
+      "content": "An award of QMB, SLIMB or QI1 gives you automatic Extra Help with Part D expenses. Without an automatic award, you can [apply directly to Social Security](https://www.ssa.gov/medicare/part-d-extra-help). Ask your drug plan to confirm the subsidy date if a refill still costs more than expected."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare plans and carriers after checking assistance",
+      "text": "Budget for refills between trips to town",
       "id": "compare-plans"
     },
     {
       "type": "paragraph",
-      "content": "An MSP award is not a Medicare Advantage policy or Medigap policy. A carrier’s advertised Part B premium reduction is not an MSP approval. Before changing insurance, confirm what assistance you receive and how it affects the comparison."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Coverage",
-        "Compare across carriers using the same inputs"
-      ],
-      "rows": [
-        [
-          "Medicare Advantage",
-          "Exact county and plan ID, doctors, hospitals, prescriptions, medical cost sharing and compatibility with Medicaid if applicable"
-        ],
-        [
-          "Part D",
-          "The same drug names, doses, quantities and pharmacies; estimated annual cost after confirmed assistance"
-        ],
-        [
-          "Medigap",
-          "State-specific benefit design, actual premium, enrollment rights and whether the coverage is appropriate given other benefits"
-        ]
-      ]
+      "content": "If your nearest pharmacy is a long drive away, price a longer supply and check delivery options under [New Mexico Part D plans](/medicare-part-d/new-mexico/). Verify that your plan allows the quantity your prescriber recommends. The Medicare Prescription Payment Plan changes when bills arrive without lowering the cost."
     },
     {
       "type": "paragraph",
-      "content": "For policy information, see the [New Mexico Medicare Supplement guide](/medicare-supplement-plans/new-mexico/). Compare the entire year’s expected expense, not just a premium. Ask the plan and the assistance program to explain coordination before changing or canceling coverage. This guide does not rank carriers or recommend a plan for every resident."
-    },
-    {
-      "type": "paragraph",
-      "content": "For a drug-by-drug comparison, use the [New Mexico Part D guide](/medicare-part-d/new-mexico/). Confirm your Extra Help status before comparing the same medications and pharmacies across plans."
+      "content": "Treat [New Mexico Medigap coverage](/medicare-supplement-plans/new-mexico/) as a separate decision. A Part B premium award will not pay that private policy’s premium."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What differs nationally, by state and locally",
+      "text": "Find the right help for a change in employment",
       "id": "differences"
     },
     {
-      "type": "table",
-      "headers": [
-        "Level",
-        "What to check"
-      ],
-      "rows": [
-        [
-          "National",
-          "Medicare benefit framework, QMB billing protections and federal Extra Help"
-        ],
-        [
-          "New Mexico",
-          "MSP income/resource rules, application procedures and the state programs described above"
-        ],
-        [
-          "County or local agency",
-          "Where to submit documents, obtain counseling and resolve a case question; statewide eligibility is not a separate county benefit"
-        ],
-        [
-          "Plan service area and pharmacy",
-          "Advantage availability, provider access and your actual drug costs may vary even when assistance rules are statewide"
-        ]
-      ]
+      "type": "paragraph",
+      "content": "If returning to work affects your disability benefits, review [New Mexico Medicare under 65](/medicare-by-state/new-mexico/medicare-under-65/). Ask the state about Part A premium assistance for qualifying disabled workers. The [New Mexico Medicare hub](/medicare-by-state/new-mexico/) covers other plan and enrollment decisions."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "After applying: notices, renewals and unresolved bills",
+      "text": "Review the income figure in the letter",
       "id": "follow-up"
     },
     {
       "type": "paragraph",
-      "content": "Check the state benefits case for pending verification and renewal notices. Keep any prescription-assistance decision with the medication list so a counselor can compare the next plan year using current information. For an unresolved pharmacy charge, ask the pharmacy and plan to check coverage and subsidy status rather than assume the state application has already taken effect."
-    },
-    {
-      "type": "paragraph",
-      "content": "Keep a folder with the application, income evidence, notices, case number and notes from calls. Ask the agency to explain a decision you do not understand and follow the notice’s review or appeal deadlines. Applying for help does not itself cancel an insurance plan or stop a bill. If a pharmacy or medical bill remains unresolved, bring that specific bill to your counselor."
-    },
-    {
-      "type": "paragraph",
-      "content": "Starting Medicare before 65? Read [Medicare Under 65 in New Mexico: Eligibility and Coverage](/medicare-by-state/new-mexico/medicare-under-65/) for state supplement access, enrollment timing and coverage comparisons."
+      "content": "Compare the figure against the two benefit notices you saved. If a January through March QMB calculation appears to include the COLA, request an explanation promptly. Follow the notice’s appeal instructions while waiting for clarification."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review date",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 8, 2026. Figures labeled 2026 are not 2027 eligibility limits. Check the official program instructions and the effective date on your notice before applying or changing coverage. Examples are illustrative; agencies determine individual eligibility."
     },
     {
       "type": "list",
@@ -299,23 +186,27 @@
         "[Social Security Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
         "[CMS QMB billing protection](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program)",
         "[Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan)",
-        "[New Mexico SHIP](https://www.aging.nm.gov/consumer-and-elder-rights/medicare/)"
-      ],
-      "ordered": false
+        "[New Mexico SHIP](https://www.aging.nm.gov/consumer-and-elder-rights/medicare/)",
+        "[New Mexico QMB cost-of-living rule via Cornell Law](https://www.law.cornell.edu/regulations/new-mexico/N-M-Admin-Code-SS-8.240.500.14)",
+        "[New Mexico SLIMB resource rule via Cornell Law](https://www.law.cornell.edu/regulations/new-mexico/8-245-500-10-NMAC)",
+        "[New Mexico QI1 rule via Cornell Law](https://www.law.cornell.edu/regulations/new-mexico/N-M-Admin-Code-SS-8.250.400.9)",
+        "[New Mexico QMB income standard via Cornell Law](https://www.law.cornell.edu/regulations/new-mexico/N-M-Admin-Code-SS-8.240.500.13)",
+        "[New Mexico SLIMB income standard via Cornell Law](https://www.law.cornell.edu/regulations/new-mexico/8-245-500-13-NMAC)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Where do I start a New Mexico Medicare Savings Program application?",
-      "a": "Use the state benefits application route through YES New Mexico or an Income Support Division office, and request Medicare Savings Program screening."
+      "q": "Should I delay applying until April?",
+      "a": "You can apply during the winter. New Mexico accounts for the annual benefit adjustment in its QMB calculation."
     },
     {
-      "q": "Does New Mexico prescription assistance guarantee free drugs?",
-      "a": "No. The state describes help finding affordable medications for uninsured or underinsured people. Availability and eligibility depend on the particular resource."
+      "q": "Does the winter rule cover a raise from my employer?",
+      "a": "No. Report your current earnings and supply pay records."
     },
     {
-      "q": "Can one counseling call approve my benefits and change my Medicare plan?",
-      "a": "No. Counseling, state eligibility decisions and Medicare plan enrollment are separate steps. Confirm each outcome and effective date."
+      "q": "Can SHIP decide my eligibility?",
+      "a": "SHIP counselors can explain the paperwork. The state makes the Medicare savings determination."
     }
   ],
   "sources": [
@@ -350,6 +241,27 @@
     [
       "New Mexico SHIP",
       "https://www.aging.nm.gov/consumer-and-elder-rights/medicare/"
+    ],
+    [
+      "New Mexico QMB cost-of-living rule via Cornell Law",
+      "https://www.law.cornell.edu/regulations/new-mexico/N-M-Admin-Code-SS-8.240.500.14"
+    ],
+    [
+      "New Mexico SLIMB resource rule via Cornell Law",
+      "https://www.law.cornell.edu/regulations/new-mexico/8-245-500-10-NMAC"
+    ],
+    [
+      "New Mexico QI1 rule via Cornell Law",
+      "https://www.law.cornell.edu/regulations/new-mexico/N-M-Admin-Code-SS-8.250.400.9"
+    ],
+    [
+      "New Mexico QMB income standard via Cornell Law",
+      "https://www.law.cornell.edu/regulations/new-mexico/N-M-Admin-Code-SS-8.240.500.13"
+    ],
+    [
+      "New Mexico SLIMB income standard via Cornell Law",
+      "https://www.law.cornell.edu/regulations/new-mexico/8-245-500-13-NMAC"
     ]
-  ]
+  ],
+  "modified": "2026-12-22"
 }

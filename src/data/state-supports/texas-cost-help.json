@@ -4,286 +4,181 @@
   "name": "Texas",
   "title": "Help Paying Medicare Costs in Texas",
   "seoTitle": "Help Paying Medicare Costs in Texas",
-  "description": "Find Texas Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
-  "checked": "December 7, 2026",
+  "description": "Check Texas Medicare premium assistance limits, see how HHSC reviews spouses’ income and find Form H1200 for help with Medicare costs.",
+  "checked": "December 22, 2026",
   "date": "2026-12-07",
   "ship": "Texas HICAP",
   "phone": "1-800-252-9240",
   "shipUrl": "https://hhs.texas.gov/Services/Health/Medicare",
   "path": "/medicare-by-state/texas/help-paying-medicare-costs/",
   "keyTakeaways": [
-    "Texas HHS uses Form H1200 for Medicaid for older adults and people with disabilities or Medicare Savings Program assistance.",
-    "Match the help to the cost: Medicare premiums, medical bills or prescriptions.",
-    "The optional insurance-comparison form does not apply for government assistance."
+    "Texas can review each spouse separately when a couple does not qualify together.",
+    "The Texas income chart leaves out the $20 general disregard.",
+    "Special rules apply to Medicare coverage for transplant drugs only."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the Medicare cost you need help paying",
+      "text": "When only one spouse needs Medicare help in Texas",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Texas residents can ask HHS to review help with Medicare premiums and other eligible costs. The application and financial review are separate from choosing a Medicare Advantage, Part D or Medigap carrier. A useful first step is to gather Medicare information and identify whether the unpaid expense is a premium, medical bill or prescription."
+      "content": "Suppose you receive Medicare and your spouse still has insurance at work. Which column of the Texas income chart should you use? Texas Health and Human Services Commission (HHSC) looks at who is applying and which benefit each person may receive."
     },
     {
       "type": "table",
       "headers": [
-        "Cost causing difficulty",
-        "Where to start"
+        "Your situation",
+        "What to ask HHSC"
       ],
       "rows": [
         [
-          "Part B premium deducted from Social Security",
-          "State Medicare Savings Program screening"
+          "Both spouses seek the same program",
+          "Check the couple standard first"
         ],
         [
-          "Medicare-covered medical deductibles or copays",
-          "Ask about QMB and any separate full-Medicaid eligibility"
+          "You do not both qualify together",
+          "Request an individual calculation for each spouse"
         ],
         [
-          "Prescription premiums or pharmacy bills",
-          "Extra Help and applicable state drug assistance"
-        ],
-        [
-          "An unclear notice or coverage choice",
-          "Texas HICAP counseling"
+          "Only one spouse has Medicare",
+          "Ask how much of the other spouse’s income counts"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "For free counseling, contact [Texas HICAP](https://hhs.texas.gov/Services/Health/Medicare) at **1-800-252-9240**. For an overview of coverage choices, see the [Texas Medicare hub](/medicare-by-state/texas/). The optional form below compares insurance coverage; it does not submit an MSP, Medicaid or drug-assistance application."
+      "content": "Bring both partners’ benefit letters and pay records. Using just your own deposit could leave out income Texas considers, while adding every dollar together could overstate it."
+    },
+    {
+      "type": "paragraph",
+      "content": "For free counseling, call [Texas HICAP](https://hhs.texas.gov/Services/Health/Medicare) at **1-800-252-9240**. The plan comparison form below does not submit an application for financial assistance."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What Medicare Savings Programs can pay",
+      "text": "What does the Texas identification card tell you?",
       "id": "medicare-savings-programs"
+    },
+    {
+      "type": "paragraph",
+      "content": "Texas issues a special card to Qualified Medicare Beneficiaries (QMB). Show it with your Medicare or plan card at appointments. QMB pays the Part B premium and any Part A premium you owe. Providers cannot bill you for covered Medicare Part A and B deductibles, coinsurance or copays."
+    },
+    {
+      "type": "paragraph",
+      "content": "The other two common [Medicare Savings Programs](/faqs/medicare-savings-programs/) pay Part B premiums only. Texas calls them Specified Low-Income Medicare Beneficiary (SLMB) and Qualifying Individual (QI-1). QI-1 has limited funding, requires annual application and excludes people receiving another Medicaid-funded benefit."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Read the Texas chart before adjusting income",
+      "id": "eligibility"
     },
     {
       "type": "table",
       "headers": [
-        "Program or benefit",
-        "What it generally helps pay",
-        "What to confirm"
+        "Monthly standards from March 2026",
+        "Individual",
+        "Couple"
       ],
       "rows": [
         [
           "QMB",
-          "Part A premium if owed, Part B premium and Medicare-covered medical cost sharing",
-          "Eligibility, effective date and QMB billing protection"
+          "Up to $1,330",
+          "Up to $1,804"
         ],
         [
-          "SLMB and QI-type assistance",
-          "Part B premium",
-          "The state category name, eligibility and renewal rules"
+          "SLMB",
+          "Above $1,330 and below $1,596",
+          "Above $1,804 and below $2,164"
         ],
         [
-          "QDWI",
-          "Part A premium for certain disabled people returning to work",
-          "Whether this narrower working-disability pathway applies"
-        ],
-        [
-          "Full Medicaid",
-          "Potential additional benefits under separate rules",
-          "Whether you need a broader application or review"
+          "QI-1",
+          "At least $1,596 but below $1,796",
+          "At least $2,164 but below $2,435"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "QMB, SLMB and QI also qualify recipients for Part D Extra Help. QDWI is a different, narrower program; do not assume it provides the same package. [Medicare.gov explains the national framework](https://www.medicare.gov/basics/costs/help/medicare-savings-programs). Our [national Medicare Savings Programs guide](/faqs/medicare-savings-programs/) covers the program differences; use the state-specific instructions below for your application."
+      "content": "[Texas Appendix IX](https://fhb.hhs.texas.gov/handbooks/medicaid-elderly-people-disabilities-handbook/appendix-ix-medicare-savings-program-information) leaves the $20 general income disregard out of these figures. That explains why a national screening chart may look higher. Ask HHSC to apply exclusions before ruling yourself out. The resource ceilings for these groups are $9,950 individually and $14,910 together. Confirm new standards for 2027."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Texas eligibility and state-specific rules",
-      "id": "eligibility"
-    },
-    {
-      "type": "paragraph",
-      "content": "Texas HHS’s [MSP eligibility appendix](https://fhb.hhs.texas.gov/handbooks/medicaid-elderly-people-disabilities-handbook/appendix-ix-medicare-savings-program-information) lists income and countable-resource rules separately. It also explains exclusions, including a principal Texas home and a car. Do not add every possession together and compare that total with a resource limit."
-    },
-    {
-      "type": "paragraph",
-      "content": "The appendix’s figures are effective March 1, 2026; they are not 2027 limits. It notes a general income disregard and different spouse calculations depending on who is applying. Ask HHS to calculate your case rather than deciding eligibility from the Social Security deposit alone."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "What to bring to a Texas review",
-        "Why it helps"
-      ],
-      "rows": [
-        [
-          "Income amounts before deductions and information about a spouse",
-          "The agency needs the relevant household and income calculation."
-        ],
-        [
-          "Account balances and information about property",
-          "Countable resources and exclusions are separate questions."
-        ],
-        [
-          "Medicare card and current premium notices",
-          "Premium assistance must be matched to the coverage and expense."
-        ]
-      ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "How to apply in Texas",
+      "text": "Where to find Form H1200",
       "id": "apply"
     },
     {
-      "type": "paragraph",
-      "content": "Open the [official H1200 page](https://fhb.hhs.texas.gov/forms/1000-1999/form-h1200-application-assistance-your-texas-benefits), which directs you to Your Texas Benefits for the current application. H1200 is identified for Medicaid for older adults and people with disabilities or Medicare Savings Programs. English and Spanish forms are available through that route."
-    },
-    {
-      "type": "paragraph",
-      "content": "For help understanding Medicare choices and assistance, contact [Texas HICAP](https://hhs.texas.gov/Services/Health/Medicare) at **1-800-252-9240**. Use HHS instructions for submitting the application and documents. Do not send account records to an insurance-comparison form."
-    },
-    {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Identify the expense and ask to be screened for all relevant assistance categories.",
-        "Use the official application route and gather the records it requests.",
-        "Keep a copy and submission confirmation; note where follow-up documents must go.",
-        "Read the decision for the category, effective date and any next steps."
-      ],
-      "ordered": true
+        "Open the [HHSC application instructions](https://fhb.hhs.texas.gov/forms/1000-1999/form-h1200-application-assistance-your-texas-benefits) and follow the H1200 link to Your Texas Benefits.",
+        "Choose the English or Spanish application for Medicaid for the Elderly and People with Disabilities or Medicare Savings Program.",
+        "Complete the Medicare and household questions. Sign and return the application using the form’s directions. Keep proof of submission."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "List property as requested. Texas generally excludes the homestead where you live and a car. If you set aside burial funds, bring the account records and any life insurance paperwork so HHSC can review them together."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "A Texas MSP award is not automatically full Medicaid",
+      "text": "If your card says Part B-ID only",
       "id": "state-programs"
     },
     {
       "type": "paragraph",
-      "content": "The Texas appendix distinguishes QMB, SLMB and QI-1 assistance from regular Medicaid benefits. In particular, a QI-1 award should not be read as approval for every Medicaid service. If you also need long-term services or other Medicaid benefits, request the relevant separate eligibility review."
-    },
-    {
-      "type": "paragraph",
-      "content": "Before considering a plan marketed for people with both Medicare and Medicaid, confirm the exact eligibility category with HHS and then the plan’s eligibility requirements. A carrier name or advertisement alone does not establish that you qualify."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: an El Paso resident receives premium assistance and wants a plan advertised for people with Medicaid. They should bring the award notice to a counselor and check the specific plan’s requirements. The phrase “premium assistance” does not identify every benefit or guarantee enrollment eligibility."
+      "content": "Some kidney transplant recipients lose full Medicare coverage but qualify for a limited benefit for immunosuppressive drugs. Texas allows a savings review for Part B-ID without the usual Part A entitlement requirement. Under QMB Part B-ID, help applies only to that drug benefit. It will not cover an unrelated emergency visit. See [Medicare before 65 in Texas](/medicare-by-state/texas/medicare-under-65/) for other eligibility paths."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Extra Help, pharmacy costs and QMB billing",
+      "text": "Separate transplant drug coverage from Part D",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "If you are not automatically eligible for Extra Help, use [Social Security’s Extra Help application](https://www.ssa.gov/medicare/part-d-extra-help) to request screening. Extra Help assists with Part D costs; it does not replace the state application for Medicare premium assistance. State MSP and direct federal Extra Help applications have different eligibility processes."
-    },
-    {
-      "type": "paragraph",
-      "content": "If you have QMB and receive a bill for Medicare-covered medical cost sharing, show the provider your Medicare and Medicaid/QMB information and request a billing review for the service date. Keep copies of the bill and notices. [CMS describes the federal QMB billing protection](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program). Noncovered services are a separate issue; ask what the bill is for before assuming every charge is prohibited."
-    },
-    {
-      "type": "paragraph",
-      "content": "The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) spreads covered drug payments across the calendar year. It does not reduce the total drug cost. When affordability is the problem, check assistance and coverage before treating payment spreading as a discount."
+      "content": "Ask your pharmacist which Medicare benefit processed a prescription before comparing prices. With regular Medicare drug coverage, QMB, SLMB and QI-1 bring automatic Extra Help. If you lack automatic eligibility, [apply through Social Security](https://www.ssa.gov/medicare/part-d-extra-help). The Medicare Prescription Payment Plan spreads Part D charges over time without a discount."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare plans and carriers after checking assistance",
+      "text": "Compare your household’s remaining costs",
       "id": "compare-plans"
     },
     {
       "type": "paragraph",
-      "content": "An MSP award is not a Medicare Advantage policy or Medigap policy. A carrier’s advertised Part B premium reduction is not an MSP approval. Before changing insurance, confirm what assistance you receive and how it affects the comparison."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Coverage",
-        "Compare across carriers using the same inputs"
-      ],
-      "rows": [
-        [
-          "Medicare Advantage",
-          "Exact county and plan ID, doctors, hospitals, prescriptions, medical cost sharing and compatibility with Medicaid if applicable"
-        ],
-        [
-          "Part D",
-          "The same drug names, doses, quantities and pharmacies; estimated annual cost after confirmed assistance"
-        ],
-        [
-          "Medigap",
-          "State-specific benefit design, actual premium, enrollment rights and whether the coverage is appropriate given other benefits"
-        ]
-      ]
-    },
-    {
-      "type": "paragraph",
-      "content": "For policy information, see the [Texas Medicare Supplement guide](/medicare-supplement-plans/texas/). Compare the entire year’s expected expense, not just a premium. Ask the plan and the assistance program to explain coordination before changing or canceling coverage. This guide does not rank carriers or recommend a plan for every resident."
-    },
-    {
-      "type": "paragraph",
-      "content": "For a drug-by-drug comparison, use the [Texas Part D guide](/medicare-part-d/texas/). Confirm your Extra Help status before comparing the same medications and pharmacies across plans."
+      "content": "For two spouses on Medicare, enter each person’s medicines separately when comparing [Texas Part D plans](/medicare-part-d/texas/). Different formularies may make different plans economical even at the same pharmacy. Keep each [Texas Medigap premium](/medicare-supplement-plans/texas/) on its own line when estimating expenses after an award."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What differs nationally, by state and locally",
+      "text": "Who can review a Texas decision?",
       "id": "differences"
     },
     {
-      "type": "table",
-      "headers": [
-        "Level",
-        "What to check"
-      ],
-      "rows": [
-        [
-          "National",
-          "Medicare benefit framework, QMB billing protections and federal Extra Help"
-        ],
-        [
-          "Texas",
-          "MSP income/resource rules, application procedures and the state programs described above"
-        ],
-        [
-          "County or local agency",
-          "Where to submit documents, obtain counseling and resolve a case question; statewide eligibility is not a separate county benefit"
-        ],
-        [
-          "Plan service area and pharmacy",
-          "Advantage availability, provider access and your actual drug costs may vary even when assistance rules are statewide"
-        ]
-      ]
+      "type": "paragraph",
+      "content": "HHSC handles the income calculation. A [Texas HICAP counselor](https://hhs.texas.gov/Services/Health/Medicare) can explain how the award fits your insurance and help compare local options. Visit the [Texas Medicare hub](/medicare-by-state/texas/) for coverage guides."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "After applying: notices, renewals and unresolved bills",
+      "text": "Check each name on the notice",
       "id": "follow-up"
     },
     {
       "type": "paragraph",
-      "content": "Keep the HHS notice and compare its category and effective date with your premium records. If a deduction continues or a plan asks for proof, ask HHS to confirm the case details before submitting another application or canceling coverage."
-    },
-    {
-      "type": "paragraph",
-      "content": "Keep a folder with the application, income evidence, notices, case number and notes from calls. Ask the agency to explain a decision you do not understand and follow the notice’s review or appeal deadlines. Applying for help does not itself cancel an insurance plan or stop a bill. If a pharmacy or medical bill remains unresolved, bring that specific bill to your counselor."
+      "content": "Compare the category and effective date for each spouse. If the decision appears to use the wrong household calculation, ask for a breakdown and follow the appeal deadline on the notice."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review date",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 7, 2026. Figures labeled 2026 are not 2027 eligibility limits. Check the official program instructions and the effective date on your notice before applying or changing coverage. Examples are illustrative; agencies determine individual eligibility."
     },
     {
       "type": "list",
@@ -294,24 +189,22 @@
         "[Medicare Savings Programs](https://www.medicare.gov/basics/costs/help/medicare-savings-programs)",
         "[Social Security Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
         "[CMS QMB billing protection](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program)",
-        "[Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan)",
-        "[Texas HICAP](https://hhs.texas.gov/Services/Health/Medicare)"
-      ],
-      "ordered": false
+        "[Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Which Texas form should I use for Medicare Savings Programs?",
-      "a": "The official HHS H1200 page points to the application for Medicaid for older adults and people with disabilities or Medicare Savings Programs. Use its current instructions."
+      "q": "Can I have QMB without full Texas Medicaid?",
+      "a": "Yes. A QMB card by itself does not establish eligibility for every Medicaid service."
     },
     {
-      "q": "Does owning a home automatically disqualify me in Texas?",
-      "a": "No. Texas guidance identifies exclusions, including a principal Texas home. HHS must review your income, countable resources and other requirements."
+      "q": "Does Texas count my spouse’s entire paycheck?",
+      "a": "The amount can depend on the eligibility calculation. Supply gross pay and let HHSC determine the portion it uses."
     },
     {
-      "q": "Does Texas premium assistance mean I have full Medicaid?",
-      "a": "Not necessarily. Read the specific award category and ask HHS what it covers before assuming eligibility for other services."
+      "q": "What if a clinic collected a copay while I had QMB?",
+      "a": "Show proof of QMB for that service date and ask the clinic to return any improperly collected Medicare cost sharing."
     }
   ],
   "sources": [
@@ -342,10 +235,7 @@
     [
       "Medicare Prescription Payment Plan",
       "https://www.medicare.gov/prescription-payment-plan"
-    ],
-    [
-      "Texas HICAP",
-      "https://hhs.texas.gov/Services/Health/Medicare"
     ]
-  ]
+  ],
+  "modified": "2026-12-22"
 }
