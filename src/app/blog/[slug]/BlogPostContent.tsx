@@ -47,6 +47,7 @@ import { simpleFAQArticles } from "@/lib/simple-faq-data";
 import { coverageArticles } from "@/lib/coverage-data";
 import { trackPhoneClick } from "@/lib/analytics";
 import { getAuthorPhoto } from "@/lib/authors";
+import { parentGuide } from "@/lib/parent-guide-layout";
 /* ─── Markdown Inline Parser ─── */
 // Parses ***bold italic***, **bold**, *italic*, and [text](url) in a string and returns React nodes
 
@@ -424,6 +425,7 @@ function renderSection(section: BlogSectionContent, idx: number) {
 
 /* ─── Main Component ─── */
 export default function BlogPostContent({ article }: { article: BlogArticleData }) {
+  const guide = article.slug === parentGuide.slug ? parentGuide : null;
   const [helpfulVote, setHelpfulVote] = useState<"yes" | "no" | null>(null);
   const [activeSection, setActiveSection] = useState("");
 
@@ -498,6 +500,16 @@ export default function BlogPostContent({ article }: { article: BlogArticleData 
                 {article.readTime}
               </span>
               <span>{article.dateUpdated ? `Updated: ${article.dateUpdated}` : article.date}</span>
+              {guide && !guide.reviewedOn && (
+                <span>
+                  Last reviewed for publication{" "}
+                  <time dateTime={guide.publicationReview}>
+                    {new Date(guide.publicationReview).toLocaleDateString("en-US", {
+                      month: "long", day: "numeric", year: "numeric", timeZone: "UTC",
+                    })}
+                  </time>
+                </span>
+              )}
             </div>
           </div>
         </div>
@@ -536,7 +548,8 @@ export default function BlogPostContent({ article }: { article: BlogArticleData 
                     <p className="text-[#6B7280] text-xs uppercase tracking-wide font-semibold">Written By</p>
                     <span className="font-semibold text-[#1B2A4A]">{article.author}</span>
                     {article.author === "David Haass" && (
-                      <p className="text-[#6B7280] text-xs">CTO & Co-Founder</p>
+                      guide ? <Link href={guide.authorProfile} className="block text-xs text-[#0D6EFD] underline">{guide.authorRole}</Link>
+                        : <p className="text-[#6B7280] text-xs">CTO & Co-Founder</p>
                     )}
                     {article.author === "Jagger Esch" && (
                       <p className="text-[#6B7280] text-xs">Founder & President</p>
@@ -565,8 +578,18 @@ export default function BlogPostContent({ article }: { article: BlogArticleData 
                     </div>
                   )}
                   <div className="text-sm">
-                    <p className="text-[#6B7280] text-xs uppercase tracking-wide font-semibold">Reviewed By</p>
+                    <p className="text-[#6B7280] text-xs uppercase tracking-wide font-semibold">
+                      {guide && !guide.reviewedOn ? "Assigned reviewer" : "Reviewed By"}
+                    </p>
                     <span className="font-semibold text-[#1B2A4A]">{article.reviewer}</span>
+                    {guide && article.reviewer === "Ashlee Zareczny" && (
+                      <Link href={guide.reviewerProfile} className="block text-xs text-[#0D6EFD] underline">
+                        {guide.reviewerRole}
+                      </Link>
+                    )}
+                    {guide?.reviewedOn && (
+                      <p className="text-xs text-[#6B7280]">Last reviewed <time dateTime={guide.reviewedOn}>{guide.reviewedOn}</time></p>
+                    )}
                   </div>
                 </div>
               )}
@@ -586,7 +609,9 @@ export default function BlogPostContent({ article }: { article: BlogArticleData 
         <div className="container max-w-6xl mx-auto px-4">
           <div className="flex gap-8 items-start">
             {/* Main content */}
-            <article className="flex-1 min-w-0">
+            <article className={guide
+              ? "flex-1 min-w-0 max-sm:[&_td]:px-2 max-sm:[&_th]:px-2 [&_h2]:scroll-mt-36"
+              : "flex-1 min-w-0"}>
               {/* Hero image (hidden when YouTube video is present) */}
               {article.image && !article.youtubeVideoId && (
                 <div className="mb-8 rounded-xl overflow-hidden shadow-sm">
@@ -645,7 +670,7 @@ export default function BlogPostContent({ article }: { article: BlogArticleData 
               )}
 
               {/* Article sections with key takeaways after intro */}
-              <div className="bg-white rounded-xl shadow-sm p-6 md:p-8 mb-8">
+              <div className={guide ? "bg-white rounded-xl shadow-sm p-4 sm:p-6 md:p-8 mb-8" : "bg-white rounded-xl shadow-sm p-6 md:p-8 mb-8"}>
                 {(() => {
                   const elements: React.ReactNode[] = [];
                   let i = 0;
@@ -662,8 +687,9 @@ export default function BlogPostContent({ article }: { article: BlogArticleData 
                       }
                     }
                   }
-                  const requestedTakeawaysIndex = article.keyTakeawaysBeforeSectionId
-                    ? article.sections.findIndex(section => section.id === article.keyTakeawaysBeforeSectionId)
+                  const takeawaysAnchor = article.keyTakeawaysBeforeSectionId ?? guide?.keyTakeawaysBeforeSectionId;
+                  const requestedTakeawaysIndex = takeawaysAnchor
+                    ? article.sections.findIndex(section => section.id === takeawaysAnchor)
                     : -1;
                   const keyTakeawaysIndex = requestedTakeawaysIndex >= 0 ? requestedTakeawaysIndex : secondH2Index;
                   // Track whether we've inserted key takeaways
@@ -699,6 +725,22 @@ export default function BlogPostContent({ article }: { article: BlogArticleData 
                         </div>
                       );
                       keyTakeawaysInserted = true;
+                      if (guide && article.tableOfContents?.length) {
+                        elements.push(
+                          <details key="mobile-contents" className="mb-6 rounded-xl border border-[#D3E4ED] bg-[#F5F9FC] px-4 lg:hidden">
+                            <summary className="cursor-pointer py-3 font-bold text-[#1B2A4A]">In this article</summary>
+                            <nav aria-label="Article sections" className="grid pb-3">
+                              {article.tableOfContents.map(item => (
+                                <a key={item.id} href={`#${item.id}`} className="py-3 text-sm font-semibold text-[#075D73] underline"
+                                  onClick={e => {
+                                    const panel = e.currentTarget.closest("details");
+                                    if (panel) panel.open = false;
+                                  }}>{item.title}</a>
+                              ))}
+                            </nav>
+                          </details>
+                        );
+                      }
                     }
                     // Detect h3 heading followed by numbered paragraphs → wrap in soft-gray box
                     if (

@@ -6,6 +6,7 @@ import SiteLayout from "@/components/SiteLayout";
 import { OepClosingCta } from "@/components/oep/OepPlanCtas";
 import OepComparisonArticle, { OEP_COMPARISON_SLUG, oepComparisonTitle, oepComparisonDescription } from "@/components/oep/OepComparisonArticle";
 import BlogPostContent from "./BlogPostContent";
+import { parentGuide } from "@/lib/parent-guide-layout";
 import { blogArticles } from "@/lib/blog-articles-data";
 
 const BASE_URL = "https://www.medicarefaq.com";
@@ -140,6 +141,8 @@ function buildBlogSchema(article: (typeof blogArticles)[0], slug: string) {
   const datePublished = toISO(article.date);
   const dateModified = toISO(article.dateUpdated || article.date);
   const imageUrl = article.seo?.ogImage || article.image || DEFAULT_IMAGE;
+  const isParentGuide = slug === parentGuide.slug;
+  const reviewedOn = isParentGuide ? parentGuide.reviewedOn ?? parentGuide.publicationReview : dateModified;
 
   const graph: object[] = [
     ORGANIZATION,
@@ -156,25 +159,25 @@ function buildBlogSchema(article: (typeof blogArticles)[0], slug: string) {
       url: pageUrl,
       name: article.seo?.title || article.title,
       isPartOf: { "@id": `${BASE_URL}/#website` },
-      lastReviewed: dateModified,
+      ...(reviewedOn ? { lastReviewed: reviewedOn } : {}),
     },
     {
       "@type": "Article",
       "@id": `${pageUrl}#article`,
       mainEntityOfPage: { "@id": pageUrl },
-      headline: article.seo?.title || article.title,
+      headline: isParentGuide ? article.title : article.seo?.title || article.title,
       description: article.seo?.description || article.excerpt,
       url: pageUrl,
       datePublished,
       dateModified,
-      image: { "@type": "ImageObject", url: imageUrl },
+      image: { "@type": "ImageObject", url: isParentGuide ? new URL(imageUrl, BASE_URL).href : imageUrl },
       author: {
         "@type": "Person",
         name: article.author,
         url: AUTHOR_URLS[article.author] || `${BASE_URL}/about-us`,
         jobTitle: AUTHOR_TITLES[article.author] || "Medicare Expert",
       },
-      ...(article.reviewer
+      ...(article.reviewer && (!isParentGuide || parentGuide.reviewedOn)
         ? {
             reviewedBy: {
               "@type": "Person",

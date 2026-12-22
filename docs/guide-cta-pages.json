@@ -532,7 +532,8 @@
     "https://www.medicarefaq.com/blog/understanding-indiana-hospital-pricing-vs-medicare-rates/",
     "https://www.medicarefaq.com/blog/medigap-plan-d-jersey/",
     "https://www.medicarefaq.com/blog/medicare-premium-increases-over-five-years/",
-    "https://www.medicarefaq.com/blog/12-key-facts-about-your-medigap-trial-right-to-switch-back/"
+    "https://www.medicarefaq.com/blog/12-key-facts-about-your-medigap-trial-right-to-switch-back/",
+    "https://www.medicarefaq.com/blog/help-parents-choose-medicare-plan/"
   ],
   "automatic": {
     "/blog/medicare-acos-to-waive-part-b-copays-key-changes-in-2027/": {
@@ -2040,6 +2041,10 @@
       "description": "Exploring Medicare coverage options? Enter your ZIP code to compare plans in your area."
     },
     "/blog/12-key-facts-about-your-medigap-trial-right-to-switch-back/": {
+      "variant": "medicare",
+      "description": "Exploring Medicare coverage options? Enter your ZIP code to compare plans in your area."
+    },
+    "/blog/help-parents-choose-medicare-plan/": {
       "variant": "medicare",
       "description": "Exploring Medicare coverage options? Enter your ZIP code to compare plans in your area."
     }
