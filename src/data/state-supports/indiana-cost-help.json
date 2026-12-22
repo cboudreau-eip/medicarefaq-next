@@ -4,290 +4,185 @@
   "name": "Indiana",
   "title": "Help Paying Medicare Costs in Indiana",
   "seoTitle": "Help Paying Medicare Costs in Indiana",
-  "description": "Find Indiana Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
-  "checked": "December 8, 2026",
+  "description": "Compare Indiana’s Medicare Savings Program limits with HoosierRx, find the right state form and check whether help applies to premiums or pharmacy costs.",
+  "checked": "December 22, 2026",
   "date": "2026-12-08",
   "ship": "Indiana SHIP",
   "phone": "1-800-452-4800",
   "shipUrl": "https://www.in.gov/ship/",
   "path": "/medicare-by-state/indiana/help-paying-medicare-costs/",
   "keyTakeaways": [
-    "Indiana MSP screening and HoosierRx use different rules; HoosierRx helps with an eligible drug premium rather than prescription deductibles or copays.",
-    "Match the help to the cost: Medicare premiums, medical bills or prescriptions.",
-    "The optional insurance-comparison form does not apply for government assistance."
+    "Use Indiana’s own income guidelines when checking Medicare Savings Program eligibility.",
+    "HoosierRx can pay up to $70 a month toward a participating drug plan premium.",
+    "A pharmacy copay calls for a separate Extra Help review."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the Medicare cost you need help paying",
+      "text": "Which Indiana application could lower your monthly costs?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Indiana offers Medicare Savings Program screening through the Division of Family Resources and prescription-premium assistance through HoosierRx. A low advertised plan premium does not tell you whether either program fits. Start with your income, resources, existing assistance and the specific bill you need help paying."
+      "content": "Look at who collected the money. A Social Security deduction for Part B, a drug insurer’s invoice and a pharmacy receipt point to three different types of assistance in Indiana. Keep all three handy if you want a counselor to review the full picture."
     },
     {
       "type": "table",
       "headers": [
-        "Cost causing difficulty",
-        "Where to start"
+        "Where the money went",
+        "First program to check"
       ],
       "rows": [
         [
-          "Part B premium deducted from Social Security",
-          "State Medicare Savings Program screening"
+          "Part B premium withheld from Social Security",
+          "Indiana Medicare Savings Program"
         ],
         [
-          "Medicare-covered medical deductibles or copays",
-          "Ask about QMB and any separate full-Medicaid eligibility"
+          "Monthly premium for a participating drug plan",
+          "HoosierRx if you are 65 or older and meet its rules"
         ],
         [
-          "Prescription premiums or pharmacy bills",
-          "Extra Help and applicable state drug assistance"
-        ],
-        [
-          "An unclear notice or coverage choice",
-          "Indiana SHIP counseling"
+          "Prescription deductible or refill copay",
+          "Federal Extra Help"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "For free counseling, contact [Indiana SHIP](https://www.in.gov/ship/) at **1-800-452-4800**. For an overview of coverage choices, see the [Indiana Medicare hub](/medicare-by-state/indiana/). The optional form below compares insurance coverage; it does not submit an MSP, Medicaid or drug-assistance application."
+      "content": "For example, a $35 charge at the pharmacy could be a copay. HoosierRx cannot reimburse that charge even though its monthly premium benefit can reach $70."
+    },
+    {
+      "type": "paragraph",
+      "content": "For free counseling, call [Indiana SHIP](https://www.in.gov/ship/) at **1-800-452-4800**. The plan comparison form below does not submit an application for financial assistance."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Medicare Savings Programs: the national framework",
+      "text": "What the state can pay toward medical care",
       "id": "medicare-savings-programs"
     },
     {
-      "type": "table",
-      "headers": [
-        "Program or benefit",
-        "What it generally helps pay",
-        "What to confirm"
-      ],
-      "rows": [
-        [
-          "QMB",
-          "Part A premium if owed, Part B premium and Medicare-covered medical cost sharing",
-          "Eligibility, effective date and QMB billing protection"
-        ],
-        [
-          "SLMB and QI-type assistance",
-          "Part B premium",
-          "The state category name, eligibility and renewal rules"
-        ],
-        [
-          "QDWI",
-          "Part A premium for certain disabled people returning to work",
-          "Whether this narrower working-disability pathway applies"
-        ],
-        [
-          "Full Medicaid",
-          "Potential additional benefits under separate rules",
-          "Whether you need a broader application or review"
-        ]
-      ]
+      "type": "paragraph",
+      "content": "Indiana’s Qualified Medicare Beneficiary (QMB) benefit covers Part B premiums and Part A premiums if due. A provider cannot bill a QMB member for deductibles, coinsurance or copays on Medicare-covered Part A and B services."
     },
     {
       "type": "paragraph",
-      "content": "QMB, SLMB and QI also qualify recipients for Part D Extra Help. QDWI is a different, narrower program; do not assume it provides the same package. [Medicare.gov explains the national framework](https://www.medicare.gov/basics/costs/help/medicare-savings-programs). Our [national Medicare Savings Programs guide](/faqs/medicare-savings-programs/) covers the program differences; use the state-specific instructions below for your application."
+      "content": "Two other [Medicare Savings Programs](/faqs/medicare-savings-programs/) address Part B premiums alone. They are Specified Low-Income Medicare Beneficiary (SLMB) and Qualifying Individual (QI). QI has an annual application and limited funding."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Indiana eligibility and state-specific rules",
+      "text": "Indiana’s higher income guidelines can change the answer",
       "id": "eligibility"
     },
     {
       "type": "paragraph",
-      "content": "[Indiana SHIP’s 2026 MSP guidance](https://www.in.gov/ship/help-paying-for-your-medicare-costs/) lists state income guidelines and an asset review for QMB, SLMB and QI. It also explains that part of earnings from active employment is excluded and some property does not count. Ask for the actual eligibility calculation instead of comparing gross wages directly with a table."
-    },
-    {
-      "type": "paragraph",
-      "content": "[HoosierRx](https://www.in.gov/medicaid/members/member-programs/hoosierrx/) is a separate program for qualifying Indiana residents age 65 or older with eligible income and participating Medicare drug coverage. Its state flyer says people on Medicaid are not eligible. Have the program review any Extra Help or Medicaid notice before assuming benefits can be combined."
+      "content": "A single retiree receiving $1,900 a month might stop looking after reading a national screening chart. That income is below the QMB guideline published by [Indiana SHIP for 2026](https://www.in.gov/ship/help-paying-for-your-medicare-costs/). Indiana still needs to evaluate assets and other eligibility conditions."
     },
     {
       "type": "table",
       "headers": [
-        "Indiana need",
-        "Where to start"
+        "Monthly Indiana guidelines",
+        "Single person",
+        "Couple"
       ],
       "rows": [
         [
-          "Part B deduction or medical cost sharing",
-          "Request MSP screening through the Division of Family Resources."
+          "QMB",
+          "$2,015",
+          "$2,725"
         ],
         [
-          "Help with an eligible drug-plan premium",
-          "Ask HoosierRx about eligibility and exact plan participation."
+          "SLMB",
+          "$2,281",
+          "$3,086"
         ],
         [
-          "Help completing forms or understanding notices",
-          "Contact Indiana SHIP or a listed enrollment center."
+          "QI",
+          "$2,481",
+          "$3,356"
         ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "Across these groups, Indiana lists asset limits of $9,950 for a single person and $14,910 for a couple. Your home and car are among the exclusions. Bring pay stubs if you work because Indiana can exclude part of your earnings. Check for revised figures in 2027."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Get the Medicare savings form in English or Spanish",
+      "id": "apply"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Find the [Division of Family Resources forms](https://www.in.gov/fssa/dfr/forms-documents-and-tools/forms/). Choose State Form 49228 in English or 49921 in Spanish for Medicare savings.",
+        "Gather your benefit letter, account statements and any life insurance cash values. Include Medicare information for everyone applying.",
+        "Follow the submission directions on the current form. For help completing it, use [Indiana SHIP’s local assistance directory](https://www.in.gov/ship/applying-for-lis-and-msp/)."
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "How to apply in Indiana",
-      "id": "apply"
-    },
-    {
-      "type": "paragraph",
-      "content": "The [Division of Family Resources forms page](https://www.in.gov/fssa/dfr/forms-documents-and-tools/forms/) lists the Medicare Savings Program application, State Form 49228, and its Spanish version. Follow the current form’s directions for signatures, documents and submission. Keep proof that the agency received it."
-    },
-    {
-      "type": "paragraph",
-      "content": "[Indiana SHIP’s application-help page](https://www.in.gov/ship/applying-for-lis-and-msp/) links to MSP, Extra Help and HoosierRx applications and lists enrollment centers. Call **1-800-452-4800** for help finding one. For HoosierRx, use the online application linked from its official program page or call **1-866-267-4679**."
-    },
-    {
-      "type": "list",
-      "items": [
-        "Identify the expense and ask to be screened for all relevant assistance categories.",
-        "Use the official application route and gather the records it requests.",
-        "Keep a copy and submission confirmation; note where follow-up documents must go.",
-        "Read the decision for the category, effective date and any next steps."
-      ],
-      "ordered": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "HoosierRx: verify the exact plan before counting the subsidy",
+      "text": "Who should check HoosierRx?",
       "id": "state-programs"
     },
     {
       "type": "paragraph",
-      "content": "The [2026 HoosierRx flyer](https://secure.in.gov/medicaid/members/files/HRx_Flyer.pdf) describes assistance of up to **$70 per month** toward a participating Part D premium or the prescription portion of a participating Medicare Advantage premium. It does not pay drug deductibles or copays. Confirm the benefit year and award before subtracting it from a plan quote."
+      "content": "Indiana’s [2026 HoosierRx flyer](https://secure.in.gov/medicaid/members/files/HRx_Flyer.pdf) lists annual income ceilings of $23,940 for a single or widowed person and $32,460 for a married couple living together. Applicants must live in Indiana and be at least 65. The flyer excludes Medicaid recipients. If you have only premium assistance, ask how your specific status affects eligibility."
     },
     {
       "type": "paragraph",
-      "content": "The program’s web page and flyer do not show identical carrier lists. Rather than treating a brand name as proof that every policy participates, give HoosierRx the plan year, full plan name and contract/plan ID. Then compare remaining premiums, covered drugs and pharmacy costs across the confirmed options."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: an Indianapolis resident compares two drug plans after hearing about HoosierRx. First confirm which exact plans participate and whether the resident qualifies. A plan with a premium covered by assistance can still create higher prescription costs if its formulary or pharmacy pricing is a poor match."
+      "content": "Call **1-866-267-4679** with the plan name and ID to verify participation before using the [HoosierRx application](https://www.in.gov/medicaid/members/member-programs/hoosierrx/). Indiana’s online materials list different carriers. Confirm your exact plan for the coverage year."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Extra Help, pharmacy costs and QMB billing",
+      "text": "Extra Help can reduce what you pay at pickup",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "If you are not automatically eligible for Extra Help, use [Social Security’s Extra Help application](https://www.ssa.gov/medicare/part-d-extra-help) to request screening. Extra Help assists with Part D costs; it does not replace the state application for Medicare premium assistance. State MSP and direct federal Extra Help applications have different eligibility processes."
-    },
-    {
-      "type": "paragraph",
-      "content": "If you have QMB and receive a bill for Medicare-covered medical cost sharing, show the provider your Medicare and Medicaid/QMB information and request a billing review for the service date. Keep copies of the bill and notices. [CMS describes the federal QMB billing protection](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program). Noncovered services are a separate issue; ask what the bill is for before assuming every charge is prohibited."
-    },
-    {
-      "type": "paragraph",
-      "content": "The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) spreads covered drug payments across the calendar year. It does not reduce the total drug cost. When affordability is the problem, check assistance and coverage before treating payment spreading as a discount."
+      "content": "Indiana residents with QMB, SLMB or QI receive automatic Extra Help. Others can [apply with Social Security](https://www.ssa.gov/medicare/part-d-extra-help), including people with [Medicare before 65 in Indiana](/medicare-by-state/indiana/medicare-under-65/). A Medicare Prescription Payment Plan can spread expenses over time, but it offers no subsidy."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare plans and carriers after checking assistance",
+      "text": "Compare two plans using the premium you would actually pay",
       "id": "compare-plans"
     },
     {
       "type": "paragraph",
-      "content": "An MSP award is not a Medicare Advantage policy or Medigap policy. A carrier’s advertised Part B premium reduction is not an MSP approval. Before changing insurance, confirm what assistance you receive and how it affects the comparison."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Coverage",
-        "Compare across carriers using the same inputs"
-      ],
-      "rows": [
-        [
-          "Medicare Advantage",
-          "Exact county and plan ID, doctors, hospitals, prescriptions, medical cost sharing and compatibility with Medicaid if applicable"
-        ],
-        [
-          "Part D",
-          "The same drug names, doses, quantities and pharmacies; estimated annual cost after confirmed assistance"
-        ],
-        [
-          "Medigap",
-          "State-specific benefit design, actual premium, enrollment rights and whether the coverage is appropriate given other benefits"
-        ]
-      ]
-    },
-    {
-      "type": "paragraph",
-      "content": "For policy information, see the [Indiana Medicare Supplement guide](/medicare-supplement-plans/indiana/). Compare the entire year’s expected expense, not just a premium. Ask the plan and the assistance program to explain coordination before changing or canceling coverage. This guide does not rank carriers or recommend a plan for every resident."
-    },
-    {
-      "type": "paragraph",
-      "content": "For a drug-by-drug comparison, use the [Indiana Part D guide](/medicare-part-d/indiana/). Confirm your Extra Help status before comparing the same medications and pharmacies across plans."
+      "content": "Ask each insurer how much premium would remain after confirmed assistance. Multiply that amount by 12 for a full year and add expected pharmacy costs for the same medicines. Review [Indiana Part D plans](/medicare-part-d/indiana/) for drug restrictions and preferred pharmacies. A zero premium can still leave a costly refill."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What differs nationally, by state and locally",
+      "text": "Where to take a question about a supplement",
       "id": "differences"
     },
     {
-      "type": "table",
-      "headers": [
-        "Level",
-        "What to check"
-      ],
-      "rows": [
-        [
-          "National",
-          "Medicare benefit framework, QMB billing protections and federal Extra Help"
-        ],
-        [
-          "Indiana",
-          "MSP income/resource rules, application procedures and the state programs described above"
-        ],
-        [
-          "County or local agency",
-          "Where to submit documents, obtain counseling and resolve a case question; statewide eligibility is not a separate county benefit"
-        ],
-        [
-          "Plan service area and pharmacy",
-          "Advantage availability, provider access and your actual drug costs may vary even when assistance rules are statewide"
-        ]
-      ]
+      "type": "paragraph",
+      "content": "HoosierRx pays toward drug coverage. Take [Indiana Medigap](/medicare-supplement-plans/indiana/) premium questions to SHIP and ask how a new QMB decision affects an existing policy before canceling it. The [Indiana Medicare hub](/medicare-by-state/indiana/) covers other insurance choices."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "After applying: notices, renewals and unresolved bills",
+      "text": "Check the first invoice after approval",
       "id": "follow-up"
     },
     {
       "type": "paragraph",
-      "content": "Respond to Division of Family Resources requests and read the decision for category, start date and review rights. Keep a HoosierRx decision with the drug-plan billing records. If a subsidy does not appear, ask both the program and insurer to check the plan identification and effective date before changing coverage."
-    },
-    {
-      "type": "paragraph",
-      "content": "Keep a folder with the application, income evidence, notices, case number and notes from calls. Ask the agency to explain a decision you do not understand and follow the notice’s review or appeal deadlines. Applying for help does not itself cancel an insurance plan or stop a bill. If a pharmacy or medical bill remains unresolved, bring that specific bill to your counselor."
-    },
-    {
-      "type": "paragraph",
-      "content": "Starting Medicare before 65? Read [Medicare Under 65 in Indiana: Eligibility and Coverage](/medicare-by-state/indiana/medicare-under-65/) for state supplement access, enrollment timing and coverage comparisons."
+      "content": "Match the effective month on the award to the invoice. Ask the drug plan to explain missing credits. If the discrepancy involves Part B withholding instead, have the Division of Family Resources confirm your Medicare savings enrollment."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review date",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 8, 2026. Figures labeled 2026 are not 2027 eligibility limits. Check the official program instructions and the effective date on your notice before applying or changing coverage. Examples are illustrative; agencies determine individual eligibility."
     },
     {
       "type": "list",
@@ -302,22 +197,21 @@
         "[CMS QMB billing protection](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program)",
         "[Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan)",
         "[Indiana SHIP](https://www.in.gov/ship/)"
-      ],
-      "ordered": false
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Does Indiana HoosierRx pay prescription copays?",
-      "a": "The state’s 2026 flyer says it helps with an eligible drug premium, not prescription deductibles or copays."
+      "q": "Can I keep unused HoosierRx money?",
+      "a": "The program helps with an eligible premium up to the monthly cap. There is no leftover cash benefit for refills."
     },
     {
-      "q": "Does a carrier name prove that my plan works with HoosierRx?",
-      "a": "No. Confirm the exact plan and benefit year with HoosierRx before relying on assistance in a cost comparison."
+      "q": "Do I need a separate application for HoosierRx?",
+      "a": "Use the HoosierRx application for that benefit. Form 49228 requests Medicare savings assistance."
     },
     {
-      "q": "Where can I get help applying for Indiana MSP assistance?",
-      "a": "Indiana SHIP lists enrollment centers and can be reached at 1-800-452-4800. The Division of Family Resources processes MSP applications."
+      "q": "What if my plan changes its name in January?",
+      "a": "Call HoosierRx with the new plan identifier and year. Confirm participation before relying on the previous premium amount."
     }
   ],
   "sources": [
@@ -361,5 +255,6 @@
       "Indiana SHIP",
       "https://www.in.gov/ship/"
     ]
-  ]
+  ],
+  "modified": "2026-12-22"
 }

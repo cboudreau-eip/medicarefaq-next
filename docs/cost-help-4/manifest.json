@@ -1,0 +1,27 @@
+[
+  {
+    "key": "oklahoma-cost-help",
+    "slug": "oklahoma",
+    "path": "/medicare-by-state/oklahoma/help-paying-medicare-costs/"
+  },
+  {
+    "key": "tennessee-cost-help",
+    "slug": "tennessee",
+    "path": "/medicare-by-state/tennessee/help-paying-medicare-costs/"
+  },
+  {
+    "key": "washington-cost-help",
+    "slug": "washington",
+    "path": "/medicare-by-state/washington/help-paying-medicare-costs/"
+  },
+  {
+    "key": "north-carolina-cost-help",
+    "slug": "north-carolina",
+    "path": "/medicare-by-state/north-carolina/help-paying-medicare-costs/"
+  },
+  {
+    "key": "indiana-cost-help",
+    "slug": "indiana",
+    "path": "/medicare-by-state/indiana/help-paying-medicare-costs/"
+  }
+]

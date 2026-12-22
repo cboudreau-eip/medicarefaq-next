@@ -4,290 +4,177 @@
   "name": "Oklahoma",
   "title": "Help Paying Medicare Costs in Oklahoma",
   "seoTitle": "Help Paying Medicare Costs in Oklahoma",
-  "description": "Find Oklahoma Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
-  "checked": "December 8, 2026",
+  "description": "Find the right Oklahoma Medicare savings schedule, prepare for your Human Services interview and check whether a prepaid funeral trust counts.",
+  "checked": "December 22, 2026",
   "date": "2026-12-08",
   "ship": "Oklahoma Medicare Assistance Program (MAP/SHIP)",
   "phone": "1-800-763-2828",
   "shipUrl": "https://www.oid.ok.gov/consumers/information-for-seniors/",
   "path": "/medicare-by-state/oklahoma/help-paying-medicare-costs/",
   "keyTakeaways": [
-    "Oklahoma uses the QMBP name for its QMB-level category; confirm the actual benefits on your award notice.",
-    "Match the help to the cost: Medicare premiums, medical bills or prescriptions.",
-    "The optional insurance-comparison form does not apply for government assistance."
+    "Oklahoma uses three separate schedules for the main types of Medicare assistance.",
+    "The figures in Appendix C-1 already include a $20 income allowance.",
+    "You can complete the Human Services interview by phone."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the Medicare cost you need help paying",
+      "text": "What should you bring to an Oklahoma benefits interview?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Oklahoma residents can request help with Medicare premiums through Human Services and get free comparison counseling through the Medicare Assistance Program. Start with the cost that is causing difficulty, then identify the assistance category before evaluating insurance changes."
+      "content": "A prepaid funeral contract can make your savings look too high on paper. Before deciding you cannot qualify, pull out the contract. [Oklahoma Human Services](https://oklahoma.gov/okdhs/services/health/help.html) lists prepaid funeral trusts of up to $10,000 among the items it can exclude when reviewing Medicare costs."
     },
     {
       "type": "table",
       "headers": [
-        "Cost causing difficulty",
-        "Where to start"
+        "Bring this record",
+        "Question to ask the worker"
       ],
       "rows": [
         [
-          "Part B premium deducted from Social Security",
-          "State Medicare Savings Program screening"
+          "Trust agreement and current value",
+          "Does this arrangement meet the prepaid funeral trust rules?"
         ],
         [
-          "Medicare-covered medical deductibles or copays",
-          "Ask about QMB and any separate full-Medicaid eligibility"
+          "Social Security award letter",
+          "Which deductions apply to my monthly benefit?"
         ],
         [
-          "Prescription premiums or pharmacy bills",
-          "Extra Help and applicable state drug assistance"
-        ],
-        [
-          "An unclear notice or coverage choice",
-          "Oklahoma Medicare Assistance Program (MAP/SHIP) counseling"
+          "Medicare card and most recent premium notice",
+          "Which parts of Medicare can the state pay for me?"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "For free counseling, contact [Oklahoma Medicare Assistance Program (MAP/SHIP)](https://www.oid.ok.gov/consumers/information-for-seniors/) at **1-800-763-2828**. For an overview of coverage choices, see the [Oklahoma Medicare hub](/medicare-by-state/oklahoma/). The optional form below compares insurance coverage; it does not submit an MSP, Medicaid or drug-assistance application."
+      "content": "List everything the form requests, including items you expect the worker to leave out. Oklahoma also identifies your home, furnishings and car as exclusions."
+    },
+    {
+      "type": "paragraph",
+      "content": "For free counseling, call [Oklahoma Medicare Assistance Program (MAP/SHIP)](https://www.oid.ok.gov/consumers/information-for-seniors/) at **1-800-763-2828**. The plan comparison form below does not submit an application for financial assistance."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Medicare Savings Programs: the national framework",
+      "text": "Find your category in Appendix C-1",
       "id": "medicare-savings-programs"
     },
     {
-      "type": "table",
-      "headers": [
-        "Program or benefit",
-        "What it generally helps pay",
-        "What to confirm"
-      ],
-      "rows": [
-        [
-          "QMB",
-          "Part A premium if owed, Part B premium and Medicare-covered medical cost sharing",
-          "Eligibility, effective date and QMB billing protection"
-        ],
-        [
-          "SLMB and QI-type assistance",
-          "Part B premium",
-          "The state category name, eligibility and renewal rules"
-        ],
-        [
-          "QDWI",
-          "Part A premium for certain disabled people returning to work",
-          "Whether this narrower working-disability pathway applies"
-        ],
-        [
-          "Full Medicaid",
-          "Potential additional benefits under separate rules",
-          "Whether you need a broader application or review"
-        ]
-      ]
+      "type": "paragraph",
+      "content": "Oklahoma puts its [Medicare Savings Programs](/faqs/medicare-savings-programs/) in three neighboring schedules. Start with Schedule VI if you owe a hospital deductible. Its Qualified Medicare Beneficiary Plus (QMBP) category includes help with Part B and any Part A premium due. With QMB status, you have [federal billing protection](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program) for deductibles, copays and coinsurance on covered Part A and B care."
     },
     {
       "type": "paragraph",
-      "content": "QMB, SLMB and QI also qualify recipients for Part D Extra Help. QDWI is a different, narrower program; do not assume it provides the same package. [Medicare.gov explains the national framework](https://www.medicare.gov/basics/costs/help/medicare-savings-programs). Our [national Medicare Savings Programs guide](/faqs/medicare-savings-programs/) covers the program differences; use the state-specific instructions below for your application."
+      "content": "Schedule VII lists Specified Low-Income Medicare Beneficiaries (SLMB). Schedule VII.A covers Qualifying Individuals (QI-1). Both pay the Part B premium. Neither of these benefits alone covers your hospital deductible."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Oklahoma eligibility and state-specific rules",
+      "text": "How to read the Oklahoma income schedules",
       "id": "eligibility"
     },
     {
-      "type": "paragraph",
-      "content": "Oklahoma’s [Appendix C-1 eligibility schedules](https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/c-1.pdf), effective July 1, 2026, distinguish QMBP, SLMB and QI. These are assistance categories, not carrier products. Use the current schedule when you apply; 2026 figures should not be carried forward as 2027 limits."
-    },
-    {
-      "type": "paragraph",
-      "content": "The [Human Services application guidance](https://oklahoma.gov/okdhs/services/health/help.html) explains that the Part B amount withheld from Social Security must be added back when identifying gross benefits. It also explains earned-income and resource exclusions. Ask the worker to calculate countable amounts rather than comparing a net deposit with a published limit."
-    },
-    {
       "type": "table",
       "headers": [
-        "Oklahoma term",
-        "What to confirm"
+        "2026 monthly screening figures",
+        "Individual",
+        "Individual and spouse"
       ],
       "rows": [
         [
-          "QMBP (QMB Plus)",
-          "Medicare premium and cost-sharing help, and the scope of any additional SoonerCare benefits"
+          "VI — QMBP",
+          "$1,350",
+          "$1,824"
         ],
         [
-          "SLMB",
-          "Part B premium assistance and effective date"
+          "VII — SLMB",
+          "$1,616",
+          "$2,184"
         ],
         [
-          "QI",
-          "Part B premium assistance and applicable eligibility/renewal conditions"
-        ],
-        [
-          "QDWI",
-          "Separate Part A assistance for the qualifying working-disability situation"
+          "VII.A — QI-1",
+          "$1,816",
+          "$2,455"
         ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "The [C-1 schedules](https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/c-1.pdf) include a $20 monthly disregard. Avoid subtracting another $20 when comparing income with the table. All three use countable resource limits of $9,950 for one person and $14,910 for spouses together. Confirm the schedule in effect for your application month, particularly in 2027."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Arrange the interview with Human Services",
+      "id": "apply"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Call or visit your local Human Services Center. Request an application for Medicare premium assistance.",
+        "Choose a telephone or in-person interview. If a spouse receives a pension, bring the pension statement along with both spouses’ other records.",
+        "Before finishing, ask which proofs are still outstanding and where to send them. Note the deadline."
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "How to apply in Oklahoma",
-      "id": "apply"
-    },
-    {
-      "type": "paragraph",
-      "content": "Contact an Oklahoma Human Services Center to apply. The [state’s instructions](https://oklahoma.gov/okdhs/services/health/help.html) describe an application and an interview that can be completed by telephone or in person. Gather income, resource and Medicare records before the interview."
-    },
-    {
-      "type": "paragraph",
-      "content": "If you need help navigating the process, use the [MIPPA coordinator directory](https://oklahoma.gov/okdhs/medicareandmeds/mippa.html). It provides regional contacts, including separate contacts for Oklahoma County and the Tulsa/Osage/Creek area. The local contact helps with access; it does not create a different county eligibility standard."
-    },
-    {
-      "type": "list",
-      "items": [
-        "Identify the expense and ask to be screened for all relevant assistance categories.",
-        "Use the official application route and gather the records it requests.",
-        "Keep a copy and submission confirmation; note where follow-up documents must go.",
-        "Read the decision for the category, effective date and any next steps."
-      ],
-      "ordered": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Separate QMBP, SoonerCare and plan benefits",
+      "text": "Get application help in Tulsa or Oklahoma County",
       "id": "state-programs"
     },
     {
       "type": "paragraph",
-      "content": "Oklahoma’s QMBP label is easy to confuse with an insurance plan name. Ask the eligibility worker which benefits the award includes and how providers should verify them. Do not assume a SLMB or QI notice gives the same medical benefits as a QMBP award."
-    },
-    {
-      "type": "paragraph",
-      "content": "[Oklahoma MIPPA](https://oklahoma.gov/okdhs/medicareandmeds/mippa.html) offers help connecting residents with Medicare cost assistance. For an insurance decision, the [Medicare Assistance Program](https://www.oid.ok.gov/consumers/information-for-seniors/) provides objective counseling about Advantage, Supplement and prescription coverage."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative example: an Oklahoma resident compares a plan’s advertised Part B reduction with an MSP benefit. These are different arrangements. First establish the assistance category, then compare the exact plan’s providers, prescriptions and annual costs after the confirmed assistance."
+      "content": "Oklahoma’s [MIPPA coordinator directory](https://oklahoma.gov/okdhs/medicareandmeds/mippa.html) has a dedicated contact for Tulsa, Osage and Creek counties at **918-579-9477**. Oklahoma County residents can call **405-212-8678**. Elsewhere, use the regional listings. These coordinators can help you prepare applications for both premium and prescription assistance."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Extra Help, pharmacy costs and QMB billing",
+      "text": "When a refill cannot wait for the interview",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "If you are not automatically eligible for Extra Help, use [Social Security’s Extra Help application](https://www.ssa.gov/medicare/part-d-extra-help) to request screening. Extra Help assists with Part D costs; it does not replace the state application for Medicare premium assistance. State MSP and direct federal Extra Help applications have different eligibility processes."
-    },
-    {
-      "type": "paragraph",
-      "content": "If you have QMB and receive a bill for Medicare-covered medical cost sharing, show the provider your Medicare and Medicaid/QMB information and request a billing review for the service date. Keep copies of the bill and notices. [CMS describes the federal QMB billing protection](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program). Noncovered services are a separate issue; ask what the bill is for before assuming every charge is prohibited."
-    },
-    {
-      "type": "paragraph",
-      "content": "The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) spreads covered drug payments across the calendar year. It does not reduce the total drug cost. When affordability is the problem, check assistance and coverage before treating payment spreading as a discount."
+      "content": "QMB, SLMB and QI-1 each qualify you automatically for Extra Help with Part D. If you lack an automatic qualifying benefit, you can [request Extra Help from Social Security](https://www.ssa.gov/medicare/part-d-extra-help) while Oklahoma reviews your case. Ask the pharmacy to save an itemized receipt if you pay before the plan shows your subsidy."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare plans and carriers after checking assistance",
+      "text": "Compare the costs still coming out of pocket",
       "id": "compare-plans"
     },
     {
       "type": "paragraph",
-      "content": "An MSP award is not a Medicare Advantage policy or Medigap policy. A carrier’s advertised Part B premium reduction is not an MSP approval. Before changing insurance, confirm what assistance you receive and how it affects the comparison."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Coverage",
-        "Compare across carriers using the same inputs"
-      ],
-      "rows": [
-        [
-          "Medicare Advantage",
-          "Exact county and plan ID, doctors, hospitals, prescriptions, medical cost sharing and compatibility with Medicaid if applicable"
-        ],
-        [
-          "Part D",
-          "The same drug names, doses, quantities and pharmacies; estimated annual cost after confirmed assistance"
-        ],
-        [
-          "Medigap",
-          "State-specific benefit design, actual premium, enrollment rights and whether the coverage is appropriate given other benefits"
-        ]
-      ]
-    },
-    {
-      "type": "paragraph",
-      "content": "For policy information, see the [Oklahoma Medicare Supplement guide](/medicare-supplement-plans/oklahoma/). Compare the entire year’s expected expense, not just a premium. Ask the plan and the assistance program to explain coordination before changing or canceling coverage. This guide does not rank carriers or recommend a plan for every resident."
-    },
-    {
-      "type": "paragraph",
-      "content": "For a drug-by-drug comparison, use the [Oklahoma Part D guide](/medicare-part-d/oklahoma/). Confirm your Extra Help status before comparing the same medications and pharmacies across plans."
+      "content": "Price the same medicines at a nearby pharmacy and a preferred pharmacy under [Oklahoma Part D plans](/medicare-part-d/oklahoma/). Include travel and any remaining premium. A Medicare Prescription Payment Plan only changes when you pay. Review an existing [Oklahoma Medicare Supplement policy](/medicare-supplement-plans/oklahoma/) separately before you make changes based on a premium award."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What differs nationally, by state and locally",
+      "text": "If your Part A premium appeared after returning to work",
       "id": "differences"
     },
     {
-      "type": "table",
-      "headers": [
-        "Level",
-        "What to check"
-      ],
-      "rows": [
-        [
-          "National",
-          "Medicare benefit framework, QMB billing protections and federal Extra Help"
-        ],
-        [
-          "Oklahoma",
-          "MSP income/resource rules, application procedures and the state programs described above"
-        ],
-        [
-          "County or local agency",
-          "Where to submit documents, obtain counseling and resolve a case question; statewide eligibility is not a separate county benefit"
-        ],
-        [
-          "Plan service area and pharmacy",
-          "Advantage availability, provider access and your actual drug costs may vary even when assistance rules are statewide"
-        ]
-      ]
+      "type": "paragraph",
+      "content": "Oklahoma’s Schedule V covers a separate working disability category. Ask about Qualified Disabled and Working Individuals if earnings ended your premium-free Part A. The financial rules differ from Schedule VI. See [Oklahoma Medicare under 65](/medicare-by-state/oklahoma/medicare-under-65/) for related coverage decisions."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "After applying: notices, renewals and unresolved bills",
+      "text": "Read the decision when it arrives",
       "id": "follow-up"
     },
     {
       "type": "paragraph",
-      "content": "Check the category and start date on the Human Services notice. If a provider does not recognize QMBP information, request a benefits-verification and billing review using the notice and the service date."
-    },
-    {
-      "type": "paragraph",
-      "content": "Keep a folder with the application, income evidence, notices, case number and notes from calls. Ask the agency to explain a decision you do not understand and follow the notice’s review or appeal deadlines. Applying for help does not itself cancel an insurance plan or stop a bill. If a pharmacy or medical bill remains unresolved, bring that specific bill to your counselor."
+      "content": "Oklahoma advises watching the mail for a decision within 30 to 60 days. If the worker counted a trust you thought was excluded, request the calculation and follow the appeal instructions by the date shown. The [Oklahoma Medicare hub](/medicare-by-state/oklahoma/) can help you review coverage while the question is pending."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review date",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 8, 2026. Figures labeled 2026 are not 2027 eligibility limits. Check the official program instructions and the effective date on your notice before applying or changing coverage. Examples are illustrative; agencies determine individual eligibility."
     },
     {
       "type": "list",
@@ -300,22 +187,21 @@
         "[CMS QMB billing protection](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program)",
         "[Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan)",
         "[Oklahoma Medicare Assistance Program (MAP/SHIP)](https://www.oid.ok.gov/consumers/information-for-seniors/)"
-      ],
-      "ordered": false
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "What does QMBP mean in Oklahoma?",
-      "a": "It is Oklahoma’s QMB Plus assistance category. It is not a Medicare Advantage or Medigap product. Confirm the awarded benefits and effective date with the eligibility worker."
+      "q": "Does owning my house rule out help?",
+      "a": "Oklahoma excludes your home from this savings calculation. Ask separately about any additional real estate."
     },
     {
-      "q": "Should I use my Social Security deposit to judge eligibility?",
-      "a": "Not by itself. Oklahoma instructs applicants to account for the Medicare premium withheld from the benefit, and the agency applies income and resource rules."
+      "q": "Can I send paperwork and skip the interview?",
+      "a": "Human Services calls for an interview with the application. Request a phone appointment if travel is difficult."
     },
     {
-      "q": "Where can I find local application help?",
-      "a": "Oklahoma Human Services publishes a MIPPA coordinator directory organized by region and selected counties. You can also contact a Human Services Center to apply."
+      "q": "Does QI-1 continue automatically next year?",
+      "a": "Apply again each year. Funding is limited and Medicare gives priority to qualifying people who received QI the previous year."
     }
   ],
   "sources": [
@@ -351,5 +237,6 @@
       "Oklahoma Medicare Assistance Program (MAP/SHIP)",
       "https://www.oid.ok.gov/consumers/information-for-seniors/"
     ]
-  ]
+  ],
+  "modified": "2026-12-22"
 }

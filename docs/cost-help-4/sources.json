@@ -1,0 +1,122 @@
+[
+  {
+    "u": "https://www.in.gov/medicaid/members/member-programs/hoosierrx/",
+    "status": 200,
+    "url": "https://www.in.gov/medicaid/members/member-programs/hoosierrx/"
+  },
+  {
+    "u": "https://www.in.gov/ship/",
+    "status": 200,
+    "url": "https://www.in.gov/ship/"
+  },
+  {
+    "u": "https://secure.in.gov/medicaid/members/files/HRx_Flyer.pdf",
+    "status": 200,
+    "url": "https://secure.in.gov/medicaid/members/files/HRx_Flyer.pdf"
+  },
+  {
+    "u": "https://www.in.gov/fssa/dfr/forms-documents-and-tools/forms/",
+    "status": 200,
+    "url": "https://www.in.gov/fssa/dfr/forms-documents-and-tools/forms/"
+  },
+  {
+    "u": "https://policies.ncdhhs.gov/wp-content/uploads/Basic-Medicaid-Eligibility-9.pdf",
+    "status": 200,
+    "url": "https://policies.ncdhhs.gov/wp-content/uploads/Basic-Medicaid-Eligibility-9.pdf"
+  },
+  {
+    "u": "https://www.ncdoi.gov/consumers/new-medicare",
+    "status": 200,
+    "url": "https://www.ncdoi.gov/consumers/new-medicare"
+  },
+  {
+    "u": "https://www.in.gov/ship/help-paying-for-your-medicare-costs/",
+    "status": 200,
+    "url": "https://www.in.gov/ship/help-paying-for-your-medicare-costs/"
+  },
+  {
+    "u": "https://www.in.gov/ship/applying-for-lis-and-msp/",
+    "status": 200,
+    "url": "https://www.in.gov/ship/applying-for-lis-and-msp/"
+  },
+  {
+    "u": "https://www.ncdoi.gov/consumers/medicare-and-seniors-health-insurance-information-program-shiip/get-help-paying-your-medicare-costs",
+    "status": 200,
+    "url": "https://www.ncdoi.gov/consumers/medicare-and-seniors-health-insurance-information-program-shiip/get-help-paying-your-medicare-costs"
+  },
+  {
+    "u": "https://medicaid.ncdhhs.gov/apply",
+    "status": 200,
+    "url": "https://medicaid.ncdhhs.gov/apply"
+  },
+  {
+    "u": "https://www.insurance.wa.gov/insurance-resources/medicare/get-free-medicare-help-shiba",
+    "status": 200,
+    "url": "https://www.insurance.wa.gov/insurance-resources/medicare/get-free-medicare-help-shiba"
+  },
+  {
+    "u": "https://www.dshs.wa.gov/family-food-and-housing-services/medicare-savings-program",
+    "status": 200,
+    "url": "https://www.dshs.wa.gov/family-food-and-housing-services/medicare-savings-program"
+  },
+  {
+    "u": "https://app.leg.wa.gov/WAC/default.aspx?cite=182-517-0100",
+    "status": 200,
+    "url": "https://app.leg.wa.gov/WAC/default.aspx?cite=182-517-0100"
+  },
+  {
+    "u": "https://www.tn.gov/disability-and-aging/disability-aging-programs/tn-ship.html",
+    "status": 403,
+    "url": "https://www.tn.gov/disability-and-aging/disability-aging-programs/tn-ship.html"
+  },
+  {
+    "u": "https://www.tn.gov/tenncare/members-applicants/eligibility-reference-guide.html",
+    "status": 403,
+    "url": "https://www.tn.gov/tenncare/members-applicants/eligibility-reference-guide.html"
+  },
+  {
+    "u": "https://www.tn.gov/tenncare/members-applicants/learn-more-apply/tenncare-frequently-asked-questions.html",
+    "status": 403,
+    "url": "https://www.tn.gov/tenncare/members-applicants/learn-more-apply/tenncare-frequently-asked-questions.html"
+  },
+  {
+    "u": "https://www.oid.ok.gov/consumers/information-for-seniors/",
+    "status": 200,
+    "url": "https://www.oid.ok.gov/consumers/information-for-seniors/"
+  },
+  {
+    "u": "https://www.medicare.gov/prescription-payment-plan",
+    "status": 200,
+    "url": "https://www.medicare.gov/prescription-payment-plan"
+  },
+  {
+    "u": "https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program",
+    "status": 200,
+    "url": "https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program"
+  },
+  {
+    "u": "https://www.medicare.gov/basics/costs/help/medicare-savings-programs",
+    "status": 200,
+    "url": "https://www.medicare.gov/basics/costs/help/medicare-savings-programs"
+  },
+  {
+    "u": "https://oklahoma.gov/okdhs/medicareandmeds/mippa.html",
+    "status": 200,
+    "url": "https://oklahoma.gov/okdhs/medicareandmeds/mippa.html"
+  },
+  {
+    "u": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/c-1.pdf",
+    "status": 200,
+    "url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/c-1.pdf"
+  },
+  {
+    "u": "https://www.ssa.gov/medicare/part-d-extra-help",
+    "status": 200,
+    "url": "https://www.ssa.gov/medicare/part-d-extra-help"
+  },
+  {
+    "u": "https://oklahoma.gov/okdhs/services/health/help.html",
+    "status": 200,
+    "url": "https://oklahoma.gov/okdhs/services/health/help.html"
+  }
+]

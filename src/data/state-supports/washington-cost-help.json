@@ -4,290 +4,173 @@
   "name": "Washington",
   "title": "Help Paying Medicare Costs in Washington",
   "seoTitle": "Help Paying Medicare Costs in Washington",
-  "description": "Find Washington Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
-  "checked": "December 7, 2026",
+  "description": "Washington has no asset limit for Medicare Savings Programs. Check income tiers, file without an interview and follow up on Part B deductions.",
+  "checked": "December 22, 2026",
   "date": "2026-12-07",
   "ship": "Washington SHIBA",
   "phone": "1-800-562-6900",
   "shipUrl": "https://www.insurance.wa.gov/insurance-resources/medicare/get-free-medicare-help-shiba",
   "path": "/medicare-by-state/washington/help-paying-medicare-costs/",
   "keyTakeaways": [
-    "Washington MSPs have no resource limit and do not require an application or renewal interview, but you still must submit the required form.",
-    "Match the help to the cost: Medicare premiums, medical bills or prescriptions.",
-    "The optional insurance-comparison form does not apply for government assistance."
+    "Washington has no resource limit for Medicare Savings Programs.",
+    "DSHS accepts applications and renewals without an interview.",
+    "Check your Part B deduction 60 days after approval."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the Medicare cost you need help paying",
+      "text": "Can Washington help if you have money saved?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Washington residents should not confuse Medicare premium assistance with buying a new insurance plan. DSHS handles the MSP application process, while SHIBA can help explain Medicare choices. Washington’s no-resource-limit rule and interview policy can make applying more straightforward than a generic national checklist suggests."
+      "content": "Yes. Washington has **no resource limit** for Medicare Savings Programs. A savings account you set aside for home repairs could put you over the amount on a national chart and still leave you eligible here. Washington does review income, including a spouse’s income when you are married."
     },
     {
       "type": "table",
       "headers": [
-        "Cost causing difficulty",
-        "Where to start"
+        "If you have",
+        "What to check with DSHS"
       ],
       "rows": [
         [
-          "Part B premium deducted from Social Security",
-          "State Medicare Savings Program screening"
+          "A certificate of deposit",
+          "How interest income counts, even though the balance itself has no MSP cap"
         ],
         [
-          "Medicare-covered medical deductibles or copays",
-          "Ask about QMB and any separate full-Medicaid eligibility"
+          "A spouse who still works",
+          "Which wages and deductions enter the household calculation"
         ],
         [
-          "Prescription premiums or pharmacy bills",
-          "Extra Help and applicable state drug assistance"
-        ],
-        [
-          "An unclear notice or coverage choice",
-          "Washington SHIBA counseling"
+          "A previous denial in another state",
+          "Washington residency, Part A entitlement and current state income rules"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "For free counseling, contact [Washington SHIBA](https://www.insurance.wa.gov/insurance-resources/medicare/get-free-medicare-help-shiba) at **1-800-562-6900**. For an overview of coverage choices, see the [Washington Medicare hub](/medicare-by-state/washington/). The optional form below compares insurance coverage; it does not submit an MSP, Medicaid or drug-assistance application."
+      "content": "Other benefits on the same application can have their own financial tests. Complete the sections for each benefit you want."
+    },
+    {
+      "type": "paragraph",
+      "content": "For free counseling, call [Washington SHIBA](https://www.insurance.wa.gov/insurance-resources/medicare/get-free-medicare-help-shiba) at **1-800-562-6900**. The plan comparison form below does not submit an application for financial assistance."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Medicare Savings Programs: the national framework",
+      "text": "What Washington pays at each level",
       "id": "medicare-savings-programs"
+    },
+    {
+      "type": "paragraph",
+      "content": "The most extensive protection comes with Qualified Medicare Beneficiary (QMB) status. Washington pays the Part B premium and any required Part A premium. Federal law also bars billing you for the deductible, coinsurance or copay on covered Part A and B services, even when a provider does not participate in Medicaid."
+    },
+    {
+      "type": "paragraph",
+      "content": "Specified Low-Income Medicare Beneficiary (SLMB) and Qualifying Individual (QI-1) cover the Part B premium only. See how the [national Medicare Savings Programs](/faqs/medicare-savings-programs/) work alongside Washington’s eligibility rules."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Washington’s income bands reach 138% for QI-1",
+      "id": "eligibility"
     },
     {
       "type": "table",
       "headers": [
-        "Program or benefit",
-        "What it generally helps pay",
-        "What to confirm"
+        "Category",
+        "Countable income as a share of the federal poverty level"
       ],
       "rows": [
         [
           "QMB",
-          "Part A premium if owed, Part B premium and Medicare-covered medical cost sharing",
-          "Eligibility, effective date and QMB billing protection"
+          "Up to and including 110%"
         ],
         [
-          "SLMB and QI-type assistance",
-          "Part B premium",
-          "The state category name, eligibility and renewal rules"
+          "SLMB",
+          "Above 110% through 120%"
         ],
         [
-          "QDWI",
-          "Part A premium for certain disabled people returning to work",
-          "Whether this narrower working-disability pathway applies"
-        ],
-        [
-          "Full Medicaid",
-          "Potential additional benefits under separate rules",
-          "Whether you need a broader application or review"
+          "QI-1",
+          "Above 120% through 138%"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "QMB, SLMB and QI also qualify recipients for Part D Extra Help. QDWI is a different, narrower program; do not assume it provides the same package. [Medicare.gov explains the national framework](https://www.medicare.gov/basics/costs/help/medicare-savings-programs). Our [national Medicare Savings Programs guide](/faqs/medicare-savings-programs/) covers the program differences; use the state-specific instructions below for your application."
+      "content": "For example, a household at 108% after Washington’s calculations falls in the QMB income band. That matters if you regularly pay coinsurance for outpatient therapy. The [Washington eligibility rule](https://app.leg.wa.gov/WAC/default.aspx?cite=182-517-0100) provides several ways to evaluate household income. Ask which family members counted and which year’s poverty guidelines applied."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Washington eligibility and state-specific rules",
-      "id": "eligibility"
-    },
-    {
-      "type": "paragraph",
-      "content": "[Washington DSHS](https://www.dshs.wa.gov/family-food-and-housing-services/medicare-savings-program) says MSPs have no resource limits. Income, Medicare Part A entitlement and citizenship or immigration requirements still apply. For a married applicant, the agency considers the applicant’s and spouse’s income."
-    },
-    {
-      "type": "paragraph",
-      "content": "Ask DSHS to determine countable income and the appropriate category using the current standard. A no-resource-limit rule does not mean all income is disregarded, and it does not establish eligibility for every Apple Health benefit. Keep an MSP request separate from assumptions about broader Medicaid coverage."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Washington issue",
-        "Practical consequence"
-      ],
-      "rows": [
-        [
-          "Have savings but struggle with Part B costs",
-          "Do not apply a generic national asset cutoff to the MSP request."
-        ],
-        [
-          "Cannot attend an interview",
-          "An MSP interview is not required; submit the application or renewal form."
-        ],
-        [
-          "Married and only one person needs help",
-          "Ask DSHS how both spouses’ income affects the review."
-        ]
-      ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "How to apply in Washington",
+      "text": "Apply through Washington Connection or on paper",
       "id": "apply"
     },
     {
-      "type": "paragraph",
-      "content": "DSHS accepts the **HCA 13-691 MSP application** or HCA 18-005 through the routes on its [program page](https://www.dshs.wa.gov/family-food-and-housing-services/medicare-savings-program). Options include Washington Connection online, a Community Services Office, mail, fax and phone at **1-877-501-2233**. Use the current instructions for addresses and documents."
-    },
-    {
-      "type": "paragraph",
-      "content": "An interview is not required for an MSP application or renewal, but the form still must be submitted. Ask for assistance if a question is unclear. [Washington SHIBA](https://www.insurance.wa.gov/insurance-resources/medicare/get-free-medicare-help-shiba) provides free Medicare counseling at **1-800-562-6900**."
-    },
-    {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Identify the expense and ask to be screened for all relevant assistance categories.",
-        "Use the official application route and gather the records it requests.",
-        "Keep a copy and submission confirmation; note where follow-up documents must go.",
-        "Read the decision for the category, effective date and any next steps."
-      ],
-      "ordered": true
+        "Follow [DSHS filing instructions](https://www.dshs.wa.gov/family-food-and-housing-services/medicare-savings-program) to apply online at Washington Connection or call 1-877-501-2233.",
+        "On paper, use HCA 13-691 for Medicare savings or HCA 18-005 for the broader application. Fax the signed form to 1-888-338-7410 or mail it to DSHS, P.O. Box 11699, Tacoma, WA 98411.",
+        "Watch for the mailed decision. Neither initial filing nor renewal requires an interview, but you still need to submit the appropriate form."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Approval and the Part B deduction may not update together",
+      "text": "A separate band for working people with disabilities",
       "id": "state-programs"
     },
     {
       "type": "paragraph",
-      "content": "DSHS explains that matching state and Social Security records so Part B can be billed to the state can take up to **90 days** after approval. A continuing deduction shortly after an award therefore deserves a case-status check before you conclude that the benefit was denied."
-    },
-    {
-      "type": "paragraph",
-      "content": "Keep the award date, benefit effective date and monthly deduction amounts together. Ask DSHS to confirm the premium-payment record and explain any adjustment. Do not stop paying a valid bill solely because an application is pending or assume an insurance carrier can correct the state’s eligibility record."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: a Spokane resident is approved for premium assistance but still sees a Part B deduction the next month. They can ask DSHS to verify the effective date and whether the payment record has reached Social Security. The state’s processing explanation is not a promise that every delay will take the same number of days."
+      "content": "If you lost premium-free Part A after going back to work, ask about Qualified Disabled and Working Individuals. Washington lists an income band above 138% through 200% for workers meeting its disability and other requirements. The benefit pays toward Part A. Review [Washington Medicare before age 65](/medicare-by-state/washington/medicare-under-65/) when planning a return to work."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Extra Help, pharmacy costs and QMB billing",
+      "text": "How a Social Security request can reach DSHS",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "If you are not automatically eligible for Extra Help, use [Social Security’s Extra Help application](https://www.ssa.gov/medicare/part-d-extra-help) to request screening. Extra Help assists with Part D costs; it does not replace the state application for Medicare premium assistance. State MSP and direct federal Extra Help applications have different eligibility processes."
-    },
-    {
-      "type": "paragraph",
-      "content": "If you have QMB and receive a bill for Medicare-covered medical cost sharing, show the provider your Medicare and Medicaid/QMB information and request a billing review for the service date. Keep copies of the bill and notices. [CMS describes the federal QMB billing protection](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program). Noncovered services are a separate issue; ask what the bill is for before assuming every charge is prohibited."
-    },
-    {
-      "type": "paragraph",
-      "content": "The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) spreads covered drug payments across the calendar year. It does not reduce the total drug cost. When affordability is the problem, check assistance and coverage before treating payment spreading as a discount."
+      "content": "An [Extra Help application](https://www.ssa.gov/medicare/part-d-extra-help) can also start a Washington savings application through a referral from Social Security. Check with DSHS for the state decision. If you already have QMB, SLMB or QI-1, you qualify automatically for federal Extra Help with Part D. The separate Medicare Prescription Payment Plan spreads bills without lowering charges."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare plans and carriers after checking assistance",
+      "text": "Keep these premiums on your budget",
       "id": "compare-plans"
     },
     {
       "type": "paragraph",
-      "content": "An MSP award is not a Medicare Advantage policy or Medigap policy. A carrier’s advertised Part B premium reduction is not an MSP approval. Before changing insurance, confirm what assistance you receive and how it affects the comparison."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Coverage",
-        "Compare across carriers using the same inputs"
-      ],
-      "rows": [
-        [
-          "Medicare Advantage",
-          "Exact county and plan ID, doctors, hospitals, prescriptions, medical cost sharing and compatibility with Medicaid if applicable"
-        ],
-        [
-          "Part D",
-          "The same drug names, doses, quantities and pharmacies; estimated annual cost after confirmed assistance"
-        ],
-        [
-          "Medigap",
-          "State-specific benefit design, actual premium, enrollment rights and whether the coverage is appropriate given other benefits"
-        ]
-      ]
-    },
-    {
-      "type": "paragraph",
-      "content": "For policy information, see the [Washington Medicare Supplement guide](/medicare-supplement-plans/washington/). Compare the entire year’s expected expense, not just a premium. Ask the plan and the assistance program to explain coordination before changing or canceling coverage. This guide does not rank carriers or recommend a plan for every resident."
-    },
-    {
-      "type": "paragraph",
-      "content": "For a drug-by-drug comparison, use the [Washington Part D guide](/medicare-part-d/washington/). Confirm your Extra Help status before comparing the same medications and pharmacies across plans."
+      "content": "Washington’s savings benefit leaves private Medicare Advantage and [Washington Medigap premiums](/medicare-supplement-plans/washington/) to you. When comparing [Washington Part D plans](/medicare-part-d/washington/), ask what premium remains after Extra Help. Check the network status of the pharmacy closest to home before counting on a preferred price."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What differs nationally, by state and locally",
+      "text": "Get local assistance without waiting for an interview",
       "id": "differences"
     },
     {
-      "type": "table",
-      "headers": [
-        "Level",
-        "What to check"
-      ],
-      "rows": [
-        [
-          "National",
-          "Medicare benefit framework, QMB billing protections and federal Extra Help"
-        ],
-        [
-          "Washington",
-          "MSP income/resource rules, application procedures and the state programs described above"
-        ],
-        [
-          "County or local agency",
-          "Where to submit documents, obtain counseling and resolve a case question; statewide eligibility is not a separate county benefit"
-        ],
-        [
-          "Plan service area and pharmacy",
-          "Advantage availability, provider access and your actual drug costs may vary even when assistance rules are statewide"
-        ]
-      ]
+      "type": "paragraph",
+      "content": "A Community Services Office can help complete the forms in person. SHIBA counselors can check a plan’s coverage in your county. For other state programs and enrollment questions, use the [Washington Medicare guide](/medicare-by-state/washington/)."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "After applying: notices, renewals and unresolved bills",
+      "text": "What to do if Social Security keeps deducting Part B",
       "id": "follow-up"
     },
     {
       "type": "paragraph",
-      "content": "Respond to renewal requests even though no interview is required. If the deduction remains unresolved, use the DSHS contact and your case information to follow up; bring SHIBA the notices if you need help understanding how the assistance changes your insurance comparison."
-    },
-    {
-      "type": "paragraph",
-      "content": "Keep a folder with the application, income evidence, notices, case number and notes from calls. Ask the agency to explain a decision you do not understand and follow the notice’s review or appeal deadlines. Applying for help does not itself cancel an insurance plan or stop a bill. If a pharmacy or medical bill remains unresolved, bring that specific bill to your counselor."
-    },
-    {
-      "type": "paragraph",
-      "content": "Starting Medicare before 65? Read [Medicare Under 65 in Washington: Eligibility and Coverage](/medicare-by-state/washington/medicare-under-65/) for state supplement access, enrollment timing and coverage comparisons."
+      "content": "DSHS says matching the state and federal billing records can take up to 90 days. **Check after 60 days.** If Part B still comes out of your check or you still receive a premium bill, call the Health Care Authority Medicare Buy-In unit at **1-800-562-3022, extension 16129**. Have the approval date and most recent deduction ready."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review date",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 7, 2026. Figures labeled 2026 are not 2027 eligibility limits. Check the official program instructions and the effective date on your notice before applying or changing coverage. Examples are illustrative; agencies determine individual eligibility."
     },
     {
       "type": "list",
@@ -298,23 +181,22 @@
         "[Social Security Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
         "[CMS QMB billing protection](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program)",
         "[Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan)",
-        "[Washington SHIBA](https://www.insurance.wa.gov/insurance-resources/medicare/get-free-medicare-help-shiba)"
-      ],
-      "ordered": false
+        "[Washington eligibility rule WAC 182-517-0100](https://app.leg.wa.gov/WAC/default.aspx?cite=182-517-0100)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Does Washington have an MSP resource limit?",
-      "a": "DSHS says there are no resource limits for MSPs. Income and other requirements still apply."
+      "q": "Should I wait until I spend down savings to apply?",
+      "a": "Washington has no asset ceiling for this program. Ask for an income review now."
     },
     {
-      "q": "Do I need an interview to renew a Washington MSP?",
-      "a": "No. DSHS says an interview is not required, but you must still submit the renewal form and respond to requests."
+      "q": "Does QMB remove a Part D pharmacy copay?",
+      "a": "The QMB medical billing rule applies to Parts A and B. Have your drug plan verify Extra Help for a Part D claim."
     },
     {
-      "q": "Why is Part B still deducted after Washington approves assistance?",
-      "a": "DSHS says the state and Social Security systems can take up to 90 days to match for premium billing. Ask DSHS to check your record and effective date."
+      "q": "What if I need help renewing QI-1?",
+      "a": "Contact a Community Services Office before your renewal date. QI-1 requires a yearly application and has limited funding."
     }
   ],
   "sources": [
@@ -343,8 +225,9 @@
       "https://www.medicare.gov/prescription-payment-plan"
     ],
     [
-      "Washington SHIBA",
-      "https://www.insurance.wa.gov/insurance-resources/medicare/get-free-medicare-help-shiba"
+      "Washington eligibility rule WAC 182-517-0100",
+      "https://app.leg.wa.gov/WAC/default.aspx?cite=182-517-0100"
     ]
-  ]
+  ],
+  "modified": "2026-12-22"
 }
