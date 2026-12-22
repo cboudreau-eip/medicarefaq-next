@@ -4,284 +4,171 @@
   "name": "Alabama",
   "title": "Help Paying Medicare Costs in Alabama",
   "seoTitle": "Help Paying Medicare Costs in Alabama",
-  "description": "Find Alabama Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
-  "checked": "December 4, 2026",
+  "description": "Check Alabama’s Medicare income limits for spouses, find Form 211 and see when Part B deductions may stop after Medicaid approves assistance.",
+  "checked": "December 22, 2026",
   "date": "2026-12-04",
   "ship": "Alabama SHIP",
   "phone": "1-800-243-5463",
   "shipUrl": "https://alabamaageline.gov/ship/",
   "path": "/medicare-by-state/alabama/help-paying-medicare-costs/",
   "keyTakeaways": [
-    "Alabama does not use a resource test for QMB, SLMB or QI; income and other requirements still matter.",
-    "Match the help to the cost: Medicare premiums, medical bills or prescriptions.",
-    "The optional insurance-comparison form does not apply for government assistance."
+    "Alabama applies two income checks when only one spouse has Medicare.",
+    "Medicare savings applicants face no resource limit in Alabama.",
+    "The effective date can come weeks before the change to a Social Security check."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the Medicare cost you need help paying",
+      "text": "How Alabama checks income when only one spouse has Medicare",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Alabama residents should not rule themselves out of Medicare premium assistance solely because they have savings. Alabama does not apply a resource test to its Medicare Savings Programs, although income and other eligibility requirements still apply. Start by identifying whether the problem is the Part B deduction, a medical bill or a prescription cost."
+      "content": "Imagine one spouse receives Medicare and the other still works. The Medicare applicant has $1,400 in monthly income and together they have $1,750. Even though the combined figure falls below Alabama’s 2026 QMB couple limit, the applicant’s own figure exceeds the individual limit before any adjustments."
     },
     {
       "type": "table",
       "headers": [
-        "Cost causing difficulty",
-        "Where to start"
+        "Who has Medicare?",
+        "Which amounts Alabama checks"
       ],
       "rows": [
         [
-          "Part B premium deducted from Social Security",
-          "State Medicare Savings Program screening"
+          "Both spouses",
+          "Combined income against the couple limit"
         ],
         [
-          "Medicare-covered medical deductibles or copays",
-          "Ask about QMB and any separate full-Medicaid eligibility"
-        ],
-        [
-          "Prescription premiums or pharmacy bills",
-          "Extra Help and applicable state drug assistance"
-        ],
-        [
-          "An unclear notice or coverage choice",
-          "Alabama SHIP counseling"
+          "Only the applying spouse",
+          "That person’s income against the individual limit and both incomes against the couple limit"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "For free counseling, contact [Alabama SHIP](https://alabamaageline.gov/ship/) at **1-800-243-5463**. For an overview of coverage choices, see the [Alabama Medicare hub](/medicare-by-state/alabama/). The optional form below compares insurance coverage; it does not submit an MSP, Medicaid or drug-assistance application."
+      "content": "Have Alabama Medicaid review both amounts. In this example, another program could still pay the applicant’s Part B premium."
+    },
+    {
+      "type": "paragraph",
+      "content": "For free counseling, call [Alabama SHIP](https://alabamaageline.gov/ship/) at **1-800-243-5463**. The plan comparison form below does not submit an application for financial assistance."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What Medicare Savings Programs can pay",
+      "text": "Which program helps at the doctor’s office?",
       "id": "medicare-savings-programs"
     },
     {
-      "type": "table",
-      "headers": [
-        "Program or benefit",
-        "What it generally helps pay",
-        "What to confirm"
-      ],
-      "rows": [
-        [
-          "QMB",
-          "Part A premium if owed, Part B premium and Medicare-covered medical cost sharing",
-          "Eligibility, effective date and QMB billing protection"
-        ],
-        [
-          "SLMB and QI-type assistance",
-          "Part B premium",
-          "The state category name, eligibility and renewal rules"
-        ],
-        [
-          "QDWI",
-          "Part A premium for certain disabled people returning to work",
-          "Whether this narrower working-disability pathway applies"
-        ],
-        [
-          "Full Medicaid",
-          "Potential additional benefits under separate rules",
-          "Whether you need a broader application or review"
-        ]
-      ]
+      "type": "paragraph",
+      "content": "Qualified Medicare Beneficiary (QMB) members receive a Medicaid card. Alabama pays Part B premiums and can pay a required Part A premium. With QMB, a Medicare provider cannot charge you the deductible, copay or coinsurance for a covered Part A or B service."
     },
     {
       "type": "paragraph",
-      "content": "QMB, SLMB and QI also qualify recipients for Part D Extra Help. QDWI is a different, narrower program; do not assume it provides the same package. [Medicare.gov explains the national framework](https://www.medicare.gov/basics/costs/help/medicare-savings-programs). Our [national Medicare Savings Programs guide](/faqs/medicare-savings-programs/) covers the program differences; use the state-specific instructions below for your application."
+      "content": "Alabama issues no Medicaid card for Specified Low-Income Medicare Beneficiary (SLMB) or Qualifying Individual (QI-1) assistance alone. Both cover Part B premiums. The [Medicare Savings Programs guide](/faqs/medicare-savings-programs/) explains why QI-1 needs a new application each year and why funding can run out."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Alabama eligibility and state-specific rules",
+      "text": "Use the Medicare section of Alabama Form 207",
       "id": "eligibility"
     },
     {
       "type": "paragraph",
-      "content": "Alabama’s Medicaid eligibility code states that resource standards are not an eligibility requirement for the state’s Medicare Savings Programs. This distinction applies to QMB, SLMB and QI, not automatically to every Medicaid category. Do not apply a national savings cutoff to an Alabama MSP request. [Read the state eligibility code](https://medicaid.alabama.gov/documents/9.0_Resources/9.2_Administrative_Code/9.2_Adm_Code_Chap_25_Eligibility_7-15-23.pdf)."
-    },
-    {
-      "type": "paragraph",
-      "content": "The state’s MSP page requires Alabama residence, Medicare Part A eligibility, qualifying citizenship or immigration status and income within the applicable category’s limit. Ask the agency to determine countable income and any deductions. A bank balance and a monthly payment are different eligibility questions. [Use Alabama’s program page](https://www.medicaid.alabama.gov/content/3.0_Apply/3.2_Qualifying/3.2.6_Help_Paying_Medicare.aspx)."
+      "content": "Alabama’s [2026 income handout](https://medicaid.alabama.gov/documents/3.0_Apply/3.2_Qualifying_Medicaid/3.2_Medicaid_Income_Limits_2026_3-11-26.pdf) covers several kinds of Medicaid. The nursing home and Supplemental Security Income sections have resource tests. Alabama places **no resource limit** on the Medicare savings groups below."
     },
     {
       "type": "table",
       "headers": [
-        "Alabama question",
-        "Practical consequence"
+        "Monthly ceilings effective February 2026",
+        "Individual",
+        "Couple"
       ],
       "rows": [
         [
-          "Have savings but struggle with the Part B premium?",
-          "Request MSP screening; savings alone do not establish ineligibility."
+          "QMB",
+          "$1,350",
+          "$1,824"
         ],
         [
-          "Need broader Medicaid services as well?",
-          "Ask for a separate review; the MSP resource rule does not establish eligibility for every service."
+          "SLMB",
+          "$1,616",
+          "$2,184"
         ],
         [
-          "Only want prescription help?",
-          "Review Extra Help as well as state premium assistance."
+          "QI-1",
+          "$1,816",
+          "$2,455"
         ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "Report the income requested, including your spouse’s earnings. The agency checks Alabama residency, Part A eligibility and citizenship or qualifying immigration status. Check for a revised handout when applying in 2027."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "File Form 211 with the office serving your county",
+      "id": "apply"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "On [Alabama Medicaid’s premium assistance page](https://www.medicaid.alabama.gov/content/3.0_Apply/3.2_Qualifying/3.2.6_Help_Paying_Medicare.aspx), select the fillable Form 211. Form 207 is the reference sheet.",
+        "Gather proof of Medicare and each spouse’s income. If earnings changed recently, include the dates and earlier pay records.",
+        "Sign the application and use the [district office directory](https://medicaid.alabama.gov/content/10.0_contact/10.2_Applicant_Contacts.aspx) to identify the mailing address for your county. Save a copy and the date mailed."
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "How to apply in Alabama",
-      "id": "apply"
-    },
-    {
-      "type": "paragraph",
-      "content": "Alabama’s [official MSP application page](https://www.medicaid.alabama.gov/content/3.0_Apply/3.2_Qualifying/3.2.6_Help_Paying_Medicare.aspx) links to Form 211 and the district-office directory. Complete the current form and send it to the Medicaid district office serving your county. Use the linked directory rather than an address from an old brochure."
-    },
-    {
-      "type": "paragraph",
-      "content": "Prepare the Medicare information, income evidence and other records requested on the form. Sign it, keep a copy and record when and where it was sent. Alabama SHIP can help you understand the request; Medicaid makes the eligibility decision. If you need help locating the correct office, use the [Medicaid applicant contacts page](https://medicaid.alabama.gov/content/10.0_contact/10.2_Applicant_Contacts.aspx)."
-    },
-    {
-      "type": "list",
-      "items": [
-        "Identify the expense and ask to be screened for all relevant assistance categories.",
-        "Use the official application route and gather the records it requests.",
-        "Keep a copy and submission confirmation; note where follow-up documents must go.",
-        "Read the decision for the category, effective date and any next steps."
-      ],
-      "ordered": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Approval dates and the Part B deduction",
+      "text": "Why the month of approval matters",
       "id": "state-programs"
     },
     {
       "type": "paragraph",
-      "content": "Alabama says QMB begins the month after approval. SLMB and QI may cover eligible months before the application, subject to requirements. Do not assume the same start date for every category or that QMB pays an older bill. Check the award notice’s program and effective date."
-    },
-    {
-      "type": "paragraph",
-      "content": "Alabama’s [Medicare-related programs guidance](https://www.medicaid.alabama.gov/content/7.0_Providers/7.1_Third_Party/7.1.3_Medicare-Related_Programs.aspx) says updating Social Security’s Part B deduction can take approximately 8–12 weeks after enrollment. An approved award and a continuing deduction can therefore require a payment-record check rather than a new insurance application. Ask the district office to verify the effective date and transmission."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: a Mobile resident has money reserved for home repairs and assumes that savings disqualify them. Alabama’s MSP resource rule makes an application worth reviewing. The agency still needs to evaluate income and other requirements; neither the savings balance nor the example guarantees approval."
+      "content": "Suppose you apply in May and receive QMB approval in June. Alabama starts QMB in July. For SLMB or QI-1, ask the worker to consider February, March and April. Premium assistance can reach up to three months before filing if you met the rules then. That earlier help cannot turn a spring doctor visit into a QMB-covered visit."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Extra Help, pharmacy costs and QMB billing",
+      "text": "Ask the pharmacy to check Extra Help",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "If you are not automatically eligible for Extra Help, use [Social Security’s Extra Help application](https://www.ssa.gov/medicare/part-d-extra-help) to request screening. Extra Help assists with Part D costs; it does not replace the state application for Medicare premium assistance. A state with no MSP asset test can still have a different process from a direct federal Extra Help application."
-    },
-    {
-      "type": "paragraph",
-      "content": "If you have QMB and receive a bill for Medicare-covered medical cost sharing, show the provider your Medicare and Medicaid/QMB information and request a billing review for the service date. Keep copies of the bill and notices. [CMS describes the federal QMB billing protection](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program). Noncovered services are a separate issue; ask what the bill is for before assuming every charge is prohibited."
-    },
-    {
-      "type": "paragraph",
-      "content": "The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) spreads covered drug payments across the calendar year. It does not reduce the total drug cost. When affordability is the problem, check assistance and coverage before treating payment spreading as a discount."
+      "content": "Enrollment in any of the three Alabama groups gives you automatic Extra Help for Medicare drug costs. If you receive a denial, [Social Security can consider a separate request](https://www.ssa.gov/medicare/part-d-extra-help). Ask the plan to check your subsidy date against a prescription receipt before you change pharmacies."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare plans and carriers after checking assistance",
+      "text": "What to include in your monthly budget",
       "id": "compare-plans"
     },
     {
       "type": "paragraph",
-      "content": "An MSP award is not a Medicare Advantage policy or Medigap policy. A carrier’s advertised Part B premium reduction is not an MSP approval. Before changing insurance, confirm what assistance you receive and how it affects the comparison."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Coverage",
-        "Compare across carriers using the same inputs"
-      ],
-      "rows": [
-        [
-          "Medicare Advantage",
-          "Exact county and plan ID, doctors, hospitals, prescriptions, medical cost sharing and compatibility with Medicaid if applicable"
-        ],
-        [
-          "Part D",
-          "The same drug names, doses, quantities and pharmacies; estimated annual cost after confirmed assistance"
-        ],
-        [
-          "Medigap",
-          "State-specific benefit design, actual premium, enrollment rights and whether the coverage is appropriate given other benefits"
-        ]
-      ]
-    },
-    {
-      "type": "paragraph",
-      "content": "For policy information, see the [Alabama Medicare Supplement guide](/medicare-supplement-plans/alabama/). Compare the entire year’s expected expense, not just a premium. Ask the plan and the assistance program to explain coordination before changing or canceling coverage. This guide does not rank carriers or recommend a plan for every resident."
+      "content": "Compare the remaining premium and prescription copays under [Alabama Part D coverage](/medicare-part-d/alabama/). Monthly installments through the Medicare Prescription Payment Plan change the timing of those costs. They do not lower the total. Add any [Alabama Medigap premium](/medicare-supplement-plans/alabama/) separately when estimating monthly expenses."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What differs nationally, by state and locally",
+      "text": "Help with a change in household coverage",
       "id": "differences"
     },
     {
-      "type": "table",
-      "headers": [
-        "Level",
-        "What to check"
-      ],
-      "rows": [
-        [
-          "National",
-          "Medicare benefit framework, QMB billing protections and federal Extra Help"
-        ],
-        [
-          "Alabama",
-          "MSP income/resource rules, application procedures and the state programs described above"
-        ],
-        [
-          "County or local agency",
-          "Where to submit documents, obtain counseling and resolve a case question; statewide eligibility is not a separate county benefit"
-        ],
-        [
-          "Plan service area and pharmacy",
-          "Advantage availability, provider access and your actual drug costs may vary even when assistance rules are statewide"
-        ]
-      ]
+      "type": "paragraph",
+      "content": "If the second spouse enrolls in Medicare, notify the district office and ask for a fresh couple calculation. For disability-related enrollment, see [Alabama Medicare under 65](/medicare-by-state/alabama/medicare-under-65/). Your local Area Agency on Aging offers SHIP counseling, and the [Alabama Medicare hub](/medicare-by-state/alabama/) covers related enrollment decisions."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "After applying: notices, renewals and unresolved bills",
+      "text": "When should the Part B deduction disappear?",
       "id": "follow-up"
     },
     {
       "type": "paragraph",
-      "content": "Keep the district office’s requests and decision notice. If approved, compare the benefit start date with the dates on bills and Social Security deductions. Ask about any pending payment adjustment before paying a disputed QMB cost-sharing bill, while continuing to follow valid premium-payment instructions."
-    },
-    {
-      "type": "paragraph",
-      "content": "Keep a folder with the application, income evidence, notices, case number and notes from calls. Ask the agency to explain a decision you do not understand and follow the notice’s review or appeal deadlines. Applying for help does not itself cancel an insurance plan or stop a bill. If a pharmacy or medical bill remains unresolved, bring that specific bill to your counselor."
-    },
-    {
-      "type": "paragraph",
-      "content": "For a separate comparison of prescription coverage, see our [Alabama Part D guide](/medicare-part-d/alabama/), including 2027 plan IDs, premiums and pharmacy checks. Apply any assistance eligibility to your own comparison."
-    },
-    {
-      "type": "paragraph",
-      "content": "Starting Medicare before 65? Read [Medicare Under 65 in Alabama: Eligibility and Coverage](/medicare-by-state/alabama/medicare-under-65/) for state supplement access, enrollment timing and coverage comparisons."
-    },
-    {
-      "type": "paragraph",
-      "content": "For a related coverage decision, read [Changing Medicare Coverage in Alabama](/medicare-by-state/alabama/changing-medicare-coverage/)."
+      "content": "Alabama’s [premium payment guidance](https://www.medicaid.alabama.gov/content/7.0_Providers/7.1_Third_Party/7.1.3_Medicare-Related_Programs.aspx) estimates eight to twelve weeks for Social Security to update its records. Keep the approval notice with each benefit statement. If withholding continues beyond that period, ask Medicaid to check the premium payment record against your Medicare number."
     },
     {
       "type": "heading",
@@ -290,14 +177,10 @@
       "id": "sources"
     },
     {
-      "type": "paragraph",
-      "content": "Sources checked December 4, 2026. Figures labeled 2026 are not 2027 eligibility limits. Check the official program instructions and the effective date on your notice before applying or changing coverage. Examples are illustrative; agencies determine individual eligibility."
-    },
-    {
       "type": "list",
       "items": [
         "[Alabama MSP eligibility and Form 211](https://www.medicaid.alabama.gov/content/3.0_Apply/3.2_Qualifying/3.2.6_Help_Paying_Medicare.aspx)",
-        "[Alabama eligibility code: MSP resources](https://medicaid.alabama.gov/documents/9.0_Resources/9.2_Administrative_Code/9.2_Adm_Code_Chap_25_Eligibility_7-15-23.pdf)",
+        "[Alabama Medicaid income limits, Form 207 for 2026](https://medicaid.alabama.gov/documents/3.0_Apply/3.2_Qualifying_Medicaid/3.2_Medicaid_Income_Limits_2026_3-11-26.pdf)",
         "[Alabama district offices and applicant contacts](https://medicaid.alabama.gov/content/10.0_contact/10.2_Applicant_Contacts.aspx)",
         "[Alabama Medicare premium-payment timing](https://www.medicaid.alabama.gov/content/7.0_Providers/7.1_Third_Party/7.1.3_Medicare-Related_Programs.aspx)",
         "[Medicare Savings Programs](https://www.medicare.gov/basics/costs/help/medicare-savings-programs)",
@@ -305,22 +188,21 @@
         "[CMS QMB billing protection](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program)",
         "[Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan)",
         "[Alabama SHIP](https://alabamaageline.gov/ship/)"
-      ],
-      "ordered": false
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Do savings automatically disqualify me from an Alabama MSP?",
-      "a": "No. Alabama does not apply a resource test to QMB, SLMB or QI. Income and other requirements still apply, and other Medicaid programs may use different rules."
+      "q": "Will my spouse’s wages count if we use separate bank accounts?",
+      "a": "Alabama checks combined income for married applicants even when only one spouse receives Medicare. Submit both sets of income records."
     },
     {
-      "q": "Does Alabama QMB start as soon as I apply?",
-      "a": "No. The state says QMB starts the month after approval. Read the award notice for your actual effective date."
+      "q": "Should I expect a new card after SLMB approval?",
+      "a": "No. Use your decision letter to track the first month of Part B assistance."
     },
     {
-      "q": "Why is Part B still deducted after approval?",
-      "a": "The state describes an approximately 8–12 week Social Security update period. Ask Medicaid to confirm your effective date and premium-payment record if the deduction continues."
+      "q": "What if a provider asks for payment while my QMB card is in the mail?",
+      "a": "Show your approval notice and ask the office to verify QMB on the service date before collecting Medicare cost sharing."
     }
   ],
   "sources": [
@@ -329,8 +211,8 @@
       "https://www.medicaid.alabama.gov/content/3.0_Apply/3.2_Qualifying/3.2.6_Help_Paying_Medicare.aspx"
     ],
     [
-      "Alabama eligibility code: MSP resources",
-      "https://medicaid.alabama.gov/documents/9.0_Resources/9.2_Administrative_Code/9.2_Adm_Code_Chap_25_Eligibility_7-15-23.pdf"
+      "Alabama Medicaid income limits, Form 207 for 2026",
+      "https://medicaid.alabama.gov/documents/3.0_Apply/3.2_Qualifying_Medicaid/3.2_Medicaid_Income_Limits_2026_3-11-26.pdf"
     ],
     [
       "Alabama district offices and applicant contacts",
@@ -360,5 +242,6 @@
       "Alabama SHIP",
       "https://alabamaageline.gov/ship/"
     ]
-  ]
+  ],
+  "modified": "2026-12-22"
 }

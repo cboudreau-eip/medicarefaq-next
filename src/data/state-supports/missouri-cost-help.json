@@ -4,290 +4,189 @@
   "name": "Missouri",
   "title": "Help Paying Medicare Costs in Missouri",
   "seoTitle": "Help Paying Medicare Costs in Missouri",
-  "description": "Find Missouri Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
-  "checked": "December 8, 2026",
+  "description": "Find out how Missouri Medicare premium help connects to MORx, when a spend down matters and how to add assistance to an existing MO HealthNet case.",
+  "checked": "December 22, 2026",
   "date": "2026-12-08",
   "ship": "Missouri SHIP",
   "phone": "1-800-390-3330",
   "shipUrl": "https://www.missouriship.org/",
   "path": "/medicare-by-state/missouri/help-paying-medicare-costs/",
   "keyTakeaways": [
-    "Missouri provides a distinct route to add MSP to an existing MO HealthNet case; MORx drug-cost assistance has separate coordination rules.",
-    "Match the help to the cost: Medicare premiums, medical bills or prescriptions.",
-    "The optional insurance-comparison form does not apply for government assistance."
+    "Missouri can enroll people with Part B premium help alone in MORx.",
+    "MORx pays toward covered prescriptions in supplies of up to 31 days.",
+    "Existing MO HealthNet members can request Medicare savings through DSS Connect."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the Medicare cost you need help paying",
+      "text": "Why a Missouri Part B award can change your pharmacy bill",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Missouri residents should distinguish Medicare Savings Program assistance, full MO HealthNet coverage and MORx prescription assistance. The Family Support Division offers different steps for a new MSP request and for someone already enrolled in MO HealthNet. Using the correct route can help you avoid submitting an unnecessary new application."
+      "content": "If Missouri started paying your Part B premium, ask your pharmacist to check **MORx** before you pay for your next refill. Missouri includes people receiving only Part B premium assistance in its state prescription program. You will not receive a separate MORx card."
     },
     {
       "type": "table",
       "headers": [
-        "Cost causing difficulty",
-        "Where to start"
+        "What the pharmacy needs",
+        "Why it matters"
       ],
       "rows": [
         [
-          "Part B premium deducted from Social Security",
-          "State Medicare Savings Program screening"
+          "Your red, white and blue Medicare card",
+          "The Medicare number also identifies your MORx membership"
         ],
         [
-          "Medicare-covered medical deductibles or copays",
-          "Ask about QMB and any separate full-Medicaid eligibility"
+          "Your drug plan information",
+          "The pharmacist needs to check coverage under Part D first"
         ],
         [
-          "Prescription premiums or pharmacy bills",
-          "Extra Help and applicable state drug assistance"
-        ],
-        [
-          "An unclear notice or coverage choice",
-          "Missouri SHIP counseling"
+          "The number of days prescribed",
+          "MORx covers up to 31 days per fill"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "For free counseling, contact [Missouri SHIP](https://www.missouriship.org/) at **1-800-390-3330**. For an overview of coverage choices, see the [Missouri Medicare hub](/medicare-by-state/missouri/). The optional form below compares insurance coverage; it does not submit an MSP, Medicaid or drug-assistance application."
+      "content": "For a 90-day prescription, ask whether the pharmacy can divide it into shorter fills and what each one would cost."
+    },
+    {
+      "type": "paragraph",
+      "content": "For free counseling, call [Missouri SHIP](https://www.missouriship.org/) at **1-800-390-3330**. The plan comparison form below does not submit an application for financial assistance."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Medicare Savings Programs: the national framework",
+      "text": "Which premium assistance works alongside MO HealthNet?",
       "id": "medicare-savings-programs"
     },
     {
-      "type": "table",
-      "headers": [
-        "Program or benefit",
-        "What it generally helps pay",
-        "What to confirm"
-      ],
-      "rows": [
-        [
-          "QMB",
-          "Part A premium if owed, Part B premium and Medicare-covered medical cost sharing",
-          "Eligibility, effective date and QMB billing protection"
-        ],
-        [
-          "SLMB and QI-type assistance",
-          "Part B premium",
-          "The state category name, eligibility and renewal rules"
-        ],
-        [
-          "QDWI",
-          "Part A premium for certain disabled people returning to work",
-          "Whether this narrower working-disability pathway applies"
-        ],
-        [
-          "Full Medicaid",
-          "Potential additional benefits under separate rules",
-          "Whether you need a broader application or review"
-        ]
-      ]
+      "type": "paragraph",
+      "content": "Missouri allows Qualified Medicare Beneficiary (QMB) or Specified Low-Income Medicare Beneficiary (SLMB) assistance alongside full MO HealthNet if you qualify for both. QMB pays Part B and any applicable Part A premiums. Federal law protects members from billing for covered Medicare Part A and B deductibles, copays and coinsurance."
     },
     {
       "type": "paragraph",
-      "content": "QMB, SLMB and QI also qualify recipients for Part D Extra Help. QDWI is a different, narrower program; do not assume it provides the same package. [Medicare.gov explains the national framework](https://www.medicare.gov/basics/costs/help/medicare-savings-programs). Our [national Medicare Savings Programs guide](/faqs/medicare-savings-programs/) covers the program differences; use the state-specific instructions below for your application."
+      "content": "SLMB covers the Part B premium alone. The higher income category, SLMB2 or Qualifying Individual (QI-1), also pays Part B. Missouri treats QI-1 and full MO HealthNet as alternatives. Ask about services you could lose before choosing between them. Compare the [Medicare Savings Programs](/faqs/medicare-savings-programs/)."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Missouri eligibility and state-specific rules",
+      "text": "Where your income fits in Missouri",
       "id": "eligibility"
     },
     {
       "type": "paragraph",
-      "content": "[Missouri’s MSP guidance](https://dss.mo.gov/healthcare/seniors-disabled) requires Missouri residency, qualifying citizenship or immigration status, Medicare Part A, and applicable income and resource eligibility. QMB and SLMB can coexist with MO HealthNet; QI-1 is different. Ask the agency to explain any choice between premium assistance and broader coverage."
-    },
-    {
-      "type": "paragraph",
-      "content": "An MSP award does not mean every Medicaid service or every dual-eligible insurance plan is available. Identify the category on the decision and any separate MO HealthNet eligibility before comparing plans or assuming a medical bill is covered."
+      "content": "The Family Support Division publishes monthly benchmarks in [Appendix K, page 3](https://dssmanuals.mo.gov/wp-content/uploads/2018/10/appendix_k.pdf). Applicants need Part A and must meet Missouri residency, financial and other eligibility requirements."
     },
     {
       "type": "table",
       "headers": [
-        "Missouri situation",
-        "Use the appropriate route"
+        "December 2026 income benchmarks",
+        "One person",
+        "Couple"
       ],
       "rows": [
         [
-          "New request for MSP only",
-          "Use the dedicated Medicare Savings Program application."
+          "QMB",
+          "$1,330",
+          "$1,804"
         ],
         [
-          "Already have MO HealthNet",
-          "Request MSP through the change-report route or an FSD Resource Center."
+          "SLMB",
+          "$1,596",
+          "$2,164"
         ],
         [
-          "Need MSP and full MO HealthNet",
-          "Use the broader health-care application route and request both reviews."
+          "SLMB2 or QI-1",
+          "$1,796",
+          "$2,435"
         ]
       ]
     },
     {
+      "type": "paragraph",
+      "content": "Missouri reviews countable resources separately. Bring current balances and identify any jointly held accounts. Ask the division to confirm the resource standard for the month under review, particularly for applications spanning December and January. QI-1 funding is limited and requires annual application."
+    },
+    {
       "type": "heading",
       "level": 2,
-      "text": "How to apply in Missouri",
+      "text": "Start with your existing case if you have one",
       "id": "apply"
     },
     {
-      "type": "paragraph",
-      "content": "The state’s [seniors and disabled health-care page](https://dss.mo.gov/healthcare/seniors-disabled) links to the dedicated online MSP application, paper forms, document upload and FSD Resource Centers. Use those current instructions for the route that fits your situation."
-    },
-    {
-      "type": "paragraph",
-      "content": "For an existing MO HealthNet case, the state directs members to its change report and the option to request changes to MO HealthNet coverage; a Resource Center can also help add MSP. Keep the case number and submission confirmation so you can follow the existing case rather than assuming a new request has been processed."
-    },
-    {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Identify the expense and ask to be screened for all relevant assistance categories.",
-        "Use the official application route and gather the records it requests.",
-        "Keep a copy and submission confirmation; note where follow-up documents must go.",
-        "Read the decision for the category, effective date and any next steps."
-      ],
-      "ordered": true
+        "Already on MO HealthNet? Report a change in DSS Connect and request Medicare savings or visit a Family Support Division Resource Center.",
+        "For Medicare assistance alone, use the dedicated application on [Missouri’s seniors and disability page](https://dss.mo.gov/healthcare/seniors-disabled). Paper forms are available in English and Spanish.",
+        "Upload the completed form in DSS Connect, deliver it to a Resource Center or mail it to Family Support Division, P.O. Box 2700, Jefferson City, MO 65102."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "If work has changed your eligibility, review [Medicare under 65 in Missouri](/medicare-by-state/missouri/medicare-under-65/) before discussing both benefits with your worker."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "MORx: drug-cost help is different from premium help",
+      "text": "How a spend down affects MORx payments",
       "id": "state-programs"
     },
     {
       "type": "paragraph",
-      "content": "The [MORx FAQ](https://dss.mo.gov/mhd/morx-general-faqs) describes automatic enrollment for people receiving Medicare and qualifying MO HealthNet benefits, including certain premium-assistance cases. It describes payment of 50% of covered Part D out-of-pocket medication costs, not Part D premiums. Confirm your enrollment and applicable conditions with the program."
+      "content": "The [Missouri prescription assistance FAQ](https://dss.mo.gov/mhd/morx-general-faqs) distinguishes enrollment from payment. If MO HealthNet requires a spend down, you can appear on the MORx rolls before meeting it. You must meet that requirement at least once during the calendar year for MORx to start helping with costs."
     },
     {
       "type": "paragraph",
-      "content": "For a spend-down case, the FAQ says the spend down must be met at least once in the calendar year before MORx benefits work. It also limits fills to 31 days and excludes mail-order pharmacies. These details matter when comparing a carrier’s pharmacy options; a mail-order quote may not reflect how MORx will actually coordinate."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: a Springfield resident has MO HealthNet and wants help with a Medicare premium. The resident can ask about adding MSP to the existing case. If MORx also applies, compare prescriptions using a participating local pharmacy and the permitted fill length instead of assuming a 90-day mail-order price includes the same assistance."
+      "content": "Once active, MORx pays half your out-of-pocket cost for drugs covered by your Part D plan. For example, an eligible $12 share would leave you paying $6. The program does not pay the plan premium."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Extra Help, pharmacy costs and QMB billing",
+      "text": "What federal Extra Help adds",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "If you are not automatically eligible for Extra Help, use [Social Security’s Extra Help application](https://www.ssa.gov/medicare/part-d-extra-help) to request screening. Extra Help assists with Part D costs; it does not replace the state application for Medicare premium assistance. State MSP and direct federal Extra Help applications have different eligibility processes."
-    },
-    {
-      "type": "paragraph",
-      "content": "If you have QMB and receive a bill for Medicare-covered medical cost sharing, show the provider your Medicare and Medicaid/QMB information and request a billing review for the service date. Keep copies of the bill and notices. [CMS describes the federal QMB billing protection](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program). Noncovered services are a separate issue; ask what the bill is for before assuming every charge is prohibited."
-    },
-    {
-      "type": "paragraph",
-      "content": "The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) spreads covered drug payments across the calendar year. It does not reduce the total drug cost. When affordability is the problem, check assistance and coverage before treating payment spreading as a discount."
+      "content": "QMB, SLMB and QI-1 bring automatic Extra Help with Medicare drug expenses. You can [request Extra Help through Social Security](https://www.ssa.gov/medicare/part-d-extra-help) independently if you lack automatic eligibility. Ask the pharmacy to verify both the federal subsidy and MORx before estimating your regular refill price."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare plans and carriers after checking assistance",
+      "text": "Compare plans using a month of real prescriptions",
       "id": "compare-plans"
     },
     {
       "type": "paragraph",
-      "content": "An MSP award is not a Medicare Advantage policy or Medigap policy. A carrier’s advertised Part B premium reduction is not an MSP approval. Before changing insurance, confirm what assistance you receive and how it affects the comparison."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Coverage",
-        "Compare across carriers using the same inputs"
-      ],
-      "rows": [
-        [
-          "Medicare Advantage",
-          "Exact county and plan ID, doctors, hospitals, prescriptions, medical cost sharing and compatibility with Medicaid if applicable"
-        ],
-        [
-          "Part D",
-          "The same drug names, doses, quantities and pharmacies; estimated annual cost after confirmed assistance"
-        ],
-        [
-          "Medigap",
-          "State-specific benefit design, actual premium, enrollment rights and whether the coverage is appropriate given other benefits"
-        ]
-      ]
-    },
-    {
-      "type": "paragraph",
-      "content": "For policy information, see the [Missouri Medicare Supplement guide](/medicare-supplement-plans/missouri/). Compare the entire year’s expected expense, not just a premium. Ask the plan and the assistance program to explain coordination before changing or canceling coverage. This guide does not rank carriers or recommend a plan for every resident."
-    },
-    {
-      "type": "paragraph",
-      "content": "For a drug-by-drug comparison, use the [Missouri Part D guide](/medicare-part-d/missouri/). Confirm your Extra Help status before comparing the same medications and pharmacies across plans."
+      "content": "Check each medicine against the formulary of [Missouri Part D plans](/medicare-part-d/missouri/). MORx works with approved standalone and Medicare Advantage drug plans. Confirm that a Missouri pharmacy accepts the plan and can provide the shorter fills. The Medicare Prescription Payment Plan spreads bills without reducing them."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What differs nationally, by state and locally",
+      "text": "Separate your pharmacy question from a medical claim",
       "id": "differences"
     },
     {
-      "type": "table",
-      "headers": [
-        "Level",
-        "What to check"
-      ],
-      "rows": [
-        [
-          "National",
-          "Medicare benefit framework, QMB billing protections and federal Extra Help"
-        ],
-        [
-          "Missouri",
-          "MSP income/resource rules, application procedures and the state programs described above"
-        ],
-        [
-          "County or local agency",
-          "Where to submit documents, obtain counseling and resolve a case question; statewide eligibility is not a separate county benefit"
-        ],
-        [
-          "Plan service area and pharmacy",
-          "Advantage availability, provider access and your actual drug costs may vary even when assistance rules are statewide"
-        ]
-      ]
+      "type": "paragraph",
+      "content": "Missouri SHIP can review a drug receipt or help interpret [Missouri Medigap coverage](/medicare-supplement-plans/missouri/) for an outpatient bill. For enrollment and plan information visit the [Missouri Medicare hub](/medicare-by-state/missouri/)."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "After applying: notices, renewals and unresolved bills",
+      "text": "If a refill still costs more than expected",
       "id": "follow-up"
     },
     {
       "type": "paragraph",
-      "content": "Read FSD notices for the program category, effective date and renewal instructions. Ask the pharmacy to check MORx enrollment if the expected assistance is missing. Keep separate records for premium assistance and drug claims so a question goes to the responsible agency or plan. Missouri SHIP can help explain those records."
-    },
-    {
-      "type": "paragraph",
-      "content": "Keep a folder with the application, income evidence, notices, case number and notes from calls. Ask the agency to explain a decision you do not understand and follow the notice’s review or appeal deadlines. Applying for help does not itself cancel an insurance plan or stop a bill. If a pharmacy or medical bill remains unresolved, bring that specific bill to your counselor."
-    },
-    {
-      "type": "paragraph",
-      "content": "Starting Medicare before 65? Read [Medicare Under 65 in Missouri: Eligibility and Coverage](/medicare-by-state/missouri/medicare-under-65/) for state supplement access, enrollment timing and coverage comparisons."
+      "content": "Ask the pharmacist to identify the rejected claim, the supply length and which payer responded. If a spend down applies, check with your worker that the qualifying payment or expenses were recorded for this calendar year."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review date",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 8, 2026. Figures labeled 2026 are not 2027 eligibility limits. Check the official program instructions and the effective date on your notice before applying or changing coverage. Examples are illustrative; agencies determine individual eligibility."
     },
     {
       "type": "list",
@@ -298,23 +197,23 @@
         "[Social Security Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
         "[CMS QMB billing protection](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program)",
         "[Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan)",
-        "[Missouri SHIP](https://www.missouriship.org/)"
-      ],
-      "ordered": false
+        "[Missouri SHIP](https://www.missouriship.org/)",
+        "[Missouri Family Support Division eligibility chart, Appendix K](https://dssmanuals.mo.gov/wp-content/uploads/2018/10/appendix_k.pdf)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Do I need a new Missouri application if I already have MO HealthNet?",
-      "a": "The state provides a change-report route to request adding MSP to an existing MO HealthNet case. An FSD Resource Center can also help."
+      "q": "Can I use MORx before a membership card arrives?",
+      "a": "Missouri issues no MORx card. Show your Medicare card and tell the pharmacy you participate."
     },
     {
-      "q": "Does MORx pay the Medicare Part D premium?",
-      "a": "No. The state’s FAQ distinguishes MORx prescription cost assistance from payment of a Part D premium."
+      "q": "Will MORx pay half of my Part D premium?",
+      "a": "No. The 50% benefit applies to eligible out-of-pocket medication costs."
     },
     {
-      "q": "Can I assume MORx works with a 90-day mail-order prescription?",
-      "a": "No. The FAQ limits fills to 31 days and says MORx does not work with mail-order pharmacies. Confirm the arrangement with the pharmacy and program."
+      "q": "Does my spend down carry over for MORx in January?",
+      "a": "Missouri applies the requirement by calendar year. Confirm when you first meet it in the new year."
     }
   ],
   "sources": [
@@ -345,6 +244,11 @@
     [
       "Missouri SHIP",
       "https://www.missouriship.org/"
+    ],
+    [
+      "Missouri Family Support Division eligibility chart, Appendix K",
+      "https://dssmanuals.mo.gov/wp-content/uploads/2018/10/appendix_k.pdf"
     ]
-  ]
+  ],
+  "modified": "2026-12-22"
 }

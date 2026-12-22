@@ -1,0 +1,22 @@
+[
+  {
+    "u": "https://www.medicaid.alabama.gov/content/7.0_Providers/7.1_Third_Party/7.1.3_Medicare-Related_Programs.aspx",
+    "status": 200,
+    "title": "Alabama Medicaid"
+  },
+  {
+    "u": "https://medicaid.alabama.gov/content/10.0_contact/10.2_Applicant_Contacts.aspx",
+    "status": 200,
+    "title": "Alabama Medicaid"
+  },
+  {
+    "u": "https://www.medicaid.alabama.gov/content/3.0_Apply/3.2_Qualifying/3.2.6_Help_Paying_Medicare.aspx",
+    "status": 200,
+    "title": "Alabama Medicaid"
+  },
+  {
+    "u": "https://medicaid.alabama.gov/documents/3.0_Apply/3.2_Qualifying_Medicaid/3.2_Medicaid_Income_Limits_2026_3-11-26.pdf",
+    "status": 200,
+    "title": ""
+  }
+]

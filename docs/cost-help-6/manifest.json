@@ -1,0 +1,27 @@
+[
+  {
+    "key": "arizona-cost-help",
+    "slug": "arizona",
+    "path": "/medicare-by-state/arizona/help-paying-medicare-costs/"
+  },
+  {
+    "key": "maine-cost-help",
+    "slug": "maine",
+    "path": "/medicare-by-state/maine/help-paying-medicare-costs/"
+  },
+  {
+    "key": "alabama-cost-help",
+    "slug": "alabama",
+    "path": "/medicare-by-state/alabama/help-paying-medicare-costs/"
+  },
+  {
+    "key": "missouri-cost-help",
+    "slug": "missouri",
+    "path": "/medicare-by-state/missouri/help-paying-medicare-costs/"
+  },
+  {
+    "key": "south-carolina-cost-help",
+    "slug": "south-carolina",
+    "path": "/medicare-by-state/south-carolina/help-paying-medicare-costs/"
+  }
+]

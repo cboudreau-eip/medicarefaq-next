@@ -1,0 +1,128 @@
+[
+  {
+    "u": "https://aging.sc.gov/programs-initiatives/medicare-and-medicare-fraud",
+    "status": 200,
+    "url": "https://aging.sc.gov/programs-initiatives/medicare-and-medicare-fraud"
+  },
+  {
+    "u": "https://www.scdhhs.gov/members/getting-started",
+    "status": 200,
+    "url": "https://www.scdhhs.gov/members/getting-started"
+  },
+  {
+    "u": "https://www.scdhhs.gov/members/annual-reviews/resources",
+    "status": 200,
+    "url": "https://www.scdhhs.gov/members/annual-reviews/resources"
+  },
+  {
+    "u": "https://www.scdhhs.gov/members/program-eligibility-and-income-limits",
+    "status": 200,
+    "url": "https://www.scdhhs.gov/members/program-eligibility-and-income-limits"
+  },
+  {
+    "u": "https://dssmanuals.mo.gov/wp-content/uploads/2018/10/appendix_k.pdf",
+    "status": 200,
+    "url": "https://dssmanuals.mo.gov/wp-content/uploads/2018/10/appendix_k.pdf"
+  },
+  {
+    "u": "https://www.missouriship.org/",
+    "status": 200,
+    "url": "https://www.missouriship.org/"
+  },
+  {
+    "u": "https://dss.mo.gov/healthcare/seniors-disabled",
+    "status": 200,
+    "url": "https://dss.mo.gov/healthcare/seniors-disabled"
+  },
+  {
+    "u": "https://dss.mo.gov/mhd/morx-general-faqs",
+    "status": 200,
+    "url": "https://dss.mo.gov/mhd/morx-general-faqs"
+  },
+  {
+    "u": "https://www.medicaid.alabama.gov/content/7.0_Providers/7.1_Third_Party/7.1.3_Medicare-Related_Programs.aspx",
+    "error": "fetch failed"
+  },
+  {
+    "u": "https://medicaid.alabama.gov/content/10.0_contact/10.2_Applicant_Contacts.aspx",
+    "error": "fetch failed"
+  },
+  {
+    "u": "https://www.medicaid.alabama.gov/content/3.0_Apply/3.2_Qualifying/3.2.6_Help_Paying_Medicare.aspx",
+    "error": "fetch failed"
+  },
+  {
+    "u": "https://medicaid.alabama.gov/documents/3.0_Apply/3.2_Qualifying_Medicaid/3.2_Medicaid_Income_Limits_2026_3-11-26.pdf",
+    "error": "fetch failed"
+  },
+  {
+    "u": "https://alabamaageline.gov/ship/",
+    "status": 200,
+    "url": "https://alabamaageline.gov/ship/"
+  },
+  {
+    "u": "https://www5.maine.gov/dhhs/ofi/applications-forms",
+    "status": 200,
+    "url": "https://www5.maine.gov/dhhs/ofi/applications-forms"
+  },
+  {
+    "u": "https://legislature.maine.gov/statutes/22/title22sec3174-LLL.html",
+    "status": 200,
+    "url": "https://legislature.maine.gov/statutes/22/title22sec3174-LLL.html"
+  },
+  {
+    "u": "https://www.cms.gov/about-cms/contact/directory/arizona-state-health-insurance-assistance-program-ship/1562011",
+    "status": 200,
+    "url": "https://www.cms.gov/about-cms/contact/directory/arizona-state-health-insurance-assistance-program-ship/1562011"
+  },
+  {
+    "u": "https://www1.maine.gov/dhhs/oms/mainecare-options/older-adults-and-adults-with-disabilities",
+    "status": 200,
+    "url": "https://www1.maine.gov/dhhs/oms/mainecare-options/older-adults-and-adults-with-disabilities"
+  },
+  {
+    "u": "https://www3.maine.gov/dhhs/oads/get-support/older-adults-disabilities/older-adult-services/ship-medicare-assistance",
+    "status": 200,
+    "url": "https://www3.maine.gov/dhhs/oads/get-support/older-adults-disabilities/older-adult-services/ship-medicare-assistance"
+  },
+  {
+    "u": "https://www.medicare.gov/prescription-payment-plan",
+    "status": 200,
+    "url": "https://www.medicare.gov/prescription-payment-plan"
+  },
+  {
+    "u": "https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program",
+    "status": 200,
+    "url": "https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program"
+  },
+  {
+    "u": "https://www.ssa.gov/medicare/part-d-extra-help",
+    "status": 200,
+    "url": "https://www.ssa.gov/medicare/part-d-extra-help"
+  },
+  {
+    "u": "https://www.medicare.gov/basics/costs/help/medicare-savings-programs",
+    "status": 200,
+    "url": "https://www.medicare.gov/basics/costs/help/medicare-savings-programs"
+  },
+  {
+    "u": "https://www.azahcccs.gov/Members/GetCovered/Apply.html",
+    "status": 200,
+    "url": "https://www.azahcccs.gov/Members/GetCovered/Apply.html"
+  },
+  {
+    "u": "https://www.azahcccs.gov/Members/Downloads/Publications/DE-103.pdf",
+    "status": 200,
+    "url": "https://www.azahcccs.gov/Members/Downloads/Publications/DE-103.pdf"
+  },
+  {
+    "u": "https://epm.azahcccs.gov/epmplus/Policy/Chapter_400_AHCCCS_Medical_Assistance_Programs/MA0409.htm",
+    "status": 200,
+    "url": "https://epm.azahcccs.gov/epmplus/Policy/Chapter_400_AHCCCS_Medical_Assistance_Programs/MA0409.htm"
+  },
+  {
+    "u": "https://azahcccs.gov/Members/GetCovered/Categories/medicare.html",
+    "status": 200,
+    "url": "https://azahcccs.gov/Members/GetCovered/Categories/medicare.html"
+  }
+]

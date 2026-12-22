@@ -4,290 +4,181 @@
   "name": "Arizona",
   "title": "Help Paying Medicare Costs in Arizona",
   "seoTitle": "Help Paying Medicare Costs in Arizona",
-  "description": "Find Arizona Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
-  "checked": "December 7, 2026",
+  "description": "Use Arizona’s DE-103 form to request Medicare cost sharing, check AHCCCS income ranges and learn what to do if your card shows Part A only.",
+  "checked": "December 22, 2026",
   "date": "2026-12-07",
   "ship": "Arizona SHIP",
   "phone": "1-800-432-4040",
   "shipUrl": "https://www.cms.gov/about-cms/contact/directory/arizona-state-health-insurance-assistance-program-ship/1562011",
   "path": "/medicare-by-state/arizona/help-paying-medicare-costs/",
   "keyTakeaways": [
-    "Ask AHCCCS to distinguish Medicare premium assistance from full AHCCCS coverage; the benefits and enrollment arrangements are different.",
-    "Match the help to the cost: Medicare premiums, medical bills or prescriptions.",
-    "The optional insurance-comparison form does not apply for government assistance."
+    "Arizona can review a request for Medicare costs alone.",
+    "Missing Part B on your card does not automatically prevent an application.",
+    "The DE-103 income chart accounts for allowed deductions."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the Medicare cost you need help paying",
+      "text": "What if your Arizona Medicare card shows only Part A?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "In Arizona, the Arizona Health Care Cost Containment System (AHCCCS) handles Medicare cost-sharing assistance. Start by identifying whether you need help with a Medicare premium, medical cost sharing or prescriptions. A Medicare Savings Program decision is different from choosing an AHCCCS health plan or a Medicare insurance carrier."
+      "content": "If the price of Part B has kept you from enrolling, tell the Arizona Health Care Cost Containment System (AHCCCS) when you apply for help. Arizona has a process for people who have Part A and need help getting Part B started."
     },
     {
       "type": "table",
       "headers": [
-        "Cost causing difficulty",
-        "Where to start"
+        "What appears on your Medicare record",
+        "What to ask AHCCCS"
       ],
       "rows": [
         [
-          "Part B premium deducted from Social Security",
-          "State Medicare Savings Program screening"
+          "Part A with no Part B date",
+          "How the state handles a Part B premium request while enrollment is pending"
         ],
         [
-          "Medicare-covered medical deductibles or copays",
-          "Ask about QMB and any separate full-Medicaid eligibility"
+          "Both hospital and medical insurance",
+          "Whether help can extend to the amount you owe at appointments"
         ],
         [
-          "Prescription premiums or pharmacy bills",
-          "Extra Help and applicable state drug assistance"
-        ],
-        [
-          "An unclear notice or coverage choice",
-          "Arizona SHIP counseling"
+          "A premium for Part A",
+          "Whether you meet the Qualified Medicare Beneficiary requirements"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "For free counseling, contact [Arizona SHIP](https://www.cms.gov/about-cms/contact/directory/arizona-state-health-insurance-assistance-program-ship/1562011) at **1-800-432-4040**. For an overview of coverage choices, see the [Arizona Medicare hub](/medicare-by-state/arizona/). The optional form below compares insurance coverage; it does not submit an MSP, Medicaid or drug-assistance application."
+      "content": "The [AHCCCS eligibility manual](https://epm.azahcccs.gov/epmplus/Policy/Chapter_400_AHCCCS_Medical_Assistance_Programs/MA0409.htm) specifically allows an SLMB or QI-1 application before you receive Part B. Verify the actual start date with Medicare before relying on outpatient coverage."
+    },
+    {
+      "type": "paragraph",
+      "content": "For free counseling, call [Arizona SHIP](https://www.cms.gov/about-cms/contact/directory/arizona-state-health-insurance-assistance-program-ship/1562011) at **1-800-432-4040**. The plan comparison form below does not submit an application for financial assistance."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Medicare Savings Programs: the national framework",
+      "text": "Which costs does Arizona pick up?",
       "id": "medicare-savings-programs"
     },
     {
-      "type": "table",
-      "headers": [
-        "Program or benefit",
-        "What it generally helps pay",
-        "What to confirm"
-      ],
-      "rows": [
-        [
-          "QMB",
-          "Part A premium if owed, Part B premium and Medicare-covered medical cost sharing",
-          "Eligibility, effective date and QMB billing protection"
-        ],
-        [
-          "SLMB and QI-type assistance",
-          "Part B premium",
-          "The state category name, eligibility and renewal rules"
-        ],
-        [
-          "QDWI",
-          "Part A premium for certain disabled people returning to work",
-          "Whether this narrower working-disability pathway applies"
-        ],
-        [
-          "Full Medicaid",
-          "Potential additional benefits under separate rules",
-          "Whether you need a broader application or review"
-        ]
-      ]
+      "type": "paragraph",
+      "content": "Qualified Medicare Beneficiary (QMB) covers Part B premiums and any Part A premium due. For a Medicare-covered visit while QMB is active, the office cannot collect Medicare deductibles, coinsurance or copays from you. This protection applies even if you receive care through a Medicare Advantage HMO."
     },
     {
       "type": "paragraph",
-      "content": "QMB, SLMB and QI also qualify recipients for Part D Extra Help. QDWI is a different, narrower program; do not assume it provides the same package. [Medicare.gov explains the national framework](https://www.medicare.gov/basics/costs/help/medicare-savings-programs). Our [national Medicare Savings Programs guide](/faqs/medicare-savings-programs/) covers the program differences; use the state-specific instructions below for your application."
+      "content": "Specified Low-Income Medicare Beneficiary (SLMB) and Qualified Individual-1 (QI-1) pay the Part B premium alone. Both require that you receive Part A. The [national Medicare Savings Programs guide](/faqs/medicare-savings-programs/) explains annual renewal and limited funding for QI."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Arizona eligibility and state-specific rules",
+      "text": "How wages affect the DE-103 income check",
       "id": "eligibility"
     },
     {
       "type": "paragraph",
-      "content": "[AHCCCS Medicare cost-sharing guidance](https://azahcccs.gov/Members/GetCovered/Categories/medicare.html) lists Arizona residency, citizenship or qualified immigration status, a Social Security number or application for one, Medicare Part A entitlement and income requirements. Its chart is effective February 1, 2026; use the current agency calculation rather than treating a take-home Social Security deposit as gross income."
-    },
-    {
-      "type": "paragraph",
-      "content": "The [AHCCCS eligibility manual](https://epm.azahcccs.gov/epmplus/Policy/Chapter_400_AHCCCS_Medical_Assistance_Programs/MA0409.htm) explains that MSP eligibility does not require a separate aged, blind or disabled category. A person with Medicare because of end-stage renal disease can be considered if the other requirements are met. Do not assume everyone must be 65."
+      "content": "Arizona’s [cost assistance page](https://azahcccs.gov/Members/GetCovered/Categories/medicare.html) asks you to start with income before taxes. The state may allow a deduction for work expenses. The August 2026 DE-103 form shows these monthly ranges **after allowed deductions**."
     },
     {
       "type": "table",
       "headers": [
-        "Arizona question",
-        "What to establish"
+        "Program",
+        "Applicant alone",
+        "Applicant and spouse"
       ],
       "rows": [
         [
-          "Premium help or medical cost-sharing help?",
-          "Ask which MSP category the notice approves."
+          "QMB",
+          "Up to $1,330",
+          "Up to $1,804"
         ],
         [
-          "Medicare before age 65?",
-          "Have AHCCCS review Part A entitlement and the other MSP requirements."
+          "SLMB",
+          "$1,330.01 to $1,596",
+          "$1,804.01 to $2,164"
         ],
         [
-          "Already receive another AHCCCS benefit?",
-          "Ask whether the award is MSP-only or combined with full coverage."
+          "QI-1",
+          "$1,596.01 to $1,796",
+          "$2,164.01 to $2,435"
         ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "For example, an individual with $1,590 in income after deductions falls within the SLMB range. Bring pay records so AHCCCS can calculate the figure. Check the latest form for 2027 amounts."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Apply for Medicare costs alone or with health insurance",
+      "id": "apply"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Use [Health-e-Arizona Plus through AHCCCS](https://www.azahcccs.gov/Members/GetCovered/Apply.html) in English or Spanish. For paper filing, select the [DE-103 application](https://www.azahcccs.gov/Members/Downloads/Publications/DE-103.pdf).",
+        "On the August 2026 edition, keep the lettered instructions A through G. Complete and sign numbered pages 1 through 6 and attach the requested proof.",
+        "Send those pages to Medical Assistance Specialty Programs using the address on page D or fax them to 602-258-4619. Save the transmission receipt."
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "How to apply in Arizona",
-      "id": "apply"
-    },
-    {
-      "type": "paragraph",
-      "content": "Use [AHCCCS application instructions](https://www.azahcccs.gov/Members/GetCovered/Apply.html) to reach the correct application. The [DE-103 Medical Assistance and Medicare Cost Sharing application](https://www.azahcccs.gov/Members/Downloads/Publications/DE-103.pdf) addresses people who are Medicare eligible, age 65 or older, blind or disabled, and directs applicants to Health-e-Arizona Plus or the paper process."
-    },
-    {
-      "type": "paragraph",
-      "content": "Supply the requested income and identity records and identify existing Medicare and AHCCCS coverage. If you also need long-term care services, ask about the separate Arizona Long Term Care System process instead of assuming a Medicare cost-sharing request covers that need."
-    },
-    {
-      "type": "list",
-      "items": [
-        "Identify the expense and ask to be screened for all relevant assistance categories.",
-        "Use the official application route and gather the records it requests.",
-        "Keep a copy and submission confirmation; note where follow-up documents must go.",
-        "Read the decision for the category, effective date and any next steps."
-      ],
-      "ordered": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "MSP-only assistance and full AHCCCS coverage are different",
+      "text": "If Medicare began because of kidney disease",
       "id": "state-programs"
     },
     {
       "type": "paragraph",
-      "content": "AHCCCS describes different arrangements for QMB-only members and people who qualify for QMB plus another AHCCCS category. QMB-only services use its fee-for-service arrangement; combined coverage can involve an AHCCCS Complete Care plan. SLMB-only premium assistance does not itself enroll someone in an AHCCCS health plan."
-    },
-    {
-      "type": "paragraph",
-      "content": "Read the actual award before comparing a carrier’s dual-eligible plan. An MSP award alone does not establish eligibility for every plan marketed to people with Medicare and Medicaid. Ask the insurer to verify its required Medicaid category and check your providers."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: a Tucson resident receives a notice approving Medicare premium assistance and then sees advertising for a dual-eligible Medicare Advantage plan. The next step is to confirm the exact AHCCCS category and plan eligibility, not assume the notice grants full Medicaid benefits or requires a carrier change."
+      "content": "Arizona allows people with end-stage renal disease to qualify for savings assistance if they have Part A and meet the other rules. You do not have to wait for your 65th birthday. Review [Medicare under 65 in Arizona](/medicare-by-state/arizona/medicare-under-65/) if your eligibility or work situation changes."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Extra Help, pharmacy costs and QMB billing",
+      "text": "Check prescription help separately",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "If you are not automatically eligible for Extra Help, use [Social Security’s Extra Help application](https://www.ssa.gov/medicare/part-d-extra-help) to request screening. Extra Help assists with Part D costs; it does not replace the state application for Medicare premium assistance. State MSP and direct federal Extra Help applications have different eligibility processes."
-    },
-    {
-      "type": "paragraph",
-      "content": "If you have QMB and receive a bill for Medicare-covered medical cost sharing, show the provider your Medicare and Medicaid/QMB information and request a billing review for the service date. Keep copies of the bill and notices. [CMS describes the federal QMB billing protection](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program). Noncovered services are a separate issue; ask what the bill is for before assuming every charge is prohibited."
-    },
-    {
-      "type": "paragraph",
-      "content": "The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) spreads covered drug payments across the calendar year. It does not reduce the total drug cost. When affordability is the problem, check assistance and coverage before treating payment spreading as a discount."
+      "content": "QMB, SLMB and QI-1 automatically qualify you for Extra Help with Part D. If you need a decision while AHCCCS reviews your case, [Social Security accepts separate applications](https://www.ssa.gov/medicare/part-d-extra-help). Monthly billing through the Medicare Prescription Payment Plan can spread costs but leaves the total unchanged."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare plans and carriers after checking assistance",
+      "text": "Look beyond the Part B deduction",
       "id": "compare-plans"
     },
     {
       "type": "paragraph",
-      "content": "An MSP award is not a Medicare Advantage policy or Medigap policy. A carrier’s advertised Part B premium reduction is not an MSP approval. Before changing insurance, confirm what assistance you receive and how it affects the comparison."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Coverage",
-        "Compare across carriers using the same inputs"
-      ],
-      "rows": [
-        [
-          "Medicare Advantage",
-          "Exact county and plan ID, doctors, hospitals, prescriptions, medical cost sharing and compatibility with Medicaid if applicable"
-        ],
-        [
-          "Part D",
-          "The same drug names, doses, quantities and pharmacies; estimated annual cost after confirmed assistance"
-        ],
-        [
-          "Medigap",
-          "State-specific benefit design, actual premium, enrollment rights and whether the coverage is appropriate given other benefits"
-        ]
-      ]
-    },
-    {
-      "type": "paragraph",
-      "content": "For policy information, see the [Arizona Medicare Supplement guide](/medicare-supplement-plans/arizona/). Compare the entire year’s expected expense, not just a premium. Ask the plan and the assistance program to explain coordination before changing or canceling coverage. This guide does not rank carriers or recommend a plan for every resident."
-    },
-    {
-      "type": "paragraph",
-      "content": "For a drug-by-drug comparison, use the [Arizona Part D guide](/medicare-part-d/arizona/). Confirm your Extra Help status before comparing the same medications and pharmacies across plans."
+      "content": "For a Medicare HMO, check any extra premium for optional benefits. For [Arizona Part D coverage](/medicare-part-d/arizona/), compare a refill at your usual pharmacy with a preferred location after Extra Help. If you carry [Arizona Medigap insurance](/medicare-supplement-plans/arizona/), ask SHIP about your existing benefits before making a change."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What differs nationally, by state and locally",
+      "text": "Where to get help completing DE-103",
       "id": "differences"
     },
     {
-      "type": "table",
-      "headers": [
-        "Level",
-        "What to check"
-      ],
-      "rows": [
-        [
-          "National",
-          "Medicare benefit framework, QMB billing protections and federal Extra Help"
-        ],
-        [
-          "Arizona",
-          "MSP income/resource rules, application procedures and the state programs described above"
-        ],
-        [
-          "County or local agency",
-          "Where to submit documents, obtain counseling and resolve a case question; statewide eligibility is not a separate county benefit"
-        ],
-        [
-          "Plan service area and pharmacy",
-          "Advantage availability, provider access and your actual drug costs may vary even when assistance rules are statewide"
-        ]
-      ]
+      "type": "paragraph",
+      "content": "Call 602-417-5010 and choose option 5 or use 1-800-528-0142 for form questions. The [Arizona Medicare hub](/medicare-by-state/arizona/) covers plan choices and local resources."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "After applying: notices, renewals and unresolved bills",
+      "text": "Check the effective dates on both records",
       "id": "follow-up"
     },
     {
       "type": "paragraph",
-      "content": "Keep AHCCCS eligibility notices separate from insurance enrollment materials. If a premium continues to be deducted, ask the agency to confirm the benefit start date and payment status. Bring unresolved medical bills and the service dates to AHCCCS or a SHIP counselor so the review uses the coverage actually in effect."
-    },
-    {
-      "type": "paragraph",
-      "content": "Keep a folder with the application, income evidence, notices, case number and notes from calls. Ask the agency to explain a decision you do not understand and follow the notice’s review or appeal deadlines. Applying for help does not itself cancel an insurance plan or stop a bill. If a pharmacy or medical bill remains unresolved, bring that specific bill to your counselor."
-    },
-    {
-      "type": "paragraph",
-      "content": "Starting Medicare before 65? Read [Medicare Under 65 in Arizona: Eligibility and Coverage](/medicare-by-state/arizona/medicare-under-65/) for state supplement access, enrollment timing and coverage comparisons."
+      "content": "Compare your AHCCCS notice with your Medicare enrollment record. If the Part B dates differ, contact the state with both documents and ask which month premium payments begin."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review date",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 7, 2026. Figures labeled 2026 are not 2027 eligibility limits. Check the official program instructions and the effective date on your notice before applying or changing coverage. Examples are illustrative; agencies determine individual eligibility."
     },
     {
       "type": "list",
@@ -301,22 +192,21 @@
         "[CMS QMB billing protection](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program)",
         "[Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan)",
         "[Arizona SHIP](https://www.cms.gov/about-cms/contact/directory/arizona-state-health-insurance-assistance-program-ship/1562011)"
-      ],
-      "ordered": false
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Can someone under 65 request Arizona Medicare cost-sharing assistance?",
-      "a": "Yes. AHCCCS considers Medicare entitlement and the other MSP requirements; applicants do not all have to be 65."
+      "q": "Can I submit DE-103 just for Medicare savings?",
+      "a": "Yes. Arizona lists the form for people requesting Medicare cost sharing alone as well as those seeking AHCCCS health insurance."
     },
     {
-      "q": "Does Arizona MSP approval automatically give me full AHCCCS coverage?",
-      "a": "No. Medicare cost-sharing assistance and full AHCCCS eligibility are different determinations. Read the category on your notice."
+      "q": "Does QMB pay for extra HMO benefits?",
+      "a": "Optional benefits can carry their own charges. Ask the plan to identify the service before paying a disputed charge."
     },
     {
-      "q": "Where do I start an Arizona Medicare cost-sharing application?",
-      "a": "Use AHCCCS’s official application instructions for Health-e-Arizona Plus or the DE-103 application and follow the current submission directions."
+      "q": "What should I do if my doctor collects a covered QMB copay?",
+      "a": "Keep the receipt and show your QMB dates to the billing office. Ask for a refund and contact Medicare if the issue continues."
     }
   ],
   "sources": [
@@ -356,5 +246,6 @@
       "Arizona SHIP",
       "https://www.cms.gov/about-cms/contact/directory/arizona-state-health-insurance-assistance-program-ship/1562011"
     ]
-  ]
+  ],
+  "modified": "2026-12-22"
 }
