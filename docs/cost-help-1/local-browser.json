@@ -1,0 +1,128 @@
+[
+  {
+    "slug": "new-jersey",
+    "vw": 1440,
+    "sw": 1440,
+    "table": 976,
+    "footer": true,
+    "logo": true,
+    "statuses": []
+  },
+  {
+    "slug": "new-jersey",
+    "vw": 390,
+    "sw": 390,
+    "table": 374,
+    "footer": true,
+    "logo": true,
+    "statuses": []
+  },
+  {
+    "slug": "west-virginia",
+    "vw": 1440,
+    "sw": 1440,
+    "table": 976,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "west-virginia",
+    "vw": 390,
+    "sw": 390,
+    "table": 374,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "kentucky",
+    "vw": 1440,
+    "sw": 1440,
+    "table": 976,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "kentucky",
+    "vw": 390,
+    "sw": 390,
+    "table": 374,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "pennsylvania",
+    "vw": 1440,
+    "sw": 1440,
+    "table": 976,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "pennsylvania",
+    "vw": 390,
+    "sw": 390,
+    "table": 374,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "new-york",
+    "vw": 1440,
+    "sw": 1440,
+    "table": 976,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "new-york",
+    "vw": 390,
+    "sw": 390,
+    "table": 374,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401,
+      401,
+      401
+    ]
+  }
+]

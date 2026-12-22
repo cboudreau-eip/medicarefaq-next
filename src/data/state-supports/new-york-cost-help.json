@@ -4,251 +4,188 @@
   "name": "New York",
   "title": "Help Paying Medicare Costs in New York",
   "seoTitle": "Help Paying Medicare Costs in New York",
-  "description": "Compare Medicare premium and prescription assistance in New York, review state programs and find official applications and free counseling.",
-  "checked": "December 4, 2026",
+  "description": "Check New York’s 2026 Medicare Savings Program income limits, apply without an asset test and see how EPIC coordinates with your Part D drug plan.",
+  "checked": "December 22, 2026",
   "date": "2026-12-04",
   "ship": "New York HIICAP",
   "phone": "1-800-701-0501",
   "shipUrl": "https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap",
   "path": "/medicare-by-state/new-york/help-paying-medicare-costs/",
   "keyTakeaways": [
-    "Choose assistance by the expense: Medicare premiums, medical bills or prescription costs.",
-    "State prescription assistance and federal Extra Help have different rules.",
-    "Apply through official agencies. The optional comparison form does not apply for benefits."
+    "New York has no resource test for its Medicare Savings Program.",
+    "The state’s QMB and QI figures are higher than the standard federal screening amounts.",
+    "EPIC uses prior-year household income and requires active Part D coverage to pay benefits."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the cost you need help paying",
+      "text": "Could you qualify in New York if you have savings?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "A Part B deduction from Social Security, an unpaid medical bill and an expensive refill may call for different applications. Write down which cost is causing difficulty and gather the related notice or bill. You can ask about several programs without first buying a different insurance plan."
+      "content": "A New Yorker who kept a retirement account after leaving work may have ruled out help based on a Medicaid resource chart. New York does not test savings or other resources for the Medicare Savings Program (MSP). Full Medicaid has a separate financial review."
     },
     {
       "type": "table",
       "headers": [
-        "Cost or concern",
-        "Where to start"
+        "If you need help with",
+        "Start with"
       ],
       "rows": [
         [
-          "Part B premium",
-          "State Medicare Savings Program screening"
+          "Premiums withheld from Social Security",
+          "New York MSP income review"
         ],
         [
-          "Medicare deductibles and copays",
-          "Ask about QMB and full Medicaid eligibility"
+          "Coinsurance for Medicare-covered treatment",
+          "Qualified Medicare Beneficiary status"
         ],
         [
-          "Prescription premiums and refills",
-          "Federal Extra Help plus the state prescription programs below"
-        ],
-        [
-          "Understanding notices or comparing coverage",
-          "New York HIICAP counseling"
+          "Pharmacy expenses after 65",
+          "Extra Help and New York EPIC"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "For free help, contact [New York HIICAP](https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap) at **1-800-701-0501**. The optional coverage-comparison form below is separate from government benefit applications."
+      "content": "For free counseling, call [New York HIICAP](https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap) at **1-800-701-0501**. The plan comparison form below does not submit an application for financial assistance."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "New York Medicare Savings Programs: use state limits",
+      "text": "Use New York’s monthly income figures",
       "id": "medicare-savings-programs"
     },
     {
       "type": "paragraph",
-      "content": "New York’s [2026 Department of Health chart](https://www.health.ny.gov/health_care/medicaid/program/update/savingsprogram/medicaresavingsprogram) lists QMB and QI income standards above the federal screening figures. Use the state’s calculation instead of assuming you are ineligible from a national table."
+      "content": "For 2026 the state lists two MSP categories. Qualified Medicare Beneficiary (QMB) pays Medicare premiums when owed and protects you from being billed for covered Part A and B cost sharing. Qualifying Individual (QI) pays the Part B premium. QI requires Part A and is unavailable to people eligible for Medicaid."
     },
     {
       "type": "table",
       "headers": [
-        "2026 monthly income screening",
+        "New York 2026 monthly screen",
         "Single",
         "Couple"
       ],
       "rows": [
         [
-          "QMB: state figure including $20 disregard",
-          "$1,856",
-          "$2,509"
+          "QMB including the $20 allowance",
+          "At or below $1,856",
+          "At or below $2,509"
         ],
         [
-          "QI: state figure including $20 disregard",
-          "$2,494",
-          "$3,375"
+          "QI upper boundary including the $20 allowance",
+          "Below $2,494",
+          "Below $3,375"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "These figures already include the $20 disregard; do not add it again. QMB can pay Part A/B premiums and medical cost sharing. QI pays Part B premiums and cannot be combined with Medicaid. The same state page lists separate resource limits for full Medicaid: do not confuse that program with MSP screening. Ask the agency to review income exclusions and the program that fits your household."
+      "content": "The [state income table](https://www.health.ny.gov/health_care/medicaid/program/update/savingsprogram/medicaresavingsprogram.htm) shows the base amounts alongside a column with the $20 disregard. The figures here already include it. A single person with $2,100 in monthly income and no further adjustments would be above QMB but within the QI income range. Let the state confirm the calculation before relying on it."
+    },
+    {
+      "type": "paragraph",
+      "content": "Use the [national Medicare Savings Programs overview](/faqs/medicare-savings-programs/) to understand the benefits. Apply New York’s figures when deciding whether to file, including if you have [Medicare before 65](/medicare-by-state/new-york/medicare-under-65/)."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "EPIC: New York help with prescriptions",
+      "text": "How EPIC’s two plans work",
       "id": "epic"
     },
     {
       "type": "paragraph",
-      "content": "EPIC is New York prescription assistance for eligible residents age 65 or older who are enrolled in or eligible for Part D. It supplements drug coverage and is not a replacement Part D policy. The [2026 EPIC program schedule](https://www.health.ny.gov/health_care/epic/member_info/program_highlights_2026.htm) sets the following annual income bands."
-    },
-    {
-      "type": "paragraph",
-      "content": "EPIC eligibility also requires that you are not receiving full Medicaid benefits. Its income assessment uses the previous year, and you must actually have Part D to receive EPIC benefits. See the [official EPIC eligibility rules](https://www.health.ny.gov/health_care/epic/eligibility)."
+      "content": "New York’s Elderly Pharmaceutical Insurance Coverage program uses the previous year’s household income. Applicants must live in New York, be 65 or older, qualify for Part D or already have it, and be outside full Medicaid. You need active Part D enrollment before EPIC benefits can pay."
     },
     {
       "type": "table",
       "headers": [
-        "EPIC option",
+        "2026 EPIC schedule",
         "Single annual income",
-        "Married annual income",
-        "How it works"
+        "Married annual income"
       ],
       "rows": [
         [
           "Fee Plan",
           "Up to $20,000",
-          "Up to $26,000",
-          "Annual fee based on income; covered-drug copays apply"
+          "Up to $26,000"
         ],
         [
           "Deductible Plan",
-          "$20,001–$75,000",
-          "$26,001–$100,000",
-          "Annual EPIC deductible based on income before EPIC copays apply"
+          "$20,001 to $75,000",
+          "$26,001 to $100,000"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "The EPIC deductible is separate from a Part D deductible. Premium assistance depends on income and the plan; it does not mean any carrier’s full premium is covered. Ask EPIC to explain your fee or deductible, premium help, and how Extra Help affects your benefits before choosing a plan."
+      "content": "A single member with $22,500 in qualifying income falls in the Deductible Plan and can still qualify for help with a drug premium. The [2026 EPIC schedule](https://www.health.ny.gov/health_care/epic/member_info/program_highlights_2026.htm) offers premium assistance up to the state’s basic plan benchmark for incomes up to $23,000 single or $29,000 married. A premium above that cap leaves a balance."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Apply for New York help",
+      "text": "Where New York City and county residents apply",
       "id": "apply"
     },
     {
       "type": "list",
+      "ordered": true,
       "items": [
-        "For MSP, use the application and instructions on the [Department of Health MSP page](https://www.health.ny.gov/health_care/medicaid/program/update/savingsprogram/medicaresavingsprogram). It identifies NY State of Health online applications and paper submission to your local Department of Social Services; New York City residents use HRA. Call the Medicaid Helpline at 1-800-541-2831 for routing help.",
-        "For prescription assistance, start at the [official EPIC site](https://www.health.ny.gov/health_care/epic/) or call 1-800-332-3742 (TTY 1-800-290-9138). Have prior-year income and current drug-plan information ready.",
-        "Ask HIICAP to help you compare the assistance routes. Keep separate confirmations for MSP, EPIC and any Extra Help application."
-      ],
-      "ordered": true
+        "Start on the [New York MSP application page](https://www.health.ny.gov/health_care/medicaid/program/update/savingsprogram/medicaresavingsprogram.htm). Apply online through NY State of Health or print DOH-4328. Gather your Medicare details and current income documentation.",
+        "For a paper filing, use the local social services department where you live. In New York City, check the Human Resources Administration route. Call the Medicaid Helpline at **1-800-541-2831** to confirm where to send it.",
+        "Use the separate [EPIC application service](https://www.health.ny.gov/health_care/epic/application_contact.htm) for drug assistance. Call **1-800-332-3742** for help identifying the income year or checking your enrollment."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Extra Help, medical bills and other assistance",
+      "text": "Which deductible did the pharmacist mean?",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "Extra Help reduces Part D costs. QMB, SLMB and QI recipients qualify automatically; full Medicaid and SSI can also establish automatic eligibility. If you are not automatically eligible, use [Social Security’s Extra Help application](https://www.ssa.gov/medicare/part-d-extra-help). You may apply before or after joining Part D. Have financial information for yourself and your spouse available."
+      "content": "The Part D deductible and an EPIC deductible are separate. If an early refill costs more than expected, ask the pharmacist how much the drug plan credited to its deductible. Then ask EPIC how much remains before its secondary benefits begin. Keep the prescription receipt showing each payment."
     },
     {
       "type": "paragraph",
-      "content": "If you receive QMB and a provider bills you for Medicare-covered medical cost sharing, request a billing review. Show proof of QMB eligibility for the service date, keep copies and call 1-800-MEDICARE if needed. [CMS explains the QMB protection](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program). Charges for noncovered services are a separate matter."
-    },
-    {
-      "type": "paragraph",
-      "content": "The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) spreads covered drug payments across the calendar year; it does not lower your total cost. Ask about assistance first when affordability is the problem. Full Medicaid also has its own eligibility rules and may cover services beyond Medicare."
+      "content": "MSP enrollment automatically qualifies you for federal Extra Help. If you receive full Extra Help, EPIC waives the Fee Plan charge. If you do not have an MSP decision, [apply directly for Extra Help](https://www.ssa.gov/medicare/part-d-extra-help). A Medicare Prescription Payment Plan arrangement changes the payment schedule without reducing total charges."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare plans and carriers after checking assistance",
+      "text": "Compare the same medicine under two carriers",
       "id": "plan-comparisons"
     },
     {
       "type": "paragraph",
-      "content": "An assistance award is not an insurance policy. A Medicare Advantage plan for people with both Medicare and Medicaid does not itself enroll you in Medicaid. Likewise, a low premium or a Part B premium reduction advertised by a carrier is not an MSP approval."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "If you are comparing…",
-        "Check before choosing"
-      ],
-      "rows": [
-        [
-          "Part D carriers",
-          "Your exact medicines, formulary restrictions, pharmacy, annual cost and premium after assistance"
-        ],
-        [
-          "Medicare Advantage carriers",
-          "Eligibility, doctors and hospitals, medical cost sharing, drug coverage and coordination with Medicaid"
-        ],
-        [
-          "Medigap carriers",
-          "Your enrollment rights, same-letter benefits and actual quoted premium; Medigap is not income-based assistance"
-        ]
-      ]
+      "content": "Price the full year using [New York Part D plans](/medicare-part-d/new-york/) and your actual pharmacy. For each option, write down the premium remaining after any subsidies, the formulary tier and the cost of the first and later refills. Ask EPIC to verify the estimate if you are changing drug plans."
     },
     {
       "type": "paragraph",
-      "content": "Read the [New York Medicare hub](/medicare-by-state/new-york/) for coverage choices and our [New York Medicare Supplement guide](/medicare-supplement-plans/new-york/) for Medigap details. The [national MSP guide](/faqs/medicare-savings-programs/) explains federal program differences. Do not cancel existing coverage until any replacement and benefit coordination are confirmed."
+      "content": "For hospital or office bills, review [New York Medigap coverage](/medicare-supplement-plans/new-york/) separately. EPIC does not pay a specialist’s Medicare coinsurance. A QMB enrollee who receives that charge should ask the provider to verify eligibility on the treatment date and remove the covered amount."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "After applying: keep notices and follow up",
+      "text": "Keep the renewal dates separate",
       "id": "after-applying"
     },
     {
-      "type": "list",
-      "items": [
-        "Save the application confirmation and copies of requested documents.",
-        "Respond to verification requests by the date on the notice.",
-        "Read the decision for the program, effective date, renewal requirements and appeal instructions.",
-        "Ask the agency how approval affects current bills and premium deductions. Do not assume every earlier expense will be repaid."
-      ],
-      "ordered": true
+      "type": "paragraph",
+      "content": "Track your QI renewal each year. If the state sends a QMB or QI approval but Part B still comes out of your payment, ask which month the state reported to Medicare. For EPIC, keep the member notice showing your fee or deductible and update the program when prescription coverage changes."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What is national, state-specific or local?",
+      "text": "Finding a counselor in your county",
       "id": "state-county-national"
     },
     {
-      "type": "table",
-      "headers": [
-        "Level",
-        "What differs"
-      ],
-      "rows": [
-        [
-          "National",
-          "Medicare coverage rules, federal Extra Help and QMB billing protection"
-        ],
-        [
-          "New York",
-          "State assistance programs, eligibility calculations and application administration"
-        ],
-        [
-          "County and individual plan",
-          "Counseling office and application help; Medicare Advantage availability and provider networks. Pharmacy costs depend on the plan and location."
-        ]
-      ]
-    },
-    {
       "type": "paragraph",
-      "content": "For a separate comparison of prescription coverage, see our [New York Part D guide](/medicare-part-d/new-york/), including 2027 plan IDs, premiums and pharmacy checks. Apply any assistance eligibility to your own comparison."
-    },
-    {
-      "type": "paragraph",
-      "content": "Starting Medicare before 65? Read [Medicare Under 65 in New York: Eligibility and Coverage](/medicare-by-state/new-york/medicare-under-65/) for state supplement access, enrollment timing and coverage comparisons."
+      "content": "When you call HIICAP, say the county where you need help. A local counselor can compare an insurer’s pharmacy list with the stores near your home and help interpret a bill. The [New York Medicare hub](/medicare-by-state/new-york/) covers your wider coverage choices."
     },
     {
       "type": "heading",
@@ -257,47 +194,39 @@
       "id": "sources"
     },
     {
-      "type": "paragraph",
-      "content": "Sources checked December 4, 2026. Eligibility and plan details can change. Confirm the coverage year and your own circumstances before applying or enrolling."
-    },
-    {
       "type": "list",
       "items": [
-        "[New York 2026 MSP standards](https://www.health.ny.gov/health_care/medicaid/program/update/savingsprogram/medicaresavingsprogram)",
+        "[New York 2026 MSP standards](https://www.health.ny.gov/health_care/medicaid/program/update/savingsprogram/medicaresavingsprogram.htm)",
         "[EPIC 2026 schedule](https://www.health.ny.gov/health_care/epic/member_info/program_highlights_2026.htm)",
-        "[EPIC applications](https://www.health.ny.gov/health_care/epic/)",
+        "[EPIC applications](https://www.health.ny.gov/health_care/epic/application_contact.htm)",
         "[New York HIICAP](https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap)",
         "[Federal MSPs](https://www.medicare.gov/basics/costs/help/medicare-savings-programs)",
         "[Extra Help applications](https://www.ssa.gov/medicare/part-d-extra-help)",
         "[QMB billing protections](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program)",
         "[Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan)",
-        "[EPIC eligibility](https://www.health.ny.gov/health_care/epic/eligibility)"
-      ],
-      "ordered": false
+        "[EPIC eligibility](https://www.health.ny.gov/health_care/epic/eligibility.htm)",
+        "[New York MSP resource and enrollment rules](https://www.health.ny.gov/health_care/medicaid/program/update/savingsprogram/)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Is EPIC the same as Medicare Part D?",
-      "a": "No. EPIC is New York assistance that works with Part D for eligible older residents. A Part D plan provides the drug coverage; EPIC can help with eligible costs according to its own rules."
+      "q": "Will owning a second bank account prevent MSP approval?",
+      "a": "New York has no MSP asset test. Report income as instructed, including any income from savings. Full Medicaid uses different rules."
     },
     {
-      "q": "Should I use federal MSP income limits for New York?",
-      "a": "Use New York’s current state guidance and request an eligibility review. Its published MSP income standards differ from the federal screening table."
+      "q": "Does QMB automatically rule out EPIC?",
+      "a": "QMB can be approved on its own or with full Medicaid. Check which you have. Full Medicaid prevents EPIC eligibility."
     },
     {
-      "q": "Does MedicareFAQ’s comparison form apply for financial assistance?",
-      "a": "No. Use the official state application or Social Security for benefit applications. The optional form is for comparing Medicare insurance coverage."
-    },
-    {
-      "q": "Should I switch carriers to receive assistance?",
-      "a": "Applying for assistance does not require buying a plan through this website. After a benefit decision, review how your existing plan coordinates with that assistance before changing coverage."
+      "q": "Can I enroll in EPIC between Medicare election periods?",
+      "a": "New York accepts applications throughout the year. If you need Part D, ask EPIC how to use the enrollment opportunity after approval. Benefits wait until drug coverage is active."
     }
   ],
   "sources": [
     [
       "New York 2026 MSP standards",
-      "https://www.health.ny.gov/health_care/medicaid/program/update/savingsprogram/medicaresavingsprogram"
+      "https://www.health.ny.gov/health_care/medicaid/program/update/savingsprogram/medicaresavingsprogram.htm"
     ],
     [
       "EPIC 2026 schedule",
@@ -305,7 +234,7 @@
     ],
     [
       "EPIC applications",
-      "https://www.health.ny.gov/health_care/epic/"
+      "https://www.health.ny.gov/health_care/epic/application_contact.htm"
     ],
     [
       "New York HIICAP",
@@ -329,7 +258,12 @@
     ],
     [
       "EPIC eligibility",
-      "https://www.health.ny.gov/health_care/epic/eligibility"
+      "https://www.health.ny.gov/health_care/epic/eligibility.htm"
+    ],
+    [
+      "New York MSP resource and enrollment rules",
+      "https://www.health.ny.gov/health_care/medicaid/program/update/savingsprogram/"
     ]
-  ]
+  ],
+  "modified": "2026-12-22"
 }

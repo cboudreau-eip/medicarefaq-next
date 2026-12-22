@@ -1,0 +1,219 @@
+{
+  "checked": "2026-12-22T16:06:37.658Z",
+  "base": "http://localhost:3042",
+  "ok": true,
+  "results": [
+    {
+      "key": "new-jersey-cost-help",
+      "url": "http://localhost:3042/medicare-by-state/new-jersey/help-paying-medicare-costs/",
+      "words": 972,
+      "ctaFraction": 0.205,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "west-virginia-cost-help",
+      "url": "http://localhost:3042/medicare-by-state/west-virginia/help-paying-medicare-costs/",
+      "words": 1038,
+      "ctaFraction": 0.195,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "kentucky-cost-help",
+      "url": "http://localhost:3042/medicare-by-state/kentucky/help-paying-medicare-costs/",
+      "words": 1040,
+      "ctaFraction": 0.195,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "pennsylvania-cost-help",
+      "url": "http://localhost:3042/medicare-by-state/pennsylvania/help-paying-medicare-costs/",
+      "words": 999,
+      "ctaFraction": 0.198,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "new-york-cost-help",
+      "url": "http://localhost:3042/medicare-by-state/new-york/help-paying-medicare-costs/",
+      "words": 1034,
+      "ctaFraction": 0.183,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-jersey/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/new-jersey/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/new-jersey/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-jersey/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/west-virginia/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/west-virginia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/west-virginia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/west-virginia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/kentucky/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/kentucky/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/kentucky/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/kentucky/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/pennsylvania/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/pennsylvania/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/pennsylvania/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/pennsylvania/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-york/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/new-york/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/new-york/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-york/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}

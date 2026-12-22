@@ -4,241 +4,199 @@
   "name": "New Jersey",
   "title": "Help Paying Medicare Costs in New Jersey",
   "seoTitle": "Help Paying Medicare Costs in New Jersey",
-  "description": "Compare Medicare premium and prescription assistance in New Jersey, review state programs and find official applications and free counseling.",
-  "checked": "December 4, 2026",
+  "description": "Use NJSave to check Medicare premium help, PAAD and Senior Gold. Compare New Jersey’s 2026 income limits, pharmacy costs and Part D premium rules.",
+  "checked": "December 22, 2026",
   "date": "2026-12-04",
   "ship": "New Jersey SHIP",
   "phone": "1-800-792-8820",
   "shipUrl": "https://www.nj.gov/humanservices/doas/services/q-z/ship/",
   "path": "/medicare-by-state/new-jersey/help-paying-medicare-costs/",
   "keyTakeaways": [
-    "Choose assistance by the expense: Medicare premiums, medical bills or prescription costs.",
-    "State prescription assistance and federal Extra Help have different rules.",
-    "Apply through official agencies. The optional comparison form does not apply for benefits."
+    "NJSave lets you request help with Medicare premiums and prescription costs in one application.",
+    "PAAD and Senior Gold use different income bands and different pharmacy charges.",
+    "Ask which Part D premiums PAAD will cover before choosing a plan."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the cost you need help paying",
+      "text": "Which New Jersey benefit could lower your bill?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "A Part B deduction from Social Security, an unpaid medical bill and an expensive refill may call for different applications. Write down which cost is causing difficulty and gather the related notice or bill. You can ask about several programs without first buying a different insurance plan."
+      "content": "A single New Jersey resident age 68 with $32,000 in annual income might look at the Medicare Savings Program limits and stop there. That would miss a chance to check Pharmaceutical Assistance to the Aged and Disabled (PAAD). The state uses a much higher income limit for that prescription program."
     },
     {
       "type": "table",
       "headers": [
-        "Cost or concern",
-        "Where to start"
+        "What you want to reduce",
+        "Ask NJSave to check"
       ],
       "rows": [
         [
-          "Part B premium",
-          "State Medicare Savings Program screening"
+          "Part B deduction from your benefit",
+          "Medicare Savings Programs"
         ],
         [
-          "Medicare deductibles and copays",
-          "Ask about QMB and full Medicaid eligibility"
+          "Costs for doctor visits covered by Medicare",
+          "Qualified Medicare Beneficiary status"
         ],
         [
-          "Prescription premiums and refills",
-          "Federal Extra Help plus the state prescription programs below"
-        ],
-        [
-          "Understanding notices or comparing coverage",
-          "New Jersey SHIP counseling"
+          "What you pay at the pharmacy",
+          "PAAD, Senior Gold and federal Extra Help"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "For free help, contact [New Jersey SHIP](https://www.nj.gov/humanservices/doas/services/q-z/ship/) at **1-800-792-8820**. The optional coverage-comparison form below is separate from government benefit applications."
+      "content": "For free counseling, call [New Jersey SHIP](https://www.nj.gov/humanservices/doas/services/q-z/ship/) at **1-800-792-8820**. The plan comparison form below does not submit an application for financial assistance."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "New Jersey Medicare Savings Programs",
+      "text": "Annual income and assets for Medicare Savings Programs",
       "id": "medicare-savings-programs"
     },
     {
       "type": "paragraph",
-      "content": "New Jersey’s [MSP page](https://www.nj.gov/humanservices/doas/services/l-p/msp/) lists QMB, SLMB and QI and directs applicants to NJSave. QMB helps with Medicare premiums and medical cost sharing; SLMB and QI pay Part B premiums. The state’s 2026 resource limits for these programs are **$9,950 single and $14,910 married**."
-    },
-    {
-      "type": "paragraph",
-      "content": "The state publishes annual income figures, while Medicare.gov presents monthly screening figures with different treatment of disregards. Do not mix the tables or multiply a rounded monthly number and treat it as the final state cutoff. Ask NJSave to review your household’s countable income and exclusions. See the [national MSP guide](/faqs/medicare-savings-programs/) for the federal comparison."
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Compare PAAD and Senior Gold",
-      "id": "paad-senior-gold"
+      "content": "New Jersey publishes annual income amounts. Use the [state’s 2026 table](https://www.nj.gov/humanservices/doas/services/l-p/msp/) when you apply. Compare your yearly income with the column for your household and report assets separately. The 2026 countable asset limits for all three programs are $9,950 for one person and $14,910 for a married couple."
     },
     {
       "type": "table",
       "headers": [
-        "2026 state prescription program",
-        "Single annual income",
-        "Married annual income",
-        "Covered-drug cost structure"
+        "2026 program",
+        "Single annual limit",
+        "Married annual limit"
+      ],
+      "rows": [
+        [
+          "Qualified Medicare Beneficiary (QMB)",
+          "$15,960",
+          "$21,640"
+        ],
+        [
+          "Specified Low-Income Medicare Beneficiary (SLMB)",
+          "$19,152",
+          "$25,968"
+        ],
+        [
+          "Qualifying Individual (QI)",
+          "$21,546",
+          "$29,214"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "SLMB and QI pay the Part B premium. QMB also covers a Part A premium if owed and protects you from charges for Medicare-covered deductibles, coinsurance and copayments. Let NJSave determine which income counts, especially if you receive wages. Read the [Medicare Savings Programs guide](/faqs/medicare-savings-programs/) for how the benefits differ."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "PAAD or Senior Gold at the pharmacy",
+      "id": "paad-senior-gold"
+    },
+    {
+      "type": "paragraph",
+      "content": "Both programs serve New Jersey residents 65 and older and people ages 18 through 64 receiving Social Security Title II disability benefits. If you have [Medicare before 65 in New Jersey](/medicare-by-state/new-jersey/medicare-under-65/), check your award letter for the benefit type."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "2026 annual income",
+        "Single",
+        "Married"
       ],
       "rows": [
         [
           "PAAD",
-          "Less than $54,943",
-          "Less than $62,390",
-          "$5 generic / $7 brand copay; a lower plan generic copay can apply"
+          "Below $54,943",
+          "Below $62,390"
         ],
         [
           "Senior Gold",
-          "$54,943–$64,943",
-          "$62,390–$72,390",
-          "$15 plus half the remaining cost; annual expense protections apply"
+          "$54,943 to $64,943",
+          "$62,390 to $72,390"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "[PAAD](https://www.nj.gov/humanservices/doas/services/l-p/paad/) is for New Jersey residents age 65 or older, or ages 18–64 receiving Social Security Title II disability benefits. Medicare-eligible members must enroll in Part D. PAAD pays premiums for qualifying drug plans under program rules; it does not promise to pay every plan’s full premium. Drugs must meet coverage requirements, and a nonformulary drug may require an exception."
+      "content": "With [PAAD](https://www.nj.gov/humanservices/doas/services/l-p/paad/), a covered generic generally costs $5 or the lower plan copay. A covered brand costs $7. If Part D excludes a medicine, ask the prescriber about a covered alternative or a medical necessity exception."
     },
     {
       "type": "paragraph",
-      "content": "[Senior Gold](https://www.nj.gov/humanservices/doas/services/q-z/senior-gold/) has a higher income band and a different copay formula. Eligible Medicare beneficiaries must have Part D and pay their own Part D premium. After qualifying annual out-of-pocket expenses exceed $2,000 single or $3,000 married, the program uses a $15 covered-prescription copay for the remainder of that eligibility period. Confirm how a claim counts before assuming it qualifies."
+      "content": "[Senior Gold](https://www.nj.gov/humanservices/doas/services/q-z/senior-gold/) generally charges $15 plus half the remaining covered cost. For example, if Senior Gold applies that formula to $95, you pay $55. Once eligible expenses exceed $2,000 for one person or $3,000 for a married couple, the charge drops to $15 per covered prescription for the rest of the eligibility period."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Apply through NJSave",
+      "text": "How to file through NJSave",
       "id": "apply"
     },
     {
-      "type": "paragraph",
-      "content": "[NJSave](https://www.nj.gov/humanservices/doas/assistance/njsave/index.shtml) screens applicants for multiple assistance programs. Use its official online application or paper instructions; call **1-800-792-9745** for help. Prepare household income, insurance and other requested eligibility information, and save your confirmation."
-    },
-    {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Ask which programs your application will consider: MSP, PAAD, Senior Gold and other available assistance have different tests.",
-        "Use accurate current insurance and income information; respond to requests for verification.",
-        "Ask [New Jersey SHIP](https://www.nj.gov/humanservices/doas/services/q-z/ship/) at **1-800-792-8820** for independent Medicare counseling, including coordination with a drug plan."
-      ],
-      "ordered": true
+        "Open [New Jersey’s NJSave page](https://www.nj.gov/humanservices/doas/assistance/njsave/index.shtml) and select the English or Spanish application. For help completing it, call **1-800-792-9745** or your county Area Agency on Aging.",
+        "Set out your Medicare and prescription cards, benefit letters and household financial records. Include your spouse’s information where requested.",
+        "Save the submission confirmation. When decisions arrive, note each program’s start date before estimating the next month’s bills."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Extra Help, medical bills and other assistance",
+      "text": "When Extra Help or QMB is missing from a bill",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "Extra Help reduces Part D costs. QMB, SLMB and QI recipients qualify automatically; full Medicaid and SSI can also establish automatic eligibility. If you are not automatically eligible, use [Social Security’s Extra Help application](https://www.ssa.gov/medicare/part-d-extra-help). You may apply before or after joining Part D. Have financial information for yourself and your spouse available."
+      "content": "Enrollment in QMB, SLMB or QI also qualifies you for federal Extra Help with Part D. If you are outside the state premium limits, you can still [apply through Social Security](https://www.ssa.gov/medicare/part-d-extra-help). The Medicare Prescription Payment Plan changes when you pay covered drug costs without reducing the total."
     },
     {
       "type": "paragraph",
-      "content": "If you receive QMB and a provider bills you for Medicare-covered medical cost sharing, request a billing review. Show proof of QMB eligibility for the service date, keep copies and call 1-800-MEDICARE if needed. [CMS explains the QMB protection](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program). Charges for noncovered services are a separate matter."
-    },
-    {
-      "type": "paragraph",
-      "content": "The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) spreads covered drug payments across the calendar year; it does not lower your total cost. Ask about assistance first when affordability is the problem. Full Medicaid also has its own eligibility rules and may cover services beyond Medicare."
+      "content": "If you get a medical bill for a date when QMB was active, show the office your eligibility notice and request a correction. A pharmacy copay follows separate rules."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare plans and carriers after checking assistance",
+      "text": "Compare the premium you would actually pay",
       "id": "plan-comparisons"
     },
     {
       "type": "paragraph",
-      "content": "An assistance award is not an insurance policy. A Medicare Advantage plan for people with both Medicare and Medicaid does not itself enroll you in Medicaid. Likewise, a low premium or a Part B premium reduction advertised by a carrier is not an MSP approval."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "If you are comparing…",
-        "Check before choosing"
-      ],
-      "rows": [
-        [
-          "Part D carriers",
-          "Your exact medicines, formulary restrictions, pharmacy, annual cost and premium after assistance"
-        ],
-        [
-          "Medicare Advantage carriers",
-          "Eligibility, doctors and hospitals, medical cost sharing, drug coverage and coordination with Medicaid"
-        ],
-        [
-          "Medigap carriers",
-          "Your enrollment rights, same-letter benefits and actual quoted premium; Medigap is not income-based assistance"
-        ]
-      ]
+      "content": "Ask two [New Jersey Part D carriers](/medicare-part-d/new-jersey/) to price your regular refills at your preferred pharmacy. PAAD pays certain standard basic plan premiums at or below the regional benchmark. An enhanced plan at or below the benchmark must also meet the state’s billing requirements. Confirm the specific plan with PAAD. Senior Gold members pay their own Part D premiums."
     },
     {
       "type": "paragraph",
-      "content": "Read the [New Jersey Medicare hub](/medicare-by-state/new-jersey/) for coverage choices and our [New Jersey Medicare Supplement guide](/medicare-supplement-plans/new-jersey/) for Medigap details. The [national MSP guide](/faqs/medicare-savings-programs/) explains federal program differences. Do not cancel existing coverage until any replacement and benefit coordination are confirmed."
+      "content": "If an Advantage plan includes prescriptions, check the exact plan ID with the program before making a change. A [New Jersey supplement](/medicare-supplement-plans/new-jersey/) helps with Original Medicare expenses and serves a different purpose from pharmacy assistance."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "After applying: keep notices and follow up",
+      "text": "After the first refill",
       "id": "after-applying"
     },
     {
-      "type": "list",
-      "items": [
-        "Save the application confirmation and copies of requested documents.",
-        "Respond to verification requests by the date on the notice.",
-        "Read the decision for the program, effective date, renewal requirements and appeal instructions.",
-        "Ask the agency how approval affects current bills and premium deductions. Do not assume every earlier expense will be repaid."
-      ],
-      "ordered": true
+      "type": "paragraph",
+      "content": "Keep the receipt and ask the pharmacist which programs were billed. If you were charged the entire retail amount, check whether the pharmacy has the current Part D and state cards on file. Resolve a rejected claim before using the receipt to forecast annual costs."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What is national, state-specific or local?",
+      "text": "Who can resolve an enrollment question?",
       "id": "state-county-national"
     },
     {
-      "type": "table",
-      "headers": [
-        "Level",
-        "What differs"
-      ],
-      "rows": [
-        [
-          "National",
-          "Medicare coverage rules, federal Extra Help and QMB billing protection"
-        ],
-        [
-          "New Jersey",
-          "State assistance programs, eligibility calculations and application administration"
-        ],
-        [
-          "County and individual plan",
-          "Counseling office and application help; Medicare Advantage availability and provider networks. Pharmacy costs depend on the plan and location."
-        ]
-      ]
-    },
-    {
       "type": "paragraph",
-      "content": "For a separate comparison of prescription coverage, see our [New Jersey Part D guide](/medicare-part-d/new-jersey/), including 2027 plan IDs, premiums and pharmacy checks. Apply any assistance eligibility to your own comparison."
-    },
-    {
-      "type": "paragraph",
-      "content": "Starting Medicare before 65? Read [Medicare Under 65 in New Jersey: Eligibility and Coverage](/medicare-by-state/new-jersey/medicare-under-65/) for state supplement access, enrollment timing and coverage comparisons."
+      "content": "Use the [New Jersey Medicare hub](/medicare-by-state/new-jersey/) for coverage options. SHIP can compare plans, NJSave can help with the application and the drug insurer decides a formulary exception. Keep the name of the medicine and the rejection message handy when you call."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review notes",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 4, 2026. Eligibility and plan details can change. Confirm the coverage year and your own circumstances before applying or enrolling."
     },
     {
       "type": "list",
@@ -250,27 +208,23 @@
         "[New Jersey SHIP](https://www.nj.gov/humanservices/doas/services/q-z/ship/)",
         "[Extra Help applications](https://www.ssa.gov/medicare/part-d-extra-help)",
         "[QMB billing protections](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program)",
-        "[Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan)"
-      ],
-      "ordered": false
+        "[Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan)",
+        "[Medicare Savings Programs](https://www.medicare.gov/basics/costs/help/medicare-savings-programs)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Does PAAD pay every Part D plan premium?",
-      "a": "No. Premium assistance is subject to PAAD’s plan and payment rules. Confirm the exact plan and any remaining premium with the program before enrolling."
+      "q": "If my income is too high for QI, should I still try NJSave?",
+      "a": "Yes. The state pharmacy programs have separate income tests. Check the age or disability requirements as well."
     },
     {
-      "q": "Is Senior Gold identical to PAAD?",
-      "a": "No. It has a higher income band and a different covered-drug copay structure. Senior Gold members generally pay their own Part D premiums."
+      "q": "Does Senior Gold cover my monthly drug premium?",
+      "a": "You pay the premium to your Part D insurer. Senior Gold reduces eligible costs when you fill prescriptions."
     },
     {
-      "q": "Does MedicareFAQ’s comparison form apply for financial assistance?",
-      "a": "No. Use the official state application or Social Security for benefit applications. The optional form is for comparing Medicare insurance coverage."
-    },
-    {
-      "q": "Should I switch carriers to receive assistance?",
-      "a": "Applying for assistance does not require buying a plan through this website. After a benefit decision, review how your existing plan coordinates with that assistance before changing coverage."
+      "q": "What if my income is exactly $54,943 and I am single?",
+      "a": "For 2026, PAAD requires less than that amount. Ask New Jersey to check the Senior Gold range using its calculation of your income."
     }
   ],
   "sources": [
@@ -305,6 +259,11 @@
     [
       "Prescription Payment Plan",
       "https://www.medicare.gov/prescription-payment-plan"
+    ],
+    [
+      "Medicare Savings Programs",
+      "https://www.medicare.gov/basics/costs/help/medicare-savings-programs"
     ]
-  ]
+  ],
+  "modified": "2026-12-22"
 }

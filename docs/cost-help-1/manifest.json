@@ -1,0 +1,27 @@
+[
+  {
+    "key": "new-jersey-cost-help",
+    "slug": "new-jersey",
+    "path": "/medicare-by-state/new-jersey/help-paying-medicare-costs/"
+  },
+  {
+    "key": "west-virginia-cost-help",
+    "slug": "west-virginia",
+    "path": "/medicare-by-state/west-virginia/help-paying-medicare-costs/"
+  },
+  {
+    "key": "kentucky-cost-help",
+    "slug": "kentucky",
+    "path": "/medicare-by-state/kentucky/help-paying-medicare-costs/"
+  },
+  {
+    "key": "pennsylvania-cost-help",
+    "slug": "pennsylvania",
+    "path": "/medicare-by-state/pennsylvania/help-paying-medicare-costs/"
+  },
+  {
+    "key": "new-york-cost-help",
+    "slug": "new-york",
+    "path": "/medicare-by-state/new-york/help-paying-medicare-costs/"
+  }
+]

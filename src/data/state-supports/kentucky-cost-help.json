@@ -4,290 +4,198 @@
   "name": "Kentucky",
   "title": "Help Paying Medicare Costs in Kentucky",
   "seoTitle": "Help Paying Medicare Costs in Kentucky",
-  "description": "Find Kentucky Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
-  "checked": "December 8, 2026",
+  "description": "Use Kentucky’s MAP-205 to apply for Medicare savings. Check the $20 income exclusion, countable resources, proof to attach and where to send the form.",
+  "checked": "December 22, 2026",
   "date": "2026-12-08",
   "ship": "Kentucky SHIP",
   "phone": "1-877-293-7447",
   "shipUrl": "https://www.chfs.ky.gov/agencies/dail/dql/Pages/ship.aspx",
   "path": "/medicare-by-state/kentucky/help-paying-medicare-costs/",
   "keyTakeaways": [
-    "Ask Kentucky DCBS to screen for Medicare Savings Programs; SHIP can also help you investigate prescription assistance.",
-    "Match the help to the cost: Medicare premiums, medical bills or prescriptions.",
-    "The optional insurance-comparison form does not apply for government assistance."
+    "Kentucky’s screening instructions and fact sheet describe the $20 income exclusion differently. Count it only once.",
+    "A home, vehicle and certain burial funds may be excluded from countable resources.",
+    "Request a receipt from the county DCBS office when you submit MAP-205."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the Medicare cost you need help paying",
+      "text": "Start with the amount before the Medicare deduction",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "In Kentucky, start by separating a Medicare premium problem from a prescription bill. DCBS handles the state assistance application, while SHIP offers free counseling and help finding the right program. A Medicare plan comparison and a government-benefit application are separate steps."
+      "content": "Suppose your Social Security letter shows $1,805 per month before deductions. That is $9 above the $1,796 individual figure on Kentucky’s 2026 screening page. A $20 income exclusion could affect the result. Ask the county to calculate your eligibility before deciding you earn too much."
     },
     {
       "type": "table",
       "headers": [
-        "Cost causing difficulty",
-        "Where to start"
+        "Record",
+        "What to look for"
       ],
       "rows": [
         [
-          "Part B premium deducted from Social Security",
-          "State Medicare Savings Program screening"
+          "Medicare card",
+          "Part A hospital insurance and start date"
         ],
         [
-          "Medicare-covered medical deductibles or copays",
-          "Ask about QMB and any separate full-Medicaid eligibility"
+          "Social Security letter",
+          "Gross benefit before premiums"
         ],
         [
-          "Prescription premiums or pharmacy bills",
-          "Extra Help and applicable state drug assistance"
-        ],
-        [
-          "An unclear notice or coverage choice",
-          "Kentucky SHIP counseling"
+          "Pension or job records",
+          "Other household income to disclose"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "For free counseling, contact [Kentucky SHIP](https://www.chfs.ky.gov/agencies/dail/dql/Pages/ship.aspx) at **1-877-293-7447**. For an overview of coverage choices, see the [Kentucky Medicare hub](/medicare-by-state/kentucky/). The optional form below compares insurance coverage; it does not submit an MSP, Medicaid or drug-assistance application."
+      "content": "This example assumes one person with no other income. Enter the actual amounts the application asks for and let Kentucky calculate exclusions."
+    },
+    {
+      "type": "paragraph",
+      "content": "For free counseling, call [Kentucky SHIP](https://www.chfs.ky.gov/agencies/dail/dql/Pages/ship.aspx) at **1-877-293-7447**. The plan comparison form below does not submit an application for financial assistance."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Medicare Savings Programs: the national framework",
+      "text": "How much of the bill could Kentucky pay?",
       "id": "medicare-savings-programs"
     },
     {
+      "type": "paragraph",
+      "content": "Kentucky Medicaid offers Medicare Savings Programs for people who may not qualify for full Medicaid. The [2026 state income chart](https://www.chfs.ky.gov/agencies/dms/MAPForms/MAP-16%20%282026%29.pdf) gives separate monthly figures. The table shows the amounts as printed on MAP-16."
+    },
+    {
       "type": "table",
       "headers": [
-        "Program or benefit",
-        "What it generally helps pay",
-        "What to confirm"
+        "Kentucky program",
+        "Individual",
+        "Couple",
+        "Help available"
       ],
       "rows": [
         [
-          "QMB",
-          "Part A premium if owed, Part B premium and Medicare-covered medical cost sharing",
-          "Eligibility, effective date and QMB billing protection"
+          "Qualified Medicare Beneficiary (QMB)",
+          "$1,330",
+          "$1,804",
+          "Part B, Part A if owed and Medicare medical cost sharing"
         ],
         [
-          "SLMB and QI-type assistance",
-          "Part B premium",
-          "The state category name, eligibility and renewal rules"
+          "Specified Low-Income Medicare Beneficiary (SLMB)",
+          "$1,596",
+          "$2,164",
+          "Part B premium"
         ],
         [
-          "QDWI",
-          "Part A premium for certain disabled people returning to work",
-          "Whether this narrower working-disability pathway applies"
-        ],
-        [
-          "Full Medicaid",
-          "Potential additional benefits under separate rules",
-          "Whether you need a broader application or review"
+          "Qualifying Individual (QI)",
+          "$1,796",
+          "$2,435",
+          "Part B premium"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "QMB, SLMB and QI also qualify recipients for Part D Extra Help. QDWI is a different, narrower program; do not assume it provides the same package. [Medicare.gov explains the national framework](https://www.medicare.gov/basics/costs/help/medicare-savings-programs). Our [national Medicare Savings Programs guide](/faqs/medicare-savings-programs/) covers the program differences; use the state-specific instructions below for your application."
+      "content": "Kentucky’s online screening questions tell you to leave out the first $20, while the MAP-16 footnote says the allowance is included. The [national Medicare Savings Program figures](/faqs/medicare-savings-programs/) already reflect that allowance. To avoid counting it twice, give DCBS your gross income and ask for the calculation in writing."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Kentucky eligibility and state-specific rules",
+      "text": "What counts toward the Kentucky resource test?",
       "id": "eligibility"
     },
     {
       "type": "paragraph",
-      "content": "Kentucky’s [Medicare Savings Program page](https://www.chfs.ky.gov/agencies/dms/dhpo/Pages/msp.aspx) describes QMB, SLMB and QI assistance. Income and resources are reviewed under program rules; your bank deposit alone does not show the full eligibility calculation."
+      "content": "The [Kentucky screening page](https://www.chfs.ky.gov/agencies/dms/dhpo/Pages/msp.aspx) lists 2026 resource ceilings of $9,950 for an individual and $14,910 for a couple. Gather statements for checking and savings accounts, stocks, bonds, trusts and annuities. The balance in a bank account answers a different question from how much income came in that month."
     },
     {
       "type": "paragraph",
-      "content": "If you are eligible for Part A but cannot afford its premium, ask Social Security about an actual or conditional Part A application, as Kentucky’s instructions explain. Ask DCBS how to coordinate that step with QMB screening rather than assuming the missing Part A enrollment ends the inquiry."
+      "content": "The home you live in and the vehicle you drive can qualify for exclusions. Kentucky also identifies possible exclusions up to $1,500 for burial expenses or life insurance. Bring policy information instead of assuming the entire face value counts or leaving it off the form."
     },
     {
-      "type": "table",
-      "headers": [
-        "Kentucky screening question",
-        "What to bring or ask"
-      ],
-      "rows": [
-        [
-          "Which Medicare premiums are owed?",
-          "Medicare card, premium notice and Social Security benefit statement"
-        ],
-        [
-          "What income and resources count?",
-          "Current statements and questions about exclusions; request the agency’s calculation"
-        ],
-        [
-          "Do you need more than premium assistance?",
-          "Ask whether a separate Medicaid category should also be considered"
-        ]
+      "type": "heading",
+      "level": 2,
+      "text": "How to complete MAP-205",
+      "id": "apply"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Download [Kentucky’s MAP-205 application](https://www.chfs.ky.gov/agencies/dms/MAPForms/Map205English.pdf). Use the income section to identify each payment and who receives it. Include award letters for benefits, pension statements, pay stubs or tax records for self-employment as appropriate.",
+        "Attach copies of financial records for the resources you reported. If someone acts for you, include documentation of that authority when required.",
+        "Read the rights section and sign at the bottom of page 6. The separate kynect resources needs assessment is voluntary.",
+        "Return the application to the Department for Community Based Services (DCBS) office in your county. Call **1-855-306-8959** to locate it. The form also lists **1-502-573-2005** and **1-502-573-2007** for fax submissions. Keep the transmission receipt."
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "How to apply in Kentucky",
-      "id": "apply"
-    },
-    {
-      "type": "paragraph",
-      "content": "Use the [Kentucky MAP-205 application](https://www.chfs.ky.gov/agencies/dms/MAPForms/Map205English.pdf), select Medicare Savings Program and follow its signature and documentation instructions. DCBS can help at **1-855-306-8959**; the form directs applicants to their local DCBS office."
-    },
-    {
-      "type": "paragraph",
-      "content": "MAP-205 lists other Medicaid categories separately. Its optional kynect resources needs assessment is not an MSP eligibility decision. Keep the signed application and ask where follow-up records should be delivered."
-    },
-    {
-      "type": "list",
-      "items": [
-        "Identify the expense and ask to be screened for all relevant assistance categories.",
-        "Use the official application route and gather the records it requests.",
-        "Keep a copy and submission confirmation; note where follow-up documents must go.",
-        "Read the decision for the category, effective date and any next steps."
-      ],
-      "ordered": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Kentucky SHIP and prescription-assistance navigation",
+      "text": "What to ask DCBS if your situation recently changed",
       "id": "state-programs"
     },
     {
       "type": "paragraph",
-      "content": "[Kentucky SHIP](https://www.chfs.ky.gov/agencies/dail/dql/Pages/ship.aspx) partners with the Kentucky Prescription Assistance Program to help eligible residents explore manufacturer programs and other prescription resources. Ask a counselor to check your specific drug and Medicare coverage; an available discount is not automatically compatible with every insurance arrangement."
+      "content": "A worker in Lexington who retires midyear may have a pay stub showing overtime that has ended. Include the final pay date and a statement showing the new pension. Ask which month DCBS used and whether a separate full Medicaid review makes sense."
     },
     {
       "type": "paragraph",
-      "content": "For a counseling appointment, bring your medication names, doses, pharmacy and any assistance notices. This allows the counselor to separate an Extra Help question from a drug-specific assistance question."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative example: a Kentucky resident has both a Part B deduction and an unaffordable prescription. Request MSP screening through DCBS and bring the prescription details to SHIP. Approval for one type of help should not be treated as confirmation that every bill is covered."
+      "content": "If you have [Medicare under 65 in Kentucky](/medicare-by-state/kentucky/medicare-under-65/) and returned to work, check whether you lost both disability benefits and premium-free Part A because of work. In that situation ask about Qualified Disabled and Working Individual assistance. That program targets Part A premiums and has separate financial limits."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Extra Help, pharmacy costs and QMB billing",
+      "text": "At the prescription counter",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "If you are not automatically eligible for Extra Help, use [Social Security’s Extra Help application](https://www.ssa.gov/medicare/part-d-extra-help) to request screening. Extra Help assists with Part D costs; it does not replace the state application for Medicare premium assistance. State MSP and direct federal Extra Help applications have different eligibility processes."
+      "content": "QMB, SLMB and QI enrollment also qualifies you for Extra Help. If you are waiting on Kentucky’s decision and struggling to pay for refills, [apply directly with Social Security](https://www.ssa.gov/medicare/part-d-extra-help). Keep the drug name, dose and rejection message if the pharmacy still quotes an unexpected amount."
     },
     {
       "type": "paragraph",
-      "content": "If you have QMB and receive a bill for Medicare-covered medical cost sharing, show the provider your Medicare and Medicaid/QMB information and request a billing review for the service date. Keep copies of the bill and notices. [CMS describes the federal QMB billing protection](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program). Noncovered services are a separate issue; ask what the bill is for before assuming every charge is prohibited."
-    },
-    {
-      "type": "paragraph",
-      "content": "The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) spreads covered drug payments across the calendar year. It does not reduce the total drug cost. When affordability is the problem, check assistance and coverage before treating payment spreading as a discount."
+      "content": "The Medicare Prescription Payment Plan can spread expenses over the remaining calendar year. Use it for payment timing after checking for subsidies that lower the price."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare plans and carriers after checking assistance",
+      "text": "Compare carrier costs after the state decision",
       "id": "compare-plans"
     },
     {
       "type": "paragraph",
-      "content": "An MSP award is not a Medicare Advantage policy or Medigap policy. A carrier’s advertised Part B premium reduction is not an MSP approval. Before changing insurance, confirm what assistance you receive and how it affects the comparison."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Coverage",
-        "Compare across carriers using the same inputs"
-      ],
-      "rows": [
-        [
-          "Medicare Advantage",
-          "Exact county and plan ID, doctors, hospitals, prescriptions, medical cost sharing and compatibility with Medicaid if applicable"
-        ],
-        [
-          "Part D",
-          "The same drug names, doses, quantities and pharmacies; estimated annual cost after confirmed assistance"
-        ],
-        [
-          "Medigap",
-          "State-specific benefit design, actual premium, enrollment rights and whether the coverage is appropriate given other benefits"
-        ]
-      ]
+      "content": "Price your usual fills under two [Kentucky Part D plans](/medicare-part-d/kentucky/) with the correct subsidy level. A pharmacy that participates in both networks may have preferred prices in only one. For Medicare Advantage, also verify your hospital and prescriber by location."
     },
     {
       "type": "paragraph",
-      "content": "For policy information, see the [Kentucky Medicare Supplement guide](/medicare-supplement-plans/kentucky/). Compare the entire year’s expected expense, not just a premium. Ask the plan and the assistance program to explain coordination before changing or canceling coverage. This guide does not rank carriers or recommend a plan for every resident."
-    },
-    {
-      "type": "paragraph",
-      "content": "For a drug-by-drug comparison, use the [Kentucky Part D guide](/medicare-part-d/kentucky/). Confirm your Extra Help status before comparing the same medications and pharmacies across plans."
+      "content": "If you already pay for a [Kentucky Medicare supplement](/medicare-supplement-plans/kentucky/), ask SHIP to review the benefit letter before ending it. An award that pays only Part B can leave substantial outpatient expenses."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What differs nationally, by state and locally",
+      "text": "Choosing the right office",
       "id": "differences"
     },
     {
-      "type": "table",
-      "headers": [
-        "Level",
-        "What to check"
-      ],
-      "rows": [
-        [
-          "National",
-          "Medicare benefit framework, QMB billing protections and federal Extra Help"
-        ],
-        [
-          "Kentucky",
-          "MSP income/resource rules, application procedures and the state programs described above"
-        ],
-        [
-          "County or local agency",
-          "Where to submit documents, obtain counseling and resolve a case question; statewide eligibility is not a separate county benefit"
-        ],
-        [
-          "Plan service area and pharmacy",
-          "Advantage availability, provider access and your actual drug costs may vary even when assistance rules are statewide"
-        ]
-      ]
+      "type": "paragraph",
+      "content": "DCBS handles the financial application. Your plan handles drug coverage decisions. Kentucky SHIP offers free counseling about how the pieces fit together. The [Kentucky Medicare hub](/medicare-by-state/kentucky/) lists related coverage guides."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "After applying: notices, renewals and unresolved bills",
+      "text": "Check the first bill after approval",
       "id": "follow-up"
     },
     {
       "type": "paragraph",
-      "content": "Read the DCBS notice for the awarded category and effective date. If the Part B deduction or a pharmacy charge continues, ask which agency or plan must update its record before assuming the application was denied."
-    },
-    {
-      "type": "paragraph",
-      "content": "Keep a folder with the application, income evidence, notices, case number and notes from calls. Ask the agency to explain a decision you do not understand and follow the notice’s review or appeal deadlines. Applying for help does not itself cancel an insurance plan or stop a bill. If a pharmacy or medical bill remains unresolved, bring that specific bill to your counselor."
-    },
-    {
-      "type": "paragraph",
-      "content": "Starting Medicare before 65? Read [Medicare Under 65 in Kentucky: Eligibility and Coverage](/medicare-by-state/kentucky/medicare-under-65/) for state supplement access, enrollment timing and coverage comparisons."
+      "content": "Compare the service date with your QMB effective date. For covered services during QMB enrollment, providers cannot collect the Medicare deductible, copay or coinsurance from you. Give the office your notice and ask it to correct the bill. If a decision appears wrong, use the review instructions and deadline on that notice."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review date",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 8, 2026. Figures labeled 2026 are not 2027 eligibility limits. Check the official program instructions and the effective date on your notice before applying or changing coverage. Examples are illustrative; agencies determine individual eligibility."
     },
     {
       "type": "list",
@@ -298,23 +206,23 @@
         "[Social Security Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
         "[CMS QMB billing protection](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program)",
         "[Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan)",
-        "[Kentucky SHIP](https://www.chfs.ky.gov/agencies/dail/dql/Pages/ship.aspx)"
-      ],
-      "ordered": false
+        "[Kentucky SHIP](https://www.chfs.ky.gov/agencies/dail/dql/Pages/ship.aspx)",
+        "[Kentucky 2026 Medicaid income chart, MAP-16](https://www.chfs.ky.gov/agencies/dms/MAPForms/MAP-16%20%282026%29.pdf)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Where do I apply for a Kentucky Medicare Savings Program?",
-      "a": "Contact DCBS at 1-855-306-8959 or use the state MAP-205 application and its local-office instructions. Select Medicare Savings Program and keep your submission confirmation."
+      "q": "Should I subtract $20 before writing my benefit on MAP-205?",
+      "a": "Report the information the form requests. The $20 calculation helps you screen yourself before filing. The worker applies the actual exclusions."
     },
     {
-      "q": "Can Kentucky SHIP help with prescription costs?",
-      "a": "Yes. SHIP can help you explore Extra Help and prescription-assistance resources, including its Kentucky Prescription Assistance Program partnership. Eligibility depends on the particular program."
+      "q": "Do I have to sell my car to meet the resource limit?",
+      "a": "Kentucky identifies a vehicle you drive as potentially exempt. Report it and ask DCBS to evaluate the exclusion before making financial decisions."
     },
     {
-      "q": "Does this page’s comparison form apply for Kentucky assistance?",
-      "a": "No. It is an optional insurance-comparison form. Use the official DCBS or Social Security application route for benefits."
+      "q": "Can I ask someone to submit the form for me?",
+      "a": "Check the authorized representative section and supply the requested proof. A counselor can also help you work through the questions."
     }
   ],
   "sources": [
@@ -345,6 +253,11 @@
     [
       "Kentucky SHIP",
       "https://www.chfs.ky.gov/agencies/dail/dql/Pages/ship.aspx"
+    ],
+    [
+      "Kentucky 2026 Medicaid income chart, MAP-16",
+      "https://www.chfs.ky.gov/agencies/dms/MAPForms/MAP-16%20%282026%29.pdf"
     ]
-  ]
+  ],
+  "modified": "2026-12-22"
 }

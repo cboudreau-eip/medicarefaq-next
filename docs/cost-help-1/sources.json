@@ -1,0 +1,147 @@
+[
+  {
+    "u": "https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap",
+    "status": 403,
+    "url": "https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap"
+  },
+  {
+    "u": "https://www.health.ny.gov/health_care/epic/eligibility.htm",
+    "status": 403,
+    "url": "https://www.health.ny.gov/health_care/epic/eligibility.htm"
+  },
+  {
+    "u": "https://www.health.ny.gov/health_care/medicaid/program/update/savingsprogram/",
+    "status": 403,
+    "url": "https://www.health.ny.gov/health_care/medicaid/program/update/savingsprogram/"
+  },
+  {
+    "u": "https://www.health.ny.gov/health_care/epic/application_contact.htm",
+    "status": 403,
+    "url": "https://www.health.ny.gov/health_care/epic/application_contact.htm"
+  },
+  {
+    "u": "https://www.health.ny.gov/health_care/epic/member_info/program_highlights_2026.htm",
+    "status": 403,
+    "url": "https://www.health.ny.gov/health_care/epic/member_info/program_highlights_2026.htm"
+  },
+  {
+    "u": "https://www.health.ny.gov/health_care/medicaid/program/update/savingsprogram/medicaresavingsprogram.htm",
+    "status": 403,
+    "url": "https://www.health.ny.gov/health_care/medicaid/program/update/savingsprogram/medicaresavingsprogram.htm"
+  },
+  {
+    "u": "https://www.pa.gov/agencies/dhs/resources/aging-physical-disabilities/medicaid-older-people-and-people-with-disabilities",
+    "status": 200,
+    "url": "https://www.pa.gov/agencies/dhs/resources/aging-physical-disabilities/medicaid-older-people-and-people-with-disabilities"
+  },
+  {
+    "u": "https://www.pa.gov/agencies/aging/aging-programs-and-services/pa-medi-medicare-counseling",
+    "status": 200,
+    "url": "https://www.pa.gov/agencies/aging/aging-programs-and-services/pa-medi-medicare-counseling"
+  },
+  {
+    "u": "https://www.pa.gov/agencies/dhs/programs-services/apply-for-benefits",
+    "status": 200,
+    "url": "https://www.pa.gov/agencies/dhs/programs-services/apply-for-benefits"
+  },
+  {
+    "u": "https://www.pa.gov/agencies/aging/aging-programs-and-services/pace-program",
+    "status": 200,
+    "url": "https://www.pa.gov/agencies/aging/aging-programs-and-services/pace-program"
+  },
+  {
+    "u": "https://www.pa.gov/services/aging/apply-for-the-pharmaceutical-assistance-contract-for-the-elderly",
+    "status": 200,
+    "url": "https://www.pa.gov/services/aging/apply-for-the-pharmaceutical-assistance-contract-for-the-elderly"
+  },
+  {
+    "u": "https://www.chfs.ky.gov/agencies/dms/MAPForms/MAP-16%20%282026%29.pdf",
+    "status": 200,
+    "url": "https://www.chfs.ky.gov/agencies/dms/MAPForms/MAP-16%20%282026%29.pdf"
+  },
+  {
+    "u": "https://www.chfs.ky.gov/agencies/dms/MAPForms/Map205English.pdf",
+    "status": 200,
+    "url": "https://www.chfs.ky.gov/agencies/dms/MAPForms/Map205English.pdf"
+  },
+  {
+    "u": "https://www.shiphelp.org/ships/west-virginia/",
+    "status": 200,
+    "url": "https://www.shiphelp.org/ships/west-virginia/"
+  },
+  {
+    "u": "https://www.chfs.ky.gov/agencies/dail/dql/Pages/ship.aspx",
+    "status": 200,
+    "url": "https://www.chfs.ky.gov/agencies/dail/dql/Pages/ship.aspx"
+  },
+  {
+    "u": "https://bms.wv.gov/members/applying-healthcare",
+    "status": 200,
+    "url": "https://bms.wv.gov/members/applying-healthcare"
+  },
+  {
+    "u": "https://bms.wv.gov/media/40623/download?inline=",
+    "status": 200,
+    "url": "https://bms.wv.gov/media/40623/download?inline="
+  },
+  {
+    "u": "https://www.wvpath.wv.gov/benefitsfinderWV",
+    "status": 200,
+    "url": "https://www.wvpath.wv.gov/benefitsfinderWV"
+  },
+  {
+    "u": "https://www.chfs.ky.gov/agencies/dms/dhpo/Pages/msp.aspx",
+    "status": 200,
+    "url": "https://www.chfs.ky.gov/agencies/dms/dhpo/Pages/msp.aspx"
+  },
+  {
+    "u": "https://bfa.wv.gov/medicare-premium-assistance",
+    "status": 200,
+    "url": "https://bfa.wv.gov/medicare-premium-assistance"
+  },
+  {
+    "u": "https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program",
+    "status": 200,
+    "url": "https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program"
+  },
+  {
+    "u": "https://www.medicare.gov/prescription-payment-plan",
+    "status": 200,
+    "url": "https://www.medicare.gov/prescription-payment-plan"
+  },
+  {
+    "u": "https://www.medicare.gov/basics/costs/help/medicare-savings-programs",
+    "status": 200,
+    "url": "https://www.medicare.gov/basics/costs/help/medicare-savings-programs"
+  },
+  {
+    "u": "https://www.ssa.gov/medicare/part-d-extra-help",
+    "status": 200,
+    "url": "https://www.ssa.gov/medicare/part-d-extra-help"
+  },
+  {
+    "u": "https://www.nj.gov/humanservices/doas/services/q-z/ship/",
+    "status": 200,
+    "url": "https://www.nj.gov/humanservices/doas/services/q-z/ship/"
+  },
+  {
+    "u": "https://www.nj.gov/humanservices/doas/assistance/njsave/index.shtml",
+    "status": 200,
+    "url": "https://www.nj.gov/humanservices/doas/assistance/njsave/index.shtml"
+  },
+  {
+    "u": "https://www.nj.gov/humanservices/doas/services/q-z/senior-gold/",
+    "status": 200,
+    "url": "https://www.nj.gov/humanservices/doas/services/q-z/senior-gold/"
+  },
+  {
+    "u": "https://www.nj.gov/humanservices/doas/services/l-p/paad/",
+    "status": 200,
+    "url": "https://www.nj.gov/humanservices/doas/services/l-p/paad/"
+  },
+  {
+    "u": "https://www.nj.gov/humanservices/doas/services/l-p/msp/",
+    "status": 200,
+    "url": "https://www.nj.gov/humanservices/doas/services/l-p/msp/"
+  }
+]

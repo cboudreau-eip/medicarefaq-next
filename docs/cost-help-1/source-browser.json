@@ -1,0 +1,32 @@
+[
+  {
+    "u": "https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap",
+    "status": 403,
+    "title": "Attention Required! | Cloudflare"
+  },
+  {
+    "u": "https://www.health.ny.gov/health_care/epic/eligibility.htm",
+    "status": 403,
+    "title": "ERROR: The request could not be satisfied"
+  },
+  {
+    "u": "https://www.health.ny.gov/health_care/medicaid/program/update/savingsprogram/",
+    "status": 403,
+    "title": "ERROR: The request could not be satisfied"
+  },
+  {
+    "u": "https://www.health.ny.gov/health_care/epic/application_contact.htm",
+    "status": 403,
+    "title": "ERROR: The request could not be satisfied"
+  },
+  {
+    "u": "https://www.health.ny.gov/health_care/epic/member_info/program_highlights_2026.htm",
+    "status": 403,
+    "title": "ERROR: The request could not be satisfied"
+  },
+  {
+    "u": "https://www.health.ny.gov/health_care/medicaid/program/update/savingsprogram/medicaresavingsprogram.htm",
+    "status": 403,
+    "title": "ERROR: The request could not be satisfied"
+  }
+]

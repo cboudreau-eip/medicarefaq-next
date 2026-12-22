@@ -34,6 +34,9 @@ function check(manifest, output, medigapPages) {
   if (!medigapPages && [...targets].some(k=>k.endsWith('-under-65')) && !docs.some(d=>d.key==='illinois-under-65')) {
     docs.push({...JSON.parse(fs.readFileSync('src/data/illinois-under-65.json')),slug:'illinois',key:'illinois-under-65'});
   }
+  if (!medigapPages && [...targets].some(k=>k.endsWith('-cost-help')) && !docs.some(d=>d.key==='illinois-cost-help')) {
+    docs.push({...JSON.parse(fs.readFileSync('src/data/illinois-cost-help.json')),slug:'illinois',key:'illinois-cost-help'});
+  }
   const topics = new Set(docs.filter(x => targets.has(x.key)).map(x => x.key.slice(x.slug.length+1)));
   const peers = medigapPages
     ? docs.filter(x => /-plan-[gn]$/.test(x.key)).map(x => ({...profile(x),topic:'medigap-gn'}))
