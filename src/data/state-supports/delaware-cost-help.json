@@ -4,290 +4,190 @@
   "name": "Delaware",
   "title": "Help Paying Medicare Costs in Delaware",
   "seoTitle": "Help Paying Medicare Costs in Delaware",
-  "description": "Find Delaware Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
-  "checked": "December 7, 2026",
+  "description": "Compare Delaware Medicare premium help with DPAP, check the prescription spending test and learn which proof to send within 90 days.",
+  "checked": "December 22, 2026",
   "date": "2026-12-07",
   "ship": "Delaware Medicare Assistance Bureau (DMAB)",
   "phone": "1-302-674-7364",
   "shipUrl": "https://insurance.delaware.gov/divisions/dmab/",
   "path": "/medicare-by-state/delaware/help-paying-medicare-costs/",
   "keyTakeaways": [
-    "Delaware’s DPAP prescription assistance includes a high-drug-cost eligibility route; do not screen yourself out using income alone.",
-    "Match the help to the cost: Medicare premiums, medical bills or prescriptions.",
-    "The optional insurance-comparison form does not apply for government assistance."
+    "High prescription costs can open a second route to Delaware drug assistance.",
+    "DPAP requires a separate application from Medicare premium help.",
+    "Medicare applicants have a 90-day enrollment proof deadline after DPAP benefits start."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the Medicare cost you need help paying",
+      "text": "Can high drug costs qualify you for Delaware help?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Delaware offers Medicare premium and cost-sharing assistance through DMMA and a separate Delaware Prescription Assistance Program (DPAP). The right starting point depends on whether the problem is a Part B deduction, medical bill or prescription expense. DPAP’s high-drug-cost pathway makes a separate review worthwhile for some residents whose income is above its usual threshold."
+      "content": "Suppose your annual income is $36,000 and your prescription costs reach $15,000. Those costs exceed 40% of your income, or $14,400. Even if your income is above the usual limit, ask Delaware to review your expenses for the **Delaware Prescription Assistance Program (DPAP)**."
     },
     {
       "type": "table",
       "headers": [
-        "Cost causing difficulty",
+        "What you need to lower",
         "Where to start"
       ],
       "rows": [
         [
-          "Part B premium deducted from Social Security",
-          "State Medicare Savings Program screening"
+          "Prescription costs or a Part D premium",
+          "DPAP and federal Extra Help"
         ],
         [
-          "Medicare-covered medical deductibles or copays",
-          "Ask about QMB and any separate full-Medicaid eligibility"
+          "The Part B premium withheld each month",
+          "Delaware’s Medicare savings application"
         ],
         [
-          "Prescription premiums or pharmacy bills",
-          "Extra Help and applicable state drug assistance"
-        ],
-        [
-          "An unclear notice or coverage choice",
-          "Delaware Medicare Assistance Bureau (DMAB) counseling"
+          "Medicare coinsurance at a clinic",
+          "Qualified Medicare Beneficiary coverage"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "For free counseling, contact [Delaware Medicare Assistance Bureau (DMAB)](https://insurance.delaware.gov/divisions/dmab/) at **1-302-674-7364**. For an overview of coverage choices, see the [Delaware Medicare hub](/medicare-by-state/delaware/). The optional form below compares insurance coverage; it does not submit an MSP, Medicaid or drug-assistance application."
+      "content": "In this example, the spending test is only one part of eligibility. Request a pharmacy expense history and ask Delaware which charges it will accept before estimating your benefit."
+    },
+    {
+      "type": "paragraph",
+      "content": "For free counseling, call [Delaware Medicare Assistance Bureau (DMAB)](https://insurance.delaware.gov/divisions/dmab/) at **1-302-674-7364**. The plan comparison form below does not submit an application for financial assistance."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Medicare Savings Programs: the national framework",
+      "text": "What Medicaid can pay toward Medicare",
       "id": "medicare-savings-programs"
+    },
+    {
+      "type": "paragraph",
+      "content": "Delaware’s [Division of Medicaid and Medical Assistance](https://dhss.delaware.gov/dmma/home/qmb/) describes three levels of premium help. Qualified Medicare Beneficiary (QMB) pays Part B and any Part A premium owed. During QMB enrollment a provider cannot collect your share of Medicare-covered hospital or medical charges. Delaware disregards assets for QMB."
+    },
+    {
+      "type": "paragraph",
+      "content": "Specified Low Income Medicare Beneficiary (SLMB) and Qualified Individual-1 (QI-1) pay Part B premiums alone. QI-1 has limited funds and requires a yearly application. Compare the [Medicare Savings Programs](/faqs/medicare-savings-programs/) if you also have other insurance."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Compare Delaware’s monthly income figures",
+      "id": "eligibility"
     },
     {
       "type": "table",
       "headers": [
-        "Program or benefit",
-        "What it generally helps pay",
-        "What to confirm"
+        "2026 countable monthly income",
+        "One person",
+        "Two people"
       ],
       "rows": [
         [
           "QMB",
-          "Part A premium if owed, Part B premium and Medicare-covered medical cost sharing",
-          "Eligibility, effective date and QMB billing protection"
+          "$1,330",
+          "$1,804"
         ],
         [
-          "SLMB and QI-type assistance",
-          "Part B premium",
-          "The state category name, eligibility and renewal rules"
+          "SLMB",
+          "$1,596",
+          "$2,164"
         ],
         [
-          "QDWI",
-          "Part A premium for certain disabled people returning to work",
-          "Whether this narrower working-disability pathway applies"
+          "QI-1",
+          "$1,796",
+          "$2,435"
         ],
         [
-          "Full Medicaid",
-          "Potential additional benefits under separate rules",
-          "Whether you need a broader application or review"
+          "DPAP income route",
+          "$2,660",
+          "$3,607"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "QMB, SLMB and QI also qualify recipients for Part D Extra Help. QDWI is a different, narrower program; do not assume it provides the same package. [Medicare.gov explains the national framework](https://www.medicare.gov/basics/costs/help/medicare-savings-programs). Our [national Medicare Savings Programs guide](/faqs/medicare-savings-programs/) covers the program differences; use the state-specific instructions below for your application."
+      "content": "These figures come from the [Delaware income chart](https://dhss.delaware.gov/dmma/home/income-limits/). The last row corresponds to 200% of the federal poverty level. DPAP’s alternative spending test uses yearly amounts. Give the agency income records before deductions and check for updated standards for 2027."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Delaware eligibility and state-specific rules",
-      "id": "eligibility"
-    },
-    {
-      "type": "paragraph",
-      "content": "[Delaware’s Medicare assistance page](https://dhss.delaware.gov/dmma/home/qmb/) requires Part A entitlement and describes QMB, SLMB and QI-1. QMB addresses premiums and Medicare-covered cost sharing; SLMB and QI-1 address the Part B premium. The page explicitly says assets are not considered for QMB. These limited assistance categories do not themselves provide regular Medicaid services."
-    },
-    {
-      "type": "paragraph",
-      "content": "[DPAP guidance](https://dhss.delaware.gov/dmma/home/dpap/) covers Delaware residents who are 65 or older or receive Social Security disability benefits. Its financial routes include income at or below 200% of the federal poverty level **or** prescription costs exceeding 40% of annual income. The state’s [medical-assistance overview](https://dhss.delaware.gov/dss/division-of-social-services/medical-assistance-programs/) also specifies no prescription insurance other than Medicare Part D."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Delaware situation",
-        "What to ask"
-      ],
-      "rows": [
-        [
-          "Limited income and a Part B premium",
-          "Ask DMMA about QMB, SLMB or QI-1 screening."
-        ],
-        [
-          "Prescription spending is unusually high",
-          "Ask DPAP to assess the drug-cost route as well as income."
-        ],
-        [
-          "Medicare eligibility with a DPAP application",
-          "Confirm Part D enrollment and Extra Help documentation requirements."
-        ]
-      ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "How to apply in Delaware",
+      "text": "Where to send each application",
       "id": "apply"
     },
     {
-      "type": "paragraph",
-      "content": "Start with the official [Delaware Medicare assistance page](https://dhss.delaware.gov/dmma/home/qmb/), which links to ASSIST. Identify that you want Medicare cost assistance, and ask DMMA or a state service center which records and submission route fit your circumstances."
-    },
-    {
-      "type": "paragraph",
-      "content": "DPAP has a separate application linked from its [program page](https://dhss.delaware.gov/dmma/home/dpap/). For assistance, call **1-844-245-9580**. Follow the form’s current mailing instructions and include the requested income and disability evidence when applicable; keep a copy of the signed application."
-    },
-    {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Identify the expense and ask to be screened for all relevant assistance categories.",
-        "Use the official application route and gather the records it requests.",
-        "Keep a copy and submission confirmation; note where follow-up documents must go.",
-        "Read the decision for the category, effective date and any next steps."
-      ],
-      "ordered": true
+        "For medical premium help, follow the ASSIST link on the [Delaware medical assistance page](https://dhss.delaware.gov/dss/division-of-social-services/medical-assistance-programs/) and request a Medicare savings review.",
+        "For prescription assistance, call 1-844-245-9580 and press 0 or stay on the line. You can also print the [DPAP application](https://dhss.delaware.gov/dmma/home/dpap/) from the state page.",
+        "Sign and date the drug assistance form. Mail it to the address on the form with proof of income or disability benefits as requested. Keep a copy of both filings."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Delaware DPAP: coordinate Part D and Extra Help",
+      "text": "Who can use the Delaware prescription benefit?",
       "id": "state-programs"
     },
     {
       "type": "paragraph",
-      "content": "Delaware publishes DPAP assistance of up to **$3,000 per year** for covered prescription medicines and Part D premiums. This program limit was checked December 7, 2026; confirm the applicable benefit year and what the program will pay before budgeting around the maximum."
+      "content": "Delaware residents must be at least 65 or receive Social Security Disability benefits if younger. Read about [Medicare under 65 in Delaware](/medicare-by-state/delaware/medicare-under-65/) if disability brought you into Medicare. DPAP excludes applicants whose prescriptions are covered by full Medicaid or another health plan outside Part D."
     },
     {
       "type": "paragraph",
-      "content": "For Medicare-eligible participants, DPAP requires proof of Part D enrollment and, if eligible, Extra Help within 90 days after DPAP starts. Ask the program what evidence to submit and when. It does not pay for diabetic supplies covered under Medicare Part B, so determine which Medicare benefit applies to the item."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: a Dover resident’s income appears above DPAP’s standard threshold, but prescriptions consume a large share of annual income. The resident should ask about the 40% drug-cost pathway and gather expense records. This example does not determine eligibility or guarantee the maximum annual benefit."
+      "content": "The annual maximum is $3,000 toward eligible prescription expenses and Part D premiums combined. Delaware lists a pharmacy copayment of 25% with a $5 minimum. For a $40 eligible prescription, 25% comes to $10."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Extra Help, pharmacy costs and QMB billing",
+      "text": "Count 90 days from the start of DPAP benefits",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "If you are not automatically eligible for Extra Help, use [Social Security’s Extra Help application](https://www.ssa.gov/medicare/part-d-extra-help) to request screening. Extra Help assists with Part D costs; it does not replace the state application for Medicare premium assistance. State MSP and direct federal Extra Help applications have different eligibility processes."
-    },
-    {
-      "type": "paragraph",
-      "content": "If you have QMB and receive a bill for Medicare-covered medical cost sharing, show the provider your Medicare and Medicaid/QMB information and request a billing review for the service date. Keep copies of the bill and notices. [CMS describes the federal QMB billing protection](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program). Noncovered services are a separate issue; ask what the bill is for before assuming every charge is prohibited."
-    },
-    {
-      "type": "paragraph",
-      "content": "The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) spreads covered drug payments across the calendar year. It does not reduce the total drug cost. When affordability is the problem, check assistance and coverage before treating payment spreading as a discount."
+      "content": "If eligible for Medicare, send proof of Part D enrollment and, if eligible, Extra Help enrollment within that window. QMB, SLMB and QI-1 confer automatic Extra Help. If you need a separate determination, [request one through Social Security](https://www.ssa.gov/medicare/part-d-extra-help). Save the award and ask DPAP which pages to send."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare plans and carriers after checking assistance",
+      "text": "Before selecting a Delaware drug plan",
       "id": "compare-plans"
     },
     {
       "type": "paragraph",
-      "content": "An MSP award is not a Medicare Advantage policy or Medigap policy. A carrier’s advertised Part B premium reduction is not an MSP approval. Before changing insurance, confirm what assistance you receive and how it affects the comparison."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Coverage",
-        "Compare across carriers using the same inputs"
-      ],
-      "rows": [
-        [
-          "Medicare Advantage",
-          "Exact county and plan ID, doctors, hospitals, prescriptions, medical cost sharing and compatibility with Medicaid if applicable"
-        ],
-        [
-          "Part D",
-          "The same drug names, doses, quantities and pharmacies; estimated annual cost after confirmed assistance"
-        ],
-        [
-          "Medigap",
-          "State-specific benefit design, actual premium, enrollment rights and whether the coverage is appropriate given other benefits"
-        ]
-      ]
+      "content": "Compare [Delaware Part D coverage](/medicare-part-d/delaware/) for the drugs driving your annual expense. Check for prior authorization, pharmacy participation and the premium remaining after assistance. The Medicare Prescription Payment Plan changes the timing of payments without increasing your DPAP allowance."
     },
     {
       "type": "paragraph",
-      "content": "For policy information, see the [Delaware Medicare Supplement guide](/medicare-supplement-plans/delaware/). Compare the entire year’s expected expense, not just a premium. Ask the plan and the assistance program to explain coordination before changing or canceling coverage. This guide does not rank carriers or recommend a plan for every resident."
-    },
-    {
-      "type": "paragraph",
-      "content": "For a drug-by-drug comparison, use the [Delaware Part D guide](/medicare-part-d/delaware/). Confirm your Extra Help status before comparing the same medications and pharmacies across plans."
+      "content": "If you need help with hospital cost sharing, review [Delaware Medigap coverage](/medicare-supplement-plans/delaware/) separately."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What differs nationally, by state and locally",
+      "text": "Where to get a second look at a pharmacy statement",
       "id": "differences"
     },
     {
-      "type": "table",
-      "headers": [
-        "Level",
-        "What to check"
-      ],
-      "rows": [
-        [
-          "National",
-          "Medicare benefit framework, QMB billing protections and federal Extra Help"
-        ],
-        [
-          "Delaware",
-          "MSP income/resource rules, application procedures and the state programs described above"
-        ],
-        [
-          "County or local agency",
-          "Where to submit documents, obtain counseling and resolve a case question; statewide eligibility is not a separate county benefit"
-        ],
-        [
-          "Plan service area and pharmacy",
-          "Advantage availability, provider access and your actual drug costs may vary even when assistance rules are statewide"
-        ]
-      ]
+      "type": "paragraph",
+      "content": "Call the Delaware Medicare Assistance Bureau toll-free at **1-800-336-9500** for plan counseling. For other local resources, visit the [Delaware Medicare hub](/medicare-by-state/delaware/)."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "After applying: notices, renewals and unresolved bills",
+      "text": "Track what the benefit actually paid",
       "id": "follow-up"
     },
     {
       "type": "paragraph",
-      "content": "Keep DPAP documentation deadlines separate from an MSP decision or Part D enrollment confirmation. If assistance is approved but a pharmacy charge remains, ask whether the drug, service date and insurance billing were processed correctly. DMAB can help explain coverage and prepare questions for the responsible program."
-    },
-    {
-      "type": "paragraph",
-      "content": "Keep a folder with the application, income evidence, notices, case number and notes from calls. Ask the agency to explain a decision you do not understand and follow the notice’s review or appeal deadlines. Applying for help does not itself cancel an insurance plan or stop a bill. If a pharmacy or medical bill remains unresolved, bring that specific bill to your counselor."
-    },
-    {
-      "type": "paragraph",
-      "content": "Starting Medicare before 65? Read [Medicare Under 65 in Delaware: Eligibility and Coverage](/medicare-by-state/delaware/medicare-under-65/) for state supplement access, enrollment timing and coverage comparisons."
+      "content": "Keep your pharmacy receipts and premium statements together. Ask DPAP how much of the annual maximum remains before a costly refill. If the pharmacy reports a rejected claim, check whether enrollment proof is still outstanding."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review date",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 7, 2026. Figures labeled 2026 are not 2027 eligibility limits. Check the official program instructions and the effective date on your notice before applying or changing coverage. Examples are illustrative; agencies determine individual eligibility."
     },
     {
       "type": "list",
@@ -299,23 +199,23 @@
         "[Social Security Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
         "[CMS QMB billing protection](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program)",
         "[Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan)",
-        "[Delaware Medicare Assistance Bureau (DMAB)](https://insurance.delaware.gov/divisions/dmab/)"
-      ],
-      "ordered": false
+        "[Delaware Medicare Assistance Bureau (DMAB)](https://insurance.delaware.gov/divisions/dmab/)",
+        "[Delaware 2026 monthly income chart](https://dhss.delaware.gov/dmma/home/income-limits/)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Can high prescription costs matter for Delaware DPAP eligibility?",
-      "a": "Yes. Delaware lists a route for prescription costs exceeding 40% of annual income, alongside its income-based route. Other eligibility requirements still apply."
+      "q": "Do costs equal to 40% of income pass the spending test?",
+      "a": "Delaware requires costs above 40% for that route. You may still meet the income test."
     },
     {
-      "q": "Does Delaware QMB approval automatically provide full Medicaid services?",
-      "a": "No. Delaware distinguishes these limited Medicare assistance categories from regular Medicaid services."
+      "q": "Does DPAP cover Medicare diabetes supplies?",
+      "a": "Delaware excludes diabetic supplies for Medicare recipients. Ask the supplier which items Medicare Part B covers."
     },
     {
-      "q": "Does DPAP replace Medicare Part D?",
-      "a": "No. Medicare-eligible participants must coordinate with Part D and meet the program’s documentation requirements, including Extra Help if eligible."
+      "q": "Must I visit a state office for DPAP?",
+      "a": "You can send the signed application with supporting records by mail."
     }
   ],
   "sources": [
@@ -350,6 +250,11 @@
     [
       "Delaware Medicare Assistance Bureau (DMAB)",
       "https://insurance.delaware.gov/divisions/dmab/"
+    ],
+    [
+      "Delaware 2026 monthly income chart",
+      "https://dhss.delaware.gov/dmma/home/income-limits/"
     ]
-  ]
+  ],
+  "modified": "2026-12-22"
 }

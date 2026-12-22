@@ -1,0 +1,27 @@
+[
+  {
+    "key": "oregon-cost-help",
+    "slug": "oregon",
+    "path": "/medicare-by-state/oregon/help-paying-medicare-costs/"
+  },
+  {
+    "key": "delaware-cost-help",
+    "slug": "delaware",
+    "path": "/medicare-by-state/delaware/help-paying-medicare-costs/"
+  },
+  {
+    "key": "maryland-cost-help",
+    "slug": "maryland",
+    "path": "/medicare-by-state/maryland/help-paying-medicare-costs/"
+  },
+  {
+    "key": "colorado-cost-help",
+    "slug": "colorado",
+    "path": "/medicare-by-state/colorado/help-paying-medicare-costs/"
+  },
+  {
+    "key": "virginia-cost-help",
+    "slug": "virginia",
+    "path": "/medicare-by-state/virginia/help-paying-medicare-costs/"
+  }
+]
