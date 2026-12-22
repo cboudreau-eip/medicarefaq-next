@@ -2,6 +2,7 @@ const { readFileSync, writeFileSync } = require("node:fs");
 const { inventory } = require("./tracking-inventory.cjs");
 
 const { checkContentVisibility } = require("./check-content-visibility.cjs");
+const { formattingIssues } = require("./check-rendered-formatting.cjs");
 
 const baseline = "docs/tracking-baseline.json";
 const phone = "phone:18883358996:+18883358996";
@@ -88,7 +89,15 @@ async function check() {
       throw Error("PostHog proxy changed for " + source);
     }
   }
-  const pages = await inventory(checkContentVisibility);
+  const formatting = [];
+  const pages = await inventory((doc, route) => {
+    checkContentVisibility(doc, route);
+    formatting.push(...formattingIssues(doc, route));
+  });
+  if (formatting.length) {
+    throw Error("Rendered formatting errors (" + formatting.length + "):\n" + formatting.slice(0, 50).join("\n"));
+  }
+  console.log("Formatting checks passed:", Object.keys(pages).length, "routes scanned.");
   if (update) {
     writeFileSync(baseline, snapshot(pages));
     console.log("Review the tracking baseline diff before committing.");
