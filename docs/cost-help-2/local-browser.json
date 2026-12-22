@@ -1,0 +1,142 @@
+[
+  {
+    "slug": "arkansas",
+    "vw": 1440,
+    "sw": 1440,
+    "table": 976,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "arkansas",
+    "vw": 390,
+    "sw": 390,
+    "table": 374,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "idaho",
+    "vw": 1440,
+    "sw": 1440,
+    "table": 976,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "idaho",
+    "vw": 390,
+    "sw": 390,
+    "table": 374,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "georgia",
+    "vw": 1440,
+    "sw": 1440,
+    "table": 976,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "georgia",
+    "vw": 390,
+    "sw": 390,
+    "table": 374,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "nebraska",
+    "vw": 1440,
+    "sw": 1440,
+    "table": 976,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "nebraska",
+    "vw": 390,
+    "sw": 390,
+    "table": 374,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "utah",
+    "vw": 1440,
+    "sw": 1440,
+    "table": 976,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401,
+      401
+    ]
+  },
+  {
+    "slug": "utah",
+    "vw": 390,
+    "sw": 390,
+    "table": 374,
+    "footer": true,
+    "logo": true,
+    "statuses": [
+      401,
+      401,
+      401,
+      401
+    ]
+  }
+]

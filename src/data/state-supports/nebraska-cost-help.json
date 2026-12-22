@@ -4,290 +4,198 @@
   "name": "Nebraska",
   "title": "Help Paying Medicare Costs in Nebraska",
   "seoTitle": "Help Paying Medicare Costs in Nebraska",
-  "description": "Find Nebraska Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
-  "checked": "December 8, 2026",
+  "description": "Compare Nebraska’s 2026 Extra Help and Medicare Savings screens, apply through iServe and find your Medicaid review date before a renewal deadline.",
+  "checked": "December 22, 2026",
   "date": "2026-12-08",
   "ship": "Nebraska SHIP/SMP",
   "phone": "1-800-234-7119",
-  "shipUrl": "https://doi.nebraska.gov/consumer/nebraska-ship-smp",
+  "shipUrl": "https://doi.nebraska.gov/nebraska-ship-smp",
   "path": "/medicare-by-state/nebraska/help-paying-medicare-costs/",
   "keyTakeaways": [
-    "Nebraska Medicare recipients should request Medicare-related assistance through DHHS; Heritage Health Adult expansion is a different eligibility pathway.",
-    "Match the help to the cost: Medicare premiums, medical bills or prescriptions.",
-    "The optional insurance-comparison form does not apply for government assistance."
+    "Nebraska SHIP publishes separate screening figures for prescriptions and Medicare premiums.",
+    "People with Medicare can ask DHHS about other categories even though Heritage Health Adult expansion excludes them.",
+    "Your Medicaid case in iServe shows a Next Review Date."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the Medicare cost you need help paying",
+      "text": "Which side of Nebraska’s savings sheet should you use?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "In Nebraska, DHHS determines eligibility for state Medicare cost assistance, while SHIP can help you understand options and prescription assistance. Use iServe or DHHS to apply, and check which benefits were actually awarded before comparing insurance."
+      "content": "Consider a single retiree in Kearney with $1,900 in monthly income and $12,000 in savings. Both figures exceed the general Medicare Savings screen on Nebraska SHIP’s 2026 handout. Both are below its Extra Help figures. Reading only the premium section could mean missing prescription assistance."
     },
     {
       "type": "table",
       "headers": [
-        "Cost causing difficulty",
-        "Where to start"
+        "First question",
+        "Where to look"
       ],
       "rows": [
         [
-          "Part B premium deducted from Social Security",
-          "State Medicare Savings Program screening"
+          "Could I pay less for medication?",
+          "Extra Help section of the SHIP sheet"
         ],
         [
-          "Medicare-covered medical deductibles or copays",
-          "Ask about QMB and any separate full-Medicaid eligibility"
+          "Could my monthly Social Security payment increase?",
+          "Medicare Savings Program section"
         ],
         [
-          "Prescription premiums or pharmacy bills",
-          "Extra Help and applicable state drug assistance"
-        ],
-        [
-          "An unclear notice or coverage choice",
-          "Nebraska SHIP/SMP counseling"
+          "Do I have a renewal coming up?",
+          "The Medicaid case in iServe"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "For free counseling, contact [Nebraska SHIP/SMP](https://doi.nebraska.gov/consumer/nebraska-ship-smp) at **1-800-234-7119**. For an overview of coverage choices, see the [Nebraska Medicare hub](/medicare-by-state/nebraska/). The optional form below compares insurance coverage; it does not submit an MSP, Medicaid or drug-assistance application."
+      "content": "For free counseling, call [Nebraska SHIP/SMP](https://doi.nebraska.gov/nebraska-ship-smp) at **1-800-234-7119**. The plan comparison form below does not submit an application for financial assistance."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Medicare Savings Programs: the national framework",
+      "text": "What changes if Nebraska pays Part B?",
       "id": "medicare-savings-programs"
     },
     {
-      "type": "table",
-      "headers": [
-        "Program or benefit",
-        "What it generally helps pay",
-        "What to confirm"
-      ],
-      "rows": [
-        [
-          "QMB",
-          "Part A premium if owed, Part B premium and Medicare-covered medical cost sharing",
-          "Eligibility, effective date and QMB billing protection"
-        ],
-        [
-          "SLMB and QI-type assistance",
-          "Part B premium",
-          "The state category name, eligibility and renewal rules"
-        ],
-        [
-          "QDWI",
-          "Part A premium for certain disabled people returning to work",
-          "Whether this narrower working-disability pathway applies"
-        ],
-        [
-          "Full Medicaid",
-          "Potential additional benefits under separate rules",
-          "Whether you need a broader application or review"
-        ]
-      ]
+      "type": "paragraph",
+      "content": "You normally see a smaller Medicare deduction once premium assistance is reflected in your benefit payment. Find the category on your DHHS letter before using that extra money to estimate the cost of a doctor visit."
     },
     {
       "type": "paragraph",
-      "content": "QMB, SLMB and QI also qualify recipients for Part D Extra Help. QDWI is a different, narrower program; do not assume it provides the same package. [Medicare.gov explains the national framework](https://www.medicare.gov/basics/costs/help/medicare-savings-programs). Our [national Medicare Savings Programs guide](/faqs/medicare-savings-programs/) covers the program differences; use the state-specific instructions below for your application."
+      "content": "Qualified Medicare Beneficiary (QMB) protects you from Medicare-covered medical cost sharing and pays Part B and a Part A premium if required. Specified Low-Income Medicare Beneficiary (SLMB) and Qualifying Individual (QI) pay Part B premiums. Neither includes QMB’s protection on its own. Read the [Medicare Savings Programs guide](/faqs/medicare-savings-programs/) for a comparison of the categories."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Nebraska eligibility and state-specific rules",
+      "text": "Nebraska’s 2026 screening numbers",
       "id": "eligibility"
     },
     {
       "type": "paragraph",
-      "content": "Nebraska’s [Medicaid eligibility guidance](https://dhhs.ne.gov/Pages/Medicaid-Eligibility.aspx) says people with Medicare may qualify for Medicaid through various pathways, but not through Heritage Health Adult expansion. Being under 65 does not make the expansion category the right route for someone already on Medicare."
-    },
-    {
-      "type": "paragraph",
-      "content": "The [SHIP brochures page](https://doi.nebraska.gov/ship-brochures-and-cms-resources) links a dated 2026 Extra Help and Medicare Savings Program screening sheet. Those are different programs with different financial tests. A screening figure does not identify which MSP category DHHS will approve."
+      "content": "These are the amounts on the [Nebraska Department of Insurance SHIP handout](https://doi.nebraska.gov/sites/default/files/doc/Extra%20Help%20and%20Medicare%20Savings%20Program%20Qualifiers%202026%20website%20edit.pdf). The Medicare Savings row is a broad screen for premium assistance. QMB uses a lower income standard. The handout excludes your home and car from the asset calculation."
     },
     {
       "type": "table",
       "headers": [
-        "Nebraska decision",
-        "What to distinguish"
+        "Program and household",
+        "Monthly income screen",
+        "Asset screen"
       ],
       "rows": [
         [
-          "Medicare Savings Program",
-          "DHHS determines the category and Medicare costs covered"
+          "Medicare Savings, single",
+          "$1,816",
+          "$9,950"
         ],
         [
-          "Full Medicaid",
-          "Separate eligibility and benefit review; ask which pathway applies"
+          "Medicare Savings, married",
+          "$2,456",
+          "$14,910"
         ],
         [
-          "Heritage Health Adult",
-          "Expansion pathway is not available to people enrolled in Medicare"
+          "Extra Help, single",
+          "$2,015",
+          "$18,090"
         ],
         [
-          "Extra Help",
-          "Federal prescription assistance, with automatic qualification in some situations or a Social Security application"
+          "Extra Help, married",
+          "$2,725",
+          "$36,100"
         ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "The state handout’s married premium figure is one dollar higher than [Medicare’s federal QI table](https://www.medicare.gov/basics/costs/help/medicare-savings-programs), which shows $2,455. If you are close, let DHHS calculate the amount it counts. Do not decide eligibility based on a rounding difference."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Apply online or call a Nebraska office",
+      "id": "apply"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Sign into [iServe Nebraska](https://iserve.nebraska.gov/) to request benefits. If you prefer to speak to someone, call **1-855-632-7633** statewide, **402-473-7000** in Lincoln or **402-595-1178** in Omaha.",
+        "Ask for a Medicare Savings review. You can also request a paper application or visit a DHHS office. Keep your Medicare card, benefit statement and account balances nearby.",
+        "If you own equipment used in a business, identify it separately from savings. Nebraska lists certain business property among the items that may be excluded. Ask what documentation the worker needs."
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "How to apply in Nebraska",
-      "id": "apply"
-    },
-    {
-      "type": "paragraph",
-      "content": "Apply through [iServe Nebraska](https://iserve.nebraska.gov/), call DHHS at **1-855-632-7633**, or use a local DHHS office as described on the state eligibility page. Clearly state that you have Medicare and want screening for help with its premiums and costs."
-    },
-    {
-      "type": "paragraph",
-      "content": "Bring Medicare information, current income and resource records, and any existing assistance notice. If you need help preparing for the process, contact Nebraska SHIP/SMP at **1-800-234-7119**. Counseling helps you navigate options; DHHS makes the eligibility decision."
-    },
-    {
-      "type": "list",
-      "items": [
-        "Identify the expense and ask to be screened for all relevant assistance categories.",
-        "Use the official application route and gather the records it requests.",
-        "Keep a copy and submission confirmation; note where follow-up documents must go.",
-        "Read the decision for the category, effective date and any next steps."
-      ],
-      "ordered": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Use iServe to follow the right renewal schedule",
+      "text": "Why a Medicare household may need a different Medicaid review",
       "id": "state-programs"
     },
     {
       "type": "paragraph",
-      "content": "Nebraska’s [renewal guidance](https://dhhs.ne.gov/Pages/Medicaid-Renewals.aspx) says iServe’s Manage Benefits area shows a Next Review Date for the Medicaid case. You can also ask DHHS for that date and how to respond to a request for information."
+      "content": "A 62-year-old who starts Medicare after disability may still see information about the Heritage Health Adult expansion program. [Nebraska DHHS](https://dhhs.ne.gov/Pages/Medicaid-Eligibility.aspx) directs Medicare recipients to other eligibility categories. Explain the Medicare start date when asking about help, even if an earlier expansion application was denied."
     },
     {
       "type": "paragraph",
-      "content": "The state’s announced 2027 six-month renewal change applies to adult expansion, not every Medicaid category. Do not apply that headline automatically to Medicare assistance. Follow the review date and instructions for your own case."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative example: a Nebraska Medicare beneficiary reads about expansion changes and worries that assistance will end. Check the actual category and next review date with DHHS rather than assuming rules for adult expansion govern the Medicare-related case."
+      "content": "For [Nebraskans on Medicare under 65](/medicare-by-state/nebraska/medicare-under-65/), the most useful next question is which review applies to medical costs and which applies to premiums alone. A caseworker can check both without requiring you to switch insurers."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Extra Help, pharmacy costs and QMB billing",
+      "text": "If the prescription screen looks more promising",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "If you are not automatically eligible for Extra Help, use [Social Security’s Extra Help application](https://www.ssa.gov/medicare/part-d-extra-help) to request screening. Extra Help assists with Part D costs; it does not replace the state application for Medicare premium assistance. State MSP and direct federal Extra Help applications have different eligibility processes."
+      "content": "Return to the Kearney example. That person can [apply with Social Security](https://www.ssa.gov/medicare/part-d-extra-help) for Extra Help while DHHS reviews the premium application. Social Security determines which income and resources apply. Approval for QMB, SLMB or QI automatically qualifies a beneficiary for Extra Help."
     },
     {
       "type": "paragraph",
-      "content": "If you have QMB and receive a bill for Medicare-covered medical cost sharing, show the provider your Medicare and Medicaid/QMB information and request a billing review for the service date. Keep copies of the bill and notices. [CMS describes the federal QMB billing protection](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program). Noncovered services are a separate issue; ask what the bill is for before assuming every charge is prohibited."
-    },
-    {
-      "type": "paragraph",
-      "content": "The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) spreads covered drug payments across the calendar year. It does not reduce the total drug cost. When affordability is the problem, check assistance and coverage before treating payment spreading as a discount."
+      "content": "When a costly refill is due, ask whether the drug plan already shows the subsidy. A payment arrangement through Medicare’s Prescription Payment Plan may smooth out bills but will not reduce what you owe overall."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare plans and carriers after checking assistance",
+      "text": "Check travel costs before choosing a pharmacy",
       "id": "compare-plans"
     },
     {
       "type": "paragraph",
-      "content": "An MSP award is not a Medicare Advantage policy or Medigap policy. A carrier’s advertised Part B premium reduction is not an MSP approval. Before changing insurance, confirm what assistance you receive and how it affects the comparison."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Coverage",
-        "Compare across carriers using the same inputs"
-      ],
-      "rows": [
-        [
-          "Medicare Advantage",
-          "Exact county and plan ID, doctors, hospitals, prescriptions, medical cost sharing and compatibility with Medicaid if applicable"
-        ],
-        [
-          "Part D",
-          "The same drug names, doses, quantities and pharmacies; estimated annual cost after confirmed assistance"
-        ],
-        [
-          "Medigap",
-          "State-specific benefit design, actual premium, enrollment rights and whether the coverage is appropriate given other benefits"
-        ]
-      ]
+      "content": "If you live outside a larger town, compare a 90-day supply at a nearby pharmacy with mail delivery and a preferred store farther away. Ask [Nebraska Part D plans](/medicare-part-d/nebraska/) to price the same quantity after Extra Help. Include the number of trips needed for refills."
     },
     {
       "type": "paragraph",
-      "content": "For policy information, see the [Nebraska Medicare Supplement guide](/medicare-supplement-plans/nebraska/). Compare the entire year’s expected expense, not just a premium. Ask the plan and the assistance program to explain coordination before changing or canceling coverage. This guide does not rank carriers or recommend a plan for every resident."
-    },
-    {
-      "type": "paragraph",
-      "content": "For a drug-by-drug comparison, use the [Nebraska Part D guide](/medicare-part-d/nebraska/). Confirm your Extra Help status before comparing the same medications and pharmacies across plans."
+      "content": "If you pay for [Nebraska Medigap](/medicare-supplement-plans/nebraska/), take the policy to SHIP before dropping it. Premium assistance alone may leave the medical cost sharing that your policy now covers."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What differs nationally, by state and locally",
+      "text": "Local help with different kinds of mail",
       "id": "differences"
     },
     {
-      "type": "table",
-      "headers": [
-        "Level",
-        "What to check"
-      ],
-      "rows": [
-        [
-          "National",
-          "Medicare benefit framework, QMB billing protections and federal Extra Help"
-        ],
-        [
-          "Nebraska",
-          "MSP income/resource rules, application procedures and the state programs described above"
-        ],
-        [
-          "County or local agency",
-          "Where to submit documents, obtain counseling and resolve a case question; statewide eligibility is not a separate county benefit"
-        ],
-        [
-          "Plan service area and pharmacy",
-          "Advantage availability, provider access and your actual drug costs may vary even when assistance rules are statewide"
-        ]
-      ]
+      "type": "paragraph",
+      "content": "A DHHS envelope may request financial records. A private plan’s annual notice explains changes to premiums or benefits. Keep each deadline with the document that generated it. Use the [Nebraska Medicare hub](/medicare-by-state/nebraska/) to find coverage guides when you are reviewing plan changes."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "After applying: notices, renewals and unresolved bills",
+      "text": "Finding your next review date in iServe",
       "id": "follow-up"
     },
     {
       "type": "paragraph",
-      "content": "Check mail, email and messages for DHHS requests. Nebraska explains that some renewals can be completed without additional information; if DHHS requests records, respond through an accepted route by the stated deadline. Save confirmation of anything you submit."
+      "content": "From your account choose **Manage Benefits**. On the My Benefits Dashboard, open Benefit Summary and look for the Medicaid case. The **Next Review Date** tells you when the renewal is due. If you cannot access the portal, call DHHS to verify the date and mailing address."
     },
     {
       "type": "paragraph",
-      "content": "Keep a folder with the application, income evidence, notices, case number and notes from calls. Ask the agency to explain a decision you do not understand and follow the notice’s review or appeal deadlines. Applying for help does not itself cancel an insurance plan or stop a bill. If a pharmacy or medical bill remains unresolved, bring that specific bill to your counselor."
+      "content": "Nebraska’s [2027 six-month renewal announcement](https://dhhs.ne.gov/Pages/Medicaid-Renewals.aspx) concerns the Medicaid expansion group. Check your actual case before marking a new deadline on your calendar."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review date",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 8, 2026. Figures labeled 2026 are not 2027 eligibility limits. Check the official program instructions and the effective date on your notice before applying or changing coverage. Examples are illustrative; agencies determine individual eligibility."
     },
     {
       "type": "list",
@@ -300,23 +208,23 @@
         "[Social Security Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
         "[CMS QMB billing protection](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program)",
         "[Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan)",
-        "[Nebraska SHIP/SMP](https://doi.nebraska.gov/consumer/nebraska-ship-smp)"
-      ],
-      "ordered": false
+        "[Nebraska SHIP/SMP](https://doi.nebraska.gov/nebraska-ship-smp)",
+        "[Nebraska SHIP 2026 income and asset screening sheet](https://doi.nebraska.gov/sites/default/files/doc/Extra%20Help%20and%20Medicare%20Savings%20Program%20Qualifiers%202026%20website%20edit.pdf)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Can a person with Medicare use Nebraska’s Heritage Health Adult expansion pathway?",
-      "a": "Nebraska says people with Medicare may qualify for Medicaid through other pathways, but not Heritage Health Adult. Ask DHHS for Medicare-related assistance screening."
+      "q": "Do I need to apply for both benefits if I already have QMB?",
+      "a": "QMB brings automatic Extra Help eligibility. If your pharmacy still charges the previous amount, ask the drug plan to verify the effective date."
     },
     {
-      "q": "Where can I apply for Nebraska Medicare cost assistance?",
-      "a": "Start with iServe Nebraska, DHHS at 1-855-632-7633 or a local DHHS office. Identify your Medicare coverage and the costs you need help paying."
+      "q": "Does the top income figure on the SHIP sheet mean I qualify for QMB?",
+      "a": "It is a general premium assistance screen. Look for QMB by name on the approval before disputing a provider bill."
     },
     {
-      "q": "How can I check my Nebraska renewal date?",
-      "a": "Use iServe’s Manage Benefits area and the case’s Next Review Date, or contact DHHS. Follow the schedule for your own assistance category."
+      "q": "Can I request a paper form without traveling to Lincoln?",
+      "a": "Yes. Call the statewide DHHS number to ask for a mailed application or locate a nearby office."
     }
   ],
   "sources": [
@@ -354,7 +262,12 @@
     ],
     [
       "Nebraska SHIP/SMP",
-      "https://doi.nebraska.gov/consumer/nebraska-ship-smp"
+      "https://doi.nebraska.gov/nebraska-ship-smp"
+    ],
+    [
+      "Nebraska SHIP 2026 income and asset screening sheet",
+      "https://doi.nebraska.gov/sites/default/files/doc/Extra%20Help%20and%20Medicare%20Savings%20Program%20Qualifiers%202026%20website%20edit.pdf"
     ]
-  ]
+  ],
+  "modified": "2026-12-22"
 }

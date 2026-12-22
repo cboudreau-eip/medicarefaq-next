@@ -4,290 +4,197 @@
   "name": "Georgia",
   "title": "Help Paying Medicare Costs in Georgia",
   "seoTitle": "Help Paying Medicare Costs in Georgia",
-  "description": "Find Georgia Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
-  "checked": "December 7, 2026",
+  "description": "Apply for Georgia Medicare savings through Gateway or Form 700. Compare DFCS income figures, check conflicting resource limits and find your start date.",
+  "checked": "December 22, 2026",
   "date": "2026-12-07",
   "ship": "Georgia SHIP",
   "phone": "1-866-552-4464",
   "shipUrl": "https://aging.georgia.gov/georgia-ship",
   "path": "/medicare-by-state/georgia/help-paying-medicare-costs/",
   "keyTakeaways": [
-    "Georgia residents can request MSP screening through DFCS using Form 700 or Georgia Gateway; Georgia SHIP can help explain the process.",
-    "Match the help to the cost: Medicare premiums, medical bills or prescriptions.",
-    "The optional insurance-comparison form does not apply for government assistance."
+    "Georgia accepts Form 700 for Medicare Savings Programs.",
+    "A QMB decision in August generally starts protection on September 1.",
+    "Georgia’s published asset figures differ. Ask DFCS to check the limit for your application month."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the Medicare cost you need help paying",
+      "text": "Already applied for Extra Help in Georgia?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "In Georgia, start with DFCS when you need help paying Medicare premiums or eligible medical costs. For prescription affordability, also check Extra Help. Keep assistance applications separate from insurance shopping: changing carriers does not by itself establish eligibility for an income-based benefit."
+      "content": "If you sent Social Security an application for the Part D Low Income Subsidy, also called Extra Help, Georgia may already have the information needed to open a Medicare Savings Program case. Before starting another application, call your county Division of Family and Children Services (DFCS) office and ask if it received the referral."
     },
     {
       "type": "table",
       "headers": [
-        "Cost causing difficulty",
-        "Where to start"
+        "What to have ready",
+        "What to ask DFCS"
       ],
       "rows": [
         [
-          "Part B premium deducted from Social Security",
-          "State Medicare Savings Program screening"
+          "Extra Help submission date",
+          "Has a state case opened?"
         ],
         [
-          "Medicare-covered medical deductibles or copays",
-          "Ask about QMB and any separate full-Medicaid eligibility"
+          "Request for verification",
+          "Which financial records are missing?"
         ],
         [
-          "Prescription premiums or pharmacy bills",
-          "Extra Help and applicable state drug assistance"
-        ],
-        [
-          "An unclear notice or coverage choice",
-          "Georgia SHIP counseling"
+          "Premium deductions from recent checks",
+          "Which months can you review?"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "For free counseling, contact [Georgia SHIP](https://aging.georgia.gov/georgia-ship) at **1-866-552-4464**. For an overview of coverage choices, see the [Georgia Medicare hub](/medicare-by-state/georgia/). The optional form below compares insurance coverage; it does not submit an MSP, Medicaid or drug-assistance application."
+      "content": "For a Georgia SHIP counselor, select **option 4** when you call."
+    },
+    {
+      "type": "paragraph",
+      "content": "For free counseling, call [Georgia SHIP](https://aging.georgia.gov/georgia-ship) at **1-866-552-4464**. The plan comparison form below does not submit an application for financial assistance."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What Medicare Savings Programs can pay",
+      "text": "What Georgia pays under each category",
       "id": "medicare-savings-programs"
     },
     {
-      "type": "table",
-      "headers": [
-        "Program or benefit",
-        "What it generally helps pay",
-        "What to confirm"
-      ],
-      "rows": [
-        [
-          "QMB",
-          "Part A premium if owed, Part B premium and Medicare-covered medical cost sharing",
-          "Eligibility, effective date and QMB billing protection"
-        ],
-        [
-          "SLMB and QI-type assistance",
-          "Part B premium",
-          "The state category name, eligibility and renewal rules"
-        ],
-        [
-          "QDWI",
-          "Part A premium for certain disabled people returning to work",
-          "Whether this narrower working-disability pathway applies"
-        ],
-        [
-          "Full Medicaid",
-          "Potential additional benefits under separate rules",
-          "Whether you need a broader application or review"
-        ]
-      ]
+      "type": "paragraph",
+      "content": "A Qualified Medicare Beneficiary (QMB) has protection from Medicare deductibles, coinsurance and copayments on covered services. QMB also pays Part B and any applicable Part A premium. Specified Low-Income Medicare Beneficiary (SLMB) and Qualifying Individual (QI-1) help with Part B premiums alone."
     },
     {
       "type": "paragraph",
-      "content": "QMB, SLMB and QI also qualify recipients for Part D Extra Help. QDWI is a different, narrower program; do not assume it provides the same package. [Medicare.gov explains the national framework](https://www.medicare.gov/basics/costs/help/medicare-savings-programs). Our [national Medicare Savings Programs guide](/faqs/medicare-savings-programs/) covers the program differences; use the state-specific instructions below for your application."
+      "content": "One other [Medicare Savings Program](/faqs/medicare-savings-programs/) addresses a different expense. Qualified Disabled and Working Individual (QDWI) can pay Part A premiums for certain people who lost premium-free Part A and disability benefits after returning to work. If you have [Medicare before 65 in Georgia](/medicare-by-state/georgia/medicare-under-65/), take your work and entitlement notices to the review."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Georgia eligibility and state-specific rules",
+      "text": "Why Georgia income and savings charts can disagree",
       "id": "eligibility"
     },
     {
       "type": "paragraph",
-      "content": "Georgia’s [MSP FAQ](https://medicaid.georgia.gov/medicare-savings-plans-programs-faqs) explains that QMB covers more than premium-only SLMB or QI assistance. Income, resources, residence and Medicare eligibility matter. Ask DFCS to screen the available categories rather than stopping after one category appears unsuitable."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use a current, program-specific eligibility standard from DFCS. Some older Georgia web material displays historical resource amounts; this guide does not repeat those as current limits. Ask which income deductions, resource exclusions and household rules apply to your application."
+      "content": "Use the [DFCS financial appendix for 2026](https://pamms.dhs.ga.gov/dfcs/medicaid/appendix-a1/2026-abd-limits/) to see the monthly standards the agency compares against countable income. These amounts can differ from the gross figure on a Social Security letter. Ask the worker to explain the exclusions used."
     },
     {
       "type": "table",
       "headers": [
-        "Georgia question",
-        "What to confirm"
+        "Georgia 2026 income standard",
+        "One person",
+        "Couple"
       ],
       "rows": [
         [
-          "Is this QMB or premium-only assistance?",
-          "The award category determines which costs receive help."
+          "QMB",
+          "$1,330",
+          "$1,804"
         ],
         [
-          "Is a chart from an older year?",
-          "Request the current standard from DFCS."
+          "SLMB",
+          "$1,596",
+          "$2,164"
         ],
         [
-          "Do I also need other Medicaid services?",
-          "Ask whether a broader application or additional review is needed."
+          "QI-1",
+          "$1,796",
+          "$2,435"
         ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "The resource figures require extra care. Georgia’s [general FAQ](https://medicaid.georgia.gov/medicare-savings-plans-programs-faqs) shows $7,390 for one person. The state appendix lists $9,660 in a row dated January 2025. [Medicare’s 2026 resource figure](https://www.medicare.gov/basics/costs/help/medicare-savings-programs) is $9,950 for an individual and $14,910 for a couple."
+    },
+    {
+      "type": "paragraph",
+      "content": "If you have $9,800 saved, for example, request a determination rather than relying on an older figure. Ask DFCS which limit applies and which property it excluded. The home you live in and usually one car are examples worth checking."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Applying without an existing referral",
+      "id": "apply"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Use Georgia Gateway through the [DFCS application page](https://dfcs.georgia.gov/apply-medicaid) or request the short [Form 700](https://pamms.dhs.ga.gov/dfcs/medicaid/2143/) from the county office. Call **1-877-423-4746** for assistance.",
+        "If you need help in person, ask Georgia SHIP or a local community health center about submitting the simplified QMB application.",
+        "Keep a record of the submission and return any verification DFCS requests. Include proof of earlier premium payments if you want prior months reviewed."
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "How to apply in Georgia",
-      "id": "apply"
-    },
-    {
-      "type": "paragraph",
-      "content": "The [DFCS application page](https://dfcs.georgia.gov/apply-medicaid) provides **Medicaid/Medicare Savings Form 700** in English and Spanish. Georgia also directs MSP applicants to Georgia Gateway. Use the official page to choose a route and follow the current submission instructions."
-    },
-    {
-      "type": "paragraph",
-      "content": "For a case question, contact DFCS at **1-877-423-4746** or the county office handling your application. For Medicare counseling, call [Georgia SHIP](https://aging.georgia.gov/georgia-ship) at **1-866-552-4464, option 4**. A SHIP appointment can help you organize questions, but it does not replace the agency’s decision."
-    },
-    {
-      "type": "list",
-      "items": [
-        "Identify the expense and ask to be screened for all relevant assistance categories.",
-        "Use the official application route and gather the records it requests.",
-        "Keep a copy and submission confirmation; note where follow-up documents must go.",
-        "Read the decision for the category, effective date and any next steps."
-      ],
-      "ordered": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Read the Georgia award date before reviewing older bills",
+      "text": "When does Georgia assistance begin?",
       "id": "state-programs"
     },
     {
       "type": "paragraph",
-      "content": "Georgia’s MSP FAQ states that QMB begins the month after the eligibility determination. Other categories may allow eligible months before the application, subject to their rules. Do not assume a new QMB approval resolves every earlier medical bill."
+      "content": "For QMB, Georgia starts benefits the month after the eligibility decision. Suppose you apply in June and receive an August determination. QMB starts September 1. A July office visit does not become covered by QMB just because the invoice arrives in September."
     },
     {
       "type": "paragraph",
-      "content": "Separate the date you applied, the date of the decision and the benefit start date. If a notice is unclear, ask DFCS which date applies to the expense in question. Keep the answer with the bill so a counselor can follow the timeline."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: a Savannah resident receives QMB approval while a clinic is asking for payment on an older visit. They should compare the service date with the QMB effective date and request a billing review for the correct period. Applying today does not establish that QMB was active on the earlier visit."
+      "content": "In certain cases, SLMB, QI or QDWI can reach back as much as three months before the application month. You need to meet the program conditions for the months involved. Request a written month-by-month review of premium payments."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Extra Help, pharmacy costs and QMB billing",
+      "text": "Two decisions can follow one application",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "If you are not automatically eligible for Extra Help, use [Social Security’s Extra Help application](https://www.ssa.gov/medicare/part-d-extra-help) to request screening. Extra Help assists with Part D costs; it does not replace the state application for Medicare premium assistance. State MSP and direct federal Extra Help applications have different eligibility processes."
+      "content": "[Social Security](https://www.ssa.gov/medicare/part-d-extra-help) evaluates the federal drug subsidy. DFCS decides state premium assistance. A letter approving Extra Help alone cannot establish QMB billing protection. Conversely, approval for QMB, SLMB or QI gives you automatic Extra Help eligibility."
     },
     {
       "type": "paragraph",
-      "content": "If you have QMB and receive a bill for Medicare-covered medical cost sharing, show the provider your Medicare and Medicaid/QMB information and request a billing review for the service date. Keep copies of the bill and notices. [CMS describes the federal QMB billing protection](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program). Noncovered services are a separate issue; ask what the bill is for before assuming every charge is prohibited."
-    },
-    {
-      "type": "paragraph",
-      "content": "The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) spreads covered drug payments across the calendar year. It does not reduce the total drug cost. When affordability is the problem, check assistance and coverage before treating payment spreading as a discount."
+      "content": "If expensive prescriptions arrive before the decisions, ask the drug insurer about the Medicare Prescription Payment Plan. It changes the timing of payments while leaving the total cost intact."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare plans and carriers after checking assistance",
+      "text": "Check the cost of care outside your county",
       "id": "compare-plans"
     },
     {
       "type": "paragraph",
-      "content": "An MSP award is not a Medicare Advantage policy or Medigap policy. A carrier’s advertised Part B premium reduction is not an MSP approval. Before changing insurance, confirm what assistance you receive and how it affects the comparison."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Coverage",
-        "Compare across carriers using the same inputs"
-      ],
-      "rows": [
-        [
-          "Medicare Advantage",
-          "Exact county and plan ID, doctors, hospitals, prescriptions, medical cost sharing and compatibility with Medicaid if applicable"
-        ],
-        [
-          "Part D",
-          "The same drug names, doses, quantities and pharmacies; estimated annual cost after confirmed assistance"
-        ],
-        [
-          "Medigap",
-          "State-specific benefit design, actual premium, enrollment rights and whether the coverage is appropriate given other benefits"
-        ]
-      ]
+      "content": "For a patient traveling from Macon to Atlanta, compare how each Advantage plan treats the Atlanta specialist and the local lab. Verify the actual location and plan ID. A premium-only benefit leaves the plan’s medical copays in place."
     },
     {
       "type": "paragraph",
-      "content": "For policy information, see the [Georgia Medicare Supplement guide](/medicare-supplement-plans/georgia/). Compare the entire year’s expected expense, not just a premium. Ask the plan and the assistance program to explain coordination before changing or canceling coverage. This guide does not rank carriers or recommend a plan for every resident."
-    },
-    {
-      "type": "paragraph",
-      "content": "For a drug-by-drug comparison, use the [Georgia Part D guide](/medicare-part-d/georgia/). Confirm your Extra Help status before comparing the same medications and pharmacies across plans."
+      "content": "With Original Medicare, compare [Georgia supplement benefits](/medicare-supplement-plans/georgia/) against your remaining medical bills. Then price your [Georgia Part D options](/medicare-part-d/georgia/) with the confirmed subsidy. Ask each carrier which pharmacy offers its preferred price near home."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What differs nationally, by state and locally",
+      "text": "Who handles your next question?",
       "id": "differences"
     },
     {
-      "type": "table",
-      "headers": [
-        "Level",
-        "What to check"
-      ],
-      "rows": [
-        [
-          "National",
-          "Medicare benefit framework, QMB billing protections and federal Extra Help"
-        ],
-        [
-          "Georgia",
-          "MSP income/resource rules, application procedures and the state programs described above"
-        ],
-        [
-          "County or local agency",
-          "Where to submit documents, obtain counseling and resolve a case question; statewide eligibility is not a separate county benefit"
-        ],
-        [
-          "Plan service area and pharmacy",
-          "Advantage availability, provider access and your actual drug costs may vary even when assistance rules are statewide"
-        ]
-      ]
+      "type": "paragraph",
+      "content": "Use the [Georgia Medicare hub](/medicare-by-state/georgia/) to explore insurance options. SHIP explains coverage, DFCS calculates financial eligibility and the insurer can trace a particular claim. Having the case number and the plan ID ready helps keep those discussions separate."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "After applying: notices, renewals and unresolved bills",
+      "text": "If the office collected a QMB copay",
       "id": "follow-up"
     },
     {
       "type": "paragraph",
-      "content": "Keep Gateway confirmations or a copy of Form 700 and track DFCS document requests. Review notices promptly and follow any review or appeal deadline printed on them. If approved assistance is not reflected in a bill, bring the notice and service date to the provider and a counselor."
-    },
-    {
-      "type": "paragraph",
-      "content": "Keep a folder with the application, income evidence, notices, case number and notes from calls. Ask the agency to explain a decision you do not understand and follow the notice’s review or appeal deadlines. Applying for help does not itself cancel an insurance plan or stop a bill. If a pharmacy or medical bill remains unresolved, bring that specific bill to your counselor."
-    },
-    {
-      "type": "paragraph",
-      "content": "Starting Medicare before 65? Read [Medicare Under 65 in Georgia: Eligibility and Coverage](/medicare-by-state/georgia/medicare-under-65/) for state supplement access, enrollment timing and coverage comparisons."
+      "content": "Check that the service was Medicare-covered and fell within your QMB dates. Give the billing office the notice, ask for a corrected account and request repayment of any amount collected in error. [CMS explains the billing prohibition](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program), including for people in Medicare Advantage."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review date",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 7, 2026. Figures labeled 2026 are not 2027 eligibility limits. Check the official program instructions and the effective date on your notice before applying or changing coverage. Examples are illustrative; agencies determine individual eligibility."
     },
     {
       "type": "list",
@@ -299,23 +206,23 @@
         "[Social Security Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
         "[CMS QMB billing protection](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program)",
         "[Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan)",
-        "[Georgia SHIP](https://aging.georgia.gov/georgia-ship)"
-      ],
-      "ordered": false
+        "[Georgia DFCS 2026 financial standards, Appendix A1](https://pamms.dhs.ga.gov/dfcs/medicaid/appendix-a1/2026-abd-limits/)",
+        "[Georgia DFCS QMB policy and Form 700 instructions](https://pamms.dhs.ga.gov/dfcs/medicaid/2143/)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Where do I apply for Medicare Savings Programs in Georgia?",
-      "a": "Use the official DFCS application guidance for Form 700 or Georgia Gateway. DFCS can explain the documents needed for your case."
+      "q": "Should I submit Form 700 after applying through Social Security?",
+      "a": "Georgia treats an Extra Help application as an MSP application. Ask DFCS to check for it first and follow up if the referral is missing."
     },
     {
-      "q": "Does Georgia QMB pay bills from before I applied?",
-      "a": "Do not assume so. Georgia says QMB begins the month after the eligibility determination. Check the actual effective date against the service date."
+      "q": "Does qualifying for QI erase my hospital deductible?",
+      "a": "QI pays Part B premiums. Ask about QMB or other medical coverage if hospital charges are the main concern."
     },
     {
-      "q": "Can Georgia SHIP help me compare insurance after approval?",
-      "a": "Yes. Georgia SHIP provides free Medicare counseling. Bring the award notice, medication list and provider information to the appointment."
+      "q": "Is the $4,000 individual resource figure on Georgia’s FAQ for every category?",
+      "a": "That amount appears in the working disability program instructions. It is a different test from the three Part B assistance categories."
     }
   ],
   "sources": [
@@ -348,8 +255,13 @@
       "https://www.medicare.gov/prescription-payment-plan"
     ],
     [
-      "Georgia SHIP",
-      "https://aging.georgia.gov/georgia-ship"
+      "Georgia DFCS 2026 financial standards, Appendix A1",
+      "https://pamms.dhs.ga.gov/dfcs/medicaid/appendix-a1/2026-abd-limits/"
+    ],
+    [
+      "Georgia DFCS QMB policy and Form 700 instructions",
+      "https://pamms.dhs.ga.gov/dfcs/medicaid/2143/"
     ]
-  ]
+  ],
+  "modified": "2026-12-22"
 }

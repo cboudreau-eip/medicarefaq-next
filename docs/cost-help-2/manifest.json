@@ -1,0 +1,27 @@
+[
+  {
+    "key": "arkansas-cost-help",
+    "slug": "arkansas",
+    "path": "/medicare-by-state/arkansas/help-paying-medicare-costs/"
+  },
+  {
+    "key": "idaho-cost-help",
+    "slug": "idaho",
+    "path": "/medicare-by-state/idaho/help-paying-medicare-costs/"
+  },
+  {
+    "key": "georgia-cost-help",
+    "slug": "georgia",
+    "path": "/medicare-by-state/georgia/help-paying-medicare-costs/"
+  },
+  {
+    "key": "nebraska-cost-help",
+    "slug": "nebraska",
+    "path": "/medicare-by-state/nebraska/help-paying-medicare-costs/"
+  },
+  {
+    "key": "utah-cost-help",
+    "slug": "utah",
+    "path": "/medicare-by-state/utah/help-paying-medicare-costs/"
+  }
+]
