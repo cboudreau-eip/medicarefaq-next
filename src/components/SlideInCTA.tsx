@@ -150,7 +150,7 @@ function SlideInCTAPanel({
                 clipRule="evenodd"
               />
             </svg>
-            Free. No obligation. Updated for 2026.
+            Free. No obligation. Updated for 2027.
           </div>
         </div>
       </div>
