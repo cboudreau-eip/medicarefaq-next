@@ -1,0 +1,22 @@
+[
+  {
+    "u": "https://www.maine.gov/pfr/insurance/consumers/medicare-supplement-insurance/buy-switch-outside-open-enrollment",
+    "status": 403,
+    "title": "ERROR: The request could not be satisfied"
+  },
+  {
+    "u": "https://www.maine.gov/pfr/insurance/consumers/medicare-supplement-insurance/benefits-rates",
+    "status": 403,
+    "title": "ERROR: The request could not be satisfied"
+  },
+  {
+    "u": "https://www.maine.gov/pfr/insurance/sites/maine.gov.pfr.insurance/files/inline-files/consumer-guide-medicare-supplement.pdf",
+    "status": 403,
+    "title": "ERROR: The request could not be satisfied"
+  },
+  {
+    "u": "https://www.maine.gov/pfr/insurance/consumers/medicare-supplement-insurance/for-people-with-disabilities",
+    "status": 403,
+    "title": "ERROR: The request could not be satisfied"
+  }
+]

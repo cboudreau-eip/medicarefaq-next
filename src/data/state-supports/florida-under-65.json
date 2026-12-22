@@ -4,28 +4,32 @@
   "name": "Florida",
   "title": "Medicare Under 65 in Florida: Eligibility and Coverage",
   "seoTitle": "Medicare Under 65 in Florida: Eligibility and Coverage",
-  "description": "Compare Medicare before 65 in Florida, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
-  "checked": "December 8, 2026",
+  "description": "Find your Florida Medigap deadline after disability, kidney failure or loss of group coverage. Compare costs for two homes and check your rate at 65.",
+  "checked": "December 22, 2026",
   "date": "2026-12-08",
   "ship": "SHINE",
   "phone": "1-800-963-5337",
   "shipUrl": "https://elderaffairs.org/contact-us/",
   "path": "/medicare-by-state/florida/medicare-under-65/",
   "keyTakeaways": [
-    "Federal eligibility rules determine when Medicare starts; state supplement rights are a separate question.",
-    "Florida protects under-65 disability and ESRD applicants during a six-month Part B window; premiums can still be higher than at 65.",
-    "Compare doctors, prescriptions and total costs, then review your options again at 65."
+    "Florida protects access to Medigap for six months from Part B enrollment for disability or ESRD.",
+    "A terminating employer group plan can open a separate two-month window for people with Part B.",
+    "Ask whether you must reapply to get the age-based rate at 65."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Medicare before 65 works in Florida",
+      "text": "Which date matters for Florida Medigap?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Florida residents with Medicare through disability or ESRD have a protected opportunity to buy Medigap before 65. Timing and price are separate questions: a right to buy a policy does not mean the premium will match a rate advertised to someone turning 65."
+      "content": "If you receive Medicare before 65, pull out your Medicare card and find the date beside Part B. In Florida, that date can start a six-month period when you can buy supplemental insurance even if you have high medical bills. Waiting for the fall Medicare shopping season could cost you that protection."
+    },
+    {
+      "type": "paragraph",
+      "content": "First, identify why you qualify. A disability award, an ALS diagnosis and treatment for end-stage renal disease (ESRD) follow different Medicare timelines."
     },
     {
       "type": "table",
@@ -50,144 +54,127 @@
     },
     {
       "type": "paragraph",
-      "content": "Review [Medicare’s eligibility pathways](https://www.medicare.gov/basics/get-started-with-medicare/other-paths). For free local counseling, contact [SHINE](https://elderaffairs.org/contact-us/) at **1-800-963-5337**. The optional coverage-comparison form below does not apply for Social Security benefits or determine Medicare eligibility."
+      "content": "For free counseling, call [SHINE](https://elderaffairs.org/contact-us/) at **1-800-963-5337**. The comparison form below cannot enroll you in Medicare or establish eligibility."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Florida protects a defined under-65 Medigap enrollment window",
+      "text": "Two Florida deadlines worth marking",
       "id": "florida-medigap-rights"
     },
     {
       "type": "paragraph",
-      "content": "Florida’s 2026 insurance-regulator FAQ describes a six-month Medigap enrollment period beginning on the Part B enrollment date for people under 65 with disability or ESRD. It also describes a two-month opportunity after employer-based group coverage terminates for someone with Part B. Ask SHINE to confirm the deadline and required proof for your event."
+      "content": "Florida’s Office of Insurance Regulation says people who enroll in Part B before 65 because of disability or ESRD have six months from enrollment to buy Medigap with guaranteed issue. That protection limits the insurer’s ability to turn you down for health reasons. The price can still be higher than the rate for a 65-year-old."
     },
     {
       "type": "paragraph",
-      "content": "Outside a protected period or another applicable guaranteed-issue right, medical underwriting may affect acceptance. The state consumer guide says Florida supplement issuers must offer coverage to eligible under-65 beneficiaries; check the exact policy and your application protection with each company."
+      "content": "Already on Part B when your employer group health plan terminates? Florida gives you two months following termination to apply. Get a letter showing the last covered day and the reason coverage ended. Before voluntarily dropping insurance, ask SHINE whether your situation qualifies."
     },
     {
       "type": "paragraph",
-      "content": "The regulator warns that under-65 premiums are generally higher. Turning 65 creates a new review opportunity: ask whether your current insurer requires a new application for age-65 pricing, and compare other carriers before deciding to retain the policy."
-    },
-    {
-      "type": "paragraph",
-      "content": "State and issuer sources: [Florida OIR 2026 Medigap FAQ, questions 5 and 6](https://www.floir.gov/docs-sf/life-health-libraries/medicare-supplement/medigap-faqs-2026.pdf); [Florida consumer Medigap overview](https://www.myfloridacfo.com/division/consumers/understanding-insurance/medicare-supplement-insurance-overview); [Florida OIR Medicare Supplement resources](https://www.floir.gov/life-health/medicare-supplement)."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: a 61-year-old with Part B loses employer group coverage. Save the termination notice and ask SHINE immediately about the state’s two-month Medigap window. Do not assume waiting until fall preserves that protection or establishes the right to change other Medicare coverage."
+      "content": "If both dates have passed, ask about other guaranteed issue rights before submitting a health questionnaire. Some companies consider applications through medical underwriting."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare coverage and carriers using the same facts",
+      "text": "Price a year of coverage across two homes",
       "id": "plan-comparisons"
+    },
+    {
+      "type": "paragraph",
+      "content": "Consider a Sarasota resident who spends summers with family in Georgia. Start with the [Florida Medigap guide](/medicare-supplement-plans/florida/) and request the same plan letter from two companies using the Florida address, actual age and eligibility reason. A hypothetical $45 monthly difference comes to $540 annually for the same standardized benefits. Confirm how long any discount lasts."
+    },
+    {
+      "type": "paragraph",
+      "content": "Then compare the services you expect to use while away. Medigap helps with Original Medicare expenses and cannot pay a Medicare Advantage plan’s copays."
     },
     {
       "type": "table",
       "headers": [
-        "Coverage route",
-        "What to compare",
-        "Question for the carrier"
+        "Where you need care",
+        "Original Medicare with a supplement",
+        "Medicare Advantage"
       ],
       "rows": [
         [
-          "Original Medicare + Medigap (if available and eligible) + Part D",
-          "Medigap access, premium and uncovered cost sharing; separate prescription coverage",
-          "Will you issue this exact letter under my eligibility category and start date?"
+          "Winter home in Sarasota",
+          "Does the clinic accept Medicare and new patients?",
+          "Which nearby primary care offices take this plan?"
         ],
         [
-          "Medicare Advantage, often with Part D",
-          "County service area, specialist/hospital network, prior authorization, medical annual limit and drug coverage",
-          "Are my treating clinicians and facilities in this specific plan’s network?"
+          "Summer visits out of state",
+          "Check each specialist and any restrictions on a Medicare SELECT policy",
+          "Ask about scheduled visits outside the service area"
         ],
         [
-          "Original Medicare with other coverage",
-          "Employer, retiree, Medicaid or other benefits and coordination",
-          "Which payer is primary, and what changes if I enroll or leave?"
+          "Two pharmacies",
+          "Price each location through your separate drug plan",
+          "Check the plan’s drug network if it includes prescriptions"
         ]
       ]
     },
     {
-      "type": "paragraph",
-      "content": "For a fair Medigap carrier comparison, request written quotes using the same plan letter, age, ZIP code, eligibility reason, tobacco status and effective date. Ask about discounts, rate changes and whether a pre-existing-condition waiting period applies to your circumstances. Compare the actual insurer and policy, not just a familiar brand."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use our [Florida Medigap guide](/medicare-supplement-plans/florida/) and [Florida Medicare hub](/medicare-by-state/florida/) for the broader choice. A carrier’s presence in Florida does not prove it offers your desired policy under your enrollment circumstances. This guide does not rank insurers or supply personalized quotes."
-    },
-    {
-      "type": "paragraph",
-      "content": "Compare Part D plans with the same prescriptions, doses, quantities and pharmacies. Check restrictions and annual costs after any assistance. For Advantage, include expected medical copays and the medical out-of-pocket limit. Record the coverage year and quote date. Medigap cannot pay an Advantage plan’s cost sharing."
-    },
-    {
-      "type": "paragraph",
-      "content": "Start with the OIR supplement resources and request quotes explicitly for your under-65 age and eligibility reason. Compare the same plan letter, effective date, household discount and rating assumptions. Ask each carrier what happens to the premium at 65 and whether a new application is required. Compare any Advantage alternative separately using your county, exact doctors, prescriptions and expected annual medical spending."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Local treatment and referral checks",
+      "text": "Check routine visits away from home",
       "id": "local-care"
     },
     {
       "type": "paragraph",
-      "content": "If you divide time between Florida and another state, compare routine care at both addresses. A Tampa-area specialist, a South Florida hospital and an out-of-state clinician may have different relationships with a particular Advantage plan. Check each location and any travel benefit; emergency coverage alone does not establish routine-care access while away."
+      "content": "Suppose you need a monthly injection. Ask the Georgia office who bills for the drug and who bills for administering it. Under Original Medicare, verify that both accept Medicare. With an Advantage plan offered in Sarasota County, ask about out-of-network charges, prior authorization and whether those bills count toward your annual medical spending limit. An emergency benefit tells you little about a scheduled appointment."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "ESRD, treatment access and existing insurance",
+      "text": "Arrange dialysis before traveling",
       "id": "esrd"
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s [ESRD guide](https://www.medicare.gov/basics/end-stage-renal-disease) explains that dialysis coverage commonly starts in the fourth month, with exceptions such as qualifying home-dialysis training. Transplant timing follows different rules. Ask Social Security to confirm your exact entitlement date."
+      "content": "For a temporary stay, work with your dialysis center to reserve a chair at your destination. Give the receiving center your exact coverage details and confirm payment arrangements before booking travel."
     },
     {
       "type": "paragraph",
-      "content": "An employer plan may remain primary during an ESRD coordination period. For disability-based Medicare, employer size and the type of coverage can also affect payment order. Use [Medicare’s who-pays-first guidance](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first) and your benefits administrator before dropping coverage. Review dialysis facilities, transplant centers, specialists and medication administration separately from the monthly premium."
+      "content": "If kidney failure is your first route into Medicare, coverage usually begins on the first day of month four of regular dialysis. Qualifying home dialysis training can move that date forward. A transplant has its own timing rules. Ask Social Security to confirm your start date before calculating the Florida supplement deadline."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prepare before changing your coverage",
+      "text": "Leaving a Florida employer plan",
       "id": "apply"
     },
     {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Confirm your Medicare eligibility reason and Part A/B effective dates. Save Social Security notices.",
-        "Ask SHINE and the insurer whether a protected Medigap application right applies, which letter is offered, and whether there is a deadline or waiting period. Keep retroactive award notices and proof of prior coverage.",
-        "Compare your doctors, treatment facilities and prescriptions under each coverage route. Get written plan documents and an effective date.",
-        "Keep current coverage until replacement approval and coordination are confirmed. Review again when you reach 65."
-      ],
-      "ordered": true
+        "Get separate dates for the end of medical and prescription coverage from your benefits office.",
+        "Send the supplement insurer your Part B record and termination notice. Ask for confirmation of the application deadline and policy start date.",
+        "Check which claims the employer plan will still pay before scheduling services around the change."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prescription costs and financial help",
+      "text": "Compare refill costs in both ZIP codes",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "Medigap does not provide modern Part D prescription coverage. With Original Medicare, compare a separate drug plan; most Medicare Advantage plans include drug coverage. Ask SHINE about Medicaid, [MSPs](/faqs/medicare-savings-programs/) and [Extra Help applications](https://www.ssa.gov/medicare/part-d-extra-help) if premiums or prescriptions are difficult to afford."
+      "content": "Use your [Florida Part D options](/medicare-part-d/florida/) to price a full year of refills with Original Medicare. A chain pharmacy near your second home may have different preferred pricing. If your plan includes drug coverage, check its pharmacy directory before arranging a transfer."
     },
     {
       "type": "paragraph",
-      "content": "For state application routes, see [help paying Medicare costs in Florida](/medicare-by-state/florida/help-paying-medicare-costs/). Assistance eligibility is separate from Medigap acceptance."
+      "content": "If premiums strain your budget, review [Medicare Savings Programs](/faqs/medicare-savings-programs/) for Part B assistance and [Florida help paying Medicare costs](/medicare-by-state/florida/help-paying-medicare-costs/). Social Security’s Extra Help can lower Part D costs."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What changes at age 65?",
+      "text": "Request a new quote before turning 65",
       "id": "turning-65"
     },
     {
       "type": "paragraph",
-      "content": "If you have Part B, reaching 65 starts a new federal Medigap open enrollment opportunity. [Medicare’s Medigap buying guidance](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy) describes this six-month period. Recheck available letters and prices rather than assuming an under-65 policy remains your best fit. Changing Medigap and changing Medicare Advantage or Part D involve separate rules."
+      "content": "With Part B already active, you get a fresh six-month Medigap enrollment period at 65. Florida regulators recommend asking your company whether it requires a new application for the lower age-based rate. Get that answer in writing and compare competing offers before renewing."
     },
     {
       "type": "heading",
@@ -218,21 +205,13 @@
     },
     {
       "type": "paragraph",
-      "content": "For prescription comparisons, see our [Florida Part D guide](/medicare-part-d/florida/). Use the coverage year and plan IDs shown there, then verify current details and apply your own assistance status."
-    },
-    {
-      "type": "paragraph",
-      "content": "Already have coverage and considering a replacement? Read [Changing Medicare Coverage in Florida](/medicare-by-state/florida/changing-medicare-coverage/) for state Medigap protections, federal election windows and steps to coordinate the transition."
+      "content": "Explore the [Florida Medicare hub](/medicare-by-state/florida/) or review [how to change coverage](/medicare-by-state/florida/changing-medicare-coverage/) before ending a policy."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review notes",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 8, 2026. Older agency guides are identified by edition; their historical premiums are not presented as current quotes. Verify the coverage year, current premium, application protection and personal eligibility before enrolling."
     },
     {
       "type": "list",
@@ -246,23 +225,23 @@
         "[Coordination of benefits](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first)",
         "[Medigap at 65](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)",
         "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
-        "[SHINE](https://elderaffairs.org/contact-us/)"
-      ],
-      "ordered": false
+        "[SHINE](https://elderaffairs.org/contact-us/)",
+        "[Original Medicare and Medicare Advantage compared](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Does Florida allow me to buy Medigap before 65 with ESRD?",
-      "a": "Florida protects eligible ESRD and disability applicants during specified enrollment periods, including the six-month period beginning with Part B enrollment. Confirm your window and premium with SHINE and the insurer; the protection is not unlimited year-round enrollment."
+      "q": "Does a high under-65 quote mean the insurer denied my application?",
+      "a": "No. Ask the insurer to identify the rate category it used. A guaranteed right to purchase can still come with a substantial premium."
     },
     {
-      "q": "Is Medigap Plan A the same as Medicare Part A?",
-      "a": "No. Part A is Medicare hospital insurance. Medigap Plan A is a private supplemental policy with standardized benefits."
+      "q": "Can I use the two-month rule if my employer plan ends before Part B starts?",
+      "a": "Florida describes this protection for people already covered by Part B. Take both dates to SHINE to identify the enrollment right that fits your record."
     },
     {
-      "q": "Will I have another Medigap opportunity at 65?",
-      "a": "Yes. Having Part B when you turn 65 gives you a new age-65 Medigap open enrollment opportunity. Review your policy options and prices during that window."
+      "q": "Does an October Medicare Advantage change reopen Florida Medigap enrollment?",
+      "a": "The annual plan election alone does not create that right. Verify supplement approval before counting on it to cover your share of bills."
     }
   ],
   "sources": [
@@ -305,6 +284,11 @@
     [
       "SHINE",
       "https://elderaffairs.org/contact-us/"
+    ],
+    [
+      "Original Medicare and Medicare Advantage compared",
+      "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
     ]
-  ]
+  ],
+  "modified": "2026-12-22"
 }

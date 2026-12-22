@@ -4,28 +4,32 @@
   "name": "Maine",
   "title": "Medicare Under 65 in Maine: Eligibility and Coverage",
   "seoTitle": "Medicare Under 65 in Maine: Eligibility and Coverage",
-  "description": "Compare Medicare before 65 in Maine, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
-  "checked": "December 9, 2026",
+  "description": "Compare Maine Medigap rates before 65, check the 90-day gap rule for switching, and find out when each insurer must accept Plan A applications.",
+  "checked": "December 22, 2026",
   "date": "2026-12-09",
   "ship": "Maine SHIP",
   "phone": "1-877-353-3771",
-  "shipUrl": "https://www.maine.gov/dhhs/oads/get-support/older-adults-disabilities/older-adult-services/ship-medicare-assistance",
+  "shipUrl": "https://www1.maine.gov/dhhs/oads/get-support/older-adults-disabilities/older-adult-services/ship-medicare-assistance",
   "path": "/medicare-by-state/maine/medicare-under-65/",
   "keyTakeaways": [
-    "Federal eligibility rules determine when Medicare starts; state supplement rights are a separate question.",
-    "Maine requires offered standardized plans during disability open enrollment and provides a new six-month opportunity at 65.",
-    "Compare doctors, prescriptions and total costs, then review your options again at 65."
+    "Maine requires insurers to offer their standardized plans during disability open enrollment.",
+    "An uninterrupted history of supplemental coverage can protect your right to switch to equal or lesser benefits.",
+    "Each carrier picks its own guaranteed month for Plan A."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Medicare before 65 works in Maine",
+      "text": "Buying your first Maine supplement or replacing one?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Maine residents with Medicare because of disability can use a protected supplement enrollment period before 65 and review their choices again at 65. Compare available benefits and current carrier rates together. Maine's pricing rules and separate replacement protections make an out-of-state supplement advertisement a poor substitute for a Maine quote."
+      "content": "A Mainer starting Part B at 52 because of disability has a wider choice of Medigap policies than someone returning after a long break in coverage. If you already have a supplement, collect your renewal letters before you shop. A record of the years between your first Medicare card and today can protect your ability to switch."
+    },
+    {
+      "type": "paragraph",
+      "content": "Medicare sets the rules for when your coverage begins. Maine sets additional rules for the companies selling supplements."
     },
     {
       "type": "table",
@@ -50,169 +54,127 @@
     },
     {
       "type": "paragraph",
-      "content": "Review [Medicare’s eligibility pathways](https://www.medicare.gov/basics/get-started-with-medicare/other-paths). For free local counseling, contact [Maine SHIP](https://www.maine.gov/dhhs/oads/get-support/older-adults-disabilities/older-adult-services/ship-medicare-assistance) at **1-877-353-3771**. The optional coverage-comparison form below does not apply for Social Security benefits or determine Medicare eligibility."
+      "content": "For free counseling, call [Maine SHIP](https://www1.maine.gov/dhhs/oads/get-support/older-adults-disabilities/older-adult-services/ship-medicare-assistance) at **1-877-353-3771**. The comparison form below cannot enroll you in Medicare or establish eligibility."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Maine extends supplement access to disability beneficiaries",
+      "text": "What Maine requires insurers to offer",
       "id": "maine-medigap-rights"
     },
     {
       "type": "paragraph",
-      "content": "Maine Title 24-A, section 5010-A requires issuers to offer their standardized plans to Medicare beneficiaries with disabilities during open enrollment, regardless of age. The Bureau of Insurance describes a six-month period beginning with initial Part B enrollment and another six-month period at age 65."
+      "content": "Under Maine law, a company selling standardized Medicare supplements must make the plans it offers to older buyers available to people entitled to Medicare through disability during their open enrollment period. Start your six-month search when Part B begins. If you qualify solely through kidney failure, have the Bureau of Insurance confirm which protection applies before relying on the disability rule."
     },
     {
       "type": "paragraph",
-      "content": "Maine's consumer guide says supplement prices cannot vary by age or gender, although some companies charge different tobacco rates. Compare the same letter, tobacco status and payment schedule. Community rating does not freeze premiums or make all carriers charge the same amount."
-    },
-    {
-      "type": "paragraph",
-      "content": "Acceptance protection and preexisting-condition benefit exclusions are separate questions. Maine's guide explains credit for prior coverage; bring your coverage history to SHIP and ask the issuer whether any exclusion can apply. Later replacement rights and the annual Plan A opportunity have their own conditions and should not be confused with unrestricted enrollment in every letter."
-    },
-    {
-      "type": "paragraph",
-      "content": "State and issuer sources: [Maine law: coverage of people with disabilities](https://www.legislature.maine.gov/statutes/24-A/title24-Asec5010-A.html); [Maine Bureau of Insurance disability guidance](https://www.maine.gov/pfr/insurance/consumers/medicare-supplement-insurance/for-people-with-disabilities); [Maine consumer supplement guide, 2026 edition](https://www.maine.gov/pfr/insurance/sites/maine.gov.pfr.insurance/files/inline-files/consumer-guide-medicare-supplement.pdf); [Maine supplement benefits and rate comparison resources](https://www.maine.gov/pfr/insurance/consumers/medicare-supplement-insurance/benefits-rates)."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: a 61-year-old sees two quotes for the same letter with different payment schedules. Convert both to annual premiums and check tobacco and household-discount assumptions before comparing. A lower monthly-looking number may actually represent a different billing basis."
+      "content": "For a later change, Maine protects a move to the same or lesser benefits, even across companies, if you have never gone more than 90 days without coverage supplementing Medicare since open enrollment. Ask the Bureau to review any breaks. A recent stretch of continuous coverage alone may leave an older gap unresolved."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare coverage and carriers using the same facts",
+      "text": "How to read Maine’s rate chart",
       "id": "plan-comparisons"
     },
     {
-      "type": "table",
-      "headers": [
-        "State comparison",
-        "What to compare",
-        "Important limit"
-      ],
-      "rows": [
-        [
-          "Same standardized letter",
-          "Match tobacco status and payment schedule",
-          "Age does not determine the rate; annual increases remain possible"
-        ],
-        [
-          "Different letters",
-          "Compare benefits left unpaid as well as premium",
-          "A lower premium can leave different expenses"
-        ],
-        [
-          "Annual Plan A opportunity",
-          "Confirm current timing and conditions with SHIP",
-          "Separate from initial access to all offered plans"
-        ]
-      ]
+      "type": "paragraph",
+      "content": "Use the Bureau’s current comparison alongside this [Maine supplement overview](/medicare-supplement-plans/maine/). For the same policy, age and gender do not determine the premium in Maine. Tobacco use and where you live can affect the price. Check which column applies to your address."
+    },
+    {
+      "type": "paragraph",
+      "content": "For example, if a second carrier quotes $18 less per month for the same letter, that saves $216 over twelve months at those rates. If it quotes a different letter, list the benefits you would lose before counting the savings."
     },
     {
       "type": "table",
       "headers": [
-        "Coverage route",
-        "What to compare",
-        "Question for the carrier"
+        "Situation",
+        "What to request from the insurer",
+        "Record to keep"
       ],
       "rows": [
         [
-          "Original Medicare + Medigap (if available and eligible) + Part D",
-          "Medigap access, premium and uncovered cost sharing; separate prescription coverage",
-          "Will you issue this exact letter under my eligibility category and start date?"
+          "New to Part B through disability",
+          "All standardized letters open to age-eligible buyers",
+          "Part B effective date"
         ],
         [
-          "Medicare Advantage, often with Part D",
-          "County service area, specialist/hospital network, prior authorization, medical annual limit and drug coverage",
-          "Are my treating clinicians and facilities in this specific plan’s network?"
+          "Replacing a supplement",
+          "Written comparison of old and new benefits",
+          "History of coverage and gaps"
         ],
         [
-          "Original Medicare with other coverage",
-          "Employer, retiree, Medicaid or other benefits and coordination",
-          "Which payer is primary, and what changes if I enroll or leave?"
+          "Seeking basic coverage after a lapse",
+          "Current guaranteed month for Plan A",
+          "Application receipt and effective date"
         ]
       ]
-    },
-    {
-      "type": "paragraph",
-      "content": "For a fair Medigap carrier comparison, request written quotes using the same plan letter, age, ZIP code, eligibility reason, tobacco status and effective date. Ask about discounts, rate changes and whether a pre-existing-condition waiting period applies to your circumstances. Compare the actual insurer and policy, not just a familiar brand."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use our [Maine Medigap guide](/medicare-supplement-plans/maine/) and [Maine Medicare hub](/medicare-by-state/maine/) for the broader choice. A carrier’s presence in Maine does not prove it offers your desired policy under your enrollment circumstances. This guide does not rank insurers or supply personalized quotes."
-    },
-    {
-      "type": "paragraph",
-      "content": "Compare Part D plans with the same prescriptions, doses, quantities and pharmacies. Check restrictions and annual costs after any assistance. For Advantage, include expected medical copays and the medical out-of-pocket limit. Record the coverage year and quote date. Medigap cannot pay an Advantage plan’s cost sharing."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use the Maine Bureau of Insurance's premium comparison resources to identify carriers offering the same eligible letter. Record the legal issuer, rate effective date, annual versus monthly basis, tobacco category and discounts, then request a current written offer. A published rate chart is a comparison starting point, not confirmation that a later application meets a protected enrollment rule."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Local treatment and referral checks",
+      "text": "Follow a referral from Aroostook County to Bangor",
       "id": "local-care"
     },
     {
       "type": "paragraph",
-      "content": "For a resident traveling from Aroostook County or the coast to Bangor or Portland for specialist care, check all referral destinations and treatment sites. If care includes New Hampshire or Massachusetts, list those providers too. Verify the exact Advantage network, authorizations and drug rules, or Original Medicare participation and supplement terms."
+      "content": "Start with the trip you make least often. If a local doctor sends you to Bangor for surgery, write down the hospital, surgeon and follow-up therapy location. With Original Medicare, ask each whether they take Medicare. Your supplement can pay its share of covered charges."
+    },
+    {
+      "type": "paragraph",
+      "content": "For a Medicare Advantage option in your home county, check each location against the specific network. Find out who must authorize the referral and compare the plan’s yearly medical limit with the cost of repeated trips and visits. Budget separately for mileage and lodging."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "ESRD, treatment access and existing insurance",
+      "text": "Planning home dialysis in a rural community",
       "id": "esrd"
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s [ESRD guide](https://www.medicare.gov/basics/end-stage-renal-disease) explains that dialysis coverage commonly starts in the fourth month, with exceptions such as qualifying home-dialysis training. Transplant timing follows different rules. Ask Social Security to confirm your exact entitlement date."
-    },
-    {
-      "type": "paragraph",
-      "content": "An employer plan may remain primary during an ESRD coordination period. For disability-based Medicare, employer size and the type of coverage can also affect payment order. Use [Medicare’s who-pays-first guidance](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first) and your benefits administrator before dropping coverage. Review dialysis facilities, transplant centers, specialists and medication administration separately from the monthly premium."
+      "content": "Ask the training center how often you will return for labs and equipment checks. Medicare for ESRD ordinarily starts in the fourth month of regular dialysis. Training at a Medicare-certified facility within the first three months can allow coverage from the first month if you meet Medicare’s home dialysis conditions. Confirm the effective date with Social Security and give it to the supplier."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prepare before changing your coverage",
+      "text": "Finding the annual Plan A opportunity",
       "id": "apply"
     },
     {
+      "type": "paragraph",
+      "content": "If a long lapse keeps you from using Maine’s switching protection, there is another way to seek basic coverage."
+    },
+    {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Confirm your Medicare eligibility reason and Part A/B effective dates. Save Social Security notices.",
-        "Ask Maine SHIP and the insurer whether a protected Medigap application right applies, which letter is offered, and whether there is a deadline or waiting period. Keep retroactive award notices and proof of prior coverage.",
-        "Compare your doctors, treatment facilities and prescriptions under each coverage route. Get written plan documents and an effective date.",
-        "Keep current coverage until replacement approval and coordination are confirmed. Review again when you reach 65."
-      ],
-      "ordered": true
+        "Find the Plan A guaranteed issue calendar in the Bureau’s consumer materials.",
+        "Choose a company whose designated month works for you. Confirm the dates for the year you intend to apply.",
+        "Ask when benefits begin and whether a pre-existing condition waiting period could apply. The annual requirement covers Plan A alone."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prescription costs and financial help",
+      "text": "Include pharmacy travel in your estimate",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "Medigap does not provide modern Part D prescription coverage. With Original Medicare, compare a separate drug plan; most Medicare Advantage plans include drug coverage. Ask Maine SHIP about Medicaid, [MSPs](/faqs/medicare-savings-programs/) and [Extra Help applications](https://www.ssa.gov/medicare/part-d-extra-help) if premiums or prescriptions are difficult to afford."
+      "content": "A lower prescription price in Bangor may offer little savings if you need a special trip each month. Compare a local pharmacy and mail delivery through [Maine Part D plans](/medicare-part-d/maine/). Check refill quantities as well as the annual drug cost."
     },
     {
       "type": "paragraph",
-      "content": "For state application routes, see [help paying Medicare costs in Maine](/medicare-by-state/maine/help-paying-medicare-costs/). Assistance eligibility is separate from Medigap acceptance."
+      "content": "For help with Medicare premiums, explore [Medicare Savings Programs](/faqs/medicare-savings-programs/). The [Maine financial assistance guide](/medicare-by-state/maine/help-paying-medicare-costs/) also explains where to start if you need help with prescriptions through Extra Help."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What changes at age 65?",
+      "text": "Why age 65 still matters in Maine",
       "id": "turning-65"
     },
     {
       "type": "paragraph",
-      "content": "If you have Part B, reaching 65 starts a new federal Medigap open enrollment opportunity. [Medicare’s Medigap buying guidance](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy) describes this six-month period. Recheck available letters and prices rather than assuming an under-65 policy remains your best fit. Changing Medigap and changing Medicare Advantage or Part D involve separate rules."
+      "content": "Even though Maine bars age-based supplement pricing, turning 65 with Part B opens another six months to select benefits. This can be especially valuable if you bought Plan A after a lapse and now want broader hospital coverage."
     },
     {
       "type": "heading",
@@ -243,21 +205,13 @@
     },
     {
       "type": "paragraph",
-      "content": "For prescription comparisons, see our [Maine Part D guide](/medicare-part-d/maine/). Use the coverage year and plan IDs shown there, then verify current details and apply your own assistance status."
-    },
-    {
-      "type": "paragraph",
-      "content": "For later enrollment and replacement decisions, see [changing Medicare coverage in Maine](/medicare-by-state/maine/changing-medicare-coverage/). Initial supplement access and later switching rights are different questions."
+      "content": "Explore the [Maine Medicare hub](/medicare-by-state/maine/) or review [how to change coverage](/medicare-by-state/maine/changing-medicare-coverage/) before ending a policy."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review notes",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 9, 2026. Older agency guides are identified by edition; their historical premiums are not presented as current quotes. Verify the coverage year, current premium, application protection and personal eligibility before enrolling."
     },
     {
       "type": "list",
@@ -272,23 +226,24 @@
         "[Coordination of benefits](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first)",
         "[Medigap at 65](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)",
         "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
-        "[Maine SHIP](https://www.maine.gov/dhhs/oads/get-support/older-adults-disabilities/older-adult-services/ship-medicare-assistance)"
-      ],
-      "ordered": false
+        "[Maine SHIP](https://www1.maine.gov/dhhs/oads/get-support/older-adults-disabilities/older-adult-services/ship-medicare-assistance)",
+        "[Maine switching and Plan A rules](https://www.maine.gov/pfr/insurance/consumers/medicare-supplement-insurance/buy-switch-outside-open-enrollment)",
+        "[Original Medicare and Medicare Advantage compared](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Do Maine supplement premiums automatically increase because I turn 65?",
-      "a": "Maine’s consumer guide says premiums cannot vary by age or gender. Rates can still change for other reasons. Turning 65 also creates a new six-month supplement enrollment opportunity for a person previously enrolled because of disability."
+      "q": "Do all Maine companies have to accept Plan A applications in the same month?",
+      "a": "Each company designates a month. Check the calendar by insurer, especially if you are comparing two offers with different start dates."
     },
     {
-      "q": "Is Medigap Plan A the same as Medicare Part A?",
-      "a": "No. Part A is Medicare hospital insurance. Medigap Plan A is a private supplemental policy with standardized benefits."
+      "q": "Can I switch to a more expensive plan under Maine’s 90-day rule?",
+      "a": "Price alone cannot answer that. The protection depends on the benefits and your coverage history. Have the insurer compare the letters before you cancel."
     },
     {
-      "q": "Will I have another Medigap opportunity at 65?",
-      "a": "Yes. Having Part B when you turn 65 gives you a new age-65 Medigap open enrollment opportunity. Review your policy options and prices during that window."
+      "q": "Will a Maine supplement pay my Medicare Advantage bills?",
+      "a": "No. To use a supplement you need Original Medicare. Confirm you can leave your private plan and line up the dates first."
     }
   ],
   "sources": [
@@ -334,7 +289,16 @@
     ],
     [
       "Maine SHIP",
-      "https://www.maine.gov/dhhs/oads/get-support/older-adults-disabilities/older-adult-services/ship-medicare-assistance"
+      "https://www1.maine.gov/dhhs/oads/get-support/older-adults-disabilities/older-adult-services/ship-medicare-assistance"
+    ],
+    [
+      "Maine switching and Plan A rules",
+      "https://www.maine.gov/pfr/insurance/consumers/medicare-supplement-insurance/buy-switch-outside-open-enrollment"
+    ],
+    [
+      "Original Medicare and Medicare Advantage compared",
+      "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
     ]
-  ]
+  ],
+  "modified": "2026-12-22"
 }

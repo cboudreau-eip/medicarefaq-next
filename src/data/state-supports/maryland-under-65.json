@@ -4,28 +4,32 @@
   "name": "Maryland",
   "title": "Medicare Under 65 in Maryland: Eligibility and Coverage",
   "seoTitle": "Medicare Under 65 in Maryland: Eligibility and Coverage",
-  "description": "Compare Medicare before 65 in Maryland, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
-  "checked": "December 4, 2026",
+  "description": "Compare Maryland Medigap Plans A and D for disability, check your deadline after retroactive Medicare enrollment and learn when the birthday rule applies.",
+  "checked": "December 22, 2026",
   "date": "2026-12-04",
   "ship": "Maryland SHIP",
   "phone": "1-800-243-3425",
   "shipUrl": "https://aging.maryland.gov/programs-and-services/medicare-support/state-health-insurance-assistance-program",
   "path": "/medicare-by-state/maryland/medicare-under-65/",
   "keyTakeaways": [
-    "Federal eligibility rules determine when Medicare starts; state supplement rights are a separate question.",
-    "Maryland’s initial disability protection names Plans A and D; the birthday rule is a separate replacement opportunity.",
-    "Compare doctors, prescriptions and total costs, then review your options again at 65."
+    "Maryland protects access to Plans A and D for qualifying disability applicants before 65.",
+    "A retroactive Medicare enrollment notice can start a six-month buying period.",
+    "Maryland’s birthday rule helps existing policyholders switch within limits."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Medicare before 65 works in Maryland",
+      "text": "Which Maryland plan letter fits your care?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Maryland’s under-65 Medicare planning involves two separate protections: an initial Medigap opportunity tied to disability and Part B, and a birthday replacement right for qualifying existing policyholders. Neither should be treated as automatic access to every supplement letter. Identify which situation applies before comparing premiums."
+      "content": "If you qualify for Medicare through disability and expect a hospital stay, compare Maryland Medigap Plans A and D early. Both help with outpatient coinsurance. The difference can become clear when you enter the hospital or need skilled nursing care afterward."
+    },
+    {
+      "type": "paragraph",
+      "content": "The letters can be confusing. Medicare Part A is federal hospital insurance. Medigap Plan A is a supplemental policy sold by a private company. Start by checking the reason for your federal coverage."
     },
     {
       "type": "table",
@@ -50,140 +54,132 @@
     },
     {
       "type": "paragraph",
-      "content": "Review [Medicare’s eligibility pathways](https://www.medicare.gov/basics/get-started-with-medicare/other-paths). For free local counseling, contact [Maryland SHIP](https://aging.maryland.gov/programs-and-services/medicare-support/state-health-insurance-assistance-program) at **1-800-243-3425**. The optional coverage-comparison form below does not apply for Social Security benefits or determine Medicare eligibility."
+      "content": "For free counseling, call [Maryland SHIP](https://aging.maryland.gov/programs-and-services/medicare-support/state-health-insurance-assistance-program) at **1-800-243-3425**. The comparison form below cannot enroll you in Medicare or establish eligibility."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Maryland’s under-65 rights name specific plan letters",
+      "text": "Who can buy Plans A and D before 65?",
       "id": "maryland-medigap-rights"
     },
     {
       "type": "paragraph",
-      "content": "Maryland Insurance Administration says carriers offering Plans A and D to people 65 or older must offer those plans to people under 65 eligible through disability during the first six months after Part B enrollment. For retroactive enrollment, it describes six months after notice. Health or claims history cannot be used to deny or reduce that protected coverage."
+      "content": "Maryland requires carriers offering these plans to older customers to make them available to qualifying buyers under 65 with Medicare due to disability. You have six months following Part B enrollment to use this protection. The insurer cannot deny the protected coverage or reduce benefits because of your claims or health history."
     },
     {
       "type": "paragraph",
-      "content": "Maryland’s birthday rule allows qualifying replacement with equal or lesser benefits on the birthday and for 30 days afterward. The Administration identifies A, C and D for under-65 switching; this does not open every letter to younger applicants. Plan C also depends on Medicare eligibility before 2020. Confirm the exact replacement with the state or carrier before canceling."
-    },
-    {
-      "type": "paragraph",
-      "content": "State and issuer sources: [Maryland Medicare Supplement FAQs](https://insurance.maryland.gov/Consumer/Pages/medicare-supplement-faqs.aspx); [Maryland approved individual insurers](https://insurance.maryland.gov/Consumer/Pages/med-sup-ind-policies.aspx)."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: a 60-year-old already holding Medigap Plan A receives a birthday notice and wants Plan G. A birthday window alone does not establish that this richer letter is available without underwriting. Compare an eligible replacement using Maryland’s benefit rules and obtain confirmation before changing anything."
-    },
-    {
-      "type": "paragraph",
-      "content": "For more detail about replacing an existing policy, see our [Maryland Medigap birthday-rule guide](/blog/maryland-medicare-supplement-birthday-rule/). Its replacement focus is separate from first-time Medicare eligibility before 65."
+      "content": "If Medicare tells you your enrollment was retroactive, the Maryland Insurance Administration describes a six-month period following notice. Keep the notice and ask the company to document the deadline. For kidney failure alone, confirm eligibility with Maryland SHIP before assuming the disability provision applies."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare coverage and carriers using the same facts",
+      "text": "Compare benefits before you compare Maryland carriers",
       "id": "plan-comparisons"
+    },
+    {
+      "type": "paragraph",
+      "content": "Start with the state’s list of approved insurers and the [Maryland Medigap guide](/medicare-supplement-plans/maryland/). Get a Plan A and Plan D quote for your age from each company that offers both. Compare like letters across companies first. Then calculate how much more you would pay for Plan D."
+    },
+    {
+      "type": "paragraph",
+      "content": "If the difference were $60 a month, the extra premium would be $720 a year. Compare that amount with the hospital deductible you could owe under Plan A. The figures are illustrative. Neither supplement turns a stay that Medicare excludes into a covered one."
     },
     {
       "type": "table",
       "headers": [
-        "Coverage route",
-        "What to compare",
-        "Question for the carrier"
+        "Expense under Original Medicare",
+        "Medigap Plan A",
+        "Medigap Plan D"
       ],
       "rows": [
         [
-          "Original Medicare + Medigap + Part D",
-          "Medigap access, premium and uncovered cost sharing; separate prescription coverage",
-          "Will you issue this exact letter under my eligibility category and start date?"
+          "Part B coinsurance for covered services",
+          "Covered after the deductible",
+          "Covered after the deductible"
         ],
         [
-          "Medicare Advantage, often with Part D",
-          "County service area, specialist/hospital network, prior authorization, medical annual limit and drug coverage",
-          "Are my treating clinicians and facilities in this specific plan’s network?"
+          "Part A hospital deductible",
+          "You pay",
+          "Plan pays"
         ],
         [
-          "Original Medicare with other coverage",
-          "Employer, retiree, Medicaid or other benefits and coordination",
-          "Which payer is primary, and what changes if I enroll or leave?"
+          "Coinsurance for a Medicare-covered skilled nursing facility stay",
+          "You pay",
+          "Plan pays"
+        ],
+        [
+          "Annual Part B deductible",
+          "You pay",
+          "You pay"
         ]
       ]
     },
     {
-      "type": "paragraph",
-      "content": "For a fair Medigap carrier comparison, request written quotes using the same plan letter, age, ZIP code, eligibility reason, tobacco status and effective date. Ask about discounts, rate changes and whether a pre-existing-condition waiting period applies to your circumstances. Compare the actual insurer and policy, not just a familiar brand."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use our [Maryland Medigap guide](/medicare-supplement-plans/maryland/) and [Maryland Medicare hub](/medicare-by-state/maryland/) for the broader choice. A carrier’s presence in Maryland does not prove it offers your desired policy under your enrollment circumstances. This guide does not rank insurers or supply personalized quotes."
-    },
-    {
-      "type": "paragraph",
-      "content": "Maryland’s approved-carrier directory lists State Farm and United American with Plans A and D, while other insurers list different combinations. The directory is not an individual acceptance decision. Ask both companies for the under-65 letter, current rate and applicable protection; do not compare a Plan A quote with a Plan D quote as if the benefits were identical."
-    },
-    {
-      "type": "paragraph",
-      "content": "For Part D, compare the same drug names, doses, quantities and pharmacies across plans. Check formulary restrictions and total estimated annual spending, not just the premium. For Advantage, add expected medical copays and the medical out-of-pocket limit. Record the plan year and quote date; Medigap cannot pay an Advantage plan’s cost sharing."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Local treatment and referral checks",
+      "text": "A rehabilitation stay after surgery in Baltimore",
       "id": "local-care"
     },
     {
       "type": "paragraph",
-      "content": "A Maryland resident using doctors in Washington, D.C., or a specialty center outside the home county should verify the exact treatment location. For an Advantage comparison, distinguish routine out-of-network care from emergency benefits. For Original Medicare, ask whether each clinician accepts Medicare and whether any retained employer coverage affects payment order."
+      "content": "Imagine returning to Harford County after a procedure in Baltimore. Ask the hospital whether you were admitted as an inpatient or received outpatient observation services. Before discharge, have staff check whether Medicare will cover the proposed skilled nursing stay. Plan D’s coinsurance benefit matters only if the stay qualifies."
+    },
+    {
+      "type": "paragraph",
+      "content": "With a Medicare Advantage plan, ask for a list of participating facilities near home, the daily copay and required approvals. Look up the yearly medical spending limit for that specific plan. A supplement cannot cover those Advantage bills."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "ESRD, treatment access and existing insurance",
+      "text": "When a transplant team recommends care in Washington",
       "id": "esrd"
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s [ESRD guide](https://www.medicare.gov/basics/end-stage-renal-disease) explains that dialysis coverage commonly starts in the fourth month, with exceptions such as qualifying home-dialysis training. Transplant timing follows different rules. Ask Social Security to confirm your exact entitlement date."
-    },
-    {
-      "type": "paragraph",
-      "content": "An employer plan may remain primary during an ESRD coordination period. For disability-based Medicare, employer size and the type of coverage can also affect payment order. Use [Medicare’s who-pays-first guidance](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first) and your benefits administrator before dropping coverage. Review dialysis facilities, transplant centers, specialists and medication administration separately from the monthly premium."
+      "content": "A Prince George’s County resident considering a transplant in D.C. should verify the transplant center, surgical team and follow-up lab individually. Check Medicare participation under Original Medicare or network and authorization rules under Advantage. For new ESRD applicants, Social Security can use the hospital admission and transplant schedule to determine when coverage begins. Report changes if the operation is postponed."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prepare before your enrollment window closes",
+      "text": "Using the Maryland birthday rule with an existing policy",
       "id": "apply"
     },
     {
+      "type": "paragraph",
+      "content": "Your birthday gives you the day itself and the following 30 days to make a qualifying replacement without medical underwriting. Maryland identifies A, C and D for under-65 switches, subject to availability and eligibility. The replacement must have equal or lesser benefits under the state’s comparison chart."
+    },
+    {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Confirm your Medicare eligibility reason and Part A/B effective dates. Save Social Security notices.",
-        "Ask Maryland SHIP and the insurer which Maryland Medigap protection applies, which letter is offered and the application deadline. Keep retroactive award notices and proof of prior coverage.",
-        "Compare your doctors, treatment facilities and prescriptions under each coverage route. Get written plan documents and an effective date.",
-        "Keep current coverage until replacement approval and coordination are confirmed. Review again when you reach 65."
-      ],
-      "ordered": true
+        "Look for the insurer’s notice 30 to 60 days before your birthday.",
+        "Find your current letter on the state rate guide’s replacement chart. Confirm the permitted destination with the new company.",
+        "Read the [Maryland birthday rule guide](/blog/maryland-medicare-supplement-birthday-rule/) and arrange the new effective date before releasing your old coverage."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prescription costs and financial help",
+      "text": "Medigap Plan D and prescription Part D",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "Medigap does not provide modern Part D prescription coverage. With Original Medicare, compare a separate drug plan; most Medicare Advantage plans include drug coverage. Ask Maryland SHIP about Medicaid, [MSPs](/faqs/medicare-savings-programs/) and [Extra Help applications](https://www.ssa.gov/medicare/part-d-extra-help) if premiums or prescriptions are difficult to afford."
+      "content": "Even if you select the supplement called Plan D, you still need to address medications. Compare [Maryland Part D drug plans](/medicare-part-d/maryland/) using the medicines you take at home. Ask your clinic which drugs it bills under Part B to avoid counting them twice."
+    },
+    {
+      "type": "paragraph",
+      "content": "Explore [Maryland help with Medicare expenses](/medicare-by-state/maryland/help-paying-medicare-costs/) for local application assistance. [Medicare Savings Programs](/faqs/medicare-savings-programs/) can help with premiums, while Extra Help can reduce prescription expenses."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What changes at age 65?",
+      "text": "A wider choice when you reach 65",
       "id": "turning-65"
     },
     {
       "type": "paragraph",
-      "content": "If you have Part B, reaching 65 starts a new federal Medigap open enrollment opportunity. [Medicare’s Medigap buying guidance](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy) describes this six-month period. Recheck available letters and prices rather than assuming an under-65 policy remains your best fit. Changing Medigap and changing Medicare Advantage or Part D involve separate rules."
+      "content": "Someone already enrolled in Part B gets six months of Medigap open enrollment on reaching 65. Revisit letters beyond A and D then. You can consider more comprehensive benefits without relying on the birthday rule’s equal-or-lesser restriction."
     },
     {
       "type": "heading",
@@ -214,21 +210,13 @@
     },
     {
       "type": "paragraph",
-      "content": "For a separate comparison of prescription coverage, see our [Maryland Part D guide](/medicare-part-d/maryland/), including 2027 plan IDs, premiums and pharmacy checks. Review prescription coverage separately from medical eligibility and state Medigap protections."
-    },
-    {
-      "type": "paragraph",
-      "content": "Already have coverage and considering a replacement? Read [Changing Medicare Coverage in Maryland](/medicare-by-state/maryland/changing-medicare-coverage/) for state Medigap protections, federal election windows and steps to coordinate the transition."
+      "content": "Explore the [Maryland Medicare hub](/medicare-by-state/maryland/) or review [how to change coverage](/medicare-by-state/maryland/changing-medicare-coverage/) before ending a policy."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review notes",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 4, 2026. Older agency guides are identified by edition; their historical premiums are not presented as current quotes. Verify the coverage year, current premium, application protection and personal eligibility before enrolling."
     },
     {
       "type": "list",
@@ -241,23 +229,24 @@
         "[Medigap at 65](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)",
         "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
         "[Maryland SHIP](https://aging.maryland.gov/programs-and-services/medicare-support/state-health-insurance-assistance-program)",
-        "[Medicare before 65: disability and ALS](https://www.medicare.gov/basics/get-started-with-medicare/before-65)"
-      ],
-      "ordered": false
+        "[Medicare before 65: disability and ALS](https://www.medicare.gov/basics/get-started-with-medicare/before-65)",
+        "[Medigap benefit chart](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)",
+        "[Original Medicare and Medicare Advantage compared](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Can Maryland’s birthday rule move me from Advantage into any Medigap plan?",
-      "a": "No. It is a qualifying Medigap replacement protection. Leaving Advantage and purchasing a supplement require separate enrollment reviews, including which letters are available before 65."
+      "q": "Can I buy my first Maryland supplement using the birthday rule?",
+      "a": "You need a current supplement to replace. First-time applicants should check their Part B dates and any guaranteed issue rights."
     },
     {
-      "q": "Is Medigap Plan A the same as Medicare Part A?",
-      "a": "No. Part A is Medicare hospital insurance. Medigap Plan A is a private supplemental policy with standardized benefits."
+      "q": "Can I move from Plan A to Plan D on my birthday?",
+      "a": "Plan D adds benefits such as hospital deductible coverage. That upgrade generally falls outside the birthday protection. Ask SHIP about other enrollment opportunities."
     },
     {
-      "q": "Will I have another Medigap opportunity at 65?",
-      "a": "Yes. Having Part B when you turn 65 gives you a new age-65 Medigap open enrollment opportunity. Review your policy options and prices during that window."
+      "q": "Why does Maryland mention Plan C for switches but not for new buyers?",
+      "a": "Some existing policyholders qualified for Medicare before 2020. People newly eligible from January 1, 2020 onward cannot purchase Plan C."
     }
   ],
   "sources": [
@@ -296,6 +285,15 @@
     [
       "Medicare before 65: disability and ALS",
       "https://www.medicare.gov/basics/get-started-with-medicare/before-65"
+    ],
+    [
+      "Medigap benefit chart",
+      "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+    ],
+    [
+      "Original Medicare and Medicare Advantage compared",
+      "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
     ]
-  ]
+  ],
+  "modified": "2026-12-22"
 }

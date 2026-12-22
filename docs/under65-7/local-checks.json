@@ -1,0 +1,243 @@
+{
+  "checked": "2026-12-22T12:25:15.858Z",
+  "base": "http://localhost:3042",
+  "ok": true,
+  "results": [
+    {
+      "key": "florida-under-65",
+      "url": "http://localhost:3042/medicare-by-state/florida/medicare-under-65/",
+      "words": 1089,
+      "ctaFraction": 0.209,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "maine-under-65",
+      "url": "http://localhost:3042/medicare-by-state/maine/medicare-under-65/",
+      "words": 1100,
+      "ctaFraction": 0.206,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "pennsylvania-under-65",
+      "url": "http://localhost:3042/medicare-by-state/pennsylvania/medicare-under-65/",
+      "words": 1068,
+      "ctaFraction": 0.21,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "ohio-under-65",
+      "url": "http://localhost:3042/medicare-by-state/ohio/medicare-under-65/",
+      "words": 1084,
+      "ctaFraction": 0.205,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "maryland-under-65",
+      "url": "http://localhost:3042/medicare-by-state/maryland/medicare-under-65/",
+      "words": 1079,
+      "ctaFraction": 0.204,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/medicare-supplement-plans/florida/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/florida/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/florida/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/florida/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/florida/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/maine/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/maine/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/maine/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/maine/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/maine/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/pennsylvania/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/pennsylvania/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/pennsylvania/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/pennsylvania/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/pennsylvania/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/ohio/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/ohio/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/ohio/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/ohio/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/ohio/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/maryland/",
+      "status": 200
+    },
+    {
+      "path": "/blog/maryland-medicare-supplement-birthday-rule/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/maryland/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/maryland/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/maryland/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/maryland/changing-medicare-coverage/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}

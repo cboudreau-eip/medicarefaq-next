@@ -1,0 +1,27 @@
+[
+  {
+    "key": "florida-under-65",
+    "slug": "florida",
+    "path": "/medicare-by-state/florida/medicare-under-65/"
+  },
+  {
+    "key": "maine-under-65",
+    "slug": "maine",
+    "path": "/medicare-by-state/maine/medicare-under-65/"
+  },
+  {
+    "key": "pennsylvania-under-65",
+    "slug": "pennsylvania",
+    "path": "/medicare-by-state/pennsylvania/medicare-under-65/"
+  },
+  {
+    "key": "ohio-under-65",
+    "slug": "ohio",
+    "path": "/medicare-by-state/ohio/medicare-under-65/"
+  },
+  {
+    "key": "maryland-under-65",
+    "slug": "maryland",
+    "path": "/medicare-by-state/maryland/medicare-under-65/"
+  }
+]

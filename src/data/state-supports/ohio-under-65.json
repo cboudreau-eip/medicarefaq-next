@@ -4,28 +4,32 @@
   "name": "Ohio",
   "title": "Medicare Under 65 in Ohio: Eligibility and Coverage",
   "seoTitle": "Medicare Under 65 in Ohio: Eligibility and Coverage",
-  "description": "Compare Medicare before 65 in Ohio, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
-  "checked": "December 8, 2026",
+  "description": "Check Ohio Medigap availability before 65, estimate medical bills without a supplement and compare Medicare Advantage networks with help from OSHIIP.",
+  "checked": "December 22, 2026",
   "date": "2026-12-08",
   "ship": "Ohio OSHIIP",
   "phone": "1-800-686-1578",
   "shipUrl": "https://www.cms.gov/about-cms/contact/directory/ohio-senior-health-insurance-information-program-oshiip/1562171",
   "path": "/medicare-by-state/ohio/medicare-under-65/",
   "keyTakeaways": [
-    "Federal eligibility rules determine when Medicare starts; state supplement rights are a separate question.",
-    "A May 2026 regulator survey reported no Ohio carriers selling Medigap to people under 65; confirm current availability with OSHIIP.",
-    "Compare doctors, prescriptions and total costs, then review your options again at 65."
+    "The May 2026 NAIC survey reported no Ohio carriers selling new Medigap coverage to people under 65.",
+    "Original Medicare alone has no annual ceiling on your share of covered medical care.",
+    "Check recurring treatments and medical spending limits before choosing an Advantage plan."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Medicare before 65 works in Ohio",
+      "text": "What if an Ohio supplement quote starts at age 65?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Starting Medicare before 65 in Ohio can leave a gap between Medicare eligibility and access to a supplement. Build your comparison around coverage you can actually obtain, including current employer or retiree benefits, county-specific Advantage options and financial assistance, while asking OSHIIP to check current Medigap availability."
+      "content": "If you are 58 and just received Medicare, a rate chart that starts at 65 leaves out a crucial detail. You need to know whether a company will actually issue you a policy. Until you have that answer, build a budget that works without a new supplement."
+    },
+    {
+      "type": "paragraph",
+      "content": "You can still qualify for Medicare itself. These are the main ways Ohio residents get coverage early."
     },
     {
       "type": "table",
@@ -50,144 +54,131 @@
     },
     {
       "type": "paragraph",
-      "content": "Review [Medicare’s eligibility pathways](https://www.medicare.gov/basics/get-started-with-medicare/other-paths). For free local counseling, contact [Ohio OSHIIP](https://www.cms.gov/about-cms/contact/directory/ohio-senior-health-insurance-information-program-oshiip/1562171) at **1-800-686-1578**. The optional coverage-comparison form below does not apply for Social Security benefits or determine Medicare eligibility."
+      "content": "For free counseling, call [Ohio OSHIIP](https://www.cms.gov/about-cms/contact/directory/ohio-senior-health-insurance-information-program-oshiip/1562171) at **1-800-686-1578**. The comparison form below cannot enroll you in Medicare or establish eligibility."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Ohio residents should verify under-65 supplement access before budgeting",
+      "text": "What Ohio’s Medigap rules mean for a new buyer",
       "id": "ohio-medigap-rights"
     },
     {
       "type": "paragraph",
-      "content": "The NAIC’s state regulator chart, dated May 11, 2026, reports no Ohio companies then selling Medigap to the under-65 population. This is a dated market finding, not a promise about every later application. Ask OSHIIP to check current offers and any separate protection that may apply before planning on a supplement."
+      "content": "Ohio’s standard six-month Medigap open enrollment protection requires both age 65 or older and Part B. Starting Part B through disability at a younger age does not meet both conditions."
     },
     {
       "type": "paragraph",
-      "content": "Do not treat an insurer’s Ohio license, an age-65 advertisement or a policy sold in another state as proof that an under-65 Ohio application will be accepted. Obtain written eligibility and effective-date confirmation before dropping other coverage."
+      "content": "In its May 11, 2026 survey, the National Association of Insurance Commissioners reported no companies selling to Ohio’s under-65 population. That finding describes the market on that date. Ask OSHIIP to check for new offers or special rights in your situation. If you already own a supplement, keep it in place while investigating whether you could replace it."
     },
     {
       "type": "paragraph",
-      "content": "If a supplement is unavailable, compare Original Medicare with any employer, retiree or Medicaid benefits against the Advantage plans actually serving your address. Include premiums, uncovered cost sharing, treatment access and drug coverage. Review Medigap again at 65, when the federal age-65-and-Part-B enrollment protection becomes available."
-    },
-    {
-      "type": "paragraph",
-      "content": "State and issuer sources: [NAIC state Medigap rules, Ohio entry, May 11, 2026](https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf); [CMS directory: Ohio counseling](https://www.cms.gov/about-cms/contact/directory/ohio-senior-health-insurance-information-program-oshiip/1562171)."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: a 58-year-old sees an Ohio Plan G advertisement. Before comparing its premium with Advantage, ask whether the company will issue that policy at age 58 under the actual eligibility circumstances. If it will not, compare obtainable coverage and assistance rather than an unavailable quote."
+      "content": "Use the [Ohio Medicare Supplement guide](/medicare-supplement-plans/ohio/) to learn what the letters cover. A carrier name on a statewide list alone cannot establish eligibility."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare coverage and carriers using the same facts",
+      "text": "Compare the cost of a busy medical year",
       "id": "plan-comparisons"
+    },
+    {
+      "type": "paragraph",
+      "content": "Suppose you attend physical therapy twice a week for ten weeks. A plan with a $35 copay would cost $700 for those 20 visits. A second carrier charging $15 would cost $300. These examples assume all sessions are covered and in network. A $40 higher monthly premium would add $480 a year, more than the visit savings."
+    },
+    {
+      "type": "paragraph",
+      "content": "Run this calculation again for hospital care and imaging. If Medicaid or an employer plan helps pay your share, ask that program to adjust the estimate before comparing totals."
     },
     {
       "type": "table",
       "headers": [
-        "Coverage route",
-        "What to compare",
-        "Question for the carrier"
+        "Cost to model",
+        "Original Medicare alone",
+        "Local Medicare Advantage plan"
       ],
       "rows": [
         [
-          "Original Medicare + Medigap (if available and eligible) + Part D",
-          "Medigap access, premium and uncovered cost sharing; separate prescription coverage",
-          "Will you issue this exact letter under my eligibility category and start date?"
+          "Repeated outpatient therapy",
+          "Use the Medicare-approved amount and your share after the deductible",
+          "Multiply each visit copay by the expected visits and check authorization"
         ],
         [
-          "Medicare Advantage, often with Part D",
-          "County service area, specialist/hospital network, prior authorization, medical annual limit and drug coverage",
-          "Are my treating clinicians and facilities in this specific plan’s network?"
+          "One hospital admission",
+          "Check the Part A deductible for the benefit period",
+          "Ask how many days carry a copay"
         ],
         [
-          "Original Medicare with other coverage",
-          "Employer, retiree, Medicaid or other benefits and coordination",
-          "Which payer is primary, and what changes if I enroll or leave?"
+          "A year with complications",
+          "No annual cap on Part A and B cost sharing",
+          "Find the in-network maximum and any combined network limit"
         ]
       ]
     },
     {
-      "type": "paragraph",
-      "content": "For a fair Medigap carrier comparison, request written quotes using the same plan letter, age, ZIP code, eligibility reason, tobacco status and effective date. Ask about discounts, rate changes and whether a pre-existing-condition waiting period applies to your circumstances. Compare the actual insurer and policy, not just a familiar brand."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use our [Ohio Medigap guide](/medicare-supplement-plans/ohio/) and [Ohio Medicare hub](/medicare-by-state/ohio/) for the broader choice. A carrier’s presence in Ohio does not prove it offers your desired policy under your enrollment circumstances. This guide does not rank insurers or supply personalized quotes."
-    },
-    {
-      "type": "paragraph",
-      "content": "Compare Part D plans with the same prescriptions, doses, quantities and pharmacies. Check restrictions and annual costs after any assistance. For Advantage, include expected medical copays and the medical out-of-pocket limit. Record the coverage year and quote date. Medigap cannot pay an Advantage plan’s cost sharing."
-    },
-    {
-      "type": "paragraph",
-      "content": "Start with an availability check, then a price comparison. For a Medigap inquiry, record the issuer’s written under-65 acceptance policy and any applicable enrollment right. For Advantage, compare specific plan IDs using the same doctors, prescriptions and expected services. A drug plan and a supplement from similarly named insurers remain separate contracts; neither replaces a full review of medical coverage."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Local treatment and referral checks",
+      "text": "From Youngstown to a Cleveland specialist",
       "id": "local-care"
     },
     {
       "type": "paragraph",
-      "content": "For care spanning Cincinnati and northern Kentucky, Cleveland-area hospitals or regional providers near a rural home, verify the exact office and facility. With Advantage, compare county availability, referrals, out-of-network terms and authorization requirements. Include dialysis, rehabilitation, home care and equipment suppliers if used; a familiar carrier name does not establish access to each service."
+      "content": "A Mahoning County plan may list your local physician and still leave questions about a referral to Cleveland. Ask the specialist for the precise name and address used for billing. Give that information to the insurer along with the hospital outpatient department that performs the test."
+    },
+    {
+      "type": "paragraph",
+      "content": "For Original Medicare, check that the clinicians take Medicare. For an Advantage HMO or PPO, confirm the referral process and price any out-of-network option before you book. The annual medical maximum generally excludes premiums and Part D prescriptions."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "ESRD, treatment access and existing insurance",
+      "text": "Who pays first for dialysis?",
       "id": "esrd"
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s [ESRD guide](https://www.medicare.gov/basics/end-stage-renal-disease) explains that dialysis coverage commonly starts in the fourth month, with exceptions such as qualifying home-dialysis training. Transplant timing follows different rules. Ask Social Security to confirm your exact entitlement date."
-    },
-    {
-      "type": "paragraph",
-      "content": "An employer plan may remain primary during an ESRD coordination period. For disability-based Medicare, employer size and the type of coverage can also affect payment order. Use [Medicare’s who-pays-first guidance](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first) and your benefits administrator before dropping coverage. Review dialysis facilities, transplant centers, specialists and medication administration separately from the monthly premium."
+      "content": "When Medicare eligibility is based on ESRD and you have group health coverage, a 30-month coordination period generally puts the group plan first. Ask the benefits administrator and Medicare to agree on the starting month. Delaying enrollment may leave fewer months than you expect. If you already had Medicare through disability, have the dialysis social worker verify payer order for your circumstances."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prepare before changing your coverage",
+      "text": "Three questions for your benefits office",
       "id": "apply"
     },
     {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Confirm your Medicare eligibility reason and Part A/B effective dates. Save Social Security notices.",
-        "Ask Ohio OSHIIP and the insurer whether a protected Medigap application right applies, which letter is offered, and whether there is a deadline or waiting period. Keep retroactive award notices and proof of prior coverage.",
-        "Compare your doctors, treatment facilities and prescriptions under each coverage route. Get written plan documents and an effective date.",
-        "Keep current coverage until replacement approval and coordination are confirmed. Review again when you reach 65."
-      ],
-      "ordered": true
+        "If I enroll in an individual Advantage plan, will I lose retiree benefits or affect my dependents?",
+        "What will my current coverage pay after Medicare processes an outpatient claim?",
+        "Can I return to the group plan if I change my mind next year?"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "Keep the written answers with your plan documents. A benefit that cannot be restored deserves special attention before you sign up elsewhere."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prescription costs and financial help",
+      "text": "Look for help with the costs that remain",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "Medigap does not provide modern Part D prescription coverage. With Original Medicare, compare a separate drug plan; most Medicare Advantage plans include drug coverage. Ask Ohio OSHIIP about Medicaid, [MSPs](/faqs/medicare-savings-programs/) and [Extra Help applications](https://www.ssa.gov/medicare/part-d-extra-help) if premiums or prescriptions are difficult to afford."
+      "content": "Check [Ohio help paying Medicare costs](/medicare-by-state/ohio/help-paying-medicare-costs/) before assuming you must pay each bill yourself. Depending on eligibility, [Medicare Savings Programs](/faqs/medicare-savings-programs/) may cover the Part B premium and sometimes medical cost sharing."
     },
     {
       "type": "paragraph",
-      "content": "For state application routes, see [help paying Medicare costs in Ohio](/medicare-by-state/ohio/help-paying-medicare-costs/). Assistance eligibility is separate from Medigap acceptance."
+      "content": "For prescriptions, compare [Ohio Part D plans](/medicare-part-d/ohio/) if you use Original Medicare. With an Advantage plan, check for included drug benefits first. Social Security can review an Extra Help application even if you have no supplement."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What changes at age 65?",
+      "text": "Put the age-65 window on your calendar",
       "id": "turning-65"
     },
     {
       "type": "paragraph",
-      "content": "If you have Part B, reaching 65 starts a new federal Medigap open enrollment opportunity. [Medicare’s Medigap buying guidance](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy) describes this six-month period. Recheck available letters and prices rather than assuming an under-65 policy remains your best fit. Changing Medigap and changing Medicare Advantage or Part D involve separate rules."
+      "content": "When you first have Part B at age 65 or older, a six-month protected buying period starts. With Part B already in force, begin gathering quotes before turning 65. If leaving an Advantage plan, arrange a valid election date and drug coverage to coincide with Original Medicare."
     },
     {
       "type": "heading",
@@ -218,11 +209,7 @@
     },
     {
       "type": "paragraph",
-      "content": "For prescription comparisons, see our [Ohio Part D guide](/medicare-part-d/ohio/). Use the coverage year and plan IDs shown there, then verify current details and apply your own assistance status."
-    },
-    {
-      "type": "paragraph",
-      "content": "Already have coverage and considering a replacement? Read [Changing Medicare Coverage in Ohio](/medicare-by-state/ohio/changing-medicare-coverage/) for state Medigap protections, federal election windows and steps to coordinate the transition."
+      "content": "Explore the [Ohio Medicare hub](/medicare-by-state/ohio/) or review [how to change coverage](/medicare-by-state/ohio/changing-medicare-coverage/) before ending a policy."
     },
     {
       "type": "heading",
@@ -231,37 +218,33 @@
       "id": "sources"
     },
     {
-      "type": "paragraph",
-      "content": "Sources checked December 8, 2026. Older agency guides are identified by edition; their historical premiums are not presented as current quotes. Verify the coverage year, current premium, application protection and personal eligibility before enrolling."
-    },
-    {
       "type": "list",
       "items": [
         "[Medicare disability and ALS timing](https://www.medicare.gov/basics/get-started-with-medicare/before-65)",
         "[NAIC state Medigap rules, Ohio entry, May 11, 2026](https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf)",
-        "[CMS directory: Ohio counseling](https://www.cms.gov/about-cms/contact/directory/ohio-senior-health-insurance-information-program-oshiip/1562171)",
         "[Federal eligibility](https://www.medicare.gov/basics/get-started-with-medicare/other-paths)",
         "[ESRD timing](https://www.medicare.gov/basics/end-stage-renal-disease)",
         "[Coordination of benefits](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first)",
         "[Medigap at 65](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)",
         "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
-        "[Ohio OSHIIP](https://www.cms.gov/about-cms/contact/directory/ohio-senior-health-insurance-information-program-oshiip/1562171)"
-      ],
-      "ordered": false
+        "[Ohio OSHIIP](https://www.cms.gov/about-cms/contact/directory/ohio-senior-health-insurance-information-program-oshiip/1562171)",
+        "[Ohio Administrative Code 3901-8-08](https://codes.ohio.gov/ohio-administrative-code/rule-3901-8-08)",
+        "[Original Medicare and Medicare Advantage compared](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Can I assume an Ohio Medigap carrier will accept me before 65?",
-      "a": "No. A May 2026 regulator chart reported no Ohio companies then selling to the under-65 population. Ask OSHIIP to verify current offers and any applicable protection. Review your options again when you turn 65 with Part B."
+      "q": "Does Ohio require me to choose Medicare Advantage before 65?",
+      "a": "No. Original Medicare remains an option. Review how you would cover large bills if you have no secondary insurance."
     },
     {
-      "q": "Is Medigap Plan A the same as Medicare Part A?",
-      "a": "No. Part A is Medicare hospital insurance. Medigap Plan A is a private supplemental policy with standardized benefits."
+      "q": "Can I buy Medigap to pay an Advantage plan’s therapy copays?",
+      "a": "Medigap only supplements Original Medicare. Ask the Advantage insurer for its therapy cost schedule and any authorization requirements."
     },
     {
-      "q": "Will I have another Medigap opportunity at 65?",
-      "a": "Yes. Having Part B when you turn 65 gives you a new age-65 Medigap open enrollment opportunity. Review your policy options and prices during that window."
+      "q": "Why did a website show an Ohio premium when OSHIIP found no seller?",
+      "a": "A displayed price may assume an older applicant. Ask for a written offer using your birth date, eligibility reason and intended start date."
     }
   ],
   "sources": [
@@ -272,10 +255,6 @@
     [
       "NAIC state Medigap rules, Ohio entry, May 11, 2026",
       "https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf"
-    ],
-    [
-      "CMS directory: Ohio counseling",
-      "https://www.cms.gov/about-cms/contact/directory/ohio-senior-health-insurance-information-program-oshiip/1562171"
     ],
     [
       "Federal eligibility",
@@ -300,6 +279,15 @@
     [
       "Ohio OSHIIP",
       "https://www.cms.gov/about-cms/contact/directory/ohio-senior-health-insurance-information-program-oshiip/1562171"
+    ],
+    [
+      "Ohio Administrative Code 3901-8-08",
+      "https://codes.ohio.gov/ohio-administrative-code/rule-3901-8-08"
+    ],
+    [
+      "Original Medicare and Medicare Advantage compared",
+      "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
     ]
-  ]
+  ],
+  "modified": "2026-12-22"
 }
