@@ -1,0 +1,27 @@
+[
+  {
+    "key": "new-hampshire-cost-help",
+    "slug": "new-hampshire",
+    "path": "/medicare-by-state/new-hampshire/help-paying-medicare-costs/"
+  },
+  {
+    "key": "rhode-island-cost-help",
+    "slug": "rhode-island",
+    "path": "/medicare-by-state/rhode-island/help-paying-medicare-costs/"
+  },
+  {
+    "key": "kansas-cost-help",
+    "slug": "kansas",
+    "path": "/medicare-by-state/kansas/help-paying-medicare-costs/"
+  },
+  {
+    "key": "north-dakota-cost-help",
+    "slug": "north-dakota",
+    "path": "/medicare-by-state/north-dakota/help-paying-medicare-costs/"
+  },
+  {
+    "key": "nevada-cost-help",
+    "slug": "nevada",
+    "path": "/medicare-by-state/nevada/help-paying-medicare-costs/"
+  }
+]

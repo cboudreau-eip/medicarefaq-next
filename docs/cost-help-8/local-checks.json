@@ -1,0 +1,219 @@
+{
+  "checked": "2026-12-22T20:48:28.566Z",
+  "base": "http://localhost:3042",
+  "ok": true,
+  "results": [
+    {
+      "key": "new-hampshire-cost-help",
+      "url": "http://localhost:3042/medicare-by-state/new-hampshire/help-paying-medicare-costs/",
+      "words": 892,
+      "ctaFraction": 0.256,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "rhode-island-cost-help",
+      "url": "http://localhost:3042/medicare-by-state/rhode-island/help-paying-medicare-costs/",
+      "words": 879,
+      "ctaFraction": 0.243,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "kansas-cost-help",
+      "url": "http://localhost:3042/medicare-by-state/kansas/help-paying-medicare-costs/",
+      "words": 853,
+      "ctaFraction": 0.239,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "north-dakota-cost-help",
+      "url": "http://localhost:3042/medicare-by-state/north-dakota/help-paying-medicare-costs/",
+      "words": 896,
+      "ctaFraction": 0.248,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "nevada-cost-help",
+      "url": "http://localhost:3042/medicare-by-state/nevada/help-paying-medicare-costs/",
+      "words": 894,
+      "ctaFraction": 0.232,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-hampshire/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/new-hampshire/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/new-hampshire/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-hampshire/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/rhode-island/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/rhode-island/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/rhode-island/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/rhode-island/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/kansas/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/kansas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/kansas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/kansas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/north-dakota/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/north-dakota/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/north-dakota/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/north-dakota/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/nevada/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/nevada/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/nevada/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/nevada/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}

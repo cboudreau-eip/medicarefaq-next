@@ -4,286 +4,185 @@
   "name": "Nevada",
   "title": "Help Paying Medicare Costs in Nevada",
   "seoTitle": "Help Paying Medicare Costs in Nevada",
-  "description": "Find Nevada Medicare cost assistance, eligibility guidance, official application routes and free counseling. Compare coverage after checking benefits.",
-  "checked": "December 8, 2026",
+  "description": "Find current Nevada Medicare assistance after Senior Rx, compare the state’s 2026 premium help categories and see which month QMB protection starts.",
+  "checked": "December 22, 2026",
   "date": "2026-12-08",
   "ship": "Nevada Medicare Assistance Program (MAP)",
   "phone": "1-800-307-4444",
   "shipUrl": "https://www.nevadacareconnection.org/medicare-assistance-program-map/",
   "path": "/medicare-by-state/nevada/help-paying-medicare-costs/",
   "keyTakeaways": [
-    "Nevada’s Senior Rx and Disability Rx programs ended December 31, 2023; use current MSP and Extra Help routes rather than an old program application.",
-    "Match the help to the cost: Medicare premiums, medical bills or prescriptions.",
-    "The optional insurance-comparison form does not apply for government assistance."
+    "Nevada Senior Rx and Disability Rx ended in December 2023.",
+    "Nevada lists Medicare Beneficiaries under its medical assistance programs.",
+    "A new QMB decision protects covered care beginning the following month."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "Start with the Medicare cost you need help paying",
+      "text": "What replaced Nevada Senior Rx and Disability Rx?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Nevada residents looking for Medicare cost assistance may encounter old Senior Rx forms online. Those materials can lead you to a program that has ended. Start with Nevada’s current Medicare Beneficiaries assistance, federal Extra Help and free Nevada Medicare Assistance Program counseling, then compare coverage using the assistance you actually qualify for."
+      "content": "If you found an old flyer offering a monthly prescription premium subsidy, check its date. Nevada ended the [Senior Rx and Disability Rx programs](https://www.adsd.nv.gov/programs/programs-for-seniors/state-pharmacy-assistance-program-spap-senior-rx/) on December 31, 2023. The state shifted to Healthcare Support and Assistance through partner organizations. An old enrollment letter does not establish a current discount."
     },
     {
       "type": "table",
       "headers": [
-        "Cost causing difficulty",
-        "Where to start"
+        "What is costing you money today?",
+        "Where to ask first"
       ],
       "rows": [
         [
-          "Part B premium deducted from Social Security",
-          "State Medicare Savings Program screening"
+          "A prescription at pickup",
+          "Your drug plan for Extra Help status and Nevada MAP for local resources"
         ],
         [
-          "Medicare-covered medical deductibles or copays",
-          "Ask about QMB and any separate full-Medicaid eligibility"
+          "A Part B deduction from Social Security",
+          "The Nevada Division of Social Services for Medicare Beneficiaries assistance"
         ],
         [
-          "Prescription premiums or pharmacy bills",
-          "Extra Help and applicable state drug assistance"
-        ],
-        [
-          "An unclear notice or coverage choice",
-          "Nevada Medicare Assistance Program (MAP) counseling"
+          "A deductible on a covered hospital stay",
+          "Ask whether QMB was active when you received care"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "content": "For free counseling, contact [Nevada Medicare Assistance Program (MAP)](https://www.nevadacareconnection.org/medicare-assistance-program-map/) at **1-800-307-4444**. For an overview of coverage choices, see the [Nevada Medicare hub](/medicare-by-state/nevada/). The optional form below compares insurance coverage; it does not submit an MSP, Medicaid or drug-assistance application."
+      "content": "For free counseling, call [Nevada Medicare Assistance Program (MAP)](https://www.nevadacareconnection.org/medicare-assistance-program-map/) at **1-800-307-4444**. The plan comparison form below does not submit an application for financial assistance."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Medicare Savings Programs: the national framework",
+      "text": "How the Medicare Beneficiaries program works",
       "id": "medicare-savings-programs"
     },
     {
-      "type": "table",
-      "headers": [
-        "Program or benefit",
-        "What it generally helps pay",
-        "What to confirm"
-      ],
-      "rows": [
-        [
-          "QMB",
-          "Part A premium if owed, Part B premium and Medicare-covered medical cost sharing",
-          "Eligibility, effective date and QMB billing protection"
-        ],
-        [
-          "SLMB and QI-type assistance",
-          "Part B premium",
-          "The state category name, eligibility and renewal rules"
-        ],
-        [
-          "QDWI",
-          "Part A premium for certain disabled people returning to work",
-          "Whether this narrower working-disability pathway applies"
-        ],
-        [
-          "Full Medicaid",
-          "Potential additional benefits under separate rules",
-          "Whether you need a broader application or review"
-        ]
-      ]
+      "type": "paragraph",
+      "content": "Nevada calls this limited assistance [Medicare Beneficiaries coverage](https://www.dss.nv.gov/programs/Medicaid/general-medical-information/2-general-information-4mb/). It can help with specific Medicare expenses without providing the full range of Medicaid benefits."
     },
     {
       "type": "paragraph",
-      "content": "QMB, SLMB and QI also qualify recipients for Part D Extra Help. QDWI is a different, narrower program; do not assume it provides the same package. [Medicare.gov explains the national framework](https://www.medicare.gov/basics/costs/help/medicare-savings-programs). Our [national Medicare Savings Programs guide](/faqs/medicare-savings-programs/) covers the program differences; use the state-specific instructions below for your application."
+      "content": "Qualified Medicare Beneficiary (QMB) covers Part B premiums and any Part A premium due. For covered Part A and B services, Medicare providers cannot collect deductibles, copays or coinsurance from an active QMB member."
+    },
+    {
+      "type": "paragraph",
+      "content": "Special Low Income Medicare Beneficiary (SLMB) and Qualifying Individual 1 (QI-1) each pay Part B premiums. QI-1 needs annual application and depends on available funds. See the [national Medicare Savings Programs guide](/faqs/medicare-savings-programs/) for the federal benefit descriptions."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Nevada eligibility and state-specific rules",
+      "text": "Find the correct row on Nevada’s income chart",
       "id": "eligibility"
     },
     {
       "type": "paragraph",
-      "content": "[Nevada’s Medicare Beneficiaries guidance](https://www.dss.nv.gov/programs/Medicaid/general-medical-information/2-general-information-4mb/) distinguishes limited Medicare assistance from full Medicaid. It describes QMB, SLMB, QI-1 and QDWI, with different benefits and income criteria. Ask the Division of Social Services to apply current income and resource rules to your case."
-    },
-    {
-      "type": "paragraph",
-      "content": "The same guidance distinguishes effective dates: QMB begins in the month after the eligibility decision, while SLMB and QI-1 can begin in the application month with possible prior-month assistance. Do not assume the date a bill arrived establishes coverage; compare the service date with the specific award."
+      "content": "Scroll to **2026 Medicare Beneficiary** in the [state income tables](https://www.dss.nv.gov/access-nv/eligibility-payments-manual/income-limit-charts). Other charts on the same page cover different programs. These are monthly figures for the three main categories."
     },
     {
       "type": "table",
       "headers": [
-        "Nevada question",
-        "Practical next step"
+        "Category",
+        "Individual",
+        "Couple"
       ],
       "rows": [
         [
-          "Found a Senior Rx application online",
-          "Use the current closure notice and ask MAP about active alternatives."
+          "QMB",
+          "Through $1,330",
+          "Through $1,804"
         ],
         [
-          "Want help with the Part B premium",
-          "Request screening under Nevada’s Medicare Beneficiaries programs."
+          "SLMB",
+          "$1,330.01 to $1,596",
+          "$1,804.01 to $2,164"
         ],
         [
-          "Need help with a bill from before approval",
-          "Ask about the specific category, service date and any available prior coverage."
+          "QI-1",
+          "$1,596.01 to $1,796",
+          "$2,164.01 to $2,435"
         ]
       ]
     },
     {
+      "type": "paragraph",
+      "content": "Nevada’s overview rounds the bands to percentages. If your income sits at a boundary, ask the eligibility worker to confirm your category, allowed deductions and applicable resource test. Request current figures for a 2027 application."
+    },
+    {
       "type": "heading",
       "level": 2,
-      "text": "How to apply in Nevada",
+      "text": "Start online or request paper forms",
       "id": "apply"
     },
     {
-      "type": "paragraph",
-      "content": "Use the official [Access Nevada entry page](https://www.dss.nv.gov/access-nv/) for online benefits access or the state’s [applications and forms directory](https://www.dss.nv.gov/access-nv/applications--forms/) for current paper materials. The directory lists the Application for Assistance (MAABD-SNAP), form 2920-EM. Ask DSS or MAP which form and supporting records fit your Medicare assistance request."
-    },
-    {
-      "type": "paragraph",
-      "content": "[Nevada MAP](https://www.nevadacareconnection.org/medicare-assistance-program-map/) provides free counseling and application help. Call **1-800-307-4444**. Use the current portal sign-in instructions and keep your application confirmation; account creation by itself is not a submitted benefits application."
-    },
-    {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Identify the expense and ask to be screened for all relevant assistance categories.",
-        "Use the official application route and gather the records it requests.",
-        "Keep a copy and submission confirmation; note where follow-up documents must go.",
-        "Read the decision for the category, effective date and any next steps."
-      ],
-      "ordered": true
+        "Follow [Access Nevada](https://www.dss.nv.gov/access-nv/) for the benefits application and current ID.me sign-in instructions. Have your Medicare card and income records nearby.",
+        "For paper filing, check the [DSS forms library](https://www.dss.nv.gov/access-nv/applications--forms/). Ask whether the aged, blind and disabled application 2920-EM or an addendum to an existing case fits your situation.",
+        "Specify that you want a Medicare Beneficiaries review. Save the date of submission and copies of any proof requested."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "The Spanish version of the MAABD-SNAP application is 2920-EMS. Form 2059-EM is an addendum, so check before sending it alone."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Senior Rx has ended: check active alternatives before choosing a plan",
+      "text": "If the bill says Part A instead",
       "id": "state-programs"
     },
     {
       "type": "paragraph",
-      "content": "The [current Nevada Aging and Disability Services notice](https://www.adsd.nv.gov/programs/programs-for-seniors/state-pharmacy-assistance-program-spap-senior-rx/) says Senior Rx and Disability Rx ended on **December 31, 2023**. It directs residents to MAP for Part D help and screening for alternatives such as Extra Help or Medicaid. Old flyers, carrier documents or search snippets are not evidence that the program is accepting applications."
-    },
-    {
-      "type": "paragraph",
-      "content": "If an older budget assumed a Senior Rx premium subsidy, redo the comparison using your current assistance status. Check the exact plan’s prescriptions, pharmacy network and remaining annual costs. Do not cancel drug coverage while trying to resolve an assistance question; first establish the available enrollment path and replacement effective date."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: a Reno resident finds an older Senior Rx application and expects it to lower a new drug-plan premium. The current state closure notice means that subsidy should not be included in the comparison. MAP can help the resident check active assistance and compare plans using verified costs."
+      "content": "A worker with a disability who lost premium-free Part A after returning to work may qualify for Qualified Disabled Working Individuals assistance. Nevada lists this as a separate group paying only the hospital insurance premium. Review [Medicare before age 65 in Nevada](/medicare-by-state/nevada/medicare-under-65/) if your disability benefits recently changed."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Extra Help, pharmacy costs and QMB billing",
+      "text": "A current route to drug savings",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "If you are not automatically eligible for Extra Help, use [Social Security’s Extra Help application](https://www.ssa.gov/medicare/part-d-extra-help) to request screening. Extra Help assists with Part D costs; it does not replace the state application for Medicare premium assistance. State MSP and direct federal Extra Help applications have different eligibility processes."
-    },
-    {
-      "type": "paragraph",
-      "content": "If you have QMB and receive a bill for Medicare-covered medical cost sharing, show the provider your Medicare and Medicaid/QMB information and request a billing review for the service date. Keep copies of the bill and notices. [CMS describes the federal QMB billing protection](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program). Noncovered services are a separate issue; ask what the bill is for before assuming every charge is prohibited."
-    },
-    {
-      "type": "paragraph",
-      "content": "The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) spreads covered drug payments across the calendar year. It does not reduce the total drug cost. When affordability is the problem, check assistance and coverage before treating payment spreading as a discount."
+      "content": "QMB, SLMB and QI-1 carry automatic Extra Help for Part D. If your only record is an expired Senior Rx notice, [check eligibility with Social Security](https://www.ssa.gov/medicare/part-d-extra-help). The Medicare Prescription Payment Plan lets you pay drug costs over time but does not restore the former state subsidy."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare plans and carriers after checking assistance",
+      "text": "Compare your premium with your refill total",
       "id": "compare-plans"
     },
     {
       "type": "paragraph",
-      "content": "An MSP award is not a Medicare Advantage policy or Medigap policy. A carrier’s advertised Part B premium reduction is not an MSP approval. Before changing insurance, confirm what assistance you receive and how it affects the comparison."
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Coverage",
-        "Compare across carriers using the same inputs"
-      ],
-      "rows": [
-        [
-          "Medicare Advantage",
-          "Exact county and plan ID, doctors, hospitals, prescriptions, medical cost sharing and compatibility with Medicaid if applicable"
-        ],
-        [
-          "Part D",
-          "The same drug names, doses, quantities and pharmacies; estimated annual cost after confirmed assistance"
-        ],
-        [
-          "Medigap",
-          "State-specific benefit design, actual premium, enrollment rights and whether the coverage is appropriate given other benefits"
-        ]
-      ]
-    },
-    {
-      "type": "paragraph",
-      "content": "For policy information, see the [Nevada Medicare Supplement guide](/medicare-supplement-plans/nevada/). Compare the entire year’s expected expense, not just a premium. Ask the plan and the assistance program to explain coordination before changing or canceling coverage. This guide does not rank carriers or recommend a plan for every resident."
-    },
-    {
-      "type": "paragraph",
-      "content": "For a drug-by-drug comparison, use the [Nevada Part D guide](/medicare-part-d/nevada/). Confirm your Extra Help status before comparing the same medications and pharmacies across plans."
+      "content": "Price a year of medicines under [Nevada Part D plans](/medicare-part-d/nevada/). Check whether your preferred pharmacy is in the plan’s network and what portion of the premium Extra Help would leave unpaid. For medical expenses under Original Medicare, review [Nevada Medicare Supplement insurance](/medicare-supplement-plans/nevada/) separately."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What differs nationally, by state and locally",
+      "text": "Get local assistance in northern or southern Nevada",
       "id": "differences"
     },
     {
-      "type": "table",
-      "headers": [
-        "Level",
-        "What to check"
-      ],
-      "rows": [
-        [
-          "National",
-          "Medicare benefit framework, QMB billing protections and federal Extra Help"
-        ],
-        [
-          "Nevada",
-          "MSP income/resource rules, application procedures and the state programs described above"
-        ],
-        [
-          "County or local agency",
-          "Where to submit documents, obtain counseling and resolve a case question; statewide eligibility is not a separate county benefit"
-        ],
-        [
-          "Plan service area and pharmacy",
-          "Advantage availability, provider access and your actual drug costs may vary even when assistance rules are statewide"
-        ]
-      ]
+      "type": "paragraph",
+      "content": "Southern Nevada MAP lists Dignity Health St. Rose Dominican at **702-616-4926**. Northern Nevada MAP lists Access to Healthcare Network at **775-284-1892**. Ask the counselor which local services are available in your ZIP code. The [Nevada Medicare hub](/medicare-by-state/nevada/) covers other plan choices."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "After applying: notices, renewals and unresolved bills",
+      "text": "Match the category to the correct month",
       "id": "follow-up"
     },
     {
       "type": "paragraph",
-      "content": "Keep DSS eligibility notices separate from insurance enrollment confirmations. If you are approved but still see premium deductions or medical bills, ask about implementation and the category’s effective date. Respond to requests for verification and renewal information; an old state-program card or flyer does not establish current coverage."
-    },
-    {
-      "type": "paragraph",
-      "content": "Keep a folder with the application, income evidence, notices, case number and notes from calls. Ask the agency to explain a decision you do not understand and follow the notice’s review or appeal deadlines. Applying for help does not itself cancel an insurance plan or stop a bill. If a pharmacy or medical bill remains unresolved, bring that specific bill to your counselor."
+      "content": "For a QMB decision in August, Nevada starts benefits September 1. SLMB and QI-1 can start in the application month. If earlier premiums are an issue, request a review of those months and ask which rules apply to your filing date."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review date",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 8, 2026. Figures labeled 2026 are not 2027 eligibility limits. Check the official program instructions and the effective date on your notice before applying or changing coverage. Examples are illustrative; agencies determine individual eligibility."
     },
     {
       "type": "list",
@@ -296,23 +195,23 @@
         "[Social Security Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
         "[CMS QMB billing protection](https://www.cms.gov/medicare/medicaid-coordination/about/qualified-medicare-beneficiary-program)",
         "[Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan)",
-        "[Nevada Medicare Assistance Program (MAP)](https://www.nevadacareconnection.org/medicare-assistance-program-map/)"
-      ],
-      "ordered": false
+        "[Nevada Medicare Assistance Program (MAP)](https://www.nevadacareconnection.org/medicare-assistance-program-map/)",
+        "[Nevada 2026 Medicare Beneficiary income chart](https://www.dss.nv.gov/access-nv/eligibility-payments-manual/income-limit-charts)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Can I still apply for Nevada Senior Rx or Disability Rx?",
-      "a": "The current state notice says both programs ended December 31, 2023. Nevada MAP can help you check active assistance alternatives."
+      "q": "Can I renew an old Nevada Senior Rx membership?",
+      "a": "The program closed. Ask MAP to review your current drug plan and available assistance."
     },
     {
-      "q": "Does Nevada Medicare Beneficiaries assistance provide full Medicaid?",
-      "a": "Not by itself. Nevada describes these categories as limited Medicare assistance rather than the full scope of Medicaid benefits."
+      "q": "Will a September QMB start cover an August visit billed in October?",
+      "a": "No. The provider must check eligibility for the August service date."
     },
     {
-      "q": "Does every Nevada MSP category start on the same date?",
-      "a": "No. The state distinguishes QMB timing from SLMB and QI-1 timing. Use the category and effective date on your decision and ask about any prior-month assistance."
+      "q": "What if my Part B deduction changes but my pharmacy price does not?",
+      "a": "Ask the drug plan to verify the Extra Help start date and whether the medication is covered."
     }
   ],
   "sources": [
@@ -351,6 +250,11 @@
     [
       "Nevada Medicare Assistance Program (MAP)",
       "https://www.nevadacareconnection.org/medicare-assistance-program-map/"
+    ],
+    [
+      "Nevada 2026 Medicare Beneficiary income chart",
+      "https://www.dss.nv.gov/access-nv/eligibility-payments-manual/income-limit-charts"
     ]
-  ]
+  ],
+  "modified": "2026-12-22"
 }
