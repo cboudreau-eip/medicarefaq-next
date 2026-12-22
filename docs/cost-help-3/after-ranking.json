@@ -1,0 +1,252 @@
+[
+  {
+    "key": "oklahoma-cost-help",
+    "peer": "new-mexico-cost-help",
+    "pct": 49.158249158249156
+  },
+  {
+    "key": "tennessee-cost-help",
+    "peer": "arizona-cost-help",
+    "pct": 49.044585987261144
+  },
+  {
+    "key": "washington-cost-help",
+    "peer": "indiana-cost-help",
+    "pct": 48.58044164037855
+  },
+  {
+    "key": "north-carolina-cost-help",
+    "peer": "indiana-cost-help",
+    "pct": 48.52320675105485
+  },
+  {
+    "key": "indiana-cost-help",
+    "peer": "rhode-island-cost-help",
+    "pct": 48.24016563146998
+  },
+  {
+    "key": "texas-cost-help",
+    "peer": "nevada-cost-help",
+    "pct": 48.18481848184818
+  },
+  {
+    "key": "louisiana-cost-help",
+    "peer": "oregon-cost-help",
+    "pct": 48.11715481171548
+  },
+  {
+    "key": "new-mexico-cost-help",
+    "peer": "rhode-island-cost-help",
+    "pct": 48
+  },
+  {
+    "key": "mississippi-cost-help",
+    "peer": "maryland-cost-help",
+    "pct": 47.93478260869565
+  },
+  {
+    "key": "iowa-cost-help",
+    "peer": "north-dakota-cost-help",
+    "pct": 47.878787878787875
+  },
+  {
+    "key": "arizona-cost-help",
+    "peer": "new-mexico-cost-help",
+    "pct": 47.87564766839378
+  },
+  {
+    "key": "oregon-cost-help",
+    "peer": "washington-cost-help",
+    "pct": 47.72727272727273
+  },
+  {
+    "key": "maine-cost-help",
+    "peer": "vermont-cost-help",
+    "pct": 47.49232343909928
+  },
+  {
+    "key": "alabama-cost-help",
+    "peer": "north-dakota-cost-help",
+    "pct": 47.4559686888454
+  },
+  {
+    "key": "missouri-cost-help",
+    "peer": "rhode-island-cost-help",
+    "pct": 47.411167512690355
+  },
+  {
+    "key": "south-carolina-cost-help",
+    "peer": "california-cost-help",
+    "pct": 47.22502522704339
+  },
+  {
+    "key": "delaware-cost-help",
+    "peer": "minnesota-cost-help",
+    "pct": 47.11934156378601
+  },
+  {
+    "key": "maryland-cost-help",
+    "peer": "mississippi-cost-help",
+    "pct": 47.065101387406614
+  },
+  {
+    "key": "north-dakota-cost-help",
+    "peer": "alabama-cost-help",
+    "pct": 46.99612403100775
+  },
+  {
+    "key": "colorado-cost-help",
+    "peer": "indiana-cost-help",
+    "pct": 46.86503719447396
+  },
+  {
+    "key": "rhode-island-cost-help",
+    "peer": "new-mexico-cost-help",
+    "pct": 46.56716417910448
+  },
+  {
+    "key": "virginia-cost-help",
+    "peer": "north-carolina-cost-help",
+    "pct": 46.538871139510114
+  },
+  {
+    "key": "new-hampshire-cost-help",
+    "peer": "missouri-cost-help",
+    "pct": 46.28450106157113
+  },
+  {
+    "key": "montana-cost-help",
+    "peer": "indiana-cost-help",
+    "pct": 46.0431654676259
+  },
+  {
+    "key": "kansas-cost-help",
+    "peer": "north-dakota-cost-help",
+    "pct": 45.98039215686274
+  },
+  {
+    "key": "nevada-cost-help",
+    "peer": "delaware-cost-help",
+    "pct": 45.43568464730291
+  },
+  {
+    "key": "minnesota-cost-help",
+    "peer": "maine-cost-help",
+    "pct": 45.26627218934911
+  },
+  {
+    "key": "vermont-cost-help",
+    "peer": "indiana-cost-help",
+    "pct": 44.91771539206196
+  },
+  {
+    "key": "massachusetts-cost-help",
+    "peer": "alabama-cost-help",
+    "pct": 43.188137164040775
+  },
+  {
+    "key": "wisconsin-cost-help",
+    "peer": "alabama-cost-help",
+    "pct": 42.752962625341844
+  },
+  {
+    "key": "connecticut-cost-help",
+    "peer": "alabama-cost-help",
+    "pct": 42.50681198910082
+  },
+  {
+    "key": "alaska-cost-help",
+    "peer": "louisiana-cost-help",
+    "pct": 40.67307692307692
+  },
+  {
+    "key": "california-cost-help",
+    "peer": "iowa-cost-help",
+    "pct": 40.484429065743946
+  },
+  {
+    "key": "michigan-cost-help",
+    "peer": "north-dakota-cost-help",
+    "pct": 39.780018331805685
+  },
+  {
+    "key": "hawaii-cost-help",
+    "peer": "georgia-cost-help",
+    "pct": 3.9792387543252596
+  },
+  {
+    "key": "new-jersey-cost-help",
+    "peer": "utah-cost-help",
+    "pct": 3.283582089552239
+  },
+  {
+    "key": "ohio-cost-help",
+    "peer": "utah-cost-help",
+    "pct": 3.2815198618307426
+  },
+  {
+    "key": "georgia-cost-help",
+    "peer": "hawaii-cost-help",
+    "pct": 3.1207598371777476
+  },
+  {
+    "key": "utah-cost-help",
+    "peer": "new-jersey-cost-help",
+    "pct": 2.929427430093209
+  },
+  {
+    "key": "west-virginia-cost-help",
+    "peer": "georgia-cost-help",
+    "pct": 2.849002849002849
+  },
+  {
+    "key": "florida-cost-help",
+    "peer": "utah-cost-help",
+    "pct": 2.5684931506849313
+  },
+  {
+    "key": "kentucky-cost-help",
+    "peer": "georgia-cost-help",
+    "pct": 2.493438320209974
+  },
+  {
+    "key": "wyoming-cost-help",
+    "peer": "georgia-cost-help",
+    "pct": 2.487562189054726
+  },
+  {
+    "key": "nebraska-cost-help",
+    "peer": "utah-cost-help",
+    "pct": 2.4556616643929057
+  },
+  {
+    "key": "idaho-cost-help",
+    "peer": "georgia-cost-help",
+    "pct": 2.165087956698241
+  },
+  {
+    "key": "arkansas-cost-help",
+    "peer": "new-jersey-cost-help",
+    "pct": 2.0588235294117645
+  },
+  {
+    "key": "pennsylvania-cost-help",
+    "peer": "arkansas-cost-help",
+    "pct": 1.8439716312056738
+  },
+  {
+    "key": "new-york-cost-help",
+    "peer": "hawaii-cost-help",
+    "pct": 1.790633608815427
+  },
+  {
+    "key": "south-dakota-cost-help",
+    "peer": "arkansas-cost-help",
+    "pct": 1.7886178861788617
+  },
+  {
+    "key": "illinois-cost-help",
+    "peer": "south-carolina-cost-help",
+    "pct": 0.3686635944700461
+  }
+]

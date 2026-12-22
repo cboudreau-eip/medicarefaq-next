@@ -1,0 +1,27 @@
+[
+  {
+    "key": "ohio-cost-help",
+    "slug": "ohio",
+    "path": "/medicare-by-state/ohio/help-paying-medicare-costs/"
+  },
+  {
+    "key": "wyoming-cost-help",
+    "slug": "wyoming",
+    "path": "/medicare-by-state/wyoming/help-paying-medicare-costs/"
+  },
+  {
+    "key": "hawaii-cost-help",
+    "slug": "hawaii",
+    "path": "/medicare-by-state/hawaii/help-paying-medicare-costs/"
+  },
+  {
+    "key": "florida-cost-help",
+    "slug": "florida",
+    "path": "/medicare-by-state/florida/help-paying-medicare-costs/"
+  },
+  {
+    "key": "south-dakota-cost-help",
+    "slug": "south-dakota",
+    "path": "/medicare-by-state/south-dakota/help-paying-medicare-costs/"
+  }
+]

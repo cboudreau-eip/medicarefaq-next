@@ -1,0 +1,219 @@
+{
+  "checked": "2026-12-22T18:07:20.721Z",
+  "base": "http://localhost:3042",
+  "ok": true,
+  "results": [
+    {
+      "key": "ohio-cost-help",
+      "url": "http://localhost:3042/medicare-by-state/ohio/help-paying-medicare-costs/",
+      "words": 852,
+      "ctaFraction": 0.23,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "wyoming-cost-help",
+      "url": "http://localhost:3042/medicare-by-state/wyoming/help-paying-medicare-costs/",
+      "words": 878,
+      "ctaFraction": 0.232,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "hawaii-cost-help",
+      "url": "http://localhost:3042/medicare-by-state/hawaii/help-paying-medicare-costs/",
+      "words": 836,
+      "ctaFraction": 0.218,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "florida-cost-help",
+      "url": "http://localhost:3042/medicare-by-state/florida/help-paying-medicare-costs/",
+      "words": 857,
+      "ctaFraction": 0.226,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "south-dakota-cost-help",
+      "url": "http://localhost:3042/medicare-by-state/south-dakota/help-paying-medicare-costs/",
+      "words": 898,
+      "ctaFraction": 0.249,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/ohio/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/ohio/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/ohio/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/ohio/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/wyoming/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/wyoming/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/wyoming/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/wyoming/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/hawaii/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/hawaii/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/hawaii/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/hawaii/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/florida/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/florida/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/florida/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/florida/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/south-dakota/medicare-under-65/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/south-dakota/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/south-dakota/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/south-dakota/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}
