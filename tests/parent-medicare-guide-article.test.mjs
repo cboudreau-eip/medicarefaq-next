@@ -6,6 +6,7 @@ import { register } from 'node:module';
 register('../.agents/skills/new-blog-article/scripts/ts-resolve-hook.mjs', import.meta.url);
 const { blogArticles } = await import('../src/lib/blog-articles-data.ts');
 const { parentGuide } = await import('../src/lib/parent-guide-layout.ts');
+const { sectionsToHtml, htmlToSections } = await import('../src/lib/html-sections-converter.ts');
 const path = '/blog/help-parents-choose-medicare-plan/';
 const source = (name) => readFileSync(name, 'utf8');
 const matching = blogArticles.filter(a => '/blog/' + a.slug + '/' === path);
@@ -40,6 +41,25 @@ test('the guide has one FAQ collection, internal links and three narrow workshee
   const cards = sections.filter(s => s.type === 'table' && s.title.startsWith('Comparison card'));
   assert.equal(cards.length, 3);
   for (const card of cards) assert.equal(card.headers.length, 2);
+});
+
+test('the editor renders every guide link and preserves all sections and tracking on save', () => {
+  const html = sectionsToHtml(article.sections);
+  const links = [...JSON.stringify(article.sections).matchAll(/\]\(([^)]+)\)/g)].map(m => m[1]);
+  assert.deepEqual([...html.matchAll(/<a href="([^"]+)"/g)].map(m => m[1]), links);
+  assert.doesNotMatch(html, /\]\(|\*\*/);
+  assert.match(html, /<td>Check for <a href="https:\/\/www\.medicare\.gov\/[^"]+">automatic Medicare enrollment<\/a>/);
+  assert.match(html, /<a href="https:\/\/www\.ssa\.gov\/medicare\/sign-up">Social Security<\/a>/);
+  assert.match(html, /<strong>Providers\.<\/strong>/);
+  assert.deepEqual(htmlToSections(html), article.sections);
+});
+
+test('editing a legacy table keeps its footnote, linked text and emphasis', () => {
+  const html = '<table data-footnote="Old note"><thead><tr><th>Next step</th></tr></thead>' +
+    '<tbody><tr><td><strong>Check</strong> <a href="/tools/decision-kit/">the kit</a></td></tr></tbody></table>';
+  const [table] = htmlToSections(html);
+  assert.deepEqual(table.rows, [['**Check** [the kit](/tools/decision-kit/)']]);
+  assert.equal(table.footnote, 'Old note');
 });
 
 test('the family guide keeps the registered CTA and separate cost and closing tracking IDs', () => {

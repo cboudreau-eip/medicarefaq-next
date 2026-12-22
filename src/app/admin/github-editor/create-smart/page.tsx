@@ -39,6 +39,9 @@ import ImageUpload from "../components/image-upload";
 import { validateContent, ValidationResult } from "@/lib/content-validator";
 import SeoScorePanel from "../components/seo-score-panel";
 import { sectionsToHtml, htmlToSections } from "@/lib/html-sections-converter";
+import { renderInline } from "@/components/ArticleInline";
+import BlogTable from "@/components/BlogTable";
+import { parentGuide } from "@/lib/parent-guide-layout";
 
 // --- Constants ---
 
@@ -227,7 +230,7 @@ function generateSlug(title: string): string {
 
 // --- Preview Components ---
 
-function PreviewSection({ section }: { section: BlogSection }) {
+function PreviewSection({ section, familyGuide }: { section: BlogSection; familyGuide: boolean }) {
   switch (section.type) {
     case "heading":
       if (section.level === 2) {
@@ -245,18 +248,9 @@ function PreviewSection({ section }: { section: BlogSection }) {
 
     case "paragraph":
       return (
-        <p
-          className="text-gray-700 leading-relaxed mb-3 text-sm"
-          dangerouslySetInnerHTML={{
-            __html: (section.content || "")
-              .replace(/\*\*(.*?)\*\*/g, "<strong>$1</strong>")
-              .replace(/\*(.*?)\*/g, "<em>$1</em>")
-              .replace(
-                /\[([^\]]+)\]\(([^)]+)\)/g,
-                '<a href="$2" class="text-teal-600 underline">$1</a>'
-              ),
-          }}
-        />
+        <p className="text-gray-700 leading-relaxed mb-3 text-sm">
+          {renderInline(section.content || "")}
+        </p>
       );
 
     case "callout": {
@@ -274,80 +268,27 @@ function PreviewSection({ section }: { section: BlogSection }) {
             <Icon className="w-4 h-4" />
             {section.calloutTitle}
           </div>
-          <p className="text-sm text-gray-700">{section.calloutText}</p>
+          <p className="text-sm text-gray-700">{renderInline(section.calloutText || "")}</p>
         </div>
       );
     }
 
     case "table":
       return (
-        <div className="my-4 overflow-x-auto">
-          {section.title && (
-            <p className="text-sm font-semibold text-gray-700 mb-2">{section.title}</p>
-          )}
-          <table className="w-full text-sm border-collapse rounded-lg overflow-hidden">
-            <thead>
-              <tr className="bg-[#1B2A4A] text-white">
-                {(section.headers || []).map((h, i) => (
-                  <th key={i} className="px-3 py-2 text-left font-medium">{h}</th>
-                ))}
-              </tr>
-            </thead>
-            <tbody>
-              {(section.rows || []).map((row, ri) => (
-                <tr key={ri} className={ri % 2 === 0 ? "bg-white" : "bg-gray-50"}>
-                  {row.map((cell, ci) => (
-                    <td key={ci} className="px-3 py-2 border-t border-gray-200">{cell}</td>
-                  ))}
-                </tr>
-              ))}
-            </tbody>
-          </table>
-          {section.footnote && (
-            <p className="text-xs text-gray-500 mt-1 italic">{section.footnote}</p>
-          )}
+        <div className="my-4">
+          {section.title && <p className="text-sm font-semibold text-gray-700 mb-2">{section.title}</p>}
+          <BlogTable section={section} familyGuide={familyGuide} />
         </div>
       );
 
-    case "list":
-      if (section.ordered) {
-        return (
-          <ol className="list-decimal list-inside space-y-1 my-3 text-sm text-gray-700 pl-2">
-            {(section.items || []).map((item, i) => (
-              <li
-                key={i}
-                dangerouslySetInnerHTML={{
-                  __html: item
-                    .replace(/\*\*(.*?)\*\*/g, "<strong>$1</strong>")
-                    .replace(/\*(.*?)\*/g, "<em>$1</em>")
-                    .replace(
-                      /\[([^\]]+)\]\(([^)]+)\)/g,
-                      '<a href="$2" class="text-teal-600 underline">$1</a>'
-                    ),
-                }}
-              />
-            ))}
-          </ol>
-        );
-      }
+    case "list": {
+      const List = section.ordered ? "ol" : "ul";
       return (
-        <ul className="list-disc list-inside space-y-1 my-3 text-sm text-gray-700 pl-2">
-          {(section.items || []).map((item, i) => (
-            <li
-              key={i}
-              dangerouslySetInnerHTML={{
-                __html: item
-                  .replace(/\*\*(.*?)\*\*/g, "<strong>$1</strong>")
-                  .replace(/\*(.*?)\*/g, "<em>$1</em>")
-                  .replace(
-                    /\[([^\]]+)\]\(([^)]+)\)/g,
-                    '<a href="$2" class="text-teal-600 underline">$1</a>'
-                  ),
-              }}
-            />
-          ))}
-        </ul>
+        <List className={`${section.ordered ? "list-decimal" : "list-disc"} list-inside space-y-1 my-3 text-sm text-gray-700 pl-2`}>
+          {section.items?.map((item, i) => <li key={i}>{renderInline(item)}</li>)}
+        </List>
       );
+    }
 
     case "faq":
       return (
@@ -357,7 +298,7 @@ function PreviewSection({ section }: { section: BlogSection }) {
               <summary className="px-4 py-3 bg-gray-50 cursor-pointer text-sm font-medium text-gray-800 hover:bg-gray-100">
                 {faq.question}
               </summary>
-              <div className="px-4 py-3 text-sm text-gray-700">{faq.answer}</div>
+              <div className="px-4 py-3 text-sm text-gray-700">{renderInline(faq.answer)}</div>
             </details>
           ))}
         </div>
@@ -387,7 +328,7 @@ function PreviewSection({ section }: { section: BlogSection }) {
           </div>
           <div className="flex-1 min-w-0">
             <span className="text-xs font-bold uppercase tracking-wider text-amber-700 bg-amber-200 px-2 py-0.5 rounded-full">💡 Eddie&apos;s Pro Tip</span>
-            <p className="text-sm text-slate-800 mt-1 leading-relaxed">{section.content || section.calloutText || ""}</p>
+            <p className="text-sm text-slate-800 mt-1 leading-relaxed">{renderInline(section.content || section.calloutText || "")}</p>
           </div>
         </div>
       );
@@ -2027,7 +1968,7 @@ function SmartCreatePageInner() {
                               {keyTakeaways.map((kt, i) => (
                                 <li key={i} className="text-sm text-gray-700 flex items-start gap-2">
                                   <CheckCircle className="w-3.5 h-3.5 text-green-500 mt-0.5 shrink-0" />
-                                  {kt}
+                                  <span>{renderInline(kt)}</span>
                                 </li>
                               ))}
                             </ul>
@@ -2050,7 +1991,7 @@ function SmartCreatePageInner() {
 
                         {/* Sections */}
                         {sections.map((section, i) => (
-                          <PreviewSection key={i} section={section} />
+                          <PreviewSection key={i} section={section} familyGuide={slug === parentGuide.slug} />
                         ))}
                       </div>
                     )}

@@ -36,4 +36,30 @@ assert.match(render('[No destination]()'), /<strong>No destination<\/strong>/);
 assert.match(render('Plain text & punctuation.'), /Plain text &amp; punctuation\./);
 assert.match(render('First<br /><br>**Second**'), /First<br\/><br\/><strong>Second<\/strong>/);
 assert.match(render('<strong>First<br/>Second</strong>'), /<strong>First<br\/>Second<\/strong>/);
-console.log('Article inline rendering and unsafe-link regression checks passed.');
+// Exercise the component used in both the public blog and CMS preview.
+const tableModule = {};
+const tableSource = fs.readFileSync(path.join(__dirname, '../src/components/BlogTable.tsx'), 'utf8');
+vm.runInNewContext(ts.transpileModule(tableSource, {
+  compilerOptions: { module: ts.ModuleKind.CommonJS, jsx: ts.JsxEmit.ReactJSX },
+}).outputText, {
+  exports: tableModule,
+  require: name => name === './ArticleInline' ? exportsObject : require(name),
+});
+const renderTable = (section, familyGuide = false) => renderToStaticMarkup(
+  React.createElement(tableModule.default, { section, familyGuide })
+);
+for (const familyGuide of [true, false]) {
+  const table = renderTable({
+    headers: ['When', 'What to do'],
+    rows: [['March', 'Check [automatic enrollment](https://www.medicare.gov/).'],
+           ['April', '**Apply** through [Social Security](https://www.ssa.gov/medicare/sign-up).']],
+    footnote: 'See [the kit](/tools/decision-kit/).',
+  }, familyGuide);
+  assert.equal((table.match(/<a /g) || []).length, 3);
+  assert.match(table, /<strong>Apply<\/strong>/);
+  assert.doesNotMatch(table, /\]\(|\*\*/);
+}
+const worksheet = { title: 'Comparison card 1', rows: [['Providers', 'Doctor ______  Hospital ______']] };
+assert.doesNotMatch(renderTable(worksheet, true), /______/);
+assert.match(renderTable(worksheet), /Doctor ______/);
+console.log('Article inline, blog table and unsafe-link regression checks passed.');

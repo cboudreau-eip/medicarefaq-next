@@ -4,6 +4,7 @@ import { getContentImageDimensions } from "@/lib/content-image-dimensions";
 import ArticleGuideCta from "@/components/ArticleGuideCta";
 import GuideCta from "@/components/GuideCta";
 import { renderInline } from "@/components/ArticleInline";
+import BlogTable from "@/components/BlogTable";
 import { repairInternalHref } from "@/lib/broken-link-repairs";
 
 /**
@@ -75,7 +76,7 @@ function FAQItem({ question, answer }: { question: string; answer: string }) {
 }
 
 /* ─── Section Renderer ─── */
-function renderSection(section: BlogSectionContent, idx: number) {
+function renderSection(section: BlogSectionContent, idx: number, familyGuide = false) {
   switch (section.type) {
     case "heading": {
       const Tag = section.level === 3 ? "h3" : "h2";
@@ -114,42 +115,7 @@ function renderSection(section: BlogSectionContent, idx: number) {
         </ul>
       );
     case "table":
-      return (
-        <div key={idx} className="overflow-x-auto mb-6 rounded-lg border border-[#E5E7EB]">
-          <table className="w-full text-sm">
-            {section.headers && (
-              <thead className="bg-[#1B2A4A] text-white">
-                <tr>
-                  {section.headers.map((h, i) => (
-                    <th key={i} className="px-4 py-3 text-left font-semibold text-white">
-                      {h}
-                    </th>
-                  ))}
-                </tr>
-              </thead>
-            )}
-            <tbody>
-              {(section.rows || []).map((row, ri) => (
-                <tr
-                  key={ri}
-                  className={ri % 2 === 0 ? "bg-white" : "bg-[#F9FAFB]"}
-                >
-                  {row.map((cell, ci) => (
-                    <td key={ci} className="px-4 py-3 text-[#374151] border-t border-[#E5E7EB]">
-                      {renderInline(cell)}
-                    </td>
-                  ))}
-                </tr>
-              ))}
-            </tbody>
-          </table>
-          {section.footnote && (
-            <p className="text-xs text-[#6B7280] px-4 py-2 bg-[#F9FAFB] border-t border-[#E5E7EB]">
-              {renderInline(section.footnote)}
-            </p>
-          )}
-        </div>
-      );
+      return <BlogTable key={idx} section={section} familyGuide={familyGuide} />;
     case "warning":
     case "info":
     case "tip":
@@ -772,7 +738,7 @@ export default function BlogPostContent({ article }: { article: BlogArticleData 
                         continue;
                       }
                     }
-                    elements.push(renderSection(section, i));
+                    elements.push(renderSection(section, i, !!guide));
                     renderedSectionCount++;
                     // Auto-inject mid-article zip-cta after the 4th rendered section
                     if (

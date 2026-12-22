@@ -13,7 +13,11 @@ function inlineToHtml(text: string): string {
   return text
     .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
     .replace(/\*(.+?)\*/g, "<em>$1</em>")
-    .replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2">$1</a>');
+    .replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_, label, destination) => {
+      const href = destination.trim();
+      if (!/^(https?:\/\/|mailto:|tel:|\/(?!\/)|#)/i.test(href) || /["<>]/.test(href)) return label;
+      return '<a href="' + href + '">' + label + '</a>';
+    });
 }
 
 /**
@@ -51,15 +55,15 @@ export function sectionsToHtml(sections: any[]): string {
         const rows = (section.rows || [])
           .map(
             (row: string[]) =>
-              `  <tr>\n${row.map((c) => `    <td>${c}</td>`).join("\n")}\n  </tr>`
+              `  <tr>\n${row.map((c) => `    <td>${inlineToHtml(c)}</td>`).join("\n")}\n  </tr>`
           )
           .join("\n");
         const titleAttr = section.title ? ` data-title="${section.title}"` : "";
-        const footnoteAttr = section.footnote
-          ? ` data-footnote="${section.footnote}"`
+        const footer = section.footnote
+          ? `\n  <tfoot><tr><td colspan="${section.headers?.length || 1}">${inlineToHtml(section.footnote)}</td></tr></tfoot>`
           : "";
         lines.push(
-          `<table${titleAttr}${footnoteAttr}>\n  <thead>\n  <tr>\n${headers}\n  </tr>\n  </thead>\n  <tbody>\n${rows}\n  </tbody>\n</table>`
+          `<table${titleAttr}>\n  <thead>\n  <tr>\n${headers}\n  </tr>\n  </thead>\n  <tbody>\n${rows}\n  </tbody>${footer}\n</table>`
         );
         break;
       }
@@ -73,7 +77,7 @@ export function sectionsToHtml(sections: any[]): string {
         const calloutType = section.calloutType || section.type || "info";
         const title = section.calloutTitle || "";
         lines.push(
-          `<blockquote data-type="${calloutType}"${title ? ` data-title="${title}"` : ""}>\n  ${section.calloutText || ""}\n</blockquote>`
+          `<blockquote data-type="${calloutType}"${title ? ` data-title="${title}"` : ""}>\n  ${inlineToHtml(section.calloutText || "")}\n</blockquote>`
         );
         break;
       }
@@ -90,7 +94,7 @@ export function sectionsToHtml(sections: any[]): string {
       }
       case "eddie-pro-tip": {
         lines.push(
-          `<blockquote data-type="eddie-pro-tip">\n  ${section.content || ""}\n</blockquote>`
+          `<blockquote data-type="eddie-pro-tip">\n  ${inlineToHtml(section.content || "")}\n</blockquote>`
         );
         break;
       }
@@ -163,10 +167,11 @@ function parseTable(element: string): {
   const titleMatch = element.match(/data-title="([^"]*)"/);
   const footnoteMatch = element.match(/data-footnote="([^"]*)"/);
   const title = titleMatch ? titleMatch[1] : "";
-  const footnote = footnoteMatch ? footnoteMatch[1] : "";
+  const footer = element.match(/<tfoot\b[^>]*>([\s\S]*?)<\/tfoot>/i);
+  const footnote = footer ? htmlToInline(footer[1]) : footnoteMatch?.[1] ?? "";
 
   // Parse headers from th elements
-  const thRegex = /<th[^>]*>([\s\S]*?)<\/th>/gi;
+  const thRegex = /<th\b[^>]*>([\s\S]*?)<\/th>/gi;
   let thMatch;
   while ((thMatch = thRegex.exec(element)) !== null) {
     headers.push(stripTags(thMatch[1]));
@@ -174,7 +179,7 @@ function parseTable(element: string): {
 
   // Parse rows from tbody tr elements
   const tbodyMatch = element.match(/<tbody[^>]*>([\s\S]*?)<\/tbody>/i);
-  const rowsHtml = tbodyMatch ? tbodyMatch[1] : element;
+  const rowsHtml = tbodyMatch ? tbodyMatch[1] : element.replace(footer?.[0] ?? "", "");
   const trRegex = /<tr[^>]*>([\s\S]*?)<\/tr>/gi;
   let trMatch;
   let isFirst = true;
@@ -189,7 +194,7 @@ function parseTable(element: string): {
     const tdRegex = /<td[^>]*>([\s\S]*?)<\/td>/gi;
     let tdMatch;
     while ((tdMatch = tdRegex.exec(trMatch[1])) !== null) {
-      cells.push(stripTags(tdMatch[1]));
+      cells.push(htmlToInline(tdMatch[1]));
     }
     if (cells.length > 0) rows.push(cells);
   }
@@ -233,14 +238,23 @@ export function htmlToSections(html: string): any[] {
 
   const normalized = html.replace(/\r\n/g, "\n").replace(/\r/g, "\n").trim();
 
-  // Match block-level elements
+  // Keep the editor's serialized ZIP buttons in place when formatting a table.
   const blockRegex =
-    /<(h[1-6]|p|ul|ol|table|blockquote|figure|img|dl|div)(\s[^>]*)?>[\s\S]*?<\/\1>|<img[^>]*\/?>|<hr[^>]*\/?>/gi;
+    /<(h[1-6]|p|ul|ol|table|blockquote|figure|img|dl|div)(\s[^>]*)?>[\s\S]*?<\/\1>|<img[^>]*\/?>|<hr[^>]*\/?>|<!-- unknown section: (.*?) -->/gi;
   let match;
 
   while ((match = blockRegex.exec(normalized)) !== null) {
     const element = match[0];
     const tagName = match[1]?.toLowerCase() || "";
+    if (match[3]) {
+      try {
+        const saved = JSON.parse(match[3]);
+        if (saved?.type === "zip-cta") sections.push(saved);
+      } catch {
+        // Other HTML comments are not article content.
+      }
+      continue;
+    }
 
     // Headings
     if (/^h[2-4]$/i.test(tagName)) {
@@ -282,7 +296,7 @@ export function htmlToSections(html: string): any[] {
       const typeMatch = element.match(/data-type="([^"]*)"/);
       const titleMatch = element.match(/data-title="([^"]*)"/);
       const inner = getInnerHTML(element, "blockquote");
-      const text = stripTags(inner).trim();
+      const text = htmlToInline(inner);
 
       if (typeMatch && typeMatch[1] === "eddie-pro-tip") {
         sections.push({ type: "eddie-pro-tip", content: text });
