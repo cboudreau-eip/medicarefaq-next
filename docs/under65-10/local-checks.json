@@ -1,0 +1,194 @@
+{
+  "checked": "2026-12-22T14:31:48.761Z",
+  "base": "http://localhost:3042",
+  "ok": true,
+  "results": [
+    {
+      "key": "arkansas-under-65",
+      "url": "http://localhost:3042/medicare-by-state/arkansas/medicare-under-65/",
+      "words": 1081,
+      "ctaFraction": 0.204,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "alaska-under-65",
+      "url": "http://localhost:3042/medicare-by-state/alaska/medicare-under-65/",
+      "words": 1115,
+      "ctaFraction": 0.225,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "virginia-under-65",
+      "url": "http://localhost:3042/medicare-by-state/virginia/medicare-under-65/",
+      "words": 1114,
+      "ctaFraction": 0.218,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    },
+    {
+      "key": "new-mexico-under-65",
+      "url": "http://localhost:3042/medicare-by-state/new-mexico/medicare-under-65/",
+      "words": 1184,
+      "ctaFraction": 0.198,
+      "checks": {
+        "http": true,
+        "h1": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "schema": true,
+        "faqParity": true,
+        "cta": true,
+        "ctaAfterIntro": true,
+        "ctaFirst30Percent": true,
+        "ids": true,
+        "anchors": true,
+        "noPlaceholders": true,
+        "indexable": true,
+        "modified": true,
+        "body": true,
+        "hubBacklink": true
+      }
+    }
+  ],
+  "internal": [
+    {
+      "path": "/medicare-supplement-plans/arkansas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/arkansas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/arkansas/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/faqs/medicare-savings-programs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/arkansas/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/arkansas/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/alaska/",
+      "status": 200
+    },
+    {
+      "path": "/original-medicare/medicare-parts/medicare-part-d/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/alaska/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/alaska/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/alaska/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/virginia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/virginia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/virginia/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/virginia/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/virginia/changing-medicare-coverage/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-supplement-plans/new-mexico/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-part-d/new-mexico/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-mexico/help-paying-medicare-costs/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-mexico/",
+      "status": 200
+    },
+    {
+      "path": "/medicare-by-state/new-mexico/changing-medicare-coverage/",
+      "status": 200
+    }
+  ],
+  "sitemap": true
+}

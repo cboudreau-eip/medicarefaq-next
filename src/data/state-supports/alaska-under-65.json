@@ -4,28 +4,32 @@
   "name": "Alaska",
   "title": "Medicare Under 65 in Alaska: Eligibility and Coverage",
   "seoTitle": "Medicare Under 65 in Alaska: Eligibility and Coverage",
-  "description": "Compare Medicare before 65 in Alaska, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
-  "checked": "December 7, 2026",
+  "description": "Explore Alaska’s ACHIA carveout before age 65, plan for care away from home and compare premiums and deductibles from the 2027 Medicare drug plan file.",
+  "checked": "December 22, 2026",
   "date": "2026-12-07",
   "ship": "Alaska Medicare Information Office",
   "phone": "1-800-478-6065",
   "shipUrl": "https://health.alaska.gov/en/education/medicare/",
   "path": "/medicare-by-state/alaska/medicare-under-65/",
   "keyTakeaways": [
-    "Federal eligibility rules determine when Medicare starts; state supplement rights are a separate question.",
-    "Alaska’s 2026 guide says most Medigap companies do not sell to people under 65; ask about ACHIA and current offers.",
-    "Compare doctors, prescriptions and total costs, then review your options again at 65."
+    "Alaska’s usual Medigap open enrollment begins at 65 for people already on Part B.",
+    "The Alaska Comprehensive Health Insurance Association offers a separate Medicare carveout for eligible residents under 65.",
+    "CMS lists nine individual Alaska drug plans and no individual Medicare Advantage plans in its December file for 2027."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Medicare before 65 works in Alaska",
+      "text": "What coverage can you add to Medicare in Alaska?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Starting Medicare before 65 in Alaska requires a separate search for help with Original Medicare cost sharing. Do not assume the supplement policies advertised to people turning 65 are available to you now. Compare your current coverage, any available private supplement and the state’s high-risk-pool pathway before making a change."
+      "content": "An Alaska resident starting Medicare at 57 has two separate bills to plan for. One is the share of medical care that Original Medicare leaves unpaid. The other is the cost of prescriptions picked up locally or shipped to your community. A stand-alone drug plan addresses only the second."
+    },
+    {
+      "type": "paragraph",
+      "content": "The December 2026 federal plan file for 2027 lists nine stand-alone prescription plans in Alaska and no individual Medicare Advantage options. The file excludes employer-sponsored plans. Ask your benefits office about retiree coverage before you make changes."
     },
     {
       "type": "table",
@@ -50,140 +54,141 @@
     },
     {
       "type": "paragraph",
-      "content": "Review [Medicare’s eligibility pathways](https://www.medicare.gov/basics/get-started-with-medicare/other-paths). For free local counseling, contact [Alaska Medicare Information Office](https://health.alaska.gov/en/education/medicare/) at **1-800-478-6065**. The optional coverage-comparison form below does not apply for Social Security benefits or determine Medicare eligibility."
+      "content": "For free counseling, call [Alaska Medicare Information Office](https://health.alaska.gov/en/education/medicare/) at **1-800-478-6065**. The comparison form below cannot enroll you in Medicare or establish eligibility."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Alaska under-65 supplement access is limited",
+      "text": "How the Alaska Medicare carveout works",
       "id": "alaska-medigap-rights"
     },
     {
       "type": "paragraph",
-      "content": "Alaska’s 2026 Medicare Supplement guide says disability or ESRD eligibility before 65 does not create the usual Medigap open enrollment period; that opportunity begins at 65. Most companies do not sell supplements to younger Medicare beneficiaries. Ask the Medicare Information Office to check current offers and any separate guaranteed-issue event that might apply."
+      "content": "Alaska’s Division of Insurance explains that receiving Part B early through disability or end-stage renal disease (ESRD) does not start the usual Medigap open enrollment period. Ask the Medicare Information Office to check for a private offer or another guaranteed issue right. Use the [Alaska supplement guide](/medicare-supplement-plans/alaska/) to identify questions for insurers."
     },
     {
       "type": "paragraph",
-      "content": "The state guide identifies the Alaska Comprehensive Health Insurance Association (ACHIA) as a possible alternative for eligible people under 65 with Medicare. Ask for current eligibility, benefits, premiums and waiting-period terms; an ACHIA option should not be treated as automatically identical to a private Medigap offer."
+      "content": "The Alaska Comprehensive Health Insurance Association (ACHIA) offers another possibility. Its under-65 carveout coordinates a traditional non-PPO benefit with Medicare. The published summary lists a $1,000 deductible and a $2,500 out-of-pocket maximum. Ask for the benefit booklet covering your intended start date, including which charges count toward that maximum."
     },
     {
       "type": "paragraph",
-      "content": "The November 2026 CMS landscape for 2027 lists nine stand-alone drug plans for Alaska and no individual Medicare Advantage entries. It excludes employer-only coverage. Do not build a budget around an Advantage advertisement from another state; verify your actual address in Medicare Plan Finder and ask your employer about any separate group arrangement."
-    },
-    {
-      "type": "paragraph",
-      "content": "State and issuer sources: [Alaska 2026 Medicare Supplement guide, pages 9, 16 and 19](https://www.commerce.alaska.gov/web/Portals/11/pub/Consumers/medicare-rate-guide.pdf); [CMS current plan landscape](https://www.cms.gov/medicare/coverage/prescription-drug-coverage); [November 2026 CMS landscape ZIP](https://www.cms.gov/files/zip/cy2027-landscape-202611.zip)."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: a 58-year-old receives a Medicare award and a supplement advertisement quoting age-65 prices. Before using that price in a budget, ask whether the issuer accepts this age and eligibility category. If no suitable offer is available, ask the Medicare Information Office to review ACHIA and other coverage pathways before dropping existing benefits."
+      "content": "Before counting on a payment, ask ACHIA to walk through a recent claim. Give it the Medicare-approved amount, the amount Medicare paid and the balance. Request a written eligibility decision and premium before ending existing coverage."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare coverage and carriers using the same facts",
+      "text": "Compare Alaska drug plans using a year of refills",
       "id": "plan-comparisons"
+    },
+    {
+      "type": "paragraph",
+      "content": "Here are five of the nine Alaska entries from the CMS December 2026 landscape for 2027. Figures show the listed premiums before personal assistance or adjustments. A deductible may apply differently by drug tier."
+    },
+    {
+      "type": "paragraph",
+      "content": "For example, Humana Premier Rx costs $94.90 more each month than Humana Basic Rx. That is $1,138.80 more in annual premiums for a $350 lower deductible. To see whether Premier would save you money, price your medicines under both formularies and check preferred pharmacy access."
     },
     {
       "type": "table",
       "headers": [
-        "Coverage route",
-        "What to compare",
-        "Question for the carrier"
+        "2027 Alaska prescription plan",
+        "Monthly premium",
+        "Annual drug deductible"
       ],
       "rows": [
         [
-          "Original Medicare + Medigap + Part D",
-          "Medigap access, premium and uncovered cost sharing; separate prescription coverage",
-          "Will you issue this exact letter under my eligibility category and start date?"
+          "Wellcare Value Script",
+          "$5.30",
+          "$700"
         ],
         [
-          "Medicare Advantage",
-          "No individual Alaska entries in the reviewed 2027 CMS landscape; employer-only plans are excluded",
-          "Verify current address-based availability rather than assuming an out-of-state advertisement applies"
+          "Humana Basic Rx Plan",
+          "$6.30",
+          "$700"
         ],
         [
-          "Original Medicare with other coverage",
-          "Employer, retiree, Medicaid or other benefits and coordination",
-          "Which payer is primary, and what changes if I enroll or leave?"
+          "HealthSpring Assurance Rx",
+          "$9.30",
+          "$700"
+        ],
+        [
+          "Humana Premier Rx Plan",
+          "$101.20",
+          "$350"
+        ],
+        [
+          "AARP Medicare Rx Preferred from UHC",
+          "$191.50",
+          "$300"
         ]
       ]
     },
     {
-      "type": "paragraph",
-      "content": "For a fair Medigap carrier comparison, request written quotes using the same plan letter, age, ZIP code, eligibility reason, tobacco status and effective date. Ask about discounts, rate changes and whether a pre-existing-condition waiting period applies to your circumstances. Compare the actual insurer and policy, not just a familiar brand."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use our [Alaska Medigap guide](/medicare-supplement-plans/alaska/) and [Alaska Medicare hub](/medicare-by-state/alaska/) for the broader choice. A carrier’s presence in Alaska does not prove it offers your desired policy under your enrollment circumstances. This guide does not rank insurers or supply personalized quotes."
-    },
-    {
-      "type": "paragraph",
-      "content": "Compare Part D plans with the same prescriptions, doses, quantities and pharmacies. Check restrictions and annual costs after any assistance. For Advantage, include expected medical copays and the medical out-of-pocket limit. Record the coverage year and quote date. Medigap cannot pay an Advantage plan’s cost sharing."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use a written side-by-side comparison of any private supplement actually offered, an ACHIA option if eligible, and current employer or other coverage. Record eligibility conditions, premium, deductible, exclusions, waiting periods and renewal terms. Obtain current written terms rather than presenting the state guide’s 2026 rate examples as 2027 quotes."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Local treatment and referral checks",
+      "text": "A flight to Anchorage for a specialist visit",
       "id": "local-care"
     },
     {
       "type": "paragraph",
-      "content": "For a resident who travels from a rural community to Anchorage or to a Seattle specialist, list every treating facility and supplier. Check Medicare participation and how any additional coverage pays at each location. Airfare, lodging and medical transportation are separate benefit questions; a policy that pays Medicare cost sharing should not be assumed to pay ordinary travel expenses."
+      "content": "If you live in Bethel and travel to Anchorage for follow-up care, ask whether the office can schedule imaging and lab work on the same day. Confirm that the facility and the interpreting clinician accept Medicare. Find out where the secondary claim goes if you have ACHIA or retiree insurance."
+    },
+    {
+      "type": "paragraph",
+      "content": "Budget for airfare, lodging and changes to the return flight separately. Ask any travel assistance program to approve arrangements before purchasing a ticket. A medical out-of-pocket limit alone tells you little about those expenses."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "ESRD, treatment access and existing insurance",
+      "text": "Starting dialysis far from home",
       "id": "esrd"
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s [ESRD guide](https://www.medicare.gov/basics/end-stage-renal-disease) explains that dialysis coverage commonly starts in the fourth month, with exceptions such as qualifying home-dialysis training. Transplant timing follows different rules. Ask Social Security to confirm your exact entitlement date."
+      "content": "If you need regular dialysis before a home setup is ready, ask the social worker where you can receive treatment and who pays during training. Medicare for ESRD usually begins with month four of regular dialysis. Meeting federal home training requirements can move coverage to the first month."
     },
     {
       "type": "paragraph",
-      "content": "An employer plan may remain primary during an ESRD coordination period. For disability-based Medicare, employer size and the type of coverage can also affect payment order. Use [Medicare’s who-pays-first guidance](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first) and your benefits administrator before dropping coverage. Review dialysis facilities, transplant centers, specialists and medication administration separately from the monthly premium."
+      "content": "For treatment in Seattle or another out-of-state center, ask the provider to confirm the appointment and billing arrangements with each payer. Give your secondary insurer the facility’s name and address."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prepare before your enrollment window closes",
+      "text": "Before accepting an employer plan change",
       "id": "apply"
     },
     {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Confirm your Medicare eligibility reason and Part A/B effective dates. Save Social Security notices.",
-        "Ask Alaska Medicare Information Office and the insurer which Alaska Medigap protection applies, which letter is offered and the application deadline. Keep retroactive award notices and proof of prior coverage.",
-        "Compare your doctors, treatment facilities and prescriptions under each coverage route. Get written plan documents and an effective date.",
-        "Keep current coverage until replacement approval and coordination are confirmed. Review again when you reach 65."
-      ],
-      "ordered": true
+        "Ask whether joining an individual drug plan could end medical or prescription benefits for you or a dependent.",
+        "Get the employer’s written decision on who pays first and whether you can rejoin later.",
+        "Check your ZIP code in Medicare Plan Finder. A national carrier advertisement may describe an option unavailable where you live."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prescription costs and financial help",
+      "text": "Making sure prescriptions reach your community",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "Medigap does not provide modern Part D prescription coverage. With Original Medicare, compare a separate drug plan; most Medicare Advantage plans include drug coverage. Ask Alaska Medicare Information Office about Medicaid, [MSPs](/faqs/medicare-savings-programs/) and [Extra Help applications](https://www.ssa.gov/medicare/part-d-extra-help) if premiums or prescriptions are difficult to afford."
+      "content": "Use the [Part D guide](/original-medicare/medicare-parts/medicare-part-d/) to check supply limits, mail delivery and pharmacy networks. Ask how the plan handles a delayed shipment or a refill that comes due during a long stay away from home."
+    },
+    {
+      "type": "paragraph",
+      "content": "For assistance, review [Alaska help paying Medicare costs](/medicare-by-state/alaska/help-paying-medicare-costs/). Ask whether you qualify for Extra Help with prescriptions or one of the [Medicare Savings Programs](/faqs/medicare-savings-programs/) that can reduce Part B expenses."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What changes at age 65?",
+      "text": "Coordinate the change at 65",
       "id": "turning-65"
     },
     {
       "type": "paragraph",
-      "content": "If you have Part B, reaching 65 starts a new federal Medigap open enrollment opportunity. [Medicare’s Medigap buying guidance](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy) describes this six-month period. Recheck available letters and prices rather than assuming an under-65 policy remains your best fit. Changing Medigap and changing Medicare Advantage or Part D involve separate rules."
+      "content": "If Part B is active, the month you turn 65 starts six months of protected Medigap access. Ask ACHIA or your current insurer for its last coverage date. Match that date to the start of any new supplement and keep the pharmacy plan under separate review."
     },
     {
       "type": "heading",
@@ -214,11 +219,7 @@
     },
     {
       "type": "paragraph",
-      "content": "For a related coverage decision, read [Help Paying Medicare Costs in Alaska](/medicare-by-state/alaska/help-paying-medicare-costs/)."
-    },
-    {
-      "type": "paragraph",
-      "content": "For a related coverage decision, read [Changing Medicare Coverage in Alaska](/medicare-by-state/alaska/changing-medicare-coverage/)."
+      "content": "Explore the [Alaska Medicare hub](/medicare-by-state/alaska/) or review [how to change coverage](/medicare-by-state/alaska/changing-medicare-coverage/) before ending a policy."
     },
     {
       "type": "heading",
@@ -227,38 +228,36 @@
       "id": "sources"
     },
     {
-      "type": "paragraph",
-      "content": "Sources checked December 7, 2026. Older agency guides are identified by edition; their historical premiums are not presented as current quotes. Verify the coverage year, current premium, application protection and personal eligibility before enrolling."
-    },
-    {
       "type": "list",
       "items": [
         "[Medicare disability and ALS timing](https://www.medicare.gov/basics/get-started-with-medicare/before-65)",
         "[Alaska 2026 Medicare Supplement guide, pages 9, 16 and 19](https://www.commerce.alaska.gov/web/Portals/11/pub/Consumers/medicare-rate-guide.pdf)",
         "[CMS current plan landscape](https://www.cms.gov/medicare/coverage/prescription-drug-coverage)",
-        "[November 2026 CMS landscape ZIP](https://www.cms.gov/files/zip/cy2027-landscape-202611.zip)",
+        "[December 2026 CMS landscape for 2027, ZIP file](https://www.cms.gov/files/zip/cy2027-landscape-202612.zip)",
         "[Federal eligibility](https://www.medicare.gov/basics/get-started-with-medicare/other-paths)",
         "[ESRD timing](https://www.medicare.gov/basics/end-stage-renal-disease)",
         "[Coordination of benefits](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first)",
         "[Medigap at 65](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)",
         "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
-        "[Alaska Medicare Information Office](https://health.alaska.gov/en/education/medicare/)"
-      ],
-      "ordered": false
+        "[Alaska Medicare Information Office](https://health.alaska.gov/en/education/medicare/)",
+        "[ACHIA Medicare carveout benefit summary](https://achia.com/benefits/summary-of-coverage/)",
+        "[Medicare Plan Finder](https://www.medicare.gov/plan-compare/)",
+        "[Original Medicare and Medicare Advantage compared](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Does starting Part B before 65 guarantee a Medigap policy in Alaska?",
-      "a": "No. Alaska’s guide says the usual open enrollment opportunity begins at 65 and most companies do not sell to younger Medicare beneficiaries. Ask the Medicare Information Office about current offers, any separate protection and ACHIA eligibility."
+      "q": "Why did I receive an Advantage offer from my former employer?",
+      "a": "Group retiree plans are outside the individual CMS listing used here. Ask the employer which providers participate in Alaska and how care outside the state works."
     },
     {
-      "q": "Is Medigap Plan A the same as Medicare Part A?",
-      "a": "No. Part A is Medicare hospital insurance. Medigap Plan A is a private supplemental policy with standardized benefits."
+      "q": "Is the ACHIA maximum a cap on all Original Medicare bills?",
+      "a": "It applies under ACHIA’s own terms. Ask which services and provider charges are excluded before treating it as your household spending limit."
     },
     {
-      "q": "Will I have another Medigap opportunity at 65?",
-      "a": "Yes. Having Part B when you turn 65 gives you a new age-65 Medigap open enrollment opportunity. Review your policy options and prices during that window."
+      "q": "Do all nine drug plans deliver to my address?",
+      "a": "A statewide listing cannot establish delivery service. Confirm the exact mailing address and prescription with the dispensing pharmacy."
     }
   ],
   "sources": [
@@ -275,8 +274,8 @@
       "https://www.cms.gov/medicare/coverage/prescription-drug-coverage"
     ],
     [
-      "November 2026 CMS landscape ZIP",
-      "https://www.cms.gov/files/zip/cy2027-landscape-202611.zip"
+      "December 2026 CMS landscape for 2027, ZIP file",
+      "https://www.cms.gov/files/zip/cy2027-landscape-202612.zip"
     ],
     [
       "Federal eligibility",
@@ -301,6 +300,19 @@
     [
       "Alaska Medicare Information Office",
       "https://health.alaska.gov/en/education/medicare/"
+    ],
+    [
+      "ACHIA Medicare carveout benefit summary",
+      "https://achia.com/benefits/summary-of-coverage/"
+    ],
+    [
+      "Medicare Plan Finder",
+      "https://www.medicare.gov/plan-compare/"
+    ],
+    [
+      "Original Medicare and Medicare Advantage compared",
+      "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
     ]
-  ]
+  ],
+  "modified": "2026-12-22"
 }

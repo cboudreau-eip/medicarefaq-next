@@ -4,28 +4,32 @@
   "name": "Virginia",
   "title": "Medicare Under 65 in Virginia: Eligibility and Coverage",
   "seoTitle": "Medicare Under 65 in Virginia: Eligibility and Coverage",
-  "description": "Compare Medicare before 65 in Virginia, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
-  "checked": "December 7, 2026",
+  "description": "Find the Virginia Medigap deadline after group coverage ends or a retroactive award arrives. Check the age-65 price ceiling for disability and ESRD.",
+  "checked": "December 22, 2026",
   "date": "2026-12-07",
   "ship": "Virginia VICAP",
   "phone": "1-800-552-3402",
   "shipUrl": "https://dars.virginia.gov/aging/home-community/medicare-counseling/",
   "path": "/medicare-by-state/virginia/medicare-under-65/",
   "keyTakeaways": [
-    "Federal eligibility rules determine when Medicare starts; state supplement rights are a separate question.",
-    "Virginia requires at least one Medigap option for qualifying under-65 applicants; it does not guarantee every plan letter.",
-    "Compare doctors, prescriptions and total costs, then review your options again at 65."
+    "Virginia includes both qualifying disability and ESRD in its under-65 supplement law.",
+    "The end of group coverage can give you 63 days to request a policy, even if you left voluntarily.",
+    "Compare the quoted premium with the same insurer’s price for the same plan at 65."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Medicare before 65 works in Virginia",
+      "text": "Leaving a group health plan in Virginia before 65",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "Virginia residents starting Medicare through disability should check two protections together: a time-limited opportunity to buy a supplement and a ceiling tied to the same plan’s age-65 premium. Keep the Medicare award letter, enrollment dates and any group-plan termination notice; these documents can identify which application window applies."
+      "content": "Suppose you are 61, live in Chesapeake and have been on Medicare for three years. Your spouse plans to retire, ending your group insurance. Even if you used up your first opportunity to buy Medigap years ago, the end of the group plan can give you another chance."
+    },
+    {
+      "type": "paragraph",
+      "content": "Ask the benefits office for the last day you will actually be covered. It can differ from the retirement date. Then check that Parts A and B will both be active when your supplement starts."
     },
     {
       "type": "table",
@@ -50,140 +54,131 @@
     },
     {
       "type": "paragraph",
-      "content": "Review [Medicare’s eligibility pathways](https://www.medicare.gov/basics/get-started-with-medicare/other-paths). For free local counseling, contact [Virginia VICAP](https://dars.virginia.gov/aging/home-community/medicare-counseling/) at **1-800-552-3402**. The optional coverage-comparison form below does not apply for Social Security benefits or determine Medicare eligibility."
+      "content": "For free counseling, call [Virginia VICAP](https://dars.virginia.gov/aging/home-community/medicare-counseling/) at **1-800-552-3402**. The comparison form below cannot enroll you in Medicare or establish eligibility."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Virginia protects access and caps qualifying under-65 premiums",
+      "text": "Which Virginia deadline applies?",
       "id": "virginia-medigap-rights"
     },
     {
       "type": "paragraph",
-      "content": "Virginia Code §38.2-3610 requires supplement issuers to offer at least one of their policies to qualifying Virginia residents under 65 who have, or will have by the policy start, Parts A and B. The definition includes disability and ESRD. The protected request period is six months from the first month of Medicare disability eligibility; a retroactive Part B decision instead uses the month the notice is received."
+      "content": "Virginia Code § 38.2-3610 gives qualifying residents under 65 a 63-day period to request a supplement following voluntary or involuntary termination of group health coverage. This is a state insurance deadline. If you delayed Part B while covered at work, handle federal enrollment with Social Security separately."
     },
     {
       "type": "paragraph",
-      "content": "The statute also provides a 63-day request period after voluntary or involuntary termination of group health coverage. Since January 1, 2024, qualifying under-65 premiums cannot exceed the issuer’s age-65 premium for the same plan. Six continuous months of creditable coverage prevent a pre-existing-condition benefit exclusion for a policy issued under this section."
-    },
-    {
-      "type": "paragraph",
-      "content": "The Bureau of Insurance FAQ confirms that the required offer may be a letter other than Plan A and need not include every policy the company sells. It also explains that the premium limit applies to qualifying policies issued or renewed from January 1, 2024. The special six-month ESRD transition period that began in January 2024 has ended; a current applicant needs an applicable ongoing right."
-    },
-    {
-      "type": "paragraph",
-      "content": "State and issuer sources: [Virginia Code §38.2-3610](https://law.lis.virginia.gov/vacode/title38.2/chapter36/section38.2-3610/); [Virginia Bureau of Insurance under-65 FAQ](https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/life-health-companies/naic-product-checklists/medsupprevclean.pdf); [Virginia Medigap Premium Finder](https://www.scc.virginia.gov/consumers/insurance/health-insurance-consumer/senior-resources/med-premium-finder/)."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative timeline: a person receives a retroactive Part B eligibility notice in April after an earlier effective date. Save the notice and envelope, and ask VICAP and the issuer to calculate the protected request period from the notice month. Do not reject a potentially protected application solely because the card shows an older Part B date."
+      "content": "For someone new to Medicare through disability, the ordinary six months begin with the first month of eligibility. If Social Security retroactively enrolls you in Part B after a retroactive eligibility decision, start counting in the month the notice arrives. A July notice means July through December, even if the decision reaches back to February."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare coverage and carriers using the same facts",
+      "text": "How to compare a Virginia quote with the legal ceiling",
       "id": "plan-comparisons"
+    },
+    {
+      "type": "paragraph",
+      "content": "Each supplement issuer must offer at least one of its policies to qualifying buyers. The Bureau of Insurance confirms the required offer can be a letter other than A. Use the state premium finder alongside the [Virginia Medigap guide](/medicare-supplement-plans/virginia/) to identify carriers. Contact each to learn which letters it will issue in your situation."
+    },
+    {
+      "type": "paragraph",
+      "content": "Since January 1, 2024, the under-65 disability rate cannot exceed the insurer’s rate for that same plan at age 65. If the comparable age-65 rate is $165 and your quote is $215, ask the insurer to reconcile the $50 difference. Verify that you compared the same company, letter and policy terms. These are sample prices."
     },
     {
       "type": "table",
       "headers": [
-        "Coverage route",
-        "What to compare",
-        "Question for the carrier"
+        "Reason for requesting coverage",
+        "When to count from",
+        "Document to provide"
       ],
       "rows": [
         [
-          "Original Medicare + Medigap + Part D",
-          "Medigap access, premium and uncovered cost sharing; separate prescription coverage",
-          "Will you issue this exact letter under my eligibility category and start date?"
+          "First Medicare eligibility through disability",
+          "First eligible month, six months total",
+          "Medicare entitlement record"
         ],
         [
-          "Medicare Advantage, often with Part D",
-          "County service area, specialist/hospital network, prior authorization, medical annual limit and drug coverage",
-          "Are my treating clinicians and facilities in this specific plan’s network?"
+          "Retroactive Part B decision by Social Security",
+          "Month you receive notice, six months total",
+          "Decision and evidence of receipt"
         ],
         [
-          "Original Medicare with other coverage",
-          "Employer, retiree, Medicaid or other benefits and coordination",
-          "Which payer is primary, and what changes if I enroll or leave?"
+          "Group health coverage ends",
+          "63 days following termination",
+          "Benefits office statement showing the last day"
         ]
       ]
     },
     {
-      "type": "paragraph",
-      "content": "For a fair Medigap carrier comparison, request written quotes using the same plan letter, age, ZIP code, eligibility reason, tobacco status and effective date. Ask about discounts, rate changes and whether a pre-existing-condition waiting period applies to your circumstances. Compare the actual insurer and policy, not just a familiar brand."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use our [Virginia Medigap guide](/medicare-supplement-plans/virginia/) and [Virginia Medicare hub](/medicare-by-state/virginia/) for the broader choice. A carrier’s presence in Virginia does not prove it offers your desired policy under your enrollment circumstances. This guide does not rank insurers or supply personalized quotes."
-    },
-    {
-      "type": "paragraph",
-      "content": "Compare Part D plans with the same prescriptions, doses, quantities and pharmacies. Check restrictions and annual costs after any assistance. For Advantage, include expected medical copays and the medical out-of-pocket limit. Record the coverage year and quote date. Medigap cannot pay an Advantage plan’s cost sharing."
-    },
-    {
-      "type": "paragraph",
-      "content": "Compare the exact under-65 policy each issuer makes available, using the same letter where possible. Request the corresponding age-65 premium, discounts and renewal basis in writing. The state’s Premium Finder is a starting point, not confirmation of acceptance or your final quote. If two companies offer different letters, compare the benefit gaps before comparing price."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Local treatment and referral checks",
+      "text": "Comparing follow-up care in Hampton Roads",
       "id": "local-care"
     },
     {
       "type": "paragraph",
-      "content": "For Northern Virginia care in Washington, D.C. or Maryland, confirm each specialist office and hospital under the exact coverage route. In southwest Virginia, include regional treatment across the Tennessee or North Carolina border. Dialysis, rehabilitation, equipment suppliers and prescription arrangements require separate checks; one in-network hospital does not establish access to every associated clinician."
+      "content": "A patient in Chesapeake might see a cardiologist in Norfolk and have a test in Virginia Beach. With Original Medicare, check whether the office and testing center take Medicare. If one carrier offers Medigap A and another G, include the inpatient deductible in your comparison. Standard G covers it while A leaves it to you."
+    },
+    {
+      "type": "paragraph",
+      "content": "For Medicare Advantage, use your home city to find participating plans. Verify each office location and ask who arranges approval for the test. Price an admission under the plan’s copay schedule and check the annual maximum for medical services."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "ESRD, treatment access and existing insurance",
+      "text": "Why Virginia includes kidney failure",
       "id": "esrd"
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s [ESRD guide](https://www.medicare.gov/basics/end-stage-renal-disease) explains that dialysis coverage commonly starts in the fourth month, with exceptions such as qualifying home-dialysis training. Transplant timing follows different rules. Ask Social Security to confirm your exact entitlement date."
+      "content": "Virginia’s statute expressly includes Medicare eligibility through end-stage renal disease. Someone starting Medicare for ESRD today can check the ongoing protections above. The state’s one-time transition for earlier ESRD enrollees began in January 2024 and has expired."
     },
     {
       "type": "paragraph",
-      "content": "An employer plan may remain primary during an ESRD coordination period. For disability-based Medicare, employer size and the type of coverage can also affect payment order. Use [Medicare’s who-pays-first guidance](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first) and your benefits administrator before dropping coverage. Review dialysis facilities, transplant centers, specialists and medication administration separately from the monthly premium."
+      "content": "Ask the dialysis center to record both insurers if a group plan is still active. Who pays first during an ESRD coordination period is a separate question from when your supplement application is due."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prepare before your enrollment window closes",
+      "text": "Show the insurer your prior coverage",
       "id": "apply"
     },
     {
+      "type": "paragraph",
+      "content": "Under this Virginia provision, six or more continuous months of creditable coverage as of the new policy’s effective date protect you from a pre-existing condition exclusion."
+    },
+    {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Confirm your Medicare eligibility reason and Part A/B effective dates. Save Social Security notices.",
-        "Ask Virginia VICAP and the insurer which Virginia Medigap protection applies, which letter is offered and the application deadline. Keep retroactive award notices and proof of prior coverage.",
-        "Compare your doctors, treatment facilities and prescriptions under each coverage route. Get written plan documents and an effective date.",
-        "Keep current coverage until replacement approval and coordination are confirmed. Review again when you reach 65."
-      ],
-      "ordered": true
+        "Request a statement of the dates you were insured, including any prior plan needed to show six months.",
+        "Ask the new issuer which coverage counts and whether it sees a break before the proposed start.",
+        "Keep the written decision with your application receipt. If the dates look wrong, contact VICAP before the deadline passes."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prescription costs and financial help",
+      "text": "When the employer also paid for medicines",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "Medigap does not provide modern Part D prescription coverage. With Original Medicare, compare a separate drug plan; most Medicare Advantage plans include drug coverage. Ask Virginia VICAP about Medicaid, [MSPs](/faqs/medicare-savings-programs/) and [Extra Help applications](https://www.ssa.gov/medicare/part-d-extra-help) if premiums or prescriptions are difficult to afford."
+      "content": "Request the employer’s prescription creditable coverage notice. Save it separately from the medical insurance history you used for Medigap. Compare [Virginia Part D plans](/medicare-part-d/virginia/) for your first refill after retirement and ask when you can enroll."
+    },
+    {
+      "type": "paragraph",
+      "content": "If household income falls after retirement, check [Virginia assistance with Medicare bills](/medicare-by-state/virginia/help-paying-medicare-costs/), including [Medicare Savings Programs](/faqs/medicare-savings-programs/). Ask about Extra Help for pharmacy costs."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What changes at age 65?",
+      "text": "At 65, compare benefits again",
       "id": "turning-65"
     },
     {
       "type": "paragraph",
-      "content": "If you have Part B, reaching 65 starts a new federal Medigap open enrollment opportunity. [Medicare’s Medigap buying guidance](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy) describes this six-month period. Recheck available letters and prices rather than assuming an under-65 policy remains your best fit. Changing Medigap and changing Medicare Advantage or Part D involve separate rules."
+      "content": "The age-65 price ceiling may already have helped you. The reason to shop again is the broader selection of letters. With Part B active, you have a fresh six months to weigh the options against the policy you own."
     },
     {
       "type": "heading",
@@ -214,21 +209,13 @@
     },
     {
       "type": "paragraph",
-      "content": "For a separate comparison of prescription coverage, see our [Virginia Part D guide](/medicare-part-d/virginia/), including 2027 plan IDs, premiums and pharmacy checks. Review prescription coverage separately from medical eligibility and state Medigap protections."
-    },
-    {
-      "type": "paragraph",
-      "content": "Already have coverage and considering a replacement? Read [Changing Medicare Coverage in Virginia](/medicare-by-state/virginia/changing-medicare-coverage/) for state Medigap protections, federal election windows and steps to coordinate the transition."
+      "content": "Explore the [Virginia Medicare hub](/medicare-by-state/virginia/) or review [how to change coverage](/medicare-by-state/virginia/changing-medicare-coverage/) before ending a policy."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review notes",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 7, 2026. Older agency guides are identified by edition; their historical premiums are not presented as current quotes. Verify the coverage year, current premium, application protection and personal eligibility before enrolling."
     },
     {
       "type": "list",
@@ -242,23 +229,24 @@
         "[Coordination of benefits](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first)",
         "[Medigap at 65](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)",
         "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
-        "[Virginia VICAP](https://dars.virginia.gov/aging/home-community/medicare-counseling/)"
-      ],
-      "ordered": false
+        "[Virginia VICAP](https://dars.virginia.gov/aging/home-community/medicare-counseling/)",
+        "[Medigap benefit chart](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)",
+        "[Original Medicare and Medicare Advantage compared](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Must every Virginia insurer sell me Plan G before 65?",
-      "a": "No. The state requires at least one policy for qualifying applicants, and the Bureau of Insurance says it may be a letter other than Plan A. Confirm the actual letter, enrollment protection and premium with each issuer."
+      "q": "Can I use the 63 days if I chose to leave my group plan?",
+      "a": "Virginia includes voluntary termination. Verify the coverage qualifies as a group health plan and arrange your Part B and drug dates before leaving."
     },
     {
-      "q": "Is Medigap Plan A the same as Medicare Part A?",
-      "a": "No. Part A is Medicare hospital insurance. Medigap Plan A is a private supplemental policy with standardized benefits."
+      "q": "Does each company have to give me its least expensive letter?",
+      "a": "No. Ask which policy meets the company’s under-65 obligation and compare the benefits with another issuer’s offer."
     },
     {
-      "q": "Will I have another Medigap opportunity at 65?",
-      "a": "Yes. Having Part B when you turn 65 gives you a new age-65 Medigap open enrollment opportunity. Review your policy options and prices during that window."
+      "q": "Is continuous coverage measured when I apply?",
+      "a": "For the six-month pre-existing condition protection, Virginia uses your policy’s effective date. Document coverage through the transition."
     }
   ],
   "sources": [
@@ -301,6 +289,15 @@
     [
       "Virginia VICAP",
       "https://dars.virginia.gov/aging/home-community/medicare-counseling/"
+    ],
+    [
+      "Medigap benefit chart",
+      "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+    ],
+    [
+      "Original Medicare and Medicare Advantage compared",
+      "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
     ]
-  ]
+  ],
+  "modified": "2026-12-22"
 }

@@ -4,28 +4,32 @@
   "name": "New Mexico",
   "title": "Medicare Under 65 in New Mexico: Eligibility and Coverage",
   "seoTitle": "Medicare Under 65 in New Mexico: Eligibility and Coverage",
-  "description": "Compare Medicare before 65 in New Mexico, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
-  "checked": "December 11, 2026",
+  "description": "Compare New Mexico’s 2027 Medicare Carve-Out premiums and eligibility before 65. See how job-based insurance and the new birthday rule affect your choices.",
+  "checked": "December 22, 2026",
   "date": "2026-12-11",
   "ship": "New Mexico SHIP",
   "phone": "1-800-432-2080",
   "shipUrl": "https://www.aging.nm.gov/consumer-and-elder-rights/medicare/",
   "path": "/medicare-by-state/new-mexico/medicare-under-65/",
   "keyTakeaways": [
-    "Federal eligibility rules determine when Medicare starts; state supplement rights are a separate question.",
-    "New Mexico has no general under-65 Medigap mandate. Investigate private offers and NMMIP separately; the January 2027 birthday rule is for existing policyholders 65 and older.",
-    "Compare doctors, prescriptions and total costs, then review your options again at 65."
+    "Access to comprehensive coverage through a spouse can affect pool eligibility even if you never enrolled.",
+    "The pool publishes age-based premiums and separate amounts for approved income discounts.",
+    "The 2027 birthday law requires an existing Medicare supplement and a minimum age of 65."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Medicare before 65 works in New Mexico",
+      "text": "Can you apply for the New Mexico Medicare Carve-Out?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "New Mexico residents with Medicare before 65 should compare any obtainable private supplement with the New Mexico Medical Insurance Pool’s Medicare Carve-Out option. The new birthday replacement law is a different protection for older policyholders. Neither a pool benefit booklet nor a birthday-rule headline is a substitute for an eligibility review."
+      "content": "If you are 55 and have Medicare through disability, ask a question before you compare premiums. Could you join a comprehensive health plan through your own job or a family member’s employer? The New Mexico Medical Insurance Pool (NMMIP) checks whether other coverage is available to you, even if you turned it down."
+    },
+    {
+      "type": "paragraph",
+      "content": "Have your Medicare card and any offer of benefits nearby. The pool will need more than a date of birth to assess your application."
     },
     {
       "type": "table",
@@ -50,177 +54,139 @@
     },
     {
       "type": "paragraph",
-      "content": "Review [Medicare’s eligibility pathways](https://www.medicare.gov/basics/get-started-with-medicare/other-paths). For free local counseling, contact [New Mexico SHIP](https://www.aging.nm.gov/consumer-and-elder-rights/medicare/) at **1-800-432-2080**. The optional coverage-comparison form below does not apply for Social Security benefits or determine Medicare eligibility."
+      "content": "For free counseling, call [New Mexico SHIP](https://www.aging.nm.gov/consumer-and-elder-rights/medicare/) at **1-800-432-2080**. The comparison form below cannot enroll you in Medicare or establish eligibility."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "New Mexico’s pool option and 2027 birthday rule serve different needs",
+      "text": "Private Medigap and the state pool have different rules",
       "id": "new-mexico-medigap-rights"
     },
     {
       "type": "paragraph",
-      "content": "The NAIC’s May 2026 chart identifies no general New Mexico under-65 sales requirement. Private insurers may offer coverage under their own approved application terms. Confirm the actual age, Part B timing and underwriting requirements rather than assuming all carriers follow the same policy."
+      "content": "The National Association of Insurance Commissioners reported in May 2026 that New Mexico had no general requirement for insurers to sell Medigap before 65. Ask companies listed in the [New Mexico supplement guide](/medicare-supplement-plans/new-mexico/) whether they take new applications at your age and whether medical questions apply. For example, Blue Cross and Blue Shield of New Mexico’s 2025 form distinguishes protected applications from those requiring a health history. Request the latest form before applying."
     },
     {
       "type": "paragraph",
-      "content": "NMMIP describes its Medicare Carve-Out Plan for people under 65 enrolled in Medicare through disability with Parts A and B. Its policy booklet adds residency and other-coverage eligibility restrictions. Request a full determination from the pool, particularly if you have employer coverage or more than one Medicare eligibility basis."
-    },
-    {
-      "type": "paragraph",
-      "content": "The carve-out generally pays after Medicare and has its own benefit limits and approval requirements. It is not a standardized Plan G or N. Compare its current policy booklet and coverage-year rate table with private offers and any Advantage plan you can obtain."
-    },
-    {
-      "type": "paragraph",
-      "content": "Enacted Senate Bill 21 takes effect January 1, 2027. Its birthday replacement opportunity applies to existing Medigap policyholders age 65 or older. As of this December 2026 review it is not yet active, and it does not create a general first-time under-65 purchase right."
-    },
-    {
-      "type": "paragraph",
-      "content": "State and issuer sources: [NAIC state Medigap rules, May 2026](https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf); [NMMIP Medicare Carve-Out eligibility and coordination](https://nmmip.org/eligibility-and-coverage/apply/medicare-carve-out-plan/); [NMMIP current policy-book resources](https://nmmip.org/members/nmmip-policy-book/); [New Mexico enacted Senate Bill 21](https://www.nmlegis.gov/sessions/26%20Regular/final/SB0021.PDF); [BCBSNM supplement application, 2025 edition](https://www.bcbsnm.com/nm/documents/medicare/med-supp/2025/medsup-application-nm-2025.pdf)."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: a 58-year-old hears that New Mexico will allow birthday switching in 2027. That law does not establish this person’s first supplement purchase right. Compare current private offers and ask NMMIP to assess eligibility instead of canceling existing coverage based on the headline."
+      "content": "The pool’s Medicare Carve-Out is a separate option for eligible residents under 65 with disability-based Medicare and both Parts A and B. Its 2027 policy requires continued New Mexico residency and restricts eligibility for other coverage, including as a dependent. Have the pool review your actual benefits offer before declining insurance."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare coverage and carriers using the same facts",
+      "text": "How to read the January 2027 pool rates",
       "id": "plan-comparisons"
     },
     {
-      "type": "table",
-      "headers": [
-        "State comparison",
-        "What to compare",
-        "Important limit"
-      ],
-      "rows": [
-        [
-          "Private supplement",
-          "Obtain current issuer acceptance terms",
-          "No general under-65 mandate"
-        ],
-        [
-          "NMMIP carve-out",
-          "Review full eligibility, limits and current rates",
-          "Not standardized Plan G or N"
-        ],
-        [
-          "2027 birthday replacement",
-          "Check age and existing Medigap status",
-          "Not active until January 1, 2027"
-        ]
-      ]
+      "type": "paragraph",
+      "content": "NMMIP publishes one Medicare Carveout table for all New Mexico counties. Find your attained age first. The other columns show what approved Low Income Premium Program participants pay in each income band. They are monthly payments after discounts."
     },
     {
       "type": "paragraph",
-      "content": "Use [Medicare’s standardized Medigap chart](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits) when comparing lettered policies. Plan A leaves the Part A deductible and skilled-nursing coinsurance unpaid. Plan G includes those benefits; Plan N has specified office and emergency-room copays and does not cover Part B excess charges. Neither G nor N covers the Part B deductible. Plans C and F are unavailable to people newly eligible for Medicare from January 1, 2020 onward. Availability and acceptance must be checked separately from benefits."
+      "content": "At 55, for example, someone approved in the 200–299% band would pay $688 per month instead of the full $1,375. That is a $687 monthly difference. Ask NMMIP at **1-866-306-1882** to confirm your eligibility, household calculation and effective date. The table excludes Medicare premiums and costs at the point of care."
     },
     {
       "type": "table",
       "headers": [
-        "Coverage route",
-        "What to compare",
-        "Question for the carrier"
+        "January 2027 monthly premium by age",
+        "Full rate",
+        "0–199% of federal poverty level",
+        "200–299%",
+        "300–399%"
       ],
       "rows": [
         [
-          "Original Medicare + Medigap (if available and eligible) + Part D",
-          "Medigap access, premium and uncovered cost sharing; separate prescription coverage",
-          "Will you issue this exact letter under my eligibility category and start date?"
+          "40",
+          "$920",
+          "$230",
+          "$460",
+          "$690"
         ],
         [
-          "Medicare Advantage, often with Part D",
-          "County service area, specialist/hospital network, prior authorization, medical annual limit and drug coverage",
-          "Are my treating clinicians and facilities in this specific plan’s network?"
+          "55",
+          "$1,375",
+          "$344",
+          "$688",
+          "$1,031"
         ],
         [
-          "Original Medicare with other coverage",
-          "Employer, retiree, Medicaid or other benefits and coordination",
-          "Which payer is primary, and what changes if I enroll or leave?"
+          "60",
+          "$1,452",
+          "$363",
+          "$726",
+          "$1,089"
         ]
       ]
-    },
-    {
-      "type": "paragraph",
-      "content": "For a fair Medigap carrier comparison, request written quotes using the same plan letter, age, ZIP code, eligibility reason, tobacco status and effective date. Ask about discounts, rate changes and whether a pre-existing-condition waiting period applies to your circumstances. Compare the actual insurer and policy, not just a familiar brand."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use our [New Mexico Medigap guide](/medicare-supplement-plans/new-mexico/) and [New Mexico Medicare hub](/medicare-by-state/new-mexico/) for the broader choice. A carrier’s presence in New Mexico does not prove it offers your desired policy under your enrollment circumstances. This guide does not rank insurers or supply personalized quotes."
-    },
-    {
-      "type": "paragraph",
-      "content": "Compare Part D plans with the same prescriptions, doses, quantities and pharmacies. Check restrictions and annual costs after any assistance. For Advantage, include expected medical copays and the medical out-of-pocket limit. Record the coverage year and quote date. Medigap cannot pay an Advantage plan’s cost sharing."
-    },
-    {
-      "type": "paragraph",
-      "content": "The reviewed 2025 BCBSNM application describes applicants as age 65 or older or applying within six months of their Part B effective date, with Parts A and B and New Mexico residence. This is a dated example of issuer-specific conditions, not a statewide right or a current acceptance guarantee. Obtain the current application and a written offer. Compare NMMIP’s separate carve-out benefits and rates alongside any private same-letter offers; do not rank the pool as if it were another Plan G carrier."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Local treatment and referral checks",
+      "text": "Following a claim from Las Cruces to El Paso",
       "id": "local-care"
     },
     {
       "type": "paragraph",
-      "content": "For rural New Mexico residents referred to Albuquerque, Santa Fe or an out-of-state center, include the full treatment route. Southern residents using El Paso care should check the Texas locations. Compare the physician, hospital, dialysis or infusion facility and equipment supplier under the exact contract."
+      "content": "For a visit to a Texas specialist, ask the office whether it accepts Medicare and can submit secondary claims to the New Mexico pool. For services Medicare normally covers, the office bills Medicare first. The pool then applies its own covered benefits and limits. It may leave part of the balance unpaid."
+    },
+    {
+      "type": "paragraph",
+      "content": "For a service covered only by the pool, confirm prior approval and the allowed charge before traveling. If considering Medicare Advantage in Doña Ana County instead, verify the El Paso address with that plan and ask which out-of-network expenses count toward its annual medical limit."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "ESRD, treatment access and existing insurance",
+      "text": "When kidney disease is your reason for Medicare",
       "id": "esrd"
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s [ESRD guide](https://www.medicare.gov/basics/end-stage-renal-disease) explains that dialysis coverage commonly starts in the fourth month, with exceptions such as qualifying home-dialysis training. Transplant timing follows different rules. Ask Social Security to confirm your exact entitlement date."
+      "content": "If your Medicare record shows end-stage renal disease alone, ask NMMIP how its disability enrollment guidance applies. Provide the original entitlement notice, any separate disability award and both Medicare effective dates. Ask the dialysis center to check payer order if an employer plan is still involved."
     },
     {
       "type": "paragraph",
-      "content": "An employer plan may remain primary during an ESRD coordination period. For disability-based Medicare, employer size and the type of coverage can also affect payment order. Use [Medicare’s who-pays-first guidance](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first) and your benefits administrator before dropping coverage. Review dialysis facilities, transplant centers, specialists and medication administration separately from the monthly premium."
+      "content": "Before a transplant evaluation, confirm which appointments require approval. An authorization for the evaluation may leave later surgery and follow-up services to be reviewed separately."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prepare before changing your coverage",
+      "text": "Three numbers to request before choosing coverage",
       "id": "apply"
     },
     {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Confirm your Medicare eligibility reason and Part A/B effective dates. Save Social Security notices.",
-        "Ask New Mexico SHIP and the insurer whether a protected Medigap application right applies, which letter is offered, and whether there is a deadline or waiting period. Keep retroactive award notices and proof of prior coverage.",
-        "Compare your doctors, treatment facilities and prescriptions under each coverage route. Get written plan documents and an effective date.",
-        "Keep current coverage until replacement approval and coordination are confirmed. Review again when you reach 65."
-      ],
-      "ordered": true
+        "Ask a private supplement carrier for the premium on a policy it will actually issue to you.",
+        "Ask NMMIP for your approved monthly payment and how much you would owe on a recent medical claim after Medicare pays.",
+        "Ask an Advantage carrier for the annual cost of your recurring visits, including facility fees. Compare those figures with the maximum for a high-use year."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prescription costs and financial help",
+      "text": "Keep the Part D card at the pharmacy",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "Medigap does not provide modern Part D prescription coverage. With Original Medicare, compare a separate drug plan; most Medicare Advantage plans include drug coverage. Ask New Mexico SHIP about Medicaid, [MSPs](/faqs/medicare-savings-programs/) and [Extra Help applications](https://www.ssa.gov/medicare/part-d-extra-help) if premiums or prescriptions are difficult to afford."
+      "content": "The pool’s 2027 policy directs members to present both the Part D and pool cards. Check each medication against [New Mexico Part D formularies](/medicare-part-d/new-mexico/) and ask how the pool processes any remaining cost. A premium discount by itself does not establish drug coverage."
     },
     {
       "type": "paragraph",
-      "content": "For state application routes, see [help paying Medicare costs in New Mexico](/medicare-by-state/new-mexico/help-paying-medicare-costs/). Assistance eligibility is separate from Medigap acceptance."
+      "content": "Check [New Mexico financial assistance](/medicare-by-state/new-mexico/help-paying-medicare-costs/) for help with Medicare bills. [Medicare Savings Programs](/faqs/medicare-savings-programs/) can reduce Part B costs, while Extra Help addresses drug expenses. Tell NMMIP about changes in other benefits."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What changes at age 65?",
+      "text": "Turning 65 and the new birthday law",
       "id": "turning-65"
     },
     {
       "type": "paragraph",
-      "content": "If you have Part B, reaching 65 starts a new federal Medigap open enrollment opportunity. [Medicare’s Medigap buying guidance](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy) describes this six-month period. Recheck available letters and prices rather than assuming an under-65 policy remains your best fit. Changing Medigap and changing Medicare Advantage or Part D involve separate rules."
+      "content": "The 2027 pool booklet allows an existing member who turns 65 to continue if otherwise eligible. Compare that option with the six months of Medigap open enrollment available when you reach 65 with Part B."
+    },
+    {
+      "type": "paragraph",
+      "content": "Starting January 1, 2027, Senate Bill 21 gives existing Medigap policyholders age 65 or older at least 60 days starting on the first day of their birthday month to replace a policy with one of equal or lesser value. Pool membership alone does not qualify you for that switch."
     },
     {
       "type": "heading",
@@ -251,21 +217,13 @@
     },
     {
       "type": "paragraph",
-      "content": "For prescription comparisons, see our [New Mexico Part D guide](/medicare-part-d/new-mexico/). Use the coverage year and plan IDs shown there, then verify current details and apply your own assistance status."
-    },
-    {
-      "type": "paragraph",
-      "content": "Review [changing Medicare coverage in New Mexico](/medicare-by-state/new-mexico/changing-medicare-coverage/) before replacing an existing policy. Initial enrollment and later replacement rights are separate."
+      "content": "Explore the [New Mexico Medicare hub](/medicare-by-state/new-mexico/) or review [how to change coverage](/medicare-by-state/new-mexico/changing-medicare-coverage/) before ending a policy."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review notes",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 11, 2026. Older agency guides are identified by edition; their historical premiums are not presented as current quotes. Verify the coverage year, current premium, application protection and personal eligibility before enrolling."
     },
     {
       "type": "list",
@@ -282,23 +240,25 @@
         "[Medigap at 65](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)",
         "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
         "[New Mexico SHIP](https://www.aging.nm.gov/consumer-and-elder-rights/medicare/)",
-        "[Medicare standardized supplement benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)"
-      ],
-      "ordered": false
+        "[Medicare standardized supplement benefits](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)",
+        "[NMMIP January 2027 monthly premiums, Exhibit G](https://nmmip.org/wp-content/uploads/2026/10/2027-Medicare-Carveout-Rates_10.27.26.pdf)",
+        "[NMMIP 2027 Medicare Carveout Policy Book, eligibility on pages 71–72](https://nmmip.org/wp-content/uploads/2026/11/NMMIP-2027-Medicare-Carve-Out-Policy-Book_Clean_10.20.26.pdf)",
+        "[Original Medicare and Medicare Advantage compared](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Will New Mexico’s January 2027 birthday rule guarantee me a supplement before 65?",
-      "a": "No. The enacted law defines eligible policyholders as age 65 or older and already insured by Medigap. Under-65 applicants should check current private offers and NMMIP eligibility separately."
+      "q": "Can I use the birthday law to buy my first supplement at 59?",
+      "a": "No. You must already hold a qualifying supplement and be at least 65. Check private offers and pool eligibility separately."
     },
     {
-      "q": "Is Medigap Plan A the same as Medicare Part A?",
-      "a": "No. Part A is Medicare hospital insurance. Medigap Plan A is a private supplemental policy with standardized benefits."
+      "q": "Do I need to leave my spouse’s plan before asking about NMMIP?",
+      "a": "Get an eligibility review first. The ability to enroll in the group plan can matter even after you decline it."
     },
     {
-      "q": "Will I have another Medigap opportunity at 65?",
-      "a": "Yes. Having Part B when you turn 65 gives you a new age-65 Medigap open enrollment opportunity. Review your policy options and prices during that window."
+      "q": "Is the pool’s lowest listed premium automatic if my income is low?",
+      "a": "Apply for the income program and wait for confirmation of your rate. Budget using the amount NMMIP approves for your age and household."
     }
   ],
   "sources": [
@@ -353,6 +313,19 @@
     [
       "Medicare standardized supplement benefits",
       "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+    ],
+    [
+      "NMMIP January 2027 monthly premiums, Exhibit G",
+      "https://nmmip.org/wp-content/uploads/2026/10/2027-Medicare-Carveout-Rates_10.27.26.pdf"
+    ],
+    [
+      "NMMIP 2027 Medicare Carveout Policy Book, eligibility on pages 71–72",
+      "https://nmmip.org/wp-content/uploads/2026/11/NMMIP-2027-Medicare-Carve-Out-Policy-Book_Clean_10.20.26.pdf"
+    ],
+    [
+      "Original Medicare and Medicare Advantage compared",
+      "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
     ]
-  ]
+  ],
+  "modified": "2026-12-22"
 }

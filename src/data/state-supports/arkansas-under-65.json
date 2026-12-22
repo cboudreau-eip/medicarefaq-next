@@ -4,28 +4,32 @@
   "name": "Arkansas",
   "title": "Medicare Under 65 in Arkansas: Eligibility and Coverage",
   "seoTitle": "Medicare Under 65 in Arkansas: Eligibility and Coverage",
-  "description": "Compare Medicare before 65 in Arkansas, including disability eligibility, state Medigap rights, coverage costs and the transition at age 65.",
-  "checked": "December 4, 2026",
+  "description": "Find your Arkansas Medigap deadline for disability, compare the plan letters insurers actually sell before 65 and budget for hospital and follow-up care.",
+  "checked": "December 22, 2026",
   "date": "2026-12-04",
   "ship": "Arkansas SHIIP",
   "phone": "1-501-371-2782",
   "shipUrl": "https://insurance.arkansas.gov/consumer-assistance/medicare-resources/shiip/",
   "path": "/medicare-by-state/arkansas/medicare-under-65/",
   "keyTakeaways": [
-    "Federal eligibility rules determine when Medicare starts; state supplement rights are a separate question.",
-    "Arkansas requires at least one standardized Medigap offering for qualifying applicants with a disability.",
-    "Compare doctors, prescriptions and total costs, then review your options again at 65."
+    "Arkansas requires at least one standardized supplement for qualifying disability applicants.",
+    "Count the month Part B begins as the first of six protected months.",
+    "Check the open listings for younger applicants before using an insurer’s rate chart."
   ],
   "sections": [
     {
       "type": "heading",
       "level": 2,
-      "text": "How Medicare before 65 works in Arkansas",
+      "text": "Which Medigap plan will an Arkansas insurer sell you?",
       "id": "start-here"
     },
     {
       "type": "paragraph",
-      "content": "In Arkansas, qualifying for Medicare before 65 opens a second decision: how to cover the costs Original Medicare leaves behind. State rules require an under-65 Medigap offering for applicants with a disability, but that does not promise every plan letter. Start with the Part B date on your Medicare card, then ask which protected policy the insurer offers."
+      "content": "If you start Medicare at 54, you may see a list of ten supplement letters and receive a quote for only one. Arkansas requires an insurer to make at least one standardized option available to qualifying disability applicants. The company chooses which option it offers."
+    },
+    {
+      "type": "paragraph",
+      "content": "Before requesting prices, check your Medicare entitlement letter and your card. You need the reason you qualify and the date your Part B coverage starts."
     },
     {
       "type": "table",
@@ -50,136 +54,137 @@
     },
     {
       "type": "paragraph",
-      "content": "Review [Medicare’s eligibility pathways](https://www.medicare.gov/basics/get-started-with-medicare/other-paths). For free local counseling, contact [Arkansas SHIIP](https://insurance.arkansas.gov/consumer-assistance/medicare-resources/shiip/) at **1-501-371-2782**. The optional coverage-comparison form below does not apply for Social Security benefits or determine Medicare eligibility."
+      "content": "For free counseling, call [Arkansas SHIIP](https://insurance.arkansas.gov/consumer-assistance/medicare-resources/shiip/) at **1-501-371-2782**. The comparison form below cannot enroll you in Medicare or establish eligibility."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Arkansas disability Medigap access: at least one plan",
+      "text": "Mark the last day of your sixth month",
       "id": "arkansas-medigap-rights"
     },
     {
       "type": "paragraph",
-      "content": "Arkansas Rule 23 CAR §89-127 requires an issuer to make at least one standardized Medigap plan available to applicants qualifying by disability. It protects an application during the six-month period beginning with the first month of Part B enrollment against denial based on health status. This is not a promise that every insurer must offer you Plan G or Plan N."
+      "content": "Under 23 CAR § 89-127, an applicant who qualifies through disability can apply during the six months starting with the first Part B month without being turned down because of medical history or previous claims. If Part B starts in April, count April through September. Send your application in time to document receipt."
     },
     {
       "type": "paragraph",
-      "content": "Ask which plan the insurer makes available under this rule, your application deadline and the under-65 premium. The access requirement does not establish that your rate equals a quote for a person turning 65. If Medicare eligibility is based on ESRD, or your award is retroactive, have SHIIP and the insurer confirm how the rule applies to your documentation."
-    },
-    {
-      "type": "paragraph",
-      "content": "State and issuer sources: [Arkansas disability access rule](https://codeofarrules.arkansas.gov/Rules/Rule?chapterID=39&levelType=section&partID=1189&sectionID=43212&subChapterID=51&subPartID=6648&titleID=23); [Arkansas SHIIP 2025 guide, including dated 2025–2026 under-65 listings](https://insurance.arkansas.gov/wp-content/uploads/2026/02/AR-SHIIP-Quick-Guide-to-Medicare-2025.pdf)."
-    },
-    {
-      "type": "paragraph",
-      "content": "Illustrative situation: a 58-year-old Arkansas resident sees Plan G advertised but receives an under-65 offer for a different letter. The useful next step is to request the issuer’s disability offering and compare its uncovered benefits with an Advantage option. An advertisement for age-65 applicants is not proof of eligibility for that Plan G policy."
+      "content": "Arkansas defines disability here by reference to Social Security Act section 226(b). If you received a backdated award, take the decision to SHIIP promptly. Ask which deadline the insurer will honor before assuming six months remain from the day the letter arrived."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Compare coverage and carriers using the same facts",
+      "text": "Reading the Arkansas under-65 carrier list",
       "id": "plan-comparisons"
+    },
+    {
+      "type": "paragraph",
+      "content": "Look for the open block in the state’s 2025–2026 under-65 supplement chart. It includes Humana Insurance Company and Mutual of Omaha Insurance Company. The closed block shows older policies that can still have renewal prices. Ask SHIIP for an updated list before using either company as a starting point for 2027."
+    },
+    {
+      "type": "paragraph",
+      "content": "Use the [Arkansas Medigap guide](/medicare-supplement-plans/arkansas/) to compare benefits once you have actual offers. If one company quotes A and another quotes G or N, look at the hospital deductible before choosing the lowest premium. These examples explain the letters. Availability depends on the insurer."
     },
     {
       "type": "table",
       "headers": [
-        "Coverage route",
-        "What to compare",
-        "Question for the carrier"
+        "Expense under Original Medicare",
+        "Plan A",
+        "Plan G, standard version",
+        "Plan N"
       ],
       "rows": [
         [
-          "Original Medicare + Medigap + Part D",
-          "Medigap access, premium and uncovered cost sharing; separate prescription coverage",
-          "Will you issue this exact letter under my eligibility category and start date?"
+          "Inpatient hospital deductible",
+          "You pay",
+          "Covered",
+          "Covered"
         ],
         [
-          "Medicare Advantage, often with Part D",
-          "County service area, specialist/hospital network, prior authorization, medical annual limit and drug coverage",
-          "Are my treating clinicians and facilities in this specific plan’s network?"
+          "Part B annual deductible",
+          "You pay",
+          "You pay",
+          "You pay"
         ],
         [
-          "Original Medicare with other coverage",
-          "Employer, retiree, Medicaid or other benefits and coordination",
-          "Which payer is primary, and what changes if I enroll or leave?"
+          "Part B excess charges",
+          "You pay",
+          "Covered",
+          "You pay"
+        ],
+        [
+          "Covered office visits after deductible",
+          "Part B coinsurance covered",
+          "Part B coinsurance covered",
+          "Up to $20 copay for some visits"
         ]
       ]
     },
     {
-      "type": "paragraph",
-      "content": "For a fair Medigap carrier comparison, request written quotes using the same plan letter, age, ZIP code, eligibility reason, tobacco status and effective date. Ask about discounts, rate changes and whether a pre-existing-condition waiting period applies to your circumstances. Compare the actual insurer and policy, not just a familiar brand."
-    },
-    {
-      "type": "paragraph",
-      "content": "Use our [Arkansas Medigap guide](/medicare-supplement-plans/arkansas/) and [Arkansas Medicare hub](/medicare-by-state/arkansas/) for the broader choice. A carrier’s presence in Arkansas does not prove it offers your desired policy under your enrollment circumstances. This guide does not rank insurers or supply personalized quotes."
-    },
-    {
-      "type": "paragraph",
-      "content": "The state SHIIP guide separates open-block and closed-block under-65 listings. Its dated open-block list includes Mutual of Omaha Insurance Company and United American Insurance Company, among others. These are research starting points, not current quotes or endorsements. Confirm whether the exact policy is accepting new applicants; a closed-block listing is not a new-purchase offer."
-    },
-    {
-      "type": "paragraph",
-      "content": "For Part D, compare the same drug names, doses, quantities and pharmacies across plans. Check formulary restrictions and total estimated annual spending, not just the premium. For Advantage, add expected medical copays and the medical out-of-pocket limit. Record the plan year and quote date; Medigap cannot pay an Advantage plan’s cost sharing."
-    },
-    {
       "type": "heading",
       "level": 2,
-      "text": "Local treatment and referral checks",
+      "text": "Price a referral from Pine Bluff to Little Rock",
       "id": "local-care"
     },
     {
       "type": "paragraph",
-      "content": "For a Crittenden County resident receiving specialty care in Memphis, compare the Tennessee facility and the individual clinician under the exact plan. For northwest Arkansas referrals into Missouri or Oklahoma, make the same check. With Original Medicare, confirm that the provider accepts Medicare; with Advantage, verify the plan network and any referral or authorization requirements."
+      "content": "Suppose a Jefferson County patient needs surgery in Little Rock. Ask whether the procedure will be inpatient or outpatient. A hospital’s name on the appointment slip does not tell you whether the Part A inpatient deductible will apply. Request a separate estimate for the surgeon’s bill and follow-up appointments."
+    },
+    {
+      "type": "paragraph",
+      "content": "With Original Medicare, verify that each clinician accepts Medicare assignment. For a Medicare Advantage plan available in Jefferson County, check the hospital and the rehabilitation office near home. Compare any required approvals, daily hospital copays and annual medical spending limit. A supplement cannot cover an Advantage plan’s charges."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "ESRD, treatment access and existing insurance",
+      "text": "When kidney failure led to Medicare",
       "id": "esrd"
     },
     {
       "type": "paragraph",
-      "content": "Medicare’s [ESRD guide](https://www.medicare.gov/basics/end-stage-renal-disease) explains that dialysis coverage commonly starts in the fourth month, with exceptions such as qualifying home-dialysis training. Transplant timing follows different rules. Ask Social Security to confirm your exact entitlement date."
+      "content": "If end-stage renal disease is your only basis for Medicare, ask SHIIP to determine your supplement rights before relying on the disability provision. If disability benefits came first, bring that earlier award too."
     },
     {
       "type": "paragraph",
-      "content": "An employer plan may remain primary during an ESRD coordination period. For disability-based Medicare, employer size and the type of coverage can also affect payment order. Use [Medicare’s who-pays-first guidance](https://www.medicare.gov/health-drug-plans/coordination/who-pays-first) and your benefits administrator before dropping coverage. Review dialysis facilities, transplant centers, specialists and medication administration separately from the monthly premium."
+      "content": "For new dialysis patients, Medicare typically starts in the fourth month of regular treatment. Qualifying home dialysis training may allow an earlier start. Confirm Part B with Social Security and tell the dialysis center what other coverage you have."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prepare before your enrollment window closes",
+      "text": "What to get in writing from two carriers",
       "id": "apply"
     },
     {
       "type": "list",
+      "ordered": true,
       "items": [
-        "Confirm your Medicare eligibility reason and Part A/B effective dates. Save Social Security notices.",
-        "Ask Arkansas SHIIP and the insurer which Arkansas Medigap protection applies, which letter is offered and the application deadline. Keep retroactive award notices and proof of prior coverage.",
-        "Compare your doctors, treatment facilities and prescriptions under each coverage route. Get written plan documents and an effective date.",
-        "Keep current coverage until replacement approval and coordination are confirmed. Review again when you reach 65."
-      ],
-      "ordered": true
+        "Request the exact plan letter available to a new applicant your age at your Arkansas address. Ask for the first date the insurer can start paying benefits.",
+        "Compare the full premium after any temporary discount. A $40 monthly difference is $480 a year if rates stay level.",
+        "Ask whether an earlier health plan affects a waiting period for specific conditions. Keep the application receipt and any decision about prior coverage together."
+      ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Prescription costs and financial help",
+      "text": "Include pharmacy and premium assistance",
       "id": "extra-help"
     },
     {
       "type": "paragraph",
-      "content": "Medigap does not provide modern Part D prescription coverage. With Original Medicare, compare a separate drug plan; most Medicare Advantage plans include drug coverage. Ask Arkansas SHIIP about Medicaid, [MSPs](/faqs/medicare-savings-programs/) and [Extra Help applications](https://www.ssa.gov/medicare/part-d-extra-help) if premiums or prescriptions are difficult to afford."
+      "content": "Check [Arkansas Part D options](/medicare-part-d/arkansas/) for medicines you take at home. Ask your clinic which injections it bills under Part B so you can separate office costs from pharmacy spending."
+    },
+    {
+      "type": "paragraph",
+      "content": "If supplement quotes exceed your budget, review [Arkansas help paying Medicare expenses](/medicare-by-state/arkansas/help-paying-medicare-costs/) before giving up other insurance. [Medicare Savings Programs](/faqs/medicare-savings-programs/) may help with Part B premiums, and Extra Help can lower drug expenses."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "What changes at age 65?",
+      "text": "Compare more letters when you turn 65",
       "id": "turning-65"
     },
     {
       "type": "paragraph",
-      "content": "If you have Part B, reaching 65 starts a new federal Medigap open enrollment opportunity. [Medicare’s Medigap buying guidance](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy) describes this six-month period. Recheck available letters and prices rather than assuming an under-65 policy remains your best fit. Changing Medigap and changing Medicare Advantage or Part D involve separate rules."
+      "content": "With Part B already active, you get a new six-month Medigap period at 65. Ask for fresh quotes using your age at that point. Bring your current policy to SHIIP so the counselor can compare what you have with letters that were unavailable earlier."
     },
     {
       "type": "heading",
@@ -210,21 +215,13 @@
     },
     {
       "type": "paragraph",
-      "content": "For a separate comparison of prescription coverage, see our [Arkansas Part D guide](/medicare-part-d/arkansas/), including 2027 plan IDs, premiums and pharmacy checks. Review prescription coverage separately from medical eligibility and state Medigap protections."
-    },
-    {
-      "type": "paragraph",
-      "content": "Already have coverage and considering a replacement? Read [Changing Medicare Coverage in Arkansas](/medicare-by-state/arkansas/changing-medicare-coverage/) for state Medigap protections, federal election windows and steps to coordinate the transition."
+      "content": "Explore the [Arkansas Medicare hub](/medicare-by-state/arkansas/) or review [how to change coverage](/medicare-by-state/arkansas/changing-medicare-coverage/) before ending a policy."
     },
     {
       "type": "heading",
       "level": 2,
       "text": "Sources and review notes",
       "id": "sources"
-    },
-    {
-      "type": "paragraph",
-      "content": "Sources checked December 4, 2026. Older agency guides are identified by edition; their historical premiums are not presented as current quotes. Verify the coverage year, current premium, application protection and personal eligibility before enrolling."
     },
     {
       "type": "list",
@@ -237,23 +234,24 @@
         "[Medigap at 65](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)",
         "[Extra Help](https://www.ssa.gov/medicare/part-d-extra-help)",
         "[Arkansas SHIIP](https://insurance.arkansas.gov/consumer-assistance/medicare-resources/shiip/)",
-        "[Medicare before 65: disability and ALS](https://www.medicare.gov/basics/get-started-with-medicare/before-65)"
-      ],
-      "ordered": false
+        "[Medicare before 65: disability and ALS](https://www.medicare.gov/basics/get-started-with-medicare/before-65)",
+        "[Medigap benefit chart](https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits)",
+        "[Original Medicare and Medicare Advantage compared](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage)"
+      ]
     }
   ],
   "faqs": [
     {
-      "q": "Does Arkansas require every Medigap plan before 65?",
-      "a": "No. Its disability-access rule requires at least one standardized offering. Confirm the offered letter and your protected application period with the issuer."
+      "q": "Can I insist on Plan G if the company sells it to older residents?",
+      "a": "The Arkansas disability rule sets a minimum of one standardized option. Ask another issuer if the first company offers only A."
     },
     {
-      "q": "Is Medigap Plan A the same as Medicare Part A?",
-      "a": "No. Part A is Medicare hospital insurance. Medigap Plan A is a private supplemental policy with standardized benefits."
+      "q": "What if I only found a renewal rate for my insurer?",
+      "a": "Confirm that the product accepts new applicants. Closed policies can appear alongside products still available for sale."
     },
     {
-      "q": "Will I have another Medigap opportunity at 65?",
-      "a": "Yes. Having Part B when you turn 65 gives you a new age-65 Medigap open enrollment opportunity. Review your policy options and prices during that window."
+      "q": "Does protected access mean I pay the age-65 price?",
+      "a": "The access rule does not establish that price. Have the insurer identify your rate category in its written quote."
     }
   ],
   "sources": [
@@ -292,6 +290,15 @@
     [
       "Medicare before 65: disability and ALS",
       "https://www.medicare.gov/basics/get-started-with-medicare/before-65"
+    ],
+    [
+      "Medigap benefit chart",
+      "https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits"
+    ],
+    [
+      "Original Medicare and Medicare Advantage compared",
+      "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
     ]
-  ]
+  ],
+  "modified": "2026-12-22"
 }

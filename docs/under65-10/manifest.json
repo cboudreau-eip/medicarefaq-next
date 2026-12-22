@@ -1,0 +1,22 @@
+[
+  {
+    "key": "arkansas-under-65",
+    "slug": "arkansas",
+    "path": "/medicare-by-state/arkansas/medicare-under-65/"
+  },
+  {
+    "key": "alaska-under-65",
+    "slug": "alaska",
+    "path": "/medicare-by-state/alaska/medicare-under-65/"
+  },
+  {
+    "key": "virginia-under-65",
+    "slug": "virginia",
+    "path": "/medicare-by-state/virginia/medicare-under-65/"
+  },
+  {
+    "key": "new-mexico-under-65",
+    "slug": "new-mexico",
+    "path": "/medicare-by-state/new-mexico/medicare-under-65/"
+  }
+]
